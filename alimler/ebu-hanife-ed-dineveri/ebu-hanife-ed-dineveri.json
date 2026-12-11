@@ -8,7 +8,7 @@
     "Abû Hanîfa ad-Dînawarî (Silberberg, Das Pflanzenbuch des Abû Hanîfa)"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "filolog-ansiklopedist",
+  "sablon_tipi": "polimat",
   "donem": "Abbasî Dönemi, 3./9. yüzyıl",
   "yuzyil_hicri": 3,
   "dogum": "GAS'ta belirtilmiyor",
@@ -473,35 +473,35 @@
     {
       "konu": "Bitki tasvirinin amacı",
       "oncul": "Theophrast: bitki doğasının keşfi; Dioskurides: şifalı bitkileri bulmayı kolaylaştırma",
-      "dineveri": "Bitki yapısının çeşitliliğini, şairlerin andığı bitkileri doğru tanımlamak için ayrıntılı tasvir",
+      "katki": "Bitki yapısının çeşitliliğini, şairlerin andığı bitkileri doğru tanımlamak için ayrıntılı tasvir",
       "modern": "Silberberg (1910–1911)",
       "gas": "GAS IV, 338–339"
     },
     {
       "konu": "Karşılaştırma yöntemi",
       "oncul": "Theophrast: az sayıda örnek türle bilinçli ve sistemli karşılaştırma",
-      "dineveri": "Yaklaşık 200 bilinen bitkiyle daha rastlantısal ama çok yönlü karşılaştırma",
+      "katki": "Yaklaşık 200 bilinen bitkiyle daha rastlantısal ama çok yönlü karşılaştırma",
       "modern": "Silberberg; Bretzl",
       "gas": "GAS IV, 341–342"
     },
     {
       "konu": "Sınıflandırma",
       "oncul": "—",
-      "dineveri": "Kışa dayanıklılık ve gövde tipine göre 3 × 3 sistem",
+      "katki": "Kışa dayanıklılık ve gövde tipine göre 3 × 3 sistem",
       "modern": "Silberberg",
       "gas": "GAS IV, 341"
     },
     {
       "konu": "Arap botaniğinin kaynağı",
       "oncul": "Meyer: Yunanca tercümelere borçlu; Leclerc: kendiliğinden gelişim, belki Cündişâpûr",
-      "dineveri": "Silberberg: bedevî görgüsü ve dili; Sezgin: Arami mirası dahil çok kaynaklı önceki gelişim",
+      "katki": "Silberberg: bedevî görgüsü ve dili; Sezgin: Arami mirası dahil çok kaynaklı önceki gelişim",
       "modern": "Sezgin, GAS IV, 305–308",
       "gas": "GAS IV, 305–308"
     },
     {
       "konu": "Astrolojinin meşruiyeti",
       "oncul": "Gök cisimlerine bağımsız etki yükleyen astroloji",
-      "dineveri": "Etkiyi Tanrı'ya bağlayan, gök cisimlerini bu etkinin izlerini taşıyan araçlar sayan görüş",
+      "katki": "Etkiyi Tanrı'ya bağlayan, gök cisimlerini bu etkinin izlerini taşıyan araçlar sayan görüş",
       "modern": "—",
       "gas": "GAS VI, 158"
     }
@@ -1264,119 +1264,134 @@
       {
         "eser": "K. en-Nebât, c. 5, nşr. B. Lewin, Uppsala 1953",
         "dil": "Arapça",
-        "konu": "Bitkiler Kitabı'nın V. cildi (Kopf'un tanıtımı: Oriens 8/1955/146–151).",
-        "gas": "IV, 343; VIII, 169"
+        "gas": "IV, 343; VIII, 169",
+        "bilgi": "Bitkiler Kitabı'nın V. cildi (Kopf'un tanıtımı: Oriens 8/1955/146–151)."
       },
       {
         "eser": "K. en-Nebât, c. 3 ve c. 5/2, nşr. B. Lewin, Beyrut 1974",
         "dil": "Arapça",
-        "konu": "Bibliotheca Islamica 26.",
-        "gas": "V, 428"
+        "gas": "V, 428",
+        "bilgi": "Bibliotheca Islamica 26."
       },
       {
         "eser": "M. Hamîdullâh, K. en-Nebât (sîn–yâ harfleri, alıntılardan yeniden kurulmuş), Kahire 1973",
         "dil": "Arapça",
-        "konu": "Kayıp kısmın yeniden kurulması.",
-        "gas": "VIII, 169"
+        "gas": "VIII, 169",
+        "bilgi": "Kayıp kısmın yeniden kurulması."
       },
       {
         "eser": "K. el-‘Asel ve'n-nahl, nşr. M. C. el-Mu‘aybid, el-Mevrid 3,1 (1974), 113–142",
         "dil": "Arapça",
-        "konu": "Bal ve arı kitabı.",
-        "gas": "VIII, 157, 170"
+        "gas": "VIII, 157, 170",
+        "bilgi": "Bal ve arı kitabı."
       },
       {
         "eser": "K. el-Ahbâri't-tıvâl, nşr. W. Guirgass, Leiden 1888; I. Kračkovskij, Leiden 1912; ‘A. ‘Âmir, Kahire 1960",
         "dil": "Arapça",
-        "konu": "Tarih eseri.",
-        "gas": "XVI, 217"
+        "gas": "XVI, 217",
+        "bilgi": "Tarih eseri."
       },
       {
         "eser": "E. Wiedemann, Aufsätze II, 665–668",
         "dil": "Almanca",
-        "konu": "Samanyolu fragmanının çevirisi (el-Merzûkî üzerinden).",
-        "gas": "VII, 349"
+        "gas": "VII, 349",
+        "bilgi": "Samanyolu fragmanının çevirisi (el-Merzûkî üzerinden)."
       }
     ],
     "incelemeler": [
       {
         "eser": "B. Silberberg, Das Pflanzenbuch des Abû Hanîfa ..., ZA 24 (1910), 225–265; 25 (1911), 39–88",
         "konu": "Bitkiler Kitabı'nın temel incelemesi; Theophrast ve Dioskurides ile karşılaştırma.",
-        "gas": "IV, 305–306, 338–343"
+        "gas": "IV, 305–306, 338–343",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Hamîdullâh, Dinawariy's Encyclopedia Botanica, Mél. F. Köprülü, İstanbul 1953, 195–206",
         "konu": "Nebât'ın yapısı ve yazmaları.",
-        "gas": "IV, 343; VIII, 169"
+        "gas": "IV, 343; VIII, 169",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "B. Lewin, Orientalia Suecana 9 (1960), 131–136",
         "konu": "Nebât üzerine.",
-        "gas": "VIII, 169"
+        "gas": "VIII, 169",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Mustafâ eş-Şihâbî, RAAD 26 (1951), 346–369",
         "konu": "Nebât üzerine.",
-        "gas": "IV, 343; VIII, 169"
+        "gas": "IV, 343; VIII, 169",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "‘Abdülkâdir el-Mağribî, RAAD 29 (1954), 30 (1955)",
         "konu": "Nebât üzerine.",
-        "gas": "VIII, 169"
+        "gas": "VIII, 169",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Kraemer, ZDMG 110 (1961), 284–291; Diyâb, el-Mevrid 3,4 (1974)",
         "konu": "K. el-‘Asel ve'n-nahl.",
-        "gas": "VIII, 157, 170"
+        "gas": "VIII, 157, 170",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "B. Lewin, EI² II, 300",
         "konu": "Ansiklopedi maddesi.",
-        "gas": "VIII, 170"
+        "gas": "VIII, 170",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "E. Meyer, Geschichte der Botanik III, 163–167; L. Leclerc, Histoire I, 299",
         "konu": "Arap botaniğinin kaynağı tartışması.",
-        "gas": "IV, 305–306"
+        "gas": "IV, 305–306",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Suter 31–32; Nallino; Kennedy No. 19; A. Sayılı, The Observatory in Islam 95; Kunitzsch; Kurbânî 70–72",
         "konu": "Astronomi ve matematik eserleri.",
-        "gas": "V, 262–263; VI, 159"
+        "gas": "V, 262–263; VI, 159",
+        "nitelik": "İnceleme"
       }
     ],
     "kataloglar": [
       {
         "eser": "P. Sbath, Fihris I, 99, No. 840; MIE 49 (1946)",
         "kapsam": "Halep yazması ve 7./13. yüzyıl Halep kütüphane kayıtları.",
-        "gas": "IV, 343; VIII, 170; XVI, 216"
+        "gas": "IV, 343; VIII, 170; XVI, 216",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "L. Nemoy, Arabic Manuscripts in the Yale University Library, No. 1497",
         "kapsam": "Yale S-77.",
-        "gas": "IV, 343"
+        "gas": "IV, 343",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Brockelmann, GAL I, 123; S I, 187",
         "kapsam": "Eser listesi (Mücâlese yanlış nispeti).",
-        "gas": "VIII, 170; XVI, 216"
+        "gas": "VIII, 170; XVI, 216",
+        "nitelik": "Yazma Kataloğu"
       }
     ],
     "genel_tarihler": [
       {
         "eser": "Ziriklî, A‘lâm I, 119; Kehhâle, Mu‘cem I, 218–219",
-        "konu": "Biyografi.",
-        "gas": "VIII, 170"
+        "gas": "VIII, 170",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Biyografi."
       },
       {
         "eser": "M. Cantor, Vorlesungen I, 761",
-        "konu": "Matematik eserleri.",
-        "gas": "V, 262"
+        "gas": "V, 262",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Matematik eserleri."
       },
       {
         "eser": "O. Rescher, Abriss",
-        "konu": "Edebiyat tarihi.",
-        "gas": "VIII, 170"
+        "gas": "VIII, 170",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Edebiyat tarihi."
       }
     ]
   },
@@ -1561,103 +1576,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "K. eş-Şi‘r ve'ş-şu‘arâ'; Sıffîn şairleri (95, 162)."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp",
       "durum": "var",
       "ozet": "Kullanımlar ve Van Vloten (315–316, 368)."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya-Kimya-Botanik-Tarım",
       "durum": "ana",
       "ozet": "Botanik ana maddesi (305–344); Câbir bağlantısı (133)."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Matematik eserleri (262–263, 428)."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Astronomi maddesi (158–159, 64, 212)."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji-Meteoroloji",
       "durum": "var",
       "ozet": "Envâ maddesi (349, 342, 359, 364–369)."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana madde (168–170) ve çapraz kayıtlar."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Gramer",
       "durum": "yok",
       "ozet": "Yalnızca adaşlar."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematik Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "Bitki coğrafyası; isnadsız üslup (41, 105, 175)."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "en-Nebâtî (152)."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Tarih (İlave)",
       "durum": "ana",
       "ozet": "Tarihçi olarak ana kayıt (216–217, 324)."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Dizin",
       "durum": "yok",
       "ozet": "Yalnızca adaş dizini."

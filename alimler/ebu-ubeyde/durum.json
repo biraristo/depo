@@ -2,8 +2,10 @@
   "id": "ebu-ubeyde",
   "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
   "gemini_durum": "bekliyor",
-  "claude_durum": "yaziliyor",
-  "claude_guncelleme": "2026-12-10T14:00:00",
+  "claude_durum": "tamamlandi",
+  "claude_guncelleme": "2026-12-11T05:51:13",
   "chatgpt_durum": "bekliyor",
-  "notlar": "Claude bu maddeyi yazıyor; lütfen bu klasöre yazmayın."
+  "notlar": "Claude iş hattı: yazar ajan + bağımsız denetçi ajan + ana ajan son kontrolü. Ayrıntı claude_inceleme.md'de.",
+  "eser_sayisi": 131,
+  "katki_sayisi": 32
 }

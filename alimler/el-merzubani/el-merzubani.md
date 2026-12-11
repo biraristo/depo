@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `el-merzubani`
-- **Madde Seviyesi / Şablon:** A / edebiyat-tarihcisi-ve-kuramcisi
+- **Madde Seviyesi / Şablon:** A / dil-edebiyat
 - **Lakaplar:** GAS'ta kayıtlı bir lakap yok
 - **Batı Kaynaklarındaki Adları:** al-Marzubânî (GAS'ta bu biçimde verilmez; Batı kaynakları olarak Brockelmann S I, 190-191; Rescher II, 254; R. Sellheim, EI² VI, 634-635 anılır, GAS XVI, 242)
 - **Dönem:** Abbasî Dönemi, 4./10. yüzyıl
@@ -270,11 +270,11 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
 - **GAS Atfı:** GAS VI, 124
 
 ## 8. Kuramsal Kopuş Tablosu
-- **konu:** Edebiyat eleştirisinin yazılı geleneği | **oncul:** 3. ve 4. yüzyıl eleştiri kitapları (İbn Tabâtabâ'nın ‘İyâru'ş-şi‘r'i, el-Asma‘î'nin Fuhûlet eş-şu‘arâ'sı vb.) | **merzubani:** Selefin hükümlerinin doğruluğunu sınayan, kaynaklarını açıkça belirten, kendi görüşünü ve ret kararlarını ekleyen eleştiri | **modern:** Münîr Sultân; Z. Mübârek; Brockelmann (GAS yalnız kaynak olarak gösterir) | **gas:** GAS XVI, 27, 57, 71-72
-- **konu:** Şiirdeki kusurlar | **oncul:** Selefin ortaya attığı terimler (lahn, sinâd, îtâ', ikvâ' vb.) | **merzubani:** Terimleri açıklar; ele aldığı kusurlar çoğunlukla kafiye kusurlarıdır, bina kusurları ender | **modern:** — | **gas:** GAS XVI, 71-72
-- **konu:** İntihâl (sirkat) | **oncul:** — | **merzubani:** Sözcük intihâlini Muvaşşah dışında bırakır; anlam intihâlini edebî eleştiriye dahil eder; ayrıntılar K. eş-Şi‘r'de | **modern:** — | **gas:** GAS XVI, 72-73
-- **konu:** Antoloji türü | **oncul:** İbnü'l-Kelbî'nin Hâtim hakkındaki eleştirisi (düzenleme) | **merzubani:** Tek şair, konu ve halife/kadın şair antolojileri; Sezgin'e göre özgün | **modern:** — | **gas:** GAS XVI, 351-352
-- **konu:** Şair biyografisinin düzeni | **oncul:** — | **merzubani:** el-Mu‘cem'de alfabetik (yaklaşık 5000 şair); el-Mu'nik'te tabakât/kronolojik; el-Müstenîr'de muhdes şairler | **modern:** — | **gas:** GAS XVI, 242-243
+- **konu:** Edebiyat eleştirisinin yazılı geleneği | **oncul:** 3. ve 4. yüzyıl eleştiri kitapları (İbn Tabâtabâ'nın ‘İyâru'ş-şi‘r'i, el-Asma‘î'nin Fuhûlet eş-şu‘arâ'sı vb.) | **katki:** Selefin hükümlerinin doğruluğunu sınayan, kaynaklarını açıkça belirten, kendi görüşünü ve ret kararlarını ekleyen eleştiri | **modern:** Münîr Sultân; Z. Mübârek; Brockelmann (GAS yalnız kaynak olarak gösterir) | **gas:** GAS XVI, 27, 57, 71-72
+- **konu:** Şiirdeki kusurlar | **oncul:** Selefin ortaya attığı terimler (lahn, sinâd, îtâ', ikvâ' vb.) | **katki:** Terimleri açıklar; ele aldığı kusurlar çoğunlukla kafiye kusurlarıdır, bina kusurları ender | **modern:** — | **gas:** GAS XVI, 71-72
+- **konu:** İntihâl (sirkat) | **oncul:** — | **katki:** Sözcük intihâlini Muvaşşah dışında bırakır; anlam intihâlini edebî eleştiriye dahil eder; ayrıntılar K. eş-Şi‘r'de | **modern:** — | **gas:** GAS XVI, 72-73
+- **konu:** Antoloji türü | **oncul:** İbnü'l-Kelbî'nin Hâtim hakkındaki eleştirisi (düzenleme) | **katki:** Tek şair, konu ve halife/kadın şair antolojileri; Sezgin'e göre özgün | **modern:** — | **gas:** GAS XVI, 351-352
+- **konu:** Şair biyografisinin düzeni | **oncul:** — | **katki:** el-Mu‘cem'de alfabetik (yaklaşık 5000 şair); el-Mu'nik'te tabakât/kronolojik; el-Müstenîr'de muhdes şairler | **modern:** — | **gas:** GAS XVI, 242-243
 
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait ya da onun adını taşıyan bir harita veya görsel belge kaydedilmez.
@@ -321,8 +321,8 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
   - Kahire, Dâr el-Kütüb, edeb (dört modern nüsha, muhtemelen Yeni Cami nüshasından kopya; bkz. Kat. III, 401)
 
 ### 2. K. eş-Şi‘r
-- **Alan:** Edebiyat Kuramı | **Statü:** Belirsiz | **GAS:** GAS XVI, 72-73; II, 106
-- **İçerik:** Şiir sanatının güçlü ve zayıf yanları, şiirde intihâller vb. konularda; yazar el-Muvaşşah'ın başında bu esere atıf yapar. İçeriği İbnü'n-Nedîm 133 ve Yâkût VII, 51'de ayrıntılı biçimde aktarılır. Sezgin'e göre el-Merzübânî sözcük intihâlini kapsam dışı bırakmış, anlam intihâlinin edebî eleştiriye girdiğini düşünmüş ve intihâlin ayrıntılarını K. eş-Şi‘r'de işlemiştir. GAS II, 106'ya göre İbnü'n-Nedîm (Tahran 147) eserin 2000 varaktan fazla olduğunu bildirir. Askerî'nin K. Şınâ‘a eş-şi‘r'i ile karıştırılmamalıdır. Günümüze ulaştığına dair kayıt GAS'ta yoktur.
+- **Alan:** Edebiyat Kuramı | **Statü:** İktibas | **GAS:** GAS XVI, 72-73; II, 106
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Şiir sanatının güçlü ve zayıf yanları, şiirde intihâller vb. konularda; yazar el-Muvaşşah'ın başında bu esere atıf yapar. İçeriği İbnü'n-Nedîm 133 ve Yâkût VII, 51'de ayrıntılı biçimde aktarılır. Sezgin'e göre el-Merzübânî sözcük intihâlini kapsam dışı bırakmış, anlam intihâlinin edebî eleştiriye girdiğini düşünmüş ve intihâlin ayrıntılarını K. eş-Şi‘r'de işlemiştir. GAS II, 106'ya göre İbnü'n-Nedîm (Tahran 147) eserin 2000 varaktan fazla olduğunu bildirir. Askerî'nin K. Şınâ‘a eş-şi‘r'i ile karıştırılmamalıdır. Günümüze ulaştığına dair kayıt GAS'ta yoktur.
 - **Neşir / Tercüme:** GAS'ta bildirilmiyor.
 
 ### 3. K. Şınâ‘a eş-şi‘r (el-Askerî'ye ait)
@@ -400,8 +400,8 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
   - Şehit Ali 2515/2 (220a-268b, H. 7. yy.): ‘Alî b. Hasan b. Mu‘âviye'ye dayanan anonim derlemenin Muhtâr min K. el-Muktebes'in ilk bölümünü izleyen kısmı (GAS IX, 20)
 
 ### 17. K. el-Ezmine
-- **Alan:** Envâ / Meteoroloji | **Statü:** Belirsiz | **GAS:** GAS VII, 357-358
-- **İçerik:** İbnü'n-Nedîm (132)'e göre 2000 varaklık; dört mevsimin hava koşulları, bulutlar, şimşek, rüzgârlar, yağmur, sulama, mevsimlerin özellikleri, gök kubbenin sorunları, güneş, ay, ay evreleri ve bunların Araplardaki betimlemeleri, Arapların ve başka halkların günleri, ayları, yılları ile ilgili hikâye ve şiirler. ez-Zerî‘a I, 531'in yazarına göre İbn Tâvûs bu eserleri kullanmıştır. GAS'ta nüsha bildirilmez. Aynı sayfadaki el-Merzûkî'nin K. el-Ezmine ve'l-emkine'si ayrı bir yazarın eseridir.
+- **Alan:** Envâ / Meteoroloji | **Statü:** İktibas | **GAS:** GAS VII, 357-358
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] İbnü'n-Nedîm (132)'e göre 2000 varaklık; dört mevsimin hava koşulları, bulutlar, şimşek, rüzgârlar, yağmur, sulama, mevsimlerin özellikleri, gök kubbenin sorunları, güneş, ay, ay evreleri ve bunların Araplardaki betimlemeleri, Arapların ve başka halkların günleri, ayları, yılları ile ilgili hikâye ve şiirler. ez-Zerî‘a I, 531'in yazarına göre İbn Tâvûs bu eserleri kullanmıştır. GAS'ta nüsha bildirilmez. Aynı sayfadaki el-Merzûkî'nin K. el-Ezmine ve'l-emkine'si ayrı bir yazarın eseridir.
 - **Neşir / Tercüme:** GAS'ta bildirilmiyor.
 
 ### 18. K. el-‘Arûd (basılı metinde ‘K. el ʿArûdi’)
@@ -435,32 +435,32 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
   - Kahire, Dâr el-Kütüb 21850 z (fotoğraf; bkz. Ek I, 51)
 
 ### 23. K. A‘yân eş-şi‘r li'l-medîh ve'l-hicâ' ve'l-fahr
-- **Alan:** Şiir Antolojisi | **Statü:** Belirsiz | **GAS:** GAS XVI, 352
-- **İçerik:** İbnü'n-Nedîm'e göre (Tahran 149) tamamlanmamıştır; krş. Safedî IV, 237.
+- **Alan:** Şiir Antolojisi | **Statü:** İktibas | **GAS:** GAS XVI, 352
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] İbnü'n-Nedîm'e göre (Tahran 149) tamamlanmamıştır; krş. Safedî IV, 237.
 
 ### 24. K. et-Te‘âzî
-- **Alan:** Tematik Antoloji (Taziye) | **Statü:** Belirsiz | **GAS:** GAS XVI, 352; II, 66
-- **İçerik:** Taziye şiirleri; üç listede, yaklaşık 300 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.
+- **Alan:** Tematik Antoloji (Taziye) | **Statü:** İktibas | **GAS:** GAS XVI, 352; II, 66
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Taziye şiirleri; üç listede, yaklaşık 300 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.
 
 ### 25. K. el-Merâsî
-- **Alan:** Tematik Antoloji (Mersiye) | **Statü:** Belirsiz | **GAS:** GAS XVI, 352; II, 66
-- **İçerik:** Yas şiirleri; dört listede, yaklaşık 500 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.
+- **Alan:** Tematik Antoloji (Mersiye) | **Statü:** İktibas | **GAS:** GAS XVI, 352; II, 66
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Yas şiirleri; dört listede, yaklaşık 500 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.
 
 ### 26. K. et-Tehânî
-- **Alan:** Tematik Antoloji (Tebrik) | **Statü:** Belirsiz | **GAS:** GAS XVI, 352
-- **İçerik:** Tebrik şiirleri; üç listede, yaklaşık 500 sayfa. GAS'ta nüsha bildirilmez.
+- **Alan:** Tematik Antoloji (Tebrik) | **Statü:** İktibas | **GAS:** GAS XVI, 352
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Tebrik şiirleri; üç listede, yaklaşık 500 sayfa. GAS'ta nüsha bildirilmez.
 
 ### 27. K. el-Envâr ve's-simâr
 - **Alan:** Tematik Antoloji (Doğa) | **Statü:** İktibas | **GAS:** GAS XVI, 352
 - **İçerik:** Doğa şiiri ve nesri antolojisi; yaklaşık 500 sayfa; tüm listelerde geçer, içeriği İbnü'n-Nedîm'de verilir. Se‘âlibî'nin Yetîme'sinde bir alıntının korunduğu bildirilir (M. Sultân 84).
 
 ### 28. K. Aḫbâr men temessele (minhum) bi'l-eş‘âr
-- **Alan:** Tematik Antoloji | **Statü:** Belirsiz | **GAS:** GAS XVI, 352
-- **İçerik:** 100 sayfadan fazla; tüm listelerde geçer. GAS'ta nüsha bildirilmez.
+- **Alan:** Tematik Antoloji | **Statü:** İktibas | **GAS:** GAS XVI, 352
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] 100 sayfadan fazla; tüm listelerde geçer. GAS'ta nüsha bildirilmez.
 
 ### 29. K. Eş‘âr (tünsebü ilâ)'l-cin / Eş‘âru'l-cin el-mutemessilîn
-- **Alan:** Tematik Antoloji (Cin Şiirleri) | **Statü:** Belirsiz | **GAS:** GAS XVI, 352; II, 64
-- **İçerik:** Yaklaşık 100 sayfa; tüm listelerde geçer. II, 64'te İbnü'n-Nedîm'e göre 100 varaktan fazla olarak anılır.
+- **Alan:** Tematik Antoloji (Cin Şiirleri) | **Statü:** İktibas | **GAS:** GAS XVI, 352; II, 64
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Yaklaşık 100 sayfa; tüm listelerde geçer. II, 64'te İbnü'n-Nedîm'e göre 100 varaktan fazla olarak anılır.
 
 ### 30. K. Aḫbâr el-muğannîn ve'l-muğanniyât / K. er-Râ'ik
 - **Alan:** Müzik/Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVI, 352
@@ -471,20 +471,20 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
 - **İçerik:** Buğyetü't-taleb'de (X, 374-375) alıntılanır; XV dizininde de ‘Aḫbâru Ebî Nüvâs (el-Merzübânî) XIV 440’ olarak yer alır.
 
 ### 32. K. el-Hedâyâ
-- **Alan:** Eğlendirici Edebiyat | **Statü:** Belirsiz | **GAS:** GAS XVII, 142
-- **İçerik:** Yaklaşık 300 sayfa; dört listede geçer; İbnü'n-Nedîm (132-133; Tahran 148) kopyalarından birini bilmekteydi. GAS'ta günümüze ulaştığına dair kayıt yoktur.
+- **Alan:** Eğlendirici Edebiyat | **Statü:** İktibas | **GAS:** GAS XVII, 142
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Yaklaşık 300 sayfa; dört listede geçer; İbnü'n-Nedîm (132-133; Tahran 148) kopyalarından birini bilmekteydi. GAS'ta günümüze ulaştığına dair kayıt yoktur.
 
 ### 33. K. el-‘Iyâde
-- **Alan:** Eğlendirici Edebiyat | **Statü:** Belirsiz | **GAS:** GAS XVII, 143
-- **İçerik:** Yaklaşık 400 sayfa; İbnü'n-Nedîm, Kıftî III, 183 ve Yâkût VII, 51'de geçer (Yâkût'ta yanlışlıkla el-‘İbâde).
+- **Alan:** Eğlendirici Edebiyat | **Statü:** İktibas | **GAS:** GAS XVII, 143
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Yaklaşık 400 sayfa; İbnü'n-Nedîm, Kıftî III, 183 ve Yâkût VII, 51'de geçer (Yâkût'ta yanlışlıkla el-‘İbâde).
 
 ### 34. K. et-Teslîm ve'z-ziyâre
-- **Alan:** Eğlendirici Edebiyat | **Statü:** Belirsiz | **GAS:** GAS XVII, 143
-- **İçerik:** İbnü'n-Nedîm, Kıftî ve Safedî IV, 236'ya göre anılır.
+- **Alan:** Eğlendirici Edebiyat | **Statü:** İktibas | **GAS:** GAS XVII, 143
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] İbnü'n-Nedîm, Kıftî ve Safedî IV, 236'ya göre anılır.
 
 ### 35. K. el-Ferec
-- **Alan:** Eğlendirici Edebiyat | **Statü:** Belirsiz | **GAS:** GAS XVII, 143
-- **İçerik:** Yaklaşık 100 sayfa; dört listede geçer; 7./13. yüzyılda Halep kütüphanesinde bulunduğu bildirilir (Sbath, MIE 49/1946/38 no. 687).
+- **Alan:** Eğlendirici Edebiyat | **Statü:** İktibas | **GAS:** GAS XVII, 143
+- **İçerik:** [Durum: GAS bu eserin bugüne ulaşıp ulaşmadığını açıkça belirtmez; eser kaynaklardaki anma ve rivayetlerden bilinir — önceki not: Belirsiz.] Yaklaşık 100 sayfa; dört listede geçer; 7./13. yüzyılda Halep kütüphanesinde bulunduğu bildirilir (Sbath, MIE 49/1946/38 no. 687).
 
 ### 36. K. el-Müdebbec (muhtemelen yanlışlıkla; K. el-Medîh fî'd-da‘avât ve mecâlisi'ş-şurb ve'ş-şerâb) *(Alt: K. el-Medîh)*
 - **Alan:** Eğlendirici Edebiyat | **Statü:** Şüpheli | **GAS:** GAS XVII, 143
@@ -546,7 +546,7 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
 - P. Sbath, Mémoires de l'Institut d'Egypte 49/1946 — Eser kayıtları (no. 109, 481, 687, 784, 817). — XVI, 243, 352; XVII, 143
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (1)
-- Hâcî Halîfe 820 — Yezîd b. Mu‘âviye şiirlerinin sonraki geniş derlemelerinin güvenilmezliği. — II, 316
+- Hâcî Halîfe 820 — II, 316
 
 ## 14. Fuat Sezgin'in Kaynak Tenkitleri ve Tashihleri (21)
 - **baslik:** Ölüm yılı farklılığı | **tur:** Kronoloji Sorunu | **ozet:** Ölüm yılı XVI, 71, 125 ve 351'de 384/993; XVI, 242, XVII, 142, VII, 357 ve VI, 124'te 384/994 olarak verilir; XVI, 242, 351 ve XVII, 142'de bazı kaynaklara göre 378 de anılır. VII, 357'de 378 yılı için basılı ‘h. 378 kbl. edlmz.’ kısaltması vardır (muhtemelen ‘kabul edilmez’; GAS'ta açılımı yazılı değildir). | **gas:** GAS XVI, 71, 125, 242, 351; XVII, 142; VII, 357; VI, 124
@@ -589,20 +589,20 @@ VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmr�
 - **gas:** XVII (dizin) | **bolum:** Dizin | **icerik:** Muhammed b. ‘İmrân el-Merzübânî: XVI, 21, 27, 49, 57, 71, 73, 125, 155 vd.; XVII, 142-143 (dizin hatalarına bkz. tenkitler).
 
 ## 16. 17 Ciltlik Varlık Matrisi
-- **cilt:** I | **konu:** Kuran Bilimleri, Hadis, Tarih | **durum:** var | **ozet:** I, 270, 320, 346, 349, 374-378: Muvaşşah'ta korunan kaynaklar ve rivayet ilişkileri; adaşlar (I, 47, 161, 199); diğer kayıtlar yalnız kaynak atfıdır.
-- **cilt:** II | **konu:** Şiir | **durum:** var | **ozet:** Eser listeleri ve şair maddelerinde ‘el-Merzübânî'ye göre’ kayıtları (64-66, 96, 101, 106, 209, 265, 277, 440 vb.); yüzlerce kaynak atfı katkı sayılmamıştır.
-- **cilt:** III | **konu:** Tıp | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** IV | **konu:** Simya, Kimya, Botanik | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** V | **konu:** Matematik | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** VI | **konu:** Astronomi | **durum:** var | **ozet:** VI, 124 Zîc-Kasîde bilgisi; VI, 266-267 adaş.
-- **cilt:** VII | **konu:** Astroloji, Meteoroloji | **durum:** ana | **ozet:** VII, 357-358 K. el-Ezmine.
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** var | **ozet:** VIII, 17, 35, 67, 174, 290; çoğu Muktebes atfıdır.
-- **cilt:** IX | **konu:** Gramer | **durum:** var | **ozet:** IX, 14-20, 83, 271; çoğu Muktebes atfıdır.
-- **cilt:** X | **konu:** Matematik Coğrafya | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** XI | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** XII | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** XIII | **konu:** Coğrafya | **durum:** yok | **ozet:** Kayıt yok.
-- **cilt:** XIV | **konu:** Coğrafya | **durum:** var | **ozet:** XIV, 440 Buğyetü't-taleb alıntıları; XIV, 28 adaş.
-- **cilt:** XV | **konu:** Coğrafya | **durum:** var | **ozet:** Dizin kayıtları; XV, 20-21 adaş.
-- **cilt:** XVI | **konu:** Edebiyat | **durum:** ana | **ozet:** XVI, 71-73, 125, 242-244, 351-352 ana maddeler; çok sayıda Muvaşşah atfı.
-- **cilt:** XVII | **konu:** Edebiyat ve Dizin | **durum:** ana | **ozet:** XVII, 142-143 eğlendirici edebiyat; dizin.
+- **cilt:** 1 | **konu:** Kuran Bilimleri, Hadis, Tarih | **durum:** var | **ozet:** I, 270, 320, 346, 349, 374-378: Muvaşşah'ta korunan kaynaklar ve rivayet ilişkileri; adaşlar (I, 47, 161, 199); diğer kayıtlar yalnız kaynak atfıdır.
+- **cilt:** 2 | **konu:** Şiir | **durum:** var | **ozet:** Eser listeleri ve şair maddelerinde ‘el-Merzübânî'ye göre’ kayıtları (64-66, 96, 101, 106, 209, 265, 277, 440 vb.); yüzlerce kaynak atfı katkı sayılmamıştır.
+- **cilt:** 3 | **konu:** Tıp | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 4 | **konu:** Simya, Kimya, Botanik | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 5 | **konu:** Matematik | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 6 | **konu:** Astronomi | **durum:** var | **ozet:** VI, 124 Zîc-Kasîde bilgisi; VI, 266-267 adaş.
+- **cilt:** 7 | **konu:** Astroloji, Meteoroloji | **durum:** ana | **ozet:** VII, 357-358 K. el-Ezmine.
+- **cilt:** 8 | **konu:** Sözlükbilim | **durum:** var | **ozet:** VIII, 17, 35, 67, 174, 290; çoğu Muktebes atfıdır.
+- **cilt:** 9 | **konu:** Gramer | **durum:** var | **ozet:** IX, 14-20, 83, 271; çoğu Muktebes atfıdır.
+- **cilt:** 10 | **konu:** Matematik Coğrafya | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 11 | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 12 | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 13 | **konu:** Coğrafya | **durum:** yok | **ozet:** Kayıt yok.
+- **cilt:** 14 | **konu:** Coğrafya | **durum:** var | **ozet:** XIV, 440 Buğyetü't-taleb alıntıları; XIV, 28 adaş.
+- **cilt:** 15 | **konu:** Coğrafya | **durum:** var | **ozet:** Dizin kayıtları; XV, 20-21 adaş.
+- **cilt:** 16 | **konu:** Edebiyat | **durum:** ana | **ozet:** XVI, 71-73, 125, 242-244, 351-352 ana maddeler; çok sayıda Muvaşşah atfı.
+- **cilt:** 17 | **konu:** Edebiyat ve Dizin | **durum:** ana | **ozet:** XVII, 142-143 eğlendirici edebiyat; dizin.

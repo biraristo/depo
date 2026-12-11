@@ -97,7 +97,8 @@
     "sira": 16,
     "id": "ebu-ubeyde",
     "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
-    "sorgu": "ebu.? ubeyde|ma.?mer b\\..{0,10}musenna"
+    "sorgu": "ebu.? ubeyde|ma.?mer b\\..{0,10}musenna",
+    "durum": "tamamlandi"
   },
   {
     "sira": 17,
@@ -182,7 +183,8 @@
     "sira": 30,
     "id": "saleb",
     "ad": "Sa‘leb",
-    "sorgu": "sa.?leb"
+    "sorgu": "sa.?leb",
+    "durum": "tamamlandi"
   },
   {
     "sira": 31,

@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `ebu-hanife-ed-dineveri`
-- **Madde Seviyesi / Şablon:** A / filolog-ansiklopedist
+- **Madde Seviyesi / Şablon:** A / polimat
 - **Lakaplar:** GAS'ta kayıtlı bir lakap yok
 - **Batı Kaynaklarındaki Adları:** Abû Hanîfa ad-Dînawarî (Silberberg, Das Pflanzenbuch des Abû Hanîfa)
 - **Dönem:** Abbasî Dönemi, 3./9. yüzyıl
@@ -289,11 +289,11 @@ Sezgin'e göre Ebû Hanîfe bir edebiyatçı olarak şairler hakkında en az bir
 - **GAS Atfı:** GAS II, 95; IV, 340; XVI, 216
 
 ## 8. Kuramsal Kopuş Tablosu
-- **konu:** Bitki tasvirinin amacı | **oncul:** Theophrast: bitki doğasının keşfi; Dioskurides: şifalı bitkileri bulmayı kolaylaştırma | **dineveri:** Bitki yapısının çeşitliliğini, şairlerin andığı bitkileri doğru tanımlamak için ayrıntılı tasvir | **modern:** Silberberg (1910–1911) | **gas:** GAS IV, 338–339
-- **konu:** Karşılaştırma yöntemi | **oncul:** Theophrast: az sayıda örnek türle bilinçli ve sistemli karşılaştırma | **dineveri:** Yaklaşık 200 bilinen bitkiyle daha rastlantısal ama çok yönlü karşılaştırma | **modern:** Silberberg; Bretzl | **gas:** GAS IV, 341–342
-- **konu:** Sınıflandırma | **oncul:** — | **dineveri:** Kışa dayanıklılık ve gövde tipine göre 3 × 3 sistem | **modern:** Silberberg | **gas:** GAS IV, 341
-- **konu:** Arap botaniğinin kaynağı | **oncul:** Meyer: Yunanca tercümelere borçlu; Leclerc: kendiliğinden gelişim, belki Cündişâpûr | **dineveri:** Silberberg: bedevî görgüsü ve dili; Sezgin: Arami mirası dahil çok kaynaklı önceki gelişim | **modern:** Sezgin, GAS IV, 305–308 | **gas:** GAS IV, 305–308
-- **konu:** Astrolojinin meşruiyeti | **oncul:** Gök cisimlerine bağımsız etki yükleyen astroloji | **dineveri:** Etkiyi Tanrı'ya bağlayan, gök cisimlerini bu etkinin izlerini taşıyan araçlar sayan görüş | **modern:** — | **gas:** GAS VI, 158
+- **konu:** Bitki tasvirinin amacı | **oncul:** Theophrast: bitki doğasının keşfi; Dioskurides: şifalı bitkileri bulmayı kolaylaştırma | **katki:** Bitki yapısının çeşitliliğini, şairlerin andığı bitkileri doğru tanımlamak için ayrıntılı tasvir | **modern:** Silberberg (1910–1911) | **gas:** GAS IV, 338–339
+- **konu:** Karşılaştırma yöntemi | **oncul:** Theophrast: az sayıda örnek türle bilinçli ve sistemli karşılaştırma | **katki:** Yaklaşık 200 bilinen bitkiyle daha rastlantısal ama çok yönlü karşılaştırma | **modern:** Silberberg; Bretzl | **gas:** GAS IV, 341–342
+- **konu:** Sınıflandırma | **oncul:** — | **katki:** Kışa dayanıklılık ve gövde tipine göre 3 × 3 sistem | **modern:** Silberberg | **gas:** GAS IV, 341
+- **konu:** Arap botaniğinin kaynağı | **oncul:** Meyer: Yunanca tercümelere borçlu; Leclerc: kendiliğinden gelişim, belki Cündişâpûr | **katki:** Silberberg: bedevî görgüsü ve dili; Sezgin: Arami mirası dahil çok kaynaklı önceki gelişim | **modern:** Sezgin, GAS IV, 305–308 | **gas:** GAS IV, 305–308
+- **konu:** Astrolojinin meşruiyeti | **oncul:** Gök cisimlerine bağımsız etki yükleyen astroloji | **katki:** Etkiyi Tanrı'ya bağlayan, gök cisimlerini bu etkinin izlerini taşıyan araçlar sayan görüş | **modern:** — | **gas:** GAS VI, 158
 
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait ya da onun adını taşıyan bir harita veya görsel belge kaydedilmez.
@@ -511,9 +511,9 @@ Sezgin'e göre Ebû Hanîfe bir edebiyatçı olarak şairler hakkında en az bir
 - Brockelmann, GAL I, 123; S I, 187 — Eser listesi (Mücâlese yanlış nispeti). — VIII, 170; XVI, 216
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (3)
-- Ziriklî, A‘lâm I, 119; Kehhâle, Mu‘cem I, 218–219 — Biyografi. — VIII, 170
-- M. Cantor, Vorlesungen I, 761 — Matematik eserleri. — V, 262
-- O. Rescher, Abriss — Edebiyat tarihi. — VIII, 170
+- Ziriklî, A‘lâm I, 119; Kehhâle, Mu‘cem I, 218–219 — VIII, 170
+- M. Cantor, Vorlesungen I, 761 — V, 262
+- O. Rescher, Abriss — VIII, 170
 
 ## 14. Fuat Sezgin'in Kaynak Tenkitleri ve Tashihleri (15)
 - **baslik:** Boş Taranmış Sayfa (VIII) | **tur:** Kaynak Sorunu | **ozet:** Türkçe baskının VIII. cilt PDF'inde s. 171 boştur (özgün GAS VIII, 168 sonu–169 başı). Ebû Hanîfe maddesinin biyografi girişi bu sayfadadır; bilgiler IV, VI ve VIII'in okunabilen kısımlarından tamamlanmıştır. Basılı nüshayla karşılaştırılmalıdır. | **gas:** GAS VIII, 168–169
@@ -552,20 +552,20 @@ Sezgin'e göre Ebû Hanîfe bir edebiyatçı olarak şairler hakkında en az bir
 - **gas:** XVI, 216–217, 324 | **bolum:** Tarih – İlave | **icerik:** Tarihçi olarak; yazmalar, neşirler, yanlış nispetler; Luğde.
 
 ## 16. 17 Ciltlik Varlık Matrisi
-- **cilt:** I | **konu:** İslami İlimler | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** II | **konu:** Şiir | **durum:** var | **ozet:** K. eş-Şi‘r ve'ş-şu‘arâ'; Sıffîn şairleri (95, 162).
-- **cilt:** III | **konu:** Tıp | **durum:** var | **ozet:** Kullanımlar ve Van Vloten (315–316, 368).
-- **cilt:** IV | **konu:** Simya-Kimya-Botanik-Tarım | **durum:** ana | **ozet:** Botanik ana maddesi (305–344); Câbir bağlantısı (133).
-- **cilt:** V | **konu:** Matematik | **durum:** var | **ozet:** Matematik eserleri (262–263, 428).
-- **cilt:** VI | **konu:** Astronomi | **durum:** var | **ozet:** Astronomi maddesi (158–159, 64, 212).
-- **cilt:** VII | **konu:** Astroloji-Meteoroloji | **durum:** var | **ozet:** Envâ maddesi (349, 342, 359, 364–369).
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** ana | **ozet:** Ana madde (168–170) ve çapraz kayıtlar.
-- **cilt:** IX | **konu:** Gramer | **durum:** yok | **ozet:** Yalnızca adaşlar.
-- **cilt:** X | **konu:** Matematik Coğrafya | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XI | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XII | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIII | **konu:** Coğrafya | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIV | **konu:** Coğrafya | **durum:** var | **ozet:** Bitki coğrafyası; isnadsız üslup (41, 105, 175).
-- **cilt:** XV | **konu:** Coğrafya | **durum:** var | **ozet:** en-Nebâtî (152).
-- **cilt:** XVI | **konu:** Tarih (İlave) | **durum:** ana | **ozet:** Tarihçi olarak ana kayıt (216–217, 324).
-- **cilt:** XVII | **konu:** Dizin | **durum:** yok | **ozet:** Yalnızca adaş dizini.
+- **cilt:** 1 | **konu:** İslami İlimler | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 2 | **konu:** Şiir | **durum:** var | **ozet:** K. eş-Şi‘r ve'ş-şu‘arâ'; Sıffîn şairleri (95, 162).
+- **cilt:** 3 | **konu:** Tıp | **durum:** var | **ozet:** Kullanımlar ve Van Vloten (315–316, 368).
+- **cilt:** 4 | **konu:** Simya-Kimya-Botanik-Tarım | **durum:** ana | **ozet:** Botanik ana maddesi (305–344); Câbir bağlantısı (133).
+- **cilt:** 5 | **konu:** Matematik | **durum:** var | **ozet:** Matematik eserleri (262–263, 428).
+- **cilt:** 6 | **konu:** Astronomi | **durum:** var | **ozet:** Astronomi maddesi (158–159, 64, 212).
+- **cilt:** 7 | **konu:** Astroloji-Meteoroloji | **durum:** var | **ozet:** Envâ maddesi (349, 342, 359, 364–369).
+- **cilt:** 8 | **konu:** Sözlükbilim | **durum:** ana | **ozet:** Ana madde (168–170) ve çapraz kayıtlar.
+- **cilt:** 9 | **konu:** Gramer | **durum:** yok | **ozet:** Yalnızca adaşlar.
+- **cilt:** 10 | **konu:** Matematik Coğrafya | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 11 | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 12 | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 13 | **konu:** Coğrafya | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 14 | **konu:** Coğrafya | **durum:** var | **ozet:** Bitki coğrafyası; isnadsız üslup (41, 105, 175).
+- **cilt:** 15 | **konu:** Coğrafya | **durum:** var | **ozet:** en-Nebâtî (152).
+- **cilt:** 16 | **konu:** Tarih (İlave) | **durum:** ana | **ozet:** Tarihçi olarak ana kayıt (216–217, 324).
+- **cilt:** 17 | **konu:** Dizin | **durum:** yok | **ozet:** Yalnızca adaş dizini.
