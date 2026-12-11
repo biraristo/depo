@@ -18,7 +18,7 @@
   "donem": "4./10. Yüzyıl Bağdat Felsefe ve Tercüme Çevresi",
   "yuzyil_hicri": 4,
   "dogum": "GAS'ta belirtilmemiştir",
-  "vefat": "363/974 (GAS III, 303; V, 309; VII, 227; IX, 235) — ayrıca 364/974 (GAS I, 621; VIII, 113) ve 364/975 (GAS XVI, 449 [Dizin PDF 429]) kayıtları da geçmektedir",
+  "vefat": "363/974 (GAS III, 303; V, 309; VII, 227; IX, 235) — ayrıca 364/974 (GAS I, 621; VIII, 113) ve 364/975 (GAS XVI, 449) kayıtları da geçmektedir",
   "sehirler": [
     "Bağdat"
   ],
@@ -29,9 +29,9 @@
       {
         "sehir": "Bağdat",
         "bolge": "Irak",
-        "rol": "Öğrencilik, felsefe hocalığı ve ilmî-çeviri faaliyetlerinin ana merkezi: el-Fârâbî'nin en önemli öğrencilerinden biri olarak es-Sîrâfî ve Yunancadan Arapçaya kitaplar çeviren Mattâ b. Yûnus'un (320/932–330/942 arası Bağdat'ta etkili) yer aldığı Bağdat muhitinde felsefe, mantık ve tercüme etkinlikleri yürüttü; burada [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]] ile Bağdatlı vezir-kâtip Ebü'l-Kâsım Îsâ b. Alî b. Îsâ el-Cerrâh'a (302/915–391/1001) felsefe dersleri verdi (GAS IX, 235; XVI, 448–449 [Dizin PDF 429]; XVII, 175)",
+        "rol": "Öğrencilik, felsefe hocalığı ve ilmî-çeviri faaliyetlerinin ana merkezi: el-Fârâbî'nin en önemli öğrencilerinden biri olarak es-Sîrâfî ve Yunancadan Arapçaya kitaplar çeviren Mattâ b. Yûnus'un (320/932–330/942 arası Bağdat'ta etkili) yer aldığı Bağdat muhitinde felsefe, mantık ve tercüme etkinlikleri yürüttü; burada [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]] ile Bağdatlı vezir-kâtip Ebü'l-Kâsım Îsâ b. Alî b. Îsâ el-Cerrâh'a (302/915–391/1001) felsefe dersleri verdi (GAS IX, 235; XVI, 448–449; XVII, 175)",
         "donem": "4./10. yüzyılın ortaları (ö. 363/974 veya 364/974–975)",
-        "gas": "GAS IX, 235; XVI, 448–449 [PDF 429 / TR 405]; XVII, 175"
+        "gas": "GAS IX, 235; XVI, 448–449; XVII, 175"
       }
     ],
     "seyahat_rotasi": [
@@ -57,7 +57,7 @@
     "Kelâm & Dinî Polemik"
   ],
   "epigraf_ozet": "[[el-farabi|el-Fârâbî]]'nin en önemli öğrencilerinden (GAS IX, 230, 235; XVII, 175) olan ve esasen felsefeyle meşgul olan Jakoben Hristiyan âlim Ebû Zekeriyyâ Yahyâ b. Adî b. Hâmid et-Tekrîtî (ö. 363/974 veya 364/974–975); sayı, süreklilik ve sonsuzluk üzerine matematik-felsefe risaleleri (GAS V, 309), tıp alanında *K. fî Menâfi‘i'l-bâh* (GAS III, 303–304), ahlak alanında *Tehzîbü'l-ahlâk* (GAS XVII, 55), dilbilgisi ile mantık arasındaki farkı inceleyen risalesi (GAS IX, 230, 235), Aristoteles'in eserleri ve şerhleri üzerine fihrist, tercüme ve nüsha çalışmaları (GAS I, 387; III, 349; VII, 227, 231) ve Ebû Îsâ el-Varrâk'ın teslis eleştirisine yazdığı reddiyesi (GAS I, 621) ile külliyatın sekiz cildinde anılır.",
-  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `yahya-b-adi` tarama dosyalarındaki metin ve dizin verilerine dayanmaktadır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında üç önemli metinsel durum özellikle muhafaza edilmiştir: (1) Yahyâ b. Adî'nin vefat tarihi GAS içinde `363/974` (GAS III, 303; V, 309; VII, 227; IX, 235), `364/974` (GAS I, 621; VIII, 113) ve `364/975` (GAS XVI, 449 [Dizin PDF 429]) şeklinde üç varyantla geçer; hepsi kaynak sayfa numaralarıyla olduğu gibi verilmiştir. (2) GAS V, 309'da *'Günümüze şu yazıları ulaştı'* listesinin 2. ve 5. maddelerinde (`Maḳāle ... gayri'l-mütenâhî` ve `Maḳāle ... ʿstihrâci'l-ʿadedi'l-mudmer`) ve GAS V dizininde (PDF 456, 457, 461, 472) OCR/sayfa taraması kaynaklı satır kırpılmaları mevcuttur; eksik sözcükler dışarıdan tamamlanmamış, görünen metin aynen aktarılıp ihtiyat kaydı düşülmüştür. Benzer biçimde GAS IX, 235'teki ana madde metni tarama dosyasında PDF 231 sonunda kesilmekte olup sonraki sayfa taramada yer almadığından içerik tahmin edilmemiştir. (3) GAS V, 309 (6 matematik risalesi için *'bkz. Felsefe bölümü'*) ve GAS XVII, 55 (*Tehzîbü'l-ahlâk* için *'bkz. Ahlak bölümü'*) atıfları Sezgin'in planladığı ancak külliyatta yayımlanmamış felsefe ve ahlak bölümlerine işaret ettiğinden yazma listeleri de GAS'taki mevcut kayıtlarla sınırlandırılmıştır. Tarama dosyasında doğrudan aynı adı taşıyan bir adaş (homonim) bulunmamakla birlikte, metin ve dizinlerde yan yana geçen *Yahyâ b. el-Bıtrîk*, *Yahyâ b. Ebî Hakîm el-Hallâcî* ve *Yahyâ b. Ebî Mansûr* isimlerinin karıştırılmaması için `adas_uyarisi` bölümüne ayrıştırma notları eklenmiştir.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `yahya-b-adi` tarama dosyalarındaki metin ve dizin verilerine dayanmaktadır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında üç önemli metinsel durum özellikle muhafaza edilmiştir: (1) Yahyâ b. Adî'nin vefat tarihi GAS içinde `363/974` (GAS III, 303; V, 309; VII, 227; IX, 235), `364/974` (GAS I, 621; VIII, 113) ve `364/975` (GAS XVI, 449) şeklinde üç varyantla geçer; hepsi kaynak sayfa numaralarıyla olduğu gibi verilmiştir. (2) GAS V, 309'da *'Günümüze şu yazıları ulaştı'* listesinin 2. ve 5. maddelerinde (`Maḳāle ... gayri'l-mütenâhî` ve `Maḳāle ... ʿstihrâci'l-ʿadedi'l-mudmer`) ve GAS V dizininde (PDF 456, 457, 461, 472) OCR/sayfa taraması kaynaklı satır kırpılmaları mevcuttur; eksik sözcükler dışarıdan tamamlanmamış, görünen metin aynen aktarılıp ihtiyat kaydı düşülmüştür. Benzer biçimde GAS IX, 235'teki ana madde metni tarama dosyasında PDF 231 sonunda kesilmekte olup sonraki sayfa taramada yer almadığından içerik tahmin edilmemiştir. (3) GAS V, 309 (6 matematik risalesi için *'bkz. Felsefe bölümü'*) ve GAS XVII, 55 (*Tehzîbü'l-ahlâk* için *'bkz. Ahlak bölümü'*) atıfları Sezgin'in planladığı ancak külliyatta yayımlanmamış felsefe ve ahlak bölümlerine işaret ettiğinden yazma listeleri de GAS'taki mevcut kayıtlarla sınırlandırılmıştır. Tarama dosyasında doğrudan aynı adı taşıyan bir adaş (homonim) bulunmamakla birlikte, metin ve dizinlerde yan yana geçen *Yahyâ b. el-Bıtrîk*, *Yahyâ b. Ebî Hakîm el-Hallâcî* ve *Yahyâ b. Ebî Mansûr* isimlerinin karıştırılmaması için `adas_uyarisi` bölümüne ayrıştırma notları eklenmiştir.",
   "adas_uyarisi": [
     {
       "id": "yahya-b-el-bitrik",
@@ -105,8 +105,8 @@
     }
   ],
   "biyografi": [
-    "Tam adı **Ebû Zekeriyyâ Yahyâ b. Adî b. Hâmid et-Tekrîtî** olan âlim (GAS V, 309; XVII, Dizin TR 366), Fuat Sezgin'in külliyatında esas olarak felsefe ile uğraşmış (GAS III, 303; V, 309; IX, 235) ve Jakoben Hristiyan mezhebine mensup (GAS I, 621) bir düşünür olarak tanıtılır. Külliyatta doğum tarihi ve doğum yeri belirtilmemekte, ölüm yeri de kaydedilmemektedir; ancak vefat yılı ciltlere göre küçük bir farklılıkla **363/974** (GAS III, 303; V, 309; VII, 227; IX, 235), **364/974** (GAS I, 621; VIII, 113) ve talebesi Îsâ b. Alî el-Cerrâh maddesinde **364/975** (GAS XVI, 449 [Dizin PDF 429]) olarak verilir.",
-    "Felsefi formasyonunu [[el-farabi|el-Fârâbî]]'nin yanında alan Yahyâ b. Adî, GAS IX, 235 ve XVII, 175'te **el-Fârâbî'nin en önemli öğrencilerinden** biri olarak anılır (ayrıca GAS IX, 230). GAS IX, 235'teki Bağdat ilim çevresi bağlamında, `es-Sîrâfî` ve 320/932 ile 330/942 yılları arasında Bağdat'ta etkisini sürdürerek Eski Yunancadan Arapçaya kitaplar çeviren `Mattâ b. Yûnus` (bkz. İbnü'l-Kıftî, *Hukemâ’*, s. 323) ile aynı düşünsel tartışma ortamı içinde yer aldığı görülür. Yaşadığı dönemde Bağdat'ta önemli bir felsefe hocası olarak tanınmış; hayatının çoğunu Bağdat'ta geçirip orada ders alan [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]] ondan felsefe okumuştur (GAS XVII, 175). Aynı şekilde Bağdat'ta 302/915 yılında doğup 391/1001'de yine Bağdat'ta ölen, Halife et-Tâî‘ (363/974–381/991) döneminde kâtiplik yapan vezir [[ebul-kasim-isa-b-ali|Ebü'l-Kâsım Îsâ b. Alî b. Îsâ b. Dâvûd el-Cerrâh]] da [[ibn-dureyd|İbn Düreyd]]'den filoloji okuduktan sonra Yahyâ b. Adî'den felsefe dersleri almıştır (GAS XVI, 448–449 [Dizin PDF 429]). Mantık ve dilbilgisi ilişkisi meselesinde kendisinin izinden giden *Ebû Süleymân el-Mantıkî* de GAS IX, 230'da doğrudan onun öğrencisi olarak kaydedilir.",
+    "Tam adı **Ebû Zekeriyyâ Yahyâ b. Adî b. Hâmid et-Tekrîtî** olan âlim (GAS V, 309; XVII, Dizin TR 366), Fuat Sezgin'in külliyatında esas olarak felsefe ile uğraşmış (GAS III, 303; V, 309; IX, 235) ve Jakoben Hristiyan mezhebine mensup (GAS I, 621) bir düşünür olarak tanıtılır. Külliyatta doğum tarihi ve doğum yeri belirtilmemekte, ölüm yeri de kaydedilmemektedir; ancak vefat yılı ciltlere göre küçük bir farklılıkla **363/974** (GAS III, 303; V, 309; VII, 227; IX, 235), **364/974** (GAS I, 621; VIII, 113) ve talebesi Îsâ b. Alî el-Cerrâh maddesinde **364/975** (GAS XVI, 449) olarak verilir.",
+    "Felsefi formasyonunu [[el-farabi|el-Fârâbî]]'nin yanında alan Yahyâ b. Adî, GAS IX, 235 ve XVII, 175'te **el-Fârâbî'nin en önemli öğrencilerinden** biri olarak anılır (ayrıca GAS IX, 230). GAS IX, 235'teki Bağdat ilim çevresi bağlamında, `es-Sîrâfî` ve 320/932 ile 330/942 yılları arasında Bağdat'ta etkisini sürdürerek Eski Yunancadan Arapçaya kitaplar çeviren `Mattâ b. Yûnus` (bkz. İbnü'l-Kıftî, *Hukemâ’*, s. 323) ile aynı düşünsel tartışma ortamı içinde yer aldığı görülür. Yaşadığı dönemde Bağdat'ta önemli bir felsefe hocası olarak tanınmış; hayatının çoğunu Bağdat'ta geçirip orada ders alan [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]] ondan felsefe okumuştur (GAS XVII, 175). Aynı şekilde Bağdat'ta 302/915 yılında doğup 391/1001'de yine Bağdat'ta ölen, Halife et-Tâî‘ (363/974–381/991) döneminde kâtiplik yapan vezir [[ebul-kasim-isa-b-ali|Ebü'l-Kâsım Îsâ b. Alî b. Îsâ b. Dâvûd el-Cerrâh]] da [[ibn-dureyd|İbn Düreyd]]'den filoloji okuduktan sonra Yahyâ b. Adî'den felsefe dersleri almıştır (GAS XVI, 448–449). Mantık ve dilbilgisi ilişkisi meselesinde kendisinin izinden giden *Ebû Süleymân el-Mantıkî* de GAS IX, 230'da doğrudan onun öğrencisi olarak kaydedilir.",
     "Yahyâ b. Adî'nin ilmî faaliyetleri yalnızca felsefe hocalığıyla sınırlı kalmamış, el yazması metinlerin korunması, fihristlenmesi ve tercüme geleneğinin değerlendirilmesinde de temel bir referans noktası oluşturmuştur. [[ibnu-n-nedim|İbnü'n-Nedîm]], *el-Fihrist*'ini telif ederken kullandığı güvenilir kitap fihristleri arasında *'Yahyâ b. Adî'nin el yazısıyla Aristo'nun kitaplarının fihristi'*ni (s. 252) de saymıştır (GAS I, 387 dn. 9). Benzer şekilde İbnü'n-Nedîm (s. 254; Tahran ed. 314), geç antik dönem matematikçisi *Epaphroditos*'un Aristoteles'in *Meteoroloji*'deki hale ve gökkuşağı bahislerine yazdığı şerhin [[sabit-b-kurre|Sâbit b. Kurre]] tarafından yapılan Arapça tercümesini Yahyâ b. Adî'nin el yazısıyla tanımaktaydı; *İbnü'l-Kıftî* (*Hukemâ’*, s. 59) de yine Yahyâ b. Adî'ye dayanarak bu şerhin adını *el-Âsâru'l-‘ulviyye* olarak bildirmiştir (GAS VII, 231). Ayrıca *Aristoteles*'in *Historia animalium* (*K. el-Hayevân*) adlı eserinin [[yahya-b-el-bitrik|Yahyâ b. el-Bıtrîk]]'a ait en eski Arapça tercümesinin yanı sıra, Süryanice bilen âlimlerin elinde Yahyâ b. Adî'nin daha iyi olduğunu düşündüğü daha eski bir tercüme bulunduğu da İbnü'n-Nedîm (s. 251) aracılığıyla aktarılmıştır (GAS III, 349).",
     "Geniş ilgi yelpazesi içinde Yahyâ b. Adî, *Afrodisyaslı İskender*'in Aristoteles'in *Meteoroloji*'sine yazdığı şerhi Arapçaya kazandırmış ve bu tercümesi dolaşıma girerek sonradan Süryaniceye dahi çevrilmiştir (GAS VII, 227). Tıp alanında *K. fî Menâfi‘i'l-bâh ve madârrihi ve ciheti isti‘mâlihi* başlıklı risaleyi kaleme almış (GAS III, 303–304), ahlak alanında *Tehzîbü'l-ahlâk* adlı eseri yazmış (GAS XVII, 55), matematik alanında ise sayı, süreklilik, sonsuzluk ve köşegen–kenar ortak ölçülemezliği üzerine felsefi yaklaşımlı risaleler telif etmiştir (GAS V, 309). Hristiyan Jakoben kimliğiyle Bağdatlı kelâmcı *Ebû Îsâ Muhammed b. Hârûn el-Varrâk*'ın (ö. 247/861) üç Hristiyan mezhebine (Jakobenler, Nesturîler ve Melkitler) yönelik eleştirisine kapsamlı bir reddiye yazarak el-Varrâk'ın metnini de kendi reddiyesi içinde muhafaza etmiş (GAS I, 621); buna mukabil mütekellim ve dilbilimci *Ebü'l-Hasan Alî b. Îsâ er-Rummânî* tarafından teslis öğretisini hedef alan *K. Nakd et-teslîs (‘alâ Yahyâ b. Adî)* başlıklı reddiyeyle eleştirilmiştir (GAS VIII, 113). Biyografisi ve eserleri klasik kaynaklarda [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 264), *İbnü'l-Kıftî* (*Hukemâ’*, s. 361–364) ve *İbn Ebî Usaybi‘a* (I, 235) üzerinden belgelenmektedir (GAS III, 304; V, 309)."
   ],
@@ -123,7 +123,7 @@
       "alan": "Matematik & Felsefe",
       "metin": "GAS V, 309'daki Matematik maddesinde Sezgin, Yahyâ b. Adî'nin matematik konularını felsefi bir perspektifle ele aldığını belirtir ve günümüze ulaştığını bildirdiği altı risale ile İbnü'l-Kıftî'nin ayrıca zikrettiği iki başlığı sıralar. Bu risaleler arasında sayının doğası ve bağıntı kategorisi (*Makâle fi'l-‘Aded ve'l-idâfe* / İbnü'l-Kıftî'de *K. fî Tebyîni enne li'l-‘aded ve'l-idâfe zâteyn mevcûdeteyn fi'l-a‘dâd*), sürekli büyüklüklerin atomculuğa karşı bölünemez parçalara değil yine bölünebilir/ayrık bileşenlere bölüneceği (*Makâle fî Tebyîni enne külle muttasıl innemâ yenkasim ilâ munfasıl ve gayr mümkin en yenkasim ilâ mâ lâ yenkasim*), sayının bilfiil sonsuz olamayacağının ispatı (*Makâle fi'l-İbtâl enne'l-‘aded gayru mütenâhî* ve *Ebü'l-Habeş en-Nahvî*'nin kitabındaki bir bölüme yazdığı reddiye cevabı), sonsuzluk ve gizlenmiş sayının çıkarılması üzerine risaleler yer alır. İbnü'l-Kıftî ayrıca karenin köşegeninin kenarı ile ortak ölçülemezliği (*Makâle fî enne'l-kutr gayru müşârik li'd-dıl‘*) ve ne sayı ne de büyüklük bakımından sonsuz hiçbir mevcudun bulunmadığı (*Makâle fî ennehû leyse şey’ mevcûd gayra mütenâhî lâ ‘adeden ve lâ ‘izamen*) hakkında iki risale daha zikreder (GAS V, 309).",
       "dayanak_turu": "Klasik Biyobibliyografi & GAS Felsefe Atfı",
-      "dayanak": "GAS V, 309 (PDF 295, TR 275); İbnü'n-Nedîm, s. 264; Kıftî, Hukemâ’, 361–364; İbn Ebî Usaybi‘a I, 235; Suter, s. 59; GAS V Dizinleri (PDF 449, 454, 456, 457, 459, 461, 472).",
+      "dayanak": "GAS V, 309; İbnü'n-Nedîm, s. 264; Kıftî, Hukemâ’, 361–364; İbn Ebî Usaybi‘a I, 235; Suter, s. 59; GAS V Dizinleri (PDF 449, 454, 456, 457, 459, 461, 472).",
       "onculler": "Yunan felsefe-matematik geleneği (süreklilik, sonsuzluk ve köşegen–kenar ölçülemezliği tartışmaları) ile Ebü'l-Habeş en-Nahvî'nin sayının sonsuzluğuna dair görüşü (GAS V, 309).",
       "ihtiyat_kaydi": "GAS V, 309'da Sezgin altı risalenin günümüze ulaştığını belirtmekle birlikte yazma ve neşir ayrıntıları için *'bkz. Felsefe bölümü'* atfı yapmakla yetinir (ilgili felsefe cildi külliyatta yayımlanmamıştır). Ayrıca elimizdeki tarama metninde 2. (`Maḳāle ... gayri'l-mütenâhî`) ve 5. (`Maḳāle ... ʿstihrâci'l-ʿadedi'l-mudmer`) maddelerdeki başlıkların orta kısımları satır/OCR atlaması nedeniyle eksiktir.",
       "sonraki_etki": "İbnü'n-Nedîm, İbnü'l-Kıftî, İbn Ebî Usaybi‘a ve modern literatürde H. Suter (s. 59) tarafından İslam matematik–felsefe literatürünün önemli halkalarından biri olarak kaydedilmiştir (GAS V, 309).",
@@ -140,7 +140,7 @@
       "onculler": "Hocası [[el-farabi|el-Fârâbî]]'nin dil ve mantık felsefesi ile Bağdat'ta es-Sîrâfî ve Mattâ b. Yûnus ekseninde yürüyen dilbilgisi–mantık tartışmaları (GAS IX, 230, 235).",
       "ihtiyat_kaydi": "GAS IX, 235'teki (PDF 231, TR 215) ana madde metni, tarama dosyasında sayfa sonunda `dilbil[gisi...]` kelimesinde kesilmektedir; sonraki sayfada Yahyâ b. Adî adı tekrarlanmadığı için eserin yazma veya baskı kayıtları (eğer sonraki sayfada verilmişse) tarama dosyasında yer almamaktadır.",
       "sonraki_etki": "Öğrencisi *Ebû Süleymân el-Mantıkî* aynı mesele üzerinde çalışmaya devam etmiş; hocası gibi mantığı önemsemekle birlikte dilbilgisine çok daha fazla ağırlık vermiştir (GAS IX, 230).",
-      "gas": "GAS IX, 230, 235, İçindekiler XII, Dizin PDF 365, 380 [TR 349, 364]"
+      "gas": "GAS IX, 230, 235, İçindekiler XII, Dizin PDF 365, 380"
     },
     {
       "no": 3,
@@ -188,7 +188,7 @@
       "alan": "Felsefe & Eğitim Tarihi",
       "metin": "Yahyâ b. Adî, [[el-farabi|el-Fârâbî]]'den devraldığı felsefi geleneği 4./10. yüzyıl Bağdat'ında sonraki nesillere aktaran merkezî hoca konumundadır. GAS IX, 230'da *Ebû Süleymân el-Mantıkî*'nin onun öğrencisi olduğu ve hocasının başlattığı dilbilgisi–mantık ayrımı sorusu üzerinde çalışmayı sürdürdüğü kaydedilir. GAS XVII, 175'te *Ebû Hayyân et-Tevhîdî*'nin Bağdat'ta es-Sîrâfî ve er-Rummânî'den dilbilgisi, Ebû Hâmid el-Merverrûzî'den Şâfiî fıkhı, Ebû Bekr eş-Şâşî'den hadis ve Ebû Süleymân el-Mantıkî'den mantık okurken, *'el-Fârâbî'nin talebesi olan Yahyâ b. Adî'nin yanında felsefe okuduğu'* belirtilir. Yine GAS XVI, 448–449'da [Dizin PDF 429, TR 405], vezir Alî b. Îsâ'nın oğlu ve Halife et-Tâî‘ döneminin kâtibi *Ebü'l-Kâsım Îsâ b. Alî b. Îsâ b. Dâvûd el-Cerrâh*'ın (302/915–391/1001) İbn Düreyd'den filoloji ve Yahyâ b. Adî'den felsefe dersleri aldığı belgelenir.",
       "dayanak_turu": "Biyografik & Eğitim Tarihi Kayıtları",
-      "dayanak": "GAS IX, 230; XVI, 448–449 [PDF 429 / TR 405]; XVII, 175, Dizin TR 366.",
+      "dayanak": "GAS IX, 230; XVI, 448–449; XVII, 175, Dizin TR 366.",
       "onculler": "Hocası [[el-farabi|el-Fârâbî]] ile 320/932–330/942 arasında Bağdat'ta çeviri ve felsefe faaliyeti yürüten Mattâ b. Yûnus geleneği (GAS IX, 235).",
       "ihtiyat_kaydi": "Ebû Hayyân et-Tevhîdî maddesinde (GAS XVII, 175) Yahyâ b. Adî'nin yanında felsefe okuduğu belirtilmekle birlikte okutulan belirli kitap adları sayılmaz; GAS XVI, 449'daki Îsâ b. Alî el-Cerrâh maddesinde ise Yahyâ b. Adî'nin ölüm yılı `364/975` olarak yazılmıştır.",
       "sonraki_etki": "Başta *Ebû Süleymân el-Mantıkî*, [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]] ve Yunanca tercümeleri ile üslubu Tevhîdî (*İmtâ‘* I, 36) tarafından övülen *Îsâ b. Alî el-Cerrâh* olmak üzere 4./10. yüzyıl Bağdat entelektüel çevresinin felsefe formasyonunu şekillendirmiştir (GAS IX, 230; XVI, 449; XVII, 175).",
@@ -253,8 +253,8 @@
       "tur": "Öğrencisi",
       "kategori": "aile-ogrenci",
       "alan": "Felsefe & Tercüme",
-      "ozet": "GAS XVI, 448–449 [Dizin PDF 429, TR 405] kaydında, 302/915'te Bağdat'ta doğup 391/1001'de ölen kâtip/vezirin İbn Düreyd'den filoloji ve Yahyâ b. Adî'den (ö. 364/975) felsefe dersleri aldığı belirtilir.",
-      "gas": "GAS XVI, 448–449 [PDF 429 / TR 405]"
+      "ozet": "GAS XVI, 448–449 kaydında, 302/915'te Bağdat'ta doğup 391/1001'de ölen kâtip/vezirin İbn Düreyd'den filoloji ve Yahyâ b. Adî'den (ö. 364/975) felsefe dersleri aldığı belirtilir.",
+      "gas": "GAS XVI, 448–449"
     },
     {
       "hedef": "matta-b-yunus",
@@ -299,7 +299,7 @@
       "kategori": "polemik",
       "alan": "Matematik & Felsefe",
       "ozet": "GAS V, 309'da Yahyâ b. Adî'nin, onun sayının sonsuz olduğunu zannettiği kitabındaki bir bölüme cevap olarak (Cevâbü Yahyâ b. Adî ‘an) Fasl min kitâbi Ebi'l-Habeş en-Nahvî fîmâ zannehû enne'l-‘aded gayru mütenâhî risalesini yazdığı belirtilir.",
-      "gas": "GAS V, 309, Dizin PDF 454 [TR 434]"
+      "gas": "GAS V, 309, Dizin PDF 454"
     },
     {
       "hedef": "sabit-b-kurre",
@@ -430,7 +430,7 @@
       "ozet": "Sonsuzluk (gayru'l-mütenâhî) üzerine risaledir. GAS V, 309'da 'Günümüze şu yazıları ulaştı' listesinin 2. maddesi olarak '(bkz. a.y. [Felsefe bölümü])' atfıyla verilir; ancak elimizdeki tarama metninde (ve GAS V dizin PDF 457 / TR 437'de) satır/OCR atlaması nedeniyle 'Makâle' ile 'gayri'l-mütenâhî' arasındaki bölüm eksiktir.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS V, 309, Dizin PDF 457 [TR 437]"
+      "gas": "GAS V, 309, Dizin PDF 457"
     },
     {
       "no": 6,
@@ -450,7 +450,7 @@
       "ozet": "Sayının sonsuz olduğu görüşünün çürütülmesi üzerine risaledir. GAS V, 309'da 'Günümüze şu yazıları ulaştı' listesinin 4. maddesi olarak '(bkz. a.y. [Felsefe bölümü])' atfıyla yer alır ve GAS V eser dizininde (PDF 459 / TR 439) de kaydedilir.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS V, 309, Dizin PDF 459 [TR 439]"
+      "gas": "GAS V, 309, Dizin PDF 459"
     },
     {
       "no": 8,
@@ -470,7 +470,7 @@
       "ozet": "Ebü'l-Habeş en-Nahvî'nin sayının sonsuz olduğunu zannettiği kitabındaki bir bölüme Yahyâ b. Adî'nin cevabıdır. GAS V, 309'da 'Günümüze şu yazıları ulaştı' listesinin 6. maddesi olarak '(bkz. a.y. [Felsefe bölümü])' atfıyla kaydedilir ve GAS V eser dizininde (PDF 454 / TR 434) yer alır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS V, 309, Dizin PDF 454 [TR 434]"
+      "gas": "GAS V, 309, Dizin PDF 454"
     },
     {
       "no": 10,
@@ -480,7 +480,7 @@
       "ozet": "Köşegenin kenar ile ortak ölçülemezliği (irrasyonelliği) hakkında risaledir. GAS V, 309'da 'İbnü'l-Kıftî ayrıca şu başlıkları zikrediyor' listesinin 1. maddesi olarak verilir; günümüze ulaştığı belirtilenler arasında sayılmamıştır (GAS V eser dizininde PDF 456 / TR 282'de `dil' (Yaḥyâ b. ʿAdî) 309` biçiminde görülür).",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS V, 309, Dizin PDF 456 [TR 282]"
+      "gas": "GAS V, 309, Dizin PDF 456"
     },
     {
       "no": 11,
@@ -510,7 +510,7 @@
       "ozet": "Arap dilbilgisi ile felsefi mantık sanatları arasındaki farkı açıklayan risaledir. GAS IX, 230'da Yahyâ b. Adî'nin bu yazısında diğer disiplinlerin değerini yok saymadan mantığı en üst düzeye yerleştirdiği belirtilir ve GAS IX, 235'e atıf yapılır. (Not: GAS IX, 235'teki ana maddenin devamı tarama dosyasında kesildiği için yazma/baskı kayıtları eldeki taramada görülmemektedir.)",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS IX, 230, 235, Dizin PDF 380 [TR 364]"
+      "gas": "GAS IX, 230, 235, Dizin PDF 380"
     },
     {
       "no": 14,
@@ -574,8 +574,8 @@
       {
         "eser": "Ebû Hayyân et-Tevhîdî, el-İmtâ‘ ve'l-mu’ânese, I, 36",
         "nitelik": "Edebî–Felsefî Muhit Tanıklığı",
-        "bilgi": "Yahyâ b. Adî'nin Bağdatlı öğrencisi Ebü'l-Kâsım Îsâ b. Alî el-Cerrâh'ın üslubunu, Yunanca tercümelerini ve filoloji bilgisini över (GAS XVI, 449 [Dizin PDF 429]); Tevhîdî'nin kendisi de Bağdat'ta Yahyâ b. Adî'den felsefe okumuştur (GAS XVII, 175).",
-        "gas": "GAS XVI, 449 [PDF 429 / TR 405]; XVII, 175"
+        "bilgi": "Yahyâ b. Adî'nin Bağdatlı öğrencisi Ebü'l-Kâsım Îsâ b. Alî el-Cerrâh'ın üslubunu, Yunanca tercümelerini ve filoloji bilgisini över (GAS XVI, 449); Tevhîdî'nin kendisi de Bağdat'ta Yahyâ b. Adî'den felsefe okumuştur (GAS XVII, 175).",
+        "gas": "GAS XVI, 449; XVII, 175"
       }
     ],
     "nesir_tercume": [
@@ -641,7 +641,7 @@
       "baslik": "GAS V, 309 ve GAS IX, 235 Tarama Metnindeki OCR/Kesinti Boşlukları",
       "tur": "Metin & Belgeleme İhtiyatı",
       "ozet": "Elimizdeki tarama dosyasında GAS V, 309'daki 2. (`Maḳāle ... gayri'l-mütenâhî`) ve 5. (`Maḳāle ... ʿstihrâci'l-ʿadedi'l-mudmer`) maddelerin başlıkları ile GAS V dizinindeki birkaç satırda (PDF 449, 454, 457, 461, 472) OCR kırpılması bulunur. Ayrıca GAS IX, 235'teki (PDF 231, TR 215) Yahyâ b. Adî ana maddesi yalnızca ilk 3 satırıyla taramaya yansımış, sonraki sayfa taramada yer almamıştır. Bilimsel kaynak münhasırlığı ilkesi gereği eksik sözcük ve devam cümleleri dışarıdan tamamlanmamıştır.",
-      "gas": "GAS V, 309, Dizin PDF 449–472; IX, 235 [PDF 231 / TR 215]"
+      "gas": "GAS V, 309, Dizin PDF 449–472; IX, 235"
     },
     {
       "baslik": "Afrodisyaslı İskender'in Meteoroloji Şerhinin Kayıp Arapça Yazması",
@@ -658,22 +658,22 @@
   ],
   "gas_dizin": [
     {
-      "gas": "I, 387 dn. 9 [PDF 391 / TR 373]",
+      "gas": "I, 387 dn. 9",
       "bolum": "Tarih Yazıcılığı — İbnü'n-Nedîm'in Kaynakları",
       "icerik": "İbnü'n-Nedîm'in el-Fihrist'i hazırlarken kullandığı kitap fihristleri arasında 'Yahyâ b. Adî'nin el yazısıyla Aristo'nun kitaplarının fihristi, bkz. a.g.e. [Fihrist], 252' kaydı."
     },
     {
-      "gas": "I, 621 [PDF 610 / TR 592]",
+      "gas": "I, 621",
       "bolum": "Kelâm — Ebû Îsâ Muhammed b. Hârûn el-Varrâk (#11)",
       "icerik": "el-Varrâk'ın üç Hristiyan mezhebine (Jakobenler, Nesturîler, Melkitler) karşı yazdığı K. er-Red ‘ale'l-firak es-selâs mine'n-nasârâ'nın Jakoben Yahyâ b. Adî'nin (ö. 364/974) reddiyesinde muhafaza edildiği; Paris 167 (248 vd., H. 7. yy.), 168 (285 vd., H. 10. yy.), bkz. Graf II, 239–241."
     },
     {
-      "gas": "III, 303–304 [PDF 10, 287]",
+      "gas": "III, 303–304",
       "bolum": "Tıp — Ana Madde & İçindekiler (265)",
       "icerik": "İçindekiler (PDF 10, s. 265): Hâlid b. Yezîd b. Rûmân ile İbnü'l-Cezzâr arasında. Ana madde (303–304): Esasında felsefeyle meşgul olmuş olan (bkz. c. V) Yahyâ b. Adî Ebû Zekeriyyâ (ö. 363/974), K. fî Menâfi‘i'l-bâh ve madârrihi ve ciheti isti‘mâlihi (İbn Ebî Usaybi‘a I, 235; Halep, Cedd, bkz. Sbath, Fihris I, 69, No. 562)."
     },
     {
-      "gas": "III, 349 [PDF 329]",
+      "gas": "III, 349",
       "bolum": "Zooloji — II. Kaynaklar: Aristoteles",
       "icerik": "Historia animalium'un (K. el-Hayevân) Yahyâ b. el-Bıtrîk tercümesi yanında, Süryanice bilen âlimlerin elinde Yahyâ b. Adî'nin daha iyi olduğunu düşündüğü daha eski bir tercüme bulunduğu kaydı (İbnü'n-Nedîm, s. 251)."
     },
@@ -683,7 +683,7 @@
       "icerik": "Şahıs dizini (PDF 416 / TR 394): 'Yaḥyâ b. ʿAdî Ebû Zekeriyyâ 303–304, 349'. Eser dizinleri (PDF 440 / TR 418): '... isti‘mâlihi (Yaḥyâ b. ʿAdî) 304' ve (PDF 456 / TR 434): 'K. fî Menâfi‘ [el-bâh] ve madârrihi ve ciheti isti‘mâlihi (Yaḥyâ b. ʿAdî) 304'."
     },
     {
-      "gas": "V, 309 [PDF 10, 295 / TR 341, 275]",
+      "gas": "V, 309",
       "bolum": "Matematik — Ana Madde & İçindekiler (275)",
       "icerik": "İçindekiler (PDF 10 / TR 341, s. 275): Muhammed b. Abdûn ile İbnü'l-A‘lem eş-Şerîf el-Bağdâdî arasında. Ana madde (s. 309): Ebû Zekeriyyâ Yahyâ b. Adî b. Hâmid et-Tekrîtî (ö. 363/974, bkz. GAS III, 303); İbnü'n-Nedîm 264, Kıftî 361–364, İbn Ebî Usaybi‘a I, 235, Suter 59; günümüze ulaşan 6 yazı (Felsefe bölümü atfıyla) ve İbnü'l-Kıftî'nin ayrıca zikrettiği 2 başlık."
     },
@@ -693,12 +693,12 @@
       "icerik": "Şahıs dizini (PDF 449 / TR 429): 'Yaḥyâ b. ʿAdî b. Hâmid et-Tekrîtî Ebû Ze-...'. Eser dizinleri: 'Cevâbü Yaḥyâ b. ʿAdî ʿan Faṣl min kitâbi...' (PDF 454 / TR 434), 'dılʿ (Yaḥyâ b. ʿAdî) 309' (PDF 456 / TR 282), '... gayri'l-mütenâhî (Yaḥyâ b. ʿAdî)' (PDF 457 / TR 437), 'Maḳāle fi'l-İbṭâl enne'l-ʿaded gayru mütenâhî (Yaḥyâ b. ʿAdî) 309' (PDF 459 / TR 439) ve OCR kesintili diğer 309 atıfları (PDF 461, 472 / TR 441, 452)."
     },
     {
-      "gas": "VII, 227 [PDF 218 / TR 198]",
+      "gas": "VII, 227",
       "bolum": "Meteoroloji — Kaynaklar: Afrodisyaslı İskender",
       "icerik": "İbnü'n-Nedîm'e (s. 251) göre erken dönemde Süryanice tercümesi yoktu ve dolaşımda olan Yahyâ b. Adî (ö. 363/974, GAS III, 303; V, 309) Arapça tercümesi Süryaniceye tercüme edildi; İskender'in şerhinin henüz yazması bilinmiyor."
     },
     {
-      "gas": "VII, 231 [PDF 221 / TR 201]",
+      "gas": "VII, 231",
       "bolum": "Meteoroloji — Kaynaklar: Epaphroditos",
       "icerik": "Epaphroditos'un Meteoroloji (hale ve gökkuşağı) şerhinin Sâbit b. Kurre tercümesini İbnü'n-Nedîm (s. 254; Tahran ed. 314) Yahyâ b. Adî'nin el yazısıyla biliyordu; Yahyâ b. Adî'ye dayanan İbnü'l-Kıftî (Hukemâ’ 59) şerhi el-Âsâru'l-‘ulviyye diye adlandırdı."
     },
@@ -823,7 +823,7 @@
       "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
-      "ozet": "Îsâ b. Alî el-Cerrâh maddesi (448–449 [PDF 429]): Bağdatlı öğrencisine felsefe dersi vermesi (ö. 364/975 kaydıyla; ayrıca XVII Dizin'de XVI, 448 atfı)."
+      "ozet": "Îsâ b. Alî el-Cerrâh maddesi (448–449): Bağdatlı öğrencisine felsefe dersi vermesi (ö. 364/975 kaydıyla; ayrıca XVII Dizin'de XVI, 448 atfı)."
     },
     {
       "cilt": 17,

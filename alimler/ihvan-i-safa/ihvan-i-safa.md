@@ -56,7 +56,7 @@ Kesin bilimlerde ise hem eski terminoloji izlerini hem de uzlaşmaz teorik geril
 ### 7.2 Yedi Yaratıcı Kuvvet ve Hurma Ağacı Üzerinden Monografik Botanik — *21. ve 52. yazılarda bitkilere yedi kuvvet atfetti; hurma ağacının döllenmesini ve anatomisini tasvir etti.* (`Botanik`)
 İhvânü's-Safâ ansiklopedisinde 21. ve 52. yazılar bitkilere hasredilmiştir. Bitkilere yedi yaratıcı kuvvet atfedilmektedir: (1) topraktan özsu çeken, (2) onu tutan, (3) onu olgunlaştıran ve mayalayan, (4) filiz süren, (5) besleyen, (6) çoğaltan ve (7) biçim veren kuvvetler. Özellikle hurma ağacındaki döllenme sürecinin son derece açık biçimde bu kuvvetler çerçevesinde anlaşıldığı vurgulanır. Ayrıca hurma ağacının kökten tohumdaki fideye ve gövdenin anatomik yapısına kadar ayrıntılı monografik bir tasviri yapılır; böylece botaniğe tamamen yeni bir tasvir şekli getirilir (GAS IV, 346).
 
-- **Dayanak (Ansiklopedi Metni & İkincil İnceleme):** Ansiklopedinin 21. ve 52. yazıları ve M. Möbius'un *Geschichte der Botanik* (Jena 1937, s. 15–16) adlı eseri üzerinden Sezgin aktarımı (GAS IV, 346 [PDF 323 / TR 309]).
+- **Dayanak (Ansiklopedi Metni & İkincil İnceleme):** Ansiklopedinin 21. ve 52. yazıları ve M. Möbius'un *Geschichte der Botanik* (Jena 1937, s. 15–16) adlı eseri üzerinden Sezgin aktarımı (GAS IV, 346).
 - **Öncüllerle Karşılaştırma:** GAS IV botanik bölümünde önceki İslam ve antik botanik kaynakları incelenir; ansiklopedi ise 4./10. yüzyılda bitki fizyolojisini yedi yaratıcı kuvvet şeması içinde sunan muhtasar fakat sistematik bir halkayı oluşturur (GAS IV, 346).
 - **Sezgin'in İhtiyat Kaydı:** GAS IV'te botanik maddesinin başlığı olan s. 346'nın tarihi "(muhtemelen 4./10. yüzyıldan)" kaydıyla verilir; ayrıca GAS V, 349 ve VI, 234'te "IV, 346, 348 vd." çapraz atfı bulunmakla birlikte s. 348 metni mevcut taramada yer almamaktadır.
 - **Sonraki Etkisi:** M. Möbius (*Geschichte der Botanik*, 1937, s. 15–16), hurma ağacının döllenmesi, kök–tohum–fide gelişimi ve gövde anatomisine dair ayrıntılı monografik tasvirin botaniğe tamamen yeni bir tasvir şekli getirdiğini vurgulamıştır (GAS IV, 346).
@@ -230,7 +230,7 @@ Kuzey Asya'nın erken dönem matematiksel coğrafya tarihinin incelenmesinde, 4.
 
 ### 11. 52. Yazı: Bitkilere Hasredilen İkinci Yazı *(Alt: Resâ'ilü İhvâni's-Safâ, 52. Yazı)*
 - **Alan:** Botanik | **Statü:** Mevcut | **GAS:** GAS IV, 346
-- **İçerik:** GAS IV, 346 (PDF 323 / TR 309) botanik ana maddesinde 21. yazıyla birlikte bitkilere hasredildiği belirtilen 52. yazı.
+- **İçerik:** GAS IV, 346 botanik ana maddesinde 21. yazıyla birlikte bitkilere hasredildiği belirtilen 52. yazı.
 - **Neşir / Tercüme:** GAS IV, 346'da M. Möbius (Geschichte der Botanik, s. 15–16) üzerinden değerlendirilir
 - **Yazma Nüshalar (1):**
   - Matbu Resâ'il neşri içinde

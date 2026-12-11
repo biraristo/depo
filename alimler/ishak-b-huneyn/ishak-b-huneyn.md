@@ -30,11 +30,11 @@ Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın g
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazılarının bir bölümü günümüze ulaşmıştır. Sezgin, babası Huneyn’in çalışmalarına göre onun tercümelerinde tıbbın daha az yer tuttuğunu belirtir. Hekimlerin tarihi üzerine kitabı ve matematik tercümeleri bu iki âlimin çalışmalarını ayırt etmek için özellikle önemlidir. (GAS III, TR s. 234, PDF s. 256)
+Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazılarının bir bölümü günümüze ulaşmıştır. Sezgin, babası Huneyn’in çalışmalarına göre onun tercümelerinde tıbbın daha az yer tuttuğunu belirtir. Hekimlerin tarihi üzerine kitabı ve matematik tercümeleri bu iki âlimin çalışmalarını ayırt etmek için özellikle önemlidir. (GAS III, 267–268)
 
 ## Coğrafya ve seyahatler
 
@@ -44,7 +44,7 @@ Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazıların
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -54,7 +54,7 @@ Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazıların
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -68,7 +68,7 @@ Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazıların
 
 **Dönem** 3./9. yüzyıl ve 4./10. yüzyıl başı
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### Seyahat rotası
 
@@ -80,21 +80,21 @@ Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazıların
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ## İlmî şahsiyeti
 
-Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar. Sezgin, tıp eserlerinin ilmî değerinin ayrıca incelenmesi gerektiğini vurgular. (GAS III, TR s. 234, PDF s. 256)
+Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar. Sezgin, tıp eserlerinin ilmî değerinin ayrıca incelenmesi gerektiğini vurgular. (GAS III, 267–268)
 
-Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir. Menelaos ve Autolykos tercümeleri küresel geometri alanını tamamlar. Her çeviri için sonraki tashih ve düzenlemeler ayrıca izlenmelidir. (GAS V, PDF s. 263)
+Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir. Menelaos ve Autolykos tercümeleri küresel geometri alanını tamamlar. Her çeviri için sonraki tashih ve düzenlemeler ayrıca izlenmelidir. (GAS V, 272–273)
 
-Batlamyus’un büyük astronomi kitabını çevirdi. Bunlardan ayrı olarak bir zîc İshâk’ın adına aktarılır. Zîcin tanığı sonraki bir iktibastır. (GAS VI, TR s. 148, PDF s. 164)
+Batlamyus’un büyük astronomi kitabını çevirdi. Bunlardan ayrı olarak bir zîc İshâk’ın adına aktarılır. Zîcin tanığı sonraki bir iktibastır. (GAS VI, 171–172)
 
-Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b. Yahyâ için Arapçaya çevirdi. Galen’in aidiyet hükümleri ile mütercimin çalışması ayrı değerlendirilir. (GAS III, TR s. 118, PDF s. 140)
+Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b. Yahyâ için Arapçaya çevirdi. Galen’in aidiyet hükümleri ile mütercimin çalışması ayrı değerlendirilir. (GAS III, 136–137)
 
-Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi. İshâk’ın müdahalesi kaynakta ıslah olarak tanımlanır. (GAS VII, TR s. 200, PDF s. 220)
+Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi. İshâk’ın müdahalesi kaynakta ıslah olarak tanımlanır. (GAS VII, 228–230)
 
-Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi. Ana metin ile şerhin kapsadığı kısımlar ve bunların tercümanları ayrı izlenmelidir. (GAS V, TR s. 115, PDF s. 135)
+Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi. Ana metin ile şerhin kapsadığı kısımlar ve bunların tercümanları ayrı izlenmelidir. (GAS V, 128–129)
 
 ## Öne çıkan katkılar
 
@@ -104,7 +104,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### Geometri ve optiğin Arapçaya aktarılması
 
@@ -112,7 +112,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir. Menelaos ve Autolykos tercümeleri küresel geometri alanını tamamlar.
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ## Bilim tarihine katkıları
 
@@ -126,7 +126,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, TR s. 234, PDF s. 256 — Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.
+**Dayanak** GAS III, 267–268 — Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.
 
 **Öncüller** Hekim biyografileri ve kronoloji geleneği.
 
@@ -134,7 +134,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Sonraki etki ve tanıklar** Hekimoğlu ve Ayasofya nüshaları metnin dolaşımına tanıktır.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 2. Geometri ve optiğin Arapçaya aktarılması
 
@@ -146,7 +146,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, PDF s. 263 — Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir.
+**Dayanak** GAS V, 272–273 — Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir.
 
 **Öncüller** Yunanca matematik metinleri.
 
@@ -154,7 +154,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Sonraki etki ve tanıklar** GAS’ın matematik cildi bu aktarımları Yunan müelliflerin maddelerine bağlar.
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ### 3. Mecistî tercümesi ve zîc kaydı
 
@@ -166,7 +166,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 148, PDF s. 164 — Batlamyus’un büyük astronomi kitabını çevirdi.
+**Dayanak** GAS VI, 171–172 — Batlamyus’un büyük astronomi kitabını çevirdi.
 
 **Öncüller** Mecistî ve astronomi cetvelleri geleneği.
 
@@ -174,7 +174,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Sonraki etki ve tanıklar** İbn Ebî Bekir el-Fârisî, zîci kendi eserinde anar.
 
-**GAS atfı** GAS VI, TR s. 148, PDF s. 164
+**GAS atfı** GAS VI, 171–172
 
 ### 4. Hipokrat külliyatının aidiyet tartışmalarını aktarması
 
@@ -186,7 +186,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, TR s. 118, PDF s. 140 — Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b.
+**Dayanak** GAS III, 136–137 — Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b.
 
 **Öncüller** Huneyn aynı kitabı Îsâ b. Yahyâ için Süryaniceye çevirmiş ve özetler çıkarmıştı.
 
@@ -194,7 +194,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Sonraki etki ve tanıklar** Huneyn’in tercüme fihristine yapılan ek, Arapça çevirinin kimin için hazırlandığını korur.
 
-**GAS atfı** GAS III, TR s. 118, PDF s. 140
+**GAS atfı** GAS III, 136–137
 
 ### 5. Meteoroloji şerhinin Arapça düzenlemesi
 
@@ -206,7 +206,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, TR s. 200, PDF s. 220 — Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi.
+**Dayanak** GAS VII, 228–230 — Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi.
 
 **Öncüller** Huneyn’in tercümesi ve İskenderiye şerh geleneği.
 
@@ -214,7 +214,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Sonraki etki ve tanıklar** Şerhin bilinen Arapça biçimi İshâk’ın düzenlemesiyle korunmuştur.
 
-**GAS atfı** GAS VII, TR s. 200, PDF s. 220
+**GAS atfı** GAS VII, 228–230
 
 ### 6. Arşimet şerhinin aktarımı
 
@@ -226,7 +226,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 115, PDF s. 135 — Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi.
+**Dayanak** GAS V, 128–129 — Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi.
 
 **Öncüller** Arşimet’in metni ve Askalonlu Eutokios’un açıklamaları.
 
@@ -234,7 +234,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Sonraki etki ve tanıklar** Tûsî düzenlemesinin önsözünde başvurduğu eski nüshayı tanıtır.
 
-**GAS atfı** GAS V, TR s. 115, PDF s. 135
+**GAS atfı** GAS V, 128–129
 
 ## Haritalar ve belgeler
 
@@ -246,7 +246,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ## İlmî ilişkiler
 
@@ -262,7 +262,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Olympiodoros’un şerhinde [[huneyn-b-ishak|Huneyn b. İshâk]]’ın tercümesini düzenledi.
 
-**GAS atfı** GAS VII, TR s. 200, PDF s. 220
+**GAS atfı** GAS VII, 228–230
 
 **Hedef** sabit-b-kurre
 
@@ -276,7 +276,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** [[sabit-b-kurre|Sâbit b. Kurre]], İshâk’ın Öklid tercümesini düzeltti.
 
-**GAS atfı** GAS V, TR s. 81, PDF s. 101
+**GAS atfı** GAS V, 89–90
 
 ## Eserler
 
@@ -292,7 +292,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Nüshalar** Tahran, Dânişgâh VIII, 595
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 2. Risâle fî sirri’l-belâzur
 
@@ -302,11 +302,11 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Statü** Tercüme
 
-**Açıklama** Galen’e nispet edilen metnin İshâk tarafından çevrildiğini III. cilt bildirir. Ankara Saib 2819, vr. 57a–60b. GAS III, TR s. 112, PDF s. 134
+**Açıklama** Galen’e nispet edilen metnin İshâk tarafından çevrildiğini III. cilt bildirir. Ankara Saib 2819, vr. 57a–60b. GAS III, 129–130
 
 **Nüshalar** Saray, Ahmet III, 1941/3 · Ankara, Saib 2819/7
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 3. el-Muhtasar fi’t-tıb
 
@@ -318,7 +318,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** el-Muḫtaṣar fi't-tibb (İsḥâḳ'a atfedilir), Cambridge, Or. 1023/7 (vr. 2-28, h. 964, bkz. Arberry, No. 31a).
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 4. er-Risâletü’ş-şâfiye
 
@@ -330,7 +330,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Army Med. Libr. (h. 913, Mayer, Bull. Med. Hist. 11/1942/211; Mayer'e göre, Emînüddevle Ibnü't-Tilmîẕ K el-Akrâbâzîn'inde bu kitaba atıfta bulunur), Maḳāle fi'l-Eşyâ' elleti tüfidü 'ş-şıhha ve'lhıfz ve temne'u mine'n-nisyân, Halep Şevketli (bkz. Sbath, Fihris I, 28, No. 193)
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 5. Târîḫu'l-eṭıbbâ'
 
@@ -344,7 +344,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Nüshalar** Hekimoğlu 691/4 · Ayasofya 4850 · Tahran, Dânişgâh 5469
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 6. Kitâb el-Edviyeti'l-mevcûde bi-külli mekân
 
@@ -356,7 +356,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Halep, Mânûk (bkz. Sbath, Fihris I, 28, No. 192)
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 7. Kitâb el-Edviyeti'l-müfrede
 
@@ -368,7 +368,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Halep, Mânûk (bkz. Sbath, Fihris I, 28, No. 191)
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 8. Kitâbü’t-Tiryâk
 
@@ -380,7 +380,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** K. et-Tiryak, bundan yapılmış olan iktibaslar, el-Hâvi I, 38, VII, 180-181, XVII, 15.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 9. Islâhu’l-edviyeti’l-müshile
 
@@ -392,7 +392,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 10. Islâhu Cevâmii’l-İskenderâniyyîn bi-şerhi Câlînûs li-Kitâbi’l-Fusûl
 
@@ -404,7 +404,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 11. Fi’n-nabz alâ ciheti’t-taksîm
 
@@ -416,7 +416,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 12. Sınâatü’l-ilâc bi’l-hadîd
 
@@ -428,7 +428,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### 13. Öklid, el-Usûl
 
@@ -440,7 +440,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** 1. - Öklid'in K. el-Uṣûl'ü (otoyîa bkz. yk., s. 104).
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ### 14. Öklid, el-Mu‘tayât
 
@@ -452,7 +452,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** 2. - Öklid'in K. el-Mu ṭayât'1 (Sebóueva bkz. yk., s. 116).
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ### 15. Öklid, el-Menâzır
 
@@ -464,7 +464,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Sezgin ikinci bir Arapça tercümenin İshâk tarafından yapılmış olabileceğini kaydeder. İlk tercümenin mütercimi bilinmiyor.
 
-**GAS atfı** GAS V, TR s. 105, PDF s. 125
+**GAS atfı** GAS V, 116–118
 
 ### 16. Menelaos, el-Üker
 
@@ -476,7 +476,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** 4. - Menelaos'un K. el-Üker'i, Küre Üstüne, bkz. yk., s. 161.
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ### 17. Autolykos, el-Küretü’l-müteharrike
 
@@ -488,7 +488,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** 5. - Autolykos'un K. el-Küreti'l-müteharrike' si (лері xıvovuśvnç офаіра bkz. yk., s. 82).
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ### 18. ez-Zîc
 
@@ -500,7 +500,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** 1. ez-Zîc İbn Ebî Bekr el-Fârisî tarafından ez-Zîcü'l-mumtehan'da alıntılanmıştır, bkz. Kennedy, İsl. Astron. Tables No. 94.
 
-**GAS atfı** GAS VI, TR s. 148, PDF s. 164
+**GAS atfı** GAS VI, 171–172
 
 ### 19. Batlamyus, el-Mecistî
 
@@ -512,7 +512,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** 2. - Almagest' in tercümesi (bkz. yk., s. 89).
 
-**GAS atfı** GAS VI, TR s. 148, PDF s. 164
+**GAS atfı** GAS VI, 171–172
 
 ### 20. Galen, el-Hâce ile’n-nabz
 
@@ -524,7 +524,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Huneyn’in ölümünden sonra İshâk’ın da bu eseri çevirdiği bildirilir. Aynı pasajda Hubeyş’in çevirisi ayrıca anılır.
 
-**GAS atfı** GAS III, TR s. 91, PDF s. 113
+**GAS atfı** GAS III, 103–105
 
 ### 21. Galen, Âletü’ş-şemm
 
@@ -536,7 +536,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Huneyn’in Süryaniceye çevirdiği risalenin Arapça tercümesi İshâk’a nispet edilir.
 
-**GAS atfı** GAS III, TR s. 93, PDF s. 115
+**GAS atfı** GAS III, 106–107
 
 ### 22. Galen, Fî kütübi Bukrât es-sahîha ve gayri’s-sahîha
 
@@ -548,7 +548,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Hipokrat’a nispet edilen kitapların sıhhatini inceleyen eseri İshâk, Ali b. Yahyâ için Arapçaya çevirdi.
 
-**GAS atfı** GAS III, TR s. 118, PDF s. 140
+**GAS atfı** GAS III, 136–137
 
 ### 23. Unsurü’l-mûsikî
 
@@ -560,7 +560,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Manisa Genel 1705/9 nüshasında müellif Bûlus adıyla geçer. Sezgin Pappos’a nispeti ihtiyatla karşılar.
 
-**GAS atfı** GAS V, TR s. 157, PDF s. 177
+**GAS atfı** GAS V, 175–177
 
 ### 24. Themistios, Cevâmi‘u Kitâbi Aristâtâlîs fî ma‘rifeti tabâii’l-hayevân
 
@@ -572,7 +572,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Taşkent 3866 yazmasındaki tercümedir. Sezgin’in ihtiyatla karşıladığı husus, bunun İbnü’n-Nedîm’in müellifini vermediği cevâmi‘ ile özdeşliğidir.
 
-**GAS atfı** GAS III, TR s. 309, PDF s. 331
+**GAS atfı** GAS III, 351–352
 
 ### 25. Askalonlu Eutokios’un Küre ve Silindir şerhi
 
@@ -584,7 +584,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Tûsî önsözünde İshâk’ın tercümesini içeren eski bir yazmayı incelediğini anlatır.
 
-**GAS atfı** GAS V, TR s. 115, PDF s. 135
+**GAS atfı** GAS V, 128–129
 
 ### 26. Arşimet, Küre ve Silindir (kısmî tercüme)
 
@@ -596,7 +596,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Tûsî’nin tanıklığında İshâk’ın çevirisi birinci makalenin başından on dördüncü önermenin sonuna kadar izlenir.
 
-**GAS atfı** GAS V, TR s. 115, PDF s. 135
+**GAS atfı** GAS V, 128–129
 
 ### 27. Aristoteles, es-Semâ‘ü’t-tabîî
 
@@ -608,7 +608,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Aristoteles’in Fizik’inin sekizinci kitabına yazılan şerh, İshâk’ın çevirisini esas alır. Leiden 1433 şerhin tanığıdır.
 
-**GAS atfı** GAS I, TR s. 599, PDF s. 617
+**GAS atfı** GAS I, 627
 
 ### 28. Proklos’a nispet edilen Mesâil fi’l-eşyâi’t-tabîiyye
 
@@ -620,7 +620,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Zâhiriyye 4871 yazmasında yer alan Arapça çeviri İshâk’a, Yunanca eserin nispeti ise Proklos’a aittir.
 
-**GAS atfı** GAS VII, TR s. 189, PDF s. 209
+**GAS atfı** GAS VII, 216–217
 
 ### 29. Olympiodoros’un Meteoroloji şerhinin ıslahı
 
@@ -632,7 +632,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** İshâk babası Huneyn’in Arapça tercümesini düzenledi.
 
-**GAS atfı** GAS VII, TR s. 200, PDF s. 220
+**GAS atfı** GAS VII, 228–230
 
 ### 30. Aristoteles, el-Hitâbe
 
@@ -656,7 +656,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Gâyetü’l-hakîm bu tercümeyi bütünüyle nakleder.
 
-**GAS atfı** GAS VII, TR s. 56, PDF s. 76
+**GAS atfı** GAS VII, 63–64
 
 ## Yazma nüshaların dağılımı
 
@@ -674,7 +674,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Sezgin, tıp eserlerinin ilmî değerinin ayrıca incelenmesi gerektiğini vurgular.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 ### Geometri ve optiğin Arapçaya aktarılması
 
@@ -682,7 +682,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Her çeviri için sonraki tashih ve düzenlemeler ayrıca izlenmelidir.
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 ### Mecistî tercümesi ve zîc kaydı
 
@@ -690,7 +690,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Zîcin tanığı sonraki bir iktibastır.
 
-**GAS atfı** GAS VI, TR s. 148, PDF s. 164
+**GAS atfı** GAS VI, 171–172
 
 ### Hipokrat külliyatının aidiyet tartışmalarını aktarması
 
@@ -698,7 +698,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Galen’in aidiyet hükümleri ile mütercimin çalışması ayrı değerlendirilir.
 
-**GAS atfı** GAS III, TR s. 118, PDF s. 140
+**GAS atfı** GAS III, 136–137
 
 ### Meteoroloji şerhinin Arapça düzenlemesi
 
@@ -706,7 +706,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** İshâk’ın müdahalesi kaynakta ıslah olarak tanımlanır.
 
-**GAS atfı** GAS VII, TR s. 200, PDF s. 220
+**GAS atfı** GAS VII, 228–230
 
 ### Arşimet şerhinin aktarımı
 
@@ -714,7 +714,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Açıklama** Ana metin ile şerhin kapsadığı kısımlar ve bunların tercümanları ayrı izlenmelidir.
 
-**GAS atfı** GAS V, TR s. 115, PDF s. 135
+**GAS atfı** GAS V, 128–129
 
 ## GAS’ta anılan kaynaklar
 
@@ -726,7 +726,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Bilgi** K. et-Tiryak, bundan yapılmış olan iktibaslar, el-Hâvi I, 38, VII, 180-181, XVII, 15.
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 **Eser** ez-Zîc
 
@@ -734,83 +734,83 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **Bilgi** 1. ez-Zîc İbn Ebî Bekr el-Fârisî tarafından ez-Zîcü'l-mumtehan'da alıntılanmıştır, bkz. Kennedy, İsl. Astron. Tables No. 94.
 
-**GAS atfı** GAS VI, TR s. 148, PDF s. 164
+**GAS atfı** GAS VI, 171–172
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS III, TR s. 234, PDF s. 256
+**GAS atfı** GAS III, 267–268
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Ma rifetü'l-bevl · Risâle fî sirri’l-belâzur · el-Muhtasar fi’t-tıb · er-Risâletü’ş-şâfiye · Târîḫu'l-eṭıbbâ' · K. el-Edviyeti'l-mevcûde bi-külli mekân · K. el-Edviyeti'l-müfrede · Kitâbü’t-Tiryâk · Islâhu’l-edviyeti’l-müshile · Islâhu Cevâmii’l-İskenderâniyyîn bi-şerhi Câlînûs li-Kitâbi’l-Fusûl · Fi’n-nabz alâ ciheti’t-taksîm · Sınâatü’l-ilâc bi’l-hadîd · Hekimlerin tarihini müstakil eser hâlinde yazmak · Biyografi
 
-**GAS atfı** GAS V, PDF s. 263
+**GAS atfı** GAS V, 272–273
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Öklid, el-Usûl · Öklid, el-Mu‘tayât · Menelaos, el-Üker · Autolykos, el-Küretü’l-müteharrike · Geometri ve optiğin Arapçaya aktarılması
 
-**GAS atfı** GAS V, TR s. 105, PDF s. 125
+**GAS atfı** GAS V, 116–118
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Öklid, el-Menâzır
 
-**GAS atfı** GAS VI, TR s. 148, PDF s. 164
+**GAS atfı** GAS VI, 171–172
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** ez-Zîc · Batlamyus, el-Mecistî · Mecistî tercümesi ve zîc kaydı
 
-**GAS atfı** GAS III, TR s. 91, PDF s. 113
+**GAS atfı** GAS III, 103–105
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Galen, el-Hâce ile’n-nabz
 
-**GAS atfı** GAS III, TR s. 93, PDF s. 115
+**GAS atfı** GAS III, 106–107
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Galen, Âletü’ş-şemm
 
-**GAS atfı** GAS III, TR s. 118, PDF s. 140
+**GAS atfı** GAS III, 136–137
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Galen, Fî kütübi Bukrât es-sahîha ve gayri’s-sahîha · Hipokrat külliyatının aidiyet tartışmalarını aktarması
 
-**GAS atfı** GAS V, TR s. 157, PDF s. 177
+**GAS atfı** GAS V, 175–177
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Unsurü’l-mûsikî
 
-**GAS atfı** GAS III, TR s. 309, PDF s. 331
+**GAS atfı** GAS III, 351–352
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Themistios, Cevâmi‘u Kitâbi Aristâtâlîs fî ma‘rifeti tabâii’l-hayevân
 
-**GAS atfı** GAS V, TR s. 115, PDF s. 135
+**GAS atfı** GAS V, 128–129
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Askalonlu Eutokios’un Küre ve Silindir şerhi · Arşimet, Küre ve Silindir (kısmî tercüme) · Arşimet şerhinin aktarımı
 
-**GAS atfı** GAS I, TR s. 599, PDF s. 617
+**GAS atfı** GAS I, 627
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Aristoteles, es-Semâ‘ü’t-tabîî
 
-**GAS atfı** GAS VII, TR s. 189, PDF s. 209
+**GAS atfı** GAS VII, 216–217
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Proklos’a nispet edilen Mesâil fi’l-eşyâi’t-tabîiyye
 
-**GAS atfı** GAS VII, TR s. 200, PDF s. 220
+**GAS atfı** GAS VII, 228–230
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
@@ -822,7 +822,7 @@ Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre
 
 **İçerik** Aristoteles, el-Hitâbe
 
-**GAS atfı** GAS VII, TR s. 56, PDF s. 76
+**GAS atfı** GAS VII, 63–64
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

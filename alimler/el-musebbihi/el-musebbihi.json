@@ -40,7 +40,7 @@
         "bolge": "Mısır",
         "rol": "Ana yerleşim ve faaliyet bölgesi: Mısır'a yerleşmiş, Fâtımî halifesi el-Hâkim Biemrillâh'ın hizmetine girmiş ve başta *Ahbâru Mısr* olmak üzere tarih, edebiyat ve astroloji alanlarındaki çalışmalarını burada sürdürmüştür; GAS XVI İçindekiler listesinde de '6. Mısır' başlığı altında tasnif edilir (GAS metinlerinde Mısır içinde spesifik bir şehir adı veya ölüm yeri zikredilmez).",
         "donem": "4./10. yüzyıl sonu – 420/1029",
-        "gas": "GAS VII, 185 ve dn. 2; XVI, 350 [PDF 13], 377–378"
+        "gas": "GAS VII, 185 ve dn. 2; XVI, 350, 377–378"
       }
     ],
     "seyahat_rotasi": [
@@ -56,7 +56,7 @@
         "sehir": "Mısır",
         "bolge": "Mısır",
         "aciklama": "Mısır'a yerleşmesi, Fâtımî halifesi el-Hâkim Biemrillâh'ın hizmetine girmesi ve 420/1029'daki vefatına kadar tarihçi, edip ve astrolog olarak faaliyet göstermesi.",
-        "gas": "GAS VII, 185; XVI, 350 [PDF 13], 377–378"
+        "gas": "GAS VII, 185; XVI, 350, 377–378"
       }
     ],
     "not": "GAS VII, 185 ve XVI, 377'de el-Müsebbihî'nin 'Harranlı' olduğu ve 'Mısır'a yerleştiği' belirtilmektedir; ancak GAS tarama metinlerinde açık bir doğum yeri veya ölüm yeri şehri zikredilmediğinden `dogum_yeri` ve `olum_yeri` null bırakılmıştır. Ayrıca yerleştiği yer şehir adı yerine ülke/bölge olarak 'Mısır' biçiminde verilmiş ve GAS XVI İçindekiler bölümünde de '6. Mısır' başlığı altında tasnif edilmiştir."
@@ -69,25 +69,25 @@
     "Coğrafya & Kozmografya (İktibas)"
   ],
   "epigraf_ozet": "Harranlı olup Mısır'a yerleşen ve Fâtımî halifesi [[el-hakim-biemrillah|el-Hâkim Biemrillâh]]'ın hizmetine giren üretken ve çok yönlü âlim (366/977–420/1029); 40. cildi (Escurial 534/2) günümüze ulaşan ve C. H. Becker tarafından döneminin temel kaynağı olarak nitelenen büyük Mısır tarihi *Ahbâru Mısr*'ın, 1000 varaklık *K. et-Telvîh ve't-tasrîh fî me‘âni'ş-şi‘r*'in, geniş kapsamlı edebiyat-edeb eserlerinin ve GAS VII, 185–186'da anılan en az iki kapsamlı astroloji kitabının müellifi (GAS II, 60; VII, 185–186; XIV, 519–520, 524; XVI, 377–378; XVII, 228).",
-  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (GAS) külliyatının `el-musebbihi_tarama.json` ve `el-musebbihi_temiz.txt` dosyalarındaki metin ve dizin kayıtlarına dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında tespit edilen şu teknik hususlar titizlikle ayrıştırılmıştır: (1) GAS I, 566 ve Dizin TR 620'de yer alan `K. er-Red ‘alâ ehli'z-zeyği mine'l-müşebbihîn` kaydı `müşebbihîn` kelimesinden kaynaklanan biçimsel bir tarama çakışması olup el-İmâm el-Hâdî'ye aittir ve `adas_uyarisi` bölümüne ayrılmıştır. (2) GAS VII, 185 [PDF 181] sayfasının üst başlığı `EL-MÜSEBBİHİ` olmakla birlikte sayfadaki ilk 17 satır (Oxford, Marsh. 96 yazması ve `EZG.` imzası dahil) bir önceki `Anonim dekan kitabı` maddesinin devamıdır ve el-Müsebbihî'ye karıştırılmamıştır. (3) GAS VII, 185 metni dipnot 2'deki `Sıralama` kelimesinde kesilmekte ve s. 186 taramada yer almamaktadır; yalnızca Cilt VII Dizini'nde s. 186 atfıyla `...cûm (el-Müsebbihi) 186` fragmanı görülmektedir. Benzer şekilde GAS XVII, 228 [PDF 229] `1. - el-Bahale ve'l-ekele` maddesinden sonra kesilmekte; ancak Cilt XVII Kitap Dizini *el-Kıvâm ve't-temâm* ve *Men sabar fe nâle'z-zafer* eserlerini el-Müsebbihî'ye nispetle vermektedir. (4) GAS XVII, 228'de basım/çeviri sehvi olarak yazılan `ö. 366/977` ibaresi GAS II, 60, VII, 185 ve XVI, 377 ışığında tashih edilerek `d. 366/977, ö. 420/1029` şeklinde belgelenmiştir. (5) Cilt XIV PDF 475 ve 479 (`GAS [520]`, `[524]`) tarama JSON'unda `dizin_mi: true` etiketlenmiş olsa da metin içeriği itibarıyla Cilt XIV gövde sayfalarıdır ve Cilt XV dizininde de `XIV, 519, 524` olarak dizinlenmiştir.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (GAS) külliyatının `el-musebbihi_tarama.json` ve `el-musebbihi_temiz.txt` dosyalarındaki metin ve dizin kayıtlarına dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında tespit edilen şu teknik hususlar titizlikle ayrıştırılmıştır: (1) GAS I, 566 ve Dizin TR 620'de yer alan `K. er-Red ‘alâ ehli'z-zeyği mine'l-müşebbihîn` kaydı `müşebbihîn` kelimesinden kaynaklanan biçimsel bir tarama çakışması olup el-İmâm el-Hâdî'ye aittir ve `adas_uyarisi` bölümüne ayrılmıştır. (2) GAS VII, 185 sayfasının üst başlığı `EL-MÜSEBBİHİ` olmakla birlikte sayfadaki ilk 17 satır (Oxford, Marsh. 96 yazması ve `EZG.` imzası dahil) bir önceki `Anonim dekan kitabı` maddesinin devamıdır ve el-Müsebbihî'ye karıştırılmamıştır. (3) GAS VII, 185 metni dipnot 2'deki `Sıralama` kelimesinde kesilmekte ve s. 186 taramada yer almamaktadır; yalnızca Cilt VII Dizini'nde s. 186 atfıyla `...cûm (el-Müsebbihi) 186` fragmanı görülmektedir. Benzer şekilde GAS XVII, 228 `1. - el-Bahale ve'l-ekele` maddesinden sonra kesilmekte; ancak Cilt XVII Kitap Dizini *el-Kıvâm ve't-temâm* ve *Men sabar fe nâle'z-zafer* eserlerini el-Müsebbihî'ye nispetle vermektedir. (4) GAS XVII, 228'de basım/çeviri sehvi olarak yazılan `ö. 366/977` ibaresi GAS II, 60, VII, 185 ve XVI, 377 ışığında tashih edilerek `d. 366/977, ö. 420/1029` şeklinde belgelenmiştir. (5) Cilt XIV PDF 475 ve 479 (`GAS [520]`, `[524]`) tarama JSON'unda `dizin_mi: true` etiketlenmiş olsa da metin içeriği itibarıyla Cilt XIV gövde sayfalarıdır ve Cilt XV dizininde de `XIV, 519, 524` olarak dizinlenmiştir.",
   "adas_uyarisi": [
     {
       "id": "musabbihi-degil-musebbihin-cilt-1",
       "ad": "el-Müşebbihîn (GAS I, 566 — el-İmâm el-Hâdî Eserindeki Biçimsel Tarama Çakışması)",
-      "not": "GAS I, 566 [PDF 559 / TR 541] ve GAS I Dizin [PDF 873 / TR 620] içinde geçen `22. K. er-Red ‘alâ ehli'z-zeyği mine'l-müşebbihîn` kaydı, `musebbihi` arama sorgusunun `müşebbihîn` (Müşebbihe) kelimesiyle biçimsel olarak örtüşmesi sebebiyle taramaya girmiştir. Sayfadaki eserler (#14–33; örn. #16 `‘Uhdetü'l-imâm Hâdî...`) el-İmâm el-Hâdî'ye ait kelâm risaleleri olup el-Müsebbihî ile hiçbir ilgisi yoktur.",
-      "gas": "GAS I, 566 [PDF 559, 873 / TR 541, 620]"
+      "not": "GAS I, 566 ve GAS I Dizin [PDF 873 / TR 620] içinde geçen `22. K. er-Red ‘alâ ehli'z-zeyği mine'l-müşebbihîn` kaydı, `musebbihi` arama sorgusunun `müşebbihîn` (Müşebbihe) kelimesiyle biçimsel olarak örtüşmesi sebebiyle taramaya girmiştir. Sayfadaki eserler (#14–33; örn. #16 `‘Uhdetü'l-imâm Hâdî...`) el-İmâm el-Hâdî'ye ait kelâm risaleleri olup el-Müsebbihî ile hiçbir ilgisi yoktur.",
+      "gas": "GAS I, 566"
     },
     {
       "id": "anonim-dekan-kitabi-cilt-7",
       "ad": "Anonim Dekan Kitabı (GAS VII, 185 Üst Kısım — Sayfa Başı Başlığı Örtüşmesi)",
-      "not": "GAS VII, 185 [PDF 181 / TR 161] sayfasının üstbilgisi `EL-MÜSEBBİHİ` olmakla birlikte, sayfanın başından `Oxford, Marsh. 96 yazması (256 vr., h. 983, bkz. Uri no. 969). EZG.` satırına kadar olan burç ve dekan listesi (`el-Kavl ‘alâ burci'l-esed... burci'l-hût`) İçindekiler [PDF 10]'da el-Müsebbihî'nin hemen öncesinde yer alan `Anonim dekan kitabı` maddesinin sonudur; el-Müsebbihî maddesi `EZG.` ibaresinin hemen altında başlamaktadır.",
-      "gas": "GAS VII, 185 [PDF 10, 181 / TR 161]"
+      "not": "GAS VII, 185 sayfasının üstbilgisi `EL-MÜSEBBİHİ` olmakla birlikte, sayfanın başından `Oxford, Marsh. 96 yazması (256 vr., h. 983, bkz. Uri no. 969). EZG.` satırına kadar olan burç ve dekan listesi (`el-Kavl ‘alâ burci'l-esed... burci'l-hût`) İçindekiler [PDF 10]'da el-Müsebbihî'nin hemen öncesinde yer alan `Anonim dekan kitabı` maddesinin sonudur; el-Müsebbihî maddesi `EZG.` ibaresinin hemen altında başlamaktadır.",
+      "gas": "GAS VII, 185"
     },
     {
       "id": "cift-sutun-dizin-komsu-kayitlari",
       "ad": "İki Sütunlu Dizinlerde OCR ile Birleşen Komşu Kayıtlar (Muḥammed el-Beyzak, İbn Ebi's-Serh, el-Verrâk, İbn Rüşeyd)",
       "not": "Tarama çıktısının Dizin bölümünde ve özet bağlamlarında çift sütun düzeninin OCR ile tek satırda birleşmesi sonucu el-Müsebbihî satırlarının yanında başka şahıs ve kitap adları görünmektedir: `Muḥammed el-Beyzak 615` (Cilt II, PDF 755 / TR 739), `K. fi Aḫbâri 'l-kelbi 'l-kelib (ibn Ebi's-Serh) 381` (Cilt VII, PDF 414 / TR 394), `Muḥammed b. Yûsuf el-Verrâk el-Kayrevânî et-Târîhi Ebû ‘Abdullâh (=ib- ... 260 n.` ve `Muḥammed b. ‘Umer b. Muḥammed ibn Rüşeyd el-Fihrî Ebû ‘Abdullâh Muhibbüddîn XV, 157-158` (Cilt XV, PDF 290 / TR 255). Bu isimler ve sayfa numaraları komşu sütunlara ait olup el-Müsebbihî ile ilgili değildir.",
-      "gas": "GAS II, PDF 755 [TR 739]; VII, PDF 414 [TR 394]; XV, PDF 290 [TR 255]"
+      "gas": "GAS II, PDF 755; VII, PDF 414; XV, PDF 290"
     }
   ],
   "one_cikan_katkilar": [
@@ -148,8 +148,8 @@
       "alan": "Astroloji",
       "metin": "GAS VII'nin Arap Astrologları bölümünde (s. 185–186) müstakil bir madde olarak ele alınan el-Müsebbihî için Fuat Sezgin, onun Harranlı olup Mısır'a yerleştiğini ve **'en az iki geniş kapsamlı astroloji eserini kaleme aldı'**ğını kaydeder (GAS VII, 185). Aynı şekilde GAS XVI, 377'de tarihçi ve edip kimliğinin yanında **'ayrıca astroloji ile ilgileniyordu (bkz. GAS VII, 185)'** bilgisi yinelenir. Cilt VII İçindekiler listesinde [PDF 10] `Anonim dekan kitabı` ile `İbn Ebi'r-Ricâl` arasında yer almaktadır. Cilt VII Şahıs Dizini maddeyi `185-186` sayfalarına yerleştirirken (TR 388 / PDF 408), Cilt VII Kitap Dizini s. 186'da geçen bir eserin son hecesi olan `...cûm (el-Müsebbihi) 186` kaydını muhafaza etmektedir (TR 411 / PDF 431).",
       "dayanak_turu": "GAS Ana Madde & Dizin Kaydı",
-      "dayanak": "GAS VII, 10 [PDF 10], 185 [PDF 181 / TR 161] ve GAS VII Dizinleri [PDF 408, 409, 431 / TR 388, 389, 411]; GAS XVI, 377.",
-      "onculler": "GAS VII Arap Astrologları geleneği (İçindekiler diziliminde s. 158–160 [TR] aralığında Anonim Dekan Kitabı, İbn Ebi'r-Ricâl, el-Bîrûnî ve Ca‘fer el-Basrî ile aynı bölümde yer alır).",
+      "dayanak": "GAS VII, 10, 185 ve GAS VII Dizinleri [PDF 408, 409, 431 / TR 388, 389, 411]; GAS XVI, 377.",
+      "onculler": "GAS VII Arap Astrologları geleneği (İçindekiler diziliminde s. 158–160 aralığında Anonim Dekan Kitabı, İbn Ebi'r-Ricâl, el-Bîrûnî ve Ca‘fer el-Basrî ile aynı bölümde yer alır).",
       "ihtiyat_kaydi": "Tarama dosyasında GAS VII, 185 metni dipnot 2'deki `Sıralama` sözcüğünde kesildiği için, hemen devamındaki s. 186'da yer alan en az iki astroloji eserinin tam adları, içerikleri ve varsa yazma nüshaları tarama metninde görülmemektedir; yalnızca dizindeki `...cûm (el-Müsebbihi) 186` başlık parçası mevcuttur. Ayrıca GAS VII, 185'in üst kısmındaki burç/dekan listesi ve `Oxford, Marsh. 96` yazması bir önceki `Anonim dekan kitabı` maddesine ait olup el-Müsebbihî'ye ait değildir.",
       "sonraki_etki": "Sezgin'in hem Astroloji (GAS VII, 185–186) hem Edebiyat (GAS XVI, 377) ciltlerinde çapraz atıfla vurguladığı üzere, Fâtımî dönemi Mısır âlimleri arasında tarih ve edebiyatı astrolojiyle birleştiren önemli bir temsilci olarak kaydedilmiştir.",
       "gas": "GAS VII, 10, 185–186, TR 388, 389, 411; XVI, 377"
@@ -161,7 +161,7 @@
       "alan": "Şiir & Edebiyat Kuramı",
       "metin": "GAS II (Şiir) cildinin *K. Ebyâti'l-me‘ânî / Me‘âni'ş-şi‘r* kitapları dizisinde 31. sırada yer alan el-Müsebbihî, **K. et-Telvîh ve't-tasrîh fî me‘âni'ş-şi‘r ve gayrihî** adlı kapsamlı eseri kaleme almıştır (GAS II, 60; XVI, 378). [[ibn-hallikan|İbn Hallikân]]'ın (*Vefeyât*, I, 653) aktardığına göre bu eser **1.000 varaktan** oluşmaktaydı (GAS II, 60). Kitap, Cilt II Kitap Dizininde (PDF 789 / TR 773) ve Cilt XVII Kitap Dizininde (PDF 401 / TR 387) de müstakil olarak dizinlenmiştir.",
       "dayanak_turu": "Biyobibliyografik Kayıt",
-      "dayanak": "İbn Hallikân, Vefeyât, I, 653; GAS II, 60 [PDF 74 / TR 58], TR 773 [PDF 789]; GAS XVI, 378 (#4); GAS XVII Dizin, TR 387 [PDF 401].",
+      "dayanak": "İbn Hallikân, Vefeyât, I, 653; GAS II, 60, TR 773; GAS XVI, 378 (#4); GAS XVII Dizin, TR 387.",
       "onculler": "GAS II, 60'ta hemen öncesinde sıralanan *Me‘âni'ş-şi‘r* müellifleri: #28 [[ebu-ali-el-farisi|Ebû ‘Alî el-Fârisî]] (ö. 377/987), #29 [[ebu-hilal-el-askeri|Ebû Hilâl el-‘Askerî]] (*Dîvânü'l-me‘ânî*) ve #30 ‘Alî b. Muhammed İbn ‘Abdûs (muhtemelen 4./10. yy.).",
       "ihtiyat_kaydi": "Eserin günümüze ulaşan bir yazma nüshası GAS II, 60 ve XVI, 378'de belirtilmemektedir; 1.000 varaklık hacim bilgisi İbn Hallikân'ın (I, 653) rivayetine ('oluştuğu söyleniyor') dayanır. Cilt II Şahıs Dizinindeki [PDF 755 / TR 739] satırda komşu sütun kaydı olan `Muhammed el-Beyzak 615` ile OCR birleşmesi vardır.",
       "sonraki_etki": "GAS II, 60'ta kendisinden hemen sonra gelen #32 ‘Abdullâh b. Muhammed İbnü's-Sîd el-Batalyevsî (ö. 521/1127) ile birlikte klasik Arap şiir anlamları (*me‘âni'ş-şi‘r*) geleneğinin başlıca halkalarından biri olarak edebiyat tarihinde anılmıştır.",
@@ -175,7 +175,7 @@
       "metin": "GAS XVI, 377–378'de '6. Mısır' başlığı altında ele alınan el-Müsebbihî'nin edebiyat sahasındaki zengin üretimi altı başlık altında sıralanır: (1) İbn Hallikân (I, 653) ve İbn Sa‘îd (*el-Muğrib*, ed. Tallqvist, Leiden 1898, s. 98) tarafından anılan **Muhtâru'l-Eğânî ve me‘ânîhi**; (2) İbn Sa‘îd (*Muğrib*, ed. Z. M. Hasan, Kahire 1953, s. 266), el-Makrîzî (*Mukaffâ*, Leiden Or. 1366, 77a) ve Seyyid–Bianquis önsözü (Kahire 1978) üzerinden belgelenen **el-Hamme ... zikri mâ verede fi'l-hamâm**; (3) İbn Hallikân (I, 653), İbn Sa‘îd vd. tarafından **1.500 sayfa** hacminde olduğu bildirilen ve daha önce kulaklara çalınmamış garip haberler, şiirler ve nâdireleri içeren **Cevnetü'l-Mâşıta tedammenü garâ‘ib el-ahbâr ve'l-eş‘âr ve'n-nevâdir elletî lem yetekerrar murûruhâ ‘ale'l-esmâ’**; (4) GAS II, 60'a gönderme yapılan **et-Telvîh ve't-tasrîh fî me‘âni'ş-şi‘r**; (5) İbn Hallikân, İbn Sa‘îd vd. tarafından kaydedilen ve şarabı, şarap âletlerini, içki arkadaşlığını, vakitlerinin seçimini, çiçekleri, bahçeleri, meyveleri, ağaçları ve içki meclisi için seçilmiş mekânları tasvir eden **er-Râh ve'l-irtiyâh fî vasfi'ş-şerâb ve âlâtihi ve'n-nidâm ‘aleyhi ve ihtiyâr evkâtihi ve zikri'z-zehr ve'r-riyâd ve's-simâr ve'l-eşcâr ve'l-mezânni'l-muhtâra li şurbi'l-‘ukâr**; (6) İbn Sa‘îd tarafından belirtilen **el-Cev‘ân ve'l-‘uryân** (GAS XVI, 378).",
       "dayanak_turu": "Klasik Kaynak & Yazma Tanıklığı",
       "dayanak": "İbn Hallikân, Vefeyât, I, 653; İbn Sa‘îd, el-Muğrib (Tallqvist 1898, s. 98; Z. M. Hasan, Kahire 1953, s. 266); el-Makrîzî, Mukaffâ (Leiden yazması, Or. 1366, vr. 77a); A. F. Seyyid & Th. Bianquis, Ahbâru Mısr li'l-Müsebbihî önsözü, Kahire 1978; Th. Bianquis, EI² [EI-] VII, 650–652 (GAS XVI, 378).",
-      "onculler": "Mısır'daki Fâtımî saray ve edebiyat muhiti (GAS XVI İçindekiler, s. 350 [TR]: [[el-vezir-el-magribi|el-Vezîr el-Mağribî]] ile birlikte '6. Mısır' faslı).",
+      "onculler": "Mısır'daki Fâtımî saray ve edebiyat muhiti (GAS XVI İçindekiler, s. 350: [[el-vezir-el-magribi|el-Vezîr el-Mağribî]] ile birlikte '6. Mısır' faslı).",
       "ihtiyat_kaydi": "GAS XVI, 378'deki 2. madde başlığında `el-Hamme` ile `zikri mâ verede fi'l-hamâm` arasında tarama kaynaklı bir eksiklik ve sonunda `Bkz. fâ'.` ibaresi bulunmaktadır; ayrıca Cilt XVII Dizininde `...mâ' (el-Müsebbihî) XVI, 378` (PDF 387 / TR 238) ve `(el-Müsebbihî) XVI, 378` (PDF 386 / TR 223) satır sonu parçaları yer alır. Bu eserlerin hiçbiri için doğrudan müstakil bir yazma nüsha kaydı GAS XVI, 378'de verilmemiştir.",
       "sonraki_etki": "Eserler İbn Hallikân, İbn Sa‘îd ve el-Makrîzî (*Mukaffâ*) tarafından muhafaza edilip aktarılmış; modern dönemde Tallqvist, Z. M. Hasan, A. F. Seyyid ve Th. Bianquis'in neşir ve ansiklopedi çalışmalarına konu olmuştur (GAS XVI, 378).",
       "gas": "GAS XVI, 377–378; XVII, TR 223, 238, 380, 387"
@@ -187,9 +187,9 @@
       "alan": "Edeb",
       "metin": "GAS XVII (Edebiyat II), s. 227–228'de el-Mes‘ûdî ve İbn Zûlâk arasında yer alan müstakil maddesinde Fuat Sezgin, el-Müsebbihî'nin **'bir dizi edebiyat eseri'** yazdığını belirtir ve **'Edeb:'** alt başlığını açar (GAS XVII, 228). Gövde metninde 1. sırada İbn Sa‘îd tarafından belirtilen **el-Bahale ve'l-ekele** eseri yer alır (GAS XVII, 228). Tarama dosyasında sayfanın devamı bulunmamakla birlikte, Cilt XVII Kitap Dizini aynı sayfa grubuna (XVII, 228) ait **el-Kıvâm ve't-temâm** (PDF 397 / TR 300) ve müellif adıyla **Men sabar fe nâle'z-zafer** (PDF 454 / TR 440) eserlerini de el-Müsebbihî adına kaydetmektedir.",
       "dayanak_turu": "GAS Ana Madde & Kitap Dizini",
-      "dayanak": "GAS XVII, 227–228 [PDF 10, 229 / TR 215]; İbn Hallikân I, 653–654; Safedî, Vâfî IV, 7–8; İbn Sa‘îd, Muğrib (Tallqvist 1899, s. 96–99; önsöz s. 102–103); F. Saiyid & Th. Bianquis, Tome quarantième de la Chronique d'Égypte de Musabbiḥî [Musabbiṭi]..., Kahire 1978, Önsöz ‘ayn–gâf; GAS XVII Kitap Dizini [PDF 394, 397, 454 / TR 300, 380, 440].",
-      "onculler": "GAS XVII İçindekiler [PDF 10] düzeninde [[el-mesudi|el-Mes‘ûdî]] (s. 214–215) ve İbn Zûlâk / et-Temîmî (s. 215 [TR]) muhiti ile klasik Mısır edebî nesir ve edep geleneği.",
-      "ihtiyat_kaydi": "GAS XVII, 228 [PDF 229] metni `1. - el-Bahale ve'l-ekele` maddesiyle sonlanmaktadır; devam sayfaları taramada yer almadığı için *el-Kıvâm ve't-temâm* ve *Men sabar fe nâle'z-zafer* eserlerinin madde numaraları ve klasik kaynak atıfları yalnızca Cilt XVII Kitap Dizini üzerinden saptanabilmektedir. Ayrıca GAS XVII, 228 başındaki `(ö. 366/977)` ifadesi açık bir basım/çeviri sehvi olup doğrusu doğum 366/977, vefat 420/1029'dur.",
+      "dayanak": "GAS XVII, 227–228; İbn Hallikân I, 653–654; Safedî, Vâfî IV, 7–8; İbn Sa‘îd, Muğrib (Tallqvist 1899, s. 96–99; önsöz s. 102–103); F. Saiyid & Th. Bianquis, Tome quarantième de la Chronique d'Égypte de Musabbiḥî [Musabbiṭi]..., Kahire 1978, Önsöz ‘ayn–gâf; GAS XVII Kitap Dizini [PDF 394, 397, 454 / TR 300, 380, 440].",
+      "onculler": "GAS XVII İçindekiler [PDF 10] düzeninde [[el-mesudi|el-Mes‘ûdî]] (s. 214–215) ve İbn Zûlâk / et-Temîmî (s. 215) muhiti ile klasik Mısır edebî nesir ve edep geleneği.",
+      "ihtiyat_kaydi": "GAS XVII, 228 metni `1. - el-Bahale ve'l-ekele` maddesiyle sonlanmaktadır; devam sayfaları taramada yer almadığı için *el-Kıvâm ve't-temâm* ve *Men sabar fe nâle'z-zafer* eserlerinin madde numaraları ve klasik kaynak atıfları yalnızca Cilt XVII Kitap Dizini üzerinden saptanabilmektedir. Ayrıca GAS XVII, 228 başındaki `(ö. 366/977)` ifadesi açık bir basım/çeviri sehvi olup doğrusu doğum 366/977, vefat 420/1029'dur.",
       "sonraki_etki": "GAS XVII Şahıs Dizini [PDF 368 / TR 354] ve Kitap Dizini aracılığıyla el-Müsebbihî'nin *Edeb* külliyatının bibliyografik bütünlüğü belgelenmiştir.",
       "gas": "GAS XVII, 227–228, TR 300, 325, 354, 380, 440"
     },
@@ -204,7 +204,7 @@
       "onculler": "Mısır ve Nil coğrafyası geleneğinde [[ibn-iyas|İbn İyâs]] maddesinde (GAS XIV, 524) birlikte anılan ‘Umer b. Muhammed el-Kindî (*Ahbâru Mısr*), İbn Zûlâk (*Târîhu Mısr*), ‘Abdullâh b. Ahmed el-Üsvânî (*Ahbâru'n-Nûbe*) ve [[el-biruni|el-Bîrûnî]] (*Tahdîd*) gibi kaynaklar.",
       "ihtiyat_kaydi": "Tarama JSON dosyasında Cilt XIV PDF 475 ve 479 teknik olarak `dizin_mi: true` işaretlenmişse de bunlar Cilt XIV'ün 519–520 ve 524. sayfalarına ait gövde metinleridir (Nitekim Cilt XV Dizin [TR 255, 297] de bunları `XIV, 519, 524` şeklinde dizinler). *Mebde'u'n-Nîl*'in hangi müellifin 4. eseri olduğu tarama kesitinde görülmemekte olup el-Müsebbihî'nin haritayı bizzat çizdiği değil, eser tarafından iktibas edildiği açıkça belirtilmektedir.",
       "sonraki_etki": "el-Müsebbihî'nin Mısır tarih ve coğrafyasına dair kayıtları 9./15. yüzyılda [[ibn-iyas|İbn İyâs]]'ın kozmografyasına ve H. 11. yüzyıl nüshası günümüze ulaşan Nil kaynakları haritalı *Mebde'u'n-Nîl* risalesine kadar ulaşmıştır (GAS XIV, 519–520, 524).",
-      "gas": "GAS XIV, 519–520, 524 [PDF 475, 479 / TR 459, 463]; XV, TR 255, 278, 297"
+      "gas": "GAS XIV, 519–520, 524; XV, TR 255, 278, 297"
     }
   ],
   "kuramsal_kopus": [
@@ -236,7 +236,7 @@
       "kod": "GAS XIV · Mebde'u'n-Nîl (s. 519–520)",
       "yazma": "Londra, British Library, Or. 1535 (vr. 6–15, H. 11. yy.; Cat. Suppl., s. 750, No. 1198; ‘A. Guneym, el-Mahtûtâtü'l-cuğrâfiyye, s. 49–50)",
       "aciklama": "Nil kaynaklarını gösteren bir harita içeren *4. — Mebde'u'n-Nîl* eseri içinde el-İdrîsî, el-Câhiz'in *K. el-Emsâr*'ı, İbn Vasîf Şâh ve el-Kazvînî ile birlikte el-Müsebbihî de iktibas edilen kaynaklar arasında anılmaktadır.",
-      "gas": "GAS XIV, 519–520 [PDF 475 / TR 459]"
+      "gas": "GAS XIV, 519–520"
     }
   ],
   "iliskiler": [
@@ -327,8 +327,8 @@
       "tur": "Aynı Bölge / Dönem Tasnifi (Mısır)",
       "kategori": "aile-ogrenci",
       "alan": "Edebiyat",
-      "ozet": "GAS XVI İçindekiler bölümünde [PDF 13 / TR 350] '6. Mısır' başlığı altında art arda (s. 341 ve 342 [TR]) tasnif edilen Mısır edebiyat muhiti temsilcileridir.",
-      "gas": "GAS XVI, PDF 13 [TR 350]"
+      "ozet": "GAS XVI İçindekiler bölümünde [PDF 13 / TR 350] '6. Mısır' başlığı altında art arda (s. 341 ve 342) tasnif edilen Mısır edebiyat muhiti temsilcileridir.",
+      "gas": "GAS XVI, PDF 13"
     },
     {
       "hedef": "ebu-ali-el-farisi",
@@ -355,7 +355,7 @@
       "kategori": "oncul",
       "alan": "Coğrafya",
       "ozet": "Nil kaynaklarını gösteren haritayı içeren *Mebde'u'n-Nîl* (Brit. Libr. Or. 1535) eserinde *K. el-Emsâr*'ı el-Müsebbihî, el-İdrîsî, İbn Vasîf Şâh ve el-Kazvînî ile birlikte iktibas edilen kaynaklar arasında sayılır.",
-      "gas": "GAS XIV, 519–520 [PDF 475 / TR 459]"
+      "gas": "GAS XIV, 519–520"
     }
   ],
   "eserler": [
@@ -381,7 +381,7 @@
       "ozet": "GAS II, 60'ta *K. Ebyâti'l-me‘ânî / Me‘âni'ş-şi‘r* literatürünün 31. eseri olarak kaydedilir; İbn Hallikân (I, 653)'a göre 1.000 varaktan oluştuğu söylenir. GAS XVI, 378'de 4. madde olarak GAS II, 60'a gönderme yapılarak anılır ve hem Cilt II hem Cilt XVII Kitap Dizininde kaydedilir.",
       "nushalar": [],
       "nesir_tercume": "Klasik kayıt: İbn Hallikân I, 653 (GAS II, 60).",
-      "gas": "GAS II, 60, TR 773 [PDF 789]; XVI, 378; XVII, TR 387 [PDF 401]"
+      "gas": "GAS II, 60, TR 773; XVI, 378; XVII, TR 387"
     },
     {
       "no": 3,
@@ -432,7 +432,7 @@
       "ozet": "GAS XVI, 378'de 6. eser olarak yer alır; İbn Sa‘îd tarafından belirtilmektedir. Cilt XVII Kitap Dizininde (PDF 394 / TR 380) `el-Cev'ân ve'l-'uryân (el-Müsebbihî) XVI,` şeklinde dizinlenmiştir.",
       "nushalar": [],
       "nesir_tercume": "Klasik kayıt: İbn Sa‘îd (GAS XVI, 378).",
-      "gas": "GAS XVI, 378; XVII, TR 380 [PDF 394]"
+      "gas": "GAS XVI, 378; XVII, TR 380"
     },
     {
       "no": 8,
@@ -442,7 +442,7 @@
       "ozet": "GAS XVII, 228'de [PDF 229 / TR 215] 'Edeb:' başlığı altında 1. eser olarak yer alır; İbn Sa‘îd tarafından belirtilmiştir. Cilt XVII Kitap Dizininde (PDF 394 / TR 380) `el-Bahale ve'l-ekele (el-Müsebbihî) XVII,` şeklinde dizinlenir.",
       "nushalar": [],
       "nesir_tercume": "Klasik kayıt: İbn Sa‘îd (GAS XVII, 228).",
-      "gas": "GAS XVII, 228 [PDF 229 / TR 215], TR 380 [PDF 394]"
+      "gas": "GAS XVII, 228, TR 380"
     },
     {
       "no": 9,
@@ -452,7 +452,7 @@
       "ozet": "GAS XVII Kitap Dizininde (PDF 397 / TR 300) `el-Kıvâm ve t-temâm (el-Müsebbihi) XVII,` şeklinde kayıtlıdır. Cilt XVII, 228'in devam sayfası tarama dosyasında yer almadığından klasik kaynak atfı ve yazma durumu taramadan doğrulanamamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XVII, 228 [Dizin PDF 397 / TR 300]"
+      "gas": "GAS XVII, 228"
     },
     {
       "no": 10,
@@ -462,7 +462,7 @@
       "ozet": "GAS XVII Kitap Dizininde (PDF 454 / TR 440) `Men şabar fe nâle'z-zafer (el-Müsebbihî)` şeklinde kayıtlıdır. Gövde metni GAS XVII, 228'in taramada eksik olan devam sayfasında kaldığından klasik kaynak atfı ve yazma durumu taramadan doğrulanamamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XVII, 228 [Dizin PDF 454 / TR 440]"
+      "gas": "GAS XVII, 228"
     },
     {
       "no": 11,
@@ -473,7 +473,7 @@
       "ozet": "GAS VII, 185'te el-Müsebbihî'nin 'en az iki geniş kapsamlı astroloji eserini kaleme aldı'ğı belirtilmekte, ancak gövde metni dipnot 2'deki `Sıralama` kelimesinde kesilmektedir. Cilt VII Kitap Dizini (PDF 431 / TR 411) ise s. 186'ya atıfla `cûm (el-Müsebbihi) 186` başlık sonu parçasını kaydetmektedir. Tarama dosyasında s. 186 bulunmadığından eserin tam adı ve yazma durumu doğrulanamamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 185–186, TR 388, 411 [PDF 181, 408, 431]"
+      "gas": "GAS VII, 185–186, TR 388, 411"
     },
     {
       "no": 12,
@@ -483,7 +483,7 @@
       "ozet": "Fuat Sezgin GAS VII, 185'te el-Müsebbihî'nin 'en az iki geniş kapsamlı astroloji eserini kaleme aldı'ğını açıkça bildirmektedir. Metin s. 185'te kesildiği ve s. 186 tarama dosyasında yer almadığı için bu ikinci astroloji eserinin başlığı ve yazma nüsha kaydı taramadan tespit edilememektedir.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 185–186 [PDF 181, 408]"
+      "gas": "GAS VII, 185–186"
     }
   ],
   "nusha_dagilimi": [
@@ -506,7 +506,7 @@
       "ulke": "Birleşik Krallık",
       "sayi": 1,
       "kutuphaneler": "British Library, Or. 1535 (vr. 6–15, H. 11. yy.; Cat. Suppl., s. 750, No. 1198) — [Dolaylı iktibas yazması: Nil kaynakları haritasını içeren *Mebde'u'n-Nîl* eserinde el-Müsebbihî'nin iktibas edildiği nüsha]",
-      "gas": "GAS XIV, 519–520 [PDF 475]"
+      "gas": "GAS XIV, 519–520"
     }
   ],
   "kaynakca": {
@@ -557,7 +557,7 @@
         "eser": "Mebde'u'n-Nîl (British Library, Or. 1535, vr. 6–15, H. 11. yy.)",
         "nitelik": "Haritalı Coğrafya İktibası",
         "bilgi": "Nil kaynaklarını gösteren haritayı içeren ve el-İdrîsî, el-Câhiz (*K. el-Emsâr*), İbn Vasîf Şâh ve el-Kazvînî ile birlikte el-Müsebbihî'yi iktibas eden yazma eser.",
-        "gas": "GAS XIV, 519–520 [PDF 475 / TR 459]"
+        "gas": "GAS XIV, 519–520"
       }
     ],
     "nesir_tercume": [
@@ -594,7 +594,7 @@
       {
         "eser": "‘A. Guneym, el-Mahtûtâtü'l-cuğrâfiyye, s. 49–50",
         "konu": "el-Müsebbihî'nin de iktibas edildiği *Mebde'u'n-Nîl* yazması (Brit. Libr. Or. 1535) üzerine inceleme",
-        "gas": "GAS XIV, 519–520 [PDF 475]"
+        "gas": "GAS XIV, 519–520"
       }
     ],
     "kataloglar": [
@@ -616,7 +616,7 @@
       {
         "eser": "British Library Catalogue Supplement, s. 750, No. 1198 (Or. 1535, vr. 6–15, H. 11. yy.)",
         "kapsam": "el-Müsebbihî'yi iktibas eden *Mebde'u'n-Nîl* yazmasının katalog kaydı",
-        "gas": "GAS XIV, 519–520 [PDF 475]"
+        "gas": "GAS XIV, 519–520"
       },
       {
         "eser": "ez-Ziriklî, el-A‘lâm, VII, 140",
@@ -641,7 +641,7 @@
     {
       "baslik": "GAS XVII, 228'deki Vefat Tarihi Sehvi (`ö. 366/977` → Doğum: 366/977, Vefat: 420/1029)",
       "tur": "Tashih & Kronoloji",
-      "ozet": "GAS XVII, 228 [PDF 229 / TR 215]'de `ʿİzzü'l-Mülk el-Muḫtâr Muḥammed b. ʿUbeydullâh b. Aḥmed (ö. 366/977, bkz. GAS XVI, 377)` şeklinde yer alan vefat tarihi açık bir basım/çeviri sehvidir. Zira atıf yapılan GAS XVI, 377 ile birlikte GAS II, 60 ve VII, 185, 366/977 yılının el-Müsebbihî'nin doğum yılı, 420/1029 yılının ise ölüm yılı olduğunu kesin biçimde kaydetmektedir.",
+      "ozet": "GAS XVII, 228'de `ʿİzzü'l-Mülk el-Muḫtâr Muḥammed b. ʿUbeydullâh b. Aḥmed (ö. 366/977, bkz. GAS XVI, 377)` şeklinde yer alan vefat tarihi açık bir basım/çeviri sehvidir. Zira atıf yapılan GAS XVI, 377 ile birlikte GAS II, 60 ve VII, 185, 366/977 yılının el-Müsebbihî'nin doğum yılı, 420/1029 yılının ise ölüm yılı olduğunu kesin biçimde kaydetmektedir.",
       "gas": "GAS II, 60; VII, 185; XVI, 377; XVII, 228"
     },
     {
@@ -659,24 +659,24 @@
     {
       "baslik": "Tarama Sayfa Kesintileri ve Metin Eksikleri (GAS VII, 186; XVI, 378; XVII, 228)",
       "tur": "Metin & Tarama İhtiyatı",
-      "ozet": "GAS VII, 185 [PDF 181] metni dipnot 2'deki `Sıralama` kelimesinde kesilmekte ve astroloji eserlerinin anlatıldığı s. 186 taramada yer almamaktadır (yalnızca Dizin PDF 431'de `...cûm (el-Müsebbihi) 186` görülür). GAS XVII, 228 [PDF 229] da `1. - el-Bahale ve'l-ekele` maddesinden sonra kesilmekte, *el-Kıvâm ve't-temâm* ile *Men sabar fe nâle'z-zafer* yalnızca Cilt XVII Kitap Dizininden tespit edilmektedir. Ayrıca GAS XVI, 378'de 2. madde `el-Hamme ... zikri mâ verede fi'l-hamâm` başlığında kesinti ve sonunda `Bkz. fâ'.` notu ile Cilt XVII Dizin [PDF 386, 387]'de XVI, 378'e giden satır sonu parçaları bulunmaktadır.",
-      "gas": "GAS VII, 185–186 [PDF 181, 431]; XVI, 378; XVII, 228 [PDF 229, 386, 387, 397, 454]"
+      "ozet": "GAS VII, 185 metni dipnot 2'deki `Sıralama` kelimesinde kesilmekte ve astroloji eserlerinin anlatıldığı s. 186 taramada yer almamaktadır (yalnızca Dizin PDF 431'de `...cûm (el-Müsebbihi) 186` görülür). GAS XVII, 228 da `1. - el-Bahale ve'l-ekele` maddesinden sonra kesilmekte, *el-Kıvâm ve't-temâm* ile *Men sabar fe nâle'z-zafer* yalnızca Cilt XVII Kitap Dizininden tespit edilmektedir. Ayrıca GAS XVI, 378'de 2. madde `el-Hamme ... zikri mâ verede fi'l-hamâm` başlığında kesinti ve sonunda `Bkz. fâ'.` notu ile Cilt XVII Dizin [PDF 386, 387]'de XVI, 378'e giden satır sonu parçaları bulunmaktadır.",
+      "gas": "GAS VII, 185–186; XVI, 378; XVII, 228"
     },
     {
       "baslik": "Yanlış Eşleşme, Üstbilgi Kayması ve Çift Sütun OCR Birleşmeleri",
       "tur": "Arama & OCR Ayıklaması",
-      "ozet": "Cilt I, 566 ve TR 620'deki `ehli'z-zeyği mine'l-müşebbihîn` kaydı el-İmâm el-Hâdî'ye ait bir kelâm eseridir. GAS VII, 185 [PDF 181] sayfa üstbilgisi `EL-MÜSEBBİHİ` olmasına karşın sayfanın üst kısmındaki burç/dekan bölümü (`Oxford, Marsh. 96... EZG.`) önceki `Anonim dekan kitabı` maddesine aittir. Ayrıca Cilt II (TR 739: `Muhammed el-Beyzak 615`), Cilt VII (TR 394: `İbn Ebi's-Serh 381`) ve Cilt XV (TR 255: `el-Verrâk 260 n.`, `İbn Rüşeyd XV, 157-158`) dizin satırlarında çift sütunlu OCR birleşmesi mevcuttur.",
+      "ozet": "Cilt I, 566 ve TR 620'deki `ehli'z-zeyği mine'l-müşebbihîn` kaydı el-İmâm el-Hâdî'ye ait bir kelâm eseridir. GAS VII, 185 sayfa üstbilgisi `EL-MÜSEBBİHİ` olmasına karşın sayfanın üst kısmındaki burç/dekan bölümü (`Oxford, Marsh. 96... EZG.`) önceki `Anonim dekan kitabı` maddesine aittir. Ayrıca Cilt II (TR 739: `Muhammed el-Beyzak 615`), Cilt VII (TR 394: `İbn Ebi's-Serh 381`) ve Cilt XV (TR 255: `el-Verrâk 260 n.`, `İbn Rüşeyd XV, 157-158`) dizin satırlarında çift sütunlu OCR birleşmesi mevcuttur.",
       "gas": "GAS I, 566, TR 620; II, TR 739; VII, 185, TR 394; XV, TR 255"
     }
   ],
   "gas_dizin": [
     {
-      "gas": "I, 566 [PDF 559, 873 / TR 541, 620] (Biçimsel Eşleşme — İlgisiz)",
+      "gas": "I, 566 (Biçimsel Eşleşme — İlgisiz)",
       "bolum": "İslami İlimler — Kelâm (el-İmâm el-Hâdî)",
       "icerik": "DİKKAT: `K. er-Red ‘alâ ehli'z-zeyği mine'l-müşebbihîn` eserindeki *müşebbihîn* sözcüğü sebebiyle taramaya girmiştir; el-Müsebbihî'ye ait değildir. (Gerçek Cilt I bağı: GAS VII, 185 dn. 2'de Mısır yerel tarihleri için GAS I, 360'a ek atıf yapılır.)"
     },
     {
-      "gas": "II, 60 [PDF 74 / TR 58]",
+      "gas": "II, 60",
       "bolum": "Şiir — K. Ebyâti'l-me‘ânî / Me‘âni'ş-şi‘r Kitapları (#31)",
       "icerik": "Muhammed b. ‘Ubeydullâh el-Müsebbihî'nin (ö. 420/1029) *K. et-Telvîh ve't-tasrîh fî me‘âni'ş-şi‘r ve gayrihî* eseri (1000 varak, İbn Hallikân I, 653)."
     },
@@ -686,7 +686,7 @@
       "icerik": "Şahıs dizini: `Muḥammed b. ‘Ubeydullâh el-Müsebbihî` [yan sütun OCR'si: Muḥammed el-Beyzak 615] (TR 739), `el-Müsebbihî bkz. Muḥammed b. ‘Ubeydullâh` (TR 740); Kitap dizini: `...gayrihî (el-Müsebbihî) 60` (TR 773)."
     },
     {
-      "gas": "VII, 185 [PDF 10, 181 / TR 161]",
+      "gas": "VII, 185",
       "bolum": "Astroloji — Arap Astrologları (Ana Madde) & İçindekiler",
       "icerik": "İçindekiler (PDF 10): Anonim dekan kitabı ile İbn Ebi'r-Ricâl arasında; Ana madde (s. 185): Harranlı, Mısır'a yerleşmiş üretken ve çok yönlü âlim (366/977–420/1029), en az iki geniş kapsamlı astroloji eseri; dn. 1 bibliyografya; dn. 2'de *Ahbâru Mısr* (Escurial 534/2, C. H. Becker/Biscker değerlendirmesi, metin 'Sıralama'da kesilir)."
     },
@@ -696,9 +696,9 @@
       "icerik": "`Muḥammed b. ‘Ubeydullâh b. Aḥmed el-Müsebbihi 185-186` (TR 388); `el-Müsebbihî bkz. Muḥammed b. ‘Ubeydullâh` (TR 389); `Aḫbâru Mıṣr ve fedâ‘ilihâ ve-‘acâ’ibihâ (el-Müsebbihi) 185` [yan sütun: İbn Ebi's-Serh 381] (TR 394); `...cûm (el-Müsebbihi) 186` (TR 411)."
     },
     {
-      "gas": "XIV, 519–520, 524 [PDF 475, 479 / TR 459, 463]",
+      "gas": "XIV, 519–520, 524",
       "bolum": "Beşeri Coğrafya I — Mebde'u'n-Nîl & İbn İyâs",
-      "icerik": "s. 519–520 [PDF 475]: Nil kaynaklarını gösteren haritalı *4. — Mebde'u'n-Nîl* (Brit. Libr. Or. 1535, vr. 6–15, H. 11. yy.) eserinin iktibas ettiği kaynaklar arasında el-Müsebbihî; s. 524 [PDF 479]: İbn İyâs'ın *Nüzhetü'l-ümem* / *Neşku'l-ezhâr* kozmografyasında kısmen kullandığı kaynaklar arasında el-Müsebbihî'nin *K. Ahbâru Mısr* adlı eseri."
+      "icerik": "s. 519–520: Nil kaynaklarını gösteren haritalı *4. — Mebde'u'n-Nîl* (Brit. Libr. Or. 1535, vr. 6–15, H. 11. yy.) eserinin iktibas ettiği kaynaklar arasında el-Müsebbihî; s. 524: İbn İyâs'ın *Nüzhetü'l-ümem* / *Neşku'l-ezhâr* kozmografyasında kısmen kullandığı kaynaklar arasında el-Müsebbihî'nin *K. Ahbâru Mısr* adlı eseri."
     },
     {
       "gas": "XV, Dizin [PDF 290, 292, 311 / TR 255, 278, 297]",
@@ -706,12 +706,12 @@
       "icerik": "`Muḥammed b. ‘Ubeydullâh b. Aḥmed el-Müsebbihî XIV, 519, 524` (TR 255); `el-Müsebbihî bkz. Muḥammed b. ‘Ubeydullâh` (TR 278); `K. Aḫbâri Mıṣr (el-Müsebbihî) XIV, 524` (TR 297)."
     },
     {
-      "gas": "XVI, 377–378 [PDF 13, 366 / TR 350, 342]",
+      "gas": "XVI, 377–378",
       "bolum": "Edebiyat I — 6. Mısır (Ana Madde) & İçindekiler",
-      "icerik": "İçindekiler (PDF 13 / TR 350): '6. Mısır' altında el-Vezîr el-Mağribî (341) ile birlikte el-Müsebbihî (342 [TR]); Ana madde (s. 377–378): Harranlı Ebû ‘Abdullâh el-Emîrü'l-Muhtâr ‘İzzülmülk, 366/977–420/1029, Mısır'da el-Hâkim Biemrillâh hizmeti, tarihçi/edip/astrolog (GAS VII, 185), 6 edebî eser ve Th. Bianquis EI² VII, 650–652."
+      "icerik": "İçindekiler (PDF 13 / TR 350): '6. Mısır' altında el-Vezîr el-Mağribî (341) ile birlikte el-Müsebbihî (342); Ana madde (s. 377–378): Harranlı Ebû ‘Abdullâh el-Emîrü'l-Muhtâr ‘İzzülmülk, 366/977–420/1029, Mısır'da el-Hâkim Biemrillâh hizmeti, tarihçi/edip/astrolog (GAS VII, 185), 6 edebî eser ve Th. Bianquis EI² VII, 650–652."
     },
     {
-      "gas": "XVII, 227–228 [PDF 10, 229 / TR 215]",
+      "gas": "XVII, 227–228",
       "bolum": "Edebiyat II — Edeb (Ana Madde) & İçindekiler",
       "icerik": "İçindekiler (PDF 10): el-Mes‘ûdî (214–215) ile İbn Zûlâk (215) arasında; Ana madde (s. 227–228): ‘İzzü'l-Mülk el-Muhtâr Muhammed b. ‘Ubeydullâh b. Ahmed (sehven 'ö. 366/977', bkz. GAS XVI, 377), eser listesi kaynakları (İbn Hallikân, Safedî, İbn Sa‘îd/Tallqvist, F. Saiyid & Th. Bianquis 1978), Edeb: `1. - el-Bahale ve'l-ekele` (devamı taramada kesik)."
     },
@@ -804,7 +804,7 @@
       "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
-      "ozet": "*Mebde'u'n-Nîl* (519–520 [PDF 475]): Nil haritalı eserde iktibas edilen kaynaklar arasında; İbn İyâs (524 [PDF 479]): *K. Ahbâru Mısr* kısmen kullanılmıştır"
+      "ozet": "*Mebde'u'n-Nîl* (519–520): Nil haritalı eserde iktibas edilen kaynaklar arasında; İbn İyâs (524): *K. Ahbâru Mısr* kısmen kullanılmıştır"
     },
     {
       "cilt": 15,

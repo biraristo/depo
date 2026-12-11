@@ -17,8 +17,8 @@
   "sablon_tipi": "polimat",
   "donem": "Erken Abbasî Dönemi (3./9. yüzyıl)",
   "yuzyil_hicri": 3,
-  "dogum": "213/828 (büyük ihtimalle Kûfe; GAS VIII, 161; XVI, TR 388; XVII, 94)",
-  "vefat": "276/889, Bağdat (GAS I, 48; VIII, 161; XVI, TR 388; XVII, 94)",
+  "dogum": "213/828 (büyük ihtimalle Kûfe; GAS VIII, 161; XVI, 429–430; XVII, 94)",
+  "vefat": "276/889, Bağdat (GAS I, 48; VIII, 161; XVI, 429–430; XVII, 94)",
   "sehirler": [
     "Kûfe",
     "Bağdat",
@@ -28,14 +28,14 @@
     "dogum_yeri": {
       "sehir": "Kûfe",
       "bolge": "Irak",
-      "gas": "GAS XVI, TR 388 (PDF 412); XVII, 94",
-      "not": "Büyük bir ihtimalle 213/828 yılında Kûfe'de doğmuştur (GAS XVI, TR 388; VIII, 161; XVII, 94)."
+      "gas": "GAS XVI, 429–430; XVII, 94",
+      "not": "Büyük bir ihtimalle 213/828 yılında Kûfe'de doğmuştur (GAS XVI, 429–430; VIII, 161; XVII, 94)."
     },
     "olum_yeri": {
       "sehir": "Bağdat",
       "bolge": "Irak",
-      "gas": "GAS VIII, 161; XVI, TR 388",
-      "not": "Vefat tarihine ilişkin farklı rivayetler bulunmakla birlikte Fuat Sezgin 276/889 yılında Bağdat'ta öldüğünü kaydeder (GAS VIII, 161; XVI, TR 388)."
+      "gas": "GAS VIII, 161; XVI, 429–430",
+      "not": "Vefat tarihine ilişkin farklı rivayetler bulunmakla birlikte Fuat Sezgin 276/889 yılında Bağdat'ta öldüğünü kaydeder (GAS VIII, 161; XVI, 429–430)."
     },
     "faaliyet_merkezleri": [
       {
@@ -43,7 +43,7 @@
         "bolge": "Irak",
         "rol": "Muhtemel doğum yeri",
         "donem": "213/828",
-        "gas": "GAS XVI, TR 388 (PDF 412)"
+        "gas": "GAS XVI, 429–430"
       },
       {
         "sehir": "Bağdat",
@@ -66,7 +66,7 @@
         "sehir": "Kûfe",
         "bolge": "Irak",
         "aciklama": "Büyük bir ihtimalle 213/828 yılında Kûfe'de dünyaya gelmesi.",
-        "gas": "GAS XVI, TR 388 (PDF 412)"
+        "gas": "GAS XVI, 429–430"
       },
       {
         "sira": 2,
@@ -87,7 +87,7 @@
         "sehir": "Bağdat",
         "bolge": "Irak",
         "aciklama": "Bağdat'ta filoloji, edebiyat, tarih, İslâmî ilimler ve doğa bilimleri sahalarında yoğun telif faaliyeti yürütmesi ve 276/889 yılında burada vefat etmesi.",
-        "gas": "GAS VII, 350; VIII, 161; XVI, TR 388"
+        "gas": "GAS VII, 350; VIII, 161; XVI, 429–430"
       }
     ]
   },
@@ -198,10 +198,10 @@
     }
   ],
   "biyografi": [
-    "Tam adı Ebû Muhammed ‘Abdullâh b. Müslim b. Kuteybe ed-Dîneverî olan İbn Kuteybe (GAS III, 376; VII, 350; VIII, 289; IX, 154; XVI, 34, 206, 320; XVII, 94), bazı klasik kaynaklarda ve yazma kolofonlarında Arap âlimlerinin nispet türetme alışkanlığına uygun olarak el-Kuteybî şeklinde de anılmaktadır (GAS VIII, 261, Dizin; XV, 48 dn. 2). Fuat Sezgin'in aktardığı kayıtlara göre 213/828 yılında, büyük bir ihtimalle Kûfe'de dünyaya gelmiştir (GAS VII, 350; VIII, 161; IX, 154; XVI, TR 388; XVII, 94). GAS XVI, 19'da adı sehven 'Muhammed b. Müslim İbn Kuteybe' şeklinde basılmış olsa da külliyatın bütününde künyesi ve ismi Ebû Muhammed ‘Abdullâh b. Müslim b. Kuteybe ed-Dîneverî olarak sabittir.",
+    "Tam adı Ebû Muhammed ‘Abdullâh b. Müslim b. Kuteybe ed-Dîneverî olan İbn Kuteybe (GAS III, 376; VII, 350; VIII, 289; IX, 154; XVI, 34, 206, 320; XVII, 94), bazı klasik kaynaklarda ve yazma kolofonlarında Arap âlimlerinin nispet türetme alışkanlığına uygun olarak el-Kuteybî şeklinde de anılmaktadır (GAS VIII, 261, Dizin; XV, 48 dn. 2). Fuat Sezgin'in aktardığı kayıtlara göre 213/828 yılında, büyük bir ihtimalle Kûfe'de dünyaya gelmiştir (GAS VII, 350; VIII, 161; IX, 154; XVI, 429–430; XVII, 94). GAS XVI, 19'da adı sehven 'Muhammed b. Müslim İbn Kuteybe' şeklinde basılmış olsa da külliyatın bütününde künyesi ve ismi Ebû Muhammed ‘Abdullâh b. Müslim b. Kuteybe ed-Dîneverî olarak sabittir.",
     "Yüksek tahsilini Bağdat'ta tamamlayan İbn Kuteybe'nin eğitiminde ve ilmî şahsiyetinin şekillenmesinde başlıca hocaları olarak [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]] (ö. 255/869), [[er-riyasi|er-Riyâşî]] (Ebü'l-Fadl el-‘Abbâs b. el-Ferec) ve [[ishak-b-ibrahim-el-mevsili|İshâk b. İbrâhîm el-Mevsılî]] belirleyici rol oynamıştır (GAS VIII, 161). Hocası Ebû Hâtim es-Sicistânî ile kurduğu yakın ilmî temasın somut bir göstergesi olarak, Ebû Hâtim'in İslâm öncesi Arap kabileleri ve yaşadıkları yerlere dair Cemâhîru'l-‘arab adlı eserinin bizzat İbn Kuteybe'nin kendi el yazısıyla (hattıyla) istinsah edilmiş bir nüshası daha sonra [[el-bekri|Ebû ‘Ubeyd el-Bekrî]] tarafından görülmüştür (GAS VIII, 94).",
     "İbn Kuteybe bir süreliğine Cibâl bölgesindeki Dînever şehrinde kadılık görevinde bulunmuş ve şöhret bulduğu 'ed-Dîneverî' nisbesini bu görevinden almıştır (GAS VIII, 161). Bununla birlikte ilmî kimliği ve eserlerinin teşekkül muhiti itibarıyla Bağdat çevresine mensup sayılmış; GAS külliyatında da sözlükbilim, dilbilgisi, meteoroloji/ulusal astronomi, şiir-tarih, antoloji ve eğitici-eğlendirici edebiyat ciltlerinin tamamında 'Bağdat' başlığı altında ele alınmıştır (GAS VII, 350; VIII, 161; IX, 154; XVI, 206, 320; XVII, 94–98).",
-    "Vefat tarihine dair kaynaklarda farklı rivayetler bulunmakla birlikte Fuat Sezgin, İbn Kuteybe'nin 276/889 yılında Bağdat'ta vefat ettiğini esas alır (GAS I, 48; VIII, 161; XVI, TR 388; XVII, 94). Oğlu [[ahmed-b-abdullah-b-kuteybe|Ahmed b. ‘Abdullâh b. Kuteybe]] de babasının ilmî mirasını nakledenler arasında yer almış ve İbnü'l-Merâğî (ö. 380/990 civarı) kendisinden rivayette bulunmuştur (GAS VIII, 181). Ayrıca İbn Kuteybe'nin Mısır'daki soyu ve doğrudan öğrencileri modern araştırmalara (G. Lecomte, 1962, 1963) konu olmuş; eserleri ise çok erken bir dönemden itibaren Doğu İslâm dünyasının yanı sıra Endülüs'te de (İbn Hayr'ın Fihrist'i ve Endülüslü şârihler üzerinden) geniş bir dolaşıma girmiştir (GAS VIII, 161–165; IX, 154, 158, 223, 247; XVII, 94, 97)."
+    "Vefat tarihine dair kaynaklarda farklı rivayetler bulunmakla birlikte Fuat Sezgin, İbn Kuteybe'nin 276/889 yılında Bağdat'ta vefat ettiğini esas alır (GAS I, 48; VIII, 161; XVI, 429–430; XVII, 94). Oğlu [[ahmed-b-abdullah-b-kuteybe|Ahmed b. ‘Abdullâh b. Kuteybe]] de babasının ilmî mirasını nakledenler arasında yer almış ve İbnü'l-Merâğî (ö. 380/990 civarı) kendisinden rivayette bulunmuştur (GAS VIII, 181). Ayrıca İbn Kuteybe'nin Mısır'daki soyu ve doğrudan öğrencileri modern araştırmalara (G. Lecomte, 1962, 1963) konu olmuş; eserleri ise çok erken bir dönemden itibaren Doğu İslâm dünyasının yanı sıra Endülüs'te de (İbn Hayr'ın Fihrist'i ve Endülüslü şârihler üzerinden) geniş bir dolaşıma girmiştir (GAS VIII, 161–165; IX, 154, 158, 223, 247; XVII, 94, 97)."
   ],
   "ilmi_sahsiyet": [
     "İbn Kuteybe, yalnızca bir filolog veya edebiyatçı olarak kalmamış; ilmî faaliyetlerini İslâm nazariyatı (tefsir, hadis, kelâm, fıkıh), tarih, edebiyat kuramı ve doğa bilimlerinin (zooloji, botanik/ziraat, ulusal meteoroloji ve astronomi) neredeyse tamamına yönelik genişletmiş çok yönlü bir ansiklopedisttir (GAS III, 376–377; IV, 344; VII, 350–351; VIII, 161; IX, 154; XVI, 34, 206). Bir âlim olarak onun en belirgin niteliği, edindiği geniş birikimi çağdaşlarının —özellikle kâtiplerin ve kültürlü çevrelerin— eğitim alanındaki pratik ihtiyaçlarını gidermek üzere sistemleştirmesi, edebiyata duyduğu çok yönlü ilgi ve ansiklopedik bilgisidir (GAS VIII, 161). Basra ve Kûfe temel gramer okulları karşısında dilbilgisi (nahiv) alanında ilk eklektik olarak kabul edilir (GAS VIII, 161; IX, İçindekiler).",
@@ -309,7 +309,7 @@
       "dayanak_turu": "Mevcut Eser",
       "dayanak": "K. ‘Uyûnü'l-ahbâr doğa tarihi ve tıp pasajları (C. Brockelmann 1900 neşri; E. Wiedemann 1915; L. Kopf & F. S. Bodenheimer, The Natural History Section, Paris–Leiden 1949; GAS III, 192–193, 208, 363, 376–377; IV, 317–318; V, PDF 211).",
       "onculler": "Cassianus Bassus (Sercîs b. Hiliyye tercümesi), Hintli hekim Menkeh ve anonim Hintçe eser, Teyâzuk (Künnâş), güvercinler kitabı müellifi (sâhibü'l-hamâm), Muhammed b. el-Cehm el-Bermekî ve Süfyân es-Sevrî'nin tabiat bilimi açıklamaları (GAS III, 193, 208, 363; IV, 317–318; V, PDF 211).",
-      "ihtiyat_kaydi": "GAS III, 376–377'de zooloji bölümü sebebiyle İbn Kuteybe'ye aidiyeti tartışılan K. el-Cerâsîm (ve içindeki asmalar/botanik bölümleri K. el-Kerm / K. en-Nahl ve'l-kerm — GAS IV, TR 300) GAS VIII, 258–259'da İbn Kuteybe'ye ait olmayan, adaşı Ebû Muhammed ‘Abdullâh b. Müslim'in eseri olarak kesinleştirilmiştir.",
+      "ihtiyat_kaydi": "GAS III, 376–377'de zooloji bölümü sebebiyle İbn Kuteybe'ye aidiyeti tartışılan K. el-Cerâsîm (ve içindeki asmalar/botanik bölümleri K. el-Kerm / K. en-Nahl ve'l-kerm — GAS IV, 335–336) GAS VIII, 258–259'da İbn Kuteybe'ye ait olmayan, adaşı Ebû Muhammed ‘Abdullâh b. Müslim'in eseri olarak kesinleştirilmiştir.",
       "sonraki_etki": "‘Uyûnü'l-ahbâr, erken Abbasî döneminde Hint tıbbının (Menkeh), Bizans ziraat literatürünün (Kustûs'un doğrudan Yunanca çevirisinin) ve kayıp zooloji/tıp metinlerinin (Teyâzuk, sâhibü'l-hamâm, Muhammed b. el-Cehm) günümüze taşınmasında eşsiz bir tanık işlevi görmüş; C. Brockelmann, E. Wiedemann, F. S. Bodenheimer ve L. Kopf'un bilim tarihi incelemelerine kaynaklık etmiştir (GAS III, 193, 208, 363, 376–377; IV, 318).",
       "gas": "GAS III, 192–193, 196, 208, 363, 376–377; IV, 317–318, 344; V, PDF 211"
     },
@@ -510,7 +510,7 @@
       "kategori": "oncul",
       "alan": "Sözlükbilim & Me‘ânî",
       "ozet": "İbn Kuteybe, K. et-Takfiye'sinde kelimeleri son kök harflerine göre sıralama yönteminde onu takip etmiş görünmektedir; İbnü'n-Nedîm'e göre İbn Kuteybe'nin kitabı daha büyük ve daha iyiydi. Me‘âni'ş-şi‘r türünde de çağdaşıdır.",
-      "gas": "GAS II, TR 57; VIII, 162, 171"
+      "gas": "GAS II, 59; VIII, 162, 171"
     },
     {
       "hedef": "ebu-hanife-ed-dineveri",
@@ -519,7 +519,7 @@
       "kategori": "polemik",
       "alan": "Filoloji, Tarih & Botanik",
       "ozet": "Aynı nisbeyi taşıyan çağdaşıdır; isnadsız edebiyatçı tarih yöntemini paylaşırlar. el-Mes‘ûdî (Mürûc III, 442), İbn Kuteybe'yi onun eserlerinden kaynak göstermeden alıntı yapıp kendine mal etmekle itham etmiştir.",
-      "gas": "GAS II, TR 96; VIII, 166, 170; XIV, 175–176"
+      "gas": "GAS II, 95; VIII, 166, 170; XIV, 175–176"
     },
     {
       "hedef": "muhammed-b-habib",

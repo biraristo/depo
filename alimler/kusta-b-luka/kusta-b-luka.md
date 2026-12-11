@@ -30,11 +30,11 @@ Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme 
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-İbn Cülcül ile İbn Ebî Usaybia’nın mahir bir hekim olarak anlattığı Kustâ, astronomi ve matematikte hem tercüman hem müellif olarak karşımıza çıkar. Günümüze gelen metinleri içinde tıp risalelerinin ağırlığı ile matematik çevirilerinin sonraki düzenlemeler içinde yaşaması, mirasının iki farklı aktarım yoludur. (GAS III, TR s. 236, PDF s. 258)
+İbn Cülcül ile İbn Ebî Usaybia’nın mahir bir hekim olarak anlattığı Kustâ, astronomi ve matematikte hem tercüman hem müellif olarak karşımıza çıkar. Günümüze gelen metinleri içinde tıp risalelerinin ağırlığı ile matematik çevirilerinin sonraki düzenlemeler içinde yaşaması, mirasının iki farklı aktarım yoludur. (GAS III, 269–271)
 
 ## Coğrafya ve seyahatler
 
@@ -44,7 +44,7 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe b
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -54,7 +54,7 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe b
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -68,7 +68,7 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe b
 
 **Dönem** 3./9. yüzyıl ve 4./10. yüzyıl başı
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ### Seyahat rotası
 
@@ -80,21 +80,21 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe b
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ## İlmî şahsiyeti
 
-Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi. İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir. (GAS V, TR s. 254, PDF s. 274)
+Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi. İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir. (GAS V, 285–286)
 
-Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir. Farklı başlıklar her zaman bağımsız telifler göstermez. (GAS VI, TR s. 156, PDF s. 172)
+Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir. Farklı başlıklar her zaman bağımsız telifler göstermez. (GAS VI, 180–181)
 
-Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, TR s. 157, PDF s. 173)
+Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, 181–183)
 
-Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir. Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez. (GAS III, TR s. 237, PDF s. 259)
+Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir. Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez. (GAS III, 271–272)
 
-Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, TR s. 137, PDF s. 157)
+Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, 153–154)
 
-Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir. Yazmayı istinsah eden kişi eserin müellifinden ayrılır. (GAS III, TR s. 238, PDF s. 260)
+Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir. Yazmayı istinsah eden kişi eserin müellifinden ayrılır. (GAS III, 272–273)
 
 ## Öne çıkan katkılar
 
@@ -104,7 +104,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
 
-**GAS atfı** GAS V, TR s. 254, PDF s. 274
+**GAS atfı** GAS V, 285–286
 
 ### Küresel usturlap öğretimi
 
@@ -112,7 +112,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.
 
-**GAS atfı** GAS VI, TR s. 156, PDF s. 172
+**GAS atfı** GAS VI, 180–181
 
 ## Bilim tarihine katkıları
 
@@ -126,7 +126,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 254, PDF s. 274 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
+**Dayanak** GAS V, 285–286 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
 
 **Öncüller** Geometrik cebir ve hesap geleneği.
 
@@ -134,7 +134,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Aynı risalenin ilave yazmaları VII. ciltte belirtilir.
 
-**GAS atfı** GAS V, TR s. 254, PDF s. 274
+**GAS atfı** GAS V, 285–286
 
 ### 2. Küresel usturlap öğretimi
 
@@ -146,7 +146,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 156, PDF s. 172 — Küresel usturlabın kullanımını ayrı bir metinde işledi.
+**Dayanak** GAS VI, 180–181 — Küresel usturlabın kullanımını ayrı bir metinde işledi.
 
 **Öncüller** Gök küresi ve usturlap geleneği.
 
@@ -154,7 +154,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Sezgin astronomi cildinde yazmaları bir araya getirir.
 
-**GAS atfı** GAS VI, TR s. 156, PDF s. 172
+**GAS atfı** GAS VI, 180–181
 
 ### 3. Mecistî öncesi astronomi öğretimi
 
@@ -166,7 +166,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 157, PDF s. 173 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
+**Dayanak** GAS VI, 181–183 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
 
 **Öncüller** Autolykos, Hypsikles, Aristarkhos ve Theodosios.
 
@@ -174,7 +174,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Çevirilerin bir kısmı sonraki düzenlemeler içinde korunmuştur.
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 4. Belirli koşullar için koruyucu hekimlik
 
@@ -186,7 +186,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, TR s. 237, PDF s. 259 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
+**Dayanak** GAS III, 271–272 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
 
 **Öncüller** Antik tıp ve tedbîr literatürü.
 
@@ -194,7 +194,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Meşhed ve İstanbul’daki tanıklar eserlerin bağımsız dolaşımını belgeler.
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 5. Heron’un mekaniğinin Arapça aktarımı
 
@@ -206,7 +206,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 137, PDF s. 157 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
+**Dayanak** GAS V, 153–154 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
 
 **Öncüller** Heron’un mekanik eseri, Pappos’taki Yunanca parçalar.
 
@@ -214,7 +214,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** İstanbul, Londra, Leiden ve başka koleksiyonlardaki nüshalar çevirinin dolaşımını belgeler.
 
-**GAS atfı** GAS V, TR s. 137, PDF s. 157
+**GAS atfı** GAS V, 153–154
 
 ### 6. Tıbbî ölçü ve ağırlıkların kaydı
 
@@ -226,7 +226,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, TR s. 238, PDF s. 260 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
+**Dayanak** GAS III, 272–273 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
 
 **Öncüller** Hekimlerin kullandığı ölçü ve tartı birimleri.
 
@@ -234,7 +234,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Ayasofya 3711’deki nüshayı İbnü’l-Baytâr istinsah etmiştir.
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ## Haritalar ve belgeler
 
@@ -246,7 +246,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ## İlmî ilişkiler
 
@@ -262,7 +262,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** [[el-kindi|Kindî]], Kustâ’nın Hypsikles tercümesini düzenledi. Tûsî bu metni yeniden ele aldı.
 
-**GAS atfı** GAS V, TR s. 130, PDF s. 150
+**GAS atfı** GAS V, 145–146
 
 ## Eserler
 
@@ -278,7 +278,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ### 2. Risâle fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ'
 
@@ -292,7 +292,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3724 · Tahran, Melik 4573/18
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ### 3. Kitâb fi'l-I'dâ'
 
@@ -306,7 +306,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ### 4. Fî illeti tûli’l-umr ve kısarihî
 
@@ -320,7 +320,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Berlin 6232
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 ### 5. Risâle fi'd-Dares
 
@@ -334,7 +334,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 6. Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ
 
@@ -348,7 +348,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 7. Risâle fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ
 
@@ -362,7 +362,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 8. Maḳāle fi'l-Vebâ
 
@@ -374,7 +374,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Şehid Ali 2103/1 (22 vr., h. 749) = ? K. fi'l-Vebâ' ve es- bâbihi, ya başkasına ait bazı kısımlar içerir ya da hatalı bir şekilde Kusṭâ'ya atfedilir; yazmadaki beyana göre bu yazı, Ḫârizm-Şâh Ebü'l-ʿAbbâs Meʾmûn b. Me' mûn'a ithaf edilmiştir, Bankipore IV, 15-17, No. 6 (14 vr., h. 1053), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 486)
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 9. Risâle Ji Hifzı ṣ-şıhha fis-sefer
 
@@ -386,7 +386,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Meşhed 5189 =? K. fi Hıfzı'ṣ-ṣıhha ve izâleti ʿl-marad, Bankipore IV, 17-18, No. 7 (19 vr., h. 11. yy.), K. fi Hızı'ṣ-ṣıhha ve izâleti'l-emrâd başlığıyla, Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 482)
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 10. Risâle fî tedbîri’l-beden
 
@@ -400,7 +400,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Tahran, Dânişgâh I, s. 12
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 11. Risâle fi's-Seher
 
@@ -414,7 +414,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Berlin 6357 · Tahran, Melik 6188
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 12. Kitâb fi'İleli'ş-şa'r
 
@@ -428,7 +428,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Tahran, Melik 6188
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 13. Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben
 
@@ -442,7 +442,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Tahran, Dânişgâh 5469
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 14. Kitâb fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi
 
@@ -454,7 +454,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Bıṭrîk el-Beṭârika'nın kâtibi Muḥammed b. Muḥammed için yazılmıştır, İst. Üniv. Ktp. A. 242/3 (vr. 40ª-62ᵇ, h. 1072, krş. Fihr: maht. III,2,31), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 459)
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### 15. Kitâb fi'l-Bâh
 
@@ -468,7 +468,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** İstanbul Üniversite Kütüphanesi A. 242/2
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 16. Kelâm fi'l-'aṭaş
 
@@ -482,7 +482,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Kahire, Dâr, ṭıbb 1781
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 17. Kitâb fi'l-Balgam ve ʿilelihi ve müdâvâtihî
 
@@ -494,7 +494,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** (bkz. İbn Ebî Uşaybi a I, 245), toplamda 70 bölümden oluşan 6 makālâtından ilki Ebü'l-Gıṭrîf el-Bıṭrîk için kaleme alınmıştır, München 805/1 (vr. 1-35, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 465); bundan iktibaslar, el-Hâvi I, 51, 53-54, V, 97-98, VIII, 60, 202, IX, 28, XI, 252- 253, 294, XVI, 96, 150'de
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 18. Maḳāle fi'd-Dem
 
@@ -506,7 +506,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** 40 bölüm halinde, Münih (vr. 35-53, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 466), ʿIlelü'd-dem başlığıyla el-Ḥâvî IV, 24, 45, 59, VI, 36, VII, 26, 76, XII, 77, 79, XV, 92, XVI, 231, XXI, 96' da zikredilir
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 19. Maḳāle fi'l-Mirrati'ş-şafrâ'
 
@@ -518,7 +518,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** 20 bölüm halinde, München 805 (vr. 53-76, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 468), el-Ḥâvî I, 213-215'te zikredilir
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 20. Maḳāle fi'l-Mirrati's-sevdâ'
 
@@ -532,7 +532,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Münih 805
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 21. Maḳāle fi'ştirâki t-ṭabâ'i'
 
@@ -546,7 +546,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Münih 805
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 22. Mürevvehât bi'l-edhân
 
@@ -560,7 +560,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Münih 805
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 23. Kitâb fi'l-Vezn ve'l-keyl
 
@@ -574,7 +574,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya 3711
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 24. Kitâb ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim
 
@@ -586,7 +586,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** kısmen fizyolojik meseleleri inceler, bkz. c. V
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 25. Kitâb fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi
 
@@ -600,7 +600,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Tahran, Melik 6188
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 26. Kitâb fi'l-Foşd
 
@@ -612,7 +612,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** 91 bölüm halinde, Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 472); el-Hâvi II, 77, XVI, 232 de zikredilir
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 27. Kitâb fî ʿIlleti'l-mevt füc'eten
 
@@ -624,7 +624,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, (bkz. Sbath, Fihris I, 58, No. 457); el-Hâvi VII, 21'de zikredilir
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 28. Risâle fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha
 
@@ -636,7 +636,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 449). [273]
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 29. Kitâb fî Terkîbi'l-'ayn ve ʿilelihâ
 
@@ -648,7 +648,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris 1,58, No.450)
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 30. Kitâb fi'l-Ağziye
 
@@ -660,7 +660,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 451), başlık İbn Ebî Uşaybi a I, 245'te şöyle geçiyor: K. fi'l-Agziye ʿalâ ṭarîḳi'l-kavânîni'l-külliyye, Bıṭrîk el-Beṭârika Ebû Gānim el-ʿAbbâs b. Sinbâṭ için yazılmıştır
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 31. Kitâb en-Nebiz ve şürbihi fil-velâ im
 
@@ -672,7 +672,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 452)
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 32. Kitâb el-Hammâm
 
@@ -684,7 +684,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 453), İbnü'l-Muṭrân Bustânü'l-eṭıbbâ" da bu eserden istifade etmiştir, bkz. RAAD 3/1923/7
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 33. Kitâb fi'l-Kuvve ve'd-da'f
 
@@ -696,7 +696,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 454)
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 34. Kitâb fi Da 'şâb
 
@@ -708,7 +708,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 455). Da fi'l-kalb, Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 456)
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 35. Fî da‘fi’l-kalb
 
@@ -720,7 +720,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ### 36. Fi’n-nabz
 
@@ -732,7 +732,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 37. Fi’n-nevm ve’r-rü’yâ
 
@@ -744,7 +744,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 38. Fi’l-hummeyât
 
@@ -756,7 +756,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 39. Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl
 
@@ -768,7 +768,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 40. Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd
 
@@ -780,7 +780,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 473)
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 41. Kitâb Ji Def i darari's-sümüm
 
@@ -792,7 +792,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 474)
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 42. Fî evcâi’l-mi‘de
 
@@ -804,7 +804,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 43. Fî evcâi’n-nikris
 
@@ -816,7 +816,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 44. Fî evcâi’l-üzün
 
@@ -828,7 +828,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 45. Fî evcâi’l-enf
 
@@ -840,7 +840,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 46. Kitâb fî Maradi ʿl-istiskä'
 
@@ -852,7 +852,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 480)
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 47. Kitâb fi'ş-Şudü'
 
@@ -864,7 +864,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 483)
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 48. Risâle fi Tertîbi kırâ'eti kütübi Câlînûs
 
@@ -876,7 +876,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** bkz. yk., s. 79
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 49. Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde
 
@@ -890,7 +890,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Tahran, Melik 6188
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 50. et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ
 
@@ -904,7 +904,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Tahran, Senâ 3190/37
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 51. el-Müdhal ilâ ʿilmi'ṭ-ṭıbb
 
@@ -918,7 +918,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Bursa, Haraççı 1120
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 52. Başlıksız tıp kitabı (Rampur)
 
@@ -932,7 +932,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Râmpûr I, 493
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 53. Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân
 
@@ -944,7 +944,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** K. fi'l-Cüzʾ ellezi la yetecezze fi hareketi ş-şiryân.
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 ### 54. Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn
 
@@ -958,7 +958,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Meşhed, Riḍâ 5288/4 · Londra, Ind. Off. 824/12
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 ### 55. el-Müdhal ile'l-hendese
 
@@ -972,7 +972,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Rabat, Melik 5829
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 ### 56. Diophantos’un Arithmetika tercümesi
 
@@ -984,7 +984,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Diophantus'un apıuntıyá eserinin tercümesi, bkz. yk., s. 179.
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 ### 57. Şükûkü Kitâbi Uklîdis
 
@@ -996,7 +996,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 ### 58. İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis
 
@@ -1008,7 +1008,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 ### 59. Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis
 
@@ -1020,7 +1020,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 ### 60. Küresel usturlap üzerine risale
 
@@ -1034,7 +1034,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Ayasofya, 2633 · Saray, III. Ahmet, 3475/1 · Saray, III. Ahmet, 3505/5 · Ayasofya, 2635/1 · Hamidiye, 1453/5 · Manisa, 6983 · Konya, Yusufağa, 6394/29 · Berlin, 5836 · Londra, Brit. Libr., Add., 9598/10 · Leiden, Or. 591/2 · Tahran, Dânişgâh 1971 · Tahran, A. Mehdevî, 503 · Kahire, Ḥalîm, mîkât 7 · Şam, Ẓâhiriyye, 4494 · Princeton, Un. Libr., 2789
 
-**GAS atfı** GAS VI, TR s. 156, PDF s. 172
+**GAS atfı** GAS VI, 180–181
 
 ### 61. Kitâb el-Mudhal ilâ ʿilmi'n-nücûm
 
@@ -1048,7 +1048,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Nüshalar** Oxford, Bodl., Seld., 3144/2
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 62. Risâle fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî
 
@@ -1060,7 +1060,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** "Ortalar" olarak adlandırılan Almagest'ten önce üzerinde çalışılması gereken kitaplar hakkında, es-Samav'el b. Yaḥyâ tarafından Keşf ʿavâri'l-müneccimîn' de 43ª alıntılanmaktadır
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 63. Aristarkhos, Cirmü’n-neyyireyn
 
@@ -1072,7 +1072,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** K. Cirmü'n-neyyireyn li-Aristarhis (bkz. yk., s. 75).
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 64. Autolykos, et-Tulû‘ ve’l-gurûb
 
@@ -1084,7 +1084,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** K.fi'ṭ-Ṭulü' ve'l-ğurûb li-Uṭûliküs (bkz. yk., s. 13).
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 65. Hypsikles, el-Metâli‘
 
@@ -1096,7 +1096,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** K. el-Maṭali ' li-Ibsiklevûs (bkz. yk., s. 80).
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 66. Theodosios, el-Eyyâm ve’l-leyâlî
 
@@ -1108,7 +1108,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** K. el-Eyyâm ve'l-leyâlî li-Sâûdusiyûs (bkz. yk., s. 81).
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 67. Theodosios, el-Mesâkin
 
@@ -1120,7 +1120,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** K. el-Mesâkin li-Sâûdusiyûs (bkz. yk., s. 81).
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### 68. Usûlü’l-hendese
 
@@ -1132,7 +1132,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** İbnü’n-Nedîm tercümanı Kustâ olarak kaydeder.
 
-**GAS atfı** GAS V, TR s. 71, PDF s. 91
+**GAS atfı** GAS V, 78–80
 
 ### 69. Elementler’e eklenen XIV. kitap
 
@@ -1144,7 +1144,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Kustâ’nın çevirisini Sâbit düzeltti. Arap matematikçileri kitabın Öklid’e aidiyetini kabul etmiyordu.
 
-**GAS atfı** GAS V, TR s. 86, PDF s. 106
+**GAS atfı** GAS V, 95–96
 
 ### 70. Elementler’e eklenen XV. kitap
 
@@ -1156,7 +1156,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** XIV. kitapla birlikte Sâbit’in tashihinden geçti. Tûsî iki kitabı aidiyet kaydıyla düzenlemesine aldı.
 
-**GAS atfı** GAS V, TR s. 86, PDF s. 106
+**GAS atfı** GAS V, 95–96
 
 ### 71. Heron, Ref‘ü’l-eskāl
 
@@ -1168,7 +1168,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Ağır yüklerin kaldırılması üzerine eseri Ebü’l-Abbâs Ahmed için çevirdi. Arapça metin, Yunancası büyük ölçüde kaybolan kitabın aktarımında başlıca tanıktır.
 
-**GAS atfı** GAS V, TR s. 137, PDF s. 157
+**GAS atfı** GAS V, 153–154
 
 ### 72. Theodosios, el-Üker
 
@@ -1180,7 +1180,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Kustâ üçüncü makalenin beşinci önermesine kadar çevirdi. Bir başka mütercim çalışmayı tamamladı, Sâbit bütün tercümeyi düzeltti.
 
-**GAS atfı** GAS V, TR s. 138, PDF s. 158
+**GAS atfı** GAS V, 154–155
 
 ### 73. Arşimet, el-Küre ve’l-üstuvâne
 
@@ -1192,7 +1192,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Kustâ’nın çevirisi Kalonymus b. Kalonymus’un İbranice tercümesiyle aktarılmıştır.
 
-**GAS atfı** GAS V, TR s. 116, PDF s. 136
+**GAS atfı** GAS V, 129–130
 
 ### 74. Sözde Plutarkhos, Placita philosophorum
 
@@ -1204,7 +1204,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** İbnü’n-Nedîm Kustâ’nın eseri çevirdiğini bildirir. Sezgin terim incelemesine dayanarak eldeki anonim tercümeyi Kustâ ile özdeşleştirmeye itiraz eder.
 
-**GAS atfı** GAS IV, TR s. 170, PDF s. 184
+**GAS atfı** GAS IV, 187–189
 
 ## Yazma nüshaların dağılımı
 
@@ -1258,7 +1258,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir.
 
-**GAS atfı** GAS V, TR s. 254, PDF s. 274
+**GAS atfı** GAS V, 285–286
 
 ### Küresel usturlap öğretimi
 
@@ -1266,7 +1266,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Farklı başlıklar her zaman bağımsız telifler göstermez.
 
-**GAS atfı** GAS VI, TR s. 156, PDF s. 172
+**GAS atfı** GAS VI, 180–181
 
 ### Mecistî öncesi astronomi öğretimi
 
@@ -1274,7 +1274,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır.
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ### Belirli koşullar için koruyucu hekimlik
 
@@ -1282,7 +1282,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez.
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 ### Heron’un mekaniğinin Arapça aktarımı
 
@@ -1290,7 +1290,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir.
 
-**GAS atfı** GAS V, TR s. 137, PDF s. 157
+**GAS atfı** GAS V, 153–154
 
 ### Tıbbî ölçü ve ağırlıkların kaydı
 
@@ -1298,7 +1298,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Yazmayı istinsah eden kişi eserin müellifinden ayrılır.
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 ## GAS’ta anılan kaynaklar
 
@@ -1310,89 +1310,89 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Bilgi** "Ortalar" olarak adlandırılan Almagest'ten önce üzerinde çalışılması gereken kitaplar hakkında, es-Samav'el b. Yaḥyâ tarafından Keşf ʿavâri'l-müneccimîn' de 43ª alıntılanmaktadır
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS III, TR s. 236, PDF s. 258
+**GAS atfı** GAS III, 269–271
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl · R. fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ' · K. fi'l-I'dâ' · Fî illeti tûli’l-umr ve kısarihî · Biyografi
 
-**GAS atfı** GAS III, TR s. 237, PDF s. 259
+**GAS atfı** GAS III, 271–272
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi'd-Dares · Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ · R. fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ · Maḳāle fi'l-Vebâ · R. Ji Hifzı ṣ-şıhha fis-sefer · Risâle fî tedbîri’l-beden · R. fi's-Seher · K. fi'İleli'ş-şa'r · Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben · K. fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi · Belirli koşullar için koruyucu hekimlik
 
-**GAS atfı** GAS III, TR s. 238, PDF s. 260
+**GAS atfı** GAS III, 272–273
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. fi'l-Bâh · Kelâm fi'l-'aṭaş · K. fi'l-Balgam ve ʿilelihi ve müdâvâtihî · Maḳāle fi'd-Dem · Maḳāle fi'l-Mirrati'ş-şafrâ' · Maḳāle fi'l-Mirrati's-sevdâ' · Maḳāle fi'ştirâki t-ṭabâ'i' · Mürevvehât bi'l-edhân · K. fi'l-Vezn ve'l-keyl · K. ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim · K. fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi · K. fi'l-Foşd · K. fî ʿIlleti'l-mevt füc'eten · R. fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha · K. fî Terkîbi'l-'ayn ve ʿilelihâ · K. fi'l-Ağziye · K. en-Nebiz ve şürbihi fil-velâ im · K. el-Hammâm · K. fi'l-Kuvve ve'd-da'f · K. fi Da 'şâb · Fî da‘fi’l-kalb · Tıbbî ölçü ve ağırlıkların kaydı
 
-**GAS atfı** GAS III, TR s. 239, PDF s. 261
+**GAS atfı** GAS III, 273–274
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Fi’n-nabz · Fi’n-nevm ve’r-rü’yâ · Fi’l-hummeyât · Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl · Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd · K. Ji Def i darari's-sümüm · Fî evcâi’l-mi‘de · Fî evcâi’n-nikris · Fî evcâi’l-üzün · Fî evcâi’l-enf · K. fî Maradi ʿl-istiskä' · K. fi'ş-Şudü' · R. fi Tertîbi kırâ'eti kütübi Câlînûs · Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde · et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ · el-Müdhal ilâ ʿilmi'ṭ-ṭıbb · Başlıksız tıp kitabı (Rampur) · Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân
 
-**GAS atfı** GAS V, TR s. 255, PDF s. 275
+**GAS atfı** GAS V, 286–287
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn · el-Müdhal ile'l-hendese · Diophantos’un Arithmetika tercümesi · Şükûkü Kitâbi Uklîdis · İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis · Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis
 
-**GAS atfı** GAS VI, TR s. 156, PDF s. 172
+**GAS atfı** GAS VI, 180–181
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Küresel usturlap üzerine risale · Küresel usturlap öğretimi
 
-**GAS atfı** GAS VI, TR s. 157, PDF s. 173
+**GAS atfı** GAS VI, 181–183
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. el-Mudhal ilâ ʿilmi'n-nücûm · R. fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî · Aristarkhos, Cirmü’n-neyyireyn · Autolykos, et-Tulû‘ ve’l-gurûb · Hypsikles, el-Metâli‘ · Theodosios, el-Eyyâm ve’l-leyâlî · Theodosios, el-Mesâkin · Mecistî öncesi astronomi öğretimi
 
-**GAS atfı** GAS V, TR s. 71, PDF s. 91
+**GAS atfı** GAS V, 78–80
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Usûlü’l-hendese
 
-**GAS atfı** GAS V, TR s. 86, PDF s. 106
+**GAS atfı** GAS V, 95–96
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Elementler’e eklenen XIV. kitap · Elementler’e eklenen XV. kitap
 
-**GAS atfı** GAS V, TR s. 137, PDF s. 157
+**GAS atfı** GAS V, 153–154
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Heron, Ref‘ü’l-eskāl · Heron’un mekaniğinin Arapça aktarımı
 
-**GAS atfı** GAS V, TR s. 138, PDF s. 158
+**GAS atfı** GAS V, 154–155
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Theodosios, el-Üker
 
-**GAS atfı** GAS V, TR s. 116, PDF s. 136
+**GAS atfı** GAS V, 129–130
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Arşimet, el-Küre ve’l-üstuvâne
 
-**GAS atfı** GAS IV, TR s. 170, PDF s. 184
+**GAS atfı** GAS IV, 187–189
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Sözde Plutarkhos, Placita philosophorum
 
-**GAS atfı** GAS V, TR s. 254, PDF s. 274
+**GAS atfı** GAS V, 285–286
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

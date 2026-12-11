@@ -254,7 +254,7 @@
       "onculler": "Luckey, Batlamyus'un Analemma'sının doğrudan esas alındığının kanıtlanamadığını belirtir. Rosenthal, K. fi's-Sınâ‘a el-‘uzmâ'nın doğrudan Almagest'e değil Theon'un giriş şerhine dayandığını, el-Kindî'nin yer çevresi (1° = 500 stadya, 360° = 18 myriad, çap ≈ 37.273 stadya) ve alan oranlarında (14:11:7, π = 22/7, kendi K. fi'l-Üker'ine atıfla) eklemeler yaptığını gösterir. Genç çağdaşı el-Mâhânî gnomonikte tasarı geometriden daha çok uzaklaşıp delil de sunmuştur.",
       "ihtiyat_kaydi": "Sezgin'e göre el-Kindî'nin Arap-İslam astronomi tarihindeki yerine dair elimizdeki veriler en az olanlardır; atmosferik kırılma bilgisi yalnızca kayıp bir eserden alıntılara dayanır.",
       "sonraki_etki": "el-Bîrûnî ayın uzaklığında Sinân b. el-Feth'i el-Kindî'ye yeğler; ancak usturlap yapımında Benû Mûsâ'ya katılarak el-Kindî'yi eleştiren el-Fergânî'yi İstî‘âbü'l-vücûh'ta kınar. Ayrıca Bîrûnî, el-Fergânî'nin el-Kâmil'inde Hâlid el-Merverrûdî ile el-Kindî'nin geliştirdiği özel azimutal projeksiyon metotlarının anıldığını bildirir. Dunes b. Temîm halkalı küre risalesinde, Levi ben Gerson ise Almagest eleştirisinde el-Kindî'yi kaynak alır. 5./11. yy. anonim 5. postula risalesi geometride harekete karşı çıkarken el-Kindî'yi alıntılar.",
-      "gas": "GAS V, 184–186, 197, 201, 255–259, 301, 394; VI, 23–24, 28–29, 53, 90, 147, 151–155, 196, 268; X, TR 101"
+      "gas": "GAS V, 184–186, 197, 201, 255–259, 301, 394; VI, 23–24, 28–29, 53, 90, 147, 151–155, 196, 268; X, 112"
     },
     {
       "no": 8,
@@ -280,7 +280,7 @@
       "onculler": "Anonim yazarın el-Kindî ve es-Serahsî'nin bu haritayı Batlamyus'un kitabında bulduklarına dair notu, Sezgin'e göre Me'mûn coğrafyasını Batlamyus'unki ile karıştırmasından kaynaklanır.",
       "ihtiyat_kaydi": "el-Kindî'nin K. fî Resmi'l-ma‘mûr eserinin Me'mûn coğrafyasının içeriğinden ne kadar uzaklaştığı sorusu Sezgin'e göre belki hiçbir zaman yanıtlanamayacaktır.",
       "sonraki_etki": "Daha önce M. Amari, A. Seippel, E. Fagnan, Y. Kamal ve L. Bagrow tarafından yanlışlıkla İbn Sa‘îd el-Mağribî'ye atfedilmişti. Marco Polo haritasındaki Asya ve Hint Okyanusu kısımları bu haritayla benzerlikler taşır. W. Fuchs, 1953'te bu haritayı tanıdıktan sonra Çin dünya haritalarındaki (Chu Ssû-Pên, Li Tsê-Min, 1402 Kore haritası) Afrika'nın üçgen şeklinin Arap harita geleneğine dayandığını ortaya koymuştur. Modern Geographers. Biobibliographical Studies projesinde İslam dünyasından seçilen beş coğrafyacıdan biridir.",
-      "gas": "GAS X, 136–137, 316, 323–324, 560, 563; XI, TR 563; XII, Harita 2; XIII, 242–244, 413–415; XIV, XVIII–XIX"
+      "gas": "GAS X, 136–137, 316, 323–324, 560, 563; XI, 607; XII, Harita 2; XIII, 242–244, 413–415; XIV, XVIII–XIX"
     },
     {
       "no": 10,
@@ -508,7 +508,7 @@
       "kategori": "polemik",
       "alan": "Astronomi & Coğrafya",
       "ozet": "el-Kâmil'de el-Kindî'nin projeksiyon metodunu anmakla birlikte usturlap eleştirisinde Benû Mûsâ'ya hak verdi.",
-      "gas": "GAS VI, 151, 154; X, TR 101"
+      "gas": "GAS VI, 151, 154; X, 112"
     },
     {
       "hedef": "el-biruni",
@@ -1131,7 +1131,7 @@
         "Oxford, Bodleiana, Pocock. 360 (vr. 46a, 67b, 86ab, 117a)"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VII, TR 345"
+      "gas": "GAS VII, 391–392"
     },
     {
       "no": 47,
@@ -2509,7 +2509,7 @@
         "eser": "el-Bîrûnî (ö. 440/1048 sonrası), el-Âsâr, et-Tefhîm, İfrâdü'l-makâl, İstî‘âbü'l-vücûh",
         "nitelik": "İktibas & Tenkit",
         "bilgi": "Ay uzaklığı, kocakarı soğukları, astroloji tablosu, usturlap savunusu, projeksiyon.",
-        "gas": "V, 258, 301; VI, 154, 268; VII, 132–133, 260; X, TR 101"
+        "gas": "V, 258, 301; VI, 154, 268; VII, 132–133, 260; X, 112"
       },
       {
         "eser": "Hamza el-İsfahânî (ö. 360/970 sonrası), et-Tenbîh ‘alâ hudûsi't-tashîf, s. 37",
@@ -2649,7 +2649,7 @@
         "eser": "F. Rosenthal, JAOS 76 (1956), s. 27–31 & Y. Y. Meskûnî (Bağdat 1964)",
         "dil": "İngilizce / Arapça",
         "konu": "R. fî Ehdâsi'l-cev ve İstanbul yazmaları",
-        "gas": "VI, TR 416; VII, 326"
+        "gas": "VI, 435–436; VII, 326"
       },
       {
         "eser": "Zekeriyyâ Yûsuf (Bağdat 1962) & P. Luckey (Tübingen 1944)",
@@ -2734,7 +2734,7 @@
       {
         "eser": "H. Ritter, Schriften Ja‘qûb ibn İshâq al-Kindî's in Stambuler Bibliotheken, Arch. Or. 4 (1932), s. 363–372",
         "kapsam": "İstanbul kütüphanelerindeki (Ayasofya 4830, 4832 vb.) temel yazma tespiti",
-        "gas": "I, TR 719; III, 245–246; V, 257; VI, TR 416; VII, 131, 259–260"
+        "gas": "I, TR 719; III, 245–246; V, 257; VI, 435–436; VII, 131, 259–260"
       },
       {
         "eser": "R. J. McCarthy, et-Tesânîfü'l-mensûbe ilâ feylesûfi'l-‘Arab (Bağdat 1962)",
@@ -3062,7 +3062,7 @@
       "icerik": "Ana Dil Felsefesi maddesi: Arap yazısı eleştirisi, 3 hal–3 hareket kıyası, sesbilim."
     },
     {
-      "gas": "X, TR 101; 136–137, 316, 323, 560, 563",
+      "gas": "X, 112; 136–137, 316, 323, 560, 563",
       "bolum": "Matematiksel Coğrafya I",
       "icerik": "Azimutal projeksiyon; el-Kindî–es-Serahsî Haritası; Marco Polo & Çin haritaları."
     },

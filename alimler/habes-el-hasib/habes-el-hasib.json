@@ -18,13 +18,13 @@
     "dogum_yeri": {
       "sehir": "Belirlenemedi",
       "bolge": "Belirlenemedi",
-      "gas": "GAS VI, TR s. 149, PDF s. 165",
+      "gas": "GAS VI, 172–173",
       "not": "Başvurulan biyografik pasajda şehir adı verilmez."
     },
     "olum_yeri": {
       "sehir": "Belirlenemedi",
       "bolge": "Belirlenemedi",
-      "gas": "GAS VI, TR s. 149, PDF s. 165",
+      "gas": "GAS VI, 172–173",
       "not": "Başvurulan biyografik pasajda şehir adı verilmez."
     },
     "faaliyet_merkezleri": [
@@ -33,7 +33,7 @@
         "bolge": "Irak",
         "rol": "Biyografide belirtilen faaliyet merkezi.",
         "donem": "Me’mûn ve Mu‘tasım dönemleri",
-        "gas": "GAS VI, TR s. 149, PDF s. 165"
+        "gas": "GAS VI, 172–173"
       }
     ],
     "seyahat_rotasi": [
@@ -42,7 +42,7 @@
         "sehir": "Belirlenemedi",
         "bolge": "Belirlenemedi",
         "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
-        "gas": "GAS VI, TR s. 149, PDF s. 165"
+        "gas": "GAS VI, 172–173"
       }
     ]
   },
@@ -52,37 +52,37 @@
     "Matematiksel coğrafya"
   ],
   "epigraf_ozet": "Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
   "adas_uyarisi": [],
   "one_cikan_katkilar": [
     {
       "baslik": "Gölge ve trigonometrik cetveller",
       "deger": "Astronomi",
       "ozet": "Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.",
-      "gas": "GAS V, TR s. 245, PDF s. 265"
+      "gas": "GAS V, 274–276"
     },
     {
       "baslik": "Ardışık yaklaşık değerler",
       "deger": "Astronomi",
       "ozet": "Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     }
   ],
   "biyografi": [
-    "Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır. Onu tarihlemek için daha sağlam bir dayanak, Abbâsî rasatlarıyla ilişkisi ve gözlem kayıtlarıdır. Sezgin astronomi cetvellerinin iki, belki üç farklı eserde toplandığını belirtir. (GAS VI, TR s. 149, PDF s. 165)"
+    "Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır. Onu tarihlemek için daha sağlam bir dayanak, Abbâsî rasatlarıyla ilişkisi ve gözlem kayıtlarıdır. Sezgin astronomi cetvellerinin iki, belki üç farklı eserde toplandığını belirtir. (GAS VI, 172–173)"
   ],
   "ilmi_sahsiyet": [
-    "Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı. Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır. (GAS V, TR s. 245, PDF s. 265)",
-    "Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır. Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz. (GAS V, TR s. 246, PDF s. 266)",
-    "Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı. Eserin dikte yoluyla kaydedilmiş bir tanığı bildirilir. Dikte nüshası sonraki okuyucunun tanıklığından bilinir. (GAS VI, TR s. 151, PDF s. 167)",
-    "Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı. Bazı kayıtlarda yalnız tam dereceler verilir. Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir. (GAS XIII, TR s. 235, PDF s. 249)",
-    "Kıble yönüne ayrı bir çalışma ayırdı. Yöntemi hakkında bilgiyi sağlayan tanık, Habeş’ten sonraki bir matematikçidir. Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez. (GAS VI, TR s. 151, PDF s. 167)",
-    "Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)",
-    "Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)",
-    "Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)",
-    "Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)",
-    "Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı. Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır. (GAS V, TR s. 246, PDF s. 266)",
-    "Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır. Eser kendi devrinin astronomi faaliyetlerine de tanıklık eder. Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular. (GAS XIII, TR s. 235, PDF s. 249)"
+    "Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı. Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır. (GAS V, 274–276)",
+    "Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır. Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz. (GAS V, 276–277)",
+    "Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı. Eserin dikte yoluyla kaydedilmiş bir tanığı bildirilir. Dikte nüshası sonraki okuyucunun tanıklığından bilinir. (GAS VI, 174–175)",
+    "Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı. Bazı kayıtlarda yalnız tam dereceler verilir. Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir. (GAS XIII, 245–246)",
+    "Kıble yönüne ayrı bir çalışma ayırdı. Yöntemi hakkında bilgiyi sağlayan tanık, Habeş’ten sonraki bir matematikçidir. Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez. (GAS VI, 174–175)",
+    "Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)",
+    "Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)",
+    "Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)",
+    "Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)",
+    "Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı. Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır. (GAS V, 276–277)",
+    "Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır. Eser kendi devrinin astronomi faaliyetlerine de tanıklık eder. Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular. (GAS XIII, 245–246)"
   ],
   "katkilar": [
     {
@@ -92,11 +92,11 @@
       "alan": "Trigonometri",
       "metin": "Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS V, TR s. 245, PDF s. 265 — Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.",
+      "dayanak": "GAS V, 274–276 — Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.",
       "onculler": "Gnomon gölgesi ve zîc geleneği.",
       "ihtiyat_kaydi": "Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır.",
       "sonraki_etki": "Schoy ve von Braunmühl tabloların matematiksel yapısını inceledi.",
-      "gas": "GAS V, TR s. 245, PDF s. 265"
+      "gas": "GAS V, 274–276"
     },
     {
       "no": 2,
@@ -105,11 +105,11 @@
       "alan": "Sayısal hesap",
       "metin": "Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS V, TR s. 246, PDF s. 266 — Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.",
+      "dayanak": "GAS V, 276–277 — Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.",
       "onculler": "Gezegen konumlarını hesaplama problemi.",
       "ihtiyat_kaydi": "Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz.",
       "sonraki_etki": "Kennedy ve Transue, hesap işlemini matematik tarihi açısından çözümledi.",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     },
     {
       "no": 3,
@@ -118,11 +118,11 @@
       "alan": "Hilal gözlemi",
       "metin": "Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı. Eserin dikte yoluyla kaydedilmiş bir tanığı bildirilir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, TR s. 151, PDF s. 167 — Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı.",
+      "dayanak": "GAS VI, 174–175 — Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı.",
       "onculler": "Rasat ve astronomik takvim.",
       "ihtiyat_kaydi": "Dikte nüshası sonraki okuyucunun tanıklığından bilinir.",
       "sonraki_etki": "Ebû Nasr İbn Irâk, Habeş’in hesabına dair burhanında bu metinden yararlandı.",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 4,
@@ -131,11 +131,11 @@
       "alan": "Matematiksel coğrafya",
       "metin": "Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı. Bazı kayıtlarda yalnız tam dereceler verilir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XIII, TR s. 235, PDF s. 249 — Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı.",
+      "dayanak": "GAS XIII, 245–246 — Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı.",
       "onculler": "Me’mûn coğrafyacılarının koordinatları.",
       "ihtiyat_kaydi": "Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir.",
       "sonraki_etki": "İbn Hibintâ’nın Muğnî’sindeki aktarım tablonun kapsamını aydınlatır.",
-      "gas": "GAS XIII, TR s. 235, PDF s. 249"
+      "gas": "GAS XIII, 245–246"
     },
     {
       "no": 5,
@@ -144,11 +144,11 @@
       "alan": "Yön tayini",
       "metin": "Kıble yönüne ayrı bir çalışma ayırdı. Yöntemi hakkında bilgiyi sağlayan tanık, Habeş’ten sonraki bir matematikçidir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, TR s. 151, PDF s. 167 — Kıble yönüne ayrı bir çalışma ayırdı.",
+      "dayanak": "GAS VI, 174–175 — Kıble yönüne ayrı bir çalışma ayırdı.",
       "onculler": "Astronomik yön tayini.",
       "ihtiyat_kaydi": "Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez.",
       "sonraki_etki": "[[el-biruni|Bîrûnî]] yöntemi bir makalesinde inceler.",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 6,
@@ -157,11 +157,11 @@
       "alan": "Matematiksel coğrafya",
       "metin": "Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, TR s. 150, PDF s. 166 — Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti.",
+      "dayanak": "GAS VI, 173–174 — Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti.",
       "onculler": "Zîcin takvim cetvelleri.",
       "ihtiyat_kaydi": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
       "sonraki_etki": "Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "no": 7,
@@ -170,11 +170,11 @@
       "alan": "Astronomik hesap",
       "metin": "Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, TR s. 150, PDF s. 166 — Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı.",
+      "dayanak": "GAS VI, 173–174 — Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı.",
       "onculler": "Zîcin takvim cetvelleri.",
       "ihtiyat_kaydi": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
       "sonraki_etki": "Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "no": 8,
@@ -183,11 +183,11 @@
       "alan": "Astronomik hesap",
       "metin": "Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, TR s. 150, PDF s. 166 — Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı.",
+      "dayanak": "GAS VI, 173–174 — Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı.",
       "onculler": "Zîcin takvim cetvelleri.",
       "ihtiyat_kaydi": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
       "sonraki_etki": "Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "no": 9,
@@ -196,11 +196,11 @@
       "alan": "Astronomik hesap",
       "metin": "Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, TR s. 150, PDF s. 166 — Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi.",
+      "dayanak": "GAS VI, 173–174 — Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi.",
       "onculler": "Zîcin takvim cetvelleri.",
       "ihtiyat_kaydi": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
       "sonraki_etki": "Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "no": 10,
@@ -209,11 +209,11 @@
       "alan": "Küresel astronomi",
       "metin": "Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS V, TR s. 246, PDF s. 266 — Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı.",
+      "dayanak": "GAS V, 276–277 — Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı.",
       "onculler": "Güneş’in ekliptik üzerindeki hareketi ve sinüs hesapları.",
       "ihtiyat_kaydi": "Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır.",
       "sonraki_etki": "Schoy cetvelleri bu bağıntı açısından inceler.",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     },
     {
       "no": 11,
@@ -222,11 +222,11 @@
       "alan": "Astronomik mesafeler",
       "metin": "Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır. Eser kendi devrinin astronomi faaliyetlerine de tanıklık eder.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XIII, TR s. 235, PDF s. 249 — Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır.",
+      "dayanak": "GAS XIII, 245–246 — Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır.",
       "onculler": "Me’mûn dönemindeki rasatlar ve yer ölçümleri.",
       "ihtiyat_kaydi": "Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular.",
       "sonraki_etki": "Bîrûnî Tahdîdü nihâyâti’l-emâkin’de bu eserden birçok kez yararlanır.",
-      "gas": "GAS XIII, TR s. 235, PDF s. 249"
+      "gas": "GAS XIII, 245–246"
     }
   ],
   "kuramsal_kopus": [],
@@ -236,7 +236,7 @@
       "kod": "Yeni Cami, 784/2",
       "yazma": "Yeni Cami, 784/2",
       "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     }
   ],
   "iliskiler": [
@@ -247,7 +247,7 @@
       "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "[[el-biruni|Bîrûnî]] yöntemi bir makalesinde inceler.",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     }
   ],
   "eserler": [
@@ -261,7 +261,7 @@
         "Yeni Cami, 784/2"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "no": 2,
@@ -273,7 +273,7 @@
         "Berlin, 5750"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "no": 3,
@@ -285,7 +285,7 @@
         "Londra, Univ. Libr. 45806/3"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 4,
@@ -298,7 +298,7 @@
         "Tahran, Aşğar Mehdevî, 503/3"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 5,
@@ -310,7 +310,7 @@
         "Ayasofya, 1654"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 6,
@@ -322,7 +322,7 @@
         "Tahran, Meclis XIX, 342"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 7,
@@ -332,7 +332,7 @@
       "ozet": "\"kuzey ve güney usturlabının yapımı\", Ebû Naṣr İbn ʿİrâk tarafından Devâi ʿru's-sümût' ta alıntılanmıştır, s. 13",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 8,
@@ -342,7 +342,7 @@
       "ozet": "er-Risâle el-kâmile firu'yeti'l-hilâl, Ebû Naṣr İbn ʿİrâk R. fi'l-Burhân ʿalâ ʿameli Ḥabeş maṭâli i's-semt'inde kullanmıştır (s. 3). Söylediğine göre kendisi bu makaleyi içeriği kendisine Ḥabeş tarafından dikte edilmiş olan Caʿfer el-Varrâḳ el-Kindî'nin elyazısıyla görmüştür.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 9,
@@ -352,7 +352,7 @@
       "ozet": "Bağdat'ta gözlem kitabı, İbn Yûnus tarafından alıntılanmiştır, Zîc, 161, 163",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 10,
@@ -362,7 +362,7 @@
       "ozet": "Şam'da gözlem kitabı, İbn Yûnus tarafından alıntılanmıştır, Zîc, 161",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 11,
@@ -372,7 +372,7 @@
       "ozet": "K. el-Eb ʿâd ve'l-ecrâm, bkz. GAS V, 276.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 12,
@@ -382,7 +382,7 @@
       "ozet": "R. Semti l-kıble, kıblenin yönü hakkında. Küçük bir makalede Leiden, Or. 168 (136ª-137ª, bkz. Voorh., 432) Biruni Ḥabeş'in bu yazıda ortaya koyduğu yöntemi ele almaktadır, bkz. E. S. Kennedy, Y. ʿId, A Letter of Al-Bîrûni. Habash Al-Ḥâsib's Analemma for the Qibla: Historia Mathematica 1/1974/3-11.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 13,
@@ -392,7 +392,7 @@
       "ozet": "Güneş saatleri hakkında, İbnü'n-Nedîm tarafından bahsedilmiş",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 14,
@@ -402,7 +402,7 @@
       "ozet": "Belki T. A ʿmâlu'l-kamer başlığı altında Biruni tarafından kullanılmış bir makale, Temhidü'l-mustekarr, s. 63.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 15,
@@ -412,7 +412,7 @@
       "ozet": "K. fî Erşâdi'l-Mumtehan bi Dimeşḳ, (ez-) Zîcü'l-mumtehan'daki Şam'daki gözlemler hakkında, İbn Yûnus tarafından alıntılanmıştır (Leiden yazmaları), s. 81-82; bu No. 10 ile aynı midır?",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "no": 16,
@@ -422,7 +422,7 @@
       "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     },
     {
       "no": 17,
@@ -432,7 +432,7 @@
       "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     }
   ],
   "nusha_dagilimi": [
@@ -461,37 +461,37 @@
         "eser": "Şan ʿatu'l-asṭurlâbi 'ş-şimâlî ve'l-cenûbi",
         "nitelik": "İktibas tanığı",
         "bilgi": "\"kuzey ve güney usturlabının yapımı\", Ebû Naṣr İbn ʿİrâk tarafından Devâi ʿru's-sümût' ta alıntılanmıştır, s. 13",
-        "gas": "GAS VI, TR s. 151, PDF s. 167"
+        "gas": "GAS VI, 174–175"
       },
       {
         "eser": "er-Risâletü’l-kâmile fî rü’yeti’l-hilâl",
         "nitelik": "İktibas tanığı",
         "bilgi": "er-Risâle el-kâmile firu'yeti'l-hilâl, Ebû Naṣr İbn ʿİrâk R. fi'l-Burhân ʿalâ ʿameli Ḥabeş maṭâli i's-semt'inde kullanmıştır (s. 3). Söylediğine göre kendisi bu makaleyi içeriği kendisine Ḥabeş tarafından dikte edilmiş olan Caʿfer el-Varrâḳ el-Kindî'nin elyazısıyla görmüştür.",
-        "gas": "GAS VI, TR s. 151, PDF s. 167"
+        "gas": "GAS VI, 174–175"
       },
       {
         "eser": "K. el-Erşâd fi Bağdâd",
         "nitelik": "İktibas tanığı",
         "bilgi": "Bağdat'ta gözlem kitabı, İbn Yûnus tarafından alıntılanmiştır, Zîc, 161, 163",
-        "gas": "GAS VI, TR s. 151, PDF s. 167"
+        "gas": "GAS VI, 174–175"
       },
       {
         "eser": "er-R. fi Raşad Dimeşḳ",
         "nitelik": "İktibas tanığı",
         "bilgi": "Şam'da gözlem kitabı, İbn Yûnus tarafından alıntılanmıştır, Zîc, 161",
-        "gas": "GAS VI, TR s. 151, PDF s. 167"
+        "gas": "GAS VI, 174–175"
       },
       {
         "eser": "Risâle fî semti’l-kıble",
         "nitelik": "İktibas tanığı",
         "bilgi": "R. Semti l-kıble, kıblenin yönü hakkında. Küçük bir makalede Leiden, Or. 168 (136ª-137ª, bkz. Voorh., 432) Biruni Ḥabeş'in bu yazıda ortaya koyduğu yöntemi ele almaktadır, bkz. E. S. Kennedy, Y. ʿId, A Letter of Al-Bîrûni. Habash Al-Ḥâsib's Analemma for the Qibla: Historia Mathematica 1/1974/3-11.",
-        "gas": "GAS VI, TR s. 151, PDF s. 167"
+        "gas": "GAS VI, 174–175"
       },
       {
         "eser": "Fî ersâdi’l-Mümtehan bi-Dımaşk",
         "nitelik": "İktibas tanığı",
         "bilgi": "K. fî Erşâdi'l-Mumtehan bi Dimeşḳ, (ez-) Zîcü'l-mumtehan'daki Şam'daki gözlemler hakkında, İbn Yûnus tarafından alıntılanmıştır (Leiden yazmaları), s. 81-82; bu No. 10 ile aynı midır?",
-        "gas": "GAS VI, TR s. 151, PDF s. 167"
+        "gas": "GAS VI, 174–175"
       }
     ],
     "nesir_tercume": [],
@@ -504,97 +504,97 @@
       "baslik": "Gölge ve trigonometrik cetveller",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır.",
-      "gas": "GAS V, TR s. 245, PDF s. 265"
+      "gas": "GAS V, 274–276"
     },
     {
       "baslik": "Ardışık yaklaşık değerler",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz.",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     },
     {
       "baslik": "Hilalin görünürlüğünün tahkiki",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Dikte nüshası sonraki okuyucunun tanıklığından bilinir.",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "baslik": "Şehirlerin yedi iklime göre tablosu",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir.",
-      "gas": "GAS XIII, TR s. 235, PDF s. 249"
+      "gas": "GAS XIII, 245–246"
     },
     {
       "baslik": "Kıble yönünün geometrik tayini",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez.",
-      "gas": "GAS VI, TR s. 151, PDF s. 167"
+      "gas": "GAS VI, 174–175"
     },
     {
       "baslik": "Enlem tayini",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "baslik": "Gezegenin günlük hareket yayının belirlenmesi",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "baslik": "Meridyen yüksekliğinin denetlenmesi",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "baslik": "Gezegenle birlikte meridyenden geçen derecenin bulunması",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.",
-      "gas": "GAS VI, TR s. 150, PDF s. 166"
+      "gas": "GAS VI, 173–174"
     },
     {
       "baslik": "Güneş boylamından deklinasyon hesabı",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır.",
-      "gas": "GAS V, TR s. 246, PDF s. 266"
+      "gas": "GAS V, 276–277"
     },
     {
       "baslik": "Gök cisimlerinin uzaklık ve büyüklüklerinin araştırılması",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular.",
-      "gas": "GAS XIII, TR s. 235, PDF s. 249"
+      "gas": "GAS XIII, 245–246"
     }
   ],
   "gas_dizin": [
     {
-      "gas": "GAS VI, TR s. 150, PDF s. 166",
+      "gas": "GAS VI, 173–174",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "ez-Zîcü’l-ma‘rûf bi’d-Dımaşkī · ez-Zîc (Berlin 5750) · Enlem tayini · Gezegenin günlük hareket yayının belirlenmesi · Meridyen yüksekliğinin denetlenmesi · Gezegenle birlikte meridyenden geçen derecenin bulunması"
     },
     {
-      "gas": "GAS VI, TR s. 151, PDF s. 167",
+      "gas": "GAS VI, 174–175",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "K. fî Ma'rifeti'l-kure ve'l-ʿamel bihâ · el-ʿAmel bi'l-asṭurlâb el-kurî ve-ʿacâʾibuhû · Maʿrifet keyfiyeti'l-erşâd ve'l-ʿamel bi-ẕâti'l-halak · K. Şan'atu'l-asṭurlâbi'l-musaṭtah · Şan ʿatu'l-asṭurlâbi 'ş-şimâlî ve'l-cenûbi · er-Risâletü’l-kâmile fî rü’yeti’l-hilâl · K. el-Erşâd fi Bağdâd · er-R. fi Raşad Dimeşḳ · el-Eb‘âd ve’l-ecrâm · Risâle fî semti’l-kıble · R. er-Rehâ im ve'l-mekâyis · A‘mâlü’l-kamer · Fî ersâdi’l-Mümtehan bi-Dımaşk · Hilalin görünürlüğünün tahkiki · Kıble yönünün geometrik tayini"
     },
     {
-      "gas": "GAS V, TR s. 246, PDF s. 266",
+      "gas": "GAS V, 276–277",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "ed-Devâirü’s-selâsi’l-mümâsse ve keyfiyyetü’l-evsâl · Amelü’s-sutûhi’l-mebsûta ve’l-kāime ve’l-mâile ve’l-münharife · Ardışık yaklaşık değerler · Güneş boylamından deklinasyon hesabı"
     },
     {
-      "gas": "GAS V, TR s. 245, PDF s. 265",
+      "gas": "GAS V, 274–276",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Gölge ve trigonometrik cetveller"
     },
     {
-      "gas": "GAS XIII, TR s. 235, PDF s. 249",
+      "gas": "GAS XIII, 245–246",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Şehirlerin yedi iklime göre tablosu · Gök cisimlerinin uzaklık ve büyüklüklerinin araştırılması"
     },
     {
-      "gas": "GAS VI, TR s. 149, PDF s. 165",
+      "gas": "GAS VI, 172–173",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Biyografi"
     }

@@ -28,19 +28,19 @@
         "sehir": "Buhara",
         "bolge": "Mâverâünnehir",
         "rol": "Nâtilî’den mantık, geometri, astronomi ve felsefe dersleri aldı. Kumrî’nin derslerine de katıldı.",
-        "gas": "GAS III, PDF s. 297, 300"
+        "gas": "GAS III, 314–315, 318–319"
       },
       {
         "sehir": "Cürcân",
         "bolge": "İran",
         "rol": "Şîrâzî için gözlemler üzerine eser kaleme aldı. Şehrin boylamını hesapladı.",
-        "gas": "GAS VI, TR s. 241 ve XIII, TR s. 271"
+        "gas": "GAS VI, 279–281 ve XIII, 282–283"
       },
       {
         "sehir": "Hemedan",
         "bolge": "İran",
         "rol": "Alâüddevle’nin desteğiyle astronomi gözlemleri yürüttü.",
-        "gas": "GAS VI, TR s. 238"
+        "gas": "GAS VI, 276–277"
       }
     ],
     "seyahat_rotasi": []
@@ -57,13 +57,13 @@
     "Poetika"
   ],
   "epigraf_ozet": "Hemedan’da bir gözlem aletinin bölüntüleri, Cürcân’da iki şehir arasındaki boylam farkı, Şifâ’da ise bir dağın yamacında oluşan bulut aynı soruyu farklı ölçeklerde gündeme getirir: Kuramsal açıklamanın neresini ölçüm veya gözlem sınayabilir?",
-  "metodoloji_notu": "Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir. “TR” Türkçe baskının basılı sayfasını, “PDF” görüntü sırasını belirtir. Ansiklopedi bölümleri, rivayetle bilinen başlıklar ve tartışmalı nispetler katalogda statüleriyle gösterilmiştir. Yazma dağılımı, bu maddede yer numarasıyla verilen tanıkları kapsar. Katkı başlıkları, GAS’ta izlenebilen araştırma konularını ve sonuçları gruplar. Yalnız başlığı bilinen veya nispeti tartışmalı eserlerin statüsü eser kataloğunda belirtilir.",
+  "metodoloji_notu": "Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Ansiklopedi bölümleri, rivayetle bilinen başlıklar ve tartışmalı nispetler katalogda statüleriyle gösterilmiştir. Yazma dağılımı, bu maddede yer numarasıyla verilen tanıkları kapsar. Katkı başlıkları, GAS’ta izlenebilen araştırma konularını ve sonuçları gruplar. Yalnız başlığı bilinen veya nispeti tartışmalı eserlerin statüsü eser kataloğunda belirtilir.",
   "adas_uyarisi": [
     {
       "id": "",
       "ad": "Bîrûnî ve iki ayrı Kânûn",
       "not": "İbn Sînâ’nın Kânûn’u tıp kitabıdır. Bîrûnî’nin el-Kânûnü’l-Mes‘ûdî’si astronomi eseridir. Sezgin iki kitabı kapsayıcılıkları bakımından karşılaştırır.",
-      "gas": "GAS VI, TR s. 226, PDF s. 242"
+      "gas": "GAS VI, 262–263"
     }
   ],
   "one_cikan_katkilar": [
@@ -71,36 +71,36 @@
       "baslik": "Rasat aletinde küçük açıların okunması",
       "deger": "Astronomi",
       "ozet": "İbn Sînâ, derecelere ayrılmış bir çember yerine doğrusal bölüntüler kullandı.",
-      "gas": "GAS VI, 276–279, TR s. 238–240"
+      "gas": "GAS VI, 276–279"
     },
     {
       "baslik": "Bağdat ile Cürcân arasındaki boylam farkı",
       "deger": "Matematiksel coğrafya",
       "ozet": "Bîrûnî’ye göre araştırmayı Kâbûs’un kızı Zerrîn istedi.",
-      "gas": "GAS X, 155 ve XIII, 283, TR s. 271"
+      "gas": "GAS X, 155 ve XIII, 283"
     },
     {
       "baslik": "Bulut, yağmur ve çiyin oluşumu",
       "deger": "Meteoroloji",
       "ozet": "Nemli buhar yağmurun maddesidir.",
-      "gas": "GAS VII, 292–301, TR s. 254–262"
+      "gas": "GAS VII, 292–301"
     },
     {
       "baslik": "Depremi yer bilimleri içinde ele almak",
       "deger": "Yer bilimleri",
       "ozet": "Şifâ’da deprem, yeryüzünün içinden kaynaklanan değişimler arasında yer alır.",
-      "gas": "GAS VII, TR s. 261 ve PDF s. 283"
+      "gas": "GAS VII, 301–303"
     }
   ],
   "biyografi": [
-    "İbn Sînâ’nın Buhara’daki öğrenimi, hocalarının biyografilerinden izlenebilir. Sezgin’e göre Nâtilî ona on altı yaşına kadar mantık, geometri, astronomi ve felsefe öğretti. Aynı şehirde yaşlı hekim Ebû Mansûr el-Kumrî’nin derslerine katıldı. [[ebu-sehl-el-mesihi|Ebû Sehl el-Mesîhî]] maddesi de onu Mesîhî’nin öğrencileri arasında sayar. İki hekimin Mâzenderân’a doğru yolculuğu ve Mesîhî’nin yolda ölümü, Sezgin’in bu hoca hakkındaki kaynaklardan aktardığı bir anlatıdır (GAS III, PDF s. 297, 300, 307).",
-    "Cürcân’da Ebû Muhammed eş-Şîrâzî için gözlemler üzerine bir kitap yazdı. Hemedan’daki çalışmayı daha yakından tanıyoruz. Öğrencisi ve arkadaşı Ebû Ubeyd el-Cûzecânî’ye göre, Alâüddevle’nin huzurunda eski gök cetvellerindeki boşluklar konuşulunca İbn Sînâ yeni gözlemlerle görevlendirildi. Cûzecânî aletlerin yapımını üstlendi. Seyahatler gözlem dizisini kesintiye uğrattı. Burada ölçümün sonucu kadar gözlemin hangi şartlarda sürdürülebildiği de kayda geçmiştir (GAS VI, 276–280, TR s. 237–241).",
-    "Cûzecânî, gözlemdeki çalışmasının yanı sıra Şifâ ve er-Risâletü’l-Alâiyye’nin son biçimlerini almasına katkıda bulundu. Öğrencinin kendi astronomi eseri de vardır. Batlamyus’un gezegen modelindeki ekans sorununa yönelttiği eleştiri Cûzecânî’ye aittir. Sezgin, hocanın ve öğrencinin eserlerini ardışık iki maddede inceler ve İbn Sînâ’nın ölümünü 428/1037 olarak verir (GAS VI, TR s. 237, 241–242).",
-    "Tıp kitaplarıyla ilişkisini tarihlendiren bir kayıt, Galen’in Firaku’t-tıbb’ının Paris 2859 numaralı nüshasında bulunur. Sezgin bu nüshanın 407/1016 yılında İbn Sînâ’nın mülkiyetinde olduğunu bildirir. Böylece İbn Sînâ’nın bizzat yazdığı bir eserle okuma çevresindeki bir kitabı birbirinden ayırmak mümkün olur (GAS III, TR s. 71)."
+    "İbn Sînâ’nın Buhara’daki öğrenimi, hocalarının biyografilerinden izlenebilir. Sezgin’e göre Nâtilî ona on altı yaşına kadar mantık, geometri, astronomi ve felsefe öğretti. Aynı şehirde yaşlı hekim Ebû Mansûr el-Kumrî’nin derslerine katıldı. [[ebu-sehl-el-mesihi|Ebû Sehl el-Mesîhî]] maddesi de onu Mesîhî’nin öğrencileri arasında sayar. İki hekimin Mâzenderân’a doğru yolculuğu ve Mesîhî’nin yolda ölümü, Sezgin’in bu hoca hakkındaki kaynaklardan aktardığı bir anlatıdır (GAS III, 314–315, 318–319, 325–327).",
+    "Cürcân’da Ebû Muhammed eş-Şîrâzî için gözlemler üzerine bir kitap yazdı. Hemedan’daki çalışmayı daha yakından tanıyoruz. Öğrencisi ve arkadaşı Ebû Ubeyd el-Cûzecânî’ye göre, Alâüddevle’nin huzurunda eski gök cetvellerindeki boşluklar konuşulunca İbn Sînâ yeni gözlemlerle görevlendirildi. Cûzecânî aletlerin yapımını üstlendi. Seyahatler gözlem dizisini kesintiye uğrattı. Burada ölçümün sonucu kadar gözlemin hangi şartlarda sürdürülebildiği de kayda geçmiştir (GAS VI, 276–280).",
+    "Cûzecânî, gözlemdeki çalışmasının yanı sıra Şifâ ve er-Risâletü’l-Alâiyye’nin son biçimlerini almasına katkıda bulundu. Öğrencinin kendi astronomi eseri de vardır. Batlamyus’un gezegen modelindeki ekans sorununa yönelttiği eleştiri Cûzecânî’ye aittir. Sezgin, hocanın ve öğrencinin eserlerini ardışık iki maddede inceler ve İbn Sînâ’nın ölümünü 428/1037 olarak verir (GAS VI, 275–276, 279–282).",
+    "Tıp kitaplarıyla ilişkisini tarihlendiren bir kayıt, Galen’in Firaku’t-tıbb’ının Paris 2859 numaralı nüshasında bulunur. Sezgin bu nüshanın 407/1016 yılında İbn Sînâ’nın mülkiyetinde olduğunu bildirir. Böylece İbn Sînâ’nın bizzat yazdığı bir eserle okuma çevresindeki bir kitabı birbirinden ayırmak mümkün olur (GAS III, 79–80)."
   ],
   "ilmi_sahsiyet": [
-    "İbn Sînâ için bir bilimin öğretimdeki düzeni ile araştırmadaki açık soruları ayrı yazı türlerine girebilir. Şifâ’nın astronomi bölümünde Batlamyus’un anlatım sırasını izlerken uzun hesapların bir kısmını dışarıda bırakır. Buna karşılık Cûzecânî, paralaks hakkında on önerme eklendiğini bildirir. Benzer bir seçim, Öklid özetinde görülür. Okurun öğretmen eşliğinde izleyebileceği şekilde kısaltılan metin, matematik bilgisinin aktarılmasında kitabın yanı sıra sözlü açıklamaya da yer açar (GAS V, TR s. 97 ve VI, TR s. 238–239).",
-    "Bir gözlemin tarif edilmesi ile doğruluk derecesinin belirlenmesi arasındaki mesafe, İbn Sînâ’nın eserlerini değerlendirirken önem taşır. Wiedemann gözlem aletinin ince bölüntülerindeki yeniliği teslim ederken uygulamada beklenen hassasiyete ulaşılabileceğinden kuşku duyar. [[el-biruni|Bîrûnî]] de boylam yöntemini kuramsal bakımdan kabul edilebilir bulduğu hâlde, ölçüm hatalarının sonuca etkisi yüzünden kullanmamış görünür. Bu iki değerlendirme farklı dönemlerde, aynı araştırma sorusunu açığa çıkarır (GAS VI, TR s. 238–239 ve XIII, TR s. 271)."
+    "İbn Sînâ için bir bilimin öğretimdeki düzeni ile araştırmadaki açık soruları ayrı yazı türlerine girebilir. Şifâ’nın astronomi bölümünde Batlamyus’un anlatım sırasını izlerken uzun hesapların bir kısmını dışarıda bırakır. Buna karşılık Cûzecânî, paralaks hakkında on önerme eklendiğini bildirir. Benzer bir seçim, Öklid özetinde görülür. Okurun öğretmen eşliğinde izleyebileceği şekilde kısaltılan metin, matematik bilgisinin aktarılmasında kitabın yanı sıra sözlü açıklamaya da yer açar (GAS V, 108–109 ve VI, 276–278).",
+    "Bir gözlemin tarif edilmesi ile doğruluk derecesinin belirlenmesi arasındaki mesafe, İbn Sînâ’nın eserlerini değerlendirirken önem taşır. Wiedemann gözlem aletinin ince bölüntülerindeki yeniliği teslim ederken uygulamada beklenen hassasiyete ulaşılabileceğinden kuşku duyar. [[el-biruni|Bîrûnî]] de boylam yöntemini kuramsal bakımdan kabul edilebilir bulduğu hâlde, ölçüm hatalarının sonuca etkisi yüzünden kullanmamış görünür. Bu iki değerlendirme farklı dönemlerde, aynı araştırma sorusunu açığa çıkarır (GAS VI, 276–278 ve XIII, 282–283)."
   ],
   "katkilar": [
     {
@@ -114,7 +114,7 @@
       "onculler": "Önceki rasat aletlerinin bölüntüleri ve gözlem hataları.",
       "ihtiyat_kaydi": "Wiedemann tasarımın hedeflediği duyarlılığın uygulamada elde edildiğini kuşkulu bulur.",
       "sonraki_etki": "Wiedemann’ın Almanca incelemesi ölçme düzeninin yeniden değerlendirilmesini sağladı.",
-      "gas": "GAS VI, TR s. 238, PDF s. 254 · GAS VI, TR s. 239, PDF s. 255 · GAS VI, TR s. 240, PDF s. 256 · GAS VI, TR s. 241, PDF s. 257"
+      "gas": "GAS VI, 276–277 · GAS VI, 277–278 · GAS VI, 278 · GAS VI, 279–281"
     },
     {
       "no": 2,
@@ -127,7 +127,7 @@
       "onculler": "Uzak iki noktada aynı tutulmanın zamanını kullanma usulü.",
       "ihtiyat_kaydi": "İki sonuç arasındaki 50′ fark tek başına hangi ölçümün daha doğru olduğunu göstermez.",
       "sonraki_etki": "Bîrûnî yöntemi tartıştı ve pratikteki hata ihtimalini vurguladı.",
-      "gas": "GAS X, PDF s. 172 · GAS XIII, TR s. 271, PDF s. 285"
+      "gas": "GAS X, 155–156 · GAS XIII, 282–283"
     },
     {
       "no": 3,
@@ -140,7 +140,7 @@
       "onculler": "Aristoteles’in kuru ve nemli buharlaşmaları, Theophrastos’un ayrı açıklamaları.",
       "ihtiyat_kaydi": "Sezgin’in karşılaştırması, her yağışta iki etkenin birlikte işlemesi gerektiği anlamına gelmez.",
       "sonraki_etki": "Gökkuşağı açıklaması da sonraki optikçilerce tartışılmıştır.",
-      "gas": "GAS VII, TR s. 255, PDF s. 275 · GAS VII, TR s. 256, PDF s. 276"
+      "gas": "GAS VII, 292–293 · GAS VII, 293–295"
     },
     {
       "no": 4,
@@ -153,7 +153,7 @@
       "onculler": "Aristoteles’in meteoroloji içinde işlediği deprem sorunu.",
       "ihtiyat_kaydi": "Buradaki jeofizik nitelemesi Sezgin’in disiplin tarihine ilişkin yorumudur.",
       "sonraki_etki": "Meteoroloji ile yerkürenin iç süreçleri arasında kurduğu ayrım iki eser karşılaştırılarak izlenir.",
-      "gas": "GAS VII, TR s. 261, PDF s. 281"
+      "gas": "GAS VII, 299–300"
     },
     {
       "no": 5,
@@ -166,7 +166,7 @@
       "onculler": "Simya yanlıları ve karşıtlarının analojiye dayalı akıl yürütmeleri.",
       "ihtiyat_kaydi": "Latince sahte metinler ile Arapçası bulunan tartışmalı risalenin aidiyet sorunları ayrıdır.",
       "sonraki_etki": "Sezgin, Ruska’nın atıf itirazını yeni yazmalar ve Anawati’nin incelemesi ışığında değerlendirir.",
-      "gas": "GAS IV, TR s. 9, PDF s. 23 · GAS IV, TR s. 10, PDF s. 24"
+      "gas": "GAS IV, 7–8 · GAS IV, 8–9"
     },
     {
       "no": 6,
@@ -179,7 +179,7 @@
       "onculler": "Tıbbın ilim veya sanat olarak tarif edilmesine ilişkin eski tartışma.",
       "ihtiyat_kaydi": "Sonraki bir yorumcunun çıkarımı İbn Sînâ’nın kendi cümlesi olarak okunmamalıdır.",
       "sonraki_etki": "Kânûn’un ilk iki kitabı üzerine sonraki bir çalışma, Şam’daki yazmasıyla coğrafya cildinde de kaydedilir.",
-      "gas": "GAS III, TR s. 9, PDF s. 31 · GAS III, TR s. 10, PDF s. 32"
+      "gas": "GAS III, 9–11 · GAS III, 11–12"
     },
     {
       "no": 7,
@@ -192,7 +192,7 @@
       "onculler": "Aristoteles'in en yüksek zirveleri yağış kuşağının dışına yerleştirmesi.",
       "ihtiyat_kaydi": "Işınların dağda niçin daha az ısıttığını burada açıklamaz.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 257, PDF s. 277"
+      "gas": "GAS VII, 295–296"
     },
     {
       "no": 8,
@@ -205,7 +205,7 @@
       "onculler": "Aristoteles’in karşıt sıcaklıkların etkisine dayalı açıklaması.",
       "ihtiyat_kaydi": "İbn Sînâ eski açıklamayı başka durumlar için kullanmayı sürdürür.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 257, PDF s. 277"
+      "gas": "GAS VII, 295–296"
     },
     {
       "no": 9,
@@ -218,7 +218,7 @@
       "onculler": "Aristoteles’in sisi bulutun artığı olarak yorumlaması.",
       "ihtiyat_kaydi": "Bunlar eserinde bildirdiği hava işaretleridir.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 258, PDF s. 278"
+      "gas": "GAS VII, 296–297"
     },
     {
       "no": 10,
@@ -231,7 +231,7 @@
       "onculler": "Aristoteles’in kuru buharlaşması ve Kindî’nin genleşme açıklaması.",
       "ihtiyat_kaydi": "Üst hava akımının ilk hareketini nasıl açıkladığı açık kalır.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 258, PDF s. 278 · GAS VII, TR s. 259, PDF s. 279"
+      "gas": "GAS VII, 296–297 · GAS VII, 297–298"
     },
     {
       "no": 11,
@@ -242,9 +242,9 @@
       "dayanak_turu": "Metin ve kaynak",
       "dayanak": "Şifâ’daki fırtına açıklaması",
       "onculler": "Aristoteles’in buluttan çıkan kuru buharlaşma öğretisi.",
-      "ihtiyat_kaydi": "Aynı konudaki müstakil risalenin ona nispetini Sezgin reddeder (VII, PDF s. 274–275).",
+      "ihtiyat_kaydi": "Aynı konudaki müstakil risalenin ona nispetini Sezgin reddeder (VII, 291–293).",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 260, PDF s. 280"
+      "gas": "GAS VII, 298–299"
     },
     {
       "no": 12,
@@ -257,7 +257,7 @@
       "onculler": "Aristoteles’in atmosferde yanma açıklaması.",
       "ihtiyat_kaydi": "Burada kaydedilen, olayların tarihsel fizik açıklamasıdır.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 260, PDF s. 280 · GAS VII, TR s. 261, PDF s. 281"
+      "gas": "GAS VII, 298–299 · GAS VII, 299–300"
     },
     {
       "no": 13,
@@ -270,7 +270,7 @@
       "onculler": "Aristoteles’in yeraltı suyuna yaklaşımı.",
       "ihtiyat_kaydi": "Pasaj bir akifer modeli ya da ölçüm sunmaz.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 261, PDF s. 281 · GAS VII, PDF s. 203"
+      "gas": "GAS VII, 299–300 · GAS VII, 209–210"
     },
     {
       "no": 14,
@@ -283,7 +283,7 @@
       "onculler": "Aristotelesçi yansıma modeli.",
       "ihtiyat_kaydi": "Wiedemann renk açıklamasını yetersiz bulur.",
       "sonraki_etki": "İbnü’l-Heysem bu görüşü dikkate aldı. Würschmidt, Freibergli Dietrich’in başvurduğu kaynaklar arasında İbn Sînâ’yı gösterir.",
-      "gas": "GAS VII, TR s. 262, PDF s. 282 · GAS VII, TR s. 249, PDF s. 269 · GAS VII, TR s. 251, PDF s. 271"
+      "gas": "GAS VII, 300–301 · GAS VII, 285–287 · GAS VII, 288–289"
     },
     {
       "no": 15,
@@ -296,7 +296,7 @@
       "onculler": "Batlamyus’un Mecistî’si ve İslâm dünyasındaki yeni rasatlar.",
       "ihtiyat_kaydi": "On önermenin içeriği bu tanıklıktan tek tek çıkarılamaz. Seyahatler gözlem dizisini kesintiye uğratmıştır.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VI, TR s. 238, PDF s. 254 · GAS VI, TR s. 239, PDF s. 255"
+      "gas": "GAS VI, 276–277 · GAS VI, 277–278"
     },
     {
       "no": 16,
@@ -309,7 +309,7 @@
       "onculler": "Gezegen konumlarının gözlemle belirlenmesi.",
       "ihtiyat_kaydi": "Kayıt, gözlenen olayın kimliğini ve tarihini bağımsız olarak doğrulamaya yetmez.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VI, TR s. 239, PDF s. 255"
+      "gas": "GAS VI, 277–278"
     },
     {
       "no": 17,
@@ -322,7 +322,7 @@
       "onculler": "Antik doğal yer ve doğrusal hareket öğretisi.",
       "ihtiyat_kaydi": "Açıklama, merkezî Dünya varsayımı içinde kurulmuştur.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VI, TR s. 240, PDF s. 256"
+      "gas": "GAS VI, 278"
     },
     {
       "no": 18,
@@ -335,7 +335,7 @@
       "onculler": "Batlamyus’a nispet edilen astroloji metinleri.",
       "ihtiyat_kaydi": "Sezgin ayrı ayrı hem müelliflik sorununu hem kanıt sorununu aktarır.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, PDF s. 45"
+      "gas": "GAS VII, 28–29"
     },
     {
       "no": 19,
@@ -348,7 +348,7 @@
       "onculler": "Öklid ve Haccâc’ın düzenlemeleri.",
       "ihtiyat_kaydi": "Lokotsch’un ayrıntılı incelemesi düzlem geometrisi kitapları üzerinedir.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS V, TR s. 97, PDF s. 117 · GAS V, TR s. 69, PDF s. 89"
+      "gas": "GAS V, 108–109 · GAS V, 76–77"
     },
     {
       "no": 20,
@@ -361,7 +361,7 @@
       "onculler": "Galen’in optiği ve eski göz hekimliği.",
       "ihtiyat_kaydi": "Işık tepkisinin keşfi ve komşu pasajda anlatılan katarakt ameliyatı İbn Sînâ’ya yüklenemez.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS III, TR s. 242, PDF s. 264 · GAS III, TR s. 290, PDF s. 312"
+      "gas": "GAS III, 276–277 · GAS III, 331–332"
     },
     {
       "no": 21,
@@ -373,21 +373,21 @@
       "dayanak": "Kânûn ve Huneyn’in Mesâil’ine yazılan şerh",
       "onculler": "Arap ilaç geleneği ve Yunanca tıp kaynaklarının Arapça aktarımı.",
       "ihtiyat_kaydi": "Formülün asıl bulucusu olarak İbn Sînâ gösterilmez.",
-      "sonraki_etki": "Kânûn’un ilk iki kitabına sonraki şerh geleneği GAS XIV, PDF s. 387’de belgelenir.",
-      "gas": "GAS III, TR s. 4, PDF s. 26 · GAS III, TR s. 54, PDF s. 76 · GAS III, TR s. 165, PDF s. 187 · GAS III, TR s. 219, PDF s. 241"
+      "sonraki_etki": "Kânûn’un ilk iki kitabına sonraki şerh geleneği GAS XIV, 419–420’de belgelenir.",
+      "gas": "GAS III, 4–5 · GAS III, 60–61 · GAS III, 190 · GAS III, 250–251"
     },
     {
       "no": 22,
       "baslik": "Bîrûnî ile yazışmalarda fizik sorularının tartışılması",
       "alt_baslik": "Yer ve gök fiziğine dair karşılıklı soru ve itirazlar",
       "alan": "Tabiat felsefesi",
-      "metin": "Üç grup soru ve cevap, yer ve gök fiziğine ilişkin karşılıklı itirazların izlenmesini sağlar. Işıma ve ısınma ilişkisi bu tartışmanın örneklerindendir. Aynı yazışma matematiksel büyüklüklerin ölçülebilirliği tartışmasının da kaynağıdır (V, PDF s. 353).",
+      "metin": "Üç grup soru ve cevap, yer ve gök fiziğine ilişkin karşılıklı itirazların izlenmesini sağlar. Işıma ve ısınma ilişkisi bu tartışmanın örneklerindendir. Aynı yazışma matematiksel büyüklüklerin ölçülebilirliği tartışmasının da kaynağıdır (V, 374–375).",
       "dayanak_turu": "Metin ve kaynak",
       "dayanak": "Üç makalede korunan yazışma",
       "onculler": "Aristoteles fiziği ve matematiksel büyüklükler tartışması.",
       "ihtiyat_kaydi": "Bîrûnî’nin daha sonra Kronoloji’de geliştirdiği görüşler ona aittir.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VII, TR s. 251, PDF s. 271 · GAS VII, TR s. 253, PDF s. 273"
+      "gas": "GAS VII, 288–289 · GAS VII, 290–291"
     },
     {
       "no": 23,
@@ -400,7 +400,7 @@
       "onculler": "Mecistî ve matematik bilimlerinin öğretim geleneği.",
       "ihtiyat_kaydi": "Cûzecânî’nin muhtasarı öğrencinin kendi eseridir.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS VI, TR s. 237, PDF s. 253 · GAS VI, TR s. 239, PDF s. 255 · GAS VI, TR s. 242, PDF s. 258"
+      "gas": "GAS VI, 275–276 · GAS VI, 277–278 · GAS VI, 281–282"
     },
     {
       "no": 24,
@@ -413,7 +413,7 @@
       "onculler": "Fârâbî’nin felsefî kozmolojisi.",
       "ihtiyat_kaydi": "Pasaj öğretinin ilk sahibini İbn Sînâ olarak göstermez.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS IV, TR s. 205, PDF s. 219"
+      "gas": "GAS IV, 226–228"
     },
     {
       "no": 25,
@@ -426,7 +426,7 @@
       "onculler": "Arap şiirinin seçki ve şerh geleneği.",
       "ihtiyat_kaydi": "Seçkinin nispeti rivayet düzeyindedir. Saray aşkıyla karşılaştırma modern araştırmacıya aittir.",
       "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
-      "gas": "GAS II, TR s. 576, PDF s. 592 · GAS II, TR s. 649, PDF s. 665"
+      "gas": "GAS II, 587–588 · GAS II, 663–664"
     },
     {
       "no": 26,
@@ -439,7 +439,7 @@
       "onculler": "Arapça kasidenin müellifi Teyâzuk’tur.",
       "ihtiyat_kaydi": "Nispet katalog kaydına dayanır. Çeviri metninin içeriği ve karşılaştırmalı niteliği bu pasajdan belirlenemez.",
       "sonraki_etki": "Aynı eserin başka bir Farsça çevirisi de belgelenir. İki tercüme arasındaki aktarım ilişkisi gösterilmez.",
-      "gas": "GAS III, TR s. 181, PDF s. 203"
+      "gas": "GAS III, 207–208"
     }
   ],
   "kuramsal_kopus": [
@@ -448,28 +448,28 @@
       "oncul": "Önceki rasat aletlerinin bölüntüleri ve gözlem hataları.",
       "katki": "İbn Sînâ, derecelere ayrılmış bir çember yerine doğrusal bölüntüler kullandı. Bir açıyı dakika düzeyinde güvenle okuyabilmek için daha küçük birimlerin ayırt edilmesi gerektiğini savundu. Cûzecânî’nin tanıklığı bu tasarımı eski cetvellerin düzeltilmesi için yürütülen gözlem programına bağlar.",
       "modern": "Wiedemann’ın Almanca incelemesi ölçme düzeninin yeniden değerlendirilmesini sağladı.",
-      "gas": "GAS VI, 276–279, TR s. 238–240"
+      "gas": "GAS VI, 276–279"
     },
     {
       "konu": "Bağdat ile Cürcân arasındaki boylam farkı",
       "oncul": "Uzak iki noktada aynı tutulmanın zamanını kullanma usulü.",
       "katki": "Bîrûnî’ye göre araştırmayı Kâbûs’un kızı Zerrîn istedi. Ay tutulması gözlemeye elverişli bir yıl olmayınca İbn Sînâ, Ay’ın iki yerin meridyeninden geçişindeki yüksekliklerinden yararlandı. Bağdat ile Cürcân arasındaki boylam farkını 9°20′ buldu. Bîrûnî’nin verdiği değer 10°10′ idi.",
       "modern": "Bîrûnî yöntemi tartıştı ve pratikteki hata ihtimalini vurguladı.",
-      "gas": "GAS X, 155 ve XIII, 283, TR s. 271"
+      "gas": "GAS X, 155 ve XIII, 283"
     },
     {
       "konu": "Bulut, yağmur ve çiyin oluşumu",
       "oncul": "Aristoteles’in kuru ve nemli buharlaşmaları, Theophrastos’un ayrı açıklamaları.",
       "katki": "Nemli buhar yağmurun maddesidir. İbn Sînâ yoğuşmayı başlatabilen iki etkeni, soğuma ve sıkışmayı, birbirinden ayırır. Rüzgârın buharı bir yamaca bastırması ile yüksek bölgede soğuması aynı sonuca farklı koşullarda yol açabilir. Çiy için başlangıç noktası olarak yeryüzüne yakın buharı ele alır.",
       "modern": "Gökkuşağı açıklaması da sonraki optikçilerce tartışılmıştır.",
-      "gas": "GAS VII, 292–301, TR s. 254–262"
+      "gas": "GAS VII, 292–301"
     },
     {
       "konu": "Depremi yer bilimleri içinde ele almak",
       "oncul": "Aristoteles’in meteoroloji içinde işlediği deprem sorunu.",
       "katki": "Şifâ’da deprem, yeryüzünün içinden kaynaklanan değişimler arasında yer alır. Yer altında sıkışan ve basınç uygulayan maddelerin hareketi açıklamanın parçasıdır. Yeraltı suyunun varlığını kabul etmesi de Aristoteles ile arasındaki önemli ayrımlardan biridir.",
       "modern": "Meteoroloji ile yerkürenin iç süreçleri arasında kurduğu ayrım iki eser karşılaştırılarak izlenir.",
-      "gas": "GAS VII, TR s. 261 ve PDF s. 283"
+      "gas": "GAS VII, 301–303"
     }
   ],
   "harita_belge": [
@@ -478,14 +478,14 @@
       "kod": "Mülkiyet kaydı",
       "yazma": "Paris 2859, vr. 1–11",
       "aciklama": "Galen’in tıp ekolleri üzerine eserinin dolaşımına tanıklık eder.",
-      "gas": "GAS III, TR s. 71, PDF s. 93"
+      "gas": "GAS III, 79–80"
     },
     {
       "baslik": "Rasat aletinin tarifini taşıyan nüsha",
       "kod": "Alet risalesi",
       "yazma": "Leiden, Or. 184/8, vr. 49–62, H. 515",
       "aciklama": "İbn Sînâ’nın derecelendirme ve küçük açıları okuma usulüne başvuru metni.",
-      "gas": "GAS VI, TR s. 240, PDF s. 256"
+      "gas": "GAS VI, 278"
     }
   ],
   "iliskiler": [
@@ -496,7 +496,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Mantık ve matematik",
       "ozet": "Buhara’daki ilk öğrenim döneminin tanığı.",
-      "gas": "GAS III, PDF s. 297"
+      "gas": "GAS III, 314–315"
     },
     {
       "hedef": "ebu-mansur-el-kumri",
@@ -505,7 +505,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Tıp",
       "ozet": "İbn Sînâ onun yaşlılığında derslerine katıldı.",
-      "gas": "GAS III, TR s. 278, PDF s. 300"
+      "gas": "GAS III, 318–319"
     },
     {
       "hedef": "ebu-sehl-el-mesihi",
@@ -514,7 +514,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Tıp ve felsefe",
       "ozet": "Sezgin öğrencilik ve ortak yolculuk kaydını Mesîhî maddesinde verir.",
-      "gas": "GAS III, TR s. 285, PDF s. 307"
+      "gas": "GAS III, 325–327"
     },
     {
       "hedef": "ebu-ubeyd-el-cuzecani",
@@ -523,7 +523,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Astronomi",
       "ozet": "Rasat araçlarını hazırladı, hocasının metinlerinin tertibine katkıda bulundu.",
-      "gas": "GAS VI, TR s. 238, 241–242"
+      "gas": "GAS VI, 276–277, 279–282"
     },
     {
       "hedef": "el-biruni",
@@ -532,7 +532,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Doğa felsefesi ve coğrafya",
       "ozet": "Yazışmaların yanı sıra boylam tayini hakkındaki risaleyi tartıştı.",
-      "gas": "GAS VII, TR s. 253 ve XIII, TR s. 271"
+      "gas": "GAS VII, 290–291 ve XIII, 282–283"
     },
     {
       "hedef": "zerrin",
@@ -541,7 +541,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Coğrafya",
       "ozet": "Bağdat ile Cürcân arasındaki boylam farkının belirlenmesini istedi.",
-      "gas": "GAS X, PDF s. 172"
+      "gas": "GAS X, 155–156"
     },
     {
       "hedef": "alauddevle",
@@ -550,7 +550,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Astronomi",
       "ozet": "Gök cetvellerindeki boşlukların giderilmesine destek verdi.",
-      "gas": "GAS VI, TR s. 238, PDF s. 254"
+      "gas": "GAS VI, 276–277"
     },
     {
       "hedef": "ibnul-heysem",
@@ -559,7 +559,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Optik",
       "ozet": "Gökkuşağı konusunda İbn Sînâ’nın görüşünü dikkate alarak kendi deneyine başvurdu.",
-      "gas": "GAS VII, TR s. 251, PDF s. 271"
+      "gas": "GAS VII, 288–289"
     },
     {
       "hedef": "ibnul-cebban",
@@ -568,7 +568,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Filoloji",
       "ozet": "Sezgin iki âlimin münasebetini filoloğun biyografisinde kaydeder.",
-      "gas": "GAS VIII, PDF s. 225"
+      "gas": "GAS VIII, 228–229"
     }
   ],
   "eserler": [
@@ -577,8 +577,8 @@
       "ad": "el-Kânûn fi’t-tıbb",
       "alan": "Tıp",
       "statu": "Mevcut",
-      "ozet": "Kuramsal ilkelerden bileşik ilaçlara uzanan başvuru eseri. Beşinci kitabın eski ilaç kaynakları bakımından önemi Sezgin’in tıp tarihine girişinde de görülür (III, TR s. 4).",
-      "gas": "GAS III, TR s. 343, PDF s. 365",
+      "ozet": "Kuramsal ilkelerden bileşik ilaçlara uzanan başvuru eseri. Beşinci kitabın eski ilaç kaynakları bakımından önemi Sezgin’in tıp tarihine girişinde de görülür (III, 4–5).",
+      "gas": "GAS III, 386–387",
       "nushalar": [],
       "nesir_tercume": "Roma, 1593."
     },
@@ -588,7 +588,7 @@
       "alan": "Ansiklopedik bilimler",
       "statu": "Mevcut",
       "ozet": "Matematik bilimleri ile tabiat bilimlerini ayrı bölümlerde düzenler. Astronomi, geometri ve meteoroloji bölümlerinin katalog kayıtları aşağıda üst eserleri belirtilerek verildi.",
-      "gas": "GAS VI, TR s. 237, PDF s. 253",
+      "gas": "GAS VI, 275–276",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -598,7 +598,7 @@
       "alan": "Ansiklopedik bilimler",
       "statu": "Mevcut",
       "ozet": "Matematik bölümündeki kısa astronomi anlatımı, Şifâ’daki daha geniş tertiple karşılaştırılabilir.",
-      "gas": "GAS VI, TR s. 237, PDF s. 253",
+      "gas": "GAS VI, 275–276",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -608,7 +608,7 @@
       "alan": "Astronomi",
       "statu": "Mevcut",
       "ozet": "Batlamyus’un eserinin düzenlemesi. Sezgin, Oxford Marsh. 621/3’ün bu metinle aynı olduğu yolundaki teşhisi düzeltir.",
-      "gas": "GAS VI, TR s. 239, PDF s. 255",
+      "gas": "GAS VI, 277–278",
       "nushalar": [
         "Paris 2484 (vr. 1–143, H. 673)"
       ],
@@ -620,7 +620,7 @@
       "alan": "Astronomi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Ansiklopedi bölümü. Batlamyus’un anlatımını izleyen bölüm, hesap ayrıntılarının bir kısmını kısaltır. Cûzecânî’ye göre paralaks konusunda on önerme eklenmiştir.",
-      "gas": "GAS VI, TR s. 239, PDF s. 255",
+      "gas": "GAS VI, 277–278",
       "nushalar": [],
       "nesir_tercume": "Girişin Almanca tercümesi E. Wiedemann, Aufsätze II, 651–652."
     },
@@ -630,7 +630,7 @@
       "alan": "Astronomi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Ansiklopedi bölümü. Almagest’in daha kısa anlatımı. Sezgin yazmalar için Mehdevî’nin 236. sayfasına gönderir.",
-      "gas": "GAS VI, TR s. 240, PDF s. 256",
+      "gas": "GAS VI, 278",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -640,7 +640,7 @@
       "alan": "Kozmoloji",
       "statu": "Mevcut",
       "ozet": "Kıyâmü’l-arz fî vasati’s-semâ adı da kullanılır. Yönün cisimle ilişkisini, doğal yeri ve dünyanın merkezde durmasını ele alır.",
-      "gas": "GAS VI, TR s. 240, PDF s. 256",
+      "gas": "GAS VI, 278",
       "nushalar": [
         "Oxford, Marsh. 536/1",
         "Gotha 1158/24 (H. 928)"
@@ -653,7 +653,7 @@
       "alan": "Astronomi aletleri",
       "statu": "Mevcut",
       "ozet": "Ölçme düzeninin seçimi, derecelendirilmesi ve açıların okunması üzerine çalışma.",
-      "gas": "GAS VI, TR s. 240, PDF s. 256",
+      "gas": "GAS VI, 278",
       "nushalar": [
         "Leiden, Or. 184/8 (vr. 49–62, H. 515)"
       ],
@@ -665,7 +665,7 @@
       "alan": "Doğa felsefesi",
       "statu": "Kayıp",
       "ozet": "Aristoteles’in De caelo’suna yorum. Sezgin kayıp olarak kaydeder.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -675,7 +675,7 @@
       "alan": "Astronomi",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Kaynaklarda anılan. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Rasat usulünün fizik bilgisiyle uyumunu konu alır. Sezgin’in kaynağı İbn Ebî Usaybia II, 19’dur.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -685,7 +685,7 @@
       "alan": "Astronomi",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Kaynaklarda anılan. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Cürcân’da Ebû Muhammed eş-Şîrâzî için yazılan çalışma. Türkçe baskı başlığı el-Erşâdu’l-külliyye biçiminde verir.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -695,7 +695,7 @@
       "alan": "Matematiksel coğrafya",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Kaynaklarda anılan. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Ekvator çizgisinin özelliklerine ayrılmıştır. İbn Ebî Usaybia II, 19 üzerinden belgelenir.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -705,7 +705,7 @@
       "alan": "Astronomi",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Kaynaklarda anılan. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Gök kürelerinin kuruluşuna dair eser. Başlığın tanığı Cûzecânî’nin Muhtasaru’l-Arismâtîkî’sidir.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -715,7 +715,7 @@
       "alan": "Felsefe",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Kaynaklarda anılan. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Cûzecânî’nin eserin son şeklini almasındaki rolü, öğrenciye ayrılan maddede belirtilir.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -725,7 +725,7 @@
       "alan": "Matematiksel bilimler",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Müellifin göndermesi. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. İbn Sînâ, Şifâ’daki astronomi bölümünün girişinde ayrıntılı araştırmalar için bu eklere başvurur.",
-      "gas": "GAS VI, TR s. 239, PDF s. 255",
+      "gas": "GAS VI, 277–278",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -735,7 +735,7 @@
       "alan": "Geometri",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Şifâ’ya alınan metin. Cûzecânî’nin bildirdiğine göre sonradan Şifâ’ya giren Elementler özeti. K. Lokotsch özellikle düzlem geometrisi kitaplarını incelemiştir.",
-      "gas": "GAS V, TR s. 97, PDF s. 117",
+      "gas": "GAS V, 108–109",
       "nushalar": [],
       "nesir_tercume": "K. Lokotsch, Erfurt, 1912."
     },
@@ -745,7 +745,7 @@
       "alan": "Meteoroloji",
       "statu": "Mevcut",
       "ozet": "Esbâbü’l-âsâri’l-ulviyye adıyla da kaydedilen kısa risale. Kuru ve nemli buharlaşma ile yer altında sıkışan pneuma başlıca açıklama araçlarıdır.",
-      "gas": "GAS VII, PDF s. 283",
+      "gas": "GAS VII, 301–303",
       "nushalar": [
         "İstanbul, Yeni Cami 1181 (vr. 254b–255a, H. 560)",
         "İstanbul, Serez 409/4 (vr. 49–50, H. 925)",
@@ -759,7 +759,7 @@
       "alan": "Yer bilimleri ve meteoroloji",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Ansiklopedi bölümü. Bulut, rüzgâr, gök gürültüsü, optik olaylar ve kuyrukluyıldızlar gibi konular alt bölümler hâlinde işlenir.",
-      "gas": "GAS VII, PDF s. 283",
+      "gas": "GAS VII, 301–303",
       "nushalar": [],
       "nesir_tercume": "Meteoroloji kısmı için Sezgin’in verdiği neşir Kahire, 1965. Gökkuşağı ve hale bölümünden kısaltılmış Almanca tercüme, Horten ve Wiedemann, 1913."
     },
@@ -769,7 +769,7 @@
       "alan": "Astroloji eleştirisi",
       "statu": "Mevcut",
       "ozet": "er-Redd ale’l-müneccimîn adıyla da anılır. Gök cisimlerinin konumlarından hükümdarlıklar veya bireysel sonuçlar çıkarmanın kanıt değerini tartışır.",
-      "gas": "GAS VII, PDF s. 45",
+      "gas": "GAS VII, 28–29",
       "nushalar": [
         "İstanbul, Köprülü 1589 (vr. 108a–112a)",
         "İstanbul, III. Ahmed 3447",
@@ -787,7 +787,7 @@
       "alan": "Simya tarihi",
       "statu": "Şüpheli",
       "ozet": "Özgün kayıt türü: Nispeti tartışmalı. Arapça aslı bulunan risale hem simya taraftarlarının hem de karşıtlarının delillerini tartışır. Aidiyeti hakkındaki görüş ayrılığı Sezgin tarafından incelenir.",
-      "gas": "GAS IV, TR s. 10, PDF s. 24",
+      "gas": "GAS IV, 8–9",
       "nushalar": [],
       "nesir_tercume": "Stapleton ve diğerleri, Ambix 10 (1962), s. 41–82."
     },
@@ -797,7 +797,7 @@
       "alan": "Tıp",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Yazmaları bildirilen. Huneyn’in kitabının şerhleri arasında ilk sırada verilir. Anawati 144, Mehdevî 110 ve MIDEO III, 383’e gönderme vardır.",
-      "gas": "GAS III, TR s. 219, PDF s. 241",
+      "gas": "GAS III, 250–251",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -807,7 +807,7 @@
       "alan": "Tıp",
       "statu": "Şüpheli",
       "ozet": "Özgün kayıt türü: Muhtemel nispet. Hipokrat’a ilişkin manzum metnin İbn Sînâ’ya aidiyeti muhtemel görülür.",
-      "gas": "GAS III, TR s. 36, PDF s. 58",
+      "gas": "GAS III, 39–41",
       "nushalar": [
         "İstanbul, III. Ahmed 2080 (vr. 356b–357a, H. 850)",
         "Dublin, Chester Beatty 4012 (vr. 195–199, H. 1099)",
@@ -821,7 +821,7 @@
       "alan": "Tıp ve tercüme",
       "statu": "Tercüme",
       "ozet": "Kasidenin Arapça aslı Teyâzuk’a aittir. Bankipore kaydı, İbn Sînâ adına verilen tercümeyi belgelendirir.",
-      "gas": "GAS III, TR s. 181, PDF s. 203",
+      "gas": "GAS III, 207–208",
       "nushalar": [
         "Bankipore IV, 164, nr. 108/3"
       ],
@@ -833,7 +833,7 @@
       "alan": "Tıp ve tercüme",
       "statu": "Şüpheli",
       "ozet": "Özgün kayıt türü: Nispeti ve metin türü tartışmalı. Yazmanın İbn Sînâ’nın çevirisini içerdiği rivayet edilir. Sezgin bunun bir düzenleme olabileceğini sorar.",
-      "gas": "GAS III, TR s. 94, PDF s. 116",
+      "gas": "GAS III, 107–108",
       "nushalar": [
         "İstanbul, Ayasofya 3572 (vr. 32b–38a, H. 10. yy.)"
       ],
@@ -845,7 +845,7 @@
       "alan": "Felsefe ve edebiyat",
       "statu": "Mevcut",
       "ozet": "Aşk risalesi, saray aşkı edebiyatıyla karşılaştırılması dolayısıyla şiir cildinde anılır.",
-      "gas": "GAS II, TR s. 649, PDF s. 665",
+      "gas": "GAS II, 663–664",
       "nushalar": [],
       "nesir_tercume": "G. E. von Grunebaum, JNES 11 (1952), s. 233–238."
     },
@@ -855,7 +855,7 @@
       "alan": "Şiir",
       "statu": "Kayıp",
       "ozet": "Özgün kayıt türü: Rivayet; başlık belirtilmemiş. GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Seçki yaptığı ve zor yerleri açıkladığı Keşfü’z-zunûn’a dayanılarak aktarılır. Sayfadaki dîvan yazmaları şairin dîvanına aittir.",
-      "gas": "GAS II, TR s. 576, PDF s. 592",
+      "gas": "GAS II, 587–588",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -865,7 +865,7 @@
       "alan": "Doğa felsefesi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Yazışma. Sezgin yazışmaların bu parçasında 17 mesele sayar. Karşılıklı sorular, cevaplar ve itirazlar iki âlimin tartışması içinde okunur.",
-      "gas": "GAS VII, TR s. 253, PDF s. 273",
+      "gas": "GAS VII, 290–291",
       "nushalar": [],
       "nesir_tercume": "M. Tancî, Beyrûnî’ye Armağan, Ankara 1974, s. 231–301 (yazışmalardan neşir)."
     },
@@ -875,7 +875,7 @@
       "alan": "Doğa felsefesi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Yazışma. Sezgin yazışmaların bu parçasında 10 mesele sayar. Karşılıklı sorular, cevaplar ve itirazlar iki âlimin tartışması içinde okunur.",
-      "gas": "GAS VII, TR s. 253, PDF s. 273",
+      "gas": "GAS VII, 290–291",
       "nushalar": [],
       "nesir_tercume": "M. Tancî, Beyrûnî’ye Armağan, Ankara 1974, s. 231–301 (yazışmalardan neşir)."
     },
@@ -885,7 +885,7 @@
       "alan": "Doğa felsefesi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Yazışma. Sezgin yazışmaların bu parçasında 8 mesele sayar. Karşılıklı sorular, cevaplar ve itirazlar iki âlimin tartışması içinde okunur.",
-      "gas": "GAS VII, TR s. 253, PDF s. 273",
+      "gas": "GAS VII, 290–291",
       "nushalar": [],
       "nesir_tercume": "M. Tancî, Beyrûnî’ye Armağan, Ankara 1974, s. 231–301 (yazışmalardan neşir)."
     },
@@ -895,7 +895,7 @@
       "alan": "Matematiksel coğrafya",
       "statu": "İktibas",
       "ozet": "Özgün kayıt türü: Dolaylı aktarım. Bîrûnî, Zerrîn’in isteği üzerine yapılan ölçümü anlatırken İbn Sînâ’nın risalesine dayanır. Başlık burada içeriği tanıtır.",
-      "gas": "GAS X, PDF s. 172",
+      "gas": "GAS X, 155–156",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -905,7 +905,7 @@
       "alan": "Aritmetik",
       "statu": "İktibas",
       "ozet": "Özgün kayıt türü: Muhtasarı belgelenen. Cûzecânî’nin muhtasarı üzerinden de izlenir. Kahire, Tal‘at riyâd. 118, vr. 69–86, H. 1075 kaydı öğrencinin muhtasarına aittir.",
-      "gas": "GAS VI, TR s. 242, PDF s. 258",
+      "gas": "GAS VI, 281–282",
       "nushalar": [],
       "nesir_tercume": ""
     },
@@ -915,7 +915,7 @@
       "alan": "Mantık ve matematik tarihi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Ansiklopedi bölümü. Hilaller ve geometrik ispatlarla ilgili Aristotelesçi malzeme için V. mantık kitabının neşrine başvurulur.",
-      "gas": "GAS V, TR s. 69, PDF s. 89",
+      "gas": "GAS V, 76–77",
       "nushalar": [],
       "nesir_tercume": "Kahire, 1956, s. 174."
     },
@@ -925,7 +925,7 @@
       "alan": "Mantık ve matematik tarihi",
       "statu": "Mevcut",
       "ozet": "Özgün kayıt türü: Ansiklopedi bölümü. Geometrik örneklerin mantık kitaplarındaki aktarımına ikinci tanıktır.",
-      "gas": "GAS V, TR s. 69, PDF s. 89",
+      "gas": "GAS V, 76–77",
       "nushalar": [],
       "nesir_tercume": "Kahire, 1958, s. 57."
     }
@@ -997,60 +997,60 @@
       {
         "eser": "İbn Ebî Usaybia, Uyûnü’l-enbâ II, 2–20",
         "bilgi": "Biyografi, Cûzecânî’nin tanıklığı ve eserler.",
-        "gas": "GAS VI, TR s. 238–241"
+        "gas": "GAS VI, 276–281"
       },
       {
         "eser": "İbnü’l-Kıftî, Hukemâ, s. 413–426",
         "bilgi": "Hayatı ve eserleri.",
-        "gas": "GAS VI, TR s. 239, PDF s. 255"
+        "gas": "GAS VI, 277–278"
       }
     ],
     "nesir_tercume": [
       {
         "eser": "H. Z. Ülken, İbn Sina Risaleleri II, İstanbul 1953",
         "konu": "Astroloji reddiyesi, s. 49–67.",
-        "gas": "GAS VII, PDF s. 45"
+        "gas": "GAS VII, 28–29"
       },
       {
         "eser": "M. Tancî, Beyrûnî’ye Armağan, Ankara 1974",
         "konu": "Soru, cevap ve itirazların neşri, s. 231–301.",
-        "gas": "GAS VII, TR s. 253, PDF s. 273"
+        "gas": "GAS VII, 290–291"
       }
     ],
     "incelemeler": [
       {
         "eser": "E. Wiedemann, Acta Orientalia 5 (1927), 81–167",
         "konu": "Rasat aleti, tercüme ve teknik değerlendirme.",
-        "gas": "GAS VI, TR s. 240, PDF s. 256"
+        "gas": "GAS VI, 278"
       },
       {
         "eser": "M. Horten ve E. Wiedemann, Meteorologische Zeitschrift 30 (1913), 533–545",
         "konu": "Şifâ’da gökkuşağı ve hale.",
-        "gas": "GAS VII, PDF s. 283"
+        "gas": "GAS VII, 301–303"
       },
       {
         "eser": "J. Ruska, Die Alchemie des Avicenna",
         "konu": "Simya metinlerinin aidiyeti üzerine tartışma.",
-        "gas": "GAS IV, TR s. 10, PDF s. 24"
+        "gas": "GAS IV, 8–9"
       }
     ],
     "kataloglar": [
       {
         "eser": "Y. Mehdevî, Fihrist-i nushahâ-yi musannefât-i İbn-i Sînâ, Tahran 1954",
         "kapsam": "Yazmalar ve farklı metinlerin teşhisi.",
-        "gas": "GAS VI, TR s. 239, PDF s. 255"
+        "gas": "GAS VI, 277–278"
       },
       {
         "eser": "G. C. Anawati, Essai de bibliographie avicennienne, Kahire 1950",
         "kapsam": "Eserler ve nüshalar.",
-        "gas": "GAS VI, TR s. 239, PDF s. 255"
+        "gas": "GAS VI, 277–278"
       }
     ],
     "genel_tarihler": [
       {
         "eser": "Sezgin, GAS III, tıp tarihine giriş",
         "konu": "Teorik ve uygulamalı tıbba ilişkin kavramların tarihsel bağlamı.",
-        "gas": "GAS III, TR s. 9–10"
+        "gas": "GAS III, 9–12"
       }
     ]
   },
@@ -1059,43 +1059,43 @@
       "baslik": "Oxford Marsh. 621/3’ün yanlış nispeti",
       "tur": "Kaynak tenkidi",
       "ozet": "Mecistî düzenlemesinin anonim olduğu Mehdevî ve Goldstein’ın incelemeleriyle gösterilir. Paris 2484 numaralı Tahrîr nüshası ayrı bir metindir.",
-      "gas": "GAS VI, TR s. 239, 249–250"
+      "gas": "GAS VI, 277–278, 289–291"
     },
     {
       "baslik": "Gök gürültüsü ve şimşek risalesi",
       "tur": "Kaynak tenkidi",
       "ozet": "İbn Sînâ’ya nispet edilen metin Theophrastos’un fırtına kuramına ilişkin bölümüdür. Şifâ’daki açıklama ile karşılaştırılması ayrımı destekler.",
-      "gas": "GAS VII, TR s. 190, 195, 254–255"
+      "gas": "GAS VII, 217–218, 222–224, 291–293"
     },
     {
       "baslik": "Gezegenlerin gece görünmesi",
       "tur": "Kaynak tenkidi",
       "ozet": "Risale muhtemelen Ebü’l-Berekât el-Bağdâdî’ye aittir. İbn Sînâ atfıyla yayımlanan İngilizce çeviri de bu aidiyeti kesinleştirmez.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257"
+      "gas": "GAS VI, 279–281"
     },
     {
       "baslik": "Gök cisimlerinin görünür uzaklıkları",
       "tur": "Kaynak tenkidi",
       "ozet": "İbn Sînâ’dan söz eden metnin müellifi Hüsâmeddin es-Sâlâr’dır. Bir yazarın metinde anılması müelliflik delili sayılmaz.",
-      "gas": "GAS VI, TR s. 241, PDF s. 257"
+      "gas": "GAS VI, 279–281"
     },
     {
       "baslik": "Venüs geçişi",
       "tur": "Kaynak tenkidi",
       "ozet": "Sezgin, Venüs’ün Güneş önünden geçtiğini gördüğüne ilişkin anlatıyı İbn Sînâ’nın kendi bildirimine dayandırır. Bu kayıtta çağdaş ölçümlerle yapılmış bağımsız bir doğrulama yoktur.",
-      "gas": "GAS VI, TR s. 239, PDF s. 255"
+      "gas": "GAS VI, 277–278"
     },
     {
       "baslik": "Madenlerin dönüşümüne ilişkin risaleler",
       "tur": "Kaynak tenkidi",
       "ozet": "Üç Latince metin için sahte nispet görüşü yaygındır. Arapça aslı bulunan Mestûru ilmi’s-san‘a hakkındaki hüküm ayrıdır.",
-      "gas": "GAS IV, TR s. 10, PDF s. 24"
+      "gas": "GAS IV, 8–9"
     },
     {
       "baslik": "Bîrûnî’nin Kânûn’una şerh",
       "tur": "Kaynak tenkidi",
       "ozet": "Vehbi 834 numaralı nüshada temsil edilen Mes‘ûdî mukaddimesi şerhinin İbn Sînâ’ya atfı reddedilir.",
-      "gas": "GAS VI, TR s. 229, PDF s. 245"
+      "gas": "GAS VI, 265–266"
     }
   ],
   "gas_dizin": [
@@ -1105,267 +1105,267 @@
       "icerik": "Bibliyografik kayıt"
     },
     {
-      "gas": "GAS II, TR s. 576, PDF s. 592",
+      "gas": "GAS II, 587–588",
       "bolum": "Metin ve bibliyografya",
       "icerik": "İbnü’r-Rûmî şiirlerinden seçki ve açıklamalar · Şiir ve edebiyat bağlamı · Şiir seçkisi, güç beyitlerin açıklanması ve aşk risalesi"
     },
     {
-      "gas": "GAS II, TR s. 649, PDF s. 665",
+      "gas": "GAS II, 663–664",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Risâle fi’l-ışk · Şiir seçkisi, güç beyitlerin açıklanması ve aşk risalesi"
     },
     {
-      "gas": "GAS III, TR s. 4, PDF s. 26",
+      "gas": "GAS III, 4–5",
       "bolum": "Bilimsel katkılar",
       "icerik": "Kânûn’da eski ilaç bilgisinin korunması ve tıbbî öğretim"
     },
     {
-      "gas": "GAS III, TR s. 9, PDF s. 31",
+      "gas": "GAS III, 9–11",
       "bolum": "Bilimsel katkılar",
       "icerik": "Tıbbın nazarî ve amelî bilgisi"
     },
     {
-      "gas": "GAS III, TR s. 10, PDF s. 32",
+      "gas": "GAS III, 11–12",
       "bolum": "Bilimsel katkılar",
       "icerik": "Tıbbın nazarî ve amelî bilgisi"
     },
     {
-      "gas": "GAS III, TR s. 36, PDF s. 58",
+      "gas": "GAS III, 39–41",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Manzûmü’l-kadâye’l-İbukrâtıyye"
     },
     {
-      "gas": "GAS III, TR s. 54, PDF s. 76",
+      "gas": "GAS III, 60–61",
       "bolum": "Bilimsel katkılar",
       "icerik": "Kânûn’da eski ilaç bilgisinin korunması ve tıbbî öğretim"
     },
     {
-      "gas": "GAS III, TR s. 71, PDF s. 93",
+      "gas": "GAS III, 79–80",
       "bolum": "Metin ve bibliyografya",
       "icerik": "407/1016’da İbn Sînâ’nın mülkiyetindeki Galen nüshası"
     },
     {
-      "gas": "GAS III, TR s. 94, PDF s. 116",
+      "gas": "GAS III, 107–108",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Galen’in Fî Hısbi’l-beden’inin düzenlemesi veya tercümesi"
     },
     {
-      "gas": "GAS III, TR s. 165, PDF s. 187",
+      "gas": "GAS III, 190",
       "bolum": "Bilimsel katkılar",
       "icerik": "Kânûn’da eski ilaç bilgisinin korunması ve tıbbî öğretim"
     },
     {
-      "gas": "GAS III, TR s. 181, PDF s. 203",
+      "gas": "GAS III, 207–208",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Teyâzuk’un sağlığı koruma kasidesinin Farsça tercümesi · Koruyucu hekimlik bilgisinin Farsçaya aktarılması"
     },
     {
-      "gas": "GAS III, TR s. 219, PDF s. 241",
+      "gas": "GAS III, 250–251",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Huneyn’in el-Mesâil’ine şerh · Kânûn’da eski ilaç bilgisinin korunması ve tıbbî öğretim"
     },
     {
-      "gas": "GAS III, TR s. 242, PDF s. 264",
+      "gas": "GAS III, 276–277",
       "bolum": "Bilimsel katkılar",
       "icerik": "Görme kuramının eleştirisi ve göz bebeği belirtisinin aktarımı"
     },
     {
-      "gas": "GAS III, PDF s. 297",
+      "gas": "GAS III, 314–315",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Ebû Abdullah en-Nâtilî · Tıp çevresi"
     },
     {
-      "gas": "GAS III, TR s. 278, PDF s. 300",
+      "gas": "GAS III, 318–319",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Ebû Mansûr el-Kumrî · Buhara’da öğrenim"
     },
     {
-      "gas": "GAS III, TR s. 285, PDF s. 307",
+      "gas": "GAS III, 325–327",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Ebû Sehl el-Mesîhî · Nâtilî"
     },
     {
-      "gas": "GAS III, TR s. 290, PDF s. 312",
+      "gas": "GAS III, 331–332",
       "bolum": "Bilimsel katkılar",
       "icerik": "Görme kuramının eleştirisi ve göz bebeği belirtisinin aktarımı"
     },
     {
-      "gas": "GAS III, TR s. 343, PDF s. 365",
+      "gas": "GAS III, 386–387",
       "bolum": "Metin ve bibliyografya",
       "icerik": "el-Kânûn fi’t-tıbb"
     },
     {
-      "gas": "GAS IV, TR s. 9, PDF s. 23",
+      "gas": "GAS IV, 7–8",
       "bolum": "Bilimsel katkılar",
       "icerik": "Metallerin türsel dönüşümü"
     },
     {
-      "gas": "GAS IV, TR s. 10, PDF s. 24",
+      "gas": "GAS IV, 8–9",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Risâle fî Mestûri ilmi’s-san‘a · Madenlerin dönüşümüne ilişkin risaleler · J. Ruska, Die Alchemie des Avicenna · Metallerin türsel dönüşümü"
     },
     {
-      "gas": "GAS IV, TR s. 205, PDF s. 219",
+      "gas": "GAS IV, 226–228",
       "bolum": "Bilimsel katkılar",
       "icerik": "On akıl dizgesinin kozmolojideki yeri"
     },
     {
-      "gas": "GAS V, TR s. 69, PDF s. 89",
+      "gas": "GAS V, 76–77",
       "bolum": "Metin ve bibliyografya",
       "icerik": "el-Burhân (Şifâ, mantık) · es-Safsata (Şifâ, mantık) · Öklid geometrisini sözlü öğretime uygun düzenlemek"
     },
     {
-      "gas": "GAS V, TR s. 97, PDF s. 117",
+      "gas": "GAS V, 108–109",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Muhtasaru Uklîdis · Öklid geometrisini sözlü öğretime uygun düzenlemek"
     },
     {
-      "gas": "GAS VI, TR s. 226, PDF s. 242",
+      "gas": "GAS VI, 262–263",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Bîrûnî ve iki ayrı Kânûn"
     },
     {
-      "gas": "GAS VI, TR s. 229, PDF s. 245",
+      "gas": "GAS VI, 265–266",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Bîrûnî’nin Kânûn’una şerh"
     },
     {
-      "gas": "GAS VI, TR s. 237, PDF s. 253",
+      "gas": "GAS VI, 275–276",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Kitâbü’ş-Şifâ · Kitâbü’n-Necât · Astronomi maddesi · Şifâ ve Necât’ta bilimleri farklı ayrıntı düzeylerinde sunmak"
     },
     {
-      "gas": "GAS VI, TR s. 238, PDF s. 254",
+      "gas": "GAS VI, 276–277",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Alâüddevle · Rasat aletinde küçük açıların okunması · Paralaks üzerine on önerme ve gözlemle cetvelleri sınama"
     },
     {
-      "gas": "GAS VI, TR s. 239, PDF s. 255",
+      "gas": "GAS VI, 277–278",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Tahrîrü’l-Mecistî · el-Mecistî (Şifâ’nın matematik bölümü) · el-Levâhik · Venüs geçişi · İbnü’l-Kıftî, Hukemâ, s. 413–426 · Y. Mehdevî, Fihrist-i nushahâ-yi musannefât-i İbn-i Sînâ, Tahran 1954 · G. C. Anawati, Essai de bibliographie avicennienne, Kahire 1950 · Rasat aletinde küçük açıların okunması · Paralaks üzerine on önerme ve gözlemle cetvelleri sınama · Venüs’ün Güneş önünden geçişine ilişkin gözlem kaydı · Şifâ ve Necât’ta bilimleri farklı ayrıntı düzeylerinde sunmak"
     },
     {
-      "gas": "GAS VI, TR s. 240, PDF s. 256",
+      "gas": "GAS VI, 278",
       "bolum": "Metin ve bibliyografya",
       "icerik": "el-Mecistî (Necât’ın matematik bölümü) · İlletü kıyâmi’l-arz fî hayyizihâ · Makâle fi’l-âlâti’r-rasadiyye · Rasat aletinin tarifini taşıyan nüsha · E. Wiedemann, Acta Orientalia 5 (1927), 81–167 · Rasat aletinde küçük açıların okunması · Yön, doğal yer ve ağır cisimlerin merkeze hareketi"
     },
     {
-      "gas": "GAS VI, TR s. 241, PDF s. 257",
+      "gas": "GAS VI, 279–281",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Tefsîrü’s-Semâ ve’l-âlem · Makâle fî Keyfiyyeti’r-rasad ve mutâbakatihî mea’l-ilmi’t-tabîî · Kitâbü’l-Ersâdi’l-külliyye · Makâle fî Havâssi hatti’l-istivâ · Ma‘rifetü terkîbi’l-eflâk · er-Risâletü’l-Alâiyye · Gezegenlerin gece görünmesi · Gök cisimlerinin görünür uzaklıkları · Gözlem aleti · Rasat aletinde küçük açıların okunması"
     },
     {
-      "gas": "GAS VI, TR s. 242, PDF s. 258",
+      "gas": "GAS VI, 281–282",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Kitâbü’l-Arismâtîkî · Şifâ ve Necât’ta bilimleri farklı ayrıntı düzeylerinde sunmak"
     },
     {
-      "gas": "GAS VII, PDF s. 45",
+      "gas": "GAS VII, 28–29",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Risâle fî İbtâli ahkâmi’n-nücûm · H. Z. Ülken, İbn Sina Risaleleri II, İstanbul 1953 · Astrolojik hükümlerin kanıtını sorgulamak"
     },
     {
-      "gas": "GAS VII, PDF s. 203",
+      "gas": "GAS VII, 209–210",
       "bolum": "Bilimsel katkılar",
       "icerik": "Yeraltı suyunun yer bilimleri içindeki yeri"
     },
     {
-      "gas": "GAS VII, TR s. 249, PDF s. 269",
+      "gas": "GAS VII, 285–287",
       "bolum": "Bilimsel katkılar",
       "icerik": "Gökkuşağının yerini bulutun önündeki pusta aramak"
     },
     {
-      "gas": "GAS VII, TR s. 251, PDF s. 271",
+      "gas": "GAS VII, 288–289",
       "bolum": "Metin ve bibliyografya",
       "icerik": "İbnü’l-Heysem · Gökkuşağının yerini bulutun önündeki pusta aramak · Bîrûnî ile yazışmalarda fizik sorularının tartışılması"
     },
     {
-      "gas": "GAS VII, TR s. 253, PDF s. 273",
+      "gas": "GAS VII, 290–291",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Bîrûnî ile soru-cevap yazışmaları, 1. makale · Bîrûnî ile soru-cevap yazışmaları, 2. makale · Bîrûnî ile soru-cevap yazışmaları, 3. makale · M. Tancî, Beyrûnî’ye Armağan, Ankara 1974 · Bîrûnî ile yazışmalarda fizik sorularının tartışılması"
     },
     {
-      "gas": "GAS VII, TR s. 254, PDF s. 274",
+      "gas": "GAS VII, 291–292",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Meteoroloji maddesi"
     },
     {
-      "gas": "GAS VII, TR s. 255, PDF s. 275",
+      "gas": "GAS VII, 292–293",
       "bolum": "Bilimsel katkılar",
       "icerik": "Bulut, yağmur ve çiyin oluşumu"
     },
     {
-      "gas": "GAS VII, TR s. 256, PDF s. 276",
+      "gas": "GAS VII, 293–295",
       "bolum": "Bilimsel katkılar",
       "icerik": "Bulut, yağmur ve çiyin oluşumu"
     },
     {
-      "gas": "GAS VII, TR s. 257, PDF s. 277",
+      "gas": "GAS VII, 295–296",
       "bolum": "Bilimsel katkılar",
       "icerik": "Karın dağlarda kalışı ve yükseklik · Dolunun bulut içinde ve farklı yüksekliklerde oluşması"
     },
     {
-      "gas": "GAS VII, TR s. 258, PDF s. 278",
+      "gas": "GAS VII, 296–297",
       "bolum": "Bilimsel katkılar",
       "icerik": "Sisin hareketinden hava değişimini okumak · Rüzgârın maddesi, yön değiştirmesi ve genleşme"
     },
     {
-      "gas": "GAS VII, TR s. 259, PDF s. 279",
+      "gas": "GAS VII, 297–298",
       "bolum": "Bilimsel katkılar",
       "icerik": "Rüzgârın maddesi, yön değiştirmesi ve genleşme"
     },
     {
-      "gas": "GAS VII, TR s. 260, PDF s. 280",
+      "gas": "GAS VII, 298–299",
       "bolum": "Bilimsel katkılar",
       "icerik": "Gök gürültüsü, şimşek ve yıldırımın nedenleri · Yıldız kaymaları, göktaşları ve kuyrukluyıldızlar"
     },
     {
-      "gas": "GAS VII, TR s. 261, PDF s. 281",
+      "gas": "GAS VII, 299–300",
       "bolum": "Bilimsel katkılar",
       "icerik": "Depremi yer bilimleri içinde ele almak · Yıldız kaymaları, göktaşları ve kuyrukluyıldızlar · Yeraltı suyunun yer bilimleri içindeki yeri"
     },
     {
-      "gas": "GAS VII, TR s. 262, PDF s. 282",
+      "gas": "GAS VII, 300–301",
       "bolum": "Bilimsel katkılar",
       "icerik": "Gökkuşağının yerini bulutun önündeki pusta aramak"
     },
     {
-      "gas": "GAS VII, PDF s. 283",
+      "gas": "GAS VII, 301–303",
       "bolum": "Metin ve bibliyografya",
       "icerik": "el-Âsârü’l-ulviyye · el-Meâdin ve’l-âsârü’l-ulviyye (Şifâ, tabîiyyât) · M. Horten ve E. Wiedemann, Meteorologische Zeitschrift 30 (1913), 533–545"
     },
     {
-      "gas": "GAS VIII, PDF s. 225",
+      "gas": "GAS VIII, 228–229",
       "bolum": "Metin ve bibliyografya",
       "icerik": "İbnü’l-Cebbân · İbnü’l-Cebbân maddesi"
     },
     {
-      "gas": "GAS X, PDF s. 172",
+      "gas": "GAS X, 155–156",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Cürcân ile Bağdat’ın boylam farkına dair risale · Prenses Zerrîn · Zerrîn · Bağdat ile Cürcân arasındaki boylam farkı"
     },
     {
-      "gas": "GAS XIII, TR s. 271, PDF s. 285",
+      "gas": "GAS XIII, 282–283",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Matematiksel coğrafya · Bağdat ile Cürcân arasındaki boylam farkı"
     },
     {
-      "gas": "GAS XIV, TR s. 107, PDF s. 123",
+      "gas": "GAS XIV, 114–116",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Vattier"
     },
     {
-      "gas": "GAS XIV, TR s. 371, PDF s. 387",
+      "gas": "GAS XIV, 419–420",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Kânûn üzerine çalışma"
     },
     {
-      "gas": "GAS XVI, TR s. 56, PDF s. 80",
+      "gas": "GAS XVI, 61–62",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Poetika"
     },
     {
-      "gas": "GAS XVII, TR s. 193, PDF s. 207",
+      "gas": "GAS XVII, 203–204",
       "bolum": "Metin ve bibliyografya",
       "icerik": "Modern araştırma kaydı"
     }

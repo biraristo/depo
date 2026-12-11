@@ -30,11 +30,11 @@ Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini ince
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/969 tarihli istinsahı ve çağdaşlarının tanıklığıyla belirlenebilir. Bîrûnî ondan söz eder, Siczî de bazı matematik tartışmalarında Bîrûnî’nin çözümünü zikreder. Bu karşılıklı tanıklık, geometrik problemlerin tek bir okul içinde tartışılmadığını gösterir. (GAS V, TR s. 293, PDF s. 313)
+Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/969 tarihli istinsahı ve çağdaşlarının tanıklığıyla belirlenebilir. Bîrûnî ondan söz eder, Siczî de bazı matematik tartışmalarında Bîrûnî’nin çözümünü zikreder. Bu karşılıklı tanıklık, geometrik problemlerin tek bir okul içinde tartışılmadığını gösterir. (GAS V, 329–330)
 
 ## Coğrafya ve seyahatler
 
@@ -44,7 +44,7 @@ Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/9
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS V, TR s. 293, PDF s. 313
+**GAS atfı** GAS V, 329–330
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -54,7 +54,7 @@ Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/9
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS V, TR s. 293, PDF s. 313
+**GAS atfı** GAS V, 329–330
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -68,7 +68,7 @@ Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/9
 
 **Dönem** 4./10. yüzyılın ikinci yarısı
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210 / GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS VI, 225–226 / GAS V, 330–331
 
 ### Seyahat rotası
 
@@ -80,25 +80,25 @@ Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/9
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS V, TR s. 293, PDF s. 313
+**GAS atfı** GAS V, 329–330
 
 ## İlmî şahsiyeti
 
-Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı. İspatın ait olduğu problem belirli bir geometrik inşadır. (GAS V, TR s. 294, PDF s. 314)
+Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı. İspatın ait olduğu problem belirli bir geometrik inşadır. (GAS V, 330–331)
 
-Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü. Arşimet’e nispet edilen çözümün niteliğini tartıştı. Açı üçlemesi ve yedigen inşası farklı problemlerdir. (GAS V, TR s. 294, PDF s. 314)
+Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü. Arşimet’e nispet edilen çözümün niteliğini tartıştı. Açı üçlemesi ve yedigen inşası farklı problemlerdir. (GAS V, 330–331)
 
-Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir. Hilâlî adı verilen başka bir alet de bildirilir. Bîrûnî, benzer bir alet yapan Ca‘fer ile Siczî’nin birbirinden haberdar olup olmadığını bilmez. (GAS VI, TR s. 193, PDF s. 209)
+Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir. Hilâlî adı verilen başka bir alet de bildirilir. Bîrûnî, benzer bir alet yapan Ca‘fer ile Siczî’nin birbirinden haberdar olup olmadığını bilmez. (GAS VI, 224–225)
 
-Ebû Ma‘şer’in eserlerinden seçmeler hazırladı. Kendi kitaplarında astrolojik hükümlerde kullanılan kuralları konularına göre düzenledi. Özetlenen kaynağın müellifi ile seçmeyi hazırlayan kişi ayrılır. (GAS VII, TR s. 155, PDF s. 175)
+Ebû Ma‘şer’in eserlerinden seçmeler hazırladı. Kendi kitaplarında astrolojik hükümlerde kullanılan kuralları konularına göre düzenledi. Özetlenen kaynağın müellifi ile seçmeyi hazırlayan kişi ayrılır. (GAS VII, 177–179)
 
-Yağmur alametlerini ayrı bir eserde ele aldı. Kavuşumlara ilişkin eserinde de hava olaylarını tartıştı. Tarihsel öngörülerin doğruluk sınaması bu kayıtların konusu değildir. (GAS VII, TR s. 291, PDF s. 311)
+Yağmur alametlerini ayrı bir eserde ele aldı. Kavuşumlara ilişkin eserinde de hava olaylarını tartıştı. Tarihsel öngörülerin doğruluk sınaması bu kayıtların konusu değildir. (GAS VII, 333–334)
 
-Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir. Batlamyus’un 23°51′ değeriyle farkı gösterir ve önceki kitaplarda aktarılan ölçülerin denetlenmesini ister. Ölçüm sonucunun uyuşması aynı aletin kullanıldığını göstermez. (GAS VI, TR s. 194, PDF s. 210)
+Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir. Batlamyus’un 23°51′ değeriyle farkı gösterir ve önceki kitaplarda aktarılan ölçülerin denetlenmesini ister. Ölçüm sonucunun uyuşması aynı aletin kullanıldığını göstermez. (GAS VI, 225–226)
 
-Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir. Bu çalışmada Siczî’nin rolü müstensihliktir. (GAS V, TR s. 116, PDF s. 136)
+Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir. Bu çalışmada Siczî’nin rolü müstensihliktir. (GAS V, 129–130)
 
-Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı. Eserin adına ve yönteminin konusuna bir iktibas tanıklık eder. (GAS VI, TR s. 195, PDF s. 211)
+Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı. Eserin adına ve yönteminin konusuna bir iktibas tanıklık eder. (GAS VI, 226–227)
 
 ## Öne çıkan katkılar
 
@@ -108,7 +108,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### Dairenin yediye bölünmesi
 
@@ -116,7 +116,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü. Arşimet’e nispet edilen çözümün niteliğini tartıştı.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ## Bilim tarihine katkıları
 
@@ -130,7 +130,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 294, PDF s. 314 — Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi.
+**Dayanak** GAS V, 330–331 — Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi.
 
 **Öncüller** Sâbit b. Kurre ve Kûhî’nin geometrik çözüm yolları.
 
@@ -138,7 +138,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** Paris mecmuası yöntemlerin aynı külliyat içinde karşılaştırılmasını sağlar.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### 2. Dairenin yediye bölünmesi
 
@@ -150,7 +150,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 294, PDF s. 314 — Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü.
+**Dayanak** GAS V, 330–331 — Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü.
 
 **Öncüller** Arşimet geleneğindeki yerleştirme problemleri.
 
@@ -158,7 +158,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** Schoy bu metni inceleyip Almancaya çevirdi.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### 3. Dünya’nın dönüşünü esas alan usturlap
 
@@ -170,7 +170,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 193, PDF s. 209 — Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir.
+**Dayanak** GAS VI, 224–225 — Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir.
 
 **Öncüller** Nestûlus’un aletleri ve hareketli Dünya tartışması.
 
@@ -178,7 +178,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** [[el-biruni|Bîrûnî]] iki aleti ve bunların kuruluşuna dair bilgiyi aktarır.
 
-**GAS atfı** GAS VI, TR s. 193, PDF s. 209
+**GAS atfı** GAS VI, 224–225
 
 ### 4. Astroloji metinlerinin seçimi ve düzenlenmesi
 
@@ -190,7 +190,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, TR s. 155, PDF s. 175 — Ebû Ma‘şer’in eserlerinden seçmeler hazırladı.
+**Dayanak** GAS VII, 177–179 — Ebû Ma‘şer’in eserlerinden seçmeler hazırladı.
 
 **Öncüller** [[ebu-maser-el-belhi|Ebû Ma‘şer]]’in astroloji külliyatı.
 
@@ -198,7 +198,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** Seçmelerin yazmaları iki müellifin metin ilişkisini izlemeye imkân verir.
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ### 5. Yağmur işaretlerinin kaydı
 
@@ -210,7 +210,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, TR s. 291, PDF s. 311 — Yağmur alametlerini ayrı bir eserde ele aldı.
+**Dayanak** GAS VII, 333–334 — Yağmur alametlerini ayrı bir eserde ele aldı.
 
 **Öncüller** Astrometeoroloji literatürü.
 
@@ -218,7 +218,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** Tahran ve İstanbul’daki metinler bu iki çalışma için tanıktır.
 
-**GAS atfı** GAS VII, TR s. 291, PDF s. 311
+**GAS atfı** GAS VII, 333–334
 
 ### 6. Ekliptik eğikliğinin ölçümü
 
@@ -230,7 +230,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 194, PDF s. 210 — Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir.
+**Dayanak** GAS VI, 225–226 — Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir.
 
 **Öncüller** Batlamyus’un ölçümü ve Habeş’in aynı sonuca ulaşan hesabı.
 
@@ -238,7 +238,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** Terkîbü’l-eflâk’ın İstanbul, Leiden, Tahran ve Meşhed nüshaları metni aktarır.
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### 7. Geometrik metinlerin istinsahı
 
@@ -250,7 +250,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 116, PDF s. 136 — Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir.
+**Dayanak** GAS V, 129–130 — Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir.
 
 **Öncüller** Sâbit b. Kurre’nin nakli ve Eutokios’un açıklamaları.
 
@@ -258,7 +258,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** Paris 2457/44, metni 191–192. varaklarda muhafaza eder.
 
-**GAS atfı** GAS V, TR s. 116, PDF s. 136
+**GAS atfı** GAS V, 129–130
 
 ### 8. Kuzey ve güney usturlaplarının birleştirilmesi
 
@@ -270,7 +270,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 195, PDF s. 211 — Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı.
+**Dayanak** GAS VI, 226–227 — Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı.
 
 **Öncüller** Kuzey ve güney yarımkürelerine göre düzenlenen usturlaplar.
 
@@ -278,7 +278,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Sonraki etki ve tanıklar** [[el-biruni|Bîrûnî]] eseri iktibas etmiştir.
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 ## Haritalar ve belgeler
 
@@ -290,7 +290,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ## İlmî ilişkiler
 
@@ -306,7 +306,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** [[el-biruni|Bîrûnî]] iki aleti ve bunların kuruluşuna dair bilgiyi aktarır.
 
-**GAS atfı** GAS VI, TR s. 193, PDF s. 209
+**GAS atfı** GAS VI, 224–225
 
 **Hedef** ebu-maser-el-belhi
 
@@ -320,7 +320,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** [[ebu-maser-el-belhi|Ebû Ma‘şer]]’in astroloji külliyatı.
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ## Eserler
 
@@ -336,7 +336,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2457/46
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### 2. Ecvibe ʿan mesâʾil se ʿelehâ ʿanhü* ba ʿdu mühendisi Şîrâz
 
@@ -350,7 +350,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2457/31
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### 3. Risâle ilâ Ebi'l-Ḥüseyn Muḥammed b. ʿAbdilcelîl havâşṣi'ş-şekli'l-mücessemi'l-hadis min idâreti'l-kaṭ i'z-zâ id ve'l-mükâ
 
@@ -364,7 +364,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2457/28
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 4. Kitâb fi Havâṣṣi'l-mücessemi'n-nâkış ve'z-zâ' id ve'l-mükâ
 
@@ -378,7 +378,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/3
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 5. Risâle fi Havâşṣi'-kubbeti'z-zâ'ide ve'l-mükâfiye
 
@@ -392,7 +392,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/4
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 6. Risâle fi Vaş i'l-mahrûṭıyye
 
@@ -406,7 +406,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Leiden, Or. 168/1
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 7. Risâle Kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye
 
@@ -418,7 +418,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** düz çizgili açının üç eşit parçaya ayrılması hakkında, müellif kendi çözümünün yanı sıra S̱âbit b. Kure'nin, Ya'küb eş-Şemsî'nin (?), Ebû Sehl el-Kûhî'nin, eş-Şâganî'nin ve el-Bîrünî nin çözümlerine yer veriyor. Leiden, Or. 168/2 yazması (vr. 23-40, bkz. Voorh., s. 301), kısmen tercüme eden Fr. Woepcke, Algěbre, 117-127, krş. aş. no. 8
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 8. Kitâb ʿAmeli'l-müsebba" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye
 
@@ -434,7 +434,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Neşir ve tercüme** Almancaya tercüme eden ve inceleyen C. Schoy, Isis 8/1926/21-40.
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 9. Risâle fi İhrâci'l-hutût ʿl-mevdû'a mine'n-nukaṭi'l-mu'ṭât
 
@@ -448,7 +448,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2458
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 10. Risâle Keyfiyyeti taşavvuri'l-hattayn ellezeyn yakrubân ve lâ yeltekiyân
 
@@ -462,7 +462,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/7 · Meşhed, Riḍâ 5521/3
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 11. Risâle stihraci hatt müstakim ile'l-hattayni'l-müstakimeyni l-mefrüdayn
 
@@ -476,7 +476,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/21 · Dublin, Ch. Beatty 3652/3
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 12. Cevâbü mesʾele ʿan kitâbi Yûḥannâ b. Yûsuf min inkisâmi hatt müstakim bi-nışfeyn ve tebyînü haṭâi Yühannâ fizâlike
 
@@ -490,7 +490,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2457/10
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 13. Risâle ilâ Ebî ʿAlî Nazif b. Yümn el-müteṭabbib fî ʿameli müşelles hâddi'z-zevâyâ min hattayn müstakimeyn muhtelifeyn
 
@@ -504,7 +504,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2457/27
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 14. Risâle fi Tahşîli îkā i'n-nisebi'l-mü ellefeti'l-isney ʿaşere fi'ş-şekli'l-kattâ ʿi'l-musattah bi-terceme vâhide ve keyfiyyeti'l-aşl ellezi tetevelledü minhü hâzihi'l-vücûh
 
@@ -518,7 +518,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Leiden, Or. 168/3
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 ### 15. Risâle fi'ş-Şekli'l-kattâ'
 
@@ -532,7 +532,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Neşir ve tercüme** basımı Haydarabat 1948.
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 16. Tahşîlü'l-kavânîni'l-hendesiyyeti'l-mahdüde
 
@@ -546,7 +546,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/6 · Paris 2458
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 17. Risâle fil-Burhâni ʿl-hendesi
 
@@ -560,7 +560,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Carullah 2060/17
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 18. Risâle fî İhrâci'l-hutût min tarafi kuṭri'd-dâʾire ile'l-'amûdi'l-vâkı' ʿalâ hatṭi'lkutr
 
@@ -574,7 +574,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Dublin, Ch. Beatty 3652/10
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 19. Havâşşu'l-a ʿmide fi'l-müselles
 
@@ -588,7 +588,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/20 · Dublin, Ch. Beatty 3652/11
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 20. el-Müdhal ilâ ʿilmi'l-hendese
 
@@ -602,7 +602,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Dublin, Ch. Beatty 3652 · Kahire, Teymûr, riyâd. 140
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 21. Risâle fi Havâşṣi murabba ʿi kuṭri'd-dâʾire
 
@@ -616,7 +616,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/5 · Dublin, Ch. Beatty 3652/4
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 22. Risâle fi Cevabi mesâ il hendesiyye
 
@@ -630,7 +630,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Dublin, Ch. Beatty 3652/8
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 23. Risâle fi'l-Mesâ'ili'l-muhtâre
 
@@ -644,7 +644,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1192/2 · Dublin, Ch. Beatty 3652/7
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 24. Risâle fî İhrâci hatt müstakim ilâ hatt mu tâ min nukta mu 'ṭât
 
@@ -658,7 +658,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Dublin, Ch. Beatty 3652/9
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 25. Risâle fi Ma'rifeti'l-hattayni'l-müstakim ve'l-münhani
 
@@ -672,7 +672,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** New York, Columbia, Ms. Or. 45/12
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 26. Risâle Şan'ati âle tu'ref bihe'l-eb'âd
 
@@ -686,7 +686,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Leiden, Or. 14/5
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 27. Ta likāt hendesiyye
 
@@ -700,7 +700,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Dublin, Ch. Beatty 3045/14
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 28. Apollonios’un Konika’sında hiperbol çizimi üzerine
 
@@ -712,7 +712,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Pergeli Apollonius'un Conica eserinin 5. kitabından hiperbolün asimptotlarına orantısı hakkında bir makale, bkz. yk., s. 140.
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ### 29. Sebtü berâhîni ba'di eşkâli Kitâbi Uklidis fi'l- Uṣûl fi'ş-şekli's-sânî mine'l-makāleti'l-ûlâ
 
@@ -726,7 +726,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Londra, Ind. Off. 1270
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 30. Risâle fî Berâhîni'l-makāleti'l-ûlâ mine'l-Uṣûl
 
@@ -740,7 +740,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/10
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 31. R fî Berâhîni'l-makāleti's-s̱âniye mine'l-Uṣûl
 
@@ -754,7 +754,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/11
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 32. Risâle fî Berâhîni'l-makāletis-sâlise mine'l-Uṣûl
 
@@ -768,7 +768,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/12
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 33. Risâle Berâhîni'l-makāleti'r-râbi'a mine'l-Uṣûl
 
@@ -782,7 +782,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/13
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 34. Risâle fî Berâhîni'l-makāletis-sâdise mine'l-Uṣûl
 
@@ -796,7 +796,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/14
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 35. Risâle fi Berâhîni'l-makāleti's-sâlise ʿaṣre mine'l-Uṣûl
 
@@ -810,7 +810,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/16
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 36. Risâle Berâhîni'l-makāleti'r-râbi a ʿaṣre mine'l-Uṣûl
 
@@ -824,7 +824,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/16
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 37. İstidrâk ve şekk fi'ş-şekli'r-râbi' ʿaşer mine'l-makāleti's-s̱âniye ʿaṣre min Kitâbi'l-Uṣûl li-Uḳlîdis
 
@@ -838,7 +838,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/17 · Dublin, Ch. Beatty 3652/5
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 38. Risâle fi Halli şekk fi'ş-şekli's-s̱âlis ve'l-'işrîn
 
@@ -852,7 +852,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Reşit 1191/18
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 39. Risâle fi'l-Cevâb ʿani'l-mesâʾil elleti sü ile halli'l-eşkâli'l-me'hûze min K. el-Me hûzât li-Arşimîdis
 
@@ -866,7 +866,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 2458/3
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 40. Burhân ʿalâ mesʾele min K. Arşimîdis gayru mâ evredehû hüve
 
@@ -880,7 +880,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Tahran, Dânişgâh 1751/6
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 41. Kitâb fî ʿAmeli'l-asṭurlâb
 
@@ -894,7 +894,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Saray, II. Ahmet, 3342/9
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 42. Risâle Havâşşi'l-kaṭ'i'n-nâkış
 
@@ -906,7 +906,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** elipsin özellikleri hakkında, müellif tarafından Tahşîlü'l-kavânîni'l-hendesiyye' de alıntılanıyor, bkz. Kurbânî, 263-264
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 ### 43. Kitâb Terkîbu'l-eflâk
 
@@ -920,7 +920,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** İstanbul Üniversite Kütüphanesi A. Y., 371 · Leiden Or., 2541/1 · Tahran, Meclis, 174 · Meşhed, Riḍâ, 7503
 
-**GAS atfı** GAS VI, TR s. 193, PDF s. 209
+**GAS atfı** GAS VI, 224–225
 
 ### 44. Risâle fi Key şan'ati'l-âlâti'n-nücûmiyye
 
@@ -934,7 +934,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Saray, III. Ahmet, 3342/7
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### 45. Fî Keyfiyyet şan'at cemî i'l-asṭurlâbât
 
@@ -948,7 +948,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Saray, III. Ahmet, 3342 · Saray III. Ahmet, 3342
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### 46. Risâle ilâ Ebî Muḥammed ʿAbdullâh b. ʿAlî el-Ḥâsib fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan
 
@@ -962,7 +962,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Meşhed, Riḍâ 5286
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### 47. Risâletü’l-usturlâb
 
@@ -974,7 +974,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** R. el-Asturlab Şiraz, Kitâbhâna-i Millî (bkz. Neşriyye V, 251).
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### 48. el-Amel bi’s-safîhati’l-âfâkıyye
 
@@ -988,7 +988,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Şam, Ẓâhiriyye, 9255
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### 49. Risâle fi Semti'l-kible
 
@@ -1002,7 +1002,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Tahran, Dânişgâh, 5469
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 ### 50. Zevrakî usturlap üzerine kitap
 
@@ -1014,7 +1014,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** el-Asturlâb ez-zevrakî hakkında bir kitap, el-Bîrûnî kitabı tanıyordu (Tatrik, Paris yazması, 2498, 9ª)
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 ### 51. Kitâb fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi
 
@@ -1026,7 +1026,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** birleşik usturlabın (kuzey ve güney usturlaplarının birbirine uydurulmasının) yöntemlerine dairdir. el-Bîrûnî tarafından iktibas edilmiştir, İstí âbu'l-vücûh, Cârullâh, 1451, 25°
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 ### 52. Kitâb el-Müdhal ilâ ilmi aḥkâmi'n-nücûm
 
@@ -1040,7 +1040,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837 · Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Milli 1634/1 · Meşhed 6350/1
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ### 53. Tahşilü'l-kavânîn li-stinbâṭi'l-aḥkâm
 
@@ -1054,7 +1054,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/2 · Paris 6224 · Dublin, Ch. Beatty 4079 · Tahran, Milli 1634/2 · Tahran, Meclis 174 · Meşhed 6350/2
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ### 54. Muntehab K. el-Mevâlîd
 
@@ -1066,7 +1066,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** (li-Ebî Maʿşer), burada Ebû Maʿşer'in doğum astrolojisi kitabını 23 bölüm halinde özetliyor, kısmen de tablolar halinde (bkz. yk., s. 145)
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ### 55. Kitâb ez-Zâ'ircât fi'l-hîlâc ve'l-kedhudâh
 
@@ -1080,7 +1080,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/3 · Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Milli 1634/3 · Meşhed 6350/3
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ### 56. Cevâmiʿ K. Tahvîli sinî'-mevâlîd
 
@@ -1092,7 +1092,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** (li-Ebi Maʿşer), Ebû Ma' şer'in "doğum yıllarının dönüşümlerâ hakkındaki kitabının bir düzenlemesi, 18 bölümden oluşuyor ve ağırlıklı olarak tablolar şeklinde sunuluyor, bkz. yk., s. 142
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 ### 57. Kitâb Mizâcâtü'l-kavâkib fi'ctimâ ʿihâ ve'ftirâkihâ fî mevâdi ihâ mine'l-felek
 
@@ -1106,7 +1106,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/6 · Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Meclis 174 · Tahran, Meclis 6399 · Meşhed 6350/7
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 ### 58. Kitâb el-Es ʿâr
 
@@ -1120,7 +1120,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/7 · Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Millî 1147/2 · Meşhed 6350/7
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 ### 59. Kitâb el-İḫtiyârât
 
@@ -1134,7 +1134,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/8 · Ayasofya 2672/3 · Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Millî 1634/7 · Tahran, Meclis 174 · Meşhed 6350/8
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 ### 60. Müntehab min K. el-Ulûf
 
@@ -1146,7 +1146,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** (li-Ebî Maʿşer) bkz. yk., s. 143
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 ### 61. Kitâb el-Me'ânîfi aḥkâmi'n-nücûm
 
@@ -1160,7 +1160,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/10 · Paris 6686 · Tahran, Millî 1634/9 · Tahran, Meclis 174 · Meşhed 6350/10 · Tahran, Meclis 6399
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 ### 62. Kitâb ed-Delâʾil flahkâmi'n-nücûm
 
@@ -1174,7 +1174,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/11 · Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Meclis 174 · Tahran, Dânişgâh 482 · Tahran,-Milli 1634 · Meşhed 6350/11
 
-**GAS atfı** GAS VII, TR s. 157, PDF s. 177
+**GAS atfı** GAS VII, 180–181
 
 ### 63. Kitâb Ma'rifetü fethi'l-ebvâb
 
@@ -1188,7 +1188,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Paris 6686 · Dublin, Ch. Beatty 4079 · Tahran, Meclis 2723/2 · Meşhed 6350/12
 
-**GAS atfı** GAS VII, TR s. 157, PDF s. 177
+**GAS atfı** GAS VII, 180–181
 
 ### 64. Kitâb Hülûlu'l-kevâkibi'l-bürûci'l-işney ʿaşer
 
@@ -1202,7 +1202,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837/12 · Paris 6686 · Dublin, Ch. Beatty 4079
 
-**GAS atfı** GAS VII, TR s. 157, PDF s. 177
+**GAS atfı** GAS VII, 180–181
 
 ### 65. Kitâb Zerâduşt şuveri derecâti'l-felek
 
@@ -1214,7 +1214,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** "Zerdüşt' ün zodyak burçfi gürlerinin dereceleri hakkındaki kitabının (düzenlemesi)" bkz. yk., s. 85
 
-**GAS atfı** GAS VII, TR s. 158, PDF s. 178
+**GAS atfı** GAS VII, 181–182
 
 ### 66. Ma'rifetü evkâti'ṭ-ṭilesmât ʿalâ ekvâli'l-ḳudemâʾ
 
@@ -1226,7 +1226,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** eskilerin (astrologlar) görüşlerine dayanarak tılsımlar (üretimi) için uygun zamanların bilinmesine dair, Kahire, Dâr 79 s (vr. 77-79, h. 1335. bkz. kat. Suppl. III, 77), Br. Libr., Or. 1346/15 (vr. 153-155, h. 1179, bkz. Rieu no. 776)
 
-**GAS atfı** GAS VII, TR s. 158, PDF s. 178
+**GAS atfı** GAS VII, 181–182
 
 ### 67. Kitâb el-Emṭâr
 
@@ -1240,7 +1240,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Tahran, Meclis 6415 · Tahran, Asgar Mehdevî 306/4
 
-**GAS atfı** GAS VII, TR s. 291, PDF s. 311
+**GAS atfı** GAS VII, 333–334
 
 ### 68. Kitâb el-Kirânât ve-tehâvîlü sini'l-ʿâlem
 
@@ -1254,7 +1254,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Nuruosmaniye 2795/1 · Paris 2581
 
-**GAS atfı** GAS VII, TR s. 158, PDF s. 178
+**GAS atfı** GAS VII, 181–182
 
 ### 69. Kitâb el-Mesâʾil esrâri ʿilmi'n-nücûm
 
@@ -1268,7 +1268,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Hamidiye 837
 
-**GAS atfı** GAS VII, TR s. 158, PDF s. 178
+**GAS atfı** GAS VII, 181–182
 
 ### 70. Kitâb el-Evkât
 
@@ -1282,7 +1282,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Nuruosmaniye 2795
 
-**GAS atfı** GAS VII, TR s. 158, PDF s. 178
+**GAS atfı** GAS VII, 181–182
 
 ### 71. Bir mesahacının sorusuna cevap
 
@@ -1296,7 +1296,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Nüshalar** Oxford, Bodl., Thurst. 3970
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 72. Fî ameli’l-burhâni’l-mahrûtî
 
@@ -1308,7 +1308,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ekleme: no. 37, K. fi'Ameli'l-bürhâni'l-mahrüṭî, koni kesitlerine dayanarak kanıtlamak hakkında, müellifi fi tarafından R.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 73. Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye
 
@@ -1320,7 +1320,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ekleme no. 38: K. fî Teshîli's-sübül li-stihrâci'l-eşkâli'l-hendesiyye, geometrik şekillerin hesaplanması hakkında, başlıksız makalede (bkz. yk., no. 25) müellif tarafından alıntılanıyor, Cod. Leiden 227%, Cod. New York 115ª, Lahor yazması, M. Nebî han'ın özel mülkiyetinde (derleme kitapta, 26 vr., h. 557).
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 74. Bir dosta ikizkenar üçgenin inşası üzerine mektup
 
@@ -1332,7 +1332,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ekleme: no. 39, R. ilâ ba'di eşdikâ'ihî fi'stihrâci ʿameli'l-müsellesi'l-müsâvi's-sâkeyn ʿalâ hattin müstaḳîm mu tâ bi-ṭarîki külli, verilen bir düzlem üzerinde eş- kenar üçgenin hesaplanması hakkında bir arkadaşa yazılan mektup, Lahor, M. Nebî Khan'ın özel mülkiyetinde (derleme kitapta 5 vr., h. 557).
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 75. Cevâbü mesâili adediyye ale’t-tarîki’l-küllî
 
@@ -1344,7 +1344,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ekleme: no. 40, R.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 76. Fî enne’d-dıl‘a gayru müşârik li’l-kutr
 
@@ -1356,7 +1356,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ekleme: no. 41, R. fienne'd-dil'e ğayri müşârikin li'l-kutr, Lahor, a.y. (5 vr., h. 557).
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 77. Fî resmi’l-müseddes fi’l-murabba‘ ve’l-murabba‘ ale’l-müseddes
 
@@ -1368,7 +1368,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ekleme: no. 42, R. fî Resmi'l-müseddes fi'l-mürebba' ve'l-mürebba' ʿale'l-müseddes, Lahor, a.y. (6 vr., h. 557).
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 78. Fi’l-müselles
 
@@ -1380,7 +1380,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 79. Fi’d-devâiri’l-mütemâsse
 
@@ -1392,7 +1392,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 80. Burhânü Kitâbi Arşimedis fi’d-devâiri’l-mütemâsse
 
@@ -1404,7 +1404,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 81. Cevâbü mes’ele min darbi’l-ka‘beteyn fi’l-hendese
 
@@ -1416,7 +1416,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 82. Amelü berkâri’l-mahrût
 
@@ -1428,7 +1428,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 83. Fî enne’l-eşkâle küllehâ mine’d-dâire
 
@@ -1440,7 +1440,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### 84. İhrâcü’l-hattayni’l-müstakīmeyni min nuktateyn
 
@@ -1452,7 +1452,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ## Yazma nüshaların dağılımı
 
@@ -1506,7 +1506,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** İspatın ait olduğu problem belirli bir geometrik inşadır.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### Dairenin yediye bölünmesi
 
@@ -1514,7 +1514,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Açı üçlemesi ve yedigen inşası farklı problemlerdir.
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 ### Dünya’nın dönüşünü esas alan usturlap
 
@@ -1522,7 +1522,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Bîrûnî, benzer bir alet yapan Ca‘fer ile Siczî’nin birbirinden haberdar olup olmadığını bilmez.
 
-**GAS atfı** GAS VI, TR s. 193, PDF s. 209
+**GAS atfı** GAS VI, 224–225
 
 ### Astroloji metinlerinin seçimi ve düzenlenmesi
 
@@ -1530,7 +1530,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Özetlenen kaynağın müellifi ile seçmeyi hazırlayan kişi ayrılır.
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 ### Yağmur işaretlerinin kaydı
 
@@ -1538,7 +1538,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Tarihsel öngörülerin doğruluk sınaması bu kayıtların konusu değildir.
 
-**GAS atfı** GAS VII, TR s. 291, PDF s. 311
+**GAS atfı** GAS VII, 333–334
 
 ### Ekliptik eğikliğinin ölçümü
 
@@ -1546,7 +1546,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Ölçüm sonucunun uyuşması aynı aletin kullanıldığını göstermez.
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 ### Geometrik metinlerin istinsahı
 
@@ -1554,7 +1554,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Bu çalışmada Siczî’nin rolü müstensihliktir.
 
-**GAS atfı** GAS V, TR s. 116, PDF s. 136
+**GAS atfı** GAS V, 129–130
 
 ### Kuzey ve güney usturlaplarının birleştirilmesi
 
@@ -1562,7 +1562,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Açıklama** Eserin adına ve yönteminin konusuna bir iktibas tanıklık eder.
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 ## GAS’ta anılan kaynaklar
 
@@ -1574,7 +1574,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Bilgi** elipsin özellikleri hakkında, müellif tarafından Tahşîlü'l-kavânîni'l-hendesiyye' de alıntılanıyor, bkz. Kurbânî, 263-264
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 **Eser** Zevrakî usturlap üzerine kitap
 
@@ -1582,7 +1582,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Bilgi** el-Asturlâb ez-zevrakî hakkında bir kitap, el-Bîrûnî kitabı tanıyordu (Tatrik, Paris yazması, 2498, 9ª)
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 **Eser** K. fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi
 
@@ -1590,7 +1590,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Bilgi** birleşik usturlabın (kuzey ve güney usturlaplarının birbirine uydurulmasının) yöntemlerine dairdir. el-Bîrûnî tarafından iktibas edilmiştir, İstí âbu'l-vücûh, Cârullâh, 1451, 25°
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 **Eser** Fî ameli’l-burhâni’l-mahrûtî
 
@@ -1598,7 +1598,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Bilgi** Ekleme: no. 37, K. fi'Ameli'l-bürhâni'l-mahrüṭî, koni kesitlerine dayanarak kanıtlamak hakkında, müellifi fi tarafından R.
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 **Eser** Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye
 
@@ -1606,7 +1606,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Bilgi** Ekleme no. 38: K. fî Teshîli's-sübül li-stihrâci'l-eşkâli'l-hendesiyye, geometrik şekillerin hesaplanması hakkında, başlıksız makalede (bkz. yk., no. 25) müellif tarafından alıntılanıyor, Cod. Leiden 227%, Cod. New York 115ª, Lahor yazması, M. Nebî han'ın özel mülkiyetinde (derleme kitapta, 26 vr., h. 557).
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 ### Neşir ve tercüme
 
@@ -1616,7 +1616,7 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Konu** Almancaya tercüme eden ve inceleyen C. Schoy, Isis 8/1926/21-40.
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 **Eser** R. fi'ş-Şekli'l-kattâ'
 
@@ -1624,95 +1624,95 @@ Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil 
 
 **Konu** basımı Haydarabat 1948.
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS V, TR s. 294, PDF s. 314
+**GAS atfı** GAS V, 330–331
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Misahatü l-üker bi'l-üker · Ecvibe ʿan mesâʾil se ʿelehâ ʿanhü* ba ʿdu mühendisi Şîrâz · Açının üçe bölünmesinde konikler · Dairenin yediye bölünmesi
 
-**GAS atfı** GAS V, TR s. 295, PDF s. 315
+**GAS atfı** GAS V, 331–332
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. ilâ Ebi'l-Ḥüseyn Muḥammed b. ʿAbdilcelîl havâşṣi'ş-şekli'l-mücessemi'l-hadis min idâreti'l-kaṭ i'z-zâ id ve'l-mükâ · K. fi Havâṣṣi'l-mücessemi'n-nâkış ve'z-zâ' id ve'l-mükâ · R. fi Havâşṣi'-kubbeti'z-zâ'ide ve'l-mükâfiye · R. fi Vaş i'l-mahrûṭıyye · R. Kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye · K. ʿAmeli'l-müsebba" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye · R. fi İhrâci'l-hutût ʿl-mevdû'a mine'n-nukaṭi'l-mu'ṭât · R. Keyfiyyeti taşavvuri'l-hattayn ellezeyn yakrubân ve lâ yeltekiyân · R. stihraci hatt müstakim ile'l-hattayni'l-müstakimeyni l-mefrüdayn · Cevâbü mesʾele ʿan kitâbi Yûḥannâ b. Yûsuf min inkisâmi hatt müstakim bi-nışfeyn ve tebyînü haṭâi Yühannâ fizâlike · R. ilâ Ebî ʿAlî Nazif b. Yümn el-müteṭabbib fî ʿameli müşelles hâddi'z-zevâyâ min hattayn müstakimeyn muhtelifeyn · R. fi Tahşîli îkā i'n-nisebi'l-mü ellefeti'l-isney ʿaşere fi'ş-şekli'l-kattâ ʿi'l-musattah bi-terceme vâhide ve keyfiyyeti'l-aşl ellezi tetevelledü minhü hâzihi'l-vücûh
 
-**GAS atfı** GAS V, TR s. 296, PDF s. 316
+**GAS atfı** GAS V, 332–333
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi'ş-Şekli'l-kattâ' · Tahşîlü'l-kavânîni'l-hendesiyyeti'l-mahdüde · R. fil-Burhâni ʿl-hendesi · R. fî İhrâci'l-hutût min tarafi kuṭri'd-dâʾire ile'l-'amûdi'l-vâkı' ʿalâ hatṭi'lkutr · Havâşşu'l-a ʿmide fi'l-müselles · el-Müdhal ilâ ʿilmi'l-hendese · R. fi Havâşṣi murabba ʿi kuṭri'd-dâʾire · R. fi Cevabi mesâ il hendesiyye · R. fi'l-Mesâ'ili'l-muhtâre · R. fî İhrâci hatt müstakim ilâ hatt mu tâ min nukta mu 'ṭât · R. fi Ma'rifeti'l-hattayni'l-müstakim ve'l-münhani · R. Şan'ati âle tu'ref bihe'l-eb'âd · Ta likāt hendesiyye · Apollonios’un Konika’sında hiperbol çizimi üzerine
 
-**GAS atfı** GAS V, TR s. 297, PDF s. 317
+**GAS atfı** GAS V, 333–334
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Sebtü berâhîni ba'di eşkâli Kitâbi Uklidis fi'l- Uṣûl fi'ş-şekli's-sânî mine'l-makāleti'l-ûlâ · R. fî Berâhîni'l-makāleti'l-ûlâ mine'l-Uṣûl · R fî Berâhîni'l-makāleti's-s̱âniye mine'l-Uṣûl · R. fî Berâhîni'l-makāletis-sâlise mine'l-Uṣûl · R. Berâhîni'l-makāleti'r-râbi'a mine'l-Uṣûl · R. fî Berâhîni'l-makāletis-sâdise mine'l-Uṣûl · R. fi Berâhîni'l-makāleti's-sâlise ʿaṣre mine'l-Uṣûl · R. Berâhîni'l-makāleti'r-râbi a ʿaṣre mine'l-Uṣûl · İstidrâk ve şekk fi'ş-şekli'r-râbi' ʿaşer mine'l-makāleti's-s̱âniye ʿaṣre min Kitâbi'l-Uṣûl li-Uḳlîdis · R. fi Halli şekk fi'ş-şekli's-s̱âlis ve'l-'işrîn · R. fi'l-Cevâb ʿani'l-mesâʾil elleti sü ile halli'l-eşkâli'l-me'hûze min K. el-Me hûzât li-Arşimîdis · Burhân ʿalâ mesʾele min K. Arşimîdis gayru mâ evredehû hüve · K. fî ʿAmeli'l-asṭurlâb · R. Havâşşi'l-kaṭ'i'n-nâkış
 
-**GAS atfı** GAS VI, TR s. 193, PDF s. 209
+**GAS atfı** GAS VI, 224–225
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. Terkîbu'l-eflâk · Dünya’nın dönüşünü esas alan usturlap
 
-**GAS atfı** GAS VI, TR s. 194, PDF s. 210
+**GAS atfı** GAS VI, 225–226
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi Key şan'ati'l-âlâti'n-nücûmiyye · Fî Keyfiyyet şan'at cemî i'l-asṭurlâbât · R. ilâ Ebî Muḥammed ʿAbdullâh b. ʿAlî el-Ḥâsib fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan · Risâletü’l-usturlâb · el-Amel bi’s-safîhati’l-âfâkıyye · Ekliptik eğikliğinin ölçümü
 
-**GAS atfı** GAS VI, TR s. 195, PDF s. 211
+**GAS atfı** GAS VI, 226–227
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi Semti'l-kible · Zevrakî usturlap üzerine kitap · K. fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi · Kuzey ve güney usturlaplarının birleştirilmesi
 
-**GAS atfı** GAS VII, TR s. 155, PDF s. 175
+**GAS atfı** GAS VII, 177–179
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. el-Müdhal ilâ ilmi aḥkâmi'n-nücûm · Tahşilü'l-kavânîn li-stinbâṭi'l-aḥkâm · Muntehab K. el-Mevâlîd · K. ez-Zâ'ircât fi'l-hîlâc ve'l-kedhudâh · Astroloji metinlerinin seçimi ve düzenlenmesi
 
-**GAS atfı** GAS VII, TR s. 156, PDF s. 176
+**GAS atfı** GAS VII, 179–180
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Cevâmiʿ K. Tahvîli sinî'-mevâlîd · K. Mizâcâtü'l-kavâkib fi'ctimâ ʿihâ ve'ftirâkihâ fî mevâdi ihâ mine'l-felek · K. el-Es ʿâr · K. el-İḫtiyârât · Müntehab min K. el-Ulûf · K. el-Me'ânîfi aḥkâmi'n-nücûm
 
-**GAS atfı** GAS VII, TR s. 157, PDF s. 177
+**GAS atfı** GAS VII, 180–181
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. ed-Delâʾil flahkâmi'n-nücûm · K. Ma'rifetü fethi'l-ebvâb · K. Hülûlu'l-kevâkibi'l-bürûci'l-işney ʿaşer
 
-**GAS atfı** GAS VII, TR s. 158, PDF s. 178
+**GAS atfı** GAS VII, 181–182
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. Zerâduşt şuveri derecâti'l-felek · Ma'rifetü evkâti'ṭ-ṭilesmât ʿalâ ekvâli'l-ḳudemâʾ · K. el-Kirânât ve-tehâvîlü sini'l-ʿâlem · K. el-Mesâʾil esrâri ʿilmi'n-nücûm · K. el-Evkât
 
-**GAS atfı** GAS VII, TR s. 291, PDF s. 311
+**GAS atfı** GAS VII, 333–334
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. el-Emṭâr · Yağmur işaretlerinin kaydı
 
-**GAS atfı** GAS VII, TR s. 363, PDF s. 383
+**GAS atfı** GAS VII, 410–411
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Bir mesahacının sorusuna cevap · Fî ameli’l-burhâni’l-mahrûtî · Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye · Bir dosta ikizkenar üçgenin inşası üzerine mektup · Cevâbü mesâili adediyye ale’t-tarîki’l-küllî · Fî enne’d-dıl‘a gayru müşârik li’l-kutr · Fî resmi’l-müseddes fi’l-murabba‘ ve’l-murabba‘ ale’l-müseddes · Fi’l-müselles · Fi’d-devâiri’l-mütemâsse · Burhânü Kitâbi Arşimedis fi’d-devâiri’l-mütemâsse · Cevâbü mes’ele min darbi’l-ka‘beteyn fi’l-hendese · Amelü berkâri’l-mahrût · Fî enne’l-eşkâle küllehâ mine’d-dâire · İhrâcü’l-hattayni’l-müstakīmeyni min nuktateyn
 
-**GAS atfı** GAS V, TR s. 116, PDF s. 136
+**GAS atfı** GAS V, 129–130
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Geometrik metinlerin istinsahı
 
-**GAS atfı** GAS V, TR s. 293, PDF s. 313
+**GAS atfı** GAS V, 329–330
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

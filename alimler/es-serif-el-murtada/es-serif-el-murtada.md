@@ -29,10 +29,10 @@
 1. **Bağdat** (Irak): 355/967'de Bağdat'ta doğumu ve GAS'ın Şiir, Kelâm ve Bağdat Edebiyatı bölümlerinde belgelenen ilmî-edebî üretimi (403'te dîvân icâzesi, 413'te el-Emâlî imlâsının tamamlanması, 417/1026'da el-Buşravî'nin Fihrist'i ve 436/1044'te vefatı). (GAS II, 597, 659; XVII, 152–153)
 
 ## 3. Adaş (Homonim) Uyarıları — Karıştırılmaması Gereken Kişiler
-- **Ebû Şibl el-Huleyc el-‘Ukaylî (GAS IX, 300 — GAS II, 599 Zeyli)** (`ebu-sibl-el-huleyc-el-ukayli`): GAS IX, 300 [PDF 316] sayfasında eş-Şerîf el-Murtazâ'ya ait GAS II, 597–598 zeylinin hemen altında yer alan `S. 599, (Z.) 20-23: K. en-Nevâdir adlı eserin yazarının adı Ebû Şibl el-Huleyc el-ʿUḳaylî, GAS VIII, 34` kaydı, GAS II, 599'daki şahsa ait olup eş-Şerîf el-Murtazâ'ya ait değildir. (GAS IX, 300 [PDF 316])
-- **Turayh b. İsmâ‘îl es-Sekafî (GAS IX Dizin OCR Birleşmesi)** (`turayh-b-ismail-es-sekafi-dizin-ocr`): GAS IX Şahıs Dizininde [PDF 363 / TR 309] `Ṭurayh b. İsmâʿîl eş-Şeka[fî] 285, 287` kaydı, çift sütunlu dizin sayfasının OCR ile birleşmesi nedeniyle `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn` satırıyla aynı satırda yer almıştır; ilgisiz şahıstır. (GAS IX Dizin TR 309 [PDF 363])
-- **Ahmed b. ‘Usmân en-Nüketî ve *Mesâ’ilü'l-intikâd / Resâ’ilü'l-intikâd* (GAS XVII Dizin OCR Birleşmesi)** (`en-nuketi-mesailul-intikad-dizin-ocr`): GAS XVII Kitap Dizininde [PDF 454 / TR 440] `Mesâʾil (eş-Şerîf el-Murtaḍâ) XVII, 154` kaydının devamında aynı satıra düşen `bi'l-Ḥüseyn Aḥmed b. ʿUs̱mân en-Nüketî Mesâʾilü'l-intikâd veya Resâ ilü l-intikad` ibaresi karşı sütundan OCR ile birleşmiş ayrı bir müellif ve eser kaydıdır; eş-Şerîf el-Murtazâ'ya ait değildir. (GAS XVII Kitap Dizini TR 440 [PDF 454])
-- **Mansûr b. Ca‘fer eş-Şayrafî (ö. 384/994) ve Dâvûd el-Antâkî'nin 'Ebü'l-Kâsım' Atfı** (`mansur-b-cafer-es-sayrafi-ve-ebul-kasim`): GAS XVII, 145 [PDF 151 / TR 137] sayfasında Bağdatlı edip Ebü'l-Kâsım Mansûr b. Ca‘fer b. Mulâ‘ib eş-Şayrafî'nin (ö. 384/994) *K. el-Mücâlesât* maddesinin hemen altında Sezgin, Dâvûd el-Antâkî'nin (*Tezyînü'l-esvâk fî ahbâri'l-‘uşşâk*, s. 50) `Ebü'l-Ḳâsım` adlı bir kişinin *Emâlî*'sinden yaptığı alıntının eş-Şayrafî'nin bu kitabına dayanıp dayanmadığını sorgularken parantez içinde `Belki de Ebü'l-Ḳâsım (= eş-Şerîf el-Murtaḍâ?)` ihtimalini kaydeder. İki müellif aynı künyeyi (*Ebü'l-Kâsım*) taşımakla birlikte farklı şahıslardır. (GAS XVII, 145 [PDF 151 / TR 137])
+- **Ebû Şibl el-Huleyc el-‘Ukaylî (GAS IX, 300 — GAS II, 599 Zeyli)** (`ebu-sibl-el-huleyc-el-ukayli`): GAS IX, 300 sayfasında eş-Şerîf el-Murtazâ'ya ait GAS II, 597–598 zeylinin hemen altında yer alan `S. 599, (Z.) 20-23: K. en-Nevâdir adlı eserin yazarının adı Ebû Şibl el-Huleyc el-ʿUḳaylî, GAS VIII, 34` kaydı, GAS II, 599'daki şahsa ait olup eş-Şerîf el-Murtazâ'ya ait değildir. (GAS IX, 300)
+- **Turayh b. İsmâ‘îl es-Sekafî (GAS IX Dizin OCR Birleşmesi)** (`turayh-b-ismail-es-sekafi-dizin-ocr`): GAS IX Şahıs Dizininde [PDF 363 / TR 309] `Ṭurayh b. İsmâʿîl eş-Şeka[fî] 285, 287` kaydı, çift sütunlu dizin sayfasının OCR ile birleşmesi nedeniyle `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn` satırıyla aynı satırda yer almıştır; ilgisiz şahıstır. (GAS IX Dizin TR 309)
+- **Ahmed b. ‘Usmân en-Nüketî ve *Mesâ’ilü'l-intikâd / Resâ’ilü'l-intikâd* (GAS XVII Dizin OCR Birleşmesi)** (`en-nuketi-mesailul-intikad-dizin-ocr`): GAS XVII Kitap Dizininde [PDF 454 / TR 440] `Mesâʾil (eş-Şerîf el-Murtaḍâ) XVII, 154` kaydının devamında aynı satıra düşen `bi'l-Ḥüseyn Aḥmed b. ʿUs̱mân en-Nüketî Mesâʾilü'l-intikâd veya Resâ ilü l-intikad` ibaresi karşı sütundan OCR ile birleşmiş ayrı bir müellif ve eser kaydıdır; eş-Şerîf el-Murtazâ'ya ait değildir. (GAS XVII Kitap Dizini TR 440)
+- **Mansûr b. Ca‘fer eş-Şayrafî (ö. 384/994) ve Dâvûd el-Antâkî'nin 'Ebü'l-Kâsım' Atfı** (`mansur-b-cafer-es-sayrafi-ve-ebul-kasim`): GAS XVII, 145 sayfasında Bağdatlı edip Ebü'l-Kâsım Mansûr b. Ca‘fer b. Mulâ‘ib eş-Şayrafî'nin (ö. 384/994) *K. el-Mücâlesât* maddesinin hemen altında Sezgin, Dâvûd el-Antâkî'nin (*Tezyînü'l-esvâk fî ahbâri'l-‘uşşâk*, s. 50) `Ebü'l-Ḳâsım` adlı bir kişinin *Emâlî*'sinden yaptığı alıntının eş-Şayrafî'nin bu kitabına dayanıp dayanmadığını sorgularken parantez içinde `Belki de Ebü'l-Ḳâsım (= eş-Şerîf el-Murtaḍâ?)` ihtimalini kaydeder. İki müellif aynı künyeyi (*Ebü'l-Kâsım*) taşımakla birlikte farklı şahıslardır. (GAS XVII, 145)
 
 ## 4. Öne Çıkan Bilimsel / İlmî Katkılar
 - **80 Meclislik *Gurerü'l-fevâ’id ve dürerü'l-kalâ’id* (*K. el-Emâlî*)** [80 Meclis + Tekmile · 18+ Yazma]: Son celsesi 28 Cemâziyelevvel 413'te imlâ edilen, Mu‘tezilî çizgide ve birçok *vücûh* ile zor Kur'an âyetlerini, hadisleri, eski nesirleri, hikâyeleri ve İslam öncesi/erken dönem şiirini şerh eden, H. Ritter'in el-Müberred'in *Kâmil*'i ayarında saydığı başyapıtı. (GAS I, 618; II, 85; XVII, 152–153)
@@ -136,13 +136,13 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
 
 ## 11. Eserler ve Yazma Nüshalar (29 Eser)
 ### 1. el-Fusûlü'l-muhtâra (Telhîsu'l-‘uyûn ve'l-mehâsin) *(Alt: Telhîsu'l-‘uyûn ve'l-mehâsin)*
-- **Alan:** Kelâm & Fıkıh | **Statü:** Mevcut | **GAS:** GAS I, 550 [PDF 544 / TR 526]
+- **Alan:** Kelâm & Fıkıh | **Statü:** Mevcut | **GAS:** GAS I, 550
 - **İçerik:** Hocası el-Müfîd'in (ö. 413/1022) *K. el-Mecâlis* (= *el-‘Uyûn ve'l-mehâsin*, 2. dipnotta 'mecâlis değil' uyarısıyla) adlı eserinden eş-Şerîf el-Murtazâ'nın seçtiği aforizmalardan oluşur (GAS I, 550 #2).
 - **Yazma Nüshalar (1):**
   - Londra, India Office 1258/19 (vr. 404–439, H. 1154, Cat. I — GAS I, 550)
 
 ### 2. eş-Şâfî fi'l-imâme
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS I, 626; XVII, 156, Dizin TR 387 [PDF 401]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS I, 626; XVII, 156, Dizin TR 387
 - **İçerik:** Şiî On İki İmam öğretisinin, Rey'in Mu‘tezile baş kadısı Ebü'l-Hasan ‘Abdülcebbâr (ö. 418/1024, bkz. GAS I, 624–626) tarafından kaleme alınan *K. el-Muğnî* adlı eserine karşı savunulması amacıyla yazılmış reddiyedir (GAS I, 626 #10; XVII, 156 #11). Öğrencisi Ebû Ca‘fer Muhammed b. el-Hasan b. ‘Alî et-Tûsî (ö. 460/1068; GAS I, 626'da ö. 432/1040) tarafından *Telhîsu'ş-Şâfî* adıyla kısaltılmıştır.
 - **Neşir / Tercüme:** Tahran 1301/1883 (et-Tûsî'nin *Telhîsu'ş-Şâfî* ihtisarıyla birlikte; bkz. Âğâ Buzurg, *Zerî‘a* IV, 423; XIII, 8); ayrıca *Telhîsu'ş-Şâfî* baskısı: Tahran 1301 ş., Necef 1963 (GAS I, 626; XVII, 156).
 - **Yazma Nüshalar (8):**
@@ -180,7 +180,7 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
   - Diğer yazmalar için bkz. Âğâ Buzurg, Zerî‘a XVI, 42 (GAS XVII, 153)
 
 ### 4. Dîvân
-- **Alan:** Şiir | **Statü:** Mevcut | **GAS:** GAS II, 597 [PDF 602 / TR 586]
+- **Alan:** Şiir | **Statü:** Mevcut | **GAS:** GAS II, 597
 - **İçerik:** Yâkût (*İrşâd* V, 173; krş. Kıftî, *İnbâh* II, 250) tarafından '1000'den fazla beyitten oluşan dîvânı' şeklinde anılan eserdir; ‘Abdullâh b. İbrâhîm b. ‘Abdullâh el-Habrî (ö. 476/1083) tarafından şerh edilmiştir (GAS II, 597 #1).
 - **Neşir / Tercüme:** Neşir: Reşîd es-Saffâr, 3 c., Kahire 1958 (GAS II, 597).
 - **Yazma Nüshalar (2):**
@@ -205,7 +205,7 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
   - Meşhed, Ridâ, yer numarası yok (derleme bir kitabın sonunda 46 vr., H. 11. yy.'dan vakıf; kat. III, edebiyyât s. 71 [GAS II, 125] / s. 171 [GAS II, 598], no. 44)
 
 ### 7. Tetebbu‘u ebyâti'l-me‘ânî li'l-Mütenebbî elletî tekelleme ‘aleyhâ İbn Cinnî *(Alt: K. Tetebbu‘i ebyâti'l-me‘ânî li'l-Mütenebbî...)*
-- **Alan:** Şiir Eleştirisi & Dilbilgisi | **Statü:** Kayıp | **GAS:** GAS II, 493, Dizin TR 773; XVI, 85, 355–356; XVII, Dizin TR 435 [PDF 449]
+- **Alan:** Şiir Eleştirisi & Dilbilgisi | **Statü:** Kayıp | **GAS:** GAS II, 493, Dizin TR 773; XVI, 85, 355–356; XVII, Dizin TR 435
 - **İçerik:** İbn Cinnî'nin el-Mütenebbî Dîvânı'nın anlamları üzerine yaptığı iki yorumu (*K. Tefsîr me‘ânî Dîvâni'l-Mütenebbî* / *Tefsîru Dîvâni'l-Mütenebbî*) ele alıp tenkit ettiği eserdir. Yâkût (*İrşâd* V, 174) ve et-Tûsî (*Fihrist* 126) tarafından zikredilir; GAS XVI, 355 (#8)'te 'muhafaza edilememiştir, GAS II, 493'e ilave' olarak kaydedilir.
 
 ### 8. Mesâ’ilü'l-hilâf fi'l-[fıkh] *(Alt: Mesâ’ilü'l-ḫilâf fi'l-...)*
@@ -213,7 +213,7 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
 - **İçerik:** GAS VIII [PDF 187 / TR 169]'da kardeşi eş-Şerîf er-Radî'nin #5 *K. Ta‘lîk Hilâfi'l-fukahâ’* (en-Necâşî, *Ricâl* 311) eseri zikredilirken 'belki kardeşi eş-Şerîf el-Murtaḍâ'nın *Mesâ’ilü'l-ḫilâf fi'l-* adlı eseri üzerinedir (bkz. Br. S I, 705, 706)' denmektedir. Tarama metninde `fi'l-` sonrası kesiktir ve nüsha/neşir durumu bu pasajda belirtilmediği için durumu taramadan doğrulanamamaktadır.
 
 ### 9. Dîvânü'ş-şihâb fi'ş-şeyb ve'ş-şebâb *(Alt: eş-Şihâb fi'ş-şeyb ve'ş-şebâb)*
-- **Alan:** Edebiyat & Şiir Antolojisi | **Statü:** Mevcut | **GAS:** GAS XVI, 362; XVII, 152, 153, Dizin TR 353 [PDF 388]
+- **Alan:** Edebiyat & Şiir Antolojisi | **Statü:** Mevcut | **GAS:** GAS XVI, 362; XVII, 152, 153, Dizin TR 353
 - **İçerik:** Gençlik ve yaşlılık hakkında yazılan şiirleri Ebû Temmâm, el-Buhtürî ve kardeşi eş-Şerîf er-Radî'nin dîvânlarından seçmeler ile kendi şiirlerinden yola çıkarak bir araya getiren küçük şiir antolojisidir (GAS XVI, 362 #1; XVII, 152, 153 #2; krş. I. Goldziher, *Abhandlungen* II, 1886/1899, s. 54 / LVI).
 - **Neşir / Tercüme:** İstanbul 1302; Bağdat 1982 (GAS XVI, 362; XVII, 153).
 - **Yazma Nüshalar (1):**
@@ -227,7 +227,7 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
   - Escorial 348 (103+ vr., H. 591 — GAS XVI, 362; XVII, 153)
 
 ### 11. Cümelü'l-‘ilm ve'l-‘amel
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 154 [PDF 160 / TR 146]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 154
 - **İçerik:** GAS XVII, 154'te 'GAS I, Kelâm'a ilaveler' başlığı altında #1 olarak kaydedilen ilâhiyat/kelâm eseridir.
 - **Neşir / Tercüme:** Neşir: Necef 1967, 1968. İngilizce tercüme: Abdalaziz Sachedina, 'A treatise on the occultation of the twelfth Imâmite Imâm', *Studia Islamica* (Paris) 48/1978/109–124 (GAS XVII, 154).
 - **Yazma Nüshalar (2):**
@@ -235,13 +235,13 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
   - Necef'te diğer yazmalar (bkz. Âğâ Buzurg, Zerî‘a V, 144 — GAS XVII, 154)
 
 ### 12. el-Mesâ’ilü'r-Ressiyye el-ûlâ ve's-sâniye
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 154 [PDF 160 / TR 146]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 154
 - **İçerik:** GAS XVII, 154'te 'GAS I, Kelâm'a ilaveler' başlığı altında #2 olarak verilen kelâmî sorular-cevaplar eseridir.
 - **Yazma Nüshalar (1):**
   - Princeton, Garrett, Yahuda 2751 (vr. 138b–152b, 252b–254b, H. 1119, Cat. Mach s. 222; bkz. Âğâ Buzurg, Zerî‘a V, 221–222 — GAS XVII, 154)
 
 ### 13. el-Mesâ’ilü'n-Nâsıriyye
-- **Alan:** Fıkıh | **Statü:** Mevcut | **GAS:** GAS XVII, 154–155 [PDF 160 / TR 146]
+- **Alan:** Fıkıh | **Statü:** Mevcut | **GAS:** GAS XVII, 154–155
 - **İçerik:** GAS XVII, 154–155'te #3 olarak '(hukuk)' kaydıyla verilen fıkıh eseridir.
 - **Yazma Nüshalar (3):**
   - Princeton, Garrett, Yahuda 2751 (vr. 155b–207a, H. 1119, Cat. Mach s. 136, No. 1554 — GAS XVII, 154)
@@ -249,13 +249,13 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
   - Kum, Bibl. el-Mar‘aşî 11340/6 (vr. 77–148, H. 1190, Kat. XXVIII, 564; bkz. Âğâ Buzurg, Zerî‘a XX, 370–371 — GAS XVII, 155)
 
 ### 14. Mesâ’il
-- **Alan:** Fıkıh & Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 154–155, Dizin TR 440 [PDF 454]
+- **Alan:** Fıkıh & Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 154–155, Dizin TR 440
 - **İçerik:** GAS XVII, 154–155'te *el-Mesâ’ilü'n-Nâsıriyye* (#3) altında 'a)' alt maddesi olarak ve GAS XVII Dizini'nde (`Mesâʾil (eş-Şerîf el-Murtaḍâ) XVII, 154`) ayrı başlık hâlinde kaydedilen eserdir (bkz. Brockelmann S I, 705).
 - **Yazma Nüshalar (1):**
   - Princeton, Garrett, Yahuda 2751 (vr. 98b–111b, H. 1119, Cat. Mach No. 1556 — GAS XVII, 154–155)
 
 ### 15. Tenzîhü'l-enbiyâ’
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 156 [PDF 161 / TR 147]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 156
 - **İçerik:** GAS XVII, 156 (#7)'da çok sayıda yazması ve baskısıyla belgelenen peygamberlerin ismetine dair kelâm eseridir. H. 6. yüzyılda Şihâbüddîn eş-Şâfi‘î er-Râzî min Beni'l-Meşât'ın buna karşı *Zelletü'l-enbiyâ’* adlı bir eleştiri yazdığı söylenir; bu eleştiriye çağdaşı Nasîruddîn ‘Abdülcelîl b. Ebi'l-Hüseyn b. Ebi'l-Fadl el-Kazvînî *Ba‘du mesâlibi'n-nevâsib* ile reddiye kaleme almıştır (Âğâ Buzurg, *Zerî‘a* III, 130; IV, 450).
 - **Neşir / Tercüme:** Tebriz 1290/1873, 1303; Necef 1961 (GAS XVII, 156).
 - **Yazma Nüshalar (10):**
@@ -271,26 +271,26 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
   - Kum, Bibl. el-Mar‘aşî 11951/2 (94+ vr., H. 1082, Kat. XXX, 247 — GAS XVII, 156)
 
 ### 16. Tafdîlü'l-enbiyâ’ ‘ale'l-melâ’ike
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 156 [PDF 161 / TR 147]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 156
 - **İçerik:** Peygamberlerin meleklere üstünlüğü konusundaki kelâm risalesidir (GAS XVII, 156 #8).
 - **Yazma Nüshalar (1):**
   - Kum, Bibl. el-Mar‘aşî 255/4 (vr. 55b–60a, H. 1056, Kat. I, 282 — GAS XVII, 156)
 
 ### 17. el-Men‘u min tafdîli'l-melâ’ike ‘ale'l-enbiyâ’ *(Alt: el-Men‘u min tadîli'l-melâ’ike ‘ale'l-enbiyâ’ (metin OCR'si))*
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 155–156, Dizin TR 300 [PDF 397]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 155–156, Dizin TR 300
 - **İçerik:** Meleklerin peygamberlere üstün tutulmasının men edilmesine dair kelâm risalesidir (GAS XVII, 156 #9; gövde metinde `tadîli'l-melâ'ike`, Dizin TR 300'de `tafḍîli'l-melâ'ike ʿale'l-enbiyâ ... XVII, 155` biçiminde geçer).
 - **Yazma Nüshalar (1):**
   - Kum, Bibl. el-Mar‘aşî 255/5 (vr. 61b–63b, H. 1056, Kat. I, 282 — GAS XVII, 156)
 
 ### 18. İnkâzü'l-beşer mine'l-cebr ve'l-kader
-- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 155–156, Dizin TR 391 [PDF 405]
+- **Alan:** Kelâm | **Statü:** Mevcut | **GAS:** GAS XVII, 155–156, Dizin TR 391
 - **İçerik:** Cebr ve kader meselesine dair kelâm risalesidir (GAS XVII, 156 #10; Dizin TR 391'de s. 155 atfıyla).
 - **Neşir / Tercüme:** Neşirler: ‘Alî el-Hâkânî, *Resâ’ilü eş-Şerîf el-Murtedâ*, Necef 1935 ve 1354/1944; Ahmed el-Hüseynî, Kâzımiyye 1386, s. 51–124; Muhammed ‘İmâre, *Resâ’ilü'l-‘adl ve't-tevhîd*, Beyrut 1987, c. I, s. 283–349 (GAS XVII, 156).
 - **Yazma Nüshalar (1):**
   - Necef, Âğâ Buzurg et-Tihrânî'nin mülkiyetindeki yazma (GAS XVII, 156)
 
 ### 19. el-İntisâr
-- **Alan:** Fıkıh | **Statü:** Mevcut | **GAS:** GAS XVII, 155–156, Dizin TR 156 [PDF 396]
+- **Alan:** Fıkıh | **Statü:** Mevcut | **GAS:** GAS XVII, 155–156, Dizin TR 156
 - **İçerik:** Şiî ve başka mezhepler arasındaki farklılıklar hakkında kaleme alınmış temel fıkıh eseridir (GAS XVII, 155–156 #12; Kum Mar‘aşî 6945 kaydının devamı tarama sayfasında kesilmiştir).
 - **Yazma Nüshalar (6):**
   - Kum, Bibl. el-Mar‘aşî 981 (121+ vr., H. 984, Kat. III, 174 — GAS XVII, 156)
@@ -305,39 +305,39 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 413 / TR 93] `K. el-Berk (eş-Şerîf el-Murtaḍâ) XV1 [XVI], 362` olarak kayıtlıdır. GAS XVI, 362'nin 3. eserden sonraki devamı tarama dosyasında kesik olduğundan eserin nüsha ve muhteva ayrıntıları taramadan doğrulanamamaktadır.
 
 ### 21. ez-Zahîre fi'l-kelâm
-- **Alan:** Kelâm | **Statü:** Şüpheli | **GAS:** GAS XVII, 154–155 [Dizin PDF 402 / TR 388]
+- **Alan:** Kelâm | **Statü:** Şüpheli | **GAS:** GAS XVII, 154–155
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 402 / TR 388] `ez-Zahîre fi'l-kelâm (eş-Şerîf el-Murtaḍâ)` başlığıyla kayıtlıdır; karşılık gelen GAS XVII, 154–155 gövde metni kısmı taramada kesik olduğu için yazma ve baskı bilgileri taramadan doğrulanamamaktadır.
 
 ### 22. Mes’ele vecîze fi'l-ğaybe
-- **Alan:** Kelâm | **Statü:** Şüpheli | **GAS:** GAS XVII, 154 [Dizin PDF 454 / TR 440]
+- **Alan:** Kelâm | **Statü:** Şüpheli | **GAS:** GAS XVII, 154
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 454 / TR 440] `Mesʾele vecize fi'l-ğaybe (eş-Şerîf el-Murtaḍâ) XVII, 154` kaydıyla yer alır; ilgili gövde satırı tarama dosyasında yer almamaktadır.
 
 ### 23. er-Redd ‘ale'l-müneccimîn *(Alt: er-Red ʿale'l-müneccimin)*
-- **Alan:** Kelâm & Polemik | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 440 [PDF 454]
+- **Alan:** Kelâm & Polemik | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 440
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 454 / TR 440] `... Şerif el-Murtaḍâ) bkz. er-Red ʿale'l-müneccimin` yönlendirmesiyle belgelenir; müneccimlere karşı reddiye mahiyetindeki bu eserin gövde metni sayfası tarama dosyasında eksiktir.
 
 ### 24. el-Kabûl fi'n-nikâh ve'l-bey‘
-- **Alan:** Fıkıh | **Statü:** Şüpheli | **GAS:** GAS XVII, 156 [Dizin PDF 396 / TR 156]
+- **Alan:** Fıkıh | **Statü:** Şüpheli | **GAS:** GAS XVII, 156
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 396 / TR 156] `el-Kabûl fi'n-nikâh ve'l-bey' (eş-Şerîf el-Murtaḍâ) XVII, 156` olarak kayıtlıdır; ilgili sayfa altındaki gövde maddesi tarama dosyasında bulunmamaktadır.
 
 ### 25. İnkâhu Emîri'l-mü’minîn ibnetehû min ‘Umer
-- **Alan:** Fıkıh & Tarih/Kelâm | **Statü:** Şüpheli | **GAS:** GAS XVII, 156 [Dizin PDF 405 / TR 391]
+- **Alan:** Fıkıh & Tarih/Kelâm | **Statü:** Şüpheli | **GAS:** GAS XVII, 156
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 405 / TR 391] `İnkâhu Emîri'l-mü'minîn ibnetehû min ʿUmer (eş-Şerîf el-Murtaḍâ) XVII, 156` kaydıyla yer alır; ilgili gövde maddesi tarama dosyasında kesiktir.
 
 ### 26. el-İstisnâ’ el-mu‘akkab li'l-cümel
-- **Alan:** Fıkıh & Dil/Usûl | **Statü:** Şüpheli | **GAS:** GAS XVII, 157 [Dizin PDF 396 / TR 156]
+- **Alan:** Fıkıh & Dil/Usûl | **Statü:** Şüpheli | **GAS:** GAS XVII, 157
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 396 / TR 156] `el-İstişnâ' el-muʿakkab li'l-cümel (eş-Şerîf el-Murtaḍâ) XVII, 157` olarak kayıtlıdır; GAS XVII, 157 sayfası tarama dosyasında yer almamaktadır.
 
 ### 27. Ma‘ne'l-icbâ’
-- **Alan:** Fıkıh / Sözlükbilim | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 439 [PDF 453]
+- **Alan:** Fıkıh / Sözlükbilim | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 439
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 453 / TR 439] `Ma'ne'l-icbâ' (eş-Şerîf el-Murtaḍâ) XVII,` kaydıyla belgelenir; sayfa numarası ve gövde maddesi tarama dosyasında kesiktir.
 
 ### 28. "... ru'ûsiküm" (Başlığı Kesik Risale)
-- **Alan:** Tefsir & Fıkıh | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 439 [PDF 453]
+- **Alan:** Tefsir & Fıkıh | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 439
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 453 / TR 439] `ru'ûsiküm” (eş-Şerîf el-Murtaḍâ) XVII,` biçiminde sol ucu kesik olarak yer alır; tırnak işaretiyle biten bir başlığın/ibarenin devamı olduğu görülmekle birlikte tam başlığı ve gövde metni tarama dosyasında yer almamaktadır.
 
 ### 29. Mes’ele fi'l-‘amel ma‘a's-sultân (veya Mes’ele fi'l-vilâye min kıbeli's-sultân el-câ’ir ve'z-zâlim) *(Alt: Mes’ele fi'l-vilâye min kıbeli's-sultân el-câ’ir ve'z-zâlim)*
-- **Alan:** Fıkıh & Siyaset | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 440 [PDF 454]
+- **Alan:** Fıkıh & Siyaset | **Statü:** Şüpheli | **GAS:** GAS XVII Dizin TR 440
 - **İçerik:** GAS XVII Kitap Dizininde [PDF 454 / TR 440] iki ardışık madde altında kaydedilmiştir: `Mesʾele fi'l-vilâye min kibeli ʿs-sulṭân el-câ'ir ve'z-zâlim (eş-Şerîf el-Murtaḍâ)` ve `Mesʾele fi'l-ʿamel ma'a's-sulṭân veya Mes'ele fi'l-vilâye min kıbeli s-sulṭân el-câ ir ve'z-zâlim (eş-Şerîf el-Murtaḍâ) XVII,`. İlgili gövde sayfası taramada yer almadığından yazma ve baskı bilgileri aktarılamamaktadır.
 
 ## 12. Yazma Nüsha Şehir / Ülke Dağılımı
@@ -425,9 +425,9 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
 - **gas:** II, 85, 125, 460, 493, 597–598, 659 [PDF 101, 141, 466, 499, 602, 661] | **bolum:** Şiir — Mecâlis (#22), İmru'ülkays, es-Seyyid el-Himyerî, el-Mütenebbî & Ana Madde | **icerik:** s. 85 (#22): *Gurerü'l-fevâ’id ve dürerü'l-kalâ’id (K. el-Emâlî)* (80 meclis); s. 125: İmru'ülkays şerhi (Meşhed Ridâ, 46 vr.); s. 460: *el-Kasîdetü'l-müzehhebetü'l-bâ’iyye* şerhi (Âsafiyye, Rampur 4395, Tahran Millî 316); s. 493 (f): *Tetebbu‘u ebyâti'l-me‘ânî li'l-Mütenebbî*; s. 597–598: Ana madde (#1 *Dîvân*, el-Habrî şerhi, H. 403 icâzeli Haydarabat yazması, ed. R. es-Saffâr; #2 *Şerhu'l-kasîdeti'l-müzehhebe*; #3 İmru'ülkays şerhi); s. 659: Adı kesik bir şairin Dîvânının iki cüz'ü ve *resâ’il*'inin Bağdat'a eş-Şerîf el-Murtazâ'ya ulaşması (Yâkût, *İrşâd* I, 242).
 - **gas:** II, Dizin [PDF 761, 771, 774, 787, 789 / TR 118, 755, 106, 451, 773] | **bolum:** Şiir — Şahıs ve Kitap Dizinleri | **icerik:** TR 118: `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn`; TR 755: `K. el-Emâlî (= Gurerü'l-fevâ'id ve dürerü'l-kalâ'id) (eş-Şerîf el-Murtaḍâ) 598,`; TR 106: `Gurerü'l-fevâ'id ve dürerü'l-kalâ'id (eş-Şerîf el-Murtaḍâ) 598, 85`; TR 451: `[Şerhu'l-kasîdeti'l-müzehhebe fî medhi emî]ri'l-mü'minîn ‘Alî (eş-Şerîf el-Murtaḍâ)`; TR 773: `K. Tetebbu‘i ebyâti'l-me‘ânî li'l-Mütenebbî elletî tekelleme ‘aleyhâ İbn Cinnî (eş-Şerîf el-Murtaḍâ) 598, 493`.
 - **gas:** VIII, [PDF 187 / TR 169] & Dizin [PDF 329 / TR 311 / GAS 338] | **bolum:** Sözlükbilim — eş-Şerîf er-Radî Maddesi (#5) & Şahıs Dizini | **icerik:** TR 169: eş-Şerîf er-Radî'nin #5 *K. Ta‘lîk Hilâfi'l-fukahâ’* eseri için 'belki kardeşi eş-Şerîf el-Murtaḍâ'nın *Mesâ’ilü'l-hilâf fi'l-...* adlı eseri üzerinedir (bkz. Br. S I, 705, 706)' kaydı; Dizin TR 311: `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn`.
-- **gas:** IX, 288, 300 [PDF 296, 316 / TR 280, 300] & Dizin [PDF 363, 392 / TR 309, 376] | **bolum:** Dilbilgisi — GAS II Ekleri & Dizinler | **icerik:** s. 288 (S. 460, 597'ye ek): es-Seyyid el-Himyerî'nin *el-Kasîdetü'l-müzehhebe*'si el-Murtazâ şerhinde Necef es-Semâvî mirasında (H. 900) ve Beyrut 1970 baskısı (‘A. el-Fadlî RAAD 47/1972/437–442); s. 300 (S. 597–598'e ek): S. ‘A. Muhyiddîn, *Edebü'l-Murtazâ* (Bağdat 1957) ve *Şerhu'l-kasîdeti'l-müzehhebe* atfı [hemen altındaki S. 599 zeyli Ebû Şibl el-Huleyc'e aittir]; Dizin TR 309: `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn` (OCR komşusu: Turayh b. İsmâ‘îl); TR 376: `Şerḥu'l-kaşideti'l-müzehhebe (eş-Şerîf el-Murtaḍâ) 288`.
-- **gas:** XVI, 85, 355–356, 362 & İçindekiler [PDF 13, 101, 346, 351 / TR 350, 77, 322, 327] | **bolum:** Edebiyat I — İçindekiler, el-Mütenebbî/İbn Cinnî Tenkidi & Ana Madde | **icerik:** PDF 13 (İçindekiler): `eş-Şerîf el-Murtaḍâ 328 [TR]`; s. 85 (f) ve s. 355–356 (#8): *Tetebbu‘ ebyâti'l-me‘ânî li'l-Mütenebbî elletî tekelleme ‘aleyhâ İbn Cinnî* (muhafaza edilememiştir); s. 362: Ana madde (*Dîvânü'ş-şihâb fi'ş-şeyb ve'ş-şebâb*, *Tayfü'l-hayâl*, *Şerhu'l-kasîde el-müzehhebe*).
-- **gas:** XVII, IX, 145, 152–157, 328 [PDF 9, 151, 158–161, 342] | **bolum:** Edebiyat II — İçindekiler, Bağdat Edebî Edebiyatı Ana Maddesi (#1–12) & Dizinler | **icerik:** s. IX: `eş-Şerîf el-Murtaḍâ 144 [TR]`; s. 145: Dâvûd el-Antâkî'nin 'Ebü'l-Kâsım (= eş-Şerîf el-Murtazâ?)' *Emâlî*'si alıntısı şüphesi; s. 152–157: Ana madde (355/967 Bağdat doğumu, 436/1044 vefatı, en az 80 eser, 417/1026 el-Buşravî listesinde 59 eser, klasik ve modern literatür; Edebiyat eserleri #1 *el-Emâlî*, #2 *eş-Şihâb*, #3 *Tayfü'l-hayâl*; GAS I Kelâm'a ilaveler #1 *Cümelü'l-‘ilm ve'l-‘amel*, #2 *el-Mesâ’ilü'r-Ressiyye*, #3 *el-Mesâ’ilü'n-Nâsıriyye*, #3a *Mesâ’il*, #7 *Tenzîhü'l-enbiyâ’*, #8 *Tafdîlü'l-enbiyâ’*, #9 *el-Men‘u min tafdîli'l-melâ’ike*, #10 *İnkâzü'l-beşer*, #11 *eş-Şâfî fi'l-imâme*, #12 *el-İntisâr*); s. 328 (Şahıs Dizini): `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn b. Mûsâ`.
+- **gas:** IX, 288, 300 & Dizin [PDF 363, 392 / TR 309, 376] | **bolum:** Dilbilgisi — GAS II Ekleri & Dizinler | **icerik:** s. 288 (S. 460, 597'ye ek): es-Seyyid el-Himyerî'nin *el-Kasîdetü'l-müzehhebe*'si el-Murtazâ şerhinde Necef es-Semâvî mirasında (H. 900) ve Beyrut 1970 baskısı (‘A. el-Fadlî RAAD 47/1972/437–442); s. 300 (S. 597–598'e ek): S. ‘A. Muhyiddîn, *Edebü'l-Murtazâ* (Bağdat 1957) ve *Şerhu'l-kasîdeti'l-müzehhebe* atfı [hemen altındaki S. 599 zeyli Ebû Şibl el-Huleyc'e aittir]; Dizin TR 309: `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn` (OCR komşusu: Turayh b. İsmâ‘îl); TR 376: `Şerḥu'l-kaşideti'l-müzehhebe (eş-Şerîf el-Murtaḍâ) 288`.
+- **gas:** XVI, 85, 355–356, 362 & İçindekiler [PDF 13, 101, 346, 351 / TR 350, 77, 322, 327] | **bolum:** Edebiyat I — İçindekiler, el-Mütenebbî/İbn Cinnî Tenkidi & Ana Madde | **icerik:** PDF 13 (İçindekiler): `eş-Şerîf el-Murtaḍâ 328`; s. 85 (f) ve s. 355–356 (#8): *Tetebbu‘ ebyâti'l-me‘ânî li'l-Mütenebbî elletî tekelleme ‘aleyhâ İbn Cinnî* (muhafaza edilememiştir); s. 362: Ana madde (*Dîvânü'ş-şihâb fi'ş-şeyb ve'ş-şebâb*, *Tayfü'l-hayâl*, *Şerhu'l-kasîde el-müzehhebe*).
+- **gas:** XVII, IX, 145, 152–157, 328 | **bolum:** Edebiyat II — İçindekiler, Bağdat Edebî Edebiyatı Ana Maddesi (#1–12) & Dizinler | **icerik:** s. IX: `eş-Şerîf el-Murtaḍâ 144`; s. 145: Dâvûd el-Antâkî'nin 'Ebü'l-Kâsım (= eş-Şerîf el-Murtazâ?)' *Emâlî*'si alıntısı şüphesi; s. 152–157: Ana madde (355/967 Bağdat doğumu, 436/1044 vefatı, en az 80 eser, 417/1026 el-Buşravî listesinde 59 eser, klasik ve modern literatür; Edebiyat eserleri #1 *el-Emâlî*, #2 *eş-Şihâb*, #3 *Tayfü'l-hayâl*; GAS I Kelâm'a ilaveler #1 *Cümelü'l-‘ilm ve'l-‘amel*, #2 *el-Mesâ’ilü'r-Ressiyye*, #3 *el-Mesâ’ilü'n-Nâsıriyye*, #3a *Mesâ’il*, #7 *Tenzîhü'l-enbiyâ’*, #8 *Tafdîlü'l-enbiyâ’*, #9 *el-Men‘u min tafdîli'l-melâ’ike*, #10 *İnkâzü'l-beşer*, #11 *eş-Şâfî fi'l-imâme*, #12 *el-İntisâr*); s. 328 (Şahıs Dizini): `eş-Şerîf el-Murtaḍâ bkz. ʿAlî b. el-Ḥüseyn b. Mûsâ`.
 - **gas:** XVII, Kitap Dizini [PDF 384, 388, 396, 397, 401, 402, 403, 405, 413, 415, 449, 453, 454] | **bolum:** Edebiyat II — XVI & XVII Kitap Dizini (22 Satır) | **icerik:** PDF 384: `[...] Şerîf el-Murtaḍâ) XVII, 156`; PDF 388: `Dîvân eş-Şihâb fi'ş-şeyb ve'ş-şebâb XVI, 361`; PDF 396: `el-İstişnâ' el-mu‘akkab li'l-cümel XVII, 157`, `el-Kabûl fi'n-nikâh ve'l-bey‘ XVII, 156`, `el-İntişâr XVII, 155-`; PDF 397: `[...] XVII, 154`, `el-Men‘u min tafḍîli'l-melâ’ike ‘ale'l-enbiyâ XVII, 155`; PDF 401: `eş-Şâfî fi'l-imâme`; PDF 402: `ez-Zahîre fi'l-kelâm`; PDF 403: `Gurerü'l-fevâ’id ve dürerü'l-kalâ’id bkz. el-Emâlî`; PDF 405: `İnkâhu Emîri'l-mü’minîn ibnetehû min ‘Umer XVII, 156`, `İnkâzü'l-beşer mine'l-cebr ve'l-kader XVII, 155`; PDF 413: `K. el-Berk XVI, 362`; PDF 415: `K. el-Emâlî veya Gurarü'l-fevâ’id ve dürerü'l-kalâ’id XVII,`; PDF 449: `[... Tetebbu‘ ebyâti'l-me‘ânî ...] elletî tekelleme ‘aleyhâ İbn Cinnî XVI, 85, 355–356`; PDF 453: `[...] ru'ûsiküm" XVII,`, `Ma‘ne'l-icbâ’ XVII,`; PDF 454: `bkz. er-Red ‘ale'l-müneccimîn`, `Mes’ele vecîze fi'l-ğaybe XVII, 154`, `Mesâ’il XVII, 154` [OCR komşusu: en-Nüketî], `Mes’ele fi'l-vilâye min kibeli's-sultân el-câ’ir ve'z-zâlim`, `Mes’ele fi'l-‘amel ma‘a's-sultân veya Mes’ele fi'l-vilâye... XVII,`.
 
 ## 16. 17 Ciltlik Varlık Matrisi
@@ -438,7 +438,7 @@ eş-Şerîf el-Murtazâ üç farklı dönem şairi üzerinde şerh ve tenkit ese
 - **cilt:** V | **konu:** Matematik | **durum:** yok | **ozet:** Kayıt yok
 - **cilt:** VI | **konu:** Astronomi | **durum:** yok | **ozet:** Kayıt yok
 - **cilt:** VII | **konu:** Astroloji & Met. | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** var | **ozet:** eş-Şerîf er-Radî'nin *K. Ta‘lîk Hilâfi'l-fukahâ’* eseri münasebetiyle el-Murtazâ'nın *Mesâ’ilü'l-hilâf fi'l-[fıkh]* kitabına atıf (TR 169 [PDF 187]) ve Şahıs Dizini (TR 311 [PDF 329])
+- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** var | **ozet:** eş-Şerîf er-Radî'nin *K. Ta‘lîk Hilâfi'l-fukahâ’* eseri münasebetiyle el-Murtazâ'nın *Mesâ’ilü'l-hilâf fi'l-[fıkh]* kitabına atıf (TR 169) ve Şahıs Dizini (TR 311)
 - **cilt:** IX | **konu:** Dilbilgisi | **durum:** var | **ozet:** GAS II Ekleri (s. 288: *el-Kasîdetü'l-müzehhebe* Necef yazması ve Beyrut 1970 neşri; s. 300: S. ‘A. Muhyiddîn'in *Edebü'l-Murtazâ* çalışması) ve Dizinler (TR 309, 376)
 - **cilt:** X | **konu:** Mat. Coğrafya I | **durum:** yok | **ozet:** Kayıt yok
 - **cilt:** XI | **konu:** Mat. Coğrafya II | **durum:** yok | **ozet:** Kayıt yok

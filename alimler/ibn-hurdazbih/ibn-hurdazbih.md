@@ -32,11 +32,11 @@ Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzi
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temid zamanında üst düzey posta görevinde bulundu. Saray kütüphanesinden yararlanabilmesi, ülkeler ve yollar kitabındaki idarî kayıtların niteliğini açıklar. Tüccarlarla kaptanların haberleri ise aynı kitapta deniz yollarının farklı bir kaynaktan anlatılmasını sağlar. (GAS XIV, TR s. 142, PDF s. 158)
+Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temid zamanında üst düzey posta görevinde bulundu. Saray kütüphanesinden yararlanabilmesi, ülkeler ve yollar kitabındaki idarî kayıtların niteliğini açıklar. Tüccarlarla kaptanların haberleri ise aynı kitapta deniz yollarının farklı bir kaynaktan anlatılmasını sağlar. (GAS XIV, 154–155)
 
 ## Coğrafya ve seyahatler
 
@@ -46,7 +46,7 @@ Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temi
 
 **Bölge** Irak
 
-**GAS atfı** GAS XIV, TR s. 142, PDF s. 158
+**GAS atfı** GAS XIV, 154–155
 
 **Not** Sezgin bu yeri ihtimal olarak verir.
 
@@ -56,7 +56,7 @@ Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temi
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS XIV, TR s. 142, PDF s. 158
+**GAS atfı** GAS XIV, 154–155
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -70,7 +70,7 @@ Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temi
 
 **Dönem** 3./9. yüzyıl
 
-**GAS atfı** GAS XIV, TR s. 142, PDF s. 158
+**GAS atfı** GAS XIV, 154–155
 
 ### Seyahat rotası
 
@@ -82,21 +82,21 @@ Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temi
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS XIV, TR s. 142, PDF s. 158
+**GAS atfı** GAS XIV, 154–155
 
 ## İlmî şahsiyeti
 
-Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir. Günümüze gelen nüshalar asıl eserin kısaltmaları olarak değerlendirilir. (GAS XIV, TR s. 143, PDF s. 159)
+Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir. Günümüze gelen nüshalar asıl eserin kısaltmaları olarak değerlendirilir. (GAS XIV, 155–156)
 
-Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır. Haber kaynağının seyahati müellifin şahsî güzergâhı sayılamaz. (GAS XIV, TR s. 144, PDF s. 160)
+Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır. Haber kaynağının seyahati müellifin şahsî güzergâhı sayılamaz. (GAS XIV, 156–157)
 
-Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur. Tabakātü’l-mugannîn başlığıyla özdeşlik ihtimallidir. (GAS XVII, TR s. 110, PDF s. 124)
+Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur. Tabakātü’l-mugannîn başlığıyla özdeşlik ihtimallidir. (GAS XVII, 115–116)
 
-Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir. İçeriğin ne ölçüde filologların yöntemine benzediği bilinmez. (GAS VII, PDF s. 325)
+Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir. İçeriğin ne ölçüde filologların yöntemine benzediği bilinmez. (GAS VII, 348–349)
 
-Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti. Otuz sekiz şarkıcıyı içeren eski bir kaynağın izlenebilmesi bu tanıklığa dayanır. İlk derleyicinin topladığı malzeme ile İbn Hurdâzbih’in nakli ayrı katmanlardır. (GAS II, TR s. 93, PDF s. 109)
+Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti. Otuz sekiz şarkıcıyı içeren eski bir kaynağın izlenebilmesi bu tanıklığa dayanır. İlk derleyicinin topladığı malzeme ile İbn Hurdâzbih’in nakli ayrı katmanlardır. (GAS II, 92–93)
 
-İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder. Coğrafî koordinatları düzenli biçimde vermeyen kitabının veri yapısı menzil menzil yol takibine uygundur. Batlamyus’un şehir sayısı hakkında verdiği rakam, kendi eserinin içerdiği şehir sayısı olarak okunamaz. (GAS XIV, TR s. 148, PDF s. 164)
+İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder. Coğrafî koordinatları düzenli biçimde vermeyen kitabının veri yapısı menzil menzil yol takibine uygundur. Batlamyus’un şehir sayısı hakkında verdiği rakam, kendi eserinin içerdiği şehir sayısı olarak okunamaz. (GAS XIV, 160–161)
 
 ## Öne çıkan katkılar
 
@@ -106,7 +106,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.
 
-**GAS atfı** GAS XIV, TR s. 143, PDF s. 159
+**GAS atfı** GAS XIV, 155–156
 
 ### Hint Okyanusu’nda güzergâh ve mal dolaşımı
 
@@ -114,7 +114,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.
 
-**GAS atfı** GAS XIV, TR s. 144, PDF s. 160
+**GAS atfı** GAS XIV, 156–157
 
 ## Bilim tarihine katkıları
 
@@ -128,7 +128,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, TR s. 143, PDF s. 159 — Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.
+**Dayanak** GAS XIV, 155–156 — Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.
 
 **Öncüller** Abbâsî posta ve maliye kayıtları.
 
@@ -136,7 +136,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Sonraki etki ve tanıklar** Oxford ve Viyana nüshaları üzerinden neşirler yapılmıştır.
 
-**GAS atfı** GAS XIV, TR s. 143, PDF s. 159
+**GAS atfı** GAS XIV, 155–156
 
 ### 2. Hint Okyanusu’nda güzergâh ve mal dolaşımı
 
@@ -148,7 +148,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, TR s. 144, PDF s. 160 — Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.
+**Dayanak** GAS XIV, 156–157 — Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.
 
 **Öncüller** Limanlar arası seyrüsefer bilgisi.
 
@@ -156,7 +156,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Sonraki etki ve tanıklar** Sezgin bu metni erken Arap deniz coğrafyasının tanıkları arasında inceler.
 
-**GAS atfı** GAS XIV, TR s. 144, PDF s. 160
+**GAS atfı** GAS XIV, 156–157
 
 ### 3. Müzik tarihinin kaynakları
 
@@ -168,7 +168,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XVII, TR s. 110, PDF s. 124 — Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur.
+**Dayanak** GAS XVII, 115–116 — Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur.
 
 **Öncüller** Şarkıcı tabakaları ve saray meclisleri geleneği.
 
@@ -176,7 +176,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Sonraki etki ve tanıklar** Maarrî’nin eserinde aynı müellife atfedilen başlık karşılaştırma sağlar.
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 4. Envâ literatürüne katkı
 
@@ -188,7 +188,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, PDF s. 325 — Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir.
+**Dayanak** GAS VII, 348–349 — Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir.
 
 **Öncüller** Envâ konusundaki filolojik çalışmalar.
 
@@ -196,7 +196,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Sonraki etki ve tanıklar** Fihrist, eserin adını korur.
 
-**GAS atfı** GAS VII, PDF s. 325
+**GAS atfı** GAS VII, 348–349
 
 ### 5. Erken şarkıcı biyografilerinin aktarılması
 
@@ -208,7 +208,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS II, TR s. 93, PDF s. 109 — Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti.
+**Dayanak** GAS II, 92–93 — Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti.
 
 **Öncüller** Yûnus el-Kâtib’in kayıp şarkı mecmuası.
 
@@ -216,7 +216,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Sonraki etki ve tanıklar** Sezgin, Lehv ve melâhî’den seçmelerin 41. sayfasına dayanır.
 
-**GAS atfı** GAS II, TR s. 93, PDF s. 109
+**GAS atfı** GAS II, 92–93
 
 ### 6. Mesafelerin posta güzergâhları üzerinden verilmesi
 
@@ -228,7 +228,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, TR s. 148, PDF s. 164 — İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder.
+**Dayanak** GAS XIV, 160–161 — İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder.
 
 **Öncüller** Kendi beyanına göre çevirdiği Batlamyus ile Abbâsî yol ve posta kayıtları.
 
@@ -236,7 +236,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Sonraki etki ve tanıklar** Sezgin bu tercihi yollar ve ülkeler literatürünün amaçlarıyla ilişkilendirir.
 
-**GAS atfı** GAS XIV, TR s. 148, PDF s. 164
+**GAS atfı** GAS XIV, 160–161
 
 ## Haritalar ve belgeler
 
@@ -248,7 +248,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS XIV, TR s. 150, PDF s. 166
+**GAS atfı** GAS XIV, 163–164
 
 ## Eserler
 
@@ -262,7 +262,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** İbnü'n-Nedîm tarafından zikredilmiştir
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 2. Kitâb eş-Şerâb
 
@@ -274,7 +274,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** a.g.e
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 3. el-Lehv ve’l-melâhî
 
@@ -286,7 +286,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** K. el-Lehv ve'l-melâhi, İbnü'n-Nedîm tarafından zikredilmiştir; muhtemelen el-Maʿarrî'nin R. el-Ġufrân adlı eserde bahsettiği Ṭabakâtü'lmuğannin'i ile aynıdır. Aralarından bir seçme ve sayısız alıntılar kaynaklardan bilinmektedir. Anlaşıldığı kadarıyla Ebü'l-Ferec bunu doğrudan iki yerde belirtmektedir (Eğânî I, 36, V, 156), ancak İbn Hurdâzbih hakkındaki hükmü olumlu değildir. Diğer dolaylı alıntılar muhtemelen ʿAlî b. ʿAbdülazîz [116] el-Kâtib'in bir monografisi aracılığıyla K. el-Eğâni adlı esere girmiştir.
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 4. Edebü's-semâʾ
 
@@ -298,7 +298,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** İbnü'n-Nedîm tarafından zikredilmiştir
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 5. Kitâb eṭ-Ṭabîh
 
@@ -310,7 +310,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** a.g.e
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 6. Cemheretü’l-Fürs ve’n-nevâfir
 
@@ -322,7 +322,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** K. Cemheratü ʿl-fürs ve'n-nevâfir, İbnü'n-Nedîm tarafından s. 149'da belirtilmiştir.
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### 7. el-Mesâlik ve’l-memâlik
 
@@ -336,7 +336,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Nüshalar** Oxford, Bodl., Hunt. 433 · Viyana, Mixt. 783
 
-**GAS atfı** GAS XIV, TR s. 150, PDF s. 166
+**GAS atfı** GAS XIV, 163–164
 
 ### 8. Kitâbü’l-Envâ
 
@@ -348,7 +348,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Coğrafyacı Ebü'l-Ḳâsim ʿUbeydullâh b. ʿAbdullâh b. Hurdâzbih (ö. 275/888'den sonra) İbnü'n-Nedîm'in (s. 149) verdiği bilgiye göre bir K. el-Enva yı kaleme aldı. Müellifin bu eserde konuyu filologların tarzında ele aldığını tahmin etmek mümkün, çünkü diğer eserlerinde (bkz. GAS VIII) onların geleneğine bağlı kaldığı anlaşılıyor. Ayrıca betimleyici coğrafya kitabında, yani K. el-Mesâlik ve'l-memâlik'te belli ülkelerdeki yağmur durumları hakkında ara ara bilgi veriyor (bununla ilişkili açıklamalara el-Bîrînî Chronologie s. 245'te işaret ediyor).
 
-**GAS atfı** GAS VII, PDF s. 325
+**GAS atfı** GAS VII, 348–349
 
 ### 9. Batlamyus’un coğrafyasının Arapça tercümesi
 
@@ -360,7 +360,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** İbn Hurdâzbih'in kendi ifadesiyle' Batlamyus'u Arapça'ya tercüme etmiş olmasına, ayrıca halife Meʾmûn coğrafyasını da şüphesiz iyi tanımasına rağmen matematiksel coğratyayı hiç dikkate almaması koordinatları gözardı etmesi ve mesafeleri fersah ve mille vermesi gerçeği ancak seyahat rotaları ve ülkeler kitapları geleneğine? bağlı kalmasıyla açıklanabilir. Görünüşe göre sorumlu olduğu posta teşkilatının ona sağladığı malumatı ve dönemin artan bilgisini bir kitapta toplamak için vazifelendirilmiştir. Eserinin bir yerinde? Batlamyus'un ʿdöneminde ismen bilinen şehir sayısını 4200' olarak vermiştir iddiasında bulunması bu tahminimizi izale etmez.
 
-**GAS atfı** GAS XIV, TR s. 148, PDF s. 164
+**GAS atfı** GAS XIV, 160–161
 
 ## Yazma nüshaların dağılımı
 
@@ -378,7 +378,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Günümüze gelen nüshalar asıl eserin kısaltmaları olarak değerlendirilir.
 
-**GAS atfı** GAS XIV, TR s. 143, PDF s. 159
+**GAS atfı** GAS XIV, 155–156
 
 ### Hint Okyanusu’nda güzergâh ve mal dolaşımı
 
@@ -386,7 +386,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Haber kaynağının seyahati müellifin şahsî güzergâhı sayılamaz.
 
-**GAS atfı** GAS XIV, TR s. 144, PDF s. 160
+**GAS atfı** GAS XIV, 156–157
 
 ### Müzik tarihinin kaynakları
 
@@ -394,7 +394,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Tabakātü’l-mugannîn başlığıyla özdeşlik ihtimallidir.
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ### Envâ literatürüne katkı
 
@@ -402,7 +402,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** İçeriğin ne ölçüde filologların yöntemine benzediği bilinmez.
 
-**GAS atfı** GAS VII, PDF s. 325
+**GAS atfı** GAS VII, 348–349
 
 ### Erken şarkıcı biyografilerinin aktarılması
 
@@ -410,7 +410,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** İlk derleyicinin topladığı malzeme ile İbn Hurdâzbih’in nakli ayrı katmanlardır.
 
-**GAS atfı** GAS II, TR s. 93, PDF s. 109
+**GAS atfı** GAS II, 92–93
 
 ### Mesafelerin posta güzergâhları üzerinden verilmesi
 
@@ -418,7 +418,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** Batlamyus’un şehir sayısı hakkında verdiği rakam, kendi eserinin içerdiği şehir sayısı olarak okunamaz.
 
-**GAS atfı** GAS XIV, TR s. 148, PDF s. 164
+**GAS atfı** GAS XIV, 160–161
 
 ### Baba adının tashihi
 
@@ -426,7 +426,7 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Açıklama** XIV. ciltte Sezgin, VII. ciltteki Abdullah kaydını Ahmed olarak düzeltir.
 
-**GAS atfı** GAS XIV, TR s. 142, PDF s. 158
+**GAS atfı** GAS XIV, 154–155
 
 ## GAS’ta anılan kaynaklar
 
@@ -438,53 +438,53 @@ Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kap
 
 **Bilgi** K. el-Lehv ve'l-melâhi, İbnü'n-Nedîm tarafından zikredilmiştir; muhtemelen el-Maʿarrî'nin R. el-Ġufrân adlı eserde bahsettiği Ṭabakâtü'lmuğannin'i ile aynıdır. Aralarından bir seçme ve sayısız alıntılar kaynaklardan bilinmektedir. Anlaşıldığı kadarıyla Ebü'l-Ferec bunu doğrudan iki yerde belirtmektedir (Eğânî I, 36, V, 156), ancak İbn Hurdâzbih hakkındaki hükmü olumlu değildir. Diğer dolaylı alıntılar muhtemelen ʿAlî b. ʿAbdülazîz [116] el-Kâtib'in bir monografisi aracılığıyla K. el-Eğâni adlı esere girmiştir.
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS XVII, TR s. 110, PDF s. 124
+**GAS atfı** GAS XVII, 115–116
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. en-Nüdemâ' ve'l-cülesâ' · K. eş-Şerâb · el-Lehv ve’l-melâhî · Edebü's-semâʾ · K. eṭ-Ṭabîh · Cemheretü’l-Fürs ve’n-nevâfir · Müzik tarihinin kaynakları
 
-**GAS atfı** GAS XIV, TR s. 150, PDF s. 166
+**GAS atfı** GAS XIV, 163–164
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-Mesâlik ve’l-memâlik
 
-**GAS atfı** GAS VII, PDF s. 325
+**GAS atfı** GAS VII, 348–349
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Kitâbü’l-Envâ · Envâ literatürüne katkı
 
-**GAS atfı** GAS XIV, TR s. 148, PDF s. 164
+**GAS atfı** GAS XIV, 160–161
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Batlamyus’un coğrafyasının Arapça tercümesi · Mesafelerin posta güzergâhları üzerinden verilmesi
 
-**GAS atfı** GAS XIV, TR s. 143, PDF s. 159
+**GAS atfı** GAS XIV, 155–156
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Posta yollarının ve vergi bilgilerinin bir arada tasviri
 
-**GAS atfı** GAS XIV, TR s. 144, PDF s. 160
+**GAS atfı** GAS XIV, 156–157
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Hint Okyanusu’nda güzergâh ve mal dolaşımı
 
-**GAS atfı** GAS II, TR s. 93, PDF s. 109
+**GAS atfı** GAS II, 92–93
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Erken şarkıcı biyografilerinin aktarılması
 
-**GAS atfı** GAS XIV, TR s. 142, PDF s. 158
+**GAS atfı** GAS XIV, 154–155
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

@@ -59,14 +59,14 @@
     {
       "id": "el-mufaddal-ed-dabbi",
       "ad": "el-Mufaddal b. Muhammed b. Ya‘lâ ed-Dabbî (Ebü'l-‘Abbâs)",
-      "not": "GAS VIII İçindekiler (PDF 9, TR 126), GAS VIII, 139 (PDF 144, TR 126) ve GAS XVII İndeksi (PDF 338, TR 284)'nde aynı 'el-Mufaddal' ön adıyla Kûfe filologları ve *K. el-Emsâl* müellifleri arasında geçen erken dönem Kûfeli filolog ve edebiyatçıdır; 3./9. yüzyıl sonu müellifi Ebû Tâlib el-Mufaddal b. Seleme b. ‘Âsım ile karıştırılmamalıdır.",
-      "gas": "GAS VIII, 139, İçindekiler PDF 9; XVI, 261, 263, 281 n., 295, 297, 299; XVII, PDF 338 [TR 284]"
+      "not": "GAS VIII İçindekiler (PDF 9, TR 126), GAS VIII, 139 ve GAS XVII İndeksi (PDF 338, TR 284)'nde aynı 'el-Mufaddal' ön adıyla Kûfe filologları ve *K. el-Emsâl* müellifleri arasında geçen erken dönem Kûfeli filolog ve edebiyatçıdır; 3./9. yüzyıl sonu müellifi Ebû Tâlib el-Mufaddal b. Seleme b. ‘Âsım ile karıştırılmamalıdır.",
+      "gas": "GAS VIII, 139, İçindekiler PDF 9; XVI, 261, 263, 281 n., 295, 297, 299; XVII, PDF 338"
     },
     {
       "id": "el-mufaddal-el-maferruhi",
       "ad": "el-Mufaddal b. Sa‘d b. el-Hüseyn el-Mâferrûhî",
       "not": "GAS XVII İndeksinde (PDF 338, TR 284) 'el-Mufaddal b. Seleme b. ‘Âsım Ebû Tâlib' maddesinin hemen üzerinde yer alan farklı bir müelliftir; el-Mufaddal b. Seleme ile karıştırılmamalıdır.",
-      "gas": "GAS XVII, 181, 289, PDF 338 [TR 284]"
+      "gas": "GAS XVII, 181, 289, PDF 338"
     }
   ],
   "one_cikan_katkilar": [
@@ -118,7 +118,7 @@
       "onculler": "Daha erken dönem atasözleri ve deyimler derlemeleri ile özellikle açıklamalarında esas aldığı [[muhammed-b-habib|Muhammed b. Habîb]]'in şerhleri (GAS VIII, 139).",
       "ihtiyat_kaydi": "İbnü'n-Nedîm, Enbârî, Kıftî, Yâkût ve Suyûtî'de geçen *fî mâ yelhanu fîhi'l-‘âmme / fî lahni'l-‘âmme* altbaşlığı ile Ankara Saib 1437/4 yazmasındaki *K. Mâ yelhanu fîhi'l-‘âmme* başlığı, R. Abdüttevvâb'ın (*RIMA* 17/1971/294–295) gösterdiği üzere kitabın giriş cümlesi nedeniyle oluşan yanıltıcı bir hatadır (GAS VIII, 140 dn. 1).",
       "sonraki_etki": "el-Meydânî, *Hizânetü'l-edeb* ve 5./11. yüzyılın ilk yarısına tarihlenen anonim *K. el-Emsâl* (Rampur yazması) tarafından sıkça alıntılanmış; ayrıca GAS XVI, 208'e göre Storey neşrinin 1. sayfasında [[ibnul-enbari|İbnü'l-Enbârî]]'nin adı verilmeyen bir talebesi [[ibn-kuteybe|İbn Kuteybe]]'nin *K. el-Ma‘ârif*'ini İbn Habîb'in *Muhabber*'inin intihali olarak nitelemiştir (GAS VIII, 139, 261–262; XVI, 208).",
-      "gas": "GAS VIII, 139–140, 261–262, 291; XVI, 208; XVII, PDF 416 [TR 149]"
+      "gas": "GAS VIII, 139–140, 261–262, 291; XVI, 208; XVII, PDF 416"
     },
     {
       "no": 2,
@@ -153,11 +153,11 @@
       "alan": "Ulusal Meteoroloji (Envâ’)",
       "metin": "GAS VII'nin 'Arapların Ulusal Meteorolojisi ve Astronomisi — Envâ’ vs. Konulu Yazıların Müellifleri' bölümünde el-Mufaddal b. Seleme, Kûfe filologlar okulundan bir âlim olarak anılır ve İbnü'n-Nedîm'in (s. 74) aktardığı üzere bir *K. el-Envâ’ ve'l-bevârih* kaleme aldığı kaydedilir (GAS VII, XII, 350). Sezgin, eserin tam metni günümüze ulaşmamışsa da el-Merzûkî'nin *K. el-Ezmine ve'l-emkine* adlı eserinde (I, 279) bu kitaptan yapılan alıntıların muhafaza edildiğinin anlaşıldığını belirtir (GAS VII, 350).",
       "dayanak_turu": "Bibliyografik Kayıt & İktibas",
-      "dayanak": "İbnü'n-Nedîm, el-Fihrist, s. 74; [[el-merzuki|el-Merzûkî]], K. el-Ezmine I, 279 (GAS VII, XII, 350, PDF 407 [TR 387]).",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist, s. 74; [[el-merzuki|el-Merzûkî]], K. el-Ezmine I, 279 (GAS VII, XII, 350, PDF 407).",
       "onculler": "GAS VII, 297–306'da sıralanan erken dönem *envâ’* müellifleri, özellikle Kûfeli hocaları [[ibnus-sikkit|İbnü's-Sikkît]], [[ibnul-arabi|İbnü'l-A‘râbî]] ve [[saleb|Sa‘leb]] (GAS VII, XII, 350).",
       "ihtiyat_kaydi": "Sezgin, alıntıların günümüze ulaşmasını 'el-Merzûkî *Ezmine* I, 279'da günümüze ulaştığı anlaşılıyor' şeklinde ihtiyatlı bir ifadeyle kaydeder ve GAS VII, 350'de vefatını 'ö. 290/903'ten sonra' olarak verir (GAS VII, 350).",
       "sonraki_etki": "[[el-merzuki|el-Merzûkî]]'nin *K. el-Ezmine ve'l-emkine*'sinde (I, 279) meteoroloji ve *envâ’* malzemesi olarak iktibas edilmiştir (GAS VII, 350).",
-      "gas": "GAS VII, XII, 350, PDF 407 [TR 387]"
+      "gas": "GAS VII, XII, 350, PDF 407"
     },
     {
       "no": 5,
@@ -177,11 +177,11 @@
       "baslik": "Müzik Kuramı ve Yazı Sanatı (Hat ve Kitâbet) Eserleri",
       "alt_baslik": "K. el-‘Ûd ve'l-melâhî, K. el-Hat ve'l-kalem ve K. Mâ yahtâcü ileyhi'l-kâtib",
       "alan": "Müzik Kuramı & Yazı Sanatı",
-      "metin": "el-Mufaddal b. Seleme, filoloji ve edebiyatın yanında müzik ve yazı sanatı (hat/kitâbet) alanlarında da müstakil eserler kaleme almıştır. GAS VIII, 140'ta müzik konusunda bir kitap yazdığı belirtilirken, GAS XVI, 306'da *K. el-‘Ûd ve'l-melâhî* adlı eserinin 'muhafaza edilmiş ve düzenlenmiştir, bkz. Müzik bölümü' kaydıyla günümüze ulaştığı ve neşredildiği bildirilir (GAS XVII indeksinde ayrıca XVII, 243–244 atfı yer alır). Yazı sanatı bölümünde ise (GAS XVI, 412–413 [PDF 396, TR 372]) Sezgin, el-Mufaddal'ın yazı sanatı hakkında ayrıca en az iki kitap yazdığını kaydeder; GAS XVII dizinleri bu iki eserin *K. el-Hat ve'l-kalem* ve *K. Mâ yahtâcü ileyhi'l-kâtib* (çapraz atıfla *K. Âlât el-kâtib*) olduğunu gösterir (GAS XVI, 412; XVII, PDF 408, 418, 442).",
+      "metin": "el-Mufaddal b. Seleme, filoloji ve edebiyatın yanında müzik ve yazı sanatı (hat/kitâbet) alanlarında da müstakil eserler kaleme almıştır. GAS VIII, 140'ta müzik konusunda bir kitap yazdığı belirtilirken, GAS XVI, 306'da *K. el-‘Ûd ve'l-melâhî* adlı eserinin 'muhafaza edilmiş ve düzenlenmiştir, bkz. Müzik bölümü' kaydıyla günümüze ulaştığı ve neşredildiği bildirilir (GAS XVII indeksinde ayrıca XVII, 243–244 atfı yer alır). Yazı sanatı bölümünde ise (GAS XVI, 412–413) Sezgin, el-Mufaddal'ın yazı sanatı hakkında ayrıca en az iki kitap yazdığını kaydeder; GAS XVII dizinleri bu iki eserin *K. el-Hat ve'l-kalem* ve *K. Mâ yahtâcü ileyhi'l-kâtib* (çapraz atıfla *K. Âlât el-kâtib*) olduğunu gösterir (GAS XVI, 412; XVII, PDF 408, 418, 442).",
       "dayanak_turu": "Bibliyografik Kayıt & Dizin",
-      "dayanak": "GAS VIII, 140; XVI, 306, 412–413 [PDF 396, TR 372]; XVII İndeksleri (PDF 338 [TR 284]: XVII, 243–244; PDF 408 [TR 177]; PDF 418 [TR 404]; PDF 442 [TR 69]).",
+      "dayanak": "GAS VIII, 140; XVI, 306, 412–413; XVII İndeksleri (PDF 338: XVII, 243–244; PDF 408; PDF 418; PDF 442).",
       "onculler": "Yazı sanatı literatüründe kendisinden önce anılan Kûfeli öncü [[el-ferra|el-Ferrâ’]] (*K. Âlât el-kâtib* veya *el-Küttâb*, GAS XVI, 411; XVII, PDF 408) ve genel Kûfe filoloji geleneği (GAS XVI, 411–412).",
-      "ihtiyat_kaydi": "Mevcut tarama dosyasında *K. el-‘Ûd ve'l-melâhî*'nin işlendiği GAS XVII, 243–244 Müzik bölümü gövde sayfaları yer almadığından eserin yazma ve neşir künyesi eklenmemiştir. Aynı şekilde GAS XVII, PDF 442 (TR 69) dizin satırı `...tü'l-kâtib (el-Mufaddal b. Seleme) XVI,` biçiminde kesik çıktığından tamamlanmamıştır.",
+      "ihtiyat_kaydi": "Mevcut tarama dosyasında *K. el-‘Ûd ve'l-melâhî*'nin işlendiği GAS XVII, 243–244 Müzik bölümü gövde sayfaları yer almadığından eserin yazma ve neşir künyesi eklenmemiştir. Aynı şekilde GAS XVII, PDF 442 dizin satırı `...tü'l-kâtib (el-Mufaddal b. Seleme) XVI,` biçiminde kesik çıktığından tamamlanmamıştır.",
       "sonraki_etki": "*K. el-‘Ûd ve'l-melâhî* günümüze kadar korunup neşredilmiş, yazı sanatına dair en az iki eseri ise GAS XVI'daki hat/kitâbet tarihi bölümü içinde kayda geçirilmiştir (GAS XVI, 306, 412).",
       "gas": "GAS VIII, 140; XVI, 306, 412–413; XVII, PDF 338, 408, 418, 442"
     },
@@ -192,8 +192,8 @@
       "alan": "Kur’ân Filolojisi & Tefsir",
       "metin": "Fuat Sezgin, el-Mufaddal b. Seleme'yi GAS VIII, 140; IX, 139 ve XVI, 412'de sözlükbilimci ve dilbilgisi uzmanlığının yanında doğrudan 'müfessir / Kur’ân tefsircisi' olarak niteler ve bu alandaki çalışmaları için GAS VIII, 139 vd.'na gönderme yapar. GAS VIII'deki ana maddesinin 141. sayfasına atıf yapan Cilt VIII eser dizinleri, onun Kur’ân filolojisi ve muhtemel tefsir/kelâm-edebiyat çizgisindeki eserleri arasında *K. Me‘âni'l-Kur’ân*, *Diyâ’u'l-kulûb* ve *Celâ’u'ş-şebeh* başlıklarını sıralar (GAS VIII, 141, PDF 338, 339, 348).",
       "dayanak_turu": "Biyobibliyografik Kayıt & Dizin",
-      "dayanak": "GAS VIII, 140–141 ve Dizin kayıtları (PDF 338 [TR 320], PDF 339 [TR 321], PDF 348 [TR 330]); GAS IX, 139; GAS XVI, 412.",
-      "onculler": "[[el-ferra|el-Ferrâ’]] ve Kutrub gibi erken dönem *Me‘âni'l-Kur’ân* müelliflerinin Kûfe ve Irak Kur’ân filolojisi geleneği (bkz. GAS VIII, PDF 348 dizin bağlamı; GAS VIII, 140).",
+      "dayanak": "GAS VIII, 140–141 ve Dizin kayıtları (PDF 338, PDF 339, PDF 348); GAS IX, 139; GAS XVI, 412.",
+      "onculler": "[[el-ferra|el-Ferrâ’]] ve Kutrub gibi erken dönem *Me‘âni'l-Kur’ân* müelliflerinin Kûfe ve Irak Kur’ân filolojisi geleneği (bkz. GAS VIII, 359–360 dizin bağlamı; GAS VIII, 140).",
       "ihtiyat_kaydi": "GAS VIII, 140'ın son kısmı ile s. 141 gövde metni mevcut tarama dosyasında yer almadığından *K. Me‘âni'l-Kur’ân*, *Diyâ’u'l-kulûb* ve *Celâ’u'ş-şebeh* eserlerinin kaynakları, içeriği veya günümüze ulaşıp ulaşmadığına dair ayrıntılar dışarıdan eklenmemiştir.",
       "sonraki_etki": "GAS VIII, IX ve XVI'da el-Mufaddal'ın müfessir sıfatının kalıcı bir nitelik olarak anılmasına zemin teşkil etmiştir (GAS VIII, 140; IX, 139; XVI, 412).",
       "gas": "GAS VIII, 140–141, PDF 338–339, 348; IX, 139; XVI, 412"
@@ -494,7 +494,7 @@
         "Tunus, Zeytûne 2362 (165 vr., H. 564)"
       ],
       "nesir_tercume": "Cambridge ve Nuruosmaniye yazmalarından hareketle nşr. C. A. Storey, The Fākhir of al-Mufaḍḍal ibn Salama, Leiden 1915; ayrıca nşr. ‘A. et-Tahâvî ve M. ‘A. en-Neccâr, Kahire 1960.",
-      "gas": "GAS VIII, 139–140, 261–262, 291, 338 [320]; XVI, 208; XVII, PDF 416 [TR 149]"
+      "gas": "GAS VIII, 139–140, 261–262, 291, 338 [320]; XVI, 208; XVII, PDF 416"
     },
     {
       "no": 2,
@@ -620,7 +620,7 @@
       "ozet": "İbnü'n-Nedîm s. 74'te zikredilen ve GAS VII, 350'de 'Arapların Ulusal Meteorolojisi ve Astronomisi' bölümünde yer verilen eserdir. Tam metni günümüze ulaşmamış olmakla birlikte el-Merzûkî'nin K. el-Ezmine (I, 279) adlı eserinde buradan yapılan alıntıların günümüze ulaştığı anlaşılmaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, XII, 350, PDF 407 [TR 387]"
+      "gas": "GAS VII, XII, 350, PDF 407"
     },
     {
       "no": 14,
@@ -642,7 +642,7 @@
         "Rabat, Bibliothèque Générale (Bibl. Gén.), Evkâf 100/7 (vr. 120b–124b, H. 352; krş. RAAD 33/1958/684)"
       ],
       "nesir_tercume": "Nşr. R. Abdüttevvâb, RIMA 17 (1971), s. 277–346.",
-      "gas": "GAS IX, 140, PDF 385 [TR 369]"
+      "gas": "GAS IX, 140, PDF 385"
     },
     {
       "no": 16,
@@ -682,7 +682,7 @@
       "ozet": "GAS VIII, 140'ta müzik konusunda yazdığı kitap olarak anılan ve GAS XVI, 306'da 'muhafaza edilmiş ve düzenlenmiştir, bkz. Müzik bölümü' kaydıyla günümüze ulaştığı ve neşredildiği belirtilen eserdir (GAS XVII şahıs indeksinde XVII, 243–244'e atıf vardır; ilgili müzik bölümü sayfaları mevcut taramada bulunmamaktadır).",
       "nushalar": [],
       "nesir_tercume": "GAS XVI, 306'da düzenlendiği/neşredildiği belirtilir (bkz. Müzik bölümü / GAS XVII, 243–244).",
-      "gas": "GAS VIII, 140; XVI, 306; XVII, PDF 338 [TR 284]"
+      "gas": "GAS VIII, 140; XVI, 306; XVII, PDF 338"
     },
     {
       "no": 20,
@@ -692,7 +692,7 @@
       "ozet": "GAS XVI, 412–413'te [PDF 396, TR 372] 'yazı sanatı hakkında ayrıca en az iki kitap yazmıştır' ifadesiyle işaret edilen ve GAS XVII Eser İndeksinde (PDF 418, TR 404) 'K. el-Hat ve'l-kalem (el-Mufaddal b. Seleme) XVI, 412' biçiminde kaydedilen eseridir.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XVI, 412–413; XVII, PDF 418 [TR 404]"
+      "gas": "GAS XVI, 412–413; XVII, PDF 418"
     },
     {
       "no": 21,
@@ -700,10 +700,10 @@
       "alternatif_ad": "K. Âlât el-kâtib",
       "alan": "Yazı Sanatı (Hat & Kitâbet)",
       "statu": "Kayıp",
-      "ozet": "GAS XVI, 412–413'te yazı sanatı üzerine yazdığı en az iki kitaptan biri olup GAS XVII Eser İndeksinde (PDF 408, TR 177) 'K. Alât el-kâtib (el-Mufaddal b. Seleme) bkz. K. Mâ yahtâcü ileyhi'l-kâtib' ve PDF 442 (TR 69)'da kesik '...tü'l-kâtib (el-Mufaddal b. Seleme) XVI,' kaydıyla geçer.",
+      "ozet": "GAS XVI, 412–413'te yazı sanatı üzerine yazdığı en az iki kitaptan biri olup GAS XVII Eser İndeksinde (PDF 408, TR 177) 'K. Alât el-kâtib (el-Mufaddal b. Seleme) bkz. K. Mâ yahtâcü ileyhi'l-kâtib' ve PDF 442'da kesik '...tü'l-kâtib (el-Mufaddal b. Seleme) XVI,' kaydıyla geçer.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XVI, 412–413; XVII, PDF 408 [TR 177], PDF 442 [TR 69]"
+      "gas": "GAS XVI, 412–413; XVII, PDF 408, PDF 442"
     },
     {
       "no": 22,
@@ -1005,7 +1005,7 @@
     {
       "baslik": "Vefat Tarihi İfade Farkları ve İç Çapraz Atıf Notu",
       "tur": "Kronoloji & Öz-Tashih",
-      "ozet": "Külliyatta vefat tarihi GAS VIII, 140; XVI, 306 ve 412'de '290/903 civarında / yılı dolayları', GAS IX, 139'da 'ö. 290/903', GAS VII, 350'de ise 'ö. 290/903'ten sonra' şeklinde kaydedilir. Ayrıca GAS XVI, 412 [TR 372]'de edebiyat maddesine atıf için '(bkz. yukarıda s. 390)' ibaresi yer alır (ana edebiyat maddesi XVI, 306'dadır).",
+      "ozet": "Külliyatta vefat tarihi GAS VIII, 140; XVI, 306 ve 412'de '290/903 civarında / yılı dolayları', GAS IX, 139'da 'ö. 290/903', GAS VII, 350'de ise 'ö. 290/903'ten sonra' şeklinde kaydedilir. Ayrıca GAS XVI, 412'de edebiyat maddesine atıf için '(bkz. yukarıda s. 390)' ibaresi yer alır (ana edebiyat maddesi XVI, 306'dadır).",
       "gas": "GAS VII, 350; VIII, 140; IX, 139; XVI, 306, 412"
     },
     {
@@ -1017,134 +1017,134 @@
   ],
   "gas_dizin": [
     {
-      "gas": "II, 343 [PDF 354, TR 338]",
+      "gas": "II, 343",
       "bolum": "Şiir — İslam'ın Başları ve Emevî Dönemi (eş-Şımme el-Kuşeyrî)",
       "icerik": "eş-Şımme el-Kuşeyrî'nin şiirlerinin es-Sükkerî ve el-Mufaddal b. Seleme tarafından düzenlenmesi (İbnü'n-Nedîm 159)."
     },
     {
-      "gas": "II, PDF 751 [TR 735]",
+      "gas": "II, PDF 751",
       "bolum": "Şiir — Şahıs Dizini",
       "icerik": "el-Mufaḍḍal b. Seleme 343."
     },
     {
       "gas": "VII, XII [PDF 12]",
       "bolum": "Astroloji & Meteoroloji — İçindekiler",
-      "icerik": "3. Kısım II: Envâ' vs. konulu yazıların müellifleri arasında el-Mufaddal b. Seleme (TR s. 306 = GAS 350)."
+      "icerik": "3. Kısım II: Envâ' vs. konulu yazıların müellifleri arasında el-Mufaddal b. Seleme (GAS 350)."
     },
     {
-      "gas": "VII, 350 [PDF 326, TR 306]",
+      "gas": "VII, 350",
       "bolum": "Arapların Ulusal Meteorolojisi ve Astronomisi — Ana Madde",
       "icerik": "Kûfe filologlar okulundan (ö. 290/903'ten sonra); K. el-Envâ’ ve'l-bevârih (İbnü'n-Nedîm 74) ve el-Merzûkî Ezmine I, 279'daki muhtemel alıntılar."
     },
     {
-      "gas": "VII, PDF 407 [TR 387]",
+      "gas": "VII, PDF 407",
       "bolum": "Astroloji & Meteoroloji — Şahıs Dizini",
       "icerik": "el-Mufaḍḍal b. Seleme 350."
     },
     {
-      "gas": "VIII, PDF 9 [TR 126]",
+      "gas": "VIII, PDF 9",
       "bolum": "Sözlükbilim — İçindekiler (B. Kûfe)",
-      "icerik": "Kûfe sözlükbilimcileri arasında el-Mufaddal b. Seleme (TR s. 126 = GAS 139)."
+      "icerik": "Kûfe sözlükbilimcileri arasında el-Mufaddal b. Seleme (GAS 139)."
     },
     {
-      "gas": "VIII, 55 [PDF 69, TR 51]",
+      "gas": "VIII, 55",
       "bolum": "Sözlükbilim — el-Halîl b. Ahmed (Eleştiriler ve Reddiyeler)",
       "icerik": "No. 7: K. er-Red ‘ale'l-Halîl ve islâh mâ [fî] K. el-‘Ayn...; ayrıca İbn Düreyd (a), Niftaveyh (b) ve İbn Dürüsteveyh (c) eserleri."
     },
     {
-      "gas": "VIII, 103 [PDF 112, TR 94]",
+      "gas": "VIII, 103",
       "bolum": "Sözlükbilim — Basra (İbn Düreyd)",
       "icerik": "K. et-Tavassut: el-Halîl ile el-Mufaddal b. Seleme arasında arabuluculuk; Ebû Alî b. Mukle ve Ebû Hafs el-İsfahânî el-Varrâk okumaları."
     },
     {
-      "gas": "VIII, 129–130 [PDF 136, TR 118]",
+      "gas": "VIII, 129–130",
       "bolum": "Sözlükbilim — Kûfe (İbnü's-Sikkît)",
       "icerik": "İbnü's-Sikkît'in öğrencileri arasında Ebû Hanîfe ed-Dîneverî ve es-Sükkerî ile birlikte anılması."
     },
     {
-      "gas": "VIII, 139–140 [PDF 144–145, TR 126–127]",
+      "gas": "VIII, 139–140",
       "bolum": "Sözlükbilim — Kûfe (Ana Madde)",
       "icerik": "Biyografi, hocaları, öğrencisi Ebû Bekr es-Sûlî, vezir hamileri, ö. 290/903 civarı, kaynakça ve K. el-Fâhir (6 yazma, 2 neşir, Gâyetü'l-arab, el-Muhtasar, dn. 1 başlık hatası) ile K. el-Bâri‘ (s. 140'ın sonu ve 141 taramada kesiktir)."
     },
     {
-      "gas": "VIII, 150 [PDF 154, TR 136]",
+      "gas": "VIII, 150",
       "bolum": "Sözlükbilim — Kûfe (Niftaveyh)",
       "icerik": "Niftaveyh'in 1. eseri: K. er-Red ‘ale'l-Mufaddal (b. Seleme) fî nakdihî ‘ale'l-Halîl."
     },
     {
-      "gas": "VIII, 261–262 [PDF 255, TR 237]",
+      "gas": "VIII, 261–262",
       "bolum": "Sözlükbilim — Anonim K. el-Emsâl",
       "icerik": "5./11. yy. ilk yarısına ait anonim K. el-Emsâl'de alıntılanan otoriteler arasında yer alması."
     },
     {
-      "gas": "VIII, 291 [PDF 283, TR 265]",
+      "gas": "VIII, 291",
       "bolum": "Sözlükbilim — Kaynakça",
       "icerik": "Mufaddal, Fâhir (The Fākhir of al-Mufaḍḍal ibn Salama, nşr. C. A. Storey, Leiden 1915)."
     },
     {
-      "gas": "VIII, PDF 324, 338, 339, 341, 343, 345, 348, 351, 356, 363, 364 [TR 306–346]",
+      "gas": "VIII, 331–332, 347–357, 359–360, 362–363, 368–369, 376–378",
       "bolum": "Sözlükbilim — Şahıs ve Eser Dizinleri (15 Satır)",
-      "icerik": "Şahıs dizini: 139–141, 54, 103, 129, 150, 261, 272 (PDF 324); eserler: Diyâ’u'l-kulûb 141, K. el-Fâhir 139 (PDF 338); Celâ’u'ş-şebeh 141 (PDF 339); Gâyetü'l-‘arab 140 (PDF 341); K. Halk el-insân 140 (PDF 343); el-İstidrâk ‘ale'l-Halîl, K. el-İştikâk 140, K. el-‘Itr ve ecnâsihî / K. et-Tîb 140 (PDF 345); K. Me‘âni'l-Kur’ân 141 (PDF 348); kesik '(el-Mufaddal b. Seleme'nin eserinin...' (PDF 351); kesik '...ayrıca İhrâcu ...' ve er-Red ‘alâ sâhibi'l-‘Ayn bkz. er-Red ‘ale'l-Halîl 140 (PDF 356); K. et-Tîb / K. el-‘Itr ve ecnâsihî 140 (PDF 363); K. ez-Zer‘ ve'n-nebât 140 (PDF 364)."
+      "icerik": "Şahıs dizini: 139–141, 54, 103, 129, 150, 261, 272; eserler: Diyâ’u'l-kulûb 141, K. el-Fâhir 139; Celâ’u'ş-şebeh 141; Gâyetü'l-‘arab 140; K. Halk el-insân 140; el-İstidrâk ‘ale'l-Halîl, K. el-İştikâk 140, K. el-‘Itr ve ecnâsihî / K. et-Tîb 140; K. Me‘âni'l-Kur’ân 141; kesik '(el-Mufaddal b. Seleme'nin eserinin...' (PDF 351); kesik '...ayrıca İhrâcu ...' ve er-Red ‘alâ sâhibi'l-‘Ayn bkz. er-Red ‘ale'l-Halîl 140; K. et-Tîb / K. el-‘Itr ve ecnâsihî 140; K. ez-Zer‘ ve'n-nebât 140."
     },
     {
-      "gas": "IX, PDF 9 [TR 151]",
+      "gas": "IX, PDF 9",
       "bolum": "Dilbilgisi — İçindekiler (B. Kûfe)",
-      "icerik": "Kûfe dilbilgisi uzmanları arasında el-Mufaddal b. Seleme (TR s. 128 = GAS 139–140); ayrıca babası Seleme b. ‘Âsım (TR s. 125)."
+      "icerik": "Kûfe dilbilgisi uzmanları arasında el-Mufaddal b. Seleme (GAS 139–140); ayrıca babası Seleme b. ‘Âsım (TR s. 125)."
     },
     {
-      "gas": "IX, 139–140 [PDF 144, TR 128]",
+      "gas": "IX, 139–140",
       "bolum": "Dilbilgisi — Kûfe (Ana Madde)",
       "icerik": "Ö. 290/903; 3 dilbilgisi eseri: el-Müdhal ilâ ‘ilmi'n-nahv, Muhtasaru'l-müzekker ve'l-mü’ennes (Rabat Evkâf 100/7; nşr. R. Abdüttevvâb) ve K. el-Maksûr ve'l-memdûd."
     },
     {
-      "gas": "IX, 145 [PDF 149, TR 133]",
+      "gas": "IX, 145",
       "bolum": "Dilbilgisi — Kûfe (Ebû Mûsâ b. Merdân)",
       "icerik": "Kûfeli dilbilgisi uzmanı Ebû Mûsâ b. Merdân'ın (ö. muht. 325/937) el-Mufaddal b. Seleme'nin yanında eğitim alması."
     },
     {
-      "gas": "IX, PDF 356, 385 [TR 340, 369]",
+      "gas": "IX, PDF 356, 385",
       "bolum": "Dilbilgisi — Şahıs ve Eser Dizinleri",
-      "icerik": "el-Mufaḍḍal b. Seleme b. ‘Âsım Ebû Tâlib 139–140, 136, 144 (PDF 356) ve eser dizininde '(el-Mufaddal b. Seleme) 140' (PDF 385)."
+      "icerik": "el-Mufaḍḍal b. Seleme b. ‘Âsım Ebû Tâlib 139–140, 136, 144 ve eser dizininde '(el-Mufaddal b. Seleme) 140' (PDF 385)."
     },
     {
-      "gas": "XVI, PDF 12 [TR 308]",
+      "gas": "XVI, PDF 12",
       "bolum": "Edebiyat I — İçindekiler (Kûfe)",
-      "icerik": "el-Mufaddal b. Seleme (TR s. 277 = GAS 306)."
+      "icerik": "el-Mufaddal b. Seleme (GAS 306)."
     },
     {
-      "gas": "XVI, 208 [PDF 212, TR 188]",
+      "gas": "XVI, 208",
       "bolum": "Edebiyat I — Tarih Yazımına İlave (İbn Kuteybe)",
       "icerik": "el-Mufaddal b. Seleme, Fâhir (Leiden 1915, s. 1) üzerinden İbnü'l-Enbârî'nin bir talebesinin İbn Kuteybe'nin K. el-Ma‘ârif'i hakkındaki intihal iddiası."
     },
     {
-      "gas": "XVI, 306 [PDF 301, TR 277]",
+      "gas": "XVI, 306",
       "bolum": "Edebiyat I — Ana Madde (Edebiyat Tarihi & Şiir)",
       "icerik": "Ö. 290/903 dolayları; Şi‘ru eş-Şimme el-Kuşeyrî, K. et-Tayf, K. el-‘Ûd ve'l-melâhî (bkz. Müzik bölümü) ve şiir yazan filologlar arasında sayılması."
     },
     {
-      "gas": "XVI, 340 [PDF 331, TR 307]",
+      "gas": "XVI, 340",
       "bolum": "Edebiyat I — K. el-Eğânî Kaynakları (el-Hasan b. Muhammed el-İsfahânî)",
       "icerik": "Ebü'l-Ferec'in amcasının Eğânî XVI, 21'deki 'nesahtü min Kitâbi'l-Mufaddal b. Seleme' aktarımı."
     },
     {
-      "gas": "XVI, 343 [PDF 334, TR 310]",
+      "gas": "XVI, 343",
       "bolum": "Edebiyat I — Antolojiler (Bağdat)",
       "icerik": "Eğânî'deki bir müellifin/râvinin atıf yaptığı 33 kaynak veya râvi arasında el-Mufaddal b. Seleme."
     },
     {
-      "gas": "XVI, 412–413 [PDF 396, TR 372]",
+      "gas": "XVI, 412–413",
       "bolum": "Edebiyat I — Yazı Sanatı (Ana Madde)",
       "icerik": "Kûfeli filolog, Kur’ân tefsircisi, edip ve müzik kuramcısı olarak özetlenmesi ve yazı sanatı hakkında ayrıca en az iki kitap yazmış olması."
     },
     {
-      "gas": "XVII, PDF 338 [TR 284]",
+      "gas": "XVII, PDF 338",
       "bolum": "Edebiyat II — Şahıs İndeksi (XVI–XVII)",
       "icerik": "el-Mufaḍḍal b. Seleme b. ‘Âsım Ebû Tâlib: XVI, 207, 306, 342, 412; XVII, 243–244."
     },
     {
-      "gas": "XVII, PDF 408, 416, 418, 442 [TR 177, 149, 404, 69]",
+      "gas": "XVII, PDF 408, 416, 418, 442",
       "bolum": "Edebiyat II — Eser İndeksleri",
-      "icerik": "K. Âlât el-kâtib bkz. K. Mâ yahtâcü ileyhi'l-kâtib (PDF 408); K. el-Fâhir ... XVII, (PDF 416); K. el-Hat ve'l-kalem XVI, 412 (PDF 418); kesik '...tü'l-kâtib ... XVI,' (PDF 442)."
+      "icerik": "K. Âlât el-kâtib bkz. K. Mâ yahtâcü ileyhi'l-kâtib (PDF 408); K. el-Fâhir ... XVII, (PDF 416); K. el-Hat ve'l-kalem XVI, 412; kesik '...tü'l-kâtib ... XVI,' (PDF 442)."
     }
   ],
   "cilt_matrisi": [

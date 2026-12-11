@@ -32,13 +32,13 @@ Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını b
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Belh’te doğdu, Bağdat’ta Kindî’nin yanında öğrenim gördü. Horasan’a dönerek Belh’te yaşadı. Sezgin çeşitli bilimlerde yetmişe yakın kitap kaleme aldığını bildirir. Bu sayının karşılığı bugün elde bulunan yetmiş yazma değildir. Coğrafya kitabı uyarlamalar aracılığıyla, beden ve ruh sağlığı kitabı ise doğrudan yazmalarla izlenir. (GAS XIV, TR s. 173, PDF s. 189)
+Belh’te doğdu, Bağdat’ta Kindî’nin yanında öğrenim gördü. Horasan’a dönerek Belh’te yaşadı. Sezgin çeşitli bilimlerde yetmişe yakın kitap kaleme aldığını bildirir. Bu sayının karşılığı bugün elde bulunan yetmiş yazma değildir. Coğrafya kitabı uyarlamalar aracılığıyla, beden ve ruh sağlığı kitabı ise doğrudan yazmalarla izlenir. (GAS XIV, 189–190)
 
-Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitabından söz eder. Toplam tahmin, adı tespit edilen eserlerin tekil sayımından farklıdır. GAS XIV, TR s. 173, PDF s. 189
+Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitabından söz eder. Toplam tahmin, adı tespit edilen eserlerin tekil sayımından farklıdır. GAS XIV, 189–190
 
 ## Coğrafya ve seyahatler
 
@@ -48,7 +48,7 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Bölge** Horasan
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 **Not** Biyografik kayıtta belirtilir.
 
@@ -58,7 +58,7 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Bölge** Horasan
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 **Not** Biyografik kayıtta belirtilir.
 
@@ -72,7 +72,7 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Dönem** 3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 **Şehir** Bağdat
 
@@ -82,7 +82,7 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Dönem** 3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 ### Seyahat rotası
 
@@ -94,7 +94,7 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 **Sıra** 2
 
@@ -104,7 +104,7 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 **Sıra** 3
 
@@ -114,19 +114,19 @@ Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitab�
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 ## İlmî şahsiyeti
 
-Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir. Metne güncel klinik tanılar eklenemez. (GAS III, TR s. 240, PDF s. 262)
+Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir. Metne güncel klinik tanılar eklenemez. (GAS III, 274–275)
 
-Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir. Harita ile açıklayıcı metnin ilişkisi bu geleneğin tarihini anlamada belirleyicidir. Asıl metin elde değildir. Sonraki uyarlamaların her ayrıntısı Belhî’ye ait sayılamaz. (GAS XIV, TR s. 174, PDF s. 190)
+Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir. Harita ile açıklayıcı metnin ilişkisi bu geleneğin tarihini anlamada belirleyicidir. Asıl metin elde değildir. Sonraki uyarlamaların her ayrıntısı Belhî’ye ait sayılamaz. (GAS XIV, 190–191)
 
-Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı. Kur’an’ın nazmı ile anlaşılması güç kelimeler için de birbirinden farklı eserler yazdı. Başlıkların çoğu bibliyografik tanıklıktan bilinir. (GAS IX, TR s. 173, PDF s. 189)
+Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı. Kur’an’ın nazmı ile anlaşılması güç kelimeler için de birbirinden farklı eserler yazdı. Başlıkların çoğu bibliyografik tanıklıktan bilinir. (GAS IX, 188–190)
 
-Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir. Adları kaydedilen metinler için bağımsız nüsha bulunduğu varsayılamaz. (GAS XVI, TR s. 410, PDF s. 434)
+Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir. Adları kaydedilen metinler için bağımsız nüsha bulunduğu varsayılamaz. (GAS XVI, 453–454)
 
-Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir. Bir arada ele alındıklarında bu haritalar bir dünya tasviri oluşturur. Belhî’nin özgün harita nüshası elde değildir. (GAS XIV, TR s. 174, PDF s. 190)
+Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir. Bir arada ele alındıklarında bu haritalar bir dünya tasviri oluşturur. Belhî’nin özgün harita nüshası elde değildir. (GAS XIV, 190–191)
 
 ## Öne çıkan katkılar
 
@@ -136,7 +136,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir.
 
-**GAS atfı** GAS III, TR s. 240, PDF s. 262
+**GAS atfı** GAS III, 274–275
 
 ### Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek
 
@@ -144,7 +144,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir. Harita ile açıklayıcı metnin ilişkisi bu geleneğin tarihini anlamada belirleyicidir.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 ## Bilim tarihine katkıları
 
@@ -158,7 +158,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, TR s. 240, PDF s. 262 — Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır.
+**Dayanak** GAS III, 274–275 — Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır.
 
 **Öncüller** Tedbîrü’l-beden ve ahlâk literatürleri.
 
@@ -166,7 +166,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Sonraki etki ve tanıklar** Yâkūt iki makaleyi bildirir. Ayasofya’da iki yazma kaydedilir.
 
-**GAS atfı** GAS III, TR s. 240, PDF s. 262
+**GAS atfı** GAS III, 274–275
 
 ### 2. Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek
 
@@ -178,7 +178,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, TR s. 174, PDF s. 190 — Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir.
+**Dayanak** GAS XIV, 190–191 — Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir.
 
 **Öncüller** Harita açıklamaları ve bölge kayıtları.
 
@@ -186,7 +186,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Sonraki etki ve tanıklar** İstahrî ve İbn Havkal’ın düzenlemeleri bu çizgiyi sürdürür.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 ### 3. Kur’an nazmı, garîb lafızlar ve dil tasnifi
 
@@ -198,7 +198,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS IX, TR s. 173, PDF s. 189 — Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı.
+**Dayanak** GAS IX, 188–190 — Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı.
 
 **Öncüller** Dil ve tefsir literatürleri.
 
@@ -206,7 +206,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Sonraki etki ve tanıklar** Ebû Hayyân’ın değerlendirmeleri ve alıntıları belirli eserleri belgelendirir.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 4. Yazı ve şiir sanatını konu alan nesir külliyatı
 
@@ -218,7 +218,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XVI, TR s. 410, PDF s. 434 — Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir.
+**Dayanak** GAS XVI, 453–454 — Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir.
 
 **Öncüller** Kâtiplik ve edebî risale geleneği.
 
@@ -226,7 +226,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Sonraki etki ve tanıklar** İbnü’n-Nedîm ile Yâkūt eser listelerini aktarır.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 5. Yirmi bölge haritasının bir bütün olarak tasarlanması
 
@@ -238,7 +238,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, TR s. 174, PDF s. 190 — Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir.
+**Dayanak** GAS XIV, 190–191 — Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir.
 
 **Öncüller** Bölgesel haritalar ve bunlara eşlik eden coğrafya açıklamaları.
 
@@ -246,7 +246,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Sonraki etki ve tanıklar** İstahrî ve İbn Havkal uyarlamaları geleneği sonraki yüzyıllara aktarmıştır.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 ## Haritalar ve belgeler
 
@@ -258,7 +258,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS III, TR s. 240, PDF s. 262
+**GAS atfı** GAS III, 274–275
 
 ## İlmî ilişkiler
 
@@ -274,7 +274,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Bağdat’ta [[el-kindi|el-Kindî]]’nin yanında öğrenim gördü.
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 ## Eserler
 
@@ -290,7 +290,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Nüshalar** Ayasofya 3740
 
-**GAS atfı** GAS III, TR s. 240, PDF s. 262
+**GAS atfı** GAS III, 274–275
 
 ### 2. Suverü’l-ekālîm (Sûretü’l-arz)
 
@@ -302,7 +302,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Müstakil metni elde değildir. Makdisî ve Yâkūt’un iktibasları ile İstahrî ve İbn Havkal’ın uyarlamaları tanıklık eder.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 ### 3. Kitâb Tefsîr şuvar kitâbi's-Semâ' ve'l-âlem li-Ebî Caʿfer el-Ḫâzin
 
@@ -314,7 +314,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** gökyüzünün kitabı ve Ebû Caʿfer el-Ḫâzin'in dünyası hakkında yorum, İbnü'n-Nedîm tarafından belirtilmiştir 138, ve Yâḳût, İrşâd I, 143
 
-**GAS atfı** GAS VI, TR s. 164, PDF s. 180
+**GAS atfı** GAS VI, 190–191
 
 ### 4. Kitâb Fadîlet ʿulûmi'r-riyâdiyât
 
@@ -326,7 +326,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** matematik bilimlerinin (astronomi dahil) mükemmeliği hakkında, İbnü'n-Nedîm ve Yâḳût tarafından bahsedilmiştir
 
-**GAS atfı** GAS VI, TR s. 164, PDF s. 180
+**GAS atfı** GAS VI, 190–191
 
 ### 5. Kitâb en-Nahv ve't-taṣrîf
 
@@ -338,7 +338,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 6. Kitâb el-Meṣâdir
 
@@ -350,7 +350,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 7. Kitâb el-Esmâʾ ve'l-künâ ve'lelkāb
 
@@ -362,7 +362,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 8. Kitâb Esâmi'l-eşyâ
 
@@ -374,7 +374,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** '
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 9. Kitâb el-Muḫtaṣar fi'l-luga
 
@@ -386,7 +386,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** K. Muḫtaṣar fi'ilmi'l-ʿarabiyye başlığıyla Ebû Ḥayyân el-Endelüsî tarafından alıntılanmıştır: Teẕkiretü'n-nühât, 2. bölüm (bkz. yk., s. 26), s. 34, 461
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 10. Kitâb Nazmi'l-Ḳurʾân
 
@@ -398,7 +398,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Ebû Ḥayyân tarafından alanında yazılmış en iyi kitap olarak belirtilmiştir (bkz. Beşâ'ir II, 378-379; Yâküt, a.g.y., 148)
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 11. Kitâb Mâ uğlika min garîbi'l-Ḳurʾân
 
@@ -410,7 +410,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 12. Kitâb fienne sûreti'l-Hamd tenûbü ʿan cemî i'l-Ḳurʾân
 
@@ -422,7 +422,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 13. Kitâb Tefsiri'l-Fâtiha ve'l-hurûfi'l-mukaṭṭa' afi evâ'ili's-süver
 
@@ -434,7 +434,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 14. Kitâb el-Bahs ʿanit-te'vîlât
 
@@ -446,7 +446,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** eşsiz bir eser olarak tanımlanmıştır (bkz. Yâküt, a.g.y., 149)
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 15. Kitâb Kavâri i'l-Ḳurʾân
 
@@ -458,7 +458,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### 16. Kitâb Faḍl ṣınâ at el-kitâbe
 
@@ -470,7 +470,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 17. Şınâ ʿatü'ş-şiʿr
 
@@ -482,7 +482,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 18. Kitâb el-Füttâk ve'n-nüssâk
 
@@ -494,7 +494,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 19. Kitâb en-Nevâdir (fi fünûn şettâ)
 
@@ -508,7 +508,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Nüshalar** Taşkent 2213/17 (muhtemel tanık)
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 20. Kitâb Ecvibet ehl Fâris
 
@@ -520,7 +520,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 21. Kitâb Ecvibet Ebî ʿAlî b. Muḥtâc (?)
 
@@ -532,7 +532,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 22. Kitâb Ecvibet Ebî İsḥâḳ el-Müʾeddib
 
@@ -544,7 +544,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 23. Kitâb Ecvibet mesâʾil Ebi'l-Faḍl es-Sükkerî
 
@@ -556,7 +556,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 24. Kitâb Cevâb risâlet Ebî ʿAlî b. el-Münîr ez-Ziyâdî
 
@@ -568,7 +568,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 25. Kitâb Münyetü'l-kuütâb
 
@@ -580,7 +580,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### 26. Kitâb er-Risâle es-sâlife ile'l-'âtib
 
@@ -592,7 +592,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 27. Risâle fî Medhi'l-varaka
 
@@ -604,7 +604,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 28. Kitâb Şavlecân el-ketebe
 
@@ -616,7 +616,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 29. Kitâb el-Kurûd
 
@@ -628,7 +628,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 30. Kitâb Nisârât kelâmihî
 
@@ -640,7 +640,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 31. Kitâb Rusûm el-kütüb
 
@@ -652,7 +652,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 32. Kitâb ilâ Ebî Bekr b. el-Müstenîr fî zemmihi'lmu allimîn ve'l-Verrâkîn
 
@@ -664,7 +664,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 33. Kitâb İḫtiyârât es-siyer
 
@@ -676,7 +676,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 34. Kitâb Fadîlet ʿilmi'l-aḫbâr
 
@@ -688,7 +688,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 ### 35. Mâ yesıhhu min ahkâmi’n-nücûm
 
@@ -710,7 +710,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Metne güncel klinik tanılar eklenemez.
 
-**GAS atfı** GAS III, TR s. 240, PDF s. 262
+**GAS atfı** GAS III, 274–275
 
 ### Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek
 
@@ -718,7 +718,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Asıl metin elde değildir. Sonraki uyarlamaların her ayrıntısı Belhî’ye ait sayılamaz.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 ### Kur’an nazmı, garîb lafızlar ve dil tasnifi
 
@@ -726,7 +726,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Başlıkların çoğu bibliyografik tanıklıktan bilinir.
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ### Yazı ve şiir sanatını konu alan nesir külliyatı
 
@@ -734,7 +734,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Adları kaydedilen metinler için bağımsız nüsha bulunduğu varsayılamaz.
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 ### Yirmi bölge haritasının bir bütün olarak tasarlanması
 
@@ -742,7 +742,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Açıklama** Belhî’nin özgün harita nüshası elde değildir.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 ## GAS’ta anılan kaynaklar
 
@@ -754,7 +754,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Bilgi** Müstakil metni elde değildir. Makdisî ve Yâkūt’un iktibasları ile İstahrî ve İbn Havkal’ın uyarlamaları tanıklık eder.
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 **Eser** K. el-Muḫtaṣar fi'l-luga
 
@@ -762,41 +762,41 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **Bilgi** K. Muḫtaṣar fi'ilmi'l-ʿarabiyye başlığıyla Ebû Ḥayyân el-Endelüsî tarafından alıntılanmıştır: Teẕkiretü'n-nühât, 2. bölüm (bkz. yk., s. 26), s. 34, 461
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS III, TR s. 240, PDF s. 262
+**GAS atfı** GAS III, 274–275
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Mesâlihu’l-ebdân ve’l-enfüs · Beden sağlığı ile ruh sağlığını birlikte incelemek
 
-**GAS atfı** GAS XIV, TR s. 174, PDF s. 190
+**GAS atfı** GAS XIV, 190–191
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Suverü’l-ekālîm (Sûretü’l-arz) · Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek · Yirmi bölge haritasının bir bütün olarak tasarlanması
 
-**GAS atfı** GAS VI, TR s. 164, PDF s. 180
+**GAS atfı** GAS VI, 190–191
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. Tefsîr şuvar kitâbi's-Semâ' ve'l-âlem li-Ebî Caʿfer el-Ḫâzin · K. Fadîlet ʿulûmi'r-riyâdiyât
 
-**GAS atfı** GAS IX, TR s. 173, PDF s. 189
+**GAS atfı** GAS IX, 188–190
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. en-Nahv ve't-taṣrîf · K. el-Meṣâdir · K. el-Esmâʾ ve'l-künâ ve'lelkāb · K. Esâmi'l-eşyâ · K. el-Muḫtaṣar fi'l-luga · K. Nazmi'l-Ḳurʾân · K. Mâ uğlika min garîbi'l-Ḳurʾân · K. fienne sûreti'l-Hamd tenûbü ʿan cemî i'l-Ḳurʾân · K. Tefsiri'l-Fâtiha ve'l-hurûfi'l-mukaṭṭa' afi evâ'ili's-süver · K. el-Bahs ʿanit-te'vîlât · K. Kavâri i'l-Ḳurʾân · Kur’an nazmı, garîb lafızlar ve dil tasnifi
 
-**GAS atfı** GAS XVI, TR s. 410, PDF s. 434
+**GAS atfı** GAS XVI, 453–454
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. Faḍl ṣınâ at el-kitâbe · Şınâ ʿatü'ş-şiʿr · K. el-Füttâk ve'n-nüssâk · K. en-Nevâdir (fi fünûn şettâ) · K. Ecvibet ehl Fâris · K. Ecvibet Ebî ʿAlî b. Muḥtâc (?) · K. Ecvibet Ebî İsḥâḳ el-Müʾeddib · K. Ecvibet mesâʾil Ebi'l-Faḍl es-Sükkerî · K. Cevâb risâlet Ebî ʿAlî b. el-Münîr ez-Ziyâdî · K. Münyetü'l-kuütâb · Yazı ve şiir sanatını konu alan nesir külliyatı
 
-**GAS atfı** GAS XVI, TR s. 411, PDF s. 435
+**GAS atfı** GAS XVI, 454–455
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
@@ -808,7 +808,7 @@ Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Su
 
 **İçerik** Mâ yesıhhu min ahkâmi’n-nücûm
 
-**GAS atfı** GAS XIV, TR s. 173, PDF s. 189
+**GAS atfı** GAS XIV, 189–190
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

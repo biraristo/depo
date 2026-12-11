@@ -124,7 +124,7 @@ Küresel (‘Amelü's-semt ‘ale'l-küre — kubbede saat delikleri açılan k�
 - **Öncüllerle Karşılaştırma:** Luckey, Batlamyus'un Analemma'sının doğrudan esas alındığının kanıtlanamadığını belirtir. Rosenthal, K. fi's-Sınâ‘a el-‘uzmâ'nın doğrudan Almagest'e değil Theon'un giriş şerhine dayandığını, el-Kindî'nin yer çevresi (1° = 500 stadya, 360° = 18 myriad, çap ≈ 37.273 stadya) ve alan oranlarında (14:11:7, π = 22/7, kendi K. fi'l-Üker'ine atıfla) eklemeler yaptığını gösterir. Genç çağdaşı el-Mâhânî gnomonikte tasarı geometriden daha çok uzaklaşıp delil de sunmuştur.
 - **Sezgin'in İhtiyat Kaydı:** Sezgin'e göre el-Kindî'nin Arap-İslam astronomi tarihindeki yerine dair elimizdeki veriler en az olanlardır; atmosferik kırılma bilgisi yalnızca kayıp bir eserden alıntılara dayanır.
 - **Sonraki Etkisi:** el-Bîrûnî ayın uzaklığında Sinân b. el-Feth'i el-Kindî'ye yeğler; ancak usturlap yapımında Benû Mûsâ'ya katılarak el-Kindî'yi eleştiren el-Fergânî'yi İstî‘âbü'l-vücûh'ta kınar. Ayrıca Bîrûnî, el-Fergânî'nin el-Kâmil'inde Hâlid el-Merverrûdî ile el-Kindî'nin geliştirdiği özel azimutal projeksiyon metotlarının anıldığını bildirir. Dunes b. Temîm halkalı küre risalesinde, Levi ben Gerson ise Almagest eleştirisinde el-Kindî'yi kaynak alır. 5./11. yy. anonim 5. postula risalesi geometride harekete karşı çıkarken el-Kindî'yi alıntılar.
-- **GAS Atfı:** GAS V, 184–186, 197, 201, 255–259, 301, 394; VI, 23–24, 28–29, 53, 90, 147, 151–155, 196, 268; X, TR 101
+- **GAS Atfı:** GAS V, 184–186, 197, 201, 255–259, 301, 394; VI, 23–24, 28–29, 53, 90, 147, 151–155, 196, 268; X, 112
 
 ### 7.8 Yunan Bilim Mirasının Aktarımında Düzeltici ve Şârih Rolü — *Yunanca bilim eserlerinin ilk Arapça tercümelerini gözden geçirip ıslah etti ve terminoloji notları düştü.* (`Matematik & Bilim Tarihi`)
 el-Kindî; Autolykos'un Dönen Küre'sinin tercümesini, Habîb b. Behrîz'in Süryaniceden çevirdiği Nikomakhos aritmetiğini (K. el-Arismâtîkî), Kustâ b. Lûkâ'nın Hypsikles tercümesini (K. el-Metâli‘ — Yunanlarda dairenin 360°'ye bölündüğü en eski eser) ve Öklid'in Elementler'inin 14–15. kitaplarını düzeltmiştir. Öklid'in optiğini özellikle gölgeyle yükseklik ölçümü bakımından önemli olan R. fî Islâhi'l-menâzır adıyla yeniden düzenlemiş, Almagest'teki halkalı küre bölümünü açıklamış, Öklid'in Elementler'indeki temel mantık-geometri terimlerini (el-haber, el-misâl, el-hulf, en-nazar, el-fasl, el-burhân, et-temâm) açıklayan bir not düşmüş, Öklid biyografisini (marangoz Apollonius anlatısıyla) aktarmış ve Platon'un Devlet'indeki sayılar üzerine yazmıştır. Batlamyus'un Coğrafya'sı da ilk kez onun için Arapçaya tercüme edilmiştir.
@@ -142,7 +142,7 @@ el-Kindî ve öğrencisi es-Serahsî, Halife el-Me'mûn'un çizdirdiği haritada
 - **Öncüllerle Karşılaştırma:** Anonim yazarın el-Kindî ve es-Serahsî'nin bu haritayı Batlamyus'un kitabında bulduklarına dair notu, Sezgin'e göre Me'mûn coğrafyasını Batlamyus'unki ile karıştırmasından kaynaklanır.
 - **Sezgin'in İhtiyat Kaydı:** el-Kindî'nin K. fî Resmi'l-ma‘mûr eserinin Me'mûn coğrafyasının içeriğinden ne kadar uzaklaştığı sorusu Sezgin'e göre belki hiçbir zaman yanıtlanamayacaktır.
 - **Sonraki Etkisi:** Daha önce M. Amari, A. Seippel, E. Fagnan, Y. Kamal ve L. Bagrow tarafından yanlışlıkla İbn Sa‘îd el-Mağribî'ye atfedilmişti. Marco Polo haritasındaki Asya ve Hint Okyanusu kısımları bu haritayla benzerlikler taşır. W. Fuchs, 1953'te bu haritayı tanıdıktan sonra Çin dünya haritalarındaki (Chu Ssû-Pên, Li Tsê-Min, 1402 Kore haritası) Afrika'nın üçgen şeklinin Arap harita geleneğine dayandığını ortaya koymuştur. Modern Geographers. Biobibliographical Studies projesinde İslam dünyasından seçilen beş coğrafyacıdan biridir.
-- **GAS Atfı:** GAS X, 136–137, 316, 323–324, 560, 563; XI, TR 563; XII, Harita 2; XIII, 242–244, 413–415; XIV, XVIII–XIX
+- **GAS Atfı:** GAS X, 136–137, 316, 323–324, 560, 563; XI, 607; XII, Harita 2; XIII, 242–244, 413–415; XIV, XVIII–XIX
 
 ### 7.10 Bilimler Tasnifi, Dil Felsefesi, Müzik, Astroloji ve Dinler Tarihi — *Bilimlerin tasnifinde en eski eser adlarını bıraktı; Arap yazısını fonetik açıdan eleştirdi; 693 ay yılı hilafet hesabı yaptı; dinler tarihine kaynak oldu.* (`Beşeri Bilimler & Astroloji`)
 Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-insî ve K. Mâhiyyeti'l-‘ilm ve esnâfihî, Vâsıl b. Atâ'dan sonra bilim dallarının sistemleştirilmesine dair bilinen en eski eser başlıklarıdır. Dil Felsefesi & Sesbilim: Arapça yazıyı sözcükleri doğru aktarma bakımından yetersiz bulmuş, harekelerin sonradan telafi amacıyla eklendiğini belirtmiştir; ismin üç halini (yalın, akuzatif, genitif) doğa felsefesindeki üç fiziksel hareketle (ateş/havada merkezden dışa, toprak/suda merkeze doğru, gökyüzünde dairesel hareket) kıyaslamış; sesi tıbbî (R. fi'l-Lüsga) ve mûsikî (K. el-Musavvitâti'l-veteriyye) açıdan işlemiştir. Müzik: İshâk el-Mevsılî'nin klasik Arap geleneğinden farklı olarak Yunanca tercümelerden yararlanan bilimsel bir müzik teorisyenidir. Astroloji: R. fî Mülki'l-‘Arab ve kemmiyyetihî'de hilafetin 693 ay yılı süreceğini hesaplamıştır (Moğol yıkılışı 656 ay yılı: ~37 yıl sapma); astrolojiyi matematiksel-fiziksel ilkelerle yürütüp batıl inançlarla ve Dorotheos'la polemiğe girmiştir. Dinler Tarihi: Sâbiîler ve Keldaniler kitabı (es-Serahsî el yazısıyla) ile 249/863 tarihli Hindistan dinleri nüshası İbnü'n-Nedîm'in temel kaynağı olmuş; Sâbiîlerin Agathodaimon ve Hermes'i peygamber saydığını bildirmiş ve Hermes'in Makâle fi't-Tevhîd'ini takdir etmiştir.
@@ -182,7 +182,7 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - **Sâbit b. Kurre** (`sabit-b-kurre`) — [polemik / Reddiye Aldı | Tıp & Coğrafya]: Nabız duraklamaları hakkında Süryanice iki risale halinde el-Kindî'ye reddiye yazdı; ayrıca el-Kindî için yapılan Batlamyus Coğrafya tercümesini yeniledi. (GAS III, 262; V, 263 dn. 3; XIII, 242)
 - **Ebû Bekr er-Râzî** (`ebubekir-er-razi`) — [polemik / Reddiye & İktibas | Simya & Tıp]: Simyada K. er-Redd ‘ale'l-Kindî fî reddihî ‘ale's-sınâ‘a'yı yazdı; tıpta ise el-Hâvî'de Akrâbâzîn ve tıp risalelerinden 25'ten fazla iktibas yaptı. (GAS III, 245–247; IV, 6–7)
 - **Benû Mûsâ Kardeşler** (`benu-musa`) — [polemik / Eleştiri Aldı | Astronomi]: K. ‘Ameli'l-usturlâb'da el-Kindî'nin usturlap makalesini ciddi biçimde eleştirdiler. (GAS VI, 147, 154)
-- **el-Fergânî** (`el-fergani`) — [polemik / Eleştiri Aldı | Astronomi & Coğrafya]: el-Kâmil'de el-Kindî'nin projeksiyon metodunu anmakla birlikte usturlap eleştirisinde Benû Mûsâ'ya hak verdi. (GAS VI, 151, 154; X, TR 101)
+- **el-Fergânî** (`el-fergani`) — [polemik / Eleştiri Aldı | Astronomi & Coğrafya]: el-Kâmil'de el-Kindî'nin projeksiyon metodunu anmakla birlikte usturlap eleştirisinde Benû Mûsâ'ya hak verdi. (GAS VI, 151, 154; X, 112)
 - **el-Bîrûnî** (`el-biruni`) — [islam-etki / Savundu & Alıntıladı | Astronomi & Meteoroloji]: İstî‘âbü'l-vücûh'ta el-Fergânî'nin el-Kindî eleştirisini kınadı; kocakarı soğukları ve astrolojide onu alıntıladı; ancak ayın uzaklığında Sinân b. el-Feth'i yeğledi. (GAS V, 301; VI, 154, 268; VII, 132–133, 260, 290)
 - **İbn Sînâ** (`ibn-sina`) — [islam-etki / Etkiledi (Orta Yol) | Meteoroloji]: Rüzgâr kuramında Aristoteles ile el-Kindî arasında orta yol tuttu; ışık hızının sonsuzluğu kabulünde el-Kindî çizgisini sürdürdü. (GAS VII, 209, 296–298)
 - **İbnü'l-‘Amîd** (`ibnul-amid`) — [islam-etki / Etkiledi | Meteoroloji]: el-Kindî'nin etkisiyle rüzgârda Aristoteles'e karşı çıktı; dolu, şimşek, gök gürültüsü ve Mısır yağmurunda ona bağlı kaldı. (GAS VII, 279–282)
@@ -470,7 +470,7 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - **Neşir / Tercüme:** İbnü'n-Nedîm 261; Kıftî 376; İbn Ebî Usaybi‘a I, 213
 
 ### 46. Kitâbü'l-Baytara içindeki 'Ebû Yûsuf' reçeteleri
-- **Alan:** Zooloji & Veterinerlik | **Statü:** Şüpheli | **GAS:** GAS VII, TR 345
+- **Alan:** Zooloji & Veterinerlik | **Statü:** Şüpheli | **GAS:** GAS VII, 391–392
 - **İçerik:** Anonim baytarlık kitabında 'min ‘ilâci Ebî Yûsuf (belki: el-Kindî)' kayıtları.
 - **Yazma Nüshalar (1):**
   - Oxford, Bodleiana, Pocock. 360 (vr. 46a, 67b, 86ab, 117a)
@@ -1161,7 +1161,7 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - İbn Ebî Usaybi‘a (ö. 668/1270), ‘Uyûnü'l-enbâ', I, 206–214 — Biyobibliyografi — En geniş tıp, meteoroloji ve dil eserleri listesi; el-Âsâru'l-‘ulviyye'yi yalnız o kaydeder. — III, 244–247; VII, 241, 260–261; IX, 232
 - İbn Cülcül (ö. 384/994 sonrası), Tabakâtü'l-etıbbâ', s. 73–74 — Biyobibliyografi — Hekim olarak el-Kindî. — III, 245
 - el-Mes‘ûdî (ö. 345/956), Mürûcü'z-zeheb & et-Tenbîh — Rivayet / İktibas — Meddücezir, K. Resmi'l-ma‘mûr, yemek kimyası ve astroloji makalesi. — IV, 6; VII, 133, 255, 277; XIII, 242; XIV, 220
-- el-Bîrûnî (ö. 440/1048 sonrası), el-Âsâr, et-Tefhîm, İfrâdü'l-makâl, İstî‘âbü'l-vücûh — İktibas & Tenkit — Ay uzaklığı, kocakarı soğukları, astroloji tablosu, usturlap savunusu, projeksiyon. — V, 258, 301; VI, 154, 268; VII, 132–133, 260; X, TR 101
+- el-Bîrûnî (ö. 440/1048 sonrası), el-Âsâr, et-Tefhîm, İfrâdü'l-makâl, İstî‘âbü'l-vücûh — İktibas & Tenkit — Ay uzaklığı, kocakarı soğukları, astroloji tablosu, usturlap savunusu, projeksiyon. — V, 258, 301; VI, 154, 268; VII, 132–133, 260; X, 112
 - Hamza el-İsfahânî (ö. 360/970 sonrası), et-Tenbîh ‘alâ hudûsi't-tashîf, s. 37 — Rivayet — Arap yazısı eleştirisi ve ismin üç halinin fiziksel hareketlerle kıyası. — IX, 232
 - Ebû Bekr er-Râzî (ö. 313/925), el-Hâvî & K. er-Redd ‘ale'l-Kindî — İktibas & Reddiye — Akrâbâzîn ve 4 kayıp tıp risalesinden yoğun iktibaslar; simya reddiyesi. — III, 245–247; IV, 6–7
 - İbn Ebi'r-Ricâl (ö. 432/1040 sonrası), el-Bâri‘ fî ahkâmi'n-nücûm — İktibas — K. el-Erba‘în faslan, el-K. el-A‘zam ve 7 başlıksız astroloji alıntısı. — VII, 133–134
@@ -1186,7 +1186,7 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - E. Wiedemann, Elster-Geitel Armağanı (Braunschweig 1915), s. 118–126 — Almanca — Gökyüzünün mavi rengi — VII, 254, 260
 - E. Wiedemann, Annalen der Physik 67 (1922), s. 374–387 — Almanca — Meddücezir risalesi (kısmî) — VII, 254, 260
 - M. Türker Küyel, Araştırma 10 (1972), s. 1–14 & M. Mehdî (Kahire 1976) — Türkçe / Arapça — Dua kabul vakti risalesi — VII, 132
-- F. Rosenthal, JAOS 76 (1956), s. 27–31 & Y. Y. Meskûnî (Bağdat 1964) — İngilizce / Arapça — R. fî Ehdâsi'l-cev ve İstanbul yazmaları — VI, TR 416; VII, 326
+- F. Rosenthal, JAOS 76 (1956), s. 27–31 & Y. Y. Meskûnî (Bağdat 1964) — İngilizce / Arapça — R. fî Ehdâsi'l-cev ve İstanbul yazmaları — VI, 435–436; VII, 326
 - Zekeriyyâ Yûsuf (Bağdat 1962) & P. Luckey (Tübingen 1944) — Arapça / Almanca — Güneş saati risalesi & ‘Amelü's-semt ‘ale'l-küre — VI, 154
 
 ### 13.3 Modern İncelemeler (14)
@@ -1206,7 +1206,7 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - W. Fuchs, Imago Mundi 10 (1953), s. 50–51 — Çin dünya haritaları ve el-Kindî–es-Serahsî haritası — X, 323–324, 563
 
 ### 13.4 Yazma Katalogları (8)
-- H. Ritter, Schriften Ja‘qûb ibn İshâq al-Kindî's in Stambuler Bibliotheken, Arch. Or. 4 (1932), s. 363–372 — İstanbul kütüphanelerindeki (Ayasofya 4830, 4832 vb.) temel yazma tespiti — I, TR 719; III, 245–246; V, 257; VI, TR 416; VII, 131, 259–260
+- H. Ritter, Schriften Ja‘qûb ibn İshâq al-Kindî's in Stambuler Bibliotheken, Arch. Or. 4 (1932), s. 363–372 — İstanbul kütüphanelerindeki (Ayasofya 4830, 4832 vb.) temel yazma tespiti — I, TR 719; III, 245–246; V, 257; VI, 435–436; VII, 131, 259–260
 - R. J. McCarthy, et-Tesânîfü'l-mensûbe ilâ feylesûfi'l-‘Arab (Bağdat 1962) — Genel eser listesi ve yazmalar — III, 245–246, 375; VI, 154, TR 266
 - M. Krause, Stambuler Handschriften islamischer Mathematiker (1936), s. 449–450 — İstanbul matematik yazmaları — V, 257
 - N. Rescher, Al-Kindi: An Annotated Bibliography (Pittsburgh 1964) — el-Kindî bibliyografyası — V, 257; VII, 259
@@ -1275,7 +1275,7 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - **gas:** VII, 326–327, 333 | **bolum:** Astrometeoroloji | **icerik:** Ana Astrometeoroloji maddesi (De impressionibus aeris, De pluviis) & İbnü'l-Behlûl.
 - **gas:** VII, 379, TR 345 | **bolum:** III. Cilt İçin Ekler | **icerik:** Takvîmü's-sıhha öz-tashihi; Yemen behârîn yazması; K. es-Semâ'im; Oxford Baytara.
 - **gas:** IX, 229, 232, 250 | **bolum:** Dil Felsefesi & Ekler | **icerik:** Ana Dil Felsefesi maddesi: Arap yazısı eleştirisi, 3 hal–3 hareket kıyası, sesbilim.
-- **gas:** X, TR 101; 136–137, 316, 323, 560, 563 | **bolum:** Matematiksel Coğrafya I | **icerik:** Azimutal projeksiyon; el-Kindî–es-Serahsî Haritası; Marco Polo & Çin haritaları.
+- **gas:** X, 112; 136–137, 316, 323, 560, 563 | **bolum:** Matematiksel Coğrafya I | **icerik:** Azimutal projeksiyon; el-Kindî–es-Serahsî Haritası; Marco Polo & Çin haritaları.
 - **gas:** XII, Harita 2 (s. 11) | **bolum:** Haritalar Cildi | **icerik:** Oxford Bodleiana Laud. Or. 317 (977/1570) Dünya Haritası.
 - **gas:** XIII, 204, 242–244, 413–415 | **bolum:** Matematiksel Coğrafya – Müellifler | **icerik:** Ana Coğrafya maddesi; Batlamyus Coğrafya tercümesi; Oxford yazması tahlili.
 - **gas:** XIV, XVIII, 24, 190, 220, 249 | **bolum:** Beşeri Coğrafya I | **icerik:** Geographers projesi; Hadley/Kant öncesi rüzgâr; Belhî'nin hocası; meddücezir; 249/863 Hindistan nüshası.

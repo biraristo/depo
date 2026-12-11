@@ -51,7 +51,7 @@
 - **Ebû Muhammed Abdullâh b. Ca‘fer b. İshâk b. Câbir el-Mevsılî el-Câbirî (ö. 360/971)** (`abdullah-el-cabiri`): Ebû Nu‘aym'ın hocası, muhaddis (Ehâdîs / Cüz' meşhûr). (GAS I, 197)
 - **Ebû Abdullâh Muhammed b. Ahmed b. Alî b. Câbir el-Hevvârî el-Endelüsî el-A‘mâ (ö. 780/1378)** (`ibn-cabir-el-hevvari`): Sa‘leb'in Fasîh'ini nazma çeken Hilyetü'l-fasîh müellifi. (GAS VIII, 145)
 - **Ebû Ca‘fer Muhammed b. Yahyâ b. Ebî Abbâd Câbir el-Askerî (en-Nedîm, ö. 279–289/892–902)** (`en-nedim-el-askeri`): Bağdatlı sözlükbilimci, Halife el-Mu‘tedıd'ın nedimi (Câmi‘u'l-mantık). (GAS VIII, 166)
-- **Câbir b. Mervârrûzî** (`cabir-b-mervarruzi`): Astronom; GAS VI dizininde Şerhü'l-Mecistî müellifi olarak geçer. (GAS VI, 159 (PDF 496))
+- **Câbir b. Mervârrûzî** (`cabir-b-mervarruzi`): Astronom; GAS VI dizininde Şerhü'l-Mecistî müellifi olarak geçer. (GAS VI, 159)
 - **Sa‘îd b. Câbir el-Kerhî** (`said-b-cabir-el-kerhi`): el-Hazenbel maddesinde el-Eğânî (XVI, 389–390) râvisi olarak geçer. (GAS XVI, 186)
 - **Sözde Geber (Pseudo-Geber, 13.–14. yy. Latin Simya Külliyatı)** (`sozde-geber`): Batı'da 'Geber' adıyla yayılan Summa perfectionis magisterii ve De investigatione perfectionis gibi skolastik Latince simya metinlerinin müellif(ler)i; M. Berthelot bunların Câbir'den çeviri olmadığını savunmuş, Stapleton ise Summa ile Ebü'l-Hakîm el-Kâsî'nin (426/1034) eseri arasında benzerlik göstermiştir. (GAS IV, 175–177, 230, 237, 291–292)
 - **el-Hasan b. en-Neked el-Mevsılî (4./10. yy.)** (`el-hasan-b-en-neked-el-mevsili`): Ebû Süleymân es-Sicistânî'nin rivayetine göre simya meraklılarına satmak için kitap yazıp Câbir'e izafe eden şahıs; Sezgin ve Corbin bunun mevcut Câbir külliyatının müellifi olduğu fikrini kesinlikle reddeder. (GAS IV, 220–221)
@@ -244,10 +244,10 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
 - **el-Kindî (ö. 256/870 sonrası)** (`el-kindi`) — [islam-etki / Etkiledi & Karşılaştırma | Farmakoloji & Dil]: Bileşik ilaçların derecelerinde selefi Câbir'in 1:3:5:8 oranına karşı 2:4:8:16 geometrik dizisini kurdu; Arap yazısının yetersizliği eleştirisinde Câbir ile aynı görüşü paylaştı. (GAS III, 216, 245; IV, 227–228; IX, 233)
 - **Ebû Bekr Muhammed b. Zekeriyyâ er-Râzî (ö. 313/925)** (`ebubekir-er-razi`) — [islam-etki / Etkiledi (Üstat) | Simya & Tıp]: Câbir'i 'üstâzünâ Ebû Mûsâ' olarak anar; K. er-Rahme'yi K. er-Râha'da şerh etti, K. el-Üss'ü nazmetti, K. el-Esrâr ve K. el-Hacer'de K. er-Riyâdi'l-ekber ile K. el-Erkân'dan yararlandı ve Galen eleştirisinde ona tâbi oldu. (GAS III, 77; IV, 11, 214–219, 258–259, 276–281; V, 382)
 - **İbn Vahşiyye (4./10. yy. başı)** (`ibn-vahsiyye`) — [islam-etki / Etkiledi | Simya & Toksikoloji]: K. Kenzi'l-hikme ve Kenzü'l-esrâr'da 'eş-Şeyh Ebû Mûsâ' diye anıp er-Râzî ile karşılaştırdı; K. es-Sümûm çevirisinin önsözünde Câbir'in Zehirler Kitabı'na ve soyuna atıf yaptı. (GAS IV, 212–214, 283)
-- **İbn Ümeyl (ö. h. 4. yy. ilk çeyreği)** (`ibn-umeyl`) — [polemik / Etkiledi & Polemik | Simya]: K. el-Mâ'i'l-varakî ve K. Miftâhi'l-künüz'da Câbir'in 112 Kitap, K. ed-Da‘âvâ ve Mevâzîn ('iki kardeş') metinlerini yorumladı; ancak deneyci çizgiye karşı mecazcı simyayı savunup Câbir'i eleştirdi. (GAS IV, TR 29, 211–212, 266, 285–289)
+- **İbn Ümeyl (ö. h. 4. yy. ilk çeyreği)** (`ibn-umeyl`) — [polemik / Etkiledi & Polemik | Simya]: K. el-Mâ'i'l-varakî ve K. Miftâhi'l-künüz'da Câbir'in 112 Kitap, K. ed-Da‘âvâ ve Mevâzîn ('iki kardeş') metinlerini yorumladı; ancak deneyci çizgiye karşı mecazcı simyayı savunup Câbir'i eleştirdi. (GAS IV, 30, 234–236, 297–298, 318–324)
 - **İhvânü's-Safâ** (`ihvan-i-safa`) — [islam-etki / Etkiledi & Ayrışma | Felsefe, Astronomi & Dil]: Câbir'den güçlü biçimde etkilenmekle birlikte bilimler tasnifi, 9 felek düzeni, harf sayısı (30 harf) ve Arap yazısı tutumunda ondan ayrıldılar. (GAS IV, 207, 227, 229–230; VI, 132)
 - **İbn Sînâ (ö. 428/1037)** (`ibn-sina`) — [polemik / Eleştiri Aldı | Simya]: İşârât ilâ ‘ilmi fesâdi ahkâmi'n-nücûm adlı risalesinde Câbir ve er-Râzî'nin simya kitaplarını 'saçmalıklar' olarak nitelendirip reddetti. (GAS IV, 8)
-- **el-Fârâbî (ö. 339/950)** (`el-farabi`) — [islam-etki / Sonraki Çizgi | Simya & İlimler Tasnifi]: Bir asır sonra metal dönüşümünü dar anlamda ele alarak Câbir'in kurduğu deneysel bilimin genişliğinin tam bilincinde olamayan neslin örneği olarak anılır. (GAS IV, TR 29, 227 dn. 3)
+- **el-Fârâbî (ö. 339/950)** (`el-farabi`) — [islam-etki / Sonraki Çizgi | Simya & İlimler Tasnifi]: Bir asır sonra metal dönüşümünü dar anlamda ele alarak Câbir'in kurduğu deneysel bilimin genişliğinin tam bilincinde olamayan neslin örneği olarak anılır. (GAS IV, 30, 252–253 dn. 3)
 - **İbn Miskeveyh (ö. 421/1030)** (`ibn-miskeveyh`) — [islam-etki / Etkiledi | Simya]: Yâkût'un (İrşâd II, 89) aktardığına göre Câbir ve er-Râzî'nin simya kitaplarından büyülenmiştir. (GAS IV, 291)
 - **el-Bîrûnî (ö. 440/1048)** (`el-biruni`) — [islam-etki / Etkiledi (İktibas) | Mineraloji & Eczacılık]: K. el-Cemâhir ve K. es-Saydene adlı eserlerinde Câbir'in K. el-Bahs'ına atıfta bulunmuştur. (GAS IV, 264)
 - **Ebû Mesleme el-Mecrîtî (y. 450/1058)** (`ebu-mesleme-el-mecriti`) — [islam-etki / Etkiledi & Aktarım | Simya, Astronomi & Astroloji]: Rütbetü'l-hakîm'de er-Râzî'yi hocası Câbir'le karşılaştırıp K. el-Melâğimi'l-berrâniyye'den fragman korudu; Gâyetü'l-hakîm'de K. el-Bahs, K. el-Hamsîn, el-Câmi‘ fi'l-asturlâb ve astroloji kitaplarını alıntıladı. (GAS IV, 214, 218–219, 235, 264, 266–268, 297; VI, 134; VII, 63, 109)
@@ -843,7 +843,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - Kastamonu 811/5
 
 ### 105. Kitâbü's-Sıfât (70 Kitap No. 6)
-- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 239
+- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 266–267
 - **İçerik:** Pythagoras, Arius ve Sokrates'in çalışmalarıyla ilişki ve iksirin 15 günde hazırlanışı (Kraus No. 128).
 - **Yazma Nüshalar (5):**
   - Cârullah 1554 (33a–38b)
@@ -895,7 +895,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - Kastamonu 811/10
 
 ### 110. Kitâbü'l-Hayy (70 Kitap No. 11)
-- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 239
+- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 266–267
 - **İçerik:** Dört farklı simya okulu (dört doğa, taş kuramı, kükürt-civa, hayvansal maddeler) ve Tabula Smaragdina atfı (Kraus No. 133).
 - **Yazma Nüshalar (6):**
   - Cârullah 1554 (63a–66a)
@@ -1248,7 +1248,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - Kastamonu 811/61
 
 ### 144. Kitâbü't-Tedâbîr (70 Kitap No. 62)
-- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 245
+- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 273–274
 - **İçerik:** Civanın Sokrates, Platon ve Câbir'e göre süblimasyonu ve kırmızılaştırılması (Kraus No. 184).
 - **Yazma Nüshalar (7):**
   - Cârullah 1554 (204a–206b)
@@ -1425,7 +1425,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
 - **İçerik:** Pisagor'a atfedilen simya görüşlerinin tashihi (İbnü'n-Nedîm s. 357; Kraus No. 203).
 
 ### 167. Kitâbü Musahhahâti Sukrât
-- **Alan:** Simya & Felsefe | **Statü:** İktibas | **GAS:** GAS IV, TR 88, 162, 247
+- **Alan:** Simya & Felsefe | **Statü:** İktibas | **GAS:** GAS IV, 95, 178–180, 275–276
 - **İçerik:** Sokrates'e izafe edilen simya görüşlerinin tashihi (Kraus No. 204); bir özeti/fragmanı el-Cildekî'nin Nihâyetü't-taleb eserinde korunmuştur.
 
 ### 168. Kitâbü Musahhahâti Aristâtâlîs
@@ -1461,7 +1461,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - İstanbul, Fâtih 5309 (vr. 135b–148a, h. 11. yy.)
 
 ### 175. Kitâbü'd-Damîr
-- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 248
+- **Alan:** Simya & Kimya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 276–277
 - **İçerik:** 20 Kitaplık derlemeden (Kraus No. 230). K. er-Râhib'e göre 600 bölümden oluşur; Sokrates'e izafe edilen simya görüşleri önemli yer tutar; özet hâlinde korunmuştur.
 - **Yazma Nüshalar (2):**
   - Haydarabad, Âsafiyye III, 590, kîmiyâ' 88/6
@@ -2003,7 +2003,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - Tahran, Melik 6206
 
 ### 271. Kitâbü'l-‘Ayn (Mevâzîn No. 6)
-- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 253; V, 74
+- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 282–283; V, 74
 - **İçerik:** Kütübü'l-mevâzîn'den (İbnü'n-Nedîm s. 357). Homeros, Pisagor, Sokrates ve Archigenes'in kimyasal işlem öncesi maddeyi nemlendirme görüşünü aktarır. (Not: Mevâzîn No. 7–16 arası GAS IV, 254–255 ham taramada eksiktir; bunların başlıcaları diğer ciltlerden aşağıda ayrı maddeler olarak verilmiştir.)
 - **Yazma Nüshalar (1):**
   - İstanbul, Cârullah 1641 (vr. 64b–79a, h. 8. yy.)
@@ -2014,7 +2014,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
 - **Neşir / Tercüme:** Nşr. P. Kraus, Textes (Kahire 1935), s. 1–95 (eksik Kahire yazması); Alm. trc. ve inc. Fr. Rex, Zur Theorie der Naturprozesse in der früharabischen Wissenschaft, Wiesbaden 1975; deprem bahsi Fr. trc. G. Vajda (REJ 112/1953/20)
 
 ### 273. Kitâbü'l-‘İlmi'l-mahzûn (Mevâzîn No. 9)
-- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 253–254; VII, 349, 396
+- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 282–284; VII, 349, 396
 - **İçerik:** Kütübü'l-mevâzîn'den (No. 9). Sokrates fragmanları ve 144 sayısını içerir; Halep Hallâk yazmasındaki fragman Câbir ile el-Fadl b. Yahyâ el-Bermekî arasındaki diyaloğu aktarır.
 - **Yazma Nüshalar (2):**
   - İstanbul, Nuruosmaniye 3634/6 (vr. 55a–71a — 12. böl. 1–2. kısım ve 11. böl. 2–3. kısım; GAS VII, 349)
@@ -2037,7 +2037,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
 - **İçerik:** Maria'dan alıntılar içerir ve K. el-Ferîd'i anar.
 
 ### 277. Kitâbü'l-Mukâbele
-- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 255–256
+- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 284–287
 - **İçerik:** Sokrates'ten alıntılar içerir ve K. el-Husûs'u zikreder.
 
 ### 278. Kitâbü'n-Nakd (Mevâzîn)
@@ -2085,7 +2085,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - Paris 5099 (vr. 149a–171a, h. 10. yy. — 2. fragman)
 
 ### 283. Kitâbü't-Tecrîd (Mevâzîn No. 21)
-- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 162, 256; VII, 396
+- **Alan:** Denge Oranları & Simya | **Statü:** Mevcut | **GAS:** GAS IV, 95, 178–180, 285–287; VII, 396
 - **İçerik:** Sokrates'e izafe edilen simya risalesinden özetleri ve minerallerin oluşumu hakkındaki ezoterik öğretiyi yorumlar (Kraus No. 399).
 - **Neşir / Tercüme:** Taşbaskı Bombay 1891, II, 14 vr.; nşr. E. J. Holmyard, Paris 1928, s. 127–143
 - **Yazma Nüshalar (7):**
@@ -2253,7 +2253,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
   - Dublin, Chester Beatty 4121 (vr. 1–91, h. 12. yy.)
 
 ### 314. Kitâbü'r-Rasâsi'l-kala‘î
-- **Alan:** Simya & Metaller | **Statü:** Mevcut | **GAS:** GAS IV, TR 88, 258
+- **Alan:** Simya & Metaller | **Statü:** Mevcut | **GAS:** GAS IV, 95, 288–289
 - **İçerik:** Kalay, doğası, özellikleri, metaller kuramı ve Sokrates fragmanları (Kraus No. 951).
 - **Yazma Nüshalar (3):**
   - Paris 2606 (vr. 45a–50a, h. 10. yy.)
@@ -2714,7 +2714,7 @@ Câbir, İslam kültür alanında harflerin uyumu (mîzânü'l-hurûf / mîzân�
 - **İçerik:** Muhammed b. Ahmed el-Masmûdî'nin K. el-Kâfî el-vâfî eserinde özetleri korunmuştur (Kraus No. 982).
 
 ### 371. Kitâbü Ârâ'i Sukrât
-- **Alan:** Simya & Felsefe Tarihi | **Statü:** Kayıp | **GAS:** GAS IV, TR 88, 162, 265
+- **Alan:** Simya & Felsefe Tarihi | **Statü:** Kayıp | **GAS:** GAS IV, 95, 178–180, 296–297
 - **İçerik:** Sokrates'in simya görüşlerine ayrılmıştır; K. el-Ahcâr'da zikredilir (Kraus No. 985).
 
 ### 372. Kitâbü Hayâti'n-nüfûs

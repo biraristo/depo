@@ -30,11 +30,11 @@ Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen z
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinlerin Arapça tercümesini ayırır. Tıp cildinde ilk ad için Muhammed ve Ahmed biçimleri kaydedilir. Astroloji cildi, İbn Vahşiyye’nin tercümenin yanı sıra kaynaklarını kısaltıp kendi notlarını eklediğini gösterir. (GAS IV, TR s. 252, PDF s. 266)
+Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinlerin Arapça tercümesini ayırır. Tıp cildinde ilk ad için Muhammed ve Ahmed biçimleri kaydedilir. Astroloji cildi, İbn Vahşiyye’nin tercümenin yanı sıra kaynaklarını kısaltıp kendi notlarını eklediğini gösterir. (GAS IV, 281–282)
 
 ## Coğrafya ve seyahatler
 
@@ -44,7 +44,7 @@ Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinleri
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS IV, TR s. 252, PDF s. 266
+**GAS atfı** GAS IV, 281–282
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -54,7 +54,7 @@ Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinleri
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS IV, TR s. 252, PDF s. 266
+**GAS atfı** GAS IV, 281–282
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -68,7 +68,7 @@ Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinleri
 
 **Dönem** 3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı
 
-**GAS atfı** GAS IV, TR s. 252, PDF s. 266
+**GAS atfı** GAS IV, 281–282
 
 ### Seyahat rotası
 
@@ -80,19 +80,19 @@ Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinleri
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS IV, TR s. 252, PDF s. 266
+**GAS atfı** GAS IV, 281–282
 
 ## İlmî şahsiyeti
 
-Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar. Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır. (GAS IV, TR s. 285, PDF s. 299)
+Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar. Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır. (GAS IV, 318–319)
 
-Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar. Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez. (GAS VII, TR s. 141, PDF s. 161)
+Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar. Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez. (GAS VII, 161–162)
 
-Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir. Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez. (GAS IV, TR s. 253, PDF s. 267)
+Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir. Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez. (GAS IV, 282–283)
 
-Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder. Mukaddime bu yönüyle bir kaynak tarihi tanığıdır. Müelliflik ile çevirmenlik ayrı değerlendirilir. (GAS III, TR s. 257, PDF s. 279)
+Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder. Mukaddime bu yönüyle bir kaynak tarihi tanığıdır. Müelliflik ile çevirmenlik ayrı değerlendirilir. (GAS III, 293–295)
 
-Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir. Metnin renklendirmeye dair tanımı modern katalogda verilmiştir. F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler. (GAS V, TR s. 382, PDF s. 402)
+Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir. Metnin renklendirmeye dair tanımı modern katalogda verilmiştir. F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler. (GAS V, 424–425)
 
 ## Öne çıkan katkılar
 
@@ -102,7 +102,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar.
 
-**GAS atfı** GAS IV, TR s. 285, PDF s. 299
+**GAS atfı** GAS IV, 318–319
 
 ### Eski astroloji kaynaklarının seçilmesi ve notlandırılması
 
@@ -110,7 +110,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar.
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ## Bilim tarihine katkıları
 
@@ -124,7 +124,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS IV, TR s. 285, PDF s. 299 — Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır.
+**Dayanak** GAS IV, 318–319 — Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır.
 
 **Öncüller** Nabatî ve Süryanice ziraat geleneği.
 
@@ -132,7 +132,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Sonraki etki ve tanıklar** Çeviri, sonraki ziraat tarihçilerine bu külliyatı inceleme imkânı vermiştir.
 
-**GAS atfı** GAS IV, TR s. 285, PDF s. 299
+**GAS atfı** GAS IV, 318–319
 
 ### 2. Eski astroloji kaynaklarının seçilmesi ve notlandırılması
 
@@ -144,7 +144,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, TR s. 141, PDF s. 161 — Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler.
+**Dayanak** GAS VII, 161–162 — Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler.
 
 **Öncüller** Babil’e nispet edilen astroloji metinleri.
 
@@ -152,7 +152,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Sonraki etki ve tanıklar** Öğrencisi İbnü’z-Zeyyât aktarımda anılır.
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### 3. Simya metinlerinin aktarımını belgeleyen külliyat
 
@@ -164,7 +164,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS IV, TR s. 253, PDF s. 267 — Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir.
+**Dayanak** GAS IV, 282–283 — Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir.
 
 **Öncüller** Eski Kaldelilere nispet edilen gelenek.
 
@@ -172,7 +172,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Sonraki etki ve tanıklar** Nüveyrî’nin alıntıları, bağımsız nüshadan farklı bir tanıklık sağlar.
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 4. Tıp literatüründe kaynakların tanıtılması
 
@@ -184,7 +184,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, TR s. 257, PDF s. 279 — Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder.
+**Dayanak** GAS III, 293–295 — Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder.
 
 **Öncüller** Süryani çevrelerde oluşmuş olması muhtemel eski metin.
 
@@ -192,7 +192,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Sonraki etki ve tanıklar** Levey eserin başka toksikoloji literatürüyle ilişkisini incelemiştir.
 
-**GAS atfı** GAS III, TR s. 257, PDF s. 279
+**GAS atfı** GAS III, 293–295
 
 ### 5. Simya literatüründe renklendirme metninin aktarılması
 
@@ -204,7 +204,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 382, PDF s. 402 — Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir.
+**Dayanak** GAS V, 424–425 — Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir.
 
 **Öncüller** İbn Vahşiyye adıyla dolaşan simya metinleri.
 
@@ -212,7 +212,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Sonraki etki ve tanıklar** Kahire Dâr, tab. 731, vr. 9–10 tanığı iki değerlendirmeyi karşılaştırmaya imkân verir.
 
-**GAS atfı** GAS V, TR s. 382, PDF s. 402
+**GAS atfı** GAS V, 424–425
 
 ## Haritalar ve belgeler
 
@@ -224,7 +224,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ## Eserler
 
@@ -240,7 +240,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Ragıp 963/4 · Leiden, Or. 796 · Tahran, Meclis 735/1 · Tahran, Aşğar Mehdevî Ktp. 261 · Viyana 1498/5
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 2. Kenzü'l-esrâr veya Kenzü'l-hikme
 
@@ -254,7 +254,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Leiden, Or. 796 · Meşhed, Cevherşâd 591/1
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 3. Keşfü'r-rumûz ve işâretü'l-hükemâ' ile'l-haceri'l-aʿẓam
 
@@ -268,7 +268,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Konya, Yusufağa 5486
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 4. Kitâb el-Vâdıh fitertibi'l-ʿamel ve'l-vâdıh
 
@@ -282,7 +282,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Ankara, Saib 3116
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 5. Risâle fî ma'rifetil-hacer
 
@@ -296,7 +296,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Carullah 1086
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 6. Kitâb et-Ta fin veya K. Esrâri'ş-şems ve'l-kamer
 
@@ -308,7 +308,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** yapay yaratım hakkındadır. en-Nüveyrî'nin Nihâyetü'l-ereb adlı eserinde bundan alıntılar korunmuştur, XI, 1935, s. 43 vd., bkz. Chwolson, Uberreste der altbabylonischen Literatur s. 11, 164; Kraus II, 121
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 7. Nüzhetü'l-ahdâk tertîbi'l-evfâk
 
@@ -322,7 +322,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Ankara, Saib 3334
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 8. Kitâb eṭ-Ṭilesmât
 
@@ -334,7 +334,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Bodl., Hunt. 75/1 (131 vr., h. 971, bkz. Uri s. 206, No. 951), Cambridge'de fotoğrafi vardır, Or. 1665 (bkz. Arberry s. 69)
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### 9. el-Filâhatü’n-Nebatiyye
 
@@ -346,7 +346,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Çevirmenin K. İflâhi'l-ard ve Iṣlâhi'z-zer' ve'ş-şecer ve's-simâr ve def'i'l-âfât ʿanhâ' başlığını verdiği Kitâbü'l-Filâhati'n-nebaṭıyye adıyla bilinen kitap, Arap literatüründe Ebû Bekr İBN VAHŞİYYE'nin (ö. 4./10. yüzyılın başı) tercümesi olarak bilinen yazılar arasındadır. Çevirmen özgün eserin dilini "eski Süryanice" (es-Süryâniyyetü'l-kadîme) olarak, ancak bir yerde "lüğatü'n-Nebaṭ" olarak daha ayrıntılı şekilde tanımlar. Bu şekilde [319] bu dilden tercümenin Arapçayla akraba olduğundan dolayı kolay olduğu görüşene karşı çalışmasını savunur'. Sözde müellifin adı Kuşâmî'dir, ama o kendisini tek müellif olarak göstermez, aksine kendisinden öncekilerin eserlerini tamamladığını iddia eder: "Hiçbir müellif, konusunu tamamen tüketmez, aksine yalnızca bazı şeyleri verip birçoğunu atlar ve konu hakkında ayrıca düşünmeyi ve verilenden gerekli sonuçları çıkarmayı okuruna bırakır. Kuşâmî ayrıca gelecekte kendisinden daha icatçı ve akıllı, bunun yanı sıra ziraat bilimini onun (Kûs'âmî) yapabileceğinden daha ileri götürecek bir müellifin ortaya çıkacağını söyler, (örneğin) Dağîş'in kendi döneminde çeşitli ziraat konuları hakkında yazmış olduğu gibi, uzun süre sonra ziraat hakkında çok da önemli bir eser vermemiş olan, ancak yine de Dağrîş'i takip etmiş ve onun sözlerine kendi bulduğu şeylerden eklemeler yapan Yanbûşâd ortaya çıkmıştır"; nihayet bu ikisinden sonra, kendisini onlarla eşit görmek istemeden, Kuşâmî'nin kendisi ortaya çıkar, ….. bu ikisinin söylediklerini yazıp düzeltir, onların yazdıklarını okur ve kendı bulduğu çeşıtli şeyleri eklers ›. Kusâmî nin, Dağrîs' in tüm eserlerini ve bunların arasında tarım konusundaki eserini de zor anlaşılır dizeler halinde yazdığını ve bu nedenle kendisinin (yani Kuşâmî) onun eserlerinden bazı şeyleri ona anlaşılır gelmediği için aktarmadığını açıkça söylemesi özellikle ilginçtir"4. Çevirmen İbn Vaḥşiyye, her müellifin katkılarına ilişkin, üç müelliften ilki olan Dağîs'in bölümlere ayrılmış eksiksiz bir eser yazdığını ve ondan sonra gelen diğer ikisinin
 
-**GAS atfı** GAS IV, TR s. 285, PDF s. 299
+**GAS atfı** GAS IV, 318–319
 
 ### 10. Kitâbü’s-Sümûm
 
@@ -358,7 +358,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Ebû Bekr Muḥammed (ya da Aḥmed) b. ʿAlî b. Vaḥşiyye (bkz. GAS IV, 282), büyük ihtimalle İslam öncesi devirde Süryanilerin bulunduğu çevrelerde ortaya çıkmış olan zehirler hakkındaki "Nabatça sözde epigrafi tercüme ederek Arap tıbbına katkıda bulunmuştur (krş. GAS IV, 317 vd.). İbn Vaḥşiyye, tercümesine yazdığı mukaddimede zehirler hakkında daha önce yazılmış Arapça kitapları zıkreder.
 
-**GAS atfı** GAS III, TR s. 257, PDF s. 279
+**GAS atfı** GAS III, 293–295
 
 ### 11. Esrârü’l-felek fî ahkâmi’n-nücûm
 
@@ -370,7 +370,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Esrâru'l-felek flakâmi'n-nücûm, bizzat verdiği bilgiye göre bu kitabı çok geniş kapsamlı bir "Babil" eserinden özet çıkartarak yazdı (bkz. yk., s. 77). İbn Vaḥşiyye sık sık kendi notlarını düşüyor ve bunların her birini açıkça işaretliyor.
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### 12. Tankalûşâ’nın Suverü dereci’l-felek’inin tercümesi
 
@@ -382,7 +382,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Tankalüşâ' nın (takma adı Teukros) K. Şuveri dereci l-felek'inin tercümesi, bkz. yk., s. 71 vd. - k. Tk na nın tercimesi, bk. yk. s. 78. N /S/
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### 13. Kitâbü’l-Edvâr tercümesi
 
@@ -394,7 +394,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** K. el-Edvâr'ın tercümesi, bkz. yk., s. 79.
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### 14. Esrâru Utârid
 
@@ -408,7 +408,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Neşir ve tercüme** Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### 15. Kitâbü Tıbkânâ tercümesi
 
@@ -420,7 +420,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** - k. Tk na nın tercimesi, bk. yk. s. 78. N /S/
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### 16. Renklendirme hakkında başlıksız makale
 
@@ -434,7 +434,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Nüshalar** Kahire, Dâr, tab. 731
 
-**GAS atfı** GAS V, TR s. 382, PDF s. 402
+**GAS atfı** GAS V, 424–425
 
 ## Yazma nüshaların dağılımı
 
@@ -470,7 +470,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır.
 
-**GAS atfı** GAS IV, TR s. 285, PDF s. 299
+**GAS atfı** GAS IV, 318–319
 
 ### Eski astroloji kaynaklarının seçilmesi ve notlandırılması
 
@@ -478,7 +478,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez.
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### Simya metinlerinin aktarımını belgeleyen külliyat
 
@@ -486,7 +486,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez.
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 ### Tıp literatüründe kaynakların tanıtılması
 
@@ -494,7 +494,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** Müelliflik ile çevirmenlik ayrı değerlendirilir.
 
-**GAS atfı** GAS III, TR s. 257, PDF s. 279
+**GAS atfı** GAS III, 293–295
 
 ### Simya literatüründe renklendirme metninin aktarılması
 
@@ -502,7 +502,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Açıklama** F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler.
 
-**GAS atfı** GAS V, TR s. 382, PDF s. 402
+**GAS atfı** GAS V, 424–425
 
 ## GAS’ta anılan kaynaklar
 
@@ -514,7 +514,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Bilgi** yapay yaratım hakkındadır. en-Nüveyrî'nin Nihâyetü'l-ereb adlı eserinde bundan alıntılar korunmuştur, XI, 1935, s. 43 vd., bkz. Chwolson, Uberreste der altbabylonischen Literatur s. 11, 164; Kraus II, 121
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 **Eser** Esrâru Utârid
 
@@ -522,7 +522,7 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Bilgi** Esrâru ʿUṭârid, Merkür'ün gizemleri hakkında, Gâyetü'l-ḥakîm 356'da (Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü tutmak için tercümenin tamamlanmasının ardından bu çalışmaya girişeceğini hatırlatıyor'.
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ### Neşir ve tercüme
 
@@ -532,41 +532,41 @@ Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedili
 
 **Konu** Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS IV, TR s. 253, PDF s. 267
+**GAS atfı** GAS IV, 282–283
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. el-Uşûli'l-kebîr veya Uşûlü'l-hikme · Kenzü'l-esrâr veya Kenzü'l-hikme · Keşfü'r-rumûz ve işâretü'l-hükemâ' ile'l-haceri'l-aʿẓam · K. el-Vâdıh fitertibi'l-ʿamel ve'l-vâdıh · R. fî ma'rifetil-hacer · K. et-Ta fin veya K. Esrâri'ş-şems ve'l-kamer · Nüzhetü'l-ahdâk tertîbi'l-evfâk · K. eṭ-Ṭilesmât · Simya metinlerinin aktarımını belgeleyen külliyat
 
-**GAS atfı** GAS IV, TR s. 285, PDF s. 299
+**GAS atfı** GAS IV, 318–319
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-Filâhatü’n-Nebatiyye · Nabatî ziraat bilgisinin Arapçaya aktarımı
 
-**GAS atfı** GAS III, TR s. 257, PDF s. 279
+**GAS atfı** GAS III, 293–295
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Kitâbü’s-Sümûm · Tıp literatüründe kaynakların tanıtılması
 
-**GAS atfı** GAS VII, TR s. 141, PDF s. 161
+**GAS atfı** GAS VII, 161–162
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Esrârü’l-felek fî ahkâmi’n-nücûm · Tankalûşâ’nın Suverü dereci’l-felek’inin tercümesi · Kitâbü’l-Edvâr tercümesi · Esrâru Utârid · Kitâbü Tıbkânâ tercümesi · Eski astroloji kaynaklarının seçilmesi ve notlandırılması
 
-**GAS atfı** GAS V, TR s. 382, PDF s. 402
+**GAS atfı** GAS V, 424–425
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Renklendirme hakkında başlıksız makale · Simya literatüründe renklendirme metninin aktarılması
 
-**GAS atfı** GAS IV, TR s. 252, PDF s. 266
+**GAS atfı** GAS IV, 281–282
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

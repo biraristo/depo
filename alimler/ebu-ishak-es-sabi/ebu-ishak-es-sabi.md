@@ -195,7 +195,7 @@ Ebû İshâk es-Sâbi’ yalnız mensur inşâ ustası değil, aynı zamanda şi
 - **Neşir / Tercüme:** Albert Arazi, Une épître d'Ibrahim b. Hilal al-Sābi sur les genres littéraires, Studies in Islamic history and civilisation in honour of Professor David Ayalon, M. Sharon (ed.), Leiden 1986, s. 473–505.
 
 ### 10. K. et-Tâcî
-- **Alan:** Tarih Yazıcılığı & Fennî Nesir | **Statü:** İktibas | **GAS:** GAS XVI, 397 (TR 358), 446
+- **Alan:** Tarih Yazıcılığı & Fennî Nesir | **Statü:** İktibas | **GAS:** GAS XVI, 397, 446
 - **İçerik:** Büveyhî tarihi hakkında kaleme aldığı eserdir. Sezgin, es-Sâbi’'in bu eserle yeni kafiyeli/figürlü nesir üslubunu tarih kitaplarına sokan belki de ilk tarihçi olduğunu belirtir (GAS XVI, 397); ayrıca W. Madelung (1967) eserdeki Taberistan ve Gîlân Alîlerine dair kayıtları incelemiştir (GAS XVI, 446).
 - **Neşir / Tercüme:** W. Madelung, Abû Isḥâq eṣ-Ṣâbiʾ on the Alids of Ṭabaristân and Gîlân, JNES 26 (1967), s. 17–57.
 
@@ -308,12 +308,12 @@ Ebû İshâk es-Sâbi’ yalnız mensur inşâ ustası değil, aynı zamanda şi
 - **gas:** II, TR İndeks 716, 305 | **bolum:** Cilt II İndeksler | **icerik:** `Ebû İsḥâḳ eṣ-Ṣâbiʾ bkz. İbrâhîm b. Hilâl` (TR 716) ve `İbrâhîm b. Hilâl Ebû İsḥâḳ eṣ-Ṣâbiʾ 592` (TR 305).
 - **gas:** V, 314 (TR 280; İçindekiler TR 341) | **bolum:** Arap Matematikçileri | **icerik:** Ana Matematik Maddesi: 313/925–384/994, Şerefüddevle gözlemevi çalışmaları, Ebû Sehl el-Kûhî'ye 2 matematik mektubu (Ayasofya 4832, Kahire riyâd. 40 m) ve İbnü'l-Kıftî'nin (s. 75) gördüğü üçgenler kitabı.
 - **gas:** V, 314–315 | **bolum:** Arap Matematikçileri — Ebû Sehl el-Kûhî | **icerik:** 378/988 yılında Bağdat'ta Şerefüddevle'nin talimatıyla güneş gözlemleri yürüten 9 kişilik gözlemevi heyeti içinde yer alması (dn. 1–2).
-- **gas:** V, 320–321 (TR 285) | **bolum:** Arap Matematikçileri — Ebû Sehl el-Kûhî (No. 23–24) | **icerik:** el-Kûhî'nin Ebû İshâk es-Sâbi’'in geometri sorularına verdiği iki yanıt (ağırlık merkezi / infinitesimal yöntemler ve başarısız kareleştirme; Ayasofya 4832, Kahire riyâd. 40 m).
-- **gas:** V, 402 (TR 361) | **bolum:** V. Cilt İçin Eklemeler (S. 314) | **icerik:** Ebû Sehl el-Kûhî'ye gönderdiği iki yazının bir diğer kopyası: Şam, Zâhiriyye 5648 (vr. 196–214, H. 1305).
+- **gas:** V, 320–321 | **bolum:** Arap Matematikçileri — Ebû Sehl el-Kûhî (No. 23–24) | **icerik:** el-Kûhî'nin Ebû İshâk es-Sâbi’'in geometri sorularına verdiği iki yanıt (ağırlık merkezi / infinitesimal yöntemler ve başarısız kareleştirme; Ayasofya 4832, Kahire riyâd. 40 m).
+- **gas:** V, 402 | **bolum:** V. Cilt İçin Eklemeler (S. 314) | **icerik:** Ebû Sehl el-Kûhî'ye gönderdiği iki yazının bir diğer kopyası: Şam, Zâhiriyye 5648 (vr. 196–214, H. 1305).
 - **gas:** V, TR İndeks 419, 422 | **bolum:** Cilt V İndeksler | **icerik:** `Ebû İsḥâḳ eṣ-Ṣâbiʾ bkz. İbrâhîm b. Hilâl b.` (TR 419) ve `İbrâhîm b. Hilâl b. İbrâhîm el-Harrâni Ebû İsḥâḳ eṣ-Ṣâbiʾ 314, 315, 320, 402` (TR 422).
 - **gas:** VII, 331 (TR İndeks 378, 386) | **bolum:** Cilt VII İndeksler | **icerik:** `Ebû İsḥâḳ eş-Şâbî' bkz. İbrâhîm b. Hilâl` (TR 378) ve `İbrâhîm b. Hilâl Ebû İsḥâḳ eş-Şâbî' 331` (TR 386) — taramada gövde metni bulunmamaktadır.
-- **gas:** XVI, 106–107 (TR 97) | **bolum:** Edebiyat I — es-Se‘âlibî | **icerik:** es-Se‘âlibî'nin *K. el-Ecnâs ve't-tecnîs* eserinde cinas türleri için Ebû İshâk es-Sâbi’'in kitaplarından örnekler vermesi.
-- **gas:** XVI, 356 (TR 322) | **bolum:** Edebiyat I — Antolojiler / İbn Cinnî | **icerik:** İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* / *merâsî's-selâse* eserinde eş-Şerîf er-Radî'nin Ebû İshâk es-Sâbi’'ye yazdığı ağıtı yorumlaması.
+- **gas:** XVI, 106–107 | **bolum:** Edebiyat I — es-Se‘âlibî | **icerik:** es-Se‘âlibî'nin *K. el-Ecnâs ve't-tecnîs* eserinde cinas türleri için Ebû İshâk es-Sâbi’'in kitaplarından örnekler vermesi.
+- **gas:** XVI, 356 | **bolum:** Edebiyat I — Antolojiler / İbn Cinnî | **icerik:** İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* / *merâsî's-selâse* eserinde eş-Şerîf er-Radî'nin Ebû İshâk es-Sâbi’'ye yazdığı ağıtı yorumlaması.
 - **gas:** XVI, 397–399 (TR 358–359) | **bolum:** Edebiyat I — Fennî Nesir Tarihine Giriş | **icerik:** İbnü'l-‘Amîd ile Bağdat kaleminde fennî nesir (*et-taṣnî‘* / *taṣannu‘*) akımının ilk temsilcisi olması ve *K. et-Tâcî* ile bu üslubu tarih yazımına sokan belki ilk tarihçi sayılması (el-‘Utbî'ye etkisi).
 - **gas:** XVI, 446–448 (TR 403–404; İçindekiler TR 448) | **bolum:** Edebiyat I — Bağdat İnşâ Kalemi (Ana Madde) | **icerik:** Ana Edebiyat/İnşâ Maddesi: klasik kaynaklar, modern incelemeler, *er-Resâ'il* yazmaları (İÜ A.Y. 3515 7 dosya vb.), *K. el-İ‘tizârât*, *Nüsaḫu'l-mukâtebât*, eş-Şeyzerî iktibasları, neşirler ve edebî türler risalesi.
 - **gas:** XVII, TR İndeks 137, 310, 426 | **bolum:** Cilt XVII İndeksler | **icerik:** `Ebû İsḥâḳ eş-Şaʿbî [es-Sâbi’] bkz. İbrâhîm b. Hilâl b. İbrâhîm` (TR 310); `(Ebû İsḥâḳ eṣ-Ṣâbiʾ) XVI, 448` (TR 137); `K. İḫtiyâr şiʿri'l-Mühellebî (Ebû İsḥâḳ eṣ-Ṣâbiʾ) XVI, 448` (TR 426).

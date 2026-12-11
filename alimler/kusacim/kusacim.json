@@ -272,13 +272,13 @@
       "baslik": "Yemek Sanatı, Müzik, Av Şiiri ve Çok Yönlü İlmî İlgi Alanları",
       "alt_baslik": "*K. et-Tabîh*, *Hasâ'isu't-tarab*, *et-Tardiyyât* ve Astronomi–Matematik–Tıp İlgisi",
       "alan": "Kültür Tarihi, Müzik & Bilimler",
-      "metin": "Seyfüddevle'nin aşçısı olarak da görev yapan Küşâcim, yemek sanatına dair *K. et-Tabîh* (*Keşfü'z-zunûn* 1432'de *K. eş-Şobîh* adıyla kayıtlı), müzik ve tarab üzerine *Hasâ'isu't-tarab* (*Keşfü'z-zunûn* 705) ve av şiirleri üzerine *et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr* (*Keşfü'z-zunûn* 1110) başlıklı eserler kaleme almıştır (GAS II, 500; XVI, 405; XVII, TR 137). Ayrıca Fuat Sezgin, Küşâcim'in ilgi alanları arasında GAS II, 499'da astronomi, yemek sanatı, müzik ve ('uğraştığı söyleniyor' kaydıyla) tıbbı; GAS XVI, 405'te ise nesir, müzik, tıp, matematik, aşçılık sanatı ve doğancılığı zikreder (GAS II, 499; XVI, 405).",
+      "metin": "Seyfüddevle'nin aşçısı olarak da görev yapan Küşâcim, yemek sanatına dair *K. et-Tabîh* (*Keşfü'z-zunûn* 1432'de *K. eş-Şobîh* adıyla kayıtlı), müzik ve tarab üzerine *Hasâ'isu't-tarab* (*Keşfü'z-zunûn* 705) ve av şiirleri üzerine *et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr* (*Keşfü'z-zunûn* 1110) başlıklı eserler kaleme almıştır (GAS II, 500; XVI, 405; XVII, 144–145). Ayrıca Fuat Sezgin, Küşâcim'in ilgi alanları arasında GAS II, 499'da astronomi, yemek sanatı, müzik ve ('uğraştığı söyleniyor' kaydıyla) tıbbı; GAS XVI, 405'te ise nesir, müzik, tıp, matematik, aşçılık sanatı ve doğancılığı zikreder (GAS II, 499; XVI, 405).",
       "dayanak_turu": "Biyobibliyografik Kayıt",
-      "dayanak": "Keşfü'z-zunûn s. 705 (*Hasâ'isu't-tarab*), s. 1110 (*et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr*), s. 1432 (*K. et-Tabîh* / *K. eş-Şobîh*); GAS II, 499–500; XVI, 405; XVII, TR 137 (GAS II, 499–500; XVI, 405).",
+      "dayanak": "Keşfü'z-zunûn s. 705 (*Hasâ'isu't-tarab*), s. 1110 (*et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr*), s. 1432 (*K. et-Tabîh* / *K. eş-Şobîh*); GAS II, 499–500; XVI, 405; XVII, 144–145 (GAS II, 499–500; XVI, 405).",
       "onculler": "Hamdânî saray kültürü, Abbâsî mûsiki ve mutfak edebiyatı ile çok disiplinli kâtip-edîp eğitimi (GAS II, 499–500; XVI, 405).",
       "ihtiyat_kaydi": "*K. et-Tabîh*, *Hasâ'isu't-tarab* ve *et-Tardiyyât*'ın günümüze ulaşan yazma nüshaları GAS'ta belirtilmemiştir. Tıp ile uğraştığı bilgisi GAS II, 499'da 'uğraştığı söyleniyor' ihtiyatıyla verilir; ayrıca astronomi, matematik (GAS XVI, 405) ve tıp alanlarında Küşâcim'e ait müstakil bir kitap külliyatta (GAS III Tıp, V Matematik, VI Astronomi) kaydedilmemiştir.",
       "sonraki_etki": "*K. et-Tabîh*, *Hasâ'isu't-tarab* ve *et-Tardiyyât* Osmanlı bibliyografya geleneğinde Kâtib Çelebi'nin *Keşfü'z-zunûn*'unda tespit edilerek muhafaza edilmiş; Küşâcim, GAS XVI'da edebî ve bilimsel ilgi alanları birleşen çok yönlü bir müellif olarak değerlendirilmiştir (GAS II, 500; XVI, 405).",
-      "gas": "GAS II, 499–500; XVI, 405; XVII, TR 137"
+      "gas": "GAS II, 499–500; XVI, 405; XVII, 144–145"
     }
   ],
   "kuramsal_kopus": [
@@ -1072,7 +1072,7 @@
       "icerik": "`Küşâcim bkz. Maḥmûd b. el-Ḥüseyn` (TR 388); `Maḥmûd b. el-Ḥüseyn Küşâcim 378, 368` (TR 389); `K. el-Bayṭara (Küşâcim) 378` (TR 399); `K. el-Meşâyid ve'l-meṭârid (Küşâcim) 368, 378` (TR 418); `K. en-Nüzeh (Küşâcim) 378` (TR 421)."
     },
     {
-      "gas": "IX, 294 (PDF 304, TR 288)",
+      "gas": "IX, 294",
       "bolum": "Dilbilgisi — II. Cilt Üzerine Zeyl (S. 499–501)",
       "icerik": "Dîvân ilaveleri (İ. Abbâs, *Mevrid* 1976), Ş. Cebrî (*RAAD* 1943), Alma Giese (*Waṣf bei Kušāğim*, 1981) ve ‘İ. Abd‘alî (*el-Vaṣf fî şi‘ri Küşâcim*, 1980/1981)."
     },
@@ -1089,7 +1089,7 @@
     {
       "gas": "XVII, TR İndeks 137, 308, 344, 345, 353, 410, 417, 437",
       "bolum": "Cilt XVII İndeksler",
-      "icerik": "`Küşâcim bkz. Maḥmûd b. el-Ḥüseyn b. es-Sindî` (TR 344); `Maḥmûd b. el-Ḥüseyn b. es-Sindî Ebü'l-Fetḥî [Ebü'l-Fetḥ] Küşâcim XVI, 405–406` (TR 345); *Dîvân* XVI, 405–406 (TR 353); *Edebü'n-nedîm* XVI, 405 (TR 308); *K. el-Meşâyid ve'l-meṭârid* XVI (TR 410); *K. er-Resâ'il* XVI, 405 (TR 417); *K. eṭ-Ṭabîḫ* XVI, 405 (TR 137); *Kenzü'l-küttâb* XVI, 405 (TR 437)."
+      "icerik": "`Küşâcim bkz. Maḥmûd b. el-Ḥüseyn b. es-Sindî` (TR 344); `Maḥmûd b. el-Ḥüseyn b. es-Sindî Ebü'l-Fetḥî [Ebü'l-Fetḥ] Küşâcim XVI, 405–406` (TR 345); *Dîvân* XVI, 405–406; *Edebü'n-nedîm* XVI, 405; *K. el-Meşâyid ve'l-meṭârid* XVI (TR 410); *K. er-Resâ'il* XVI, 405; *K. eṭ-Ṭabîḫ* XVI, 405; *Kenzü'l-küttâb* XVI, 405."
     }
   ],
   "cilt_matrisi": [

@@ -180,11 +180,11 @@
       "alan": "Sözlükbilim & Dilbilgisi",
       "metin": "Fuat Sezgin, eş-Şimşâtî'ye hem GAS VIII'de (s. 182–183, Sözlükbilim) hem de GAS IX'da (s. 183, Irak'taki Dilbilgisi Uzmanları – Bağdat) müstakil maddeler ayırmıştır. Sözlükbilim sahasında en dikkat çekici eseri, **el-Halîl b. Ahmed**'in *K. el-‘Ayn*'ını \"kullanılmayan kelimeler, referans dizeler ve tekrarlar dışarıda bırakılmak suretiyle\" yeniden düzenlemesidir (*‘Amelü K. el-‘Ayn*, GAS VIII, 56 [15. sıra], 183). GAS VIII dizini ayrıca aynı 183. sayfada onun **K. Garîb el-Kur’ân**, **K. Mâ teşâbehet mebânîhi** ve **K. el-Müselles (es-sahîh)** adlı sözlük ve Kur'ân filolojisi kitaplarını kaydetmektedir (GAS VIII, Dizin PDF 334, 341, 347, 353). Dilbilgisi (nahiv) alanında ise en-Necâşî'nin (*Ricâl*, s. 201–202) aktardığı **K. el-Mücrî fi'n-nahv** ile büyük nahiv âlimi **Ebû Sa‘îd el-Hasan b. Abdullâh es-Sîrâfî**'yi (ö. 368/979) haklı çıkarmak üzere kaleme aldığı **R. fi'r-Redd ‘alâ men hatta’e Ebâ Sa‘îd es-Sîrâfî ve fîhâ fevâ’id fi'n-nahv** eserleri (GAS IX, 183) ile GAS IX dizininde görülen **K. el-Maksûr ve'l-memdûd** ve **K. el-Müzekker ve'l-mü’ennes** kitapları öne çıkar (GAS IX Dizin PDF 381, 384).",
       "dayanak_turu": "Bibliyografik Kayıt",
-      "dayanak": "GAS VIII, 56, 182–183 [Dizin PDF 317, 330, 334, 341, 347, 353]; GAS IX, 183 [Dizin PDF 341, 363, 381, 384, 389]; Necâşî, Ricâl 201–202 (GAS VIII, 56; IX, 183).",
+      "dayanak": "GAS VIII, 56, 182–183 [Dizin PDF 317, 330, 334, 341, 347, 353]; GAS IX, 183; Necâşî, Ricâl 201–202 (GAS VIII, 56; IX, 183).",
       "onculler": "el-Halîl b. Ahmed'in *K. el-‘Ayn*'ı, Ebû Sa‘îd es-Sîrâfî'nin (ö. 368/979) Bağdat nahiv okulu ve ez-Zeccâc–Sa‘leb tartışma geleneği (GAS VIII, 56, 100; IX, 183).",
       "ihtiyat_kaydi": "Bu gruptaki eserlerin hiçbiri günümüze ulaşmamıştır (*K. el-‘Ayn* düzenlemesi için açıkça 'günümüze ulaşmamıştır' denir, GAS VIII, 56). Ayrıca GAS VIII, 182–183 gövde metni tarama dosyasında bulunmadığından *K. Garîb el-Kur’ân*, *K. Mâ teşâbehet mebânîhi* ve *K. el-Müselles (es-sahîh)* kitaplarına dair yalnızca VIII dizini verileri mevcuttur; GAS IX dizininde ise *K. el-Maksûr ve'l-memdûd* ve *K. el-Müzekker ve'l-mü’ennes* kayıtlarının sayfa numaraları sütun kenarında kesilmiştir.",
       "sonraki_etki": "*K. el-‘Ayn*'ı tekrar ve şâhidlerden arındırarak kullanıcı dostu bir sözlük hâline getirme çabası, aynı dönemde ez-Zübeydî'nin (ö. 379/989) *Muhtasar K. el-‘Ayn*'ı ile birlikte *K. el-‘Ayn* ihtisâr geleneğinin önemli bir halkasını oluşturur (GAS VIII, 56).",
-      "gas": "GAS VIII, 56, 182–183 [Dizin PDF 317–353]; IX, 183 [Dizin PDF 381–389]"
+      "gas": "GAS VIII, 56, 182–183; IX, 183"
     },
     {
       "no": 5,
@@ -197,7 +197,7 @@
       "onculler": "4./10. yüzyıl Irak/Bağdat manastır kitapları (*diyârât*) literatürü; çağdaşları el-Hâlidiyyân kardeşler ve eş-Şâbüştî (GAS XIV, 29; XV, 18–23).",
       "ihtiyat_kaydi": "Eser günümüze tam hâliyle ulaşmamıştır; eldeki metin yalnızca İbnü'l-Adîm'in *Buğyetü't-taleb*'indeki dokuz alıntıdan ibarettir (GAS XIV, 29; XV, 22–23).",
       "sonraki_etki": "İbnü'l-Adîm tarafından Halep ve çevresinin tarihî-coğrafî kaynakları arasında kullanılmış (GAS XIV, 439; XV, 22–23), Fuat Sezgin tarafından İslam beşerî coğrafya ve topografya tarihinin kayıp temel kaynakları arasında incelenmiştir.",
-      "gas": "GAS XIV, 29, 439; XV, 22–23 [Dizin PDF 253, 302, 316, 390]"
+      "gas": "GAS XIV, 29, 439; XV, 22–23"
     },
     {
       "no": 6,
@@ -206,11 +206,11 @@
       "alan": "Astroloji Eleştirisi & İslâmî İlimler",
       "metin": "eş-Şimşâtî'nin ilmî ilgileri yalnızca edebiyat, dil ve topografya ile sınırlı kalmamış; GAS VII, 27–28'deki 'astroloji tartışmaları' listesinde [[el-farabi|el-Fârâbî]]'nin iki risalesinden hemen sonra 9. sırada yer alan **R. fî İbtâli ahkâmi'n-nücûm** (yıldız hükümlerinin/astrolojinin geçersiz kılınmasına dair risale) adlı eseri de kaleme almıştır (bkz. Necâşî?, s. 201). İbn Tâvûs'un *Ferecü'l-mehmûm* (s. 123) adlı eserindeki tahminine göre eş-Şimşâtî burada gezegenlerin konumundan hareketle yapılan astrolojik çıkarımlara dair bir değerlendirme sunuyordu (GAS VII, 27–28). Buna ek olarak, GAS XVII eserler dizininde adına kayıtlı **K. Muhtasar fıkhı ehli'l-beyt** (PDF 445 / TR 431), **K. el-Muvessak** (XVI, 359; PDF 425 / TR 411) ve **K. el-Vâdıh** (XVI, 359; PDF 427 / TR 413) ile kaynaklarda övülen **K. el-Kalem** (XVI, 358) onun nesir, fıkıh ve inşâ alanındaki geniş üretimini tamamlar.",
       "dayanak_turu": "Bibliyografik Kayıt",
-      "dayanak": "GAS VII, 27–28 [Dizin PDF 400, 411, 422] (Necâşî?, 201; İbn Tâvûs, Ferecü'l-mehmûm, s. 123); GAS XVI, 358 (K. el-Kalem); GAS XVII Dizin PDF 425, 427, 445 (K. el-Muvessak, K. el-Vâdıh, K. Muhtasar fıkhı ehli'l-beyt).",
+      "dayanak": "GAS VII, 27–28 (Necâşî?, 201; İbn Tâvûs, Ferecü'l-mehmûm, s. 123); GAS XVI, 358 (K. el-Kalem); GAS XVII Dizin PDF 425, 427, 445 (K. el-Muvessak, K. el-Vâdıh, K. Muhtasar fıkhı ehli'l-beyt).",
       "onculler": "el-Fârâbî (ö. 339/950) ve erken dönem İslam âlimlerinin astrolojinin geçersizliğine (*ibtâl ahkâmi'n-nücûm*) dair polemik geleneği ile Şiî fıkıh literatürü (GAS VII, 27–28; XVII Dizin PDF 445).",
       "ihtiyat_kaydi": "*R. fî İbtâli ahkâmi'n-nücûm* günümüze ulaşmamıştır; GAS VII, 27'de `Necâṣî?, 201` atfı soru işaretiyle verilmiş, GAS VII, 28 metni ise 'gezegenlerin konumun...' ifadesinde kesilmiştir. Ayrıca *K. el-Muvessak*, *K. el-Vâdıh* ve *K. Muhtasar fıkhı ehli'l-beyt* başlıklarının geçtiği GAS XVI, 359 gövde metni tarama dosyasında bulunmadığından içerikleri yalnızca dizin kayıtlarıyla sınırlıdır.",
       "sonraki_etki": "Astroloji eleştirisi literatüründe 7./13. yüzyıl âlimi İbn Tâvûs'un *Ferecü'l-mehmûm* (s. 123) adlı eserinde anılmış; fıkıh ve edebiyat risaleleri ise Şiî biyobibliyografyası (en-Necâşî) üzerinden aktarılmıştır (GAS VII, 27–28; XVII Dizin).",
-      "gas": "GAS VII, 27–28; XVI, 358–359 [Dizin PDF 425, 427, 445]"
+      "gas": "GAS VII, 27–28; XVI, 358–359"
     }
   ],
   "kuramsal_kopus": [
@@ -565,7 +565,7 @@
       "ozet": "Manastırlara dair topografik eseridir. İbnü'n-Nedîm (s. 154) kitabı *kebîr* (büyük ya da kapsamlı) olarak nitelemiştir. Eser bütünüyle günümüze ulaşmamış olup, içindeki az sayıdaki alıntı İbnü'l-Adîm'in *Buğyetü't-taleb* eserinde korunmuştur.",
       "nushalar": [],
       "nesir_tercume": "İbnü'l-Adîm iktibasları: Buğyetü't-taleb I, 161; VI, 273, 537; X, 171, 212, 320, 436–437, 476–477, 499–501.",
-      "gas": "GAS XIV, 29, 439; XV, 22–23 [Dizin PDF 253, 302, 316, 390]"
+      "gas": "GAS XIV, 29, 439; XV, 22–23"
     },
     {
       "no": 4,
@@ -599,7 +599,7 @@
       "ozet": "Ebû Nüvâs hakkında kaleme aldığı, şiirlerinin mehâsinini ve ona yapılan eleştirilere cevabı konu edinen ahbâr ve müdafaa kitabıdır. Sezgin, kitabın başlığının İbnü'n-Nedîm (s. 160), en-Necâşî (*Ricâl* 201) ve Yâkût'ta (*İrşâd* V, 376) kısmen serbest ifadeyle üç farklı biçimde verildiğini belirtir; GAS II, 554'te ise *Tafdîlü Ebî Nüvâs ‘alâ Ebî Temmâm* başlığıyla Ebû Temmâm karşılaştırma literatüründe 10. sırada ayrıca anılır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS II, 545–546, 554 [Dizin TR 43, 118, 757, 772]"
+      "gas": "GAS II, 545–546, 554"
     },
     {
       "no": 7,
@@ -629,7 +629,7 @@
       "ozet": "Ebû Nadle Mühelhil b. Yemût eş-Şâmî ile Halep saray şairi en-Nâmî'nin (ö. 399/1008) şiirlerini eleştirel olarak karşılaştırıp aralarında hüküm verdiği risalesidir (bkz. es-Seyyid M. Yûsuf, RAAD 48/1973/363).",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS II, 478, 504 [Dizin TR 767]"
+      "gas": "GAS II, 478, 504"
     },
     {
       "no": 10,
@@ -689,7 +689,7 @@
       "ozet": "GAS VIII Eserler Dizininde (PDF 341 / TR 323) `K. Ġarîb el-Ḳurʾân (eş-Şimşâṭî) 183` biçiminde kayıtlıdır. GAS VIII, 182–183 gövde metni tarama dosyasında bulunmamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VIII, 183 [Dizin PDF 341 / TR 323]"
+      "gas": "GAS VIII, 183"
     },
     {
       "no": 16,
@@ -699,7 +699,7 @@
       "ozet": "GAS VIII Eserler Dizininde (PDF 347 / TR 329) `K. Mâ teşâbehet mebânîhi (eş-Şimşâṭi) 183` biçiminde kayıtlıdır. GAS VIII, 182–183 gövde metni tarama dosyasında bulunmamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VIII, 183 [Dizin PDF 347 / TR 329]"
+      "gas": "GAS VIII, 183"
     },
     {
       "no": 17,
@@ -709,7 +709,7 @@
       "ozet": "GAS VIII Eserler Dizininde (PDF 353 / TR 335) `K. el-Müs̱elles̱ (eṣ-ṣaḥîḥ) (eş-Şimşâṭi) 183` biçiminde kayıtlıdır. GAS VIII, 182–183 gövde metni tarama dosyasında bulunmamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VIII, 183 [Dizin PDF 353 / TR 335]"
+      "gas": "GAS VIII, 183"
     },
     {
       "no": 18,
@@ -719,7 +719,7 @@
       "ozet": "GAS IX, 183'te 1. sırada zikredilen dilbilgisi eseridir (bkz. Necâşî, *Ricâl* 201).",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS IX, 183 [Dizin PDF 384 / TR 368]"
+      "gas": "GAS IX, 183"
     },
     {
       "no": 19,
@@ -729,7 +729,7 @@
       "ozet": "GAS IX, 183'te 2. sırada yer alan, dilbilgisi uzmanı Ebû Sa‘îd el-Hasan b. Abdullâh es-Sîrâfî'nin (ö. 368/979) haklı çıkarılması üzerine kaleme alınmış nahiv risalesidir (bkz. Necâşî, *Ricâl* 202).",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS IX, 183 [Dizin PDF 389 / TR 202]"
+      "gas": "GAS IX, 183"
     },
     {
       "no": 20,
@@ -759,7 +759,7 @@
       "ozet": "GAS VII, 27–28'de astrolojinin geçersiz kılınmasına dair tartışmalar bölümünde 9. sırada kaydedilen risaledir (bkz. Necâşî?, 201). İbn Tâvûs'un *Ferecü'l-mehmûm* 123'teki tahminine göre burada gezegenlerin konumu ele alınıyordu.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 27–28 [Dizin PDF 422 / TR 402]"
+      "gas": "GAS VII, 27–28"
     },
     {
       "no": 23,
@@ -1028,52 +1028,52 @@
   ],
   "gas_dizin": [
     {
-      "gas": "II, 69 [PDF 83 / TR 67]",
+      "gas": "II, 69",
       "bolum": "Şiir — Ebû Temmâm el-Hamâse Şârihleri",
       "icerik": "5. sıra: Alî b. Muhammed eş-Şimşâtî'nin (377/987'de yaşıyordu, bkz. Br. S I, 251) şerhi, günümüze ulaşmadı (es-Seyyid M. Yûsuf, RAAD 48/1973/362–363)."
     },
     {
-      "gas": "II, 77–78 [PDF 92–93 / TR 76–77]",
+      "gas": "II, 77–78",
       "bolum": "Şiir — Başka Derlemeler",
       "icerik": "12. sıra: K. el-Envâr ve mehâsini'l-eş‘âr, 20 konu başlığı dökümü, O. Rescher (RSO 4/1911–19/706–707), M. Yûsuf (RAAD 48/1973/359–370), yazma: Saray III. Ahmet 2392 (205 vr., h. 639, Fihr. maht. I, 429)."
     },
     {
-      "gas": "II, 475–476 [PDF 482 / TR 466]",
+      "gas": "II, 475–476",
       "bolum": "Şiir — Dîkü'l-Cinn el-Hımsî",
       "icerik": "Dîkü'l-Cinn'in Dîvân'ının eş-Şimşâtî tarafından düzenlenmesi (RAAD 48/1973/363) ve K. el-Envâr ve mehâsini'l-eş‘âr'da korunan şiir fragmanları (a.g.e., s. 369)."
     },
     {
-      "gas": "II, 478 [PDF 484 / TR 468]",
+      "gas": "II, 478",
       "bolum": "Şiir — Ebû Nadle Mühelhil b. Yemût eş-Şâmî",
       "icerik": "eş-Şimşâtî'nin R. tete‘allak bi-Ebî Nadle ve R. Nakdi şi‘ri Ebî Nadle ve şi‘ri'n-Nâmî ve'l-hukm beynehümâ adlı eserleri (RAAD 48/1973/363)."
     },
     {
-      "gas": "II, 504 [PDF 510 / TR 494]",
+      "gas": "II, 504",
       "bolum": "Şiir — en-Nâmî",
       "icerik": "eş-Şimşâtî'nin R. Nakdi şi‘ri Ebî Nadle ve şi‘ri'n-Nâmî ve'l-hukm beynehümâ eseri ile K. el-Envâr'da korunan en-Nâmî fragmanları (RAAD 48/1973/363, 369)."
     },
     {
-      "gas": "II, 520 [PDF 526 / TR 510]",
+      "gas": "II, 520",
       "bolum": "Şiir — Abbâsî Dönemi (Sayfa Başı)",
       "icerik": "Önceki sayfada yer alan şairin beyitlerinin eş-Şimşâtî'nin K. el-Envâr ve mehâsini'l-eş‘âr'ında yer aldığı bilgisi (şairin adı s. 519 taramada yok)."
     },
     {
-      "gas": "II, 545–546 [PDF 550–551 / TR 534–535]",
+      "gas": "II, 545–546",
       "bolum": "Şiir — Ebû Nüvâs",
       "icerik": "7. sıra: Ebû Nüvâs hakkında ahbâr kitabı ve üç başlık varyantı (K. Ahbâri Ebî Nüvâs..., K. Fadli Ebî Nüvâs..., K. Tafdîli Ebî Nüvâs ‘alâ Ebî Temmâm); mehâsin ve mesâvî literatürü içinde anılması (s. 546)."
     },
     {
-      "gas": "II, 553–554 [PDF 558–559 / TR 542–543]",
+      "gas": "II, 553–554",
       "bolum": "Şiir — Ebû Temmâm",
       "icerik": "Ahbâr 3. sıra: K. Ahbâri Ebî Temmâm ve'l-muhtâr min şi‘rihî (7./13. yy. Halep, P. Sbath no. 40) ile el-Bağdâdî nisbesi; tenkit/karşılaştırma 10. sıra: Tafdîlü Ebî Nüvâs ‘alâ Ebî Temmâm (s. 554)."
     },
     {
-      "gas": "II, 566 [PDF 571 / TR 555]",
+      "gas": "II, 566",
       "bolum": "Şiir — en-Nâşi' el-Ekber",
       "icerik": "Nazmi'n-nesebi'ş-şerîfi'n-nebevî fragmanlarının eş-Şimşâtî'nin K. el-Envâr ve mehâsini'l-eş‘âr eserinde yer alması (en-Nâşi' el-Asğar ile karışma ihtiyatıyla)."
     },
     {
-      "gas": "II, 653 [PDF 655 / TR 639]",
+      "gas": "II, 653",
       "bolum": "Şiir — Mısır Şairleri",
       "icerik": "Mısır'ın dîvânlı tanınmış şairlerinden birinin fragmanlarının yer aldığı kaynaklar arasında Şimşâtî, K. el-Envâr ve mehâsini'l-eş‘âr (M. Yûsuf, RAAD 48/1973/369)."
     },
@@ -1083,17 +1083,17 @@
       "icerik": "Alî b. Muhammed eş-Şimşâtî 68, 77, 475...; K. Fadli Ebî Nüvâs 545; Tafdîlü Ebî Nüvâs 545, 554; R. tete‘allak bi-Ebî Nadle 477; ve'l-hukm beynehümâ 471; mehâsinihi 545; şi‘rihi 553."
     },
     {
-      "gas": "VII, 27–28 [PDF 44 / TR 24] & Dizin [PDF 400, 411, 422]",
+      "gas": "VII, 27–28 & Dizin [PDF 400, 411, 422]",
       "bolum": "Astroloji — Astroloji Tartışmaları",
       "icerik": "9. sıra: R. fî İbtâl ahkâmi'n-nücûm (Necâşî?, 201; İbn Tâvûs, Ferecü'l-mehmûm 123 tahmini: gezegenlerin konumu...); şahıs ve eser dizininde s. 27 atfı."
     },
     {
-      "gas": "VIII, 56 [PDF 70 / TR 52]",
+      "gas": "VIII, 56",
       "bolum": "Sözlükbilim — K. el-‘Ayn Çalışmaları",
       "icerik": "15. sıra: K. el-‘Ayn'ın kullanılmayan kelimeler, referans dizeler ve tekrarlar dışarıda bırakılarak eş-Şimşâtî tarafından düzenlenmesi (günümüze ulaşmamıştır, bkz. s. 183)."
     },
     {
-      "gas": "VIII, 100 [PDF 109 / TR 91]",
+      "gas": "VIII, 100",
       "bolum": "Sözlükbilim — ez-Zeccâc",
       "icerik": "ez-Zeccâc'ın el-Mu’âhezât ‘ale'l-Fasîh li-Sa‘leb eserinin eş-Şimşâtî'nin K. en-Nüzeh (et-Tenezzüh) ve'l-ibtihâc muhtasarı sayesinde Yâkût (İrşâd I, 51–55), Süyûtî (Eşbâh IV, 123–126), Escorial 772/3, Berlin 6933, 8506/29, Leiden Or. 2517 ve Kahire nahv 21 ş'de korunması."
     },
@@ -1103,12 +1103,12 @@
       "icerik": "Gövde s. 182–183 taramada yok; Dizinlerde: eş-Şimşâtî 182–183; ‘Amelü K. el-‘Ayn 183, 55; K. Garîb el-Kur’ân 183; K. Mâ teşâbehet mebânîhi 183; K. el-Müselles (es-sahîh) 183; K. en-Nüzeh / et-Tenezzüh 99."
     },
     {
-      "gas": "IX, 183 [PDF 184 / TR 168] & Ek [PDF 261] & Dizin [PDF 341–389]",
+      "gas": "IX, 183 & Ek [PDF 261] & Dizin [PDF 341–389]",
       "bolum": "Dilbilgisi — Irak / Bağdat & GAS II Eki",
       "icerik": "Ana Gramer Maddesi (ö. 394/1004 sonrası): K. el-Mücrî fi'n-nahv (Necâşî 201) ve R. fi'r-Redd ‘alâ men hatta’e Ebâ Sa‘îd es-Sîrâfî (Necâşî 202); PDF 261'de K. el-Envâr neşirleri (1976, 1977–1978); Dizinde ayrıca K. el-Maksûr ve'l-memdûd ve K. el-Müzekker ve'l-mü’ennes."
     },
     {
-      "gas": "XIV, 29, 439 [PDF 48, 404 / TR 32, 388]",
+      "gas": "XIV, 29, 439",
       "bolum": "Beşerî Coğrafya I — Manastır Kitapları & İbnü'l-Adîm Kaynakları",
       "icerik": "Bağdatlı sözlük yazarları ve edipler arasında manastır kitabı müellifi olarak zikri (s. 29) ve İbnü'l-Adîm'in yararlandığı kayıp coğrafya kaynakları arasında K. ed-Deyre / K. ed-Diyârât'ın anılması (s. 439)."
     },
@@ -1123,7 +1123,7 @@
       "icerik": "Tam biyografi, Fırat yakını Ermeni bölgesi kökeni, müderrislik, Musul'da Ebû Tağlib himayesi, Bağdat ve Vâsıt yaşamı, 394/1004 Vâsıt kaydı, en-Necâşî hocalığı, klasik ve modern kaynaklar, hocaları/kaynakları, 8 edebî + 2 nesir eseri ve oğlu Ebü'l-Feth el-Hasan (dn. 1)."
     },
     {
-      "gas": "XVII, 259 [PDF 259 / TR 245] & İndeksler [PDF 315–445]",
+      "gas": "XVII, 259 & İndeksler [PDF 315–445]",
       "bolum": "Edebiyat II — K. el-Menâkıb ve'l-mesâlib & Şahıs/Eser Dizinleri",
       "icerik": "ez-Zemkedî (?) tarafından eş-Şimşâtî hakkında hiciv mısraları yazıldığı (vr. 88a); XVII İndekslerinde XVI, 357–359 atıflarıyla oğlu el-Hasan, Dîvânü Dîki'l-Cinn, Ebyât el-me‘ânî, et-Tenezzüh, K. Ahbâr Ebî Temmâm, K. el-Envâr, K. el-Muvessak (XVI, 359), K. el-Vâdıh (XVI, 359), K. Muhtasar fıkhı ehli'l-beyt ve başı kesik XVI, 358 kaydı."
     }

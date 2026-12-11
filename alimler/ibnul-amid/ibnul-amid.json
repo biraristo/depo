@@ -47,7 +47,7 @@
         "bolge": "Irak",
         "rol": "Öğretim ve inşâ ilişkileri merkezi: [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın Ahmed b. Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürmek üzere gittiği şehir; ayrıca bir öğrencisinin hocası İbnü'l-‘Amîd için H. 347 yılı Bağdat gezisini konu alan *er-Rûznâmece* adlı edebî günlüğü kaleme aldığı çevre (GAS XVI, 397'deki fennî nesir değerlendirmesi de bu akımın Bağdat kaleminde başlayıp İran saraylarına yayıldığını belirtir)",
         "donem": "H. 347 / 4./10. yüzyıl ortası",
-        "gas": "GAS VIII, 206; XVI, 397, 462 (PDF 441)"
+        "gas": "GAS VIII, 206; XVI, 397, 462"
       }
     ],
     "seyahat_rotasi": [
@@ -55,7 +55,7 @@
         "sira": 1,
         "sehir": "Bağdat",
         "bolge": "Irak",
-        "aciklama": "[[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın İbn Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürdüğü merkez (GAS VIII, 206); ayrıca H. 347 yılında öğrencisinin İbnü'l-‘Amîd için *er-Rûznâmece* günlüğünü yazdığı Bağdat gezisi bağlamı (GAS XVI, PDF 441) ve fennî nesrin Bağdat kaleminden İran'a açılış zemini (GAS XVI, 397).",
+        "aciklama": "[[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın İbn Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürdüğü merkez (GAS VIII, 206); ayrıca H. 347 yılında öğrencisinin İbnü'l-‘Amîd için *er-Rûznâmece* günlüğünü yazdığı Bağdat gezisi bağlamı (GAS XVI, 461–462) ve fennî nesrin Bağdat kaleminden İran'a açılış zemini (GAS XVI, 397).",
         "gas": "GAS VIII, 206; XVI, 397, PDF 441"
       },
       {
@@ -115,7 +115,7 @@
       "baslik": "Fennî Nesir (*et-Taṣnî‘*) Akımının Kurucusu",
       "deger": "‘Abdülhamîd–İbnü'l-‘Amîd Çizgisi",
       "ozet": "[[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte Bağdat kaleminden İran saraylarına yayılan kafiyeli ve figürlü fennî nesir akımının ilk temsilcisi sayıldı; *Yetîme* III, 158'de risale sanatının onunla zirveye ulaştığı/sona erdiği kaydedildi.",
-      "gas": "GAS XVI, 397 (TR 358), 404 (TR 364)"
+      "gas": "GAS XVI, 397, 404"
     },
     {
       "baslik": "Rey Astronomi Rasatları ve Öklid Himayesi",
@@ -133,8 +133,8 @@
   "biyografi": [
     "Tam adı **Ebü'l-Fadl Muhammed b. el-Hüseyn el-‘Amîd b. Muhammed el-Kâtib** olan İbnü'l-‘Amîd (ö. **360/970** [GAS II, 636; VII, 278; XVI, 397] veya **360/971** [GAS V, 300]), Büveyhî hükümdarı **Rüknüddevle**'nin (d. 284/897, ö. 366/976) veziri, kâtib, edîb, şair, astronom, meteorolog, fizikçi ve felsefeci olarak 4./10. yüzyıl İslam bilim ve edebiyat tarihinde müstesna bir konum edinmiştir (GAS II, 636; VII, 278). GAS metinlerinde doğum tarihi ve doğum yeri zikredilmemekte; buna karşılık siyasî ve ilmî etkinliğinin özellikle **İran** coğrafyasında —başta **Rey** ve **Errecân** olmak üzere— ve **Bağdat** ilim-inşâ çevresiyle bağlantılı olarak yoğunlaştığı görülmektedir (GAS II, 485, 595, 636; VII, 278; VIII, 206; XVI, 292, 397).",
     "Vezirlik görevi sırasında Büveyhî sarayları etrafında güçlü bir ilmî ve edebî himaye halkası oluşturan İbnü'l-‘Amîd, Rey'de bizzat astronomik gözlemler yapmış ve astronomları **H. 349 yılının Şa‘bân ayının ikinci cumartesi gününde** öğle güneşi yüksekliğini ölçmekle görevlendirmiştir ([[el-biruni|el-Bîrûnî]], *Tahdîd*, s. 98, 119; GAS VII, 278). Bilim himayesi matematik alanına da uzanmış; 4./10. yüzyılın ilk yarısında yaşadığı tahmin edilen matematikçi **Ebû Yûsuf Ya‘kûb b. Muhammed er-Râzî**, doğrudan İbnü'l-‘Amîd'in talimatıyla Öklid'in *Elementler* eserinin onuncu kitabını şerh etmiştir (*Tefsîrü'l-makâleti'l-‘âşire li-kitâbi Uklîdis*; GAS V, 300). Ayrıca Büveyhî emîri **‘Adudüddevle**'nin huzurunda gündeme gelen fizikî ve meteorolojik sorular üzerine *er-Resâ’ilü'l-‘Amîdiyye* / *el-Mesâ’ilü't-tabî‘iyye* derlemesinde ayrıntılı bilimsel yanıtlar kaleme almıştır (GAS VII, 278–283).",
-    "İbnü'l-‘Amîd'in edebî ve bürokratik çevresi dönemin en seçkin şair, edîb ve dilcilerini bir araya getirmiştir. Ünlü şair **el-Mütenebbî**, 350/962'de Kûfe'ye ve 351/962–354/965 arasında Bağdat'a geçtikten sonra 354/965 yazında Şiraz'daki ‘Adudüddevle'nin yanına gitmeden önce Güney İran bölgesindeki **Errecân**'a Büveyhî veziri İbnü'l-‘Amîd'in yanına gitmiştir (GAS II, 485). Şair **İbn Nübâte es-Sa‘dî** (327/939–405/1015) de zaman zaman Halep'te Seyfüddevle'nin, İran'da ise İbnü'l-‘Amîd ile [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın yanında yaşamıştır (GAS II, 595). Basralı edîb **Ebû Abdullâh en-Nemerî** (ö. 385/995) Rey'e giderek İbnü'l-‘Amîd tarafından himaye edilmiş (GAS XVI, 292); gramerci, edebiyatçı ve tarihçi **Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî** (ö. 350/961 civarı) ise İbnü'l-‘Amîd'in ailesine katılıp ona hitaben 100 varaklık şiir formunda bir risale yazmış, akrabası **Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî** de (bkz. GAS VI, 207) keza onun hizmetinde bulunmuştur (GAS VIII, 197). Edîb, mantıkçı ve geometrici **Ebû Muhammed ‘Abdürrezzâk b. el-Hüseyn (el-Hasan) el-Bağdâdî** (ö. ~400/1010) ise vezir İbnü'l-‘Amîd'in musahibi olmuş, kendisine [[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin *Mesâlib* (s. 423–427) eserinde yer alan bir risale göndermiş ve hamisi öldükten sonra Horasan'a göç ederek Buhara'ya yerleşmiştir (GAS XVI, PDF 449 / TR 425).",
-    "Eğitim ve devlet bürokrasisi bakımından İbnü'l-‘Amîd'in en önemli halefi **[[es-sahib-b-abbad|es-Sâhib b. Abbâd]]** (324/936 veya 326–385/995) olmuştur: İsmâ‘îl b. Abbâd, babasından ilk derslerini aldıktan sonra **[[ibn-faris|Ahmed b. Fâris]]** ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürdüğü Bağdat'a gitmiş, İbnü'l-‘Amîd'in yanında kâtip olarak çalışmış, ardından Mü’eyyedüddevle'nin kâtibi ve son olarak Vezir İbnü'l-‘Amîd'in halefi olmuştur (GAS VIII, 206). Ayrıca bir öğrencisi H. 347 yılında yaptığı Bağdat gezisinin edebî günlüğünü (*er-Rûznâmece* veya *Rûznâmec*) hocası İbnü'l-‘Amîd için seyahatname biçiminde kaleme almış (GAS XVI, PDF 441 / TR 417); **Kâbûs Veşmgîr**'in de kendisine 4 risale gönderdiği el-Yezdâdî'nin *Kemâlü'l-belâğa* derlemesinden bilinmektedir (GAS XVI, PDF 450 / TR 426). İbnü'l-‘Amîd 360/970'te (GAS V, 300'e göre 360/971'de) vefat ettiğinde, vezirliği oğlu **Ebü'l-Feth ‘Alî b. Muhammed b. el-‘Amîd Zü'l-Kifâyeteyn** (ö. 366/977) devralmıştır (GAS II, 636)."
+    "İbnü'l-‘Amîd'in edebî ve bürokratik çevresi dönemin en seçkin şair, edîb ve dilcilerini bir araya getirmiştir. Ünlü şair **el-Mütenebbî**, 350/962'de Kûfe'ye ve 351/962–354/965 arasında Bağdat'a geçtikten sonra 354/965 yazında Şiraz'daki ‘Adudüddevle'nin yanına gitmeden önce Güney İran bölgesindeki **Errecân**'a Büveyhî veziri İbnü'l-‘Amîd'in yanına gitmiştir (GAS II, 485). Şair **İbn Nübâte es-Sa‘dî** (327/939–405/1015) de zaman zaman Halep'te Seyfüddevle'nin, İran'da ise İbnü'l-‘Amîd ile [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın yanında yaşamıştır (GAS II, 595). Basralı edîb **Ebû Abdullâh en-Nemerî** (ö. 385/995) Rey'e giderek İbnü'l-‘Amîd tarafından himaye edilmiş (GAS XVI, 292); gramerci, edebiyatçı ve tarihçi **Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî** (ö. 350/961 civarı) ise İbnü'l-‘Amîd'in ailesine katılıp ona hitaben 100 varaklık şiir formunda bir risale yazmış, akrabası **Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî** de (bkz. GAS VI, 207) keza onun hizmetinde bulunmuştur (GAS VIII, 197). Edîb, mantıkçı ve geometrici **Ebû Muhammed ‘Abdürrezzâk b. el-Hüseyn (el-Hasan) el-Bağdâdî** (ö. ~400/1010) ise vezir İbnü'l-‘Amîd'in musahibi olmuş, kendisine [[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin *Mesâlib* (s. 423–427) eserinde yer alan bir risale göndermiş ve hamisi öldükten sonra Horasan'a göç ederek Buhara'ya yerleşmiştir (GAS XVI, 469–471 / TR 425).",
+    "Eğitim ve devlet bürokrasisi bakımından İbnü'l-‘Amîd'in en önemli halefi **[[es-sahib-b-abbad|es-Sâhib b. Abbâd]]** (324/936 veya 326–385/995) olmuştur: İsmâ‘îl b. Abbâd, babasından ilk derslerini aldıktan sonra **[[ibn-faris|Ahmed b. Fâris]]** ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürdüğü Bağdat'a gitmiş, İbnü'l-‘Amîd'in yanında kâtip olarak çalışmış, ardından Mü’eyyedüddevle'nin kâtibi ve son olarak Vezir İbnü'l-‘Amîd'in halefi olmuştur (GAS VIII, 206). Ayrıca bir öğrencisi H. 347 yılında yaptığı Bağdat gezisinin edebî günlüğünü (*er-Rûznâmece* veya *Rûznâmec*) hocası İbnü'l-‘Amîd için seyahatname biçiminde kaleme almış (GAS XVI, 461–462 / TR 417); **Kâbûs Veşmgîr**'in de kendisine 4 risale gönderdiği el-Yezdâdî'nin *Kemâlü'l-belâğa* derlemesinden bilinmektedir (GAS XVI, 471–472 / TR 426). İbnü'l-‘Amîd 360/970'te (GAS V, 300'e göre 360/971'de) vefat ettiğinde, vezirliği oğlu **Ebü'l-Feth ‘Alî b. Muhammed b. el-‘Amîd Zü'l-Kifâyeteyn** (ö. 366/977) devralmıştır (GAS II, 636)."
   ],
   "ilmi_sahsiyet": [
     "Fuat Sezgin, doğa bilimleri yazılarının günümüze ulaşan çok kısıtlı kalıntılarında dahi İbnü'l-‘Amîd'in karşımıza **meteorolog, fizikçi ve felsefeci** olarak çıktığını vurgular (GAS VII, 278). Doğa olaylarını incelerken olguların doğrudan işleyen yakın etkin nedeni (*el-‘illetü'l-fâ‘iletü'l-karîbe*) ile ilâhî irade (*meşî’et Allâh*) olan nihai nedeni (*el-‘illetü'l-kusvâ*) ayırması ve ayrıca maddeyi *el-‘illetü's-sâniye* (ikinci neden) olarak tanımlaması, onun doğa felsefesindeki kavramsal disiplinini gösterir (GAS VII, 279). Hacimlerin sıcaklığa bağlı olarak küçüldüğünü bilmesine karşın bunu bir fizik yasası olarak formüle etmemesi ise Sezgin'in gözlemlediği tarihsel sınır olarak kayda geçirilir (GAS VII, 279).",
@@ -248,7 +248,7 @@
       "oncul": "‘Abdülhamîd el-Kâtib'in kurduğu erken dönem risale ve kitabet üslubu",
       "katki": "[[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte 4./10. yy. ikinci yarısında dil figürleri ve kafiyeli nesri (seci) öne çıkaran *et-taṣnî‘* akımını Bağdat'tan İran saraylarına taşıması",
       "modern": "Öğrencisi ve halefi [[es-sahib-b-abbad|es-Sâhib b. Abbâd]] ve sonraki İran/Horasan inşâ kalemleri; *Yetîme* III, 158 değerlendirmesi",
-      "gas": "GAS XVI, 397 (TR 358), 404 (TR 364)"
+      "gas": "GAS XVI, 397, 404"
     }
   ],
   "harita_belge": [],
@@ -287,7 +287,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Fennî Nesir (İnşâ)",
       "ozet": "4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp hızla İran'daki emîr saraylarına ulaşan dil figürlü ve kafiyeli Arapça fennî nesir (*et-taṣnî‘*) akımının İbnü'l-‘Amîd ile birlikte ilk iki temsilcisinden biridir.",
-      "gas": "GAS XVI, 397 (TR 358)"
+      "gas": "GAS XVI, 397"
     },
     {
       "hedef": "es-sealibi",
@@ -296,7 +296,7 @@
       "kategori": "islam-etki",
       "alan": "Şiir & İnşâ Tarihi",
       "ozet": "*Yetîme* (III, 158–185) adlı eserinde İbnü'l-‘Amîd'in şiir fragmanlarını muhafaza etmiş ve risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği değerlendirmesini nakletmiştir (III, 158).",
-      "gas": "GAS II, 636; XVI, 404 (TR 364)"
+      "gas": "GAS II, 636; XVI, 404"
     },
     {
       "hedef": "ibn-faris",
@@ -314,7 +314,7 @@
       "kategori": "islam-etki",
       "alan": "Edebiyat & Tarih",
       "ozet": "*Mesâlib* (s. 423–427) adlı eserinde, İbnü'l-‘Amîd'in musahibi Ebû Muhammed Abdürrezzâk el-Bağdâdî'nin İbnü'l-‘Amîd'e gönderdiği risaleyi aktarmıştır.",
-      "gas": "GAS XVI, PDF 449 (TR 425)"
+      "gas": "GAS XVI, 469–471"
     },
     {
       "hedef": "ebul-feth-ibnul-amid",
@@ -368,7 +368,7 @@
       "kategori": "oncul",
       "alan": "İnşâ & Risale Üslubu",
       "ozet": "*Yetîme* III, 158'deki geleneksel değerlendirmeye göre Arapça risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği söylenir.",
-      "gas": "GAS XVI, 404 (TR 364)"
+      "gas": "GAS XVI, 404"
     },
     {
       "hedef": "el-mutenebbi",
@@ -440,7 +440,7 @@
       "kategori": "aile-ogrenci",
       "alan": "Edebiyat, Mantık & Geometri",
       "ozet": "Vezir İbnü'l-‘Amîd'in musahibi olmuş, et-Tevhîdî'nin *Mesâlib* (s. 423–427) eserinde yer alan bir risaleyi İbnü'l-‘Amîd'e göndermiş ve hamisi öldükten sonra Horasan'a göç ederek Buhara'ya yerleşmiştir.",
-      "gas": "GAS XVI, PDF 449 (TR 425)"
+      "gas": "GAS XVI, 469–471"
     },
     {
       "hedef": "kabus-b-vesmgir",
@@ -449,7 +449,7 @@
       "kategori": "aile-ogrenci",
       "alan": "İnşâ & Edebiyat",
       "ozet": "Abdurrahmân b. Alî el-Yezdâdî'nin (633/1236'dan önce) *Kemâlü'l-belâğa* derlemesinde yer alan yazıları arasında Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risale bulunmaktadır.",
-      "gas": "GAS XVI, PDF 450 (TR 426)"
+      "gas": "GAS XVI, 471–472"
     }
   ],
   "eserler": [
@@ -528,7 +528,7 @@
       "ozet": "GAS XVII Kitaplar İndeksi'nde (PDF 427 / TR 413) `K. el-Müzehheb fi'l-belâğât (İbnü'l-ʿAmîd)` kaydıyla geçmektedir. Tarama dosyasında GAS XVI, 455–458 ve XVII, 176, 178 gövde sayfaları yer almadığından eserin nüsha veya neşir durumu bu taramadan doğrulanamamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XVII, PDF 427 (TR 413)"
+      "gas": "GAS XVII, PDF 427"
     },
     {
       "no": 7,
@@ -598,7 +598,7 @@
       "ozet": "Sefer meşakkatine dair olduğu görülen, GAS XVII İndeksi'nde (PDF 384 / TR 279) İbnü'l-‘Amîd kaydıyla geçen risale başlığı parçasıdır; ilgili gövde metni tarama dosyasında yer almamaktadır.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XVII, PDF 384 (TR 279)"
+      "gas": "GAS XVII, PDF 384"
     }
   ],
   "nusha_dagilimi": [
@@ -623,7 +623,7 @@
         "eser": "es-Se‘âlibî (ö. 429/1038), Yetîmetü'd-dehr III, 158–185",
         "nitelik": "Şiir İktibası & Üslup Değerlendirmesi",
         "bilgi": "İbnü'l-‘Amîd'in şiir fragmanlarının başlıca kaynağı ve risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği (III, 158) yargısı.",
-        "gas": "GAS II, 636; XVI, 404 (TR 364)"
+        "gas": "GAS II, 636; XVI, 404"
       },
       {
         "eser": "el-Bîrûnî (ö. 440/1048), Tahdîd nihâyâti'l-emâkin, s. 48, 58, 60, 98, 119; el-Kânûnü'l-Mes‘ûdî, s. 364",
@@ -677,13 +677,13 @@
         "eser": "Ebû Hayyân et-Tevhîdî (ö. 414/1023), Mesâlib [Ahlâku'l-vezîreyn], s. 423–427",
         "nitelik": "Tarih & İnşâ Kaynağı",
         "bilgi": "Musahibi Ebû Muhammed Abdürrezzâk el-Bağdâdî'nin İbnü'l-‘Amîd'e gönderdiği risale.",
-        "gas": "GAS XVI, PDF 449 (TR 425)"
+        "gas": "GAS XVI, 469–471"
       },
       {
         "eser": "Abdurrahmân b. Alî el-Yezdâdî (633/1236'dan önce), Kemâlü'l-belâğa",
         "nitelik": "İnşâ Derlemesi",
         "bilgi": "Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risaleyi içeren derleme (Bağdat Methaf 8749/1, Kahire Tal‘at edeb 4668, Dâr edeb 4904, Tahran Dânişkede-i Edebiyât c. 5).",
-        "gas": "GAS XVI, PDF 450 (TR 426)"
+        "gas": "GAS XVI, 471–472"
       },
       {
         "eser": "İbn Hallikân (ö. 681/1282), Vefeyâtü'l-a‘yân II, 74–79",
@@ -695,7 +695,7 @@
         "eser": "es-Safedî (ö. 764/1363), el-Vâfî bi'l-vefeyât II, 381–383; et-Tezkire es-Salâhiyye",
         "nitelik": "Biyografi & İktibas",
         "bilgi": "İbnü'l-‘Amîd biyografisi (*Vâfî*) ve hocası İbnü'l-‘Amîd için yazılan *er-Rûznâmece*'den metinler (*Tezkire*).",
-        "gas": "GAS VII, 282; XVI, PDF 441 (TR 417)"
+        "gas": "GAS VII, 282; XVI, 461–462"
       },
       {
         "eser": "Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî, Şiir Formunda Risâle (Tûsî, Fihrist 55; Necâşî, Ricâl 76)",
@@ -715,13 +715,13 @@
         "eser": "Nu‘mân el-A‘zamî ve Muhibbeddîn el-Hatîb (nşr.), Kemâlü'l-belâğa, Kahire 1341/1922",
         "dil": "Arapça",
         "konu": "Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risaleyi içeren el-Yezdâdî derlemesinin neşri",
-        "gas": "GAS XVI, PDF 450 (TR 426)"
+        "gas": "GAS XVI, 471–472"
       },
       {
         "eser": "M. H. Âl Yâsîn (der. ve nşr.), er-Rûznâmece, Bağdat 1958",
         "dil": "Arapça",
         "konu": "Öğrencisinin hocası İbnü'l-‘Amîd için H. 347 Bağdat gezisi hakkında yazdığı edebî günlüğün *Yetîme* ve Yâkût *İrşâd*'dan derlenmiş neşri",
-        "gas": "GAS XVI, PDF 441 (TR 417)"
+        "gas": "GAS XVI, 461–462"
       }
     ],
     "incelemeler": [
@@ -738,12 +738,12 @@
       {
         "eser": "Şevkî Dayf, el-Fen ve meẕâhibuhû fi'n-neṣri'l-‘arabî, Kahire 1960, s. 120 ve fennî nesir bölümü",
         "konu": "Arapça fennî nesir (*et-taṣnî‘ fi'l-hayâti'l-‘arabiyye*) akımında İbnü'l-‘Amîd'in öncü rolü ve erken risale üslubunun gelişimi",
-        "gas": "GAS XVI, PDF 382 (TR 358), PDF 388 (TR 364)"
+        "gas": "GAS XVI, 396–398, PDF 388"
       },
       {
         "eser": "Zekî Mübârek, en-Neṣrü'l-fennî I, 60",
         "konu": "Risale üslubunun ‘Abdülhamîd–İbnü'l-‘Amîd çizgisinden önce de Araplarda gelişim gösterdiği görüşü",
-        "gas": "GAS XVI, PDF 388 (TR 364)"
+        "gas": "GAS XVI, 403–404"
       },
       {
         "eser": "J. Röhr, Beiträge zur antiken Astrometeorologie, Philologus 83 (1928), s. 259–260",
@@ -753,7 +753,7 @@
       {
         "eser": "F. Krenkow, Mecelletü'l-Mecma‘i'l-‘İlmiyyi'l-‘Arabî (RAAD, Şam) 9 (1929), s. 690–691",
         "konu": "Hocası İbnü'l-‘Amîd için yazılan *er-Rûznâmece*'nin Safedî *et-Tezkire es-Salâhiyye*'deki metinleri",
-        "gas": "GAS XVI, PDF 441 (TR 417)"
+        "gas": "GAS XVI, 461–462"
       }
     ],
     "kataloglar": [
@@ -770,7 +770,7 @@
       {
         "eser": "U. en-Nakşebendî, el-Mevrid (Bağdat) IV, 1 (1975), s. 196; Kahire Kat. III², 306; Tahran Dânişkede-i Edebiyât Kat., s. 397–398",
         "kapsam": "Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e 4 risalesini içeren *Kemâlü'l-belâğa* yazmaları (Bağdat Methaf 8749/1, Kahire Tal‘at edeb 4668, Dâr edeb 4904, Tahran c. 5)",
-        "gas": "GAS XVI, PDF 450 (TR 426)"
+        "gas": "GAS XVI, 471–472"
       }
     ],
     "genel_tarihler": [
@@ -825,12 +825,12 @@
   ],
   "gas_dizin": [
     {
-      "gas": "II, 485 (PDF 491, TR 475)",
+      "gas": "II, 485",
       "bolum": "Şiir — Seyfüddevle ve Çevresi (el-Mütenebbî)",
       "icerik": "el-Mütenebbî'nin 351/962–354/965 Bağdat ikametinin ardından Güney İran'daki Errecân'a Büveyhî veziri İbnü'l-‘Amîd'in yanına, oradan 354/965 yazında Şiraz'a gitmesi."
     },
     {
-      "gas": "II, 595 (PDF 599, TR 583)",
+      "gas": "II, 595",
       "bolum": "Şiir — Bağdat ve Sâmerrâ (İbn Nübâte es-Sa‘dî)",
       "icerik": "İbn Nübâte es-Sa‘dî'nin zaman zaman Halep'te Seyfüddevle'nin ve İran'da İbnü'l-‘Amîd ile es-Sâhib b. Abbâd'ın yanında yaşaması."
     },
@@ -860,7 +860,7 @@
       "icerik": "`İbnü'l-ʿAmîd bkz. Muḥammed b. el-Ḥüseyn` (TR 385) ve `K. fî Binâ'i'l-müdun (İbnü'l-ʿAmîd) 282` (TR 398)."
     },
     {
-      "gas": "VIII, 197 (PDF 197, TR 179)",
+      "gas": "VIII, 197",
       "bolum": "Sözlükbilim — İbn Semeke el-Kummî",
       "icerik": "Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî'nin (ö. ~350/961) İbnü'l-‘Amîd'in ailesine katılması ve ona 100 varaklık şiir formunda *Risâle* yazması; akrabası Muhammed b. Alî b. Sa‘îd b. Semeke'nin (GAS VI, 207) İbnü'l-‘Amîd'in hizmetinde olması."
     },
@@ -870,12 +870,12 @@
       "icerik": "es-Sâhib b. Abbâd'ın Bağdat'ta Ahmed b. Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürmesi, İbnü'l-‘Amîd'in yanında kâtip olarak çalışması ve Vezir İbnü'l-‘Amîd'in halefi olması."
     },
     {
-      "gas": "IX, TR İndeks 337 (PDF 353)",
+      "gas": "IX, TR İndeks 337",
       "bolum": "Cilt IX İndeksler",
       "icerik": "`İbnü'l-ʿAmîd bkz. Muḥammed b. el-Ḥüseyn ...` (taramada Cilt IX gövde metni bulunmamaktadır)."
     },
     {
-      "gas": "XVI, 292 (PDF 288, TR 264)",
+      "gas": "XVI, 292",
       "bolum": "Edebiyat I — en-Nemerî",
       "icerik": "Basralı edîb Ebû Abdullâh en-Nemerî'nin (ö. 385/995) Rey'e giderek İbnü'l-‘Amîd tarafından himaye edilmesi."
     },
@@ -885,7 +885,7 @@
       "icerik": "Bağdat kaleminde başlayıp İran saraylarına yayılan *et-taṣnî‘* fennî nesir akımının Ebû İshâk es-Sâbi’ ile ilk temsilcisi olması (s. 397); risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği sözü ve Z. Mübârek / Ş. Dayf değerlendirmesi (s. 404)."
     },
     {
-      "gas": "XVI, 455–458, 462, 470–472 (PDF 16, 437, 441, 449, 450)",
+      "gas": "XVI, 455–458, 462, 470–472",
       "bolum": "Edebiyat I — İran Bölümü (Ana İnşâ Maddesi ve Çevre Kayıtları)",
       "icerik": "İçindekiler `5. İran` altında İbnü'l-‘Amîd (PDF 16); s. 457 üstbilgisi `<!-- üstbilgi: İBNÜ'L-'AMÎD -->` (PDF 437); hocası İbnü'l-‘Amîd için yazılan *er-Rûznâmece* (H. 347 Bağdat gezisi, PDF 441 / TR 417); musahibi Ebû Muhammed Abdürrezzâk el-Bağdâdî'nin ona gönderdiği risale (*Mesâlib* 423–427, PDF 449 / TR 425); Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risale (*Kemâlü'l-belâğa*, PDF 450 / TR 426)."
     },

@@ -2,7 +2,7 @@
 
 Bir aynada görüntünün nerede görüneceği, karanlık bir yere düşen tutulma görüntüsünün biçimi ve bir gezegen modelinin fiziksel olarak mümkün olup olmadığı, İbnü’l-Heysem’in geometri ile doğa araştırmasını buluşturduğu üç problemdir.
 
-Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir. “TR” Türkçe baskının basılı sayfasını, “PDF” görüntü sırasını belirtir. Ansiklopedi bölümleri, rivayetle bilinen başlıklar ve tartışmalı nispetler katalogda statüleriyle gösterilmiştir. Yazma dağılımı, bu maddede yer numarasıyla verilen tanıkları kapsar. Katkı başlıkları, GAS’ta izlenebilen araştırma konularını ve sonuçları gruplar. Yalnız başlığı bilinen veya nispeti tartışmalı eserlerin statüsü eser kataloğunda belirtilir.
+Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Ansiklopedi bölümleri, rivayetle bilinen başlıklar ve tartışmalı nispetler katalogda statüleriyle gösterilmiştir. Yazma dağılımı, bu maddede yer numarasıyla verilen tanıkları kapsar. Katkı başlıkları, GAS’ta izlenebilen araştırma konularını ve sonuçları gruplar. Yalnız başlığı bilinen veya nispeti tartışmalı eserlerin statüsü eser kataloğunda belirtilir.
 
 ## 1. Kimlik ve Temel Bilgiler
 
@@ -12,46 +12,46 @@ Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir.
 | Arapça | أبو علي الحسن بن الحسن بن الهيثم |
 | Batı kaynaklarında | Alhazen |
 | Doğum | Yaklaşık 354/965, Basra (GAS V, 358). |
-| Vefat | Kahire, yaklaşık 432/1041. Astronomi cildinde bu tarihten kısa süre sonra denir (V, TR s. 319 ve VI, TR s. 216). |
+| Vefat | Kahire, yaklaşık 432/1041. Astronomi cildinde bu tarihten kısa süre sonra denir (V, 358–359 ve VI, 250–251). |
 | Disiplinler | Geometri, Optik, Astronomi, Aritmetik, Matematiksel coğrafya, Meteoroloji, Doğa felsefesi |
 
 ## 2. Coğrafya, Şehirler ve Hareket Rotası
 
 **Basra** (Irak). Doğum ve ilk faaliyet merkezi. (GAS V, 358)
 
-**Kahire** (Mısır). Nil hakkındaki rivayet, istinsah faaliyeti ve ölüm yeri. (GAS V, 358 ve VI, TR s. 216)
+**Kahire** (Mısır). Nil hakkındaki rivayet, istinsah faaliyeti ve ölüm yeri. (GAS V, 358 ve VI, 250–251)
 
 ## 3. Adaş ve Nispet Uyarıları
 
 **Abdurrahman b. İshak İbnü’l-Heysem**. Tıp dizinindeki Havâssü’l-eşyâ kaydı bu isim altında yer alır. (GAS III, TR s. 411, PDF s. 433)
 
-**Ebû Alî Muhammed b. el-Hasan İbnü’l-Heysem**. Zooloji cildinde Aristoteles’in Kitâbü’l-Hayevân’ının telhisi bu adla kaydedilir. Ad biçimi matematik ana maddesindeki Hasan b. Hasan’dan farklıdır. Kişilerin özdeşliği burada açık bırakılmıştır. (GAS III, TR s. 309, PDF s. 331)
+**Ebû Alî Muhammed b. el-Hasan İbnü’l-Heysem**. Zooloji cildinde Aristoteles’in Kitâbü’l-Hayevân’ının telhisi bu adla kaydedilir. Ad biçimi matematik ana maddesindeki Hasan b. Hasan’dan farklıdır. Kişilerin özdeşliği burada açık bırakılmıştır. (GAS III, 351–352)
 
 **İbn Ebî Hayseme ve İbnü’l-Heysem el-Mervezî**. Hadis ve tarih dizinlerindeki ayrı kayıtlardır. İsim benzerliği optikçiye eser atfetmeye yetmez. (GAS I, PDF s. 216, 792, 838)
 
 ## 4. Öne Çıkan İlmî Katkılar
 
-**Küresel aynada yansıma noktası**. Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar. (GAS V, 358–360, TR s. 319–320)
+**Küresel aynada yansıma noktası**. Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar. (GAS V, 358–360)
 
-**Paraboloidin hacmi ve dördüncü kuvvetler**. Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. (GAS V, TR s. 39, 281, 319–320, 325)
+**Paraboloidin hacmi ve dördüncü kuvvetler**. Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. (GAS V, 43–44, 315–316, 358–360, 364–366)
 
-**Paralellik postulası ve dikdörtgen**. Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. (GAS V, TR s. 44, 47, 321, 329–330)
+**Paralellik postulası ve dikdörtgen**. Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. (GAS V, 49–50, 52–53, 360–361, 369–371)
 
-**Ay ışığı ve tutulma görüntüsü**. Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. (GAS VI, TR s. 218, 220–222)
+**Ay ışığı ve tutulma görüntüsü**. Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. (GAS VI, 253–258)
 
 ## 5. Biyografi
 
-Basra’da yaklaşık 354/965’te doğdu. Sezgin onun memleketinde yüksek bir göreve getirildiğini bildirir. Mısır’a geçişi hakkındaki en tanınmış anlatıyı ise İbnü’l-Kıftî’ye dayanarak verir. Rivayete göre Nil’in taşkınlarını düzene sokabileceği haberi Fâtımî halifesi Hâkim’e ulaşınca Mısır’a çağrıldı. Nehrin yukarı kesimlerini ve ilk çağlayanları gördüğünde tasarısını gerçekleştiremeyeceği sonucuna vardı. Bu anlatı, bir su yapısının inşa edilmiş olduğunu göstermez (GAS V, 358, TR s. 318–319).
+Basra’da yaklaşık 354/965’te doğdu. Sezgin onun memleketinde yüksek bir göreve getirildiğini bildirir. Mısır’a geçişi hakkındaki en tanınmış anlatıyı ise İbnü’l-Kıftî’ye dayanarak verir. Rivayete göre Nil’in taşkınlarını düzene sokabileceği haberi Fâtımî halifesi Hâkim’e ulaşınca Mısır’a çağrıldı. Nehrin yukarı kesimlerini ve ilk çağlayanları gördüğünde tasarısını gerçekleştiremeyeceği sonucuna vardı. Bu anlatı, bir su yapısının inşa edilmiş olduğunu göstermez (GAS V, 358).
 
-Kahire’de geçimini matematik kitapları ve başka metinler istinsah ederek sağladı. Buna maddi bir tanık da vardır. Apollonios’un Konika’sının Ayasofya 2762 numaralı nüshasını 415’te kendi eliyle kopyaladı. Aynı gelenekte Benû Mûsâ’nın bir önermesini incelediği risale ise kendi eseridir. Bir metinle müstensih, yorumcu veya müellif olarak kurduğu ilişkiler katalogda ayrı ayrı izlenebilir (GAS V, TR s. 122–125, 319, 331).
+Kahire’de geçimini matematik kitapları ve başka metinler istinsah ederek sağladı. Buna maddi bir tanık da vardır. Apollonios’un Konika’sının Ayasofya 2762 numaralı nüshasını 415’te kendi eliyle kopyaladı. Aynı gelenekte Benû Mûsâ’nın bir önermesini incelediği risale ise kendi eseridir. Bir metinle müstensih, yorumcu veya müellif olarak kurduğu ilişkiler katalogda ayrı ayrı izlenebilir (GAS V, 136–141, 358–359, 371–373).
 
-Eserlerinin bir bölümü bizzat düzenlediği listelerden bilinir. Sezgin astronomi cildinde 417/1026–27 ve 429/1038 tarihli fihristlerin İbn Ebî Usaybia aracılığıyla aktarıldığını belirtir. Bu iki tarih, sonraki biyografi derleyicilerinin geriye doğru yaptıkları bir tahminden daha yakın tanıklardır. Matematik cildi ölümünü Kahire’de 432/1041 civarına, astronomi cildi ise aynı tarihten kısa süre sonrasına yerleştirir (GAS V, TR s. 319, 331 ve VI, TR s. 216, 224).
+Eserlerinin bir bölümü bizzat düzenlediği listelerden bilinir. Sezgin astronomi cildinde 417/1026–27 ve 429/1038 tarihli fihristlerin İbn Ebî Usaybia aracılığıyla aktarıldığını belirtir. Bu iki tarih, sonraki biyografi derleyicilerinin geriye doğru yaptıkları bir tahminden daha yakın tanıklardır. Matematik cildi ölümünü Kahire’de 432/1041 civarına, astronomi cildi ise aynı tarihten kısa süre sonrasına yerleştirir (GAS V, 358–359, 371–373 ve VI, 250–251, 260–261).
 
 ## 6. İlmî Şahsiyet ve Yöntem
 
-Optik, onun için hangi niceliğin aranacağını belirleyen fiziksel problemler sunar. Küresel aynada yansıma noktası arandığında ışık kaynağı, göz ve ayna verilidir. Bilinmeyen, bu üç öğe arasındaki ilişkiyi sağlayan noktadır. Böylece aynayla ilgili bir soru koni kesitleri ve dördüncü dereceden bir denklemle ilişkilendirilebilir. Buna karşılık Ay ışığı ve tutulma üzerine çalışmalarında ışığın açıklıktan geçtikten sonra bir yüzeyde oluşturduğu görüntüyü sınar. İki araştırmada da geometrinin rolü farklıdır (GAS V, TR s. 319–320 ve VI, TR s. 218, 220–222).
+Optik, onun için hangi niceliğin aranacağını belirleyen fiziksel problemler sunar. Küresel aynada yansıma noktası arandığında ışık kaynağı, göz ve ayna verilidir. Bilinmeyen, bu üç öğe arasındaki ilişkiyi sağlayan noktadır. Böylece aynayla ilgili bir soru koni kesitleri ve dördüncü dereceden bir denklemle ilişkilendirilebilir. Buna karşılık Ay ışığı ve tutulma üzerine çalışmalarında ışığın açıklıktan geçtikten sonra bir yüzeyde oluşturduğu görüntüyü sınar. İki araştırmada da geometrinin rolü farklıdır (GAS V, 358–360 ve VI, 253–258).
 
-Batlamyus ile ilişkisi tek bir şerhe sığmaz. Mecistî’yi anlamak isteyenler için açıklamalar yazdı, bazı görünür çelişkileri çözdü ve başka bir eserinde modelin dayandığı varsayımlara itiraz etti. Sezgin’in katalogda ayırdığı Şerhu’l-Mecistî, Hallü şükûk ve eş-Şükûk alâ Batlamyûs bu üç ayrı amaca karşılık gelir. Bir başlığın yalnızca “Batlamyus eleştirisi” diye çevrilmesi, okurun üç ayrı metni aynı eser sanmasına yol açabilir (GAS VI, TR s. 218–219, 222–223).
+Batlamyus ile ilişkisi tek bir şerhe sığmaz. Mecistî’yi anlamak isteyenler için açıklamalar yazdı, bazı görünür çelişkileri çözdü ve başka bir eserinde modelin dayandığı varsayımlara itiraz etti. Sezgin’in katalogda ayırdığı Şerhu’l-Mecistî, Hallü şükûk ve eş-Şükûk alâ Batlamyûs bu üç ayrı amaca karşılık gelir. Bir başlığın yalnızca “Batlamyus eleştirisi” diye çevrilmesi, okurun üç ayrı metni aynı eser sanmasına yol açabilir (GAS VI, 253–255, 257–260).
 
 ## 7. Bilimsel Katkılar
 
@@ -69,7 +69,7 @@ Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna nokta
 
 **Sonraki etki** — Problema Alhazeni adıyla Barrow ve Huygens dâhil Avrupalı matematikçilerin ilgisini çekti.
 
-GAS V, TR s. 43, PDF s. 63 · GAS V, TR s. 319, PDF s. 339 · GAS V, TR s. 320, PDF s. 340
+GAS V, 47–49 · GAS V, 358–359 · GAS V, 359–360
 
 ### Paraboloidin hacmi ve dördüncü kuvvetler
 
@@ -85,7 +85,7 @@ Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme
 
 **Sonraki etki** — Suter risaleyi tercüme ederek önceki paraboloit hesaplarıyla karşılaştırdı.
 
-GAS V, TR s. 39, PDF s. 59 · GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 325, PDF s. 345
+GAS V, 43–44 · GAS V, 359–360 · GAS V, 364–366
 
 ### Paralellik postulası ve dikdörtgen
 
@@ -101,7 +101,7 @@ GAS V, TR s. 39, PDF s. 59 · GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 325, 
 
 **Sonraki etki** — Ömer Hayyâm bu yöntemi özellikle hareketin geometriye sokulması bakımından eleştirdi.
 
-GAS V, TR s. 44, PDF s. 64 · GAS V, TR s. 321, PDF s. 341
+GAS V, 49–50 · GAS V, 360–361
 
 ### Ay ışığı ve tutulma görüntüsü
 
@@ -117,7 +117,7 @@ Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini kar�
 
 **Sonraki etki** — Kemâleddin el-Fârisî tutulma üzerine metni yeniden ele aldı.
 
-GAS VI, TR s. 218, PDF s. 234 · GAS VI, TR s. 220, PDF s. 236 · GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 222, PDF s. 238
+GAS VI, 253–254 · GAS VI, 255–256 · GAS VI, 256–257 · GAS VI, 257–258
 
 ### Gezegen modellerinin fiziksel yorumu
 
@@ -131,9 +131,9 @@ Bir gezegenin konumunu hesaplamak ile aynı hareketi birbiriyle bağdaşan fizik
 
 **İhtiyat kaydı** — Bir risalesindeki eleştirinin bütün eserlerinde aynı biçimde tekrarlandığı varsayılamaz.
 
-**Sonraki etki** — Sezgin daha sonraki astronomlardan Harakî’nin bu araştırma doğrultusunu sürdürdüğünü bildirir. Hey’etü’l-âlem’in Kastilyaca ve Latinceye aktarılması ile Peurbach’ın gezegen teorisindeki karşılık için bkz. GAS VI, PDF s. 57–62, 232.
+**Sonraki etki** — Sezgin daha sonraki astronomlardan Harakî’nin bu araştırma doğrultusunu sürdürdüğünü bildirir. Hey’etü’l-âlem’in Kastilyaca ve Latinceye aktarılması ile Peurbach’ın gezegen teorisindeki karşılık için bkz. GAS VI, 47–54, 250–251.
 
-GAS VI, TR s. 216, PDF s. 232 · GAS VI, TR s. 217, PDF s. 233 · GAS VI, TR s. 218, PDF s. 234 · GAS VI, TR s. 219, PDF s. 235 · GAS VI, TR s. 224, PDF s. 240
+GAS VI, 250–251 · GAS VI, 251–253 · GAS VI, 253–254 · GAS VI, 254–255 · GAS VI, 260–261
 
 ### Gökkuşağı, hale ve ışığın yayılma süresi
 
@@ -149,7 +149,7 @@ Gökkuşağı ile hale üzerine çalışırken [[ibn-sina|İbn Sînâ]]’nın a
 
 **Sonraki etki** — Kemâleddin el-Fârisî kimi noktaları doğrulayıp kimilerini eleştirmiştir.
 
-GAS VII, TR s. 182, PDF s. 202 · GAS VII, TR s. 250, PDF s. 270 · GAS VII, TR s. 251, PDF s. 271
+GAS VII, 208–209 · GAS VII, 287–288 · GAS VII, 288–289
 
 ### Kıble ve kutup yüksekliğinin tayini
 
@@ -165,7 +165,7 @@ Bir şehrin kıble yönü ile yerel kutup yüksekliği ayrı problemlerdir. Kıb
 
 **Sonraki etki** — XI. ciltte kutup yüksekliğini belirleme yöntemi daha sonraki ölçüm yöntemleriyle birlikte anılır.
 
-GAS V, TR s. 322, PDF s. 342 · GAS V, TR s. 326, PDF s. 346 · GAS V, TR s. 327, PDF s. 347 · GAS XI, TR s. 176, PDF s. 190 · GAS XIII, TR s. 274, PDF s. 288
+GAS V, 361–362 · GAS V, 366–367 · GAS V, 367–368 · GAS XI, 188–190 · GAS XIII, 284–286
 
 ### Küreyi bölme probleminin koni kesitleriyle çözümü
 
@@ -181,7 +181,7 @@ Arşimet’in küre ve silindirler kitabından gelen ve üçüncü dereceden bir
 
 **Sonraki etki** — Sezgin, Jordanus’un küreyi bölme çalışmasında Menâzır’dan yararlandığını da kaydeder.
 
-GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 330, PDF s. 350 · GAS V, TR s. 221, PDF s. 241
+GAS V, 359–360 · GAS V, 370–371 · GAS V, 248–249
 
 ### Orantının iki tanımı arasındaki bağı incelemek
 
@@ -197,7 +197,7 @@ Orantı öğretisinde kullanılan iki tanımın birbiriyle nasıl ilişkilendiri
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 330, PDF s. 350
+GAS V, 359–360 · GAS V, 370–371
 
 ### Belirli kalanlar veren sayıların genel çözümü
 
@@ -213,7 +213,7 @@ Yediye tam bölünen ve ikiden altıya kadarki bölenlerin her birine bölündü
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 321, PDF s. 341 · GAS V, TR s. 326, PDF s. 346 · GAS V, TR s. 327, PDF s. 347
+GAS V, 360–361 · GAS V, 366–367 · GAS V, 367–368
 
 ### Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek
 
@@ -229,7 +229,7 @@ Bir noktadan geçen doğrunun iki kesişim noktası arasında verilen uzunluğu 
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 322, PDF s. 342 · GAS V, TR s. 327, PDF s. 347
+GAS V, 361–362 · GAS V, 367–368
 
 ### İzoperimetrik şekiller ve düzgün çokgenlerin alanı
 
@@ -245,7 +245,7 @@ Daire ve kürenin eşit çevre ya da eşit yüzey koşulu altındaki en büyük 
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 322, PDF s. 342 · GAS V, TR s. 326, PDF s. 346
+GAS V, 361–362 · GAS V, 366–367
 
 ### Kiriş hesabını üçgenin yüksekliği ve çevrel çemberi üzerinden kurmak
 
@@ -261,7 +261,7 @@ Batlamyus’un kiriş hesabını, üçgenin iki kenarı a ve b, üçüncü kenar
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 323, PDF s. 343
+GAS V, 362–363
 
 ### Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı
 
@@ -277,7 +277,7 @@ Eşkenar üçgende herhangi bir iç noktadan kenarlara indirilen üç dikmenin t
 
 **Sonraki etki** — Çalışma bu önermenin erken modern dönemde Van Schooten’e mal edilmesini düzeltir.
 
-GAS V, TR s. 323, PDF s. 343 · GAS V, TR s. 324, PDF s. 344 · GAS V, TR s. 326, PDF s. 346
+GAS V, 362–363 · GAS V, 363–364 · GAS V, 366–367
 
 ### Hipokrat hilalleri ve dairenin kareleştirilebilirliği
 
@@ -293,7 +293,7 @@ Hilal biçimli alanların kareleştirilmesini ayrı bir araştırmada işledi. D
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 325, PDF s. 345 · GAS V, TR s. 69, PDF s. 89
+GAS V, 364–366 · GAS V, 76–77
 
 ### Verilen büyüklükler, analiz ve sentez
 
@@ -309,7 +309,7 @@ Bir problemin verilerini ve bunlardan çıkarılabilecek sonuçları iki kitapta
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 327, PDF s. 347 · GAS V, TR s. 328, PDF s. 348
+GAS V, 367–368 · GAS V, 368–369
 
 ### Ortak alım problemlerinde işlem sırasının ispatı
 
@@ -325,13 +325,13 @@ Tek başına parası yetmeyen alıcıların birbirinden belli miktarlar ödünç
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 328, PDF s. 348 · GAS V, TR s. 329, PDF s. 349
+GAS V, 368–369 · GAS V, 369–370
 
 ### Verilen alan ve kenar koşullarından üçgeni belirlemek
 
 *Kenar toplamı, kenar ve alandan üçgenin belirlenmesi*
 
-İki kenarın toplamı, üçüncü kenar ve alan verilince üçgenin nasıl belirleneceğini bir probleme dönüştürdü. Benzer alan ve hacim problemlerinde ölçüm ilkelerinin burhanlarını ayrı bir metinde topladı (V, PDF s. 346).
+İki kenarın toplamı, üçüncü kenar ve alan verilince üçgenin nasıl belirleneceğini bir probleme dönüştürdü. Benzer alan ve hacim problemlerinde ölçüm ilkelerinin burhanlarını ayrı bir metinde topladı (V, 366–367).
 
 **Dayanak** — Mes’ele hendesiyye ve ölçme ilkeleri risalesi
 
@@ -341,7 +341,7 @@ GAS V, TR s. 328, PDF s. 348 · GAS V, TR s. 329, PDF s. 349
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 328, PDF s. 348 · GAS V, TR s. 329, PDF s. 349
+GAS V, 368–369 · GAS V, 369–370
 
 ### Eşit olmayan büyüklükleri bölme ve tüketme ispatı
 
@@ -357,7 +357,7 @@ GAS V, TR s. 328, PDF s. 348 · GAS V, TR s. 329, PDF s. 349
 
 **Sonraki etki** — İbnü’s-Serî bu noktaya müstakil bir cevap yazdı.
 
-GAS V, TR s. 330, PDF s. 350
+GAS V, 370–371
 
 ### Apollonios’un Konika’sının aktarımı ve tamamlanması
 
@@ -373,13 +373,13 @@ Koni kesitleri üzerine metni istinsah etti. Kitapların özetini ve Konika’y�
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 124, PDF s. 144 · GAS V, TR s. 125, PDF s. 145 · GAS V, TR s. 331, PDF s. 351
+GAS V, 138–140 · GAS V, 140–141 · GAS V, 371–373
 
 ### Deneyi düzenli bir araştırma aracı olarak kullanmak
 
 *Geometrik tanım ve düzenlenmiş gözlemle sınama*
 
-Belirli bir fizik sorusunu önce geometrik olarak tanımlayıp ardından düzenlenmiş gözlemle sınaması, optik çalışmalarının ortak özelliğidir. Tutulma görüntüsünde ışının yolunu, Ay ışığında ise yansıtıcı bir yüzey varsayımını araştırır (VI, PDF s. 234–238).
+Belirli bir fizik sorusunu önce geometrik olarak tanımlayıp ardından düzenlenmiş gözlemle sınaması, optik çalışmalarının ortak özelliğidir. Tutulma görüntüsünde ışının yolunu, Ay ışığında ise yansıtıcı bir yüzey varsayımını araştırır (VI, 253–258).
 
 **Dayanak** — Schramm’ın değerlendirmesi ve iki optik inceleme
 
@@ -389,7 +389,7 @@ Belirli bir fizik sorusunu önce geometrik olarak tanımlayıp ardından düzenl
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS V, TR s. 324, PDF s. 344
+GAS V, 363–364
 
 ### Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek
 
@@ -405,7 +405,7 @@ Ay dışında yıldızların kendi ışıklarını yaydıkları görüşünü sa
 
 **Sonraki etki** — Sezgin, sonraki astronomların gezegenlerin Güneş’ten ışık aldığını belirterek görüşü düzelttiğini kaydeder.
 
-GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 220, PDF s. 236
+GAS VI, 256–257 · GAS VI, 255–256
 
 ### Samanyolu’nun yerini yıldızlar küresinde belirlemek
 
@@ -421,13 +421,13 @@ Samanyolu’nun gözlemciyi çevreleyen havada mı, yoksa uzakta mı bulunduğun
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 219, PDF s. 235 · GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 225, PDF s. 241
+GAS VI, 254–255 · GAS VI, 256–257 · GAS VI, 261–262
 
 ### Dünya’nın hareketi ve gök cisimlerinde doğal hareket
 
 *Dünya'nın dönmesi ihtimali ve gök cisimlerinin düzenli hareketi*
 
-Dünya’nın dönmesi ihtimalini ele alıp hareketsiz olduğu sonucuna vardı. Gök cisimleri içinse düzenli hareketi cismin kendi yapısıyla ilişkilendirdi. Hareketin boşaltılan ve doldurulan yer üzerindeki sonuçlarını tartıştı. Bulutların ve kuşların Dünya’nın dönüşünden geri kalacağı itirazına, ayaltı cisimlerin birlikte hareket edebileceği cevabını verir (VI, PDF s. 44).
+Dünya’nın dönmesi ihtimalini ele alıp hareketsiz olduğu sonucuna vardı. Gök cisimleri içinse düzenli hareketi cismin kendi yapısıyla ilişkilendirdi. Hareketin boşaltılan ve doldurulan yer üzerindeki sonuçlarını tartıştı. Bulutların ve kuşların Dünya’nın dönüşünden geri kalacağı itirazına, ayaltı cisimlerin birlikte hareket edebileceği cevabını verir (VI, 31–33).
 
 **Dayanak** — Dünya düzeni hakkında risale ve Sezgin’in kozmoloji incelemesi
 
@@ -437,7 +437,7 @@ Dünya’nın dönmesi ihtimalini ele alıp hareketsiz olduğu sonucuna vardı. 
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 219, PDF s. 235 · GAS VI, TR s. 217, PDF s. 233
+GAS VI, 254–255 · GAS VI, 251–253
 
 ### Eğim açıları, Ay’ın ortalama hareketi ve paralaks
 
@@ -453,7 +453,7 @@ Dışmerkezli yörüngenin eğimine yöneltilen itirazları değerlendirirken Ba
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 222, PDF s. 238 · GAS VI, TR s. 224, PDF s. 240
+GAS VI, 256–257 · GAS VI, 257–258 · GAS VI, 260–261
 
 ### Astronomik ölçümde hata kaynaklarını belirlemek
 
@@ -469,13 +469,13 @@ Zîcler arasındaki farkları ve tahminlerin gökte gözlenen değerlerden sapma
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 222, PDF s. 238 · GAS VI, TR s. 224, PDF s. 240
+GAS VI, 257–258 · GAS VI, 260–261
 
 ### Meridyenin ve yerel öğlenin hassas tayini
 
 *Zeval vaktindeki hata kaynakları ve gözlem borusu*
 
-Zeval vaktini bulmakta kullanılan yöntemlerdeki hata kaynaklarını inceledi. Bunları azaltmak için gözlem borusunu kullanan yöntemler geliştirdi. Bir başka risalede tek bir gölge aracılığıyla öğle çizgisini bulmayı ele aldı (V, PDF s. 348).
+Zeval vaktini bulmakta kullanılan yöntemlerdeki hata kaynaklarını inceledi. Bunları azaltmak için gözlem borusunu kullanan yöntemler geliştirdi. Bir başka risalede tek bir gölge aracılığıyla öğle çizgisini bulmayı ele aldı (V, 368–369).
 
 **Dayanak** — Meridyenin hassas tayini risalesi ve tek gölge risalesi
 
@@ -485,7 +485,7 @@ Zeval vaktini bulmakta kullanılan yöntemlerdeki hata kaynaklarını inceledi. 
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### Güneş saatinde eğri saat çizgileri
 
@@ -501,7 +501,7 @@ GAS VI, TR s. 224, PDF s. 240
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 218, PDF s. 234 · GAS VI, TR s. 223, PDF s. 239
+GAS VI, 253–254 · GAS VI, 258–260
 
 ### Görünür gökyüzünün yarım küreyi aşması
 
@@ -517,7 +517,7 @@ Gökyüzünün gözle görülen bölümünün yarısından fazla olduğunu ileri
 
 **Sonraki etki** — İki metinden birini es-Semav’el eserine aldı.
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### Bir astronomi modelinin nasıl sınanacağını tanımlamak
 
@@ -533,13 +533,13 @@ Batlamyus’un astronomi ve optik eserlerini incelerken gözleme uymakla modelin
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VI, TR s. 73, PDF s. 89 · GAS VI, TR s. 74, PDF s. 90 · GAS VI, TR s. 75, PDF s. 91
+GAS VI, 84–85 · GAS VI, 86–87 · GAS VI, 87–88
 
 ### Kıptî hesap işlemlerini açıklamak
 
 *Muâmelât kitabında Kıptî hesap sisteminin açıklanması*
 
-Ticarî hesap alanındaki iki eserin farklı kapsamları vardır. Muâmelât kitabı Kıptî hesap sistemini açıklama girişimini belgeler. Garîb adlı metin ayrı bir eserdir. İbnü’l-Heysem’in Hint hesabı üzerine yazıları da kendi fihristinde yer alır (V, PDF s. 352–353).
+Ticarî hesap alanındaki iki eserin farklı kapsamları vardır. Muâmelât kitabı Kıptî hesap sistemini açıklama girişimini belgeler. Garîb adlı metin ayrı bir eserdir. İbnü’l-Heysem’in Hint hesabı üzerine yazıları da kendi fihristinde yer alır (V, 373–375).
 
 **Dayanak** — Sezgin’in matematik kataloğuna eklediği düzeltme
 
@@ -549,7 +549,7 @@ Ticarî hesap alanındaki iki eserin farklı kapsamları vardır. Muâmelât kit
 
 **Sonraki etki** — Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.
 
-GAS VII, TR s. 364, PDF s. 384 · GAS VII, TR s. 365, PDF s. 385
+GAS VII, 411–412 · GAS VII, 412–413
 
 ### Diophantos’un problemlerini cebir öğretimine aktarmak
 
@@ -565,7 +565,7 @@ Diophantos’un aritmetiğine açıklamalar yazdı. Cebir problemleri üzerine b
 
 **Sonraki etki** — İshak b. Yûnis aracılığıyla sözlü öğretimin yazıya geçtiği belgelenir.
 
-GAS V, TR s. 333, PDF s. 353 · GAS V, TR s. 331, PDF s. 351
+GAS V, 374–375 · GAS V, 371–373
 
 ### Çemberde simetrik iki noktadan kurulan kareler bağıntısı
 
@@ -581,7 +581,7 @@ GAS V, TR s. 333, PDF s. 353 · GAS V, TR s. 331, PDF s. 351
 
 **Sonraki etki** — Önerme ve ispatın adı belirtilmeyen bir derleyiciye ulaştığı belgelenir.
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### Dağların, bulutların ve dik cisimlerin yüksekliğini tayin etmek
 
@@ -597,7 +597,7 @@ Ulaşılamayan bir yüksekliğin belirlenmesini, yerdeki dik cisimlerden dağlar
 
 **Sonraki etki** — Muhammed b. Ahmed el-Lâhîcânî’nin 1105 hicrî tarihli şerhi Tahran’da müellif nüshasıyla kayıtlıdır.
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### Öklid ile Apollonios’un ilkelerini yeni bir ispat sırasına koymak
 
@@ -613,7 +613,7 @@ GAS V, TR s. 329, PDF s. 349
 
 **Sonraki etki** — İbn Ebî Usaybia’nın koruduğu liste, eserin öğretim düzenini izlemeye imkân verir.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### Hesap problemlerini geometrik analiz ve sayısal belirlemeyle çözmek
 
@@ -629,7 +629,7 @@ Hesap ilkeleri derlemesinde Öklid’in aritmetik ve geometrik ilkelerinden hare
 
 **Sonraki etki** — Yöntemin sonraki uygulayıcıları bu pasajda adlandırılmaz.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 **Eser kayıtlarıyla karşılaştırma**
 
@@ -651,40 +651,40 @@ Kapsam denetiminde aynı probleme ilişkin metinler birlikte okundu. Aşağıdak
 
 | Konu | Öncül | Müellifin yaklaşımı | Sonraki gelişme | GAS |
 | --- | --- | --- | --- | --- |
-| Küresel aynada yansıma noktası | Koni kesitleriyle inşa geleneği. | Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar. Sezgin’in anlattığı çözüm geometriktir. Küresel ayna için kurulan problem konik ve silindirik aynalara da uygulanır. | Problema Alhazeni adıyla Barrow ve Huygens dâhil Avrupalı matematikçilerin ilgisini çekti. | GAS V, 358–360, TR s. 319–320 |
-| Paraboloidin hacmi ve dördüncü kuvvetler | Sâbit b. Kurre ve Ebû Sehl el-Kûhî’nin ölçme yöntemleri. | Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. Kesitlerin hacme katkısını hesaplarken karelerin ve küplerin toplamını aşan bir araç, dördüncü kuvvetler toplamı gerekti. | Suter risaleyi tercüme ederek önceki paraboloit hesaplarıyla karşılaştırdı. | GAS V, TR s. 39, 281, 319–320, 325 |
-| Paralellik postulası ve dikdörtgen | Öklid’in Elementler’i ve önceki paralellik yorumları. | Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. Dikdörtgenin açıları ile paralellik varsayımı arasındaki bağı incelemesi, bir geometrik önermenin hangi önkabullerle kurulabildiğini açığa çıkarır. | Ömer Hayyâm bu yöntemi özellikle hareketin geometriye sokulması bakımından eleştirdi. | GAS V, TR s. 44, 47, 321, 329–330 |
-| Ay ışığı ve tutulma görüntüsü | Işığın doğası hakkındaki felsefî açıklamalar ile matematiksel optik geleneği. | Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. Bir karanlık hacme açılan delik ve karşıdaki yüzey, ışığın yayılışını geometrik olarak sınanabilir kılar. Güneş tutulmasının görüntüsünü ayrı bir risalede ele aldı. | Kemâleddin el-Fârisî tutulma üzerine metni yeniden ele aldı. | GAS VI, TR s. 218, 220–222 |
+| Küresel aynada yansıma noktası | Koni kesitleriyle inşa geleneği. | Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar. Sezgin’in anlattığı çözüm geometriktir. Küresel ayna için kurulan problem konik ve silindirik aynalara da uygulanır. | Problema Alhazeni adıyla Barrow ve Huygens dâhil Avrupalı matematikçilerin ilgisini çekti. | GAS V, 358–360 |
+| Paraboloidin hacmi ve dördüncü kuvvetler | Sâbit b. Kurre ve Ebû Sehl el-Kûhî’nin ölçme yöntemleri. | Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. Kesitlerin hacme katkısını hesaplarken karelerin ve küplerin toplamını aşan bir araç, dördüncü kuvvetler toplamı gerekti. | Suter risaleyi tercüme ederek önceki paraboloit hesaplarıyla karşılaştırdı. | GAS V, 43–44, 315–316, 358–360, 364–366 |
+| Paralellik postulası ve dikdörtgen | Öklid’in Elementler’i ve önceki paralellik yorumları. | Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. Dikdörtgenin açıları ile paralellik varsayımı arasındaki bağı incelemesi, bir geometrik önermenin hangi önkabullerle kurulabildiğini açığa çıkarır. | Ömer Hayyâm bu yöntemi özellikle hareketin geometriye sokulması bakımından eleştirdi. | GAS V, 49–50, 52–53, 360–361, 369–371 |
+| Ay ışığı ve tutulma görüntüsü | Işığın doğası hakkındaki felsefî açıklamalar ile matematiksel optik geleneği. | Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. Bir karanlık hacme açılan delik ve karşıdaki yüzey, ışığın yayılışını geometrik olarak sınanabilir kılar. Güneş tutulmasının görüntüsünü ayrı bir risalede ele aldı. | Kemâleddin el-Fârisî tutulma üzerine metni yeniden ele aldı. | GAS VI, 253–258 |
 
 ## 9. Harita ve Görsel Belgeler
 
 ### İbnü’l-Heysem’in istinsah ettiği Konika
 
-Ayasofya 2762, 306 varak, H. 415. Apollonios’un eserinin Arapça metnini kopyaladığına tanıklık eder. Sezgin önsözün daha sonraki bir örnekten alındığını kaydeder. (GAS V, TR s. 124, PDF s. 144)
+Ayasofya 2762, 306 varak, H. 415. Apollonios’un eserinin Arapça metnini kopyaladığına tanıklık eder. Sezgin önsözün daha sonraki bir örnekten alındığını kaydeder. (GAS V, 138–140)
 
 ### Yedi gezegenin hareketleri
 
-Kuybişev, vr. 337a–394b, H. 9. yy.. Sezgin, mikrofilmin baskı sonuna doğru eline ulaşması nedeniyle ayrıntılı inceleme imkânının sınırlı kaldığını açıklar. (GAS VI, TR s. 224, PDF s. 240)
+Kuybişev, vr. 337a–394b, H. 9. yy.. Sezgin, mikrofilmin baskı sonuna doğru eline ulaşması nedeniyle ayrıntılı inceleme imkânının sınırlı kaldığını açıklar. (GAS VI, 260–261)
 
 ## 10. İlişkiler Ağı
 
-**[[sabit-b-kurre|Sâbit b. Kurre]]** — Matematiksel öncül. Paraboloitlerin ölçülmesinde kullandığı yöntemler tartışıldı. (GAS V, TR s. 39, PDF s. 59)
+**[[sabit-b-kurre|Sâbit b. Kurre]]** — Matematiksel öncül. Paraboloitlerin ölçülmesinde kullandığı yöntemler tartışıldı. (GAS V, 43–44)
 
-**Ebû Sehl el-Kûhî** — Matematiksel öncül. Paraboloit hacmi için kullandığı ispatları İbnü’l-Heysem yeniden ele aldı. (GAS V, TR s. 281, PDF s. 301)
+**Ebû Sehl el-Kûhî** — Matematiksel öncül. Paraboloit hacmi için kullandığı ispatları İbnü’l-Heysem yeniden ele aldı. (GAS V, 315–316)
 
-**Benû Mûsâ** — Önermelerini inceleyen müellif. Konika’nın girişindeki önermelerden biri müstakil bir risaleye konu oldu. (GAS V, TR s. 125, PDF s. 145)
+**Benû Mûsâ** — Önermelerini inceleyen müellif. Konika’nın girişindeki önermelerden biri müstakil bir risaleye konu oldu. (GAS V, 140–141)
 
-**[[ibn-sina|İbn Sînâ]]** — Açıklamasını tartıştığı çağdaşı. Gökkuşağı açıklamasını değerlendirdi. (GAS VII, TR s. 251, PDF s. 271)
+**[[ibn-sina|İbn Sînâ]]** — Açıklamasını tartıştığı çağdaşı. Gökkuşağı açıklamasını değerlendirdi. (GAS VII, 288–289)
 
-**[[el-biruni|Bîrûnî]]** — Çağdaş paralel çalışma. Kıble yönüne ilişkin geometrik çözümleri Sezgin tarafından karşılaştırılır. (GAS XIII, TR s. 274, PDF s. 288)
+**[[el-biruni|Bîrûnî]]** — Çağdaş paralel çalışma. Kıble yönüne ilişkin geometrik çözümleri Sezgin tarafından karşılaştırılır. (GAS XIII, 284–286)
 
-**Kemâleddin el-Fârisî** — Şârihi. Gökkuşağı ve tutulma çalışmalarını yeniden inceledi. (GAS VI, TR s. 222 ve VII, TR s. 251)
+**Kemâleddin el-Fârisî** — Şârihi. Gökkuşağı ve tutulma çalışmalarını yeniden inceledi. (GAS VI, 257–258 ve VII, 288–289)
 
-**Ömer Hayyâm** — Eleştirmeni. Paralellerin ispatında hareketin kullanılmasına itiraz etti. (GAS V, TR s. 47, PDF s. 67)
+**Ömer Hayyâm** — Eleştirmeni. Paralellerin ispatında hareketin kullanılmasına itiraz etti. (GAS V, 52–53)
 
-**İbn Ebî Usaybia** — Eser listesini aktaran biyografi yazarı. Müellifin kendi fihristlerinin sonraki tanığıdır. (GAS VI, TR s. 224, PDF s. 240)
+**İbn Ebî Usaybia** — Eser listesini aktaran biyografi yazarı. Müellifin kendi fihristlerinin sonraki tanığıdır. (GAS VI, 260–261)
 
-**Hâkim-Biemrillâh** — Saray ilişkisi. Nil hakkındaki çağrı İbnü’l-Kıftî’den aktarılan rivayette yer alır. (GAS V, TR s. 319, PDF s. 339)
+**Hâkim-Biemrillâh** — Saray ilişkisi. Nil hakkındaki çağrı İbnü’l-Kıftî’den aktarılan rivayette yer alır. (GAS V, 358–359)
 
 ## 11. Eserler ve Yazma Nüshalar
 
@@ -698,7 +698,7 @@ Paraboloidin hacmini hesaplar.
 
 **Neşir ve tercüme** — H. Suter, Bibliotheca Mathematica 12 (1911–12), s. 289–332.
 
-GAS V, TR s. 325, PDF s. 345
+GAS V, 364–366
 
 ### 2. Makâle fî Terbîi’d-dâire
 
@@ -708,7 +708,7 @@ Suter’e göre çalışma, dairenin kareleştirilmesinin mümkün oluşuna dair
 
 **Yazmalar** — İstanbul, Carullah 1502/15 (H. 894) · Berlin 5941 · Manchester 381 · Vatikan 320
 
-GAS V, TR s. 325, PDF s. 345
+GAS V, 364–366
 
 ### 3. Makâle müstaksât fi’l-eşkâli’l-hilâliyye
 
@@ -718,9 +718,9 @@ Hipokrat hilallerinin kareleştirilmesini inceler.
 
 **Yazmalar** — İstanbul, Atıf 1714/17 · Londra, India Office 1270/12 · Berlin, Or. Oct. 2970/3
 
-**Neşir ve tercüme** — Berlin nüshası için GAS VII, TR s. 364.
+**Neşir ve tercüme** — Berlin nüshası için GAS VII, 411–412.
 
-GAS V, TR s. 325, PDF s. 345
+GAS V, 364–366
 
 ### 4. Havâssü’l-müselles min ciheti’l-amûd
 
@@ -732,7 +732,7 @@ Matematik · Mevcut (Yazma kaydı)
 
 **Neşir ve tercüme** — Haydarabat 1938–39. H. Hermelink, Sudhoffs Archiv 48 (1964), s. 240–247.
 
-GAS V, TR s. 326, PDF s. 346
+GAS V, 366–367
 
 ### 5. Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk
 
@@ -742,9 +742,9 @@ Kutup yüksekliğini yüksek doğrulukla tayin etme usulü.
 
 **Yazmalar** — İstanbul, Fatih 3439 · İstanbul, Atıf 1714/4 · Berlin, Oct. 2970/6 · New York, Columbia University Or. 45 (vr. 19a–24a)
 
-**Neşir ve tercüme** — Ek nüsha için GAS VII, TR s. 364.
+**Neşir ve tercüme** — Ek nüsha için GAS VII, 411–412.
 
-GAS V, TR s. 326, PDF s. 346 ve GAS VI, TR s. 223, PDF s. 239
+GAS V, 366–367 ve GAS VI, 258–260
 
 ### 6. el-Kavlü’l-ma‘rûf bi’l-Garîb fî hisâbi’l-muâmelât
 
@@ -754,7 +754,7 @@ Ticarî hesap üzerine risale. Sezgin eklerde bunu Kıptî hesap sistemini ele a
 
 **Yazmalar** — İstanbul, Atıf 1714/13 · Berlin, Or. Oct. 2970/17
 
-GAS V, TR s. 326, PDF s. 346
+GAS V, 366–367
 
 ### 7. Fasl fî Usûli’l-misâha ve zikrihâ bi’l-berâhîn
 
@@ -766,7 +766,7 @@ Alan ve hacim ölçümünün ilkelerini ispatlarıyla verir.
 
 **Neşir ve tercüme** — Haydarabat, 1938. E. Wiedemann, Aufsätze I, s. 534 vd.
 
-GAS V, TR s. 326, PDF s. 346
+GAS V, 366–367
 
 ### 8. Kavl fî Misâhati’l-küre
 
@@ -776,7 +776,7 @@ Kürenin ölçülmesini konu alır.
 
 **Yazmalar** — İstanbul, Atıf 1714/20 · Berlin, Oct. 2970/13 · Petersburg, Or. Inst. 89/4
 
-GAS V, TR s. 326, PDF s. 346
+GAS V, 366–367
 
 ### 9. Makâle fî enne’l-küre evsau’l-eşkâli’l-mücesseme ve enne’d-dâire evsau’l-eşkâli’l-musattaha
 
@@ -786,7 +786,7 @@ Eşit çevreli düzlem şekilleri ile eşit yüzeyli cisimlerde daire ve küreni
 
 **Yazmalar** — İstanbul, Atıf 1714/18 · Berlin, Oct. 2970/9
 
-GAS V, TR s. 326, PDF s. 346
+GAS V, 366–367
 
 ### 10. Kavl fi’stihrâci mes’ele adediyye
 
@@ -798,7 +798,7 @@ Yediye bölünüp ikiden altıya kadar sayılara bölündüğünde bir kalanın�
 
 **Neşir ve tercüme** — Wiedemann, Aufsätze I, s. 529–531.
 
-GAS V, TR s. 326, PDF s. 346
+GAS V, 366–367
 
 ### 11. Mes’ele adediyye mücesseme
 
@@ -808,9 +808,9 @@ Kübik sayılara ilişkin problem.
 
 **Yazmalar** — Londra, India Office 1270/17
 
-**Neşir ve tercüme** — J. Sesiano, Centaurus 20 (1976), s. 189–195. GAS VII, TR s. 364.
+**Neşir ve tercüme** — J. Sesiano, Centaurus 20 (1976), s. 189–195. GAS VII, 411–412.
 
-GAS V, TR s. 327, PDF s. 347
+GAS V, 367–368
 
 ### 12. Makâle fi’l-ma‘lûmât
 
@@ -820,9 +820,9 @@ Geometride verilen büyüklükler üzerine çalışma. Müellif, ilk kitaptaki y
 
 **Yazmalar** — Paris 2458/5 (H. 539) · Kuybişev, yer numarası belirtilmemiş (vr. 304a–316b)
 
-**Neşir ve tercüme** — L. A. Sédillot, Journal asiatique 13 (1834), s. 435–458. Ek nüsha için GAS VII, TR s. 364.
+**Neşir ve tercüme** — L. A. Sédillot, Journal asiatique 13 (1834), s. 435–458. Ek nüsha için GAS VII, 411–412.
 
-GAS V, TR s. 327, PDF s. 347
+GAS V, 367–368
 
 ### 13. Makâle fî Ameli’l-müsebba‘
 
@@ -832,7 +832,7 @@ Yedigenin geometrik inşası.
 
 **Yazmalar** — İstanbul, Atıf 1714/19
 
-GAS V, TR s. 327, PDF s. 347
+GAS V, 367–368
 
 ### 14. Fasl fî mukaddimâti dıli’l-müsebba‘
 
@@ -844,7 +844,7 @@ Düzgün yedigenin kenarını inşa etmek için önermeler. Arşimet üzerine so
 
 **Neşir ve tercüme** — C. Schoy, Hannover 1927, s. 84–91.
 
-GAS V, TR s. 327, PDF s. 347
+GAS V, 367–368
 
 ### 15. Kavl fî Semti’l-kıble bi’l-hisâb
 
@@ -854,7 +854,7 @@ Kıble azimutunun hesap yoluyla bulunması.
 
 **Yazmalar** — İstanbul, Fatih 3439/12 · İstanbul, Atıf 1714/1 · Tahran, Meclis 3900/1
 
-GAS V, TR s. 327, PDF s. 347 ve GAS VI, TR s. 223, PDF s. 239
+GAS V, 367–368 ve GAS VI, 258–260
 
 ### 16. İstihrâcü semti’l-kıble
 
@@ -864,7 +864,7 @@ Sezgin’in önceki risaleden ayrı listelediği kıble tayini çalışması.
 
 **Yazmalar** — İstanbul, Fatih 5396/5 · Oxford, Bodleian Seld. 3140/7 · Petersburg, Or. Inst. 89/9
 
-GAS V, TR s. 327, PDF s. 347 ve GAS VI, TR s. 223, PDF s. 239
+GAS V, 367–368 ve GAS VI, 258–260
 
 ### 17. Makâle fi’t-Tahlîl ve’t-terkîb
 
@@ -874,17 +874,17 @@ Matematiksel analiz ve sentezin yöntemleri.
 
 **Yazmalar** — İstanbul, Reşit 1191/1 · Dublin, Chester Beatty 3652/12 · Kahire, Teymûr riyâd. 323 · Kuybişev, yer numarası belirtilmemiş (vr. 317a–336b)
 
-GAS V, TR s. 328, PDF s. 348
+GAS V, 368–369
 
 ### 18. Kitâbü’l-Muâmelât fi’l-hisâb
 
 Matematik · Mevcut (Yazma kaydı)
 
-Kıptî hesap sistemini açıklamaya çalışır. Garîb başlıklı eser ayrıca kayıtlıdır (GAS VII, TR s. 364).
+Kıptî hesap sistemini açıklamaya çalışır. Garîb başlıklı eser ayrıca kayıtlıdır (GAS VII, 411–412).
 
 **Yazmalar** — İstanbul, Feyzullah 1365/2 (90 vr.)
 
-GAS V, TR s. 328, PDF s. 348
+GAS V, 368–369
 
 ### 19. Risâle fî Hutûti’s-sâât
 
@@ -894,7 +894,7 @@ Saat çizgilerini ve İbrâhim b. Sinân’ın önceki yöntemlere yönelttiği 
 
 **Yazmalar** — İstanbul, Atıf 1714/7
 
-GAS V, TR s. 328, PDF s. 348 ve GAS VI, TR s. 223, PDF s. 239
+GAS V, 368–369 ve GAS VI, 258–260
 
 ### 20. Risâle fi’r-Ruhâmâti’l-ufkiyye
 
@@ -904,7 +904,7 @@ Yatay güneş saatleri üzerine çalışma.
 
 **Yazmalar** — İstanbul, Atıf 1714/6 · Tahran, Tungâbunî 110/1 · Berlin, Oct. 2970/14
 
-GAS V, TR s. 328, PDF s. 348 ve GAS VI, TR s. 223, PDF s. 239
+GAS V, 368–369 ve GAS VI, 258–260
 
 ### 21. Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid
 
@@ -914,7 +914,7 @@ Tek gölge kullanarak yerel meridyenin tayini.
 
 **Yazmalar** — İstanbul, Atıf 1714/2 · Berlin, Oct. 2970/4
 
-GAS V, TR s. 328, PDF s. 348 ve GAS VI, TR s. 224, PDF s. 240
+GAS V, 368–369 ve GAS VI, 260–261
 
 ### 22. Makâle fî Mesâili’t-telâkî
 
@@ -926,7 +926,7 @@ Bir malı almak isteyen birden çok kişinin ödemeleri arasındaki ilişkileri 
 
 **Neşir ve tercüme** — Wiedemann, Aufsätze II, s. 616–621.
 
-GAS V, TR s. 328, PDF s. 348
+GAS V, 368–369
 
 ### 23. Mes’ele hendesiyye
 
@@ -936,7 +936,7 @@ Matematik · Mevcut (Yazma kaydı)
 
 **Yazmalar** — Oxford, Bodleian Seld. 3140, 7/5
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### 24. Risâle fî Berkâri’d-devâiri’l-izâm
 
@@ -946,7 +946,7 @@ Büyük dairelerin çizimiyle ilgili geometrik alet üzerine.
 
 **Yazmalar** — Londra, India Office 1270/16 · Leiden, Or. 133/6
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### 25. Ma‘rifetü irtifâi’l-eşhâsi’l-kâime ve a‘mideti’l-cibâl ve irtifâi’l-guyûm
 
@@ -956,7 +956,7 @@ Dik duran nesnelerin, dağların ve bulutların yüksekliklerinin tayini.
 
 **Yazmalar** — Leiden, Or. 14/8 · Tahran, Meclis 2773/2 · New York, Columbia University Or. 45 (vr. 121–122)
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### 26. Makâle fîmâ ya‘ridu mine’l-ihtilâf fî irtifââti’l-kevâkib
 
@@ -966,7 +966,7 @@ Yıldızların hesaplanan yüksekliklerindeki farklılıklar.
 
 **Yazmalar** — İstanbul, Fatih 3439 (vr. 151a–155a)
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### 27. Hallü şükûki Kitâbi Uklîdis fi’l-usûl ve şerhu meânîhi
 
@@ -976,7 +976,7 @@ Elementler’in güçlüklerini ve kavramlarını açıklayan eser.
 
 **Yazmalar** — İstanbul Üniversitesi A. 800 · Bursa, Haraççı 1172/2 (H. 477) · İstanbul, Fatih 3439/2
 
-GAS V, TR s. 329, PDF s. 349
+GAS V, 369–370
 
 ### 28. Şerhu musâderâti Uklîdis
 
@@ -986,7 +986,7 @@ Matematik · Mevcut (Yazma kaydı)
 
 **Yazmalar** — İstanbul, Feyzullah 1359/2 · İstanbul, III. Ahmed 3454/2 · Bursa, Haraççı 1172/1 (H. 477) · Cezayir 1446
 
-GAS V, TR s. 330, PDF s. 350
+GAS V, 370–371
 
 ### 29. Risâle fî Kısmeti’l-mikdâreyni’l-muhtelifeyn
 
@@ -996,7 +996,7 @@ Elementler’in onuncu kitabında geçen eşit olmayan iki büyüklüğün böl�
 
 **Yazmalar** — Petersburg, Or. Inst. 89/5
 
-GAS V, TR s. 330, PDF s. 350
+GAS V, 370–371
 
 ### 30. Risâle fi’l-Fevâid ve’l-müstenbatât min şerhi’l-musâderât
 
@@ -1006,7 +1006,7 @@ Postulatlar şerhinden çıkan sonuçlar üzerine mektup.
 
 **Yazmalar** — İstanbul, Carullah 2061/14
 
-GAS V, TR s. 330, PDF s. 350
+GAS V, 370–371
 
 ### 31. Makâle fî Kısmeti’l-hatt ellezî ista‘melehû Arşimîdis
 
@@ -1016,7 +1016,7 @@ Arşimet’in Küre ve Silindir’inin ikinci kitabında kullandığı doğru pa
 
 **Yazmalar** — İstanbul, III. Ahmed 3453/16 · Londra, India Office 1270/18
 
-GAS V, TR s. 330, PDF s. 350
+GAS V, 370–371
 
 ### 32. Risâle fî Şekli Benî Mûsâ
 
@@ -1026,7 +1026,7 @@ Benû Mûsâ’nın Apollonios’un Konika’sı için öne sürdüğü geometri
 
 **Yazmalar** — İstanbul, Atıf 1714/16 · Londra, British Museum Add. 14332/2
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 33. Şerhu Usûli Uklîdis fi’l-hendese ve’l-aded ve telhîsuhû
 
@@ -1034,7 +1034,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Elementler’in geometrik ve aritmetik içeriğine ilişkin şerh ve özet.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 34. Kitâb fîhi’l-usûlü’l-hendesiyye ve’l-adediyye min kitâbey Uklîdis ve Abulîniyûs
 
@@ -1042,7 +1042,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Öklid ve Apollonios’un eserlerindeki geometri ve sayı ilkelerini bir arada inceler.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 35. el-Kitâbü’l-câmi‘ fî usûli’l-hisâb
 
@@ -1050,7 +1050,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Hesap sanatının ilkelerini derleyen kitap.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 36. Kitâb fî Tahlîli’l-mesâili’l-hendesiyye
 
@@ -1058,7 +1058,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Geometrik problemlerin analizini konu alır.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 37. Kitâb fî Tahlîli’l-mesâili’l-adediyye bi-ciheti’l-cebr ve’l-mukâbele
 
@@ -1066,7 +1066,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Sayı problemlerinin cebir ve mukabele aracılığıyla ispatlı çözümlemesi.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 38. Kitâb fî Tahlîli’l-mesâili’l-hendesiyye ve’l-adediyye cemîan
 
@@ -1074,7 +1074,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Geometri ve aritmetik problemlerini birlikte ele alan ayrı fihrist maddesi.
 
-GAS V, TR s. 331, PDF s. 351
+GAS V, 371–373
 
 ### 39. Makâle fî İcârâti’l-hufûr ve’l-ebniye
 
@@ -1082,7 +1082,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Kazı ve yapı işleriyle ilgili geometrik hesaplar.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 40. Telhîsu makâlâti Abulîniyûs fî kutûi’l-mahrûtât
 
@@ -1090,7 +1090,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Apollonios’un koni kesitleri üzerine kitaplarının özeti.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 41. Makâle fi’l-hisâbi’l-Hindî
 
@@ -1098,7 +1098,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Hint hesap sistemi üzerine makale.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 42. Makâle fîmâ ted‘û ileyhi hâcetü’l-umûri’ş-şer‘iyye mine’l-umûri’l-hendesiyye
 
@@ -1106,7 +1106,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Dinî uygulamalarda ihtiyaç duyulan geometri konuları.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 43. Kitâb fi’l-medhal ile’l-umûri’l-hendesiyye
 
@@ -1114,7 +1114,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Geometriye giriş.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 44. Makâle fi’ntizâi’l-burhân alâ enne’l-kat‘a’z-zâid ve’l-hattayn…
 
@@ -1122,7 +1122,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Hiperbol ile ona yaklaşan doğrular arasındaki ilişkinin ispatı. Başlık kısaltılmıştır.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 45. Ecvibetü seb‘i mesâil ta‘lîmiyye
 
@@ -1130,7 +1130,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Bağdat’ta ortaya atılan yedi matematik sorusuna cevaplar.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 46. Makâle fi’stihrâci mâ beyne’l-beledeyn fi’l-bu‘d
 
@@ -1138,7 +1138,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 İki yerin uzaklığını geometri yoluyla belirleme.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 47. Makâle fî Usûli’l-mesâili’l-adediyyeti’ş-şumm ve tahlîlihâ
 
@@ -1146,7 +1146,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 İrrasyonel sayılara ilişkin problemlerin ilkeleri ve analizi.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 48. Makâle fî Halli şekkin redden alâ Uklîdis fi’l-makâleti’l-hâmise
 
@@ -1154,7 +1154,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Öklid’in beşinci kitabındaki bir güçlük hakkında.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 49. Risâle fî Burhâni’ş-şekl ellezî kaddemehû Arşimîdis fî kısmeti’z-zâviye
 
@@ -1162,7 +1162,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Arşimet’in açının üçe bölünmesi için kullandığı önermenin ispatı.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 50. Makâle fi’stihrâci erbaati hutût beyne hattayn
 
@@ -1170,7 +1170,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 İki doğru parçası arasında dört orta orantılı bulunması.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 51. Makâle fî Havâssi’l-kat‘i’l-mükâ
 
@@ -1178,7 +1178,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Parabolün özellikleri.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 52. Makâle fî Havâssi’l-kat‘i’z-zâid
 
@@ -1186,7 +1186,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Hiperbolün özellikleri.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 53. Makâle fî Ameli muhammes fî murabba‘
 
@@ -1194,17 +1194,17 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Bir dörtgen içine beşgen çizimi.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 54. Makâle fi’stihrâci dıli’l-muka‘ab
 
 Matematik · müellif fihristi · Mevcut (Yazma kaydı)
 
-Küpün kenarının bulunması. Sonraki ekte yazması tanımlanmıştır (GAS VII, TR s. 364).
+Küpün kenarının bulunması. Sonraki ekte yazması tanımlanmıştır (GAS VII, 411–412).
 
 **Yazmalar** — Kuybişev, yer numarası belirtilmemiş (vr. 452a–b)
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 55. Makâle fî A‘dâdi’l-vefk
 
@@ -1212,7 +1212,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Sihirli karelerde sayıların düzenlenmesi.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 56. Makâle fi’l-küreti’l-müteharrike ale’s-sath
 
@@ -1220,7 +1220,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Düzlem üzerinde hareket eden küre.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 57. Makâle fî Hisâbi’l-hataeyn
 
@@ -1228,17 +1228,17 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Çift yanlış hesabı.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 58. Makâle fî Havâssi’d-devâir
 
 Matematik · müellif fihristi · Mevcut (Yazma kaydı)
 
-Dairelerin özellikleri. Daha sonraki yazma tespiti GAS VII, TR s. 365’tedir.
+Dairelerin özellikleri. Daha sonraki yazma tespiti GAS VII, 412–413’tedir.
 
 **Yazmalar** — Kuybişev, yer numarası belirtilmemiş (vr. 395a–451b)
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 59. Makâle fî a‘zami’l-hutût elletî teka‘u fî kıt‘ati’d-dâire
 
@@ -1246,7 +1246,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Bir daire parçasına çizilebilecek en uzun doğru.
 
-GAS V, TR s. 332, PDF s. 352
+GAS V, 373–374
 
 ### 60. Makâle fî Şerhi’l-Arismâtîkî alâ tarîki’t-ta‘lîk
 
@@ -1254,7 +1254,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Diophantos’un aritmetiği üzerine açıklayıcı notlar.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 61. Kavl fî Kısmeti’l-munharif
 
@@ -1262,7 +1262,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Genel bir yamuğun bölünmesi.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 62. Kitâb fî Berkâri’l-kutû‘
 
@@ -1270,7 +1270,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Kesitler üzerine iki makaleden oluşan tek eser.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 63. Makâle fî Merâkizi’l-eskâl
 
@@ -1278,7 +1278,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Ağırlık merkezlerinin belirlenmesi.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 64. Hint hesabının temelleri üzerine makale
 
@@ -1286,7 +1286,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Sezgin’in fihristinde 32. sıradadır. Aynı listedeki 9 numaralı Hint hesabı makalesinden ayrı kaydedilir.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 65. Makâle fî Halli şekkin fî mücessemâti Kitâbi Uklîdis
 
@@ -1294,7 +1294,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Öklid’in katı cisimler geometrisindeki bir güçlüğü inceler.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 66. Kavl fî Halli şekkin fi’l-makâleti’s-sâniyete aşre min Kitâbi Uklîdis
 
@@ -1302,7 +1302,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Öklid’in on ikinci kitabındaki bir güçlüğe dair.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 67. Hams makâlât fî Kitâbi Diyûfantis fî mesâili’l-cebr
 
@@ -1310,7 +1310,7 @@ Matematik · müellif fihristi · Kayıp (Fihrist kaydı)
 
 Diophantos üzerine beş makale. İshak b. Yûnis’in İbnü’l-Heysem’den tuttuğu notlar biçiminde aktarılır.
 
-GAS V, TR s. 333, PDF s. 353
+GAS V, 374–375
 
 ### 68. Risâle fî Hey’eti’l-âlem
 
@@ -1322,7 +1322,7 @@ Dünyanın ve gök kürelerinin kuruluşunu fiziksel bir düzen içinde açıkla
 
 **Neşir ve tercüme** — Jakob ben Mahir’in İbranice tercümesi.
 
-GAS VI, TR s. 219, PDF s. 235
+GAS VI, 254–255
 
 ### 69. Makâle fî Keyfiyyeti’r-rasad
 
@@ -1332,7 +1332,7 @@ Astronomik gözlemin uygulanması hakkında.
 
 **Yazmalar** — Dublin, Chester Beatty 4549
 
-GAS VI, TR s. 220, PDF s. 236
+GAS VI, 255–256
 
 ### 70. Makâle fî Dav’i’l-kamer
 
@@ -1344,7 +1344,7 @@ Ay’ın aydınlanmış yüzeyindeki her noktadan ışık yayıldığını savun
 
 **Neşir ve tercüme** — Haydarabat, 1938–39.
 
-GAS VI, TR s. 220, PDF s. 236
+GAS VI, 255–256
 
 ### 71. Risâle fî Edvâi’l-kevâkib
 
@@ -1354,7 +1354,7 @@ Yıldız ışıklarının niteliğiyle Ay ışığının özel durumunu karşıl
 
 **Yazmalar** — İstanbul, Fatih 3439/5 (H. 587) · İstanbul, Atıf 1714/12
 
-GAS VI, TR s. 220, PDF s. 236
+GAS VI, 255–256
 
 ### 72. Risâle fî Mâhiyyeti’l-eser ellezî fî vechi’l-kamer
 
@@ -1364,7 +1364,7 @@ Ay yüzünde gözlenen lekelerin doğasını inceler.
 
 **Yazmalar** — İskenderiye, Belediye 2096 d
 
-GAS VI, TR s. 221, PDF s. 237
+GAS VI, 256–257
 
 ### 73. Cevâb an suâli’s-sâil ani’l-mecerre
 
@@ -1374,7 +1374,7 @@ Samanyolu’nun atmosferde mi yoksa gökte mi bulunduğunu sorar.
 
 **Yazmalar** — Leiden, Or. 184/10 (H. 515) · Edirne, Selimiye 713/11
 
-GAS VI, TR s. 221, PDF s. 237
+GAS VI, 256–257
 
 ### 74. Risâle fî Halli şükûki hareketi’l-iltifâf
 
@@ -1382,7 +1382,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Batlamyus’un eğim açıları hakkındaki açıklamalarına karşı çıkışları inceler.
 
-GAS VI, TR s. 221, PDF s. 237
+GAS VI, 256–257
 
 ### 75. Risâle fî Sûreti’l-küsûf
 
@@ -1392,7 +1392,7 @@ Bir açıklıktan geçen ışığın tutulma sırasında oluşturduğu görünt�
 
 **Yazmalar** — İstanbul, Fatih 3439/3 (H. 586) · Londra, India Office 461/2
 
-GAS VI, TR s. 221, PDF s. 237
+GAS VI, 256–257
 
 ### 76. Risâle fî Hareketi’l-kamer
 
@@ -1402,7 +1402,7 @@ Batlamyus’un Ay’ın ortalama hareketi hakkındaki açıklamalarını uzlaşt
 
 **Yazmalar** — İstanbul, Fatih 3439/13 (H. 587) · Oxford, Bodleian Seld. 3140, 7/3
 
-GAS VI, TR s. 222, PDF s. 238
+GAS VI, 257–258
 
 ### 77. Kavl fî İhtilâfi manzari’l-kamer
 
@@ -1412,7 +1412,7 @@ Ay paralaksı üzerine metin.
 
 **Yazmalar** — Londra, India Office 1270/19 · Petersburg, Or. Inst. 89/10
 
-GAS VI, TR s. 222, PDF s. 238
+GAS VI, 257–258
 
 ### 78. Tashîhu’l-a‘mâli’n-nücûmiyye
 
@@ -1422,7 +1422,7 @@ Astronomik işlemlerin düzeltilmesi üzerine. Nüsha ile müellif listesi birli
 
 **Yazmalar** — Oxford, Bodleian Seld. 3140, 7/8 (H. 633)
 
-GAS VI, TR s. 222, PDF s. 238
+GAS VI, 257–258
 
 ### 79. Makâle fi’t-Tenbîh alâ mevâdıi’l-galat fî keyfiyyeti’r-rasad
 
@@ -1432,7 +1432,7 @@ Rasat usullerinde hatanın doğabileceği yerleri belirler.
 
 **Yazmalar** — İskenderiye, Belediye 2099 d
 
-GAS VI, TR s. 222, PDF s. 238
+GAS VI, 257–258
 
 ### 80. Hallü şükûk fî Kitâbi’l-Mecistî
 
@@ -1442,7 +1442,7 @@ Almagest’in bazı âlimlere güç gelen pasajlarının çözümü.
 
 **Yazmalar** — İstanbul, Fatih 3439/10 (H. 587) · İstanbul, Veliyüddin 2304/1
 
-GAS VI, TR s. 222, PDF s. 238
+GAS VI, 257–258
 
 ### 81. eş-Şükûk alâ Batlamyûs
 
@@ -1452,9 +1452,9 @@ Batlamyus’un astronomi ve optik metinlerindeki güçlükleri ve fiziksel model
 
 **Yazmalar** — Oxford, Bodleian Seld. 3140, 7/9 (H. 633) · İskenderiye, Belediye 2057 d
 
-**Neşir ve tercüme** — A. I. Sabra ve N. eş-Şihâbî, Kahire 1971 (GAS V, TR s. 151).
+**Neşir ve tercüme** — A. I. Sabra ve N. eş-Şihâbî, Kahire 1971 (GAS V, 168–169).
 
-GAS VI, TR s. 223, PDF s. 239
+GAS VI, 258–260
 
 ### 82. Şerhu’l-Mecistî
 
@@ -1464,7 +1464,7 @@ Almagest’i okuyanlar için açıklamalar. Sezgin şerhin girişinden örnek ve
 
 **Yazmalar** — İstanbul, III. Ahmed 3329/2
 
-GAS VI, TR s. 223, PDF s. 239
+GAS VI, 258–260
 
 ### 83. el-Mesâil ve’l-ecvibe
 
@@ -1474,7 +1474,7 @@ Almagest’in birinci, dokuzuncu ve on üçüncü kitaplarındaki problemler.
 
 **Yazmalar** — Oxford, Bodleian Thurston 3 · Oxford, Bodleian Marsh. 713
 
-GAS VI, TR s. 223, PDF s. 239
+GAS VI, 258–260
 
 ### 84. Makâle fi’stihrâci hatti nısfi’n-nehâr alâ gâyeti’t-tahkîk
 
@@ -1484,7 +1484,7 @@ Meridyenin hassas tayini üzerine çalışma. Tek gölgeyi konu alan risaleden a
 
 **Yazmalar** — Berlin, Oct. 2970/5 (Kādîzâde istinsahı)
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### 85. Makâle fî enne mâ yürâ mine’s-semâ hüve ekser min nısfihâ
 
@@ -1494,7 +1494,7 @@ Gökyüzünün görülebilen bölümünün yarıdan fazla oluşu. Sezgin iki tel
 
 **Yazmalar** — Oxford, Bodleian Thurston 3 · Oxford, Bodleian Marsh. 713
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### 86. Makâle fî Hareketi’l-iltifâf
 
@@ -1502,7 +1502,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Aynı hareket hakkındaki güçlükleri inceleyen diğer risalede bu esere atıf vardır.
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### 87. Taşıyıcı yörüngede düzgün hareket üzerine makale
 
@@ -1510,7 +1510,7 @@ Astronomi · İktibas (Kaynaklarda anılan)
 
 Başlığı verilmeden tarif edilen gezegen teorisi çalışması. İçeriğine Hayyâm’ın göndermesi Kutbüddin eş-Şîrâzî aracılığıyla bilinir.
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### 88. Makâle fî Hey’eti harekâti külli vâhid mine’l-kevâkibi’s-seb‘a
 
@@ -1520,7 +1520,7 @@ Yedi gezegenin hareketlerinin ayrı ayrı tasviri.
 
 **Yazmalar** — Kuybişev, yer numarası belirtilmemiş (vr. 337a–394b)
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### 89. Risâle ilâ ba‘di’r-rüesâ fi’l-hass alâ ameli’r-rasadi’n-nücûmî
 
@@ -1528,7 +1528,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Devlet adamlarını astronomi gözlemlerini desteklemeye çağıran mektup.
 
-GAS VI, TR s. 224, PDF s. 240
+GAS VI, 260–261
 
 ### 90. Kitâb fi’r-Redd alâ Ebi’l-Hasan Ali b. el-Abbâs b. Fesencus
 
@@ -1536,7 +1536,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Fesencus’un astronomlara yönelttiği itirazlara cevap.
 
-GAS VI, TR s. 225, PDF s. 241
+GAS VI, 261–262
 
 ### 91. Cevâb mâ ecâbe bihî Ebü’l-Hasan b. Fesencus
 
@@ -1544,7 +1544,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Fesencus’un cevabına yazılan ikinci cevap. Tartışmanın farklı aşamasını belgeler.
 
-GAS VI, TR s. 225, PDF s. 241
+GAS VI, 261–262
 
 ### 92. Makâle fî Rü’yeti’l-kevâkib
 
@@ -1552,7 +1552,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Gezegenlerin görünürlüğü üzerine.
 
-GAS VI, TR s. 225, PDF s. 241
+GAS VI, 261–262
 
 ### 93. Makâle fi’r-Redd alâ men hâlefehû fî mâhiyyeti’l-mecerre
 
@@ -1560,7 +1560,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Samanyolu’nun niteliği konusunda karşı görüş sahiplerine cevap.
 
-GAS VI, TR s. 225, PDF s. 241
+GAS VI, 261–262
 
 ### 94. Kitâbü’r-Redd ale’l-müneccimîn
 
@@ -1568,7 +1568,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Necâşî ve İbn Tâvûs’un kayıtlarıyla zikredilen reddiye.
 
-GAS VI, TR s. 225, PDF s. 241
+GAS VI, 261–262
 
 ### 95. Kitâb fî Tesbîti ahkâmi’n-nücûm bi-ciheti’l-burhân
 
@@ -1576,7 +1576,7 @@ Astronomi · Kayıp (Kaynaklarda anılan)
 
 Astrolojik hükümlerin ispatına ilişkin başlık. Sezgin içerik değerlendirmesi yapabilmek için yeterli metin bulunmadığını bildirir.
 
-GAS VI, TR s. 219, PDF s. 235
+GAS VI, 254–255
 
 ### 96. Telhîsu Kitâbi’l-Âsâri’l-ulviyye li-Aristâtâlîs
 
@@ -1584,7 +1584,7 @@ Meteoroloji · Kayıp (Kaynaklarda anılan)
 
 Aristoteles’in meteorolojisinin özeti. İbn Ebî Usaybia II, 97’de anılır.
 
-GAS VII, TR s. 251, PDF s. 271
+GAS VII, 288–289
 
 ### 97. Makâle fi’l-kevâkibi’l-hâdise
 
@@ -1592,7 +1592,7 @@ Meteoroloji · Kayıp (Kaynaklarda anılan)
 
 Kuyrukluyıldızlar ve yıldız kaymalarıyla ilişkilendirilen atmosfer olayları üzerine.
 
-GAS VII, TR s. 251, PDF s. 271
+GAS VII, 288–289
 
 ### 98. Makâle fî Kavsi kuzah ve’l-hâle
 
@@ -1602,7 +1602,7 @@ Gökkuşağı ve hale hakkındaki deneysel açıklama. Kemâleddin el-Fârisî�
 
 **Neşir ve tercüme** — E. Wiedemann, SBPMSE 46 (1914), s. 39–56.
 
-GAS VII, TR s. 251, PDF s. 271
+GAS VII, 288–289
 
 ### 99. Kitâbü’l-Menâzır
 
@@ -1610,7 +1610,7 @@ Optik · Mevcut
 
 Küresel, konik ve silindirik aynalara ilişkin geometrik incelemeler içerir. Jordanus’un kürenin kesilmesi probleminde bu eserden yararlandığı da belirtilir.
 
-GAS V, TR s. 221, 319–320
+GAS V, 248–249, 358–360
 
 ### 100. Min kelâmi İbni’l-Heysem alâ mukaddimeti Arşimîdis fî dıli’l-müsebba‘
 
@@ -1620,7 +1620,7 @@ Arşimet’in yedigen önermesi üzerine kısa metin. Sezgin eski kataloğunun 1
 
 **Yazmalar** — Oxford, Bodleian Marsh. 713/32 (H. 765)
 
-GAS VII, TR s. 364, PDF s. 384
+GAS VII, 411–412
 
 ### 101. Makâle fî Temâmi Kitâbi’l-Mahrûtât
 
@@ -1630,7 +1630,7 @@ Konika’yı tamamlama çalışması. Sezgin bunun sekizinci kitapla özdeşliğ
 
 **Yazmalar** — Manisa, Genel 1706 (H. 699)
 
-GAS V, TR s. 125, PDF s. 145
+GAS V, 140–141
 
 ### 102. Risâle fi’stihrâci şükûki’l-mücessemât min Kitâbi Uklîdis, tetimmetü Kitâbi Îrûn
 
@@ -1640,7 +1640,7 @@ Heron’un kitabına ek olarak korunan çalışma. Geometrik cisimlere dair gü�
 
 **Yazmalar** — İstanbul, Yeni Cami 217/2 (H. 893)
 
-GAS V, TR s. 137, PDF s. 157
+GAS V, 153–154
 
 ## 12. Yazma Nüshaların Şehir ve Ülkelere Dağılımı
 
@@ -1674,102 +1674,102 @@ Sayılar, eser kataloğunda her şehir için farklı biçimde kaydedilmiş yer n
 
 ### Klasik kaynaklar
 
-**İbnü’l-Kıftî, Hukemâ, s. 165–168**. Basra ve Mısır hakkında biyografik rivayetler. (GAS V, TR s. 325, PDF s. 345)
+**İbnü’l-Kıftî, Hukemâ, s. 165–168**. Basra ve Mısır hakkında biyografik rivayetler. (GAS V, 364–366)
 
-**İbn Ebî Usaybia, Uyûnü’l-enbâ II, 90–98**. Müellifin eser listelerinin nakli. (GAS V, TR s. 325, PDF s. 345)
+**İbn Ebî Usaybia, Uyûnü’l-enbâ II, 90–98**. Müellifin eser listelerinin nakli. (GAS V, 364–366)
 
 ### Neşir ve tercümeler
 
-**H. Suter, Bibliotheca Mathematica 12 (1911–12), 289–332**. Paraboloidin ölçülmesi risalesi. (GAS V, TR s. 325, PDF s. 345)
+**H. Suter, Bibliotheca Mathematica 12 (1911–12), 289–332**. Paraboloidin ölçülmesi risalesi. (GAS V, 364–366)
 
-**A. I. Sabra ve N. eş-Şihâbî, Kahire 1971**. eş-Şükûk alâ Batlamyûs neşri. (GAS V, TR s. 151, PDF s. 171)
+**A. I. Sabra ve N. eş-Şihâbî, Kahire 1971**. eş-Şükûk alâ Batlamyûs neşri. (GAS V, 168–169)
 
 ### Araştırmalar
 
-**M. Schramm, Ibn al-Haythams Weg zur Physik**. Matematik, ışık ve fizik yöntemleri. (GAS V, TR s. 319 ve VI, TR s. 218)
+**M. Schramm, Ibn al-Haythams Weg zur Physik**. Matematik, ışık ve fizik yöntemleri. (GAS V, 358–359 ve VI, 253–254)
 
-**Karl Kohl, Über das Licht des Mondes**. Ay ışığı araştırmasının yorumu. (GAS VI, TR s. 218, PDF s. 234)
+**Karl Kohl, Über das Licht des Mondes**. Ay ışığı araştırmasının yorumu. (GAS VI, 253–254)
 
-**A. I. Sabra, Isis 58 (1967), 77–85**. Alacakaranlık metninin gerçek müellifi. (GAS XI, TR s. 64, PDF s. 78)
+**A. I. Sabra, Isis 58 (1967), 77–85**. Alacakaranlık metninin gerçek müellifi. (GAS XI, 67–69)
 
 ### Yazma katalogları
 
-**M. Krause, İstanbul matematik yazmalarının kataloğu**. Fatih ve Atıf koleksiyonlarında nüsha teşhisleri. (GAS V, TR s. 325–331)
+**M. Krause, İstanbul matematik yazmalarının kataloğu**. Fatih ve Atıf koleksiyonlarında nüsha teşhisleri. (GAS V, 364–373)
 
-**Uri, Oxford kataloğu, nr. 877**. Seld. 3140 mecmuasındaki astronomi ve geometri risaleleri. (GAS V, TR s. 327, 329 ve VI, TR s. 222–223)
+**Uri, Oxford kataloğu, nr. 877**. Seld. 3140 mecmuasındaki astronomi ve geometri risaleleri. (GAS V, 367–370 ve VI, 257–260)
 
 ### Genel tarihler
 
-**M. Cantor, matematik tarihi, I**. Sezgin’in optik problemin tanımında başvurduğu ve matematikçi portresini tartıştığı tarih. (GAS V, TR s. 319, PDF s. 339)
+**M. Cantor, matematik tarihi, I**. Sezgin’in optik problemin tanımında başvurduğu ve matematikçi portresini tartıştığı tarih. (GAS V, 358–359)
 
 ## 14. Fuat Sezgin’in Kaynak Tenkitleri ve Tashihleri
 
-**Alacakaranlık risalesinin aidiyeti**. De crepusculis adıyla 1542’de Lizbon’da basılan metin Alhazen’e mal edilmişti. Sezgin, Sabra’nın incelemesine dayanarak müellifi Muhammed b. Muâz olarak verir. Atmosfer yüksekliği hesabını bu nispet üzerinden İbnü’l-Heysem’e bağlamak hatalıdır. (GAS V, TR s. 324 ve XI, TR s. 64)
+**Alacakaranlık risalesinin aidiyeti**. De crepusculis adıyla 1542’de Lizbon’da basılan metin Alhazen’e mal edilmişti. Sezgin, Sabra’nın incelemesine dayanarak müellifi Muhammed b. Muâz olarak verir. Atmosfer yüksekliği hesabını bu nispet üzerinden İbnü’l-Heysem’e bağlamak hatalıdır. (GAS V, 363–364 ve XI, 67–69)
 
-**Konika’nın müellifi ve müstensihi**. Ayasofya 2762, İbnü’l-Heysem’in istinsah çalışmasına tanıklık eder. Apollonios’un metni ile onun üzerine yazılan telhis ve tamamlama ayrı kayıtlardır. (GAS V, TR s. 124, PDF s. 144)
+**Konika’nın müellifi ve müstensihi**. Ayasofya 2762, İbnü’l-Heysem’in istinsah çalışmasına tanıklık eder. Apollonios’un metni ile onun üzerine yazılan telhis ve tamamlama ayrı kayıtlardır. (GAS V, 138–140)
 
-**İki ticarî hesap metni**. VII. ciltteki ek, Feyzullah 1365/2’deki Kıptî hesap kitabı ile Garîb başlıklı metnin ayrı olduğunu açıkça belirtir. (GAS VII, TR s. 364, PDF s. 384)
+**İki ticarî hesap metni**. VII. ciltteki ek, Feyzullah 1365/2’deki Kıptî hesap kitabı ile Garîb başlıklı metnin ayrı olduğunu açıkça belirtir. (GAS VII, 411–412)
 
-**Fihrist kaydından yazma nüshaya**. Küpün kenarı ve dairelerin özellikleri üzerine eserler V. ciltte müellif listesinde görünür. VII. cilt ekleri Kuybişev nüshalarını bildirir. Eski statü tek başına eserin kaybolduğunu göstermez. (GAS V, TR s. 332 ve VII, TR s. 364–365)
+**Fihrist kaydından yazma nüshaya**. Küpün kenarı ve dairelerin özellikleri üzerine eserler V. ciltte müellif listesinde görünür. VII. cilt ekleri Kuybişev nüshalarını bildirir. Eski statü tek başına eserin kaybolduğunu göstermez. (GAS V, 373–374 ve VII, 411–413)
 
-**Yedigen için iki farklı öncül metni**. VII. ciltte Arşimet’in yedigen önermesine ilişkin kısa metin eklenir. Sezgin bunu V. ciltteki 14 numaralı Fasl’dan ayırır. (GAS VII, TR s. 364, PDF s. 384)
+**Yedigen için iki farklı öncül metni**. VII. ciltte Arşimet’in yedigen önermesine ilişkin kısa metin eklenir. Sezgin bunu V. ciltteki 14 numaralı Fasl’dan ayırır. (GAS VII, 411–412)
 
 ## 15. GAS Dizini ve Sayfa Dökümü
 
-- [GAS I, TR s. 198, PDF s. 216](<../../1 sayfalar/sayfa_0216.png>) — İbn Ebî Hayseme ve İbnü’l-Heysem el-Mervezî
-- [GAS III, TR s. 309, PDF s. 331](<../../3 sayfalar/sayfa_0331.png>) — Ebû Alî Muhammed b. el-Hasan İbnü’l-Heysem · Zoolojiye ilişkin tartışmalı isim kaydı
+- [GAS I, 205–206](<../../1 sayfalar/sayfa_0216.png>) — İbn Ebî Hayseme ve İbnü’l-Heysem el-Mervezî
+- [GAS III, 351–352](<../../3 sayfalar/sayfa_0331.png>) — Ebû Alî Muhammed b. el-Hasan İbnü’l-Heysem · Zoolojiye ilişkin tartışmalı isim kaydı
 - [GAS III, TR s. 411, PDF s. 433](<../../3 sayfalar/sayfa_0433.png>) — Abdurrahman b. İshak İbnü’l-Heysem
-- [GAS V, TR s. 39, PDF s. 59](<../../5 sayfalar/sayfa_0059.png>) — Sâbit b. Kurre · Paraboloidin hacmi ve dördüncü kuvvetler
-- [GAS V, TR s. 43, PDF s. 63](<../../5 sayfalar/sayfa_0063.png>) — Küresel aynada yansıma noktası
-- [GAS V, TR s. 44, PDF s. 64](<../../5 sayfalar/sayfa_0064.png>) — Paralellik postulası ve dikdörtgen
-- [GAS V, TR s. 47, PDF s. 67](<../../5 sayfalar/sayfa_0067.png>) — Ömer Hayyâm
-- [GAS V, TR s. 69, PDF s. 89](<../../5 sayfalar/sayfa_0089.png>) — Hipokrat hilalleri ve dairenin kareleştirilebilirliği
-- [GAS V, TR s. 124, PDF s. 144](<../../5 sayfalar/sayfa_0144.png>) — Konika’nın müellifi ve müstensihi · İbnü’l-Heysem’in istinsah ettiği Konika · Apollonios’un Konika’sının aktarımı ve tamamlanması
-- [GAS V, TR s. 125, PDF s. 145](<../../5 sayfalar/sayfa_0145.png>) — Makâle fî Temâmi Kitâbi’l-Mahrûtât · Benû Mûsâ · Apollonios’un Konika’sının aktarımı ve tamamlanması
-- [GAS V, TR s. 137, PDF s. 157](<../../5 sayfalar/sayfa_0157.png>) — Risâle fi’stihrâci şükûki’l-mücessemât min Kitâbi Uklîdis, tetimmetü Kitâbi Îrûn
-- [GAS V, TR s. 151, PDF s. 171](<../../5 sayfalar/sayfa_0171.png>) — A. I. Sabra ve N. eş-Şihâbî, Kahire 1971
-- [GAS V, TR s. 221, PDF s. 241](<../../5 sayfalar/sayfa_0241.png>) — Küreyi bölme probleminin koni kesitleriyle çözümü
-- [GAS V, TR s. 281, PDF s. 301](<../../5 sayfalar/sayfa_0301.png>) — Ebû Sehl el-Kûhî
-- [GAS V, TR s. 318, PDF s. 338](<../../5 sayfalar/sayfa_0338.png>) — Hayatı ve eserleri
-- [GAS V, TR s. 319, PDF s. 339](<../../5 sayfalar/sayfa_0339.png>) — Hâkim-Biemrillâh · M. Cantor, matematik tarihi, I · Matematik ve optik · Küresel aynada yansıma noktası
-- [GAS V, TR s. 320, PDF s. 340](<../../5 sayfalar/sayfa_0340.png>) — Küresel aynada yansıma noktası · Paraboloidin hacmi ve dördüncü kuvvetler · Küreyi bölme probleminin koni kesitleriyle çözümü · Orantının iki tanımı arasındaki bağı incelemek
-- [GAS V, TR s. 321, PDF s. 341](<../../5 sayfalar/sayfa_0341.png>) — Paralellik postulası ve dikdörtgen · Belirli kalanlar veren sayıların genel çözümü
-- [GAS V, TR s. 322, PDF s. 342](<../../5 sayfalar/sayfa_0342.png>) — Kıble ve kutup yüksekliğinin tayini · Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek · İzoperimetrik şekiller ve düzgün çokgenlerin alanı
-- [GAS V, TR s. 323, PDF s. 343](<../../5 sayfalar/sayfa_0343.png>) — Kiriş hesabını üçgenin yüksekliği ve çevrel çemberi üzerinden kurmak · Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı
-- [GAS V, TR s. 324, PDF s. 344](<../../5 sayfalar/sayfa_0344.png>) — Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı · Deneyi düzenli bir araştırma aracı olarak kullanmak
-- [GAS V, TR s. 325, PDF s. 345](<../../5 sayfalar/sayfa_0345.png>) — Risâle fî Misâhati’l-mücessemi’l-mükâ · Makâle fî Terbîi’d-dâire · Makâle müstaksât fi’l-eşkâli’l-hilâliyye · İbnü’l-Kıftî, Hukemâ, s. 165–168 · İbn Ebî Usaybia, Uyûnü’l-enbâ II, 90–98 · H. Suter, Bibliotheca Mathematica 12 (1911–12), 289–332 · Paraboloidin hacmi ve dördüncü kuvvetler · Hipokrat hilalleri ve dairenin kareleştirilebilirliği
-- [GAS V, TR s. 326, PDF s. 346](<../../5 sayfalar/sayfa_0346.png>) — Havâssü’l-müselles min ciheti’l-amûd · Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk · el-Kavlü’l-ma‘rûf bi’l-Garîb fî hisâbi’l-muâmelât · Fasl fî Usûli’l-misâha ve zikrihâ bi’l-berâhîn · Kavl fî Misâhati’l-küre · Makâle fî enne’l-küre evsau’l-eşkâli’l-mücesseme ve enne’d-dâire evsau’l-eşkâli’l-musattaha · Kavl fi’stihrâci mes’ele adediyye · Kıble ve kutup yüksekliğinin tayini · Belirli kalanlar veren sayıların genel çözümü · İzoperimetrik şekiller ve düzgün çokgenlerin alanı · Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı
-- [GAS V, TR s. 327, PDF s. 347](<../../5 sayfalar/sayfa_0347.png>) — Mes’ele adediyye mücesseme · Makâle fi’l-ma‘lûmât · Makâle fî Ameli’l-müsebba‘ · Fasl fî mukaddimâti dıli’l-müsebba‘ · Kavl fî Semti’l-kıble bi’l-hisâb · İstihrâcü semti’l-kıble · Kıble ve kutup yüksekliğinin tayini · Belirli kalanlar veren sayıların genel çözümü · Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek · Verilen büyüklükler, analiz ve sentez
-- [GAS V, TR s. 328, PDF s. 348](<../../5 sayfalar/sayfa_0348.png>) — Makâle fi’t-Tahlîl ve’t-terkîb · Kitâbü’l-Muâmelât fi’l-hisâb · Risâle fî Hutûti’s-sâât · Risâle fi’r-Ruhâmâti’l-ufkiyye · Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid · Makâle fî Mesâili’t-telâkî · Verilen büyüklükler, analiz ve sentez · Ortak alım problemlerinde işlem sırasının ispatı · Verilen alan ve kenar koşullarından üçgeni belirlemek
-- [GAS V, TR s. 329, PDF s. 349](<../../5 sayfalar/sayfa_0349.png>) — Mes’ele hendesiyye · Risâle fî Berkâri’d-devâiri’l-izâm · Ma‘rifetü irtifâi’l-eşhâsi’l-kâime ve a‘mideti’l-cibâl ve irtifâi’l-guyûm · Makâle fîmâ ya‘ridu mine’l-ihtilâf fî irtifââti’l-kevâkib · Hallü şükûki Kitâbi Uklîdis fi’l-usûl ve şerhu meânîhi · Ortak alım problemlerinde işlem sırasının ispatı · Verilen alan ve kenar koşullarından üçgeni belirlemek · Çemberde simetrik iki noktadan kurulan kareler bağıntısı · Dağların, bulutların ve dik cisimlerin yüksekliğini tayin etmek
-- [GAS V, TR s. 330, PDF s. 350](<../../5 sayfalar/sayfa_0350.png>) — Şerhu musâderâti Uklîdis · Risâle fî Kısmeti’l-mikdâreyni’l-muhtelifeyn · Risâle fi’l-Fevâid ve’l-müstenbatât min şerhi’l-musâderât · Makâle fî Kısmeti’l-hatt ellezî ista‘melehû Arşimîdis · Küreyi bölme probleminin koni kesitleriyle çözümü · Orantının iki tanımı arasındaki bağı incelemek · Eşit olmayan büyüklükleri bölme ve tüketme ispatı
-- [GAS V, TR s. 331, PDF s. 351](<../../5 sayfalar/sayfa_0351.png>) — Risâle fî Şekli Benî Mûsâ · Şerhu Usûli Uklîdis fi’l-hendese ve’l-aded ve telhîsuhû · Kitâb fîhi’l-usûlü’l-hendesiyye ve’l-adediyye min kitâbey Uklîdis ve Abulîniyûs · el-Kitâbü’l-câmi‘ fî usûli’l-hisâb · Kitâb fî Tahlîli’l-mesâili’l-hendesiyye · Kitâb fî Tahlîli’l-mesâili’l-adediyye bi-ciheti’l-cebr ve’l-mukâbele · Kitâb fî Tahlîli’l-mesâili’l-hendesiyye ve’l-adediyye cemîan · Apollonios’un Konika’sının aktarımı ve tamamlanması · Diophantos’un problemlerini cebir öğretimine aktarmak · Öklid ile Apollonios’un ilkelerini yeni bir ispat sırasına koymak · Hesap problemlerini geometrik analiz ve sayısal belirlemeyle çözmek
-- [GAS V, TR s. 332, PDF s. 352](<../../5 sayfalar/sayfa_0352.png>) — Makâle fî İcârâti’l-hufûr ve’l-ebniye · Telhîsu makâlâti Abulîniyûs fî kutûi’l-mahrûtât · Makâle fi’l-hisâbi’l-Hindî · Makâle fîmâ ted‘û ileyhi hâcetü’l-umûri’ş-şer‘iyye mine’l-umûri’l-hendesiyye · Kitâb fi’l-medhal ile’l-umûri’l-hendesiyye · Makâle fi’ntizâi’l-burhân alâ enne’l-kat‘a’z-zâid ve’l-hattayn… · Ecvibetü seb‘i mesâil ta‘lîmiyye · Makâle fi’stihrâci mâ beyne’l-beledeyn fi’l-bu‘d · Makâle fî Usûli’l-mesâili’l-adediyyeti’ş-şumm ve tahlîlihâ · Makâle fî Halli şekkin redden alâ Uklîdis fi’l-makâleti’l-hâmise · Risâle fî Burhâni’ş-şekl ellezî kaddemehû Arşimîdis fî kısmeti’z-zâviye · Makâle fi’stihrâci erbaati hutût beyne hattayn · Makâle fî Havâssi’l-kat‘i’l-mükâ · Makâle fî Havâssi’l-kat‘i’z-zâid · Makâle fî Ameli muhammes fî murabba‘ · Makâle fi’stihrâci dıli’l-muka‘ab · Makâle fî A‘dâdi’l-vefk · Makâle fi’l-küreti’l-müteharrike ale’s-sath · Makâle fî Hisâbi’l-hataeyn · Makâle fî Havâssi’d-devâir · Makâle fî a‘zami’l-hutût elletî teka‘u fî kıt‘ati’d-dâire
-- [GAS V, TR s. 333, PDF s. 353](<../../5 sayfalar/sayfa_0353.png>) — Makâle fî Şerhi’l-Arismâtîkî alâ tarîki’t-ta‘lîk · Kavl fî Kısmeti’l-munharif · Kitâb fî Berkâri’l-kutû‘ · Makâle fî Merâkizi’l-eskâl · Hint hesabının temelleri üzerine makale · Makâle fî Halli şekkin fî mücessemâti Kitâbi Uklîdis · Kavl fî Halli şekkin fi’l-makâleti’s-sâniyete aşre min Kitâbi Uklîdis · Hams makâlât fî Kitâbi Diyûfantis fî mesâili’l-cebr · Diophantos’un problemlerini cebir öğretimine aktarmak
-- [GAS VI, TR s. 73, PDF s. 89](<../../6 sayfalar/sayfa_0089.png>) — Bir astronomi modelinin nasıl sınanacağını tanımlamak
-- [GAS VI, TR s. 74, PDF s. 90](<../../6 sayfalar/sayfa_0090.png>) — Bir astronomi modelinin nasıl sınanacağını tanımlamak
-- [GAS VI, TR s. 75, PDF s. 91](<../../6 sayfalar/sayfa_0091.png>) — Bir astronomi modelinin nasıl sınanacağını tanımlamak
-- [GAS VI, TR s. 216, PDF s. 232](<../../6 sayfalar/sayfa_0232.png>) — Astronomi maddesi · Gezegen modellerinin fiziksel yorumu
-- [GAS VI, TR s. 217, PDF s. 233](<../../6 sayfalar/sayfa_0233.png>) — Gezegen modellerinin fiziksel yorumu · Dünya’nın hareketi ve gök cisimlerinde doğal hareket
-- [GAS VI, TR s. 218, PDF s. 234](<../../6 sayfalar/sayfa_0234.png>) — Karl Kohl, Über das Licht des Mondes · Ay ışığı ve tutulma görüntüsü · Gezegen modellerinin fiziksel yorumu · Güneş saatinde eğri saat çizgileri
-- [GAS VI, TR s. 219, PDF s. 235](<../../6 sayfalar/sayfa_0235.png>) — Risâle fî Hey’eti’l-âlem · Kitâb fî Tesbîti ahkâmi’n-nücûm bi-ciheti’l-burhân · Gezegen modellerinin fiziksel yorumu · Samanyolu’nun yerini yıldızlar küresinde belirlemek · Dünya’nın hareketi ve gök cisimlerinde doğal hareket
-- [GAS VI, TR s. 220, PDF s. 236](<../../6 sayfalar/sayfa_0236.png>) — Makâle fî Keyfiyyeti’r-rasad · Makâle fî Dav’i’l-kamer · Risâle fî Edvâi’l-kevâkib · Ay ışığı ve tutulma görüntüsü · Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek
-- [GAS VI, TR s. 221, PDF s. 237](<../../6 sayfalar/sayfa_0237.png>) — Risâle fî Mâhiyyeti’l-eser ellezî fî vechi’l-kamer · Cevâb an suâli’s-sâil ani’l-mecerre · Risâle fî Halli şükûki hareketi’l-iltifâf · Risâle fî Sûreti’l-küsûf · Ay ışığı ve tutulma görüntüsü · Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek · Samanyolu’nun yerini yıldızlar küresinde belirlemek · Eğim açıları, Ay’ın ortalama hareketi ve paralaks
-- [GAS VI, TR s. 222, PDF s. 238](<../../6 sayfalar/sayfa_0238.png>) — Risâle fî Hareketi’l-kamer · Kavl fî İhtilâfi manzari’l-kamer · Tashîhu’l-a‘mâli’n-nücûmiyye · Makâle fi’t-Tenbîh alâ mevâdıi’l-galat fî keyfiyyeti’r-rasad · Hallü şükûk fî Kitâbi’l-Mecistî · Ay ışığı ve tutulma görüntüsü · Eğim açıları, Ay’ın ortalama hareketi ve paralaks · Astronomik ölçümde hata kaynaklarını belirlemek
-- [GAS VI, TR s. 223, PDF s. 239](<../../6 sayfalar/sayfa_0239.png>) — Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk · Kavl fî Semti’l-kıble bi’l-hisâb · İstihrâcü semti’l-kıble · Risâle fî Hutûti’s-sâât · Risâle fi’r-Ruhâmâti’l-ufkiyye · eş-Şükûk alâ Batlamyûs · Şerhu’l-Mecistî · el-Mesâil ve’l-ecvibe · Güneş saatinde eğri saat çizgileri
-- [GAS VI, TR s. 224, PDF s. 240](<../../6 sayfalar/sayfa_0240.png>) — Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid · Makâle fi’stihrâci hatti nısfi’n-nehâr alâ gâyeti’t-tahkîk · Makâle fî enne mâ yürâ mine’s-semâ hüve ekser min nısfihâ · Makâle fî Hareketi’l-iltifâf · Taşıyıcı yörüngede düzgün hareket üzerine makale · Makâle fî Hey’eti harekâti külli vâhid mine’l-kevâkibi’s-seb‘a · Risâle ilâ ba‘di’r-rüesâ fi’l-hass alâ ameli’r-rasadi’n-nücûmî · Yedi gezegenin hareketleri · İbn Ebî Usaybia · Gezegen modellerinin fiziksel yorumu · Eğim açıları, Ay’ın ortalama hareketi ve paralaks · Astronomik ölçümde hata kaynaklarını belirlemek · Meridyenin ve yerel öğlenin hassas tayini · Görünür gökyüzünün yarım küreyi aşması
-- [GAS VI, TR s. 225, PDF s. 241](<../../6 sayfalar/sayfa_0241.png>) — Kitâb fi’r-Redd alâ Ebi’l-Hasan Ali b. el-Abbâs b. Fesencus · Cevâb mâ ecâbe bihî Ebü’l-Hasan b. Fesencus · Makâle fî Rü’yeti’l-kevâkib · Makâle fi’r-Redd alâ men hâlefehû fî mâhiyyeti’l-mecerre · Kitâbü’r-Redd ale’l-müneccimîn · Samanyolu’nun yerini yıldızlar küresinde belirlemek
-- [GAS VII, TR s. 182, PDF s. 202](<../../7 sayfalar/sayfa_0202.png>) — Gökkuşağı, hale ve ışığın yayılma süresi
-- [GAS VII, TR s. 250, PDF s. 270](<../../7 sayfalar/sayfa_0270.png>) — Meteoroloji · Gökkuşağı, hale ve ışığın yayılma süresi
-- [GAS VII, TR s. 251, PDF s. 271](<../../7 sayfalar/sayfa_0271.png>) — Telhîsu Kitâbi’l-Âsâri’l-ulviyye li-Aristâtâlîs · Makâle fi’l-kevâkibi’l-hâdise · Makâle fî Kavsi kuzah ve’l-hâle · İbn Sînâ · Gökkuşağı, hale ve ışığın yayılma süresi
-- [GAS VII, TR s. 364, PDF s. 384](<../../7 sayfalar/sayfa_0384.png>) — Min kelâmi İbni’l-Heysem alâ mukaddimeti Arşimîdis fî dıli’l-müsebba‘ · İki ticarî hesap metni · Yedigen için iki farklı öncül metni · Kıptî hesap işlemlerini açıklamak
-- [GAS VII, TR s. 365, PDF s. 385](<../../7 sayfalar/sayfa_0385.png>) — Kıptî hesap işlemlerini açıklamak
-- [GAS X, TR s. 128, PDF s. 160](<../../10 sayfalar/sayfa_0160.png>) — Kıble tayini
-- [GAS X, TR s. 254, PDF s. 286](<../../10 sayfalar/sayfa_0286.png>) — Avrupa’da eserlerin dolaşımı
-- [GAS XI, TR s. 64, PDF s. 78](<../../11 sayfalar/sayfa_0078.png>) — A. I. Sabra, Isis 58 (1967), 77–85 · Alacakaranlık eserinin nispeti
-- [GAS XI, TR s. 176, PDF s. 190](<../../11 sayfalar/sayfa_0190.png>) — Enlem tayini · Kıble ve kutup yüksekliğinin tayini
-- [GAS XIII, TR s. 274, PDF s. 288](<../../13 sayfalar/sayfa_0288.png>) — Bîrûnî · Trigonometrik yöntemler · Kıble ve kutup yüksekliğinin tayini
-- [GAS XVI, TR s. 58, PDF s. 82](<../../16 sayfalar/sayfa_0082.png>) — Modern araştırma kaydı
+- [GAS V, 43–44](<../../5 sayfalar/sayfa_0059.png>) — Sâbit b. Kurre · Paraboloidin hacmi ve dördüncü kuvvetler
+- [GAS V, 47–49](<../../5 sayfalar/sayfa_0063.png>) — Küresel aynada yansıma noktası
+- [GAS V, 49–50](<../../5 sayfalar/sayfa_0064.png>) — Paralellik postulası ve dikdörtgen
+- [GAS V, 52–53](<../../5 sayfalar/sayfa_0067.png>) — Ömer Hayyâm
+- [GAS V, 76–77](<../../5 sayfalar/sayfa_0089.png>) — Hipokrat hilalleri ve dairenin kareleştirilebilirliği
+- [GAS V, 138–140](<../../5 sayfalar/sayfa_0144.png>) — Konika’nın müellifi ve müstensihi · İbnü’l-Heysem’in istinsah ettiği Konika · Apollonios’un Konika’sının aktarımı ve tamamlanması
+- [GAS V, 140–141](<../../5 sayfalar/sayfa_0145.png>) — Makâle fî Temâmi Kitâbi’l-Mahrûtât · Benû Mûsâ · Apollonios’un Konika’sının aktarımı ve tamamlanması
+- [GAS V, 153–154](<../../5 sayfalar/sayfa_0157.png>) — Risâle fi’stihrâci şükûki’l-mücessemât min Kitâbi Uklîdis, tetimmetü Kitâbi Îrûn
+- [GAS V, 168–169](<../../5 sayfalar/sayfa_0171.png>) — A. I. Sabra ve N. eş-Şihâbî, Kahire 1971
+- [GAS V, 248–249](<../../5 sayfalar/sayfa_0241.png>) — Küreyi bölme probleminin koni kesitleriyle çözümü
+- [GAS V, 315–316](<../../5 sayfalar/sayfa_0301.png>) — Ebû Sehl el-Kûhî
+- [GAS V, 357–358](<../../5 sayfalar/sayfa_0338.png>) — Hayatı ve eserleri
+- [GAS V, 358–359](<../../5 sayfalar/sayfa_0339.png>) — Hâkim-Biemrillâh · M. Cantor, matematik tarihi, I · Matematik ve optik · Küresel aynada yansıma noktası
+- [GAS V, 359–360](<../../5 sayfalar/sayfa_0340.png>) — Küresel aynada yansıma noktası · Paraboloidin hacmi ve dördüncü kuvvetler · Küreyi bölme probleminin koni kesitleriyle çözümü · Orantının iki tanımı arasındaki bağı incelemek
+- [GAS V, 360–361](<../../5 sayfalar/sayfa_0341.png>) — Paralellik postulası ve dikdörtgen · Belirli kalanlar veren sayıların genel çözümü
+- [GAS V, 361–362](<../../5 sayfalar/sayfa_0342.png>) — Kıble ve kutup yüksekliğinin tayini · Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek · İzoperimetrik şekiller ve düzgün çokgenlerin alanı
+- [GAS V, 362–363](<../../5 sayfalar/sayfa_0343.png>) — Kiriş hesabını üçgenin yüksekliği ve çevrel çemberi üzerinden kurmak · Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı
+- [GAS V, 363–364](<../../5 sayfalar/sayfa_0344.png>) — Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı · Deneyi düzenli bir araştırma aracı olarak kullanmak
+- [GAS V, 364–366](<../../5 sayfalar/sayfa_0345.png>) — Risâle fî Misâhati’l-mücessemi’l-mükâ · Makâle fî Terbîi’d-dâire · Makâle müstaksât fi’l-eşkâli’l-hilâliyye · İbnü’l-Kıftî, Hukemâ, s. 165–168 · İbn Ebî Usaybia, Uyûnü’l-enbâ II, 90–98 · H. Suter, Bibliotheca Mathematica 12 (1911–12), 289–332 · Paraboloidin hacmi ve dördüncü kuvvetler · Hipokrat hilalleri ve dairenin kareleştirilebilirliği
+- [GAS V, 366–367](<../../5 sayfalar/sayfa_0346.png>) — Havâssü’l-müselles min ciheti’l-amûd · Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk · el-Kavlü’l-ma‘rûf bi’l-Garîb fî hisâbi’l-muâmelât · Fasl fî Usûli’l-misâha ve zikrihâ bi’l-berâhîn · Kavl fî Misâhati’l-küre · Makâle fî enne’l-küre evsau’l-eşkâli’l-mücesseme ve enne’d-dâire evsau’l-eşkâli’l-musattaha · Kavl fi’stihrâci mes’ele adediyye · Kıble ve kutup yüksekliğinin tayini · Belirli kalanlar veren sayıların genel çözümü · İzoperimetrik şekiller ve düzgün çokgenlerin alanı · Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı
+- [GAS V, 367–368](<../../5 sayfalar/sayfa_0347.png>) — Mes’ele adediyye mücesseme · Makâle fi’l-ma‘lûmât · Makâle fî Ameli’l-müsebba‘ · Fasl fî mukaddimâti dıli’l-müsebba‘ · Kavl fî Semti’l-kıble bi’l-hisâb · İstihrâcü semti’l-kıble · Kıble ve kutup yüksekliğinin tayini · Belirli kalanlar veren sayıların genel çözümü · Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek · Verilen büyüklükler, analiz ve sentez
+- [GAS V, 368–369](<../../5 sayfalar/sayfa_0348.png>) — Makâle fi’t-Tahlîl ve’t-terkîb · Kitâbü’l-Muâmelât fi’l-hisâb · Risâle fî Hutûti’s-sâât · Risâle fi’r-Ruhâmâti’l-ufkiyye · Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid · Makâle fî Mesâili’t-telâkî · Verilen büyüklükler, analiz ve sentez · Ortak alım problemlerinde işlem sırasının ispatı · Verilen alan ve kenar koşullarından üçgeni belirlemek
+- [GAS V, 369–370](<../../5 sayfalar/sayfa_0349.png>) — Mes’ele hendesiyye · Risâle fî Berkâri’d-devâiri’l-izâm · Ma‘rifetü irtifâi’l-eşhâsi’l-kâime ve a‘mideti’l-cibâl ve irtifâi’l-guyûm · Makâle fîmâ ya‘ridu mine’l-ihtilâf fî irtifââti’l-kevâkib · Hallü şükûki Kitâbi Uklîdis fi’l-usûl ve şerhu meânîhi · Ortak alım problemlerinde işlem sırasının ispatı · Verilen alan ve kenar koşullarından üçgeni belirlemek · Çemberde simetrik iki noktadan kurulan kareler bağıntısı · Dağların, bulutların ve dik cisimlerin yüksekliğini tayin etmek
+- [GAS V, 370–371](<../../5 sayfalar/sayfa_0350.png>) — Şerhu musâderâti Uklîdis · Risâle fî Kısmeti’l-mikdâreyni’l-muhtelifeyn · Risâle fi’l-Fevâid ve’l-müstenbatât min şerhi’l-musâderât · Makâle fî Kısmeti’l-hatt ellezî ista‘melehû Arşimîdis · Küreyi bölme probleminin koni kesitleriyle çözümü · Orantının iki tanımı arasındaki bağı incelemek · Eşit olmayan büyüklükleri bölme ve tüketme ispatı
+- [GAS V, 371–373](<../../5 sayfalar/sayfa_0351.png>) — Risâle fî Şekli Benî Mûsâ · Şerhu Usûli Uklîdis fi’l-hendese ve’l-aded ve telhîsuhû · Kitâb fîhi’l-usûlü’l-hendesiyye ve’l-adediyye min kitâbey Uklîdis ve Abulîniyûs · el-Kitâbü’l-câmi‘ fî usûli’l-hisâb · Kitâb fî Tahlîli’l-mesâili’l-hendesiyye · Kitâb fî Tahlîli’l-mesâili’l-adediyye bi-ciheti’l-cebr ve’l-mukâbele · Kitâb fî Tahlîli’l-mesâili’l-hendesiyye ve’l-adediyye cemîan · Apollonios’un Konika’sının aktarımı ve tamamlanması · Diophantos’un problemlerini cebir öğretimine aktarmak · Öklid ile Apollonios’un ilkelerini yeni bir ispat sırasına koymak · Hesap problemlerini geometrik analiz ve sayısal belirlemeyle çözmek
+- [GAS V, 373–374](<../../5 sayfalar/sayfa_0352.png>) — Makâle fî İcârâti’l-hufûr ve’l-ebniye · Telhîsu makâlâti Abulîniyûs fî kutûi’l-mahrûtât · Makâle fi’l-hisâbi’l-Hindî · Makâle fîmâ ted‘û ileyhi hâcetü’l-umûri’ş-şer‘iyye mine’l-umûri’l-hendesiyye · Kitâb fi’l-medhal ile’l-umûri’l-hendesiyye · Makâle fi’ntizâi’l-burhân alâ enne’l-kat‘a’z-zâid ve’l-hattayn… · Ecvibetü seb‘i mesâil ta‘lîmiyye · Makâle fi’stihrâci mâ beyne’l-beledeyn fi’l-bu‘d · Makâle fî Usûli’l-mesâili’l-adediyyeti’ş-şumm ve tahlîlihâ · Makâle fî Halli şekkin redden alâ Uklîdis fi’l-makâleti’l-hâmise · Risâle fî Burhâni’ş-şekl ellezî kaddemehû Arşimîdis fî kısmeti’z-zâviye · Makâle fi’stihrâci erbaati hutût beyne hattayn · Makâle fî Havâssi’l-kat‘i’l-mükâ · Makâle fî Havâssi’l-kat‘i’z-zâid · Makâle fî Ameli muhammes fî murabba‘ · Makâle fi’stihrâci dıli’l-muka‘ab · Makâle fî A‘dâdi’l-vefk · Makâle fi’l-küreti’l-müteharrike ale’s-sath · Makâle fî Hisâbi’l-hataeyn · Makâle fî Havâssi’d-devâir · Makâle fî a‘zami’l-hutût elletî teka‘u fî kıt‘ati’d-dâire
+- [GAS V, 374–375](<../../5 sayfalar/sayfa_0353.png>) — Makâle fî Şerhi’l-Arismâtîkî alâ tarîki’t-ta‘lîk · Kavl fî Kısmeti’l-munharif · Kitâb fî Berkâri’l-kutû‘ · Makâle fî Merâkizi’l-eskâl · Hint hesabının temelleri üzerine makale · Makâle fî Halli şekkin fî mücessemâti Kitâbi Uklîdis · Kavl fî Halli şekkin fi’l-makâleti’s-sâniyete aşre min Kitâbi Uklîdis · Hams makâlât fî Kitâbi Diyûfantis fî mesâili’l-cebr · Diophantos’un problemlerini cebir öğretimine aktarmak
+- [GAS VI, 84–85](<../../6 sayfalar/sayfa_0089.png>) — Bir astronomi modelinin nasıl sınanacağını tanımlamak
+- [GAS VI, 86–87](<../../6 sayfalar/sayfa_0090.png>) — Bir astronomi modelinin nasıl sınanacağını tanımlamak
+- [GAS VI, 87–88](<../../6 sayfalar/sayfa_0091.png>) — Bir astronomi modelinin nasıl sınanacağını tanımlamak
+- [GAS VI, 250–251](<../../6 sayfalar/sayfa_0232.png>) — Astronomi maddesi · Gezegen modellerinin fiziksel yorumu
+- [GAS VI, 251–253](<../../6 sayfalar/sayfa_0233.png>) — Gezegen modellerinin fiziksel yorumu · Dünya’nın hareketi ve gök cisimlerinde doğal hareket
+- [GAS VI, 253–254](<../../6 sayfalar/sayfa_0234.png>) — Karl Kohl, Über das Licht des Mondes · Ay ışığı ve tutulma görüntüsü · Gezegen modellerinin fiziksel yorumu · Güneş saatinde eğri saat çizgileri
+- [GAS VI, 254–255](<../../6 sayfalar/sayfa_0235.png>) — Risâle fî Hey’eti’l-âlem · Kitâb fî Tesbîti ahkâmi’n-nücûm bi-ciheti’l-burhân · Gezegen modellerinin fiziksel yorumu · Samanyolu’nun yerini yıldızlar küresinde belirlemek · Dünya’nın hareketi ve gök cisimlerinde doğal hareket
+- [GAS VI, 255–256](<../../6 sayfalar/sayfa_0236.png>) — Makâle fî Keyfiyyeti’r-rasad · Makâle fî Dav’i’l-kamer · Risâle fî Edvâi’l-kevâkib · Ay ışığı ve tutulma görüntüsü · Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek
+- [GAS VI, 256–257](<../../6 sayfalar/sayfa_0237.png>) — Risâle fî Mâhiyyeti’l-eser ellezî fî vechi’l-kamer · Cevâb an suâli’s-sâil ani’l-mecerre · Risâle fî Halli şükûki hareketi’l-iltifâf · Risâle fî Sûreti’l-küsûf · Ay ışığı ve tutulma görüntüsü · Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek · Samanyolu’nun yerini yıldızlar küresinde belirlemek · Eğim açıları, Ay’ın ortalama hareketi ve paralaks
+- [GAS VI, 257–258](<../../6 sayfalar/sayfa_0238.png>) — Risâle fî Hareketi’l-kamer · Kavl fî İhtilâfi manzari’l-kamer · Tashîhu’l-a‘mâli’n-nücûmiyye · Makâle fi’t-Tenbîh alâ mevâdıi’l-galat fî keyfiyyeti’r-rasad · Hallü şükûk fî Kitâbi’l-Mecistî · Ay ışığı ve tutulma görüntüsü · Eğim açıları, Ay’ın ortalama hareketi ve paralaks · Astronomik ölçümde hata kaynaklarını belirlemek
+- [GAS VI, 258–260](<../../6 sayfalar/sayfa_0239.png>) — Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk · Kavl fî Semti’l-kıble bi’l-hisâb · İstihrâcü semti’l-kıble · Risâle fî Hutûti’s-sâât · Risâle fi’r-Ruhâmâti’l-ufkiyye · eş-Şükûk alâ Batlamyûs · Şerhu’l-Mecistî · el-Mesâil ve’l-ecvibe · Güneş saatinde eğri saat çizgileri
+- [GAS VI, 260–261](<../../6 sayfalar/sayfa_0240.png>) — Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid · Makâle fi’stihrâci hatti nısfi’n-nehâr alâ gâyeti’t-tahkîk · Makâle fî enne mâ yürâ mine’s-semâ hüve ekser min nısfihâ · Makâle fî Hareketi’l-iltifâf · Taşıyıcı yörüngede düzgün hareket üzerine makale · Makâle fî Hey’eti harekâti külli vâhid mine’l-kevâkibi’s-seb‘a · Risâle ilâ ba‘di’r-rüesâ fi’l-hass alâ ameli’r-rasadi’n-nücûmî · Yedi gezegenin hareketleri · İbn Ebî Usaybia · Gezegen modellerinin fiziksel yorumu · Eğim açıları, Ay’ın ortalama hareketi ve paralaks · Astronomik ölçümde hata kaynaklarını belirlemek · Meridyenin ve yerel öğlenin hassas tayini · Görünür gökyüzünün yarım küreyi aşması
+- [GAS VI, 261–262](<../../6 sayfalar/sayfa_0241.png>) — Kitâb fi’r-Redd alâ Ebi’l-Hasan Ali b. el-Abbâs b. Fesencus · Cevâb mâ ecâbe bihî Ebü’l-Hasan b. Fesencus · Makâle fî Rü’yeti’l-kevâkib · Makâle fi’r-Redd alâ men hâlefehû fî mâhiyyeti’l-mecerre · Kitâbü’r-Redd ale’l-müneccimîn · Samanyolu’nun yerini yıldızlar küresinde belirlemek
+- [GAS VII, 208–209](<../../7 sayfalar/sayfa_0202.png>) — Gökkuşağı, hale ve ışığın yayılma süresi
+- [GAS VII, 287–288](<../../7 sayfalar/sayfa_0270.png>) — Meteoroloji · Gökkuşağı, hale ve ışığın yayılma süresi
+- [GAS VII, 288–289](<../../7 sayfalar/sayfa_0271.png>) — Telhîsu Kitâbi’l-Âsâri’l-ulviyye li-Aristâtâlîs · Makâle fi’l-kevâkibi’l-hâdise · Makâle fî Kavsi kuzah ve’l-hâle · İbn Sînâ · Gökkuşağı, hale ve ışığın yayılma süresi
+- [GAS VII, 411–412](<../../7 sayfalar/sayfa_0384.png>) — Min kelâmi İbni’l-Heysem alâ mukaddimeti Arşimîdis fî dıli’l-müsebba‘ · İki ticarî hesap metni · Yedigen için iki farklı öncül metni · Kıptî hesap işlemlerini açıklamak
+- [GAS VII, 412–413](<../../7 sayfalar/sayfa_0385.png>) — Kıptî hesap işlemlerini açıklamak
+- [GAS X, 141–142](<../../10 sayfalar/sayfa_0160.png>) — Kıble tayini
+- [GAS X, 275–276](<../../10 sayfalar/sayfa_0286.png>) — Avrupa’da eserlerin dolaşımı
+- [GAS XI, 67–69](<../../11 sayfalar/sayfa_0078.png>) — A. I. Sabra, Isis 58 (1967), 77–85 · Alacakaranlık eserinin nispeti
+- [GAS XI, 188–190](<../../11 sayfalar/sayfa_0190.png>) — Enlem tayini · Kıble ve kutup yüksekliğinin tayini
+- [GAS XIII, 284–286](<../../13 sayfalar/sayfa_0288.png>) — Bîrûnî · Trigonometrik yöntemler · Kıble ve kutup yüksekliğinin tayini
+- [GAS XVI, 63–64](<../../16 sayfalar/sayfa_0082.png>) — Modern araştırma kaydı
 
 ## 16. 17 Ciltlik Varlık Matrisi
 

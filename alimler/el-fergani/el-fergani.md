@@ -32,11 +32,11 @@ Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgiler
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini açıklar. Eserin tarihini saptamak için Honigmann’ın kullandığı 218/833 ve 247/861 sınırları kitabın yazılışına aittir. Usturlap üzerine ayrı eseri, astronomi öğretiminde kullandığı geometrinin alet yapımında nasıl işlediğini gösterir. (GAS VI, TR s. 129, PDF s. 145)
+Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini açıklar. Eserin tarihini saptamak için Honigmann’ın kullandığı 218/833 ve 247/861 sınırları kitabın yazılışına aittir. Usturlap üzerine ayrı eseri, astronomi öğretiminde kullandığı geometrinin alet yapımında nasıl işlediğini gösterir. (GAS VI, 148–149)
 
 ## Coğrafya ve seyahatler
 
@@ -46,7 +46,7 @@ Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini 
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS VI, TR s. 129, PDF s. 145
+**GAS atfı** GAS VI, 148–149
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -56,7 +56,7 @@ Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini 
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS VI, TR s. 129, PDF s. 145
+**GAS atfı** GAS VI, 148–149
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -70,7 +70,7 @@ Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini 
 
 **Dönem** Me’mûn ve halefleri dönemi
 
-**GAS atfı** GAS VI, TR s. 129, PDF s. 145
+**GAS atfı** GAS VI, 148–149
 
 ### Seyahat rotası
 
@@ -82,7 +82,7 @@ Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini 
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS VI, TR s. 129, PDF s. 145
+**GAS atfı** GAS VI, 148–149
 
 ## Adaşlar
 
@@ -90,25 +90,25 @@ Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini 
 
 **Not** XIV. ciltte başka bir müellif olarak geçen tarihçi, astronom Ahmed b. Muhammed’den ayrılır.
 
-**GAS atfı** GAS XIV, TR s. 391, PDF s. 407
+**GAS atfı** GAS XIV, 441–442
 
 ## İlmî şahsiyeti
 
-Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar. Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir. (GAS VI, TR s. 130, PDF s. 146)
+Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar. Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir. (GAS VI, 149–150)
 
-Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür. Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır. (GAS V, TR s. 231, PDF s. 251)
+Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür. Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır. (GAS V, 259–260)
 
-Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar. İklimler, yer adları ve en uzun gün süreleri aynı astronomik çerçeveye yerleştirilir. Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır. (GAS XIII, TR s. 231, PDF s. 245)
+Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar. İklimler, yer adları ve en uzun gün süreleri aynı astronomik çerçeveye yerleştirilir. Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır. (GAS XIII, 241–242)
 
-Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı. Farklı görünümlerde Güneş’in yüksekliğinin değiştiğini hesaba kattı. Öncelik değerlendirmesi Wiedemann ile Frank’a aittir. (GAS VI, TR s. 130, PDF s. 146)
+Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı. Farklı görünümlerde Güneş’in yüksekliğinin değiştiğini hesaba kattı. Öncelik değerlendirmesi Wiedemann ile Frank’a aittir. (GAS VI, 149–150)
 
-Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir. Eserin tamamı ile iktibasın kapsamı farklıdır. (GAS V, TR s. 231, PDF s. 251)
+Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir. Eserin tamamı ile iktibasın kapsamı farklıdır. (GAS V, 259–260)
 
-Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı. Sezgin eseri Kahire ve Halep’teki nüshalarıyla tanıtır. Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez. (GAS VI, TR s. 131, PDF s. 147)
+Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı. Sezgin eseri Kahire ve Halep’teki nüshalarıyla tanıtır. Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez. (GAS VI, 150–151)
 
-Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir. Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez. (GAS XI, TR s. 278, PDF s. 292)
+Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir. Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez. (GAS XI, 299–300)
 
-Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir. Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır. (GAS VI, TR s. 131, PDF s. 147)
+Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir. Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır. (GAS VI, 150–151)
 
 ## Öne çıkan katkılar
 
@@ -118,7 +118,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ### Usturlabın geometrik temeli
 
@@ -126,7 +126,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 ## Bilim tarihine katkıları
 
@@ -140,7 +140,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 130, PDF s. 146 — Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.
+**Dayanak** GAS VI, 149–150 — Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.
 
 **Öncüller** Batlamyus’un Mecistî’si ve astronomi cetvelleri.
 
@@ -148,7 +148,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** Arapça şerhlerin yanı sıra iki Latince çeviri ve Regiomontanus’un Padua dersi bilinir.
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ### 2. Usturlabın geometrik temeli
 
@@ -160,7 +160,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 231, PDF s. 251 — Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.
+**Dayanak** GAS V, 259–260 — Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.
 
 **Öncüller** Usturlap ve halkalı kürenin geometrik kuruluşu.
 
@@ -168,7 +168,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** Wiedemann ve Frank usturlap çalışmasını incelemiştir.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 ### 3. Yedi iklimin doğudan başlayarak tasviri
 
@@ -180,7 +180,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIII, TR s. 231, PDF s. 245 — Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar.
+**Dayanak** GAS XIII, 241–242 — Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar.
 
 **Öncüller** Batlamyus’un şehirleri ve Me’mûn coğrafyasının ölçüleri.
 
@@ -188,7 +188,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** Hermann von Reichenau aynı biçimi farklı yer adlarıyla kullanmıştır.
 
-**GAS atfı** GAS XIII, TR s. 231, PDF s. 245
+**GAS atfı** GAS XIII, 241–242
 
 ### 4. Tan ile Güneş yüksekliği
 
@@ -200,7 +200,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 130, PDF s. 146 — Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı.
+**Dayanak** GAS VI, 149–150 — Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı.
 
 **Öncüller** Astronomik zaman tayini.
 
@@ -208,7 +208,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** Usturlap metninin modern incelemesi bu gözlemi görünür kılmıştır.
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ### 5. Hârizmî’nin zîcinin eleştirisi
 
@@ -220,7 +220,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, TR s. 231, PDF s. 251 — Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir.
+**Dayanak** GAS V, 259–260 — Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir.
 
 **Öncüller** [[el-harizmi|Hârizmî]]’nin cetvelleri.
 
@@ -228,7 +228,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** [[el-biruni|Bîrûnî]] İstihrâcü’l-evtâr’da alıntı yapar.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 ### 6. Yatay güneş saatlerinin yapımı
 
@@ -240,7 +240,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 131, PDF s. 147 — Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı.
+**Dayanak** GAS VI, 150–151 — Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı.
 
 **Öncüller** Gnomonik ve astronomik zaman tayini.
 
@@ -248,7 +248,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** [[ibnu-n-nedim|İbnü’n-Nedîm]] eserin adını kaydeder.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ### 7. Meridyen derecesi bilgisinin denizcilikte kullanımı
 
@@ -260,7 +260,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XI, TR s. 278, PDF s. 292 — Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir.
+**Dayanak** GAS XI, 299–300 — Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir.
 
 **Öncüller** Me’mûn dönemi yer ölçümleri.
 
@@ -268,7 +268,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** Kolomb, Lizbon’un güneyinden Gine’ye uzanan yolculuğunda elde ettiğini bildirdiği sonucu Fergânî ile karşılaştırır.
 
-**GAS atfı** GAS XI, TR s. 278, PDF s. 292
+**GAS atfı** GAS XI, 299–300
 
 ### 8. Mübattak usturlabın tasarımı
 
@@ -280,7 +280,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, TR s. 131, PDF s. 147 — Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir.
+**Dayanak** GAS VI, 150–151 — Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir.
 
 **Öncüller** Düzlemküre usturlabının geometrisi.
 
@@ -288,7 +288,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Sonraki etki ve tanıklar** [[el-biruni|Bîrûnî]] aleti İstîâbü’l-vücûh’ta tartışır. Wiedemann bu pasajı kısmen tercüme etmiştir.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ## Haritalar ve belgeler
 
@@ -300,7 +300,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ## İlmî ilişkiler
 
@@ -316,7 +316,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** [[el-harizmi|Hârizmî]]’nin cetvelleri.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 **Hedef** el-biruni
 
@@ -330,7 +330,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** [[el-biruni|Bîrûnî]] İstihrâcü’l-evtâr’da alıntı yapar.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 **Hedef** ibnu-n-nedim
 
@@ -344,7 +344,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** [[ibnu-n-nedim|İbnü’n-Nedîm]] eserin adını kaydeder.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ## Eserler
 
@@ -362,7 +362,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Neşir ve tercüme** Arapça metnin düzenlenmesi, tam olmayan Latince tercümesi ve açıklamaları Jacob Golius tarafından yapılmıştır, Muhammedis fil. Ketiri Ferganensis qui vulgo Alfraganus dicitur,
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ### 2. el-Kâmil fî sınâati’l-usturlâb
 
@@ -376,7 +376,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Nüshalar** Berlin, 5790 · Londra, Br. Libr., Or., 5479/2 · Paris, 2456 · Tahran, Meclis, 6411 · Meşhed, Riḍâ 5593
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ### 3. Amelü’r-ruhâmât
 
@@ -390,7 +390,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Nüshalar** Halep, Kaddûr, bkz. Sbath, Suppl. 42
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ### 4. İlelü’l-eflâk
 
@@ -402,7 +402,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** 4. - ʿTelü'-eflâk', buradan bir parça İbn Rüste'nin el-A ʿlâku'n-nefise'sinde mevcuttur, s. 9-11.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ### 5. Ta‘lîl li-Zîci’l-Hârizmî
 
@@ -414,7 +414,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** 5. - Bağımsız bir kitap Ta ʿlil li-Zîci'l-Hârizmi, Biruni tarafından İstihrâcu'l-evtâr' da alıntılanmıştır, 128-129, 168; el-Hâşimî tarafından K. ʿTelü'z-zîcât' ında alıntılanmıştır, 99ª-100", 101h, 102ª.
 
-**GAS atfı** GAS VI, TR s. 132, PDF s. 148
+**GAS atfı** GAS VI, 151–152
 
 ### 6. Terkîbü’l-eflâk
 
@@ -428,7 +428,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Nüshalar** Bağdat, Evkaf 5497
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ## Yazma nüshaların dağılımı
 
@@ -488,7 +488,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir.
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ### Usturlabın geometrik temeli
 
@@ -496,7 +496,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 ### Yedi iklimin doğudan başlayarak tasviri
 
@@ -504,7 +504,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır.
 
-**GAS atfı** GAS XIII, TR s. 231, PDF s. 245
+**GAS atfı** GAS XIII, 241–242
 
 ### Tan ile Güneş yüksekliği
 
@@ -512,7 +512,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Öncelik değerlendirmesi Wiedemann ile Frank’a aittir.
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ### Hârizmî’nin zîcinin eleştirisi
 
@@ -520,7 +520,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Eserin tamamı ile iktibasın kapsamı farklıdır.
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 ### Yatay güneş saatlerinin yapımı
 
@@ -528,7 +528,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ### Meridyen derecesi bilgisinin denizcilikte kullanımı
 
@@ -536,7 +536,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez.
 
-**GAS atfı** GAS XI, TR s. 278, PDF s. 292
+**GAS atfı** GAS XI, 299–300
 
 ### Mübattak usturlabın tasarımı
 
@@ -544,7 +544,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Açıklama** Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 ## GAS’ta anılan kaynaklar
 
@@ -556,7 +556,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Bilgi** 4. - ʿTelü'-eflâk', buradan bir parça İbn Rüste'nin el-A ʿlâku'n-nefise'sinde mevcuttur, s. 9-11.
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 **Eser** Ta‘lîl li-Zîci’l-Hârizmî
 
@@ -564,7 +564,7 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Bilgi** 5. - Bağımsız bir kitap Ta ʿlil li-Zîci'l-Hârizmi, Biruni tarafından İstihrâcu'l-evtâr' da alıntılanmıştır, 128-129, 168; el-Hâşimî tarafından K. ʿTelü'z-zîcât' ında alıntılanmıştır, 99ª-100", 101h, 102ª.
 
-**GAS atfı** GAS VI, TR s. 132, PDF s. 148
+**GAS atfı** GAS VI, 151–152
 
 ### Neşir ve tercüme
 
@@ -574,47 +574,47 @@ Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak
 
 **Konu** Arapça metnin düzenlenmesi, tam olmayan Latince tercümesi ve açıklamaları Jacob Golius tarafından yapılmıştır, Muhammedis fil. Ketiri Ferganensis qui vulgo Alfraganus dicitur,
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS VI, TR s. 130, PDF s. 146
+**GAS atfı** GAS VI, 149–150
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Cevâmiʿu ilmi’n-nücûm ve usûlü’l-harekâti’s-semâviyye · Astronomi öğretiminin düzenlenmesi · Tan ile Güneş yüksekliği
 
-**GAS atfı** GAS VI, TR s. 131, PDF s. 147
+**GAS atfı** GAS VI, 150–151
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-Kâmil fî sınâati’l-usturlâb · Amelü’r-ruhâmât · İlelü’l-eflâk · Terkîbü’l-eflâk · Yatay güneş saatlerinin yapımı · Mübattak usturlabın tasarımı
 
-**GAS atfı** GAS VI, TR s. 132, PDF s. 148
+**GAS atfı** GAS VI, 151–152
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Ta‘lîl li-Zîci’l-Hârizmî
 
-**GAS atfı** GAS V, TR s. 231, PDF s. 251
+**GAS atfı** GAS V, 259–260
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Usturlabın geometrik temeli · Hârizmî’nin zîcinin eleştirisi
 
-**GAS atfı** GAS XIII, TR s. 231, PDF s. 245
+**GAS atfı** GAS XIII, 241–242
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Yedi iklimin doğudan başlayarak tasviri
 
-**GAS atfı** GAS XI, TR s. 278, PDF s. 292
+**GAS atfı** GAS XI, 299–300
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Meridyen derecesi bilgisinin denizcilikte kullanımı
 
-**GAS atfı** GAS VI, TR s. 129, PDF s. 145
+**GAS atfı** GAS VI, 148–149
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

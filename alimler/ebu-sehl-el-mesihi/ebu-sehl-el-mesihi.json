@@ -186,7 +186,7 @@
       "onculler": "Risalede bizzat alıntıladığı Galen, Hipokrat, Rufus, Cûrcis, et-Taberî, Oribasios, el-Mesîhî [?], Paulos, bir *K. el-Ehcâr* ve [[ebubekir-er-razi|er-Râzî]] (GAS VII, 390).",
       "ihtiyat_kaydi": "GAS VII, 390'da eserin alıntıladığı isimler arasında 'el-Mesîhî' de zikredilmiştir; bunun müellifin kendi başka bir eserine mi yoksa başka bir Mesîhî'ye mi işaret ettiği metinde ayrıca açıklanmamıştır. GAS V, 416'daki *R. fî Tahkîki'l-vebâ'* kaydı ile Şehit Ali yazmasındaki *Tahkîku emri'l-vebâ'* aynı eserin başlık varyantları olarak görünmektedir.",
       "sonraki_etki": "H. 1255 tarihli Leknev nüshasına kadar Hindistan'da dahi istinsah edilmeye devam etmiş, Sezgin tarafından III. Cilt Ekleri içinde ayrıntılı kaynak ve bölüm analiziyle belgelenmiştir (GAS V, 416; VII, 389–390).",
-      "gas": "GAS III, 327; V, 416 (PDF 393); VII, 389–390"
+      "gas": "GAS III, 327; V, 416; VII, 389–390"
     },
     {
       "no": 3,
@@ -419,7 +419,7 @@
         "Leknev, University Library, 133 610 siir (27 vr., h. 1255, bkz. kat., s. 9)"
       ],
       "nesir_tercume": "GAS'ta neşri kaydedilmemiştir.",
-      "gas": "GAS III, 327; V, 416 (PDF 393); VII, 389–390"
+      "gas": "GAS III, 327; V, 416; VII, 389–390"
     },
     {
       "no": 3,
@@ -619,7 +619,7 @@
       "ulke": "Hindistan",
       "sayi": 1,
       "kutuphaneler": "University Library (133 610 siir)",
-      "gas": "GAS V, 416 (PDF 393)"
+      "gas": "GAS V, 416"
     }
   ],
   "kaynakca": {
@@ -733,7 +733,7 @@
       {
         "eser": "Leknev University Library Kataloğu, s. 9",
         "kapsam": "R. fî Tahkîki'l-vebâ' (Leknev 133 610 siir) yazması kaydı",
-        "gas": "GAS V, 416 (PDF 393)"
+        "gas": "GAS V, 416"
       }
     ],
     "genel_tarihler": [
@@ -793,7 +793,7 @@
       "icerik": "Ebû Sehl el-Mesîhî (TR 285) ve hemen altında Ehû Ebî Sehl el-Mesîhî (TR 286) başlıkları."
     },
     {
-      "gas": "III, 326–327 (TR 285)",
+      "gas": "III, 326–327",
       "bolum": "Arap Hekimler ve Eczacılar",
       "icerik": "Ana Tıp maddesi: Cürcân doğumu, Bağdat tahsili, Horasan yaşamı, İbn Sînâ'nın hocalığı, el-Bîrûnî için 12 fizik-matematik incelemesi, Mâzenderân kaçışında 40 yaşında ölümü, kaynakça ve No. 1 el-Kitâb el-mi'e (19 yazma)."
     },
@@ -808,32 +808,32 @@
       "icerik": "Halku'l-insân (327), K. İzhâri hikmetillâh (327), el-Kitâb el-mi'e (326), Menâfi‘u'l-a‘dâ' (327), ... ıslâhihî izâ veka‘a (327), R. fî Tahkîki su'âli'l-mizâc mâ hüve ve kem esnâfuhû (327), et-Tıbbü'l-küllî (327), K. Usûli ilmi'n-nabd (327)."
     },
     {
-      "gas": "V, 336–337 (TR 299)",
+      "gas": "V, 336–337",
       "bolum": "Arap Matematikçileri",
       "icerik": "Ana Matematik maddesi: ö. 401/1010, K. fî Mebâdi'i'l-hendese (el-Bîrûnî / Sachau Chronologie Vorwort 47) ve Astronomi bölümüne atıf."
     },
     {
-      "gas": "V, 416 (PDF 393 / TR 373)",
+      "gas": "V, 416",
       "bolum": "Cilt V Eklemeler (III. Cilde Ek)",
       "icerik": "R. fî Tahkîki'l-vebâ', Leknev, Un. Libr. 133 610 siir (27 vr., h. 1255, bkz. kat., s. 9)."
     },
     {
-      "gas": "V, TR 420 (PDF 440)",
+      "gas": "V, TR 420",
       "bolum": "Cilt V Dizin",
       "icerik": "Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ 336–337."
     },
     {
-      "gas": "VI, 241 (TR 207)",
+      "gas": "VI, 241",
       "bolum": "Arap Astronomlar",
       "icerik": "Ana Astronomi maddesi: İhtisâr K. el-Mecistî (İbn Ebî Usaybi‘a I, 328), el-Bîrûnî'ye risale (Tahdîd 170) ve astronomi şiiri (Chronologie 63); ayrıca Almagest özetleyicileri listesi No. 16 ve el-Bîrûnî'nin Teshîlü't-testîh ithafı (269–270)."
     },
     {
-      "gas": "VI, 471, 496 (TR 449, 478)",
+      "gas": "VI, 471, 496",
       "bolum": "Cilt VI Dizinleri",
       "icerik": "Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ (471) ve Risâle (Ebû Sehl el-Mesîhî) 241 (496)."
     },
     {
-      "gas": "VII, 389–390 (TR 343)",
+      "gas": "VII, 389–390",
       "bolum": "III. Cilt İçin Eklemeler",
       "icerik": "S. 327 No. 5 Tahkîku emri'l-vebâ' (Şehit Ali 2095, 88–97a): Hârizmşâh Me'mûn b. Me'mûn'un emri, 4 cümel ve 10 alıntılanan kaynak; ayrıca Ehû Ebî Sehl el-Mesîhî kimlik tashihi."
     },

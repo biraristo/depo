@@ -36,7 +36,7 @@
 ## 3. Adaş (Homonim) Uyarıları — Karıştırılmaması Gereken Kişiler
 - **Sa‘îd b. Mes‘ade el-Ahfeş el-Evsat** (`el-ahfes-el-evsat`): GAS IX, 22'de İbn Fadlullâh el-‘Umerî'nin kronolojik dilbilgisi uzmanları listesinde ayrı şahıs olarak anılır. GAS IX, 161'de el-Ahfeş el-Asgar'a atfedilen *Şerhu K. Sîbeveyh*'te 'el-Ahfeş el-Evsat ile karıştırma ihtimali olabileceği' özellikle vurgulanır. GAS IX, 243'te M. H. Mahmûd'un çalışması (el-Ahfeş el-Evsat'ın yanlışlıkla el-Ahfeş el-Asgar ve diğerleriyle karıştırılması üzerine) ile Ş. el-Başşâm'ın *Hamâse*'deki görüşe dair makalesi kaydedilir. Ayrıca GAS IX, 278'de (s. 313 düzeltmesi) 'muhtemelen el-Ahfeş el-Evsat Sa‘îd b. Mes‘ade' ifadesi 'el-Ahfeş el-Asgar ‘Alî b. Süleymân' olarak tashih edilmiştir. (GAS IX, 22, 161, 243, 278)
 - **Ebü'l-Hattâb el-Ahfeş el-Kebîr** (`el-ahfes-el-kebir`): GAS IX, 22'de *Mesâlikü'l-ebsâr* IV kronolojik listesinde erken dönem dilbilgisi uzmanları arasında (el-Ahfeş el-Evsat ve el-Ahfeş el-Asgar'dan ayrı olarak) sayılan üçüncü Ahfeş'tir; karıştırılmamalıdır. (GAS IX, 22)
-- **el-Ahfeş (Ahmed b. ‘İmrân b. Selâme)** (`ahmed-b-imran-el-ahfes`): GAS VIII Şahıs Dizini'nde (PDF 316, TR 298) 'el-Ahfeş bkz. Ahmed b. ‘İmrân b. Selâme 241' kaydıyla 'el-Ahfeş el-Asğar bkz. ‘Alî b. Süleymân b. el-Fadl 174' maddesinin hemen üzerinde yer alan farklı bir filologdur. (GAS VIII, PDF 316 [TR 298])
+- **el-Ahfeş (Ahmed b. ‘İmrân b. Selâme)** (`ahmed-b-imran-el-ahfes`): GAS VIII Şahıs Dizini'nde (PDF 316, TR 298) 'el-Ahfeş bkz. Ahmed b. ‘İmrân b. Selâme 241' kaydıyla 'el-Ahfeş el-Asğar bkz. ‘Alî b. Süleymân b. el-Fadl 174' maddesinin hemen üzerinde yer alan farklı bir filologdur. (GAS VIII, 322–323)
 
 ## 4. Öne Çıkan Bilimsel / İlmî Katkılar
 - **Ebû Zeyd ve el-Asma‘î Sözlüklerinin Düzenlenmesi** [3 Korunmuş Şerh / Düzenleme]: Ebû Zeyd el-Ensârî'nin K. en-Nevâdir ve K. el-Mesâ’iyye eserlerini düzenleyip şerh etmiş, el-Asma‘î'nin K. en-Nebât'ına günümüze ulaşan şerhler yazmıştır. (GAS VIII, 76, 77–78, 174; IX, 314)
@@ -58,7 +58,7 @@ Buna mukabil el-Ahfeş el-Asgar, metin aktarımında ve seleflerinin temel eserl
 
 ## 7. Bilimsel Katkılar (4 Kutulu Epistemik Analiz)
 ### 7.1 Ebû Zeyd el-Ensârî ve el-Asma‘î Sözlüklerinin Düzenlenmesi ve Şerhi — *K. en-Nevâdir, K. el-Mesâ’iyye ve K. en-Nebât Şerhleri* (`Sözlükbilim (Luğat)`)
-el-Ahfeş el-Asgar sözlükbilim sahasında öncelikle Basralı büyük öncüllerinin temel eserlerini düzenleyip şerh ederek günümüze ulaşmalarını sağlamıştır. [[ebu-zeyd-el-ensari|Ebû Zeyd el-Ensârî]]'ye ait *K. en-Nevâdir*'in günümüze ulaşan el-Ahfeş el-Asgar düzenlemesi İstanbul (Köprülü 1406) ve Kahire (Dâr, şîr 44 ve İbn Manzûr'un nüshası olan Teymûr luğa 375) yazmalarında korunmuş, H. Fleischer (1858) tarafından örnekleri ve S. el-Hûrî eş-Şertûnî (Beyrut 1894) tarafından tam metni neşredilmiştir (GAS VIII, 77–78, 174). Yine Ebû Zeyd'e ait olup kimilerince *K. en-Nevâdir*'e ek, kimilerince bağımsız bir eser sayılan *K. el-Mesâ’iyye* de günümüze el-Ahfeş el-Asgar'ın düzenlemesiyle (Atıf 2777/2 ve Teymûr luğa 375/2) intikal etmiş ve *K. en-Nevâdir*'in zeylinde basılmıştır (GAS VIII, 78, 174). Ayrıca [[el-asmai|el-Asma‘î]]'nin *K. en-Nebât*'ına yazdığı şerhler günümüze ulaşmış (GAS VIII, 76), GAS VIII Eser Dizini'nde ise 174. sayfaya atfen *K. el-Envâ’* ve *K. el-Cerâd* adlı sözlük/doğa eserleri de adına kaydedilmiştir (GAS VIII, PDF 335, 339).
+el-Ahfeş el-Asgar sözlükbilim sahasında öncelikle Basralı büyük öncüllerinin temel eserlerini düzenleyip şerh ederek günümüze ulaşmalarını sağlamıştır. [[ebu-zeyd-el-ensari|Ebû Zeyd el-Ensârî]]'ye ait *K. en-Nevâdir*'in günümüze ulaşan el-Ahfeş el-Asgar düzenlemesi İstanbul (Köprülü 1406) ve Kahire (Dâr, şîr 44 ve İbn Manzûr'un nüshası olan Teymûr luğa 375) yazmalarında korunmuş, H. Fleischer (1858) tarafından örnekleri ve S. el-Hûrî eş-Şertûnî (Beyrut 1894) tarafından tam metni neşredilmiştir (GAS VIII, 77–78, 174). Yine Ebû Zeyd'e ait olup kimilerince *K. en-Nevâdir*'e ek, kimilerince bağımsız bir eser sayılan *K. el-Mesâ’iyye* de günümüze el-Ahfeş el-Asgar'ın düzenlemesiyle (Atıf 2777/2 ve Teymûr luğa 375/2) intikal etmiş ve *K. en-Nevâdir*'in zeylinde basılmıştır (GAS VIII, 78, 174). Ayrıca [[el-asmai|el-Asma‘î]]'nin *K. en-Nebât*'ına yazdığı şerhler günümüze ulaşmış (GAS VIII, 76), GAS VIII Eser Dizini'nde ise 174. sayfaya atfen *K. el-Envâ’* ve *K. el-Cerâd* adlı sözlük/doğa eserleri de adına kaydedilmiştir (GAS VIII, 344–345, 348–350).
 
 - **Dayanak (Yazma, Neşir & Dizin Kaydı):** Köprülü 1406 (123 vr., H. 7. yy.), Atıf 2777/2 (94a–105b, H. 6. yy.), Kahire Dâr şîr 44 (eş-Şankîtî kopyası), Kahire Dâr Teymûr luğa 375 (19a–197b ve 198a–244a, H. 685); H. Fleischer, ZDMG 12 (1858), s. 57–81; S. el-Hûrî eş-Şertûnî (nşr.), Beyrut 1894 (GAS VIII, 76, 77–78, 174; IX, 314).
 - **Öncüllerle Karşılaştırma:** [[ebu-zeyd-el-ensari|Ebû Zeyd el-Ensârî]] (*K. en-Nevâdir*, *K. el-Mesâ’iyye*) ve [[el-asmai|el-Asma‘î]] (*K. en-Nebât*) (GAS VIII, 76, 77–78, 174).
@@ -150,21 +150,21 @@ el-Ahfeş el-Asgar, GAS XVI, 336'da 'bir dizi antoloji yazmış ve şiir düzenl
 - **İçerik:** el-Asma‘î'nin K. en-Nebât adlı eserine dair ‘Alî b. Süleymân el-Ahfeş el-Asgar'ın (ö. 315/927) şerhleridir; GAS VIII, 76'da 'günümüze ulaşmıştır, bkz. aş., s. 174' kaydıyla belirtilir. (Tarama metninde GAS VIII, 174'ün 2. eserden sonraki kısmı eksik olduğu için nüsha künyeleri taramada yer almamaktadır.)
 
 ### 4. ed-Dârât *(Alt: Dârâtü'l-‘arab; Dârât el-‘arab; K. ed-Dârât)*
-- **Alan:** Topografya & Coğrafî Sözlükler | **Statü:** Mevcut | **GAS:** GAS VIII, 174, PDF 337 [TR 319]; XV, 19–20, PDF 316 [TR 302], 405 [TR 391]
+- **Alan:** Topografya & Coğrafî Sözlükler | **Statü:** Mevcut | **GAS:** GAS VIII, 174, PDF 337; XV, 19–20, PDF 316, 405
 - **İçerik:** el-Asma‘î'nin K. ed-Dârât'ı ile birlikte aynı isimde günümüze ulaşan iki risaleden biridir. İstanbul'daki toplu bir ciltte yer alan risale, kısmen el-Asma‘î ile özdeş olan ve geçmişte 'kumluk' veya 'kum halkası' anlamına gelen 17 coğrafî dâre tabirini içerir. el-Ahfeş'in kayıtlarının bir özelliği de tüm alıntı beyitlerin şairleriyle birlikte verilmiş olmasıdır (GAS XV, 19–20; GAS VIII Dizin PDF 337'de s. 174'e atfedilmiştir).
 - **Yazma Nüshalar (1):**
   - İstanbul, Ayasofya (Süleymaniye), 4836, vr. 158–159 (taramada OCR: 158°-159%), H. 6. yy., Toplu bir cilt içinde (GAS XV, 20)
 
 ### 5. Arabistan Coğrafyası Hakkında Müstakil Risale
-- **Alan:** Topografya & Coğrafî Sözlükler | **Statü:** İktibas | **GAS:** GAS XV, 19–20, PDF 350 [TR 336]
+- **Alan:** Topografya & Coğrafî Sözlükler | **Statü:** İktibas | **GAS:** GAS XV, 19–20, PDF 350
 - **İçerik:** el-Ahfeş el-Asgar, Arabistan coğrafyasını müstakil bir risalede ele almış olup Sezgin'e göre muhtemelen bu konuda el-Asma‘î'nin ilgili kitabını kendine örnek almıştır (GAS XV, 19). el-Bekrî'nin Mu‘cem (s. 92, 140, 145, 174, 177, 225, 323, 357, 392, 421, 548, 553, 647–648, 771, 816...) adlı eserindeki alıntıların bu Arabistan hakkındaki risaleden yapıldığı tahmin edilmektedir (GAS XV, 20; sayfa sonu taramada kesiktir).
 
 ### 6. K. el-Envâ’
-- **Alan:** Sözlükbilim (Luğat) & Meteoroloji | **Statü:** Kayıp | **GAS:** GAS VIII, 174, PDF 335 [TR 317]; XV, 19 (VII, 353 atfı)
+- **Alan:** Sözlükbilim (Luğat) & Meteoroloji | **Statü:** Kayıp | **GAS:** GAS VIII, 174, PDF 335; XV, 19 (VII, 353 atfı)
 - **İçerik:** GAS VIII Eser Dizini'nde (PDF 335, TR 317) 'K. el-Envâʾ (el-Ahfeş el-Asgar) 174' şeklinde kayıtlıdır; ayrıca GAS XV, 19'da 'bkz. GAS VII, 353, VIII, 174' göndermesi yapılır. GAS VII, 353 ile GAS VIII, 174'ün devamı tarama dosyasında bulunmadığından hayatta kalma durumu veya nüshaları mevcut taramadan doğrulanamamaktadır.
 
 ### 7. K. el-Cerâd
-- **Alan:** Sözlükbilim (Luğat) & Zooloji Filolojisi | **Statü:** Kayıp | **GAS:** GAS VIII, 174, PDF 339 [TR 321]
+- **Alan:** Sözlükbilim (Luğat) & Zooloji Filolojisi | **Statü:** Kayıp | **GAS:** GAS VIII, 174, PDF 339
 - **İçerik:** GAS VIII Eser Dizini'nde (PDF 339, TR 321) 'K. el-Cerâd (el-Ahfeş el-Asgar) 174' şeklinde kayıtlıdır. GAS VIII, 174'ün 2. maddeden sonraki metni tarama dosyasında bulunmadığından ayrıntıları ve yazma durumu mevcut taramadan doğrulanamamaktadır.
 
 ### 8. [Dilbilgisi Üzerine Kitap — ed-Dîneverî'nin Eleştirdiği Eser]
@@ -176,15 +176,15 @@ el-Ahfeş el-Asgar, GAS XVI, 336'da 'bir dizi antoloji yazmış ve şiir düzenl
 - **İçerik:** GAS IX, 58'de (14 numaralı madde) 'günümüze ulaşmamıştır, bkz. aş., s. 161' şeklinde verilir. GAS IX, 161'de (2 numaralı madde) Yâkût tarafından İbnü'n-Nedîm'e göre (orada bulunmuyor, krş. Süyûtî; Keşfü'z-zunûn, 1427) belirtildiği, yine Yâkût tarafından el-Kıftî'ye göre (orada bulunmuyor) kitabın beş ciltten oluştuğunun nakledildiği kaydedilir ve 'el-Ahfeş el-Evsat ile karıştırma ihtimali olabilir' uyarısı eklenir.
 
 ### 10. K. Tefsîri risâleti Kitâbi Sîbeveyh
-- **Alan:** Dilbilgisi (Nahiv) | **Statü:** Kayıp | **GAS:** GAS IX, 58, 161, PDF 394 [TR 378]
+- **Alan:** Dilbilgisi (Nahiv) | **Statü:** Kayıp | **GAS:** GAS IX, 58, 161, PDF 394
 - **İçerik:** GAS IX, 58'de (15 numaralı madde) 'yazarı aynı kişi [Ebü'l-Hasen ‘Alî b. Süleymân el-Ahfeş el-Asğar], günümüze ulaşmamıştır, bkz. a.g.e. [s. 161]' olarak kaydedilir ve GAS IX Eser Dizini'nde (PDF 394, TR 378) '161, 58' sayfa atıflarıyla yer alır. (IX, 161'deki 3 numaralı madde taramada kesiktir.)
 
 ### 11. K. et-Tesniye ve'l-cem‘
-- **Alan:** Dilbilgisi (Nahiv) | **Statü:** Kayıp | **GAS:** GAS IX, 162, PDF 396 [TR 161]
+- **Alan:** Dilbilgisi (Nahiv) | **Statü:** Kayıp | **GAS:** GAS IX, 162, PDF 396
 - **İçerik:** GAS IX, 162'de (4 numaralı madde) 'listelerde belirtilmiştir' kaydıyla zikredilir ve GAS IX Eser Dizini'nde (PDF 396, TR 161) yer alır.
 
 ### 12. K. el-Vâhid ve'l-cem‘
-- **Alan:** Dilbilgisi (Nahiv) | **Statü:** İktibas | **GAS:** GAS IX, 162, PDF 398 [TR 318]
+- **Alan:** Dilbilgisi (Nahiv) | **Statü:** İktibas | **GAS:** GAS IX, 162, PDF 398
 - **İçerik:** GAS IX, 162'de (5 numaralı madde) es-Süyûtî'nin el-Müzhir II, 149 adlı eserinde alıntılandığı belirtilir; GAS IX Eser Dizini'nde (PDF 398, TR 318) de kayıtlıdır.
 
 ### 13. K. el-İhtiyâreyn *(Alt: İhtiyârâtü'l-Mufaddal ve'l-Asma‘î)*
@@ -196,7 +196,7 @@ el-Ahfeş el-Asgar, GAS XVI, 336'da 'bir dizi antoloji yazmış ve şiir düzenl
   - San‘â’, Mektebetü'l-Mütevekkiliyye, edeb 80, 223 ve devamı (ikinci bölümü), H. 1348, GAS XVI, 336
 
 ### 14. K. el-Emâlî
-- **Alan:** Edebiyat & Filoloji | **Statü:** Kayıp | **GAS:** GAS XVI, 337; XVII, PDF 451 [TR 437]
+- **Alan:** Edebiyat & Filoloji | **Statü:** Kayıp | **GAS:** GAS XVI, 337; XVII, PDF 451
 - **İçerik:** GAS XVII Eser İndeksi'nde (PDF 451, TR 437) 'K. el-Emâlî (el-Ahfeş el-Asğar) XVI, 337' şeklinde kayıtlıdır. GAS XVI, 337 sayfası tarama dosyasında bulunmadığından ayrıntıları mevcut taramadan doğrulanamamaktadır.
 
 ### 15. [K. el-Eğânî'de Kullanılan Şiir ve Ahbâr Rivayet Kitabı]
@@ -263,36 +263,36 @@ el-Ahfeş el-Asgar, GAS XVI, 336'da 'bir dizi antoloji yazmış ve şiir düzenl
 - **baslik:** Tarama Dosyasındaki Eksik Sayfalar, OCR Bozuklukları ve Kesik Dizin Satırları | **tur:** Metin & Dizin İhtiyatı | **ozet:** Tarama metninde GAS VII, 353 (XV, 19'da atıf var), VIII, 75, VIII, 77 gövdesi, VIII, 174'ün 2. eserden sonraki kısmı (ancak K. en-Nebât şerhi VIII, 76'dan; K. el-Envâ’, Dârât el-‘arab ve K. el-Cerâd dizinden tespit edilmiştir), IX, 161'in 3. eseri (IX, 58 ve dizinden tespit edilmiştir), IX, 205 ve 247, XV, 20'nin sonu ve XVI, 337 (XVII dizininde K. el-Emâlî) mevcut değildir. Ayrıca metinde OCR kaynaklı 'K. el-Mes@iye' (K. el-Mesâ’iyye), '158°-159%' (vr. 158–159), 'şir 44' (şîr 44), 'Kı , İnbâh' (Kıftî) biçimleri ile kesik dizin satırları (VIII PDF 359; IX PDF 339, 342, 396, 398; XV PDF 405) yer almaktadır. | **gas:** GAS VIII, 78, 174, PDF 317, 335, 337, 339, 359; IX, 58, 161, PDF 339, 342, 394, 396, 398; XV, 19–20, PDF 405; XVI, 336; XVII, PDF 451
 
 ## 15. GAS 17 Cilt Dizin ve Sayfa Dökümü (30 Kayıt)
-- **gas:** VIII, 76 [PDF 88, TR 70] | **bolum:** Sözlükbilim — Basra (el-Asma‘î, K. en-Nebât a) | **icerik:** el-Asma‘î'nin K. en-Nebât'ına dair ‘Alî b. Süleymân el-Ahfeş el-Asgar'ın (ö. 315/927) şerhlerinin günümüze ulaştığı kaydı (bkz. s. 174).
-- **gas:** VIII, 77–78 [PDF 90, TR 72] | **bolum:** Sözlükbilim — Basra (Ebû Zeyd el-Ensârî, No. 1–2) | **icerik:** K. en-Nevâdir nüshaları ve S. el-Hûrî eş-Şertûnî (1894) neşri ile H. Fleischer (ZDMG 12/1858) numuneleri; K. el-Mesâ’iyye'nin günümüze ulaşan haliyle el-Ahfeş el-Asgar düzenlemesi olması (Atıf 2777/2, Kahire Teymûr luğa 375).
-- **gas:** VIII, 174 [PDF 176, TR 158] | **bolum:** Sözlükbilim — Bağdat (Ana Madde) | **icerik:** Doğum (235/849 civarı), Bağdat eğitimi (el-Müberred, Sa‘leb), Mısır (287/900), Halep (300/912) ve Bağdat'a dönüş, vefat (315/927, 80 yaşında); râvileri (en-Nehhâs, el-Merzübânî, el-Mu‘âfâ b. Zekeriyyâ’ el-Cerîrî), el-Merzübânî tenkidi, klasik ve modern kaynakça ile No. 1–2 (K. en-Nevâdir ve K. el-Mesâ’iyye düzenlemeleri).
-- **gas:** VIII, 253 [PDF 246, TR 228] | **bolum:** Sözlükbilim — Endülüs (Ebû ‘Alî el-Kâlî) | **icerik:** Ebû ‘Alî el-Kâlî'nin 305/917 sonrası Bağdat'taki hocaları arasında el-Ahfeş el-Asgar'ın zikredilmesi.
-- **gas:** VIII, PDF 316, 317, 335, 337, 339, 359 [TR 298, 299, 317, 319, 321, 341] | **bolum:** Sözlükbilim — Şahıs ve Eser Dizinleri (6 Satır) | **icerik:** el-Ahfeş el-Asgar bkz. ‘Alî b. Süleymân b. el-Fadl 174 (PDF 316); el-Ahfeş el-Asgar 174, 75, 77, 78, 253 (PDF 317); K. el-Envâ’ 174 (PDF 335); Dârât el-‘arab 174 (PDF 337); K. el-Cerâd 174 (PDF 339); 'eserinin, el-Ahfeş el-Asgar tarafından' [devamı kesik] (PDF 359).
-- **gas:** IX, PDF 9 [TR 151] | **bolum:** Dilbilgisi — İçindekiler | **icerik:** el-Ahfeş el-Asgar (TR s. 148 = GAS 161).
-- **gas:** IX, 22 [PDF 38, TR 22] | **bolum:** Dilbilgisi — Giriş (İbn Fadlullâh el-‘Umerî, No. 40) | **icerik:** Mesâlikü'l-ebsâr IV'teki kronolojik 27 dilbilgisi uzmanı sıralamasında İbnü's-Serrâc ile ez-Zeccâc arasında ‘Alî b. Süleymân el-Ahfeş el-Asgar.
-- **gas:** IX, 58 [PDF 70, TR 54] | **bolum:** Dilbilgisi — Sîbeveyh Şerhleri (No. 14–15) | **icerik:** Şerhu Kitâbi Sîbeveyh (No. 14) ve K. Tefsîri risâleti Kitâbi Sîbeveyh (No. 15), her ikisi de günümüze ulaşmamıştır (bkz. s. 161).
-- **gas:** IX, 78 [PDF 88, TR 72] | **bolum:** Dilbilgisi — Basra (el-Müberred) | **icerik:** el-Ahfeş el-Asgar'ın İbnü's-Serrâc, İbn Dürüsteveyh ve ez-Zeccâc ile birlikte el-Müberred'den Kur’ân öğrenip ders dinlemesi.
-- **gas:** IX, 88 [PDF 97] | **bolum:** Dilbilgisi — Basra / Bağdat (ez-Zeccâcî) | **icerik:** ez-Zeccâcî'nin hocaları arasında ez-Zeccâc, İbn Keysân ve İbnü's-Serrâc ile birlikte el-Ahfeş el-Asgar.
-- **gas:** IX, 102 [PDF 109, TR 93] | **bolum:** Dilbilgisi — Basra / Bağdat (el-Âmidî) | **icerik:** el-Âmidî'nin hocaları arasında İbn Düreyd, el-Ahfeş el-Asgar, ez-Zeccâc ve İbnü's-Serrâc.
-- **gas:** IX, 141 [PDF 145, TR 129] | **bolum:** Dilbilgisi — Kûfe (Sa‘leb) | **icerik:** Sa‘leb'in öğrencileri arasında el-Ahfeş el-Asgar'ın zikri.
-- **gas:** IX, 161–162 [PDF 164–165, TR 148–149] | **bolum:** Dilbilgisi — Ana Madde | **icerik:** 235/849 civarı – 315/927; 'orta düzeyde olmak üzere dilbilgisi uzmanı'; eser listeleri; No. 1 (ed-Dîneverî'nin K. el-Mühezzeb'inde eleştirdiği dilbilgisi kitabı), No. 2 (Şerhu K. Sîbeveyh — el-Ahfeş el-Evsat ile karışma ihtimali), No. 4 (K. et-Tesniye ve'l-cem‘) ve No. 5 (K. el-Vâhid ve'l-cem‘ — Süyûtî Müzhir II, 149).
-- **gas:** IX, 208 [PDF 206, TR 190] | **bolum:** Dilbilgisi — Mısır (en-Nehhâs) | **icerik:** en-Nehhâs'ın Bağdat'ta yanında okuduğu hocalar arasında ‘Alî b. Süleymân el-Ahfeş el-Asgar.
-- **gas:** IX, 243 [PDF 239, TR 223] | **bolum:** Dilbilgisi — Ekler (S. 68 vd., el-Ahfeş el-Evsat) | **icerik:** M. H. Mahmûd'un çalışması (el-Ahfeş el-Evsat'ın yanlışlıkla el-Ahfeş el-Asgar ve diğerleriyle karıştırılması üzerine, bkz. s. 161).
-- **gas:** IX, 248 [PDF 245, TR 229] | **bolum:** Dilbilgisi — Ekler (S. 161, el-Ahfeş el-Asgar) | **icerik:** ‘A. el-Fetlî'nin monografik çalışması: el-Ahfeş es-sağîr ‘âlim nahvî lem yünsıfhü ehlü ‘asrihî (Mevrid 10,3–4/1981/33–66).
-- **gas:** IX, 278 [PDF 283, TR 267] | **bolum:** Dilbilgisi — Ekler (S. 313 Düzeltmesi) | **icerik:** el-Hansâ’ maddesinde (s. 313, satır 13–14) geçen 'muhtemelen el-Ahfeş el-Evsat Sa‘îd b. Mes‘ade' ifadesinin 'el-Ahfeş el-Asgar ‘Alî b. Süleymân' olarak düzeltilmesi.
-- **gas:** IX, 314 [PDF 327, TR 311] | **bolum:** Dilbilgisi — Ekler (S. 67/84, Ebû Zeyd el-Ensârî) | **icerik:** ‘Abdülkâdir el-Bağdâdî'nin (Hâşiye ‘alâ Şerhi Bânet Sü‘âd I, 390) hem K. en-Nevâdir temel eserine hem de el-Ahfeş el-Asgar şerhine sahip olması; K. el-Mesâ’iyye'den I, 644'te alıntı.
-- **gas:** IX, PDF 339, 342, 394, 396, 398 [TR 323, 172, 378, 161, 318] | **bolum:** Dilbilgisi — Şahıs ve Eser Dizinleri (5 Satır) | **icerik:** el-Ahfeş el-Asgar bkz. ‘Alî b. Süleymân b. [kesik] (PDF 339); el-Ahfeş el-Asgar 161, 22, 58, 78, 88, [kesik] (PDF 342); K. Tefsîri risâleti Kitâbi Sîbeveyh 161, 58 (PDF 394); K. et-Tesniye ve'l-cem‘ (PDF 396); K. el-Vâhid ve'l-cem‘ (PDF 398).
-- **gas:** XV, PDF 7 | **bolum:** Beşerî Coğrafya II — İçindekiler | **icerik:** el-Ahfeş el-Asgar (TR s. 17 = GAS 19–20).
-- **gas:** XV, 19–20 [PDF 31, TR 17] | **bolum:** Beşerî Coğrafya II — Ana Madde (Topografya - Coğrafî Sözlükler) | **icerik:** Bağdatlı dilbilimci (ö. 315/927; bkz. GAS VII, 353, VIII, 174); Arabistan coğrafyası risalesi (el-Bekrî Mu‘cem'de alıntılar) ve ed-Dârât (Ayasofya 4836, vr. 158–159, 17 dâre, tüm şahit beyitlerin şairleriyle verilmesi).
-- **gas:** XV, PDF 248, 253, 316, 350, 405 [TR 234, 239, 302, 336, 391] | **bolum:** Beşerî Coğrafya II — Şahıs, Eser, Yer ve Konu Dizinleri (5 Satır) | **icerik:** el-Ahfeş el-Asgar bkz. ‘Alî b. Süleymân (PDF 248); ‘Alî b. Süleymân b. el-Fadl Ebü'l-Hasen el-Ahfeş el-Asgar XV, 19–20 (PDF 253); Dârâtü'l-‘arab (el-Ahfeş el-Asgar) XV, 19–20 (PDF 316); Arabistan, el-Ahfeş el-Asgar XV, 19, 20 (PDF 350); Şiir, şahit beyitleri, el-Ahfeş el-Asgar XV, [kesik] (PDF 405).
-- **gas:** XVI, PDF 12 [TR 308] | **bolum:** Edebiyat I — Antolojiler İçindekiler | **icerik:** el-Ahfeş el-Asgar (Meymûn b. Hârûn ile el-Haremî b. Ebü'l-‘Alâ’ arasında).
-- **gas:** XVI, 158 [PDF 166, TR 142] | **bolum:** Edebiyat I — Şiir Kitapları / Basra (Muhammed b. Habîb, No. 5) | **icerik:** K. el-Eğânî'de Ahfeş el-Asgar'ın bir kitabı hakkında yapılan dolaylı alıntılara göre (II, 97–105, 105–126, 133, 140–146; VI, 224–226; X, 197), Muhammed b. Habîb'in K. Esmâ’ el-muğtâlîn metninin sadece bir özet olduğunun anlaşılması.
-- **gas:** XVI, 162 [PDF 170, TR 146] | **bolum:** Edebiyat I — Şiir Kitapları / Basra (er-Riyâşî) | **icerik:** er-Riyâşî metinlerinin el-Ahfeş el-Asgar ve diğer râviler üzerinden Ebü'l-Ferec el-İsfahânî'nin K. el-Eğânî'sine ulaşması.
-- **gas:** XVI, 219 [PDF 223, TR 199] | **bolum:** Edebiyat I — Şiir Kitapları (Yahyâ b. ‘Alî b. el-Müneccim) | **icerik:** K. el-Eğânî XIV, 323, 331 ve 348–349'da Ebü'l-Ferec'in alıntılarının Ahfeş el-Asgar ve Hârûn b. ‘Alî b. Yahyâ el-Müneccim üzerinden ‘Alî b. Mehdî'ye dayanması.
-- **gas:** XVI, 223 [PDF 226, TR 202] | **bolum:** Edebiyat I — Şiir Kitapları / Bağdat (İbnü'l-Cerrâh, No. 3) | **icerik:** Ebü'l-Ferec'in İbnü'l-Cerrâh'a ait K. eş-Şi‘r ve'ş-şu‘arâ’'yı sıkça el-Ahfeş el-Asgar ve diğerlerinin eserleri aracılığıyla alıntılaması.
-- **gas:** XVI, 336 [PDF 328, TR 304] | **bolum:** Edebiyat I — Antolojiler / Bağdat (Ana Madde) | **icerik:** Ö. 315/927; eser listeleri ve Fleischhammer (s. 41–42, 115–116); No. 1: K. el-İhtiyâreyn (İhtiyârâtü'l-Mufaddal ve'l-Asma‘î), Londra India Office 3836 ve San‘â’ Mütevekkiliyye edeb 80 yazmaları, M. Hüseyn (H. 1357) ve F. Kabâve (1974) neşirleri.
-- **gas:** XVII, 55 [PDF 69, TR 55] | **bolum:** Edebiyat II — Ebü'l-‘Aynâ’ | **icerik:** Ebü'l-‘Aynâ’'ya ait edebiyat kitabının muhtemelen el-Ahfeş el-Asgar ve diğer müelliflerin eserleri aracılığıyla K. el-Eğânî'deki rivayetlere dayanması.
-- **gas:** XVII, PDF 451 [TR 437] | **bolum:** Edebiyat II — XVI–XVII Eser İndeksi | **icerik:** K. el-Emâlî (el-Ahfeş el-Asgar) XVI, 337.
+- **gas:** VIII, 76 | **bolum:** Sözlükbilim — Basra (el-Asma‘î, K. en-Nebât a) | **icerik:** el-Asma‘î'nin K. en-Nebât'ına dair ‘Alî b. Süleymân el-Ahfeş el-Asgar'ın (ö. 315/927) şerhlerinin günümüze ulaştığı kaydı (bkz. s. 174).
+- **gas:** VIII, 77–78 | **bolum:** Sözlükbilim — Basra (Ebû Zeyd el-Ensârî, No. 1–2) | **icerik:** K. en-Nevâdir nüshaları ve S. el-Hûrî eş-Şertûnî (1894) neşri ile H. Fleischer (ZDMG 12/1858) numuneleri; K. el-Mesâ’iyye'nin günümüze ulaşan haliyle el-Ahfeş el-Asgar düzenlemesi olması (Atıf 2777/2, Kahire Teymûr luğa 375).
+- **gas:** VIII, 174 | **bolum:** Sözlükbilim — Bağdat (Ana Madde) | **icerik:** Doğum (235/849 civarı), Bağdat eğitimi (el-Müberred, Sa‘leb), Mısır (287/900), Halep (300/912) ve Bağdat'a dönüş, vefat (315/927, 80 yaşında); râvileri (en-Nehhâs, el-Merzübânî, el-Mu‘âfâ b. Zekeriyyâ’ el-Cerîrî), el-Merzübânî tenkidi, klasik ve modern kaynakça ile No. 1–2 (K. en-Nevâdir ve K. el-Mesâ’iyye düzenlemeleri).
+- **gas:** VIII, 253 | **bolum:** Sözlükbilim — Endülüs (Ebû ‘Alî el-Kâlî) | **icerik:** Ebû ‘Alî el-Kâlî'nin 305/917 sonrası Bağdat'taki hocaları arasında el-Ahfeş el-Asgar'ın zikredilmesi.
+- **gas:** VIII, PDF 316, 317, 335, 337, 339, 359 [TR 298, 299, 317, 319, 321, 341] | **bolum:** Sözlükbilim — Şahıs ve Eser Dizinleri (6 Satır) | **icerik:** el-Ahfeş el-Asgar bkz. ‘Alî b. Süleymân b. el-Fadl 174; el-Ahfeş el-Asgar 174, 75, 77, 78, 253; K. el-Envâ’ 174; Dârât el-‘arab 174; K. el-Cerâd 174; 'eserinin, el-Ahfeş el-Asgar tarafından' [devamı kesik] (PDF 359).
+- **gas:** IX, PDF 9 | **bolum:** Dilbilgisi — İçindekiler | **icerik:** el-Ahfeş el-Asgar (GAS 161).
+- **gas:** IX, 22 | **bolum:** Dilbilgisi — Giriş (İbn Fadlullâh el-‘Umerî, No. 40) | **icerik:** Mesâlikü'l-ebsâr IV'teki kronolojik 27 dilbilgisi uzmanı sıralamasında İbnü's-Serrâc ile ez-Zeccâc arasında ‘Alî b. Süleymân el-Ahfeş el-Asgar.
+- **gas:** IX, 58 | **bolum:** Dilbilgisi — Sîbeveyh Şerhleri (No. 14–15) | **icerik:** Şerhu Kitâbi Sîbeveyh (No. 14) ve K. Tefsîri risâleti Kitâbi Sîbeveyh (No. 15), her ikisi de günümüze ulaşmamıştır (bkz. s. 161).
+- **gas:** IX, 78 | **bolum:** Dilbilgisi — Basra (el-Müberred) | **icerik:** el-Ahfeş el-Asgar'ın İbnü's-Serrâc, İbn Dürüsteveyh ve ez-Zeccâc ile birlikte el-Müberred'den Kur’ân öğrenip ders dinlemesi.
+- **gas:** IX, 88 | **bolum:** Dilbilgisi — Basra / Bağdat (ez-Zeccâcî) | **icerik:** ez-Zeccâcî'nin hocaları arasında ez-Zeccâc, İbn Keysân ve İbnü's-Serrâc ile birlikte el-Ahfeş el-Asgar.
+- **gas:** IX, 102 | **bolum:** Dilbilgisi — Basra / Bağdat (el-Âmidî) | **icerik:** el-Âmidî'nin hocaları arasında İbn Düreyd, el-Ahfeş el-Asgar, ez-Zeccâc ve İbnü's-Serrâc.
+- **gas:** IX, 141 | **bolum:** Dilbilgisi — Kûfe (Sa‘leb) | **icerik:** Sa‘leb'in öğrencileri arasında el-Ahfeş el-Asgar'ın zikri.
+- **gas:** IX, 161–162 | **bolum:** Dilbilgisi — Ana Madde | **icerik:** 235/849 civarı – 315/927; 'orta düzeyde olmak üzere dilbilgisi uzmanı'; eser listeleri; No. 1 (ed-Dîneverî'nin K. el-Mühezzeb'inde eleştirdiği dilbilgisi kitabı), No. 2 (Şerhu K. Sîbeveyh — el-Ahfeş el-Evsat ile karışma ihtimali), No. 4 (K. et-Tesniye ve'l-cem‘) ve No. 5 (K. el-Vâhid ve'l-cem‘ — Süyûtî Müzhir II, 149).
+- **gas:** IX, 208 | **bolum:** Dilbilgisi — Mısır (en-Nehhâs) | **icerik:** en-Nehhâs'ın Bağdat'ta yanında okuduğu hocalar arasında ‘Alî b. Süleymân el-Ahfeş el-Asgar.
+- **gas:** IX, 243 | **bolum:** Dilbilgisi — Ekler (S. 68 vd., el-Ahfeş el-Evsat) | **icerik:** M. H. Mahmûd'un çalışması (el-Ahfeş el-Evsat'ın yanlışlıkla el-Ahfeş el-Asgar ve diğerleriyle karıştırılması üzerine, bkz. s. 161).
+- **gas:** IX, 248 | **bolum:** Dilbilgisi — Ekler (S. 161, el-Ahfeş el-Asgar) | **icerik:** ‘A. el-Fetlî'nin monografik çalışması: el-Ahfeş es-sağîr ‘âlim nahvî lem yünsıfhü ehlü ‘asrihî (Mevrid 10,3–4/1981/33–66).
+- **gas:** IX, 278 | **bolum:** Dilbilgisi — Ekler (S. 313 Düzeltmesi) | **icerik:** el-Hansâ’ maddesinde (s. 313, satır 13–14) geçen 'muhtemelen el-Ahfeş el-Evsat Sa‘îd b. Mes‘ade' ifadesinin 'el-Ahfeş el-Asgar ‘Alî b. Süleymân' olarak düzeltilmesi.
+- **gas:** IX, 314 | **bolum:** Dilbilgisi — Ekler (S. 67/84, Ebû Zeyd el-Ensârî) | **icerik:** ‘Abdülkâdir el-Bağdâdî'nin (Hâşiye ‘alâ Şerhi Bânet Sü‘âd I, 390) hem K. en-Nevâdir temel eserine hem de el-Ahfeş el-Asgar şerhine sahip olması; K. el-Mesâ’iyye'den I, 644'te alıntı.
+- **gas:** IX, PDF 339, 342, 394, 396, 398 | **bolum:** Dilbilgisi — Şahıs ve Eser Dizinleri (5 Satır) | **icerik:** el-Ahfeş el-Asgar bkz. ‘Alî b. Süleymân b. [kesik] (PDF 339); el-Ahfeş el-Asgar 161, 22, 58, 78, 88, [kesik] (PDF 342); K. Tefsîri risâleti Kitâbi Sîbeveyh 161, 58; K. et-Tesniye ve'l-cem‘ (PDF 396); K. el-Vâhid ve'l-cem‘ (PDF 398).
+- **gas:** XV, PDF 7 | **bolum:** Beşerî Coğrafya II — İçindekiler | **icerik:** el-Ahfeş el-Asgar (GAS 19–20).
+- **gas:** XV, 19–20 | **bolum:** Beşerî Coğrafya II — Ana Madde (Topografya - Coğrafî Sözlükler) | **icerik:** Bağdatlı dilbilimci (ö. 315/927; bkz. GAS VII, 353, VIII, 174); Arabistan coğrafyası risalesi (el-Bekrî Mu‘cem'de alıntılar) ve ed-Dârât (Ayasofya 4836, vr. 158–159, 17 dâre, tüm şahit beyitlerin şairleriyle verilmesi).
+- **gas:** XV, PDF 248, 253, 316, 350, 405 | **bolum:** Beşerî Coğrafya II — Şahıs, Eser, Yer ve Konu Dizinleri (5 Satır) | **icerik:** el-Ahfeş el-Asgar bkz. ‘Alî b. Süleymân (PDF 248); ‘Alî b. Süleymân b. el-Fadl Ebü'l-Hasen el-Ahfeş el-Asgar XV, 19–20; Dârâtü'l-‘arab (el-Ahfeş el-Asgar) XV, 19–20; Arabistan, el-Ahfeş el-Asgar XV, 19, 20; Şiir, şahit beyitleri, el-Ahfeş el-Asgar XV, [kesik] (PDF 405).
+- **gas:** XVI, PDF 12 | **bolum:** Edebiyat I — Antolojiler İçindekiler | **icerik:** el-Ahfeş el-Asgar (Meymûn b. Hârûn ile el-Haremî b. Ebü'l-‘Alâ’ arasında).
+- **gas:** XVI, 158 | **bolum:** Edebiyat I — Şiir Kitapları / Basra (Muhammed b. Habîb, No. 5) | **icerik:** K. el-Eğânî'de Ahfeş el-Asgar'ın bir kitabı hakkında yapılan dolaylı alıntılara göre (II, 97–105, 105–126, 133, 140–146; VI, 224–226; X, 197), Muhammed b. Habîb'in K. Esmâ’ el-muğtâlîn metninin sadece bir özet olduğunun anlaşılması.
+- **gas:** XVI, 162 | **bolum:** Edebiyat I — Şiir Kitapları / Basra (er-Riyâşî) | **icerik:** er-Riyâşî metinlerinin el-Ahfeş el-Asgar ve diğer râviler üzerinden Ebü'l-Ferec el-İsfahânî'nin K. el-Eğânî'sine ulaşması.
+- **gas:** XVI, 219 | **bolum:** Edebiyat I — Şiir Kitapları (Yahyâ b. ‘Alî b. el-Müneccim) | **icerik:** K. el-Eğânî XIV, 323, 331 ve 348–349'da Ebü'l-Ferec'in alıntılarının Ahfeş el-Asgar ve Hârûn b. ‘Alî b. Yahyâ el-Müneccim üzerinden ‘Alî b. Mehdî'ye dayanması.
+- **gas:** XVI, 223 | **bolum:** Edebiyat I — Şiir Kitapları / Bağdat (İbnü'l-Cerrâh, No. 3) | **icerik:** Ebü'l-Ferec'in İbnü'l-Cerrâh'a ait K. eş-Şi‘r ve'ş-şu‘arâ’'yı sıkça el-Ahfeş el-Asgar ve diğerlerinin eserleri aracılığıyla alıntılaması.
+- **gas:** XVI, 336 | **bolum:** Edebiyat I — Antolojiler / Bağdat (Ana Madde) | **icerik:** Ö. 315/927; eser listeleri ve Fleischhammer (s. 41–42, 115–116); No. 1: K. el-İhtiyâreyn (İhtiyârâtü'l-Mufaddal ve'l-Asma‘î), Londra India Office 3836 ve San‘â’ Mütevekkiliyye edeb 80 yazmaları, M. Hüseyn (H. 1357) ve F. Kabâve (1974) neşirleri.
+- **gas:** XVII, 55 | **bolum:** Edebiyat II — Ebü'l-‘Aynâ’ | **icerik:** Ebü'l-‘Aynâ’'ya ait edebiyat kitabının muhtemelen el-Ahfeş el-Asgar ve diğer müelliflerin eserleri aracılığıyla K. el-Eğânî'deki rivayetlere dayanması.
+- **gas:** XVII, PDF 451 | **bolum:** Edebiyat II — XVI–XVII Eser İndeksi | **icerik:** K. el-Emâlî (el-Ahfeş el-Asgar) XVI, 337.
 
 ## 16. 17 Ciltlik Varlık Matrisi
 - **cilt:** I | **konu:** İslami İlimler | **durum:** yok | **ozet:** Kayıt yok

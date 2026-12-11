@@ -144,7 +144,7 @@ el-Câhiz, K. eş-Şi‘r ve'ş-şu‘arâ’ adlı eseriyle şair tabakaları l
 - **konu:** Tarih Yazımı & Folklor Eleştirisi | **oncul:** Hadis usulüne bağlı isnad zinciri aktarımı ve eleştirisiz acâib/denizci anlatıları | **el_cahiz:** İsnadsız edebiyatçı anlatım yöntemi, K. el-Ahbâr'da haber sıhhati ve tarih felsefesi, Saratan gibi denizci masallarının akılcı reddi | **modern:** el-Ya‘kûbî ve İbn Kuteybe tarzı edebî tarihçilik ile rasyonel tabiat/folklor tenkidi | **gas:** GAS XIV, 176; XVII, 33–34, PDF 281 öncesi
 
 ## 9. Harita ve Görsel Belgeler
-- **tur:** Kaynak Harita İktibası | **baslik:** Mebde’u'n-Nîl (Nil Kaynakları Haritası) İktibası | **aciklama:** el-Câhiz, Nil kaynaklarını gösteren bir harita içeren Mebde’u'n-Nîl adlı eseri K. el-Emsâr'ında el-İdrîsî, el-Müsebbihî, İbn Vasîf Şâh ve el-Kazvînî ile birlikte iktibas eden erken müellifler arasında yer almaktadır (Mebde’u'n-Nîl yazması: British Library Or. 1535, vr. 6–15, H. 11. yy.). | **gas:** GAS XIV, PDF 475 (TR 459)
+- **tur:** Kaynak Harita İktibası | **baslik:** Mebde’u'n-Nîl (Nil Kaynakları Haritası) İktibası | **aciklama:** el-Câhiz, Nil kaynaklarını gösteren bir harita içeren Mebde’u'n-Nîl adlı eseri K. el-Emsâr'ında el-İdrîsî, el-Müsebbihî, İbn Vasîf Şâh ve el-Kazvînî ile birlikte iktibas eden erken müellifler arasında yer almaktadır (Mebde’u'n-Nîl yazması: British Library Or. 1535, vr. 6–15, H. 11. yy.). | **gas:** GAS XIV, 519–520
 
 ## 10. İlişkiler Ağı (60 Bağlantı)
 - **Ebû İshâk İbrâhîm b. Seyyâr en-Nazzâm (ö. 220/835–230/845 arası)** (`en-nazzam`) — [aile-ogrenci / Hoca & Tenkit Edilen | Mu‘tezile Kelâmı & Doğa Felsefesi]: Basra'da din ve kelâm hocasıdır; el-Câhiz onun muhakemelerini, devekuşu deneylerini ve kümûn teorisini K. el-Hayevân'da çok geniş biçimde aktarmış, K. el-Fütyâ'da K. en-Nakt'ını alımlamış, buna karşılık K. el-Mesâ’il ve'l-cevâbât fi'l-ma‘rife'de bilgi kuramı görüşlerini çürütmüştür. (GAS I, 618–620; III, 361–362, 370; XVII, 21, 33, 40)
@@ -263,7 +263,7 @@ el-Câhiz, K. eş-Şi‘r ve'ş-şu‘arâ’ adlı eseriyle şair tabakaları l
   - Kahire, Teymûr, tabî‘iyyât 45 (H. 1157)
 
 ### 3. Kitâbü'l-Buhalâ’ *(Alt: Cimriler Kitabı)*
-- **Alan:** Edeb, Sosyal Gözlem & Mizah | **Statü:** Mevcut | **GAS:** GAS I, 273; II, 236, 376, 447; V, 215 (PDF 211); XVI, 180; XVII, 27, 42 dn. 1, 81
+- **Alan:** Edeb, Sosyal Gözlem & Mizah | **Statü:** Mevcut | **GAS:** GAS I, 273; II, 236, 376, 447; V, 215; XVI, 180; XVII, 27, 42 dn. 1, 81
 - **İçerik:** Tahminen H. 245–250 arası kaleme alınmış sosyal hiciv ve cimrilik anekdotları eseridir; Sehl b. Hârûn'un Hasan b. Sehl'in cimriliğini anlatan R. fi'l-Buhl risalesini de bünyesinde muhafaza eder ve Süfyân es-Sevrî'nin doğa bilimleri ilgisine dair pasajlar içerir.
 - **Neşir / Tercüme:** Nşr. G. van Vloten (Leiden 1900, Kahire 1323/1325, Şam 1938); A. Cârim & A. el-‘Avâmirî (Kahire 1938–1940); T. el-Hâcirî (Kahire 1948, 1958); Şam Dârü'l-Yakaza 1963; Beyrut 1955, 2003, 2004; Fr. trc. Ch. Pellat (Paris 1951, 1997; Arabica 1955); İt. kısmi trc. Fr. Gabrieli (1951); İsp. trc. S. Fanjul (Madrid 1985); İng. trc. J. Colville (1999) ve R. B. Serjeant (Duha 2000); Alm. kısmi trc. Ch. Pellat (1967, s. 379–408).
 - **Yazma Nüshalar (2):**
@@ -1248,7 +1248,7 @@ el-Câhiz, K. eş-Şi‘r ve'ş-şu‘arâ’ adlı eseriyle şair tabakaları l
 - **gas:** II, 11, 23–27, 45, 76, 82, 90–100, 129–629 | **bolum:** Arap Şiiri | **icerik:** el-Halîl öncesi aruz terimleri (11), edeb antolojileri (82), K. eş-Şi‘r ve'ş-şu‘arâ’ (95), R. fîmen yüsemmâ ‘Amran ve K. el-Mevâlî (100), el-Müntehâ yanlış nispeti (76), İbn Zekeriyyâ Verrâk (248), İbnü'z-Zeyyât (576) ve 150+ sayfada şair kaynağı.
 - **gas:** III, 75–76 dn. 1, 192, 224–225, 256, 292, 329–330, 345–376 | **bolum:** Tıp, Zooloji & Veterinerlik (Ana Madde: 368–375) | **icerik:** Optik (75–76 dn. 1), Hint bâh kitapları ve Menkeh (192, 196 PDF), genç Mâserceveyh (224–225), er-Râzî ve İbn Mendeveyh reddiyeleri (292, 329–330), K. el-Hayevân, K. el-Bigâl, K. Tabâ’i‘i'l-hayevân, Vasfü'l-kilâb ve Van Vloten tenkidi.
 - **gas:** IV, 23, 117, 121–122, 126, 130, 304, 302 TR, 351 | **bolum:** Simya, Botanik & Ziraat | **icerik:** Hâlid b. Yezîd (23), Âsaf b. Berahyâ (117), cefr kitabı (130), erken zooloji literatürü tanıklığı (304) ve et-Tevhîdî'nin ed-Dîneverî ile mukayesesi (302 TR).
-- **gas:** V, 215 (PDF 211) | **bolum:** Matematik | **icerik:** K. el-Buhalâ’da Süfyân es-Sevrî'nin doğa bilimleri problemlerini ele almasına dair pasaj.
+- **gas:** V, 215 | **bolum:** Matematik | **icerik:** K. el-Buhalâ’da Süfyân es-Sevrî'nin doğa bilimleri problemlerini ele almasına dair pasaj.
 - **gas:** VI, 16, 302 | **bolum:** Astronomi | **icerik:** el-Beyân ve't-tebyîn atfı ve kaynakça kaydı.
 - **gas:** VII, 9, 210, 240–241, 277 | **bolum:** Meteoroloji (Ana Madde: 240–241) | **icerik:** K. et-Terbî‘ ve't-tedvîr'de el-Kindî öncesi meddücezir (gelgit) ve ay açıklamaları.
 - **gas:** VIII, 10, 23–81, 111, 115, 117, 292 | **bolum:** Sözlükbilim | **icerik:** Mirbed ve fusahâ’ü'l-a‘râb (26, 38), hocaları Yahyâ b. Nüceym ve Ebû Mâlik (38, 80–81), ‘Alî b. Hamza'nın K. el-Hayevân eleştirisi (111).
