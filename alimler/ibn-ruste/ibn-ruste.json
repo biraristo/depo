@@ -1,0 +1,433 @@
+{
+  "id": "ibn-ruste",
+  "ad_kisa": "İbn Rüste",
+  "ad_tam": "Ebû Alî Ahmed b. Ömer b. Rüste",
+  "arapca_ad": "أبو علي أحمد بن عمر بن رسته",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "cografya",
+  "donem": "3. hicrî yüzyıl çevresi",
+  "yuzyil_hicri": 3,
+  "dogum": "GAS’ta açıkça belirtilmiyor (GAS XIV, 179–180 (PDF 180, § 8))",
+  "vefat": "GAS’ta açıkça belirtilmiyor (GAS XIV, 179–180 (PDF 180, § 8))",
+  "sehirler": [
+    "İsfahan",
+    "Medine"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "GAS’ta açıkça belirtilmiyor",
+      "bolge": "GAS’ta açıkça belirtilmiyor",
+      "gas": "GAS XIV, 179–180 (PDF 180, § 8)",
+      "not": "GAS’ta açıkça belirtilmiyor"
+    },
+    "olum_yeri": {
+      "sehir": "GAS’ta açıkça belirtilmiyor",
+      "bolge": "GAS’ta açıkça belirtilmiyor",
+      "gas": "GAS XIV, 179–180 (PDF 180, § 8)",
+      "not": "GAS’ta açıkça belirtilmiyor"
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "İsfahan",
+        "bolge": "İran",
+        "rol": "Hayatına veya yolculuklarına ilişkin yer kaydı.",
+        "donem": "3. hicrî yüzyıl çevresi",
+        "gas": "GAS XIV, 179–180 (PDF 180, § 8)"
+      },
+      {
+        "sehir": "Medine",
+        "bolge": "Hicaz",
+        "rol": "Hayatına veya yolculuklarına ilişkin yer kaydı.",
+        "donem": "3. hicrî yüzyıl çevresi",
+        "gas": "GAS XIV, 179–180 (PDF 180, § 8)"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "GAS’ta açıkça belirtilmiyor",
+        "bolge": "GAS’ta açıkça belirtilmiyor",
+        "aciklama": "Kesin güzergâh eldeki biyografik kayıttan çıkarılamıyor.",
+        "gas": "GAS XIV, 179–180 (PDF 180, § 8)"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Matematiksel",
+    "Beşerî Coğrafya"
+  ],
+  "epigraf_ozet": "Fergânî’den alınan iklim tasvirini astronomi ile coğrafyanın kesiştiği bir girişe yerleştirdi. Bu malzeme yeni bir iklim ölçümü değildir. Eldeki coğrafya cildi astronomik bilgilerin dolaşımına tanıklık eder. (GAS XIV, 180 (PDF 181, § 2))",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII külliyatının yerel metni esas alınmıştır. Dizin bölümünde ana maddenin kaynak pasajları, dipnotları ve bibliyografik kayıtları verilmiştir. PDF sayfası ve paragraf numarası metnin yerel kopyasında denetime imkân verir. Diğer ciltlerdeki ad eşleşmelerinin içerik denetimi sürmektedir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Yedi iklim bilgisinin ansiklopedik aktarımı",
+      "deger": "Yöntem ve aktarım",
+      "ozet": "Fergânî’den alınan iklim tasvirini astronomi ile coğrafyanın kesiştiği bir girişe yerleştirdi.",
+      "gas": "GAS XIV, 180 (PDF 181, § 2)"
+    },
+    {
+      "baslik": "Mekke ve Medine’nin yapı ve çevre tarihi",
+      "deger": "Yöntem ve aktarım",
+      "ozet": "Kutsal şehirlerin fizikî tasvirini yapılar ve onarımlar hakkındaki haberlerle birlikte sundu.",
+      "gas": "GAS XIV, 180–181 (PDF 181, § 3)"
+    }
+  ],
+  "biyografi": [
+    "Klasik biyografi kaynaklarının sessiz kaldığı İbn Rüste’yi eserindeki yer ve zaman işaretlerinden tanıyoruz. İsfahanlıydı. 290/903’te hac vesilesiyle Medine’de bulundu. Mescid-i Nebevî’nin onarımına ilişkin anlatısından Sezgin, kitabın bir bölümünü Mu‘tazıd devrinde gözden geçirdiği sonucunu çıkarır. (GAS XIV, 179–180 (PDF 180, § 8))"
+  ],
+  "ilmi_sahsiyet": [
+    "Fergânî’den alınan iklim tasvirini astronomi ile coğrafyanın kesiştiği bir girişe yerleştirdi. Bu malzeme yeni bir iklim ölçümü değildir. Eldeki coğrafya cildi astronomik bilgilerin dolaşımına tanıklık eder. (GAS XIV, 180 (PDF 181, § 2))",
+    "Kutsal şehirlerin fizikî tasvirini yapılar ve onarımlar hakkındaki haberlerle birlikte sundu. Yazarın şehirde bulunması bütün haberleri bizzat gördüğü anlamına gelmez. Mescid-i Nebevî onarım kaydı eserin tarihlendirilmesine yardım eder. (GAS XIV, 180–181 (PDF 181, § 3))",
+    "Hârûn b. Yahyâ’nın İstanbul’da esir olarak edindiği bilgileri aktardı. Takip eden Roma tasviri farklı, muhtemelen dolaylı bir kaynağa dayanır. Von Rosen bu bölümün neşrini ve Rusça tercümesini yaptı. (GAS XIV, 181 (PDF 181, § 4))",
+    "İsfahan tasvirine geniş yer verdi. Kuzey halklarına ait kayıtlarını da bölge coğrafyasına dahil etti. Kuzey halkları hakkındaki bilgiyi kişisel seyahat olarak okumak mümkün değildir. GAS bu haberlerin bölgesel tercüme ve incelemelerini kaydeder. (GAS XIV, 181 (PDF 182, § 1))"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Yedi iklim bilgisinin ansiklopedik aktarımı",
+      "alt_baslik": "Fergânî’den alınan iklim tasvirini astronomi ile coğrafyanın kesiştiği bir girişe yerleştirdi.",
+      "alan": "Coğrafya ve bilim tarihi",
+      "metin": "Fergânî’den alınan iklim tasvirini astronomi ile coğrafyanın kesiştiği bir girişe yerleştirdi.",
+      "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
+      "dayanak": "Yedi iklim bölgesine dair verdiği bilgileri kaynak olarak da gösterdiği el-Ferğânî'nin (bkz. GAS XIII, 240-242) kitabından aynen almıştır.' Kaynakları arasında İbn Hurdâzbih, Aḥmed b. Muḥammed b. eṭ-Ṭayyib es-Seraḫsî ve Ebû Maʿşer bulunur.",
+      "onculler": "[[el-fergani|el-Fergânî]] açıkça kaynak gösterilir.",
+      "ihtiyat_kaydi": "Bu malzeme yeni bir iklim ölçümü değildir.",
+      "sonraki_etki": "Eldeki coğrafya cildi astronomik bilgilerin dolaşımına tanıklık eder.",
+      "gas": "GAS XIV, 180 (PDF 181, § 2)"
+    },
+    {
+      "no": 2,
+      "baslik": "Mekke ve Medine’nin yapı ve çevre tarihi",
+      "alt_baslik": "Kutsal şehirlerin fizikî tasvirini yapılar ve onarımlar hakkındaki haberlerle birlikte sundu.",
+      "alan": "Coğrafya ve bilim tarihi",
+      "metin": "Kutsal şehirlerin fizikî tasvirini yapılar ve onarımlar hakkındaki haberlerle birlikte sundu.",
+      "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
+      "dayanak": "Mekke ve Medine'yi tasvir ederken fiziksel coğrafyanın tabiatı hakkında söyledikleriyle, Kâbe'nin ölçüleri, taşları, tuğlaları ve kirişlerine dair verdiği tafsilatlı bilgiler gayet ilginçtir. Fakat Mekke üzerine anlattıklarını Ezrekî'nin Târîḫu Mekke adlı eserinden, Medine'ye dair malumatları ise Muḥammed b. el-Ḥasan İbn Zebâle'nin (ö. 2./8. yy.'ın sonuna doğru, bkz. aş. 343) Medine hakkındaki kitabından bire bir aldığı kesindir:? Yeryüzünün [181] harikaları ve denizler hakkında verdiği malumatlar, İstanbul Boğazı'nın Marmara Denizi'ne bağlandığı noktada 3 mil (yaklaşık 5,5 km) genişliğe (a.g.e., s. 86) ulaştığına dair Batlamyus coğrafyasına hatta halife Meʾmûn coğrafyasına göre önemli bir tashih sayılan verisinden hariç yeni bir bilgi içermez. Fakat bu bilgiyi nereden edindiği sorusu ise cevapsız kalmıştır.",
+      "onculler": "Hac yolculuğu ve tarihî rivayet.",
+      "ihtiyat_kaydi": "Yazarın şehirde bulunması bütün haberleri bizzat gördüğü anlamına gelmez.",
+      "sonraki_etki": "Mescid-i Nebevî onarım kaydı eserin tarihlendirilmesine yardım eder.",
+      "gas": "GAS XIV, 180–181 (PDF 181, § 3)"
+    },
+    {
+      "no": 3,
+      "baslik": "İstanbul’a ilişkin esaret tanıklığının korunması",
+      "alt_baslik": "Hârûn b. Yahyâ’nın İstanbul’da esir olarak edindiği bilgileri aktardı.",
+      "alan": "Coğrafya ve bilim tarihi",
+      "metin": "Hârûn b. Yahyâ’nın İstanbul’da esir olarak edindiği bilgileri aktardı.",
+      "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
+      "dayanak": "İstanbul hakkında yazdıkları, (s. 119-130) von Rosen'in 1879 yılında yayımlaması ve Rusçaya tercüme etmesinden bu yana coğrafya çevrelerinde büyük ilgi görmektedir.? İbn Rüste bu bilgileri ise esareti sırasında şehri ve insanlarını tanıma imkanı elde etmiş olan Hârûn b. Yaḥyâ'dan (bkz. GAS XV, 97) almıştır.+ Bazı parçaları el-Ḳazvînî'de yer alan İstanbul hakkındaki bu eserin bilinen en eski kaynağı İbn Rüste'nin kitabıdır (bkz. GAS XV, 60). İstanbul hakkındaki malumatlardan sonra kitapta bir Roma tasviri yer alır (s. 130-132) ama bu özgün bir anlatı değildir, tahminen dolaylı olarak Süryani kaynaklarına dayanmaktadır.",
+      "onculler": "Hârûn b. Yahyâ’nın şehir ve halk hakkındaki anlatısı.",
+      "ihtiyat_kaydi": "Takip eden Roma tasviri farklı, muhtemelen dolaylı bir kaynağa dayanır.",
+      "sonraki_etki": "Von Rosen bu bölümün neşrini ve Rusça tercümesini yaptı.",
+      "gas": "GAS XIV, 181 (PDF 181, § 4)"
+    },
+    {
+      "no": 4,
+      "baslik": "İsfahan ve kuzey kavimlerine ilişkin tasvirler",
+      "alt_baslik": "İsfahan tasvirine geniş yer verdi. Kuzey halklarına ait kayıtlarını da bölge coğrafyasına dahil etti.",
+      "alan": "Coğrafya ve bilim tarihi",
+      "metin": "İsfahan tasvirine geniş yer verdi. Kuzey halklarına ait kayıtlarını da bölge coğrafyasına dahil etti.",
+      "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
+      "dayanak": "143), Slavlar (s. 143-145) ve Rusları (s. 145-147) anlatır. Memleketi İsfahan'a (151-163) ise görece daha çok yer ayırır, bu şehirde çok tecrübesi olduğu için Isfahan'ı \"'¡yân\" anlattığını belli eder (s. 151). Yol güzergâhlarına dair izahatlarının (s. 163-191) da değeri az değildir.",
+      "onculler": "Derleme kaynakları ile memleketi hakkındaki bilgiler.",
+      "ihtiyat_kaydi": "Kuzey halkları hakkındaki bilgiyi kişisel seyahat olarak okumak mümkün değildir.",
+      "sonraki_etki": "GAS bu haberlerin bölgesel tercüme ve incelemelerini kaydeder.",
+      "gas": "GAS XIV, 181 (PDF 182, § 1)"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-fergani",
+      "ad": "el-Fergânî",
+      "tur": "Kaynak ve aktarım ilişkisi",
+      "kategori": "oncul",
+      "alan": "Coğrafya",
+      "ozet": "[[el-fergani|el-Fergânî]] ile ilişkiyi belgeleyen pasaj. Yedi iklim bölgesine dair verdiği bilgileri kaynak olarak da gösterdiği el-Ferğânî'nin (bkz. GAS XIII, 240-242) kitabından aynen almıştır.' Kaynakları arasında İbn Hurdâzbih, Aḥmed b. Muḥammed b. eṭ-Ṭayyib es-Seraḫsî ve Ebû Maʿşer bulunur.",
+      "gas": "GAS XIV, 180 (PDF 181, § 2)"
+    },
+    {
+      "hedef": "ibn-hurdazbih",
+      "ad": "İbn Hurdâzbih",
+      "tur": "Kaynak ve aktarım ilişkisi",
+      "kategori": "oncul",
+      "alan": "Coğrafya",
+      "ozet": "[[ibn-hurdazbih|İbn Hurdâzbih]] ile ilişkiyi belgeleyen pasaj. Yedi iklim bölgesine dair verdiği bilgileri kaynak olarak da gösterdiği el-Ferğânî'nin (bkz. GAS XIII, 240-242) kitabından aynen almıştır.' Kaynakları arasında İbn Hurdâzbih, Aḥmed b. Muḥammed b. eṭ-Ṭayyib es-Seraḫsî ve Ebû Maʿşer bulunur.",
+      "gas": "GAS XIV, 180 (PDF 181, § 2)"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-A‘lâku’n-nefîse",
+      "alan": "Coğrafya ve ilgili eserler",
+      "statu": "Mevcut",
+      "ozet": "K. al-A lâku'n-nefise Elyazmaları Londra, Brit. Libr., Add. 23378 (260 vd., Hicri 652, bkz. Kat., s. 604; No. 1310, Cambridge, Or. 920/8, 227 vd., yeni, bkz. Cat. Suppl. No. 1006, Q, s. 165); yayıncı: Michael Jan de Goeje, Leiden 1892 (Bibl. Geogr. Arab. No. VII, Ya qübi'nin K. al-Buldān'ıyla birlikte) (Tekrar basım, İslamic Geography Cilt 40); Özet: M.J. de Goeje, Selections from Arabic Geographical literature, Leiden 1907; Armand Kyas, Übersetzung ausgewählter Kapitel aus dem arabischen Geographen İbn Rusta (nach dem Originaltexte) , Jahresbericht des öffentlichen Stifts-Obergymnasiums der Benediktiner zu Braunau in Böhmen am Schluß des Jahres 1905, Braunau 1905, s. 3-63 (Tekrar basım, İslamic Geography Cilt 32, s. 37-97); Frans. tercü.: G. Wiet Les atours précieux, başlığıyla, Kahire 1955 (Tekrar basım İslamic Geography Cilt 297); kismi tercüme ve yayın: M. Hadj-Sadok, Description du Maghreb et de l'Europe au IIIe = IXe siècle, Alger 1949, s. 62-77.",
+      "nushalar": [],
+      "nesir_tercume": "yayıncı: Michael Jan de Goeje, Leiden 1892 (Bibl. Geogr. Arab. No. VII, Ya qübi'nin K. al-Buldān'ıyla birlikte) (Tekrar basım, İslamic Geography Cilt 40); Özet: M.J. de Goeje, Selections from Arabic Geographical literature, Leiden 1907; Armand Kyas, Übersetzung ausgewählter Kapitel aus dem arabischen Geographen İbn Rusta (nach dem Originaltexte) , Jahresbericht des öffentlichen Stifts-Obergymnasiums der Benediktiner zu Braunau in Böhmen am Schluß des Jahres 1905, Braunau 1905, s. 3-63 (Tekrar basım, İslamic Geography Cilt 32, s. 37-97); Frans. tercü.: G. Wiet Les atours précieux, başlığıyla, Kahire 1955 (Tekrar basım İslamic Geography Cilt 297); kismi tercüme ve yayın: M. Hadj-Sadok, Description du Maghreb et de l'Europe au IIIe = IXe siècle, Alger 1949, s. 62-77. Metnin bazı bölümlerinin tercümesi ve değerlendirmesi, s. 85, 119, 127, 128, 140, 142, 143, 146, 147, 148 bkz. Marquart, Streifzüge, s. 20, 28, 66, 82, 112f., 162, 165, 208, 215-223, 237, 2391, 2601,384, 4661, 515, 516. Wiedemann, Gesammelte Schriften I, 326-328 (*Yeryüzünün şekline dair farklı ekol mensuplarının değişik görüşleri\" kısmının tercümesi, bkz. İbn Rüste, s. 23); a.g.e., II, 848-850 (Kamış kalemin mucidi hakkındaki bölümün tercümesi, bkz. a.g.e., 191f.); a.g.e., III, 1598 (Bizans'tan getirilen org (erganun) el-urkana hakkında Hârûn b. Yaḥyâ'nın makalesi, bkz. a.g.e., 123); özel., Aufsätze I, 175 (Org urkanâ hakkında), a.g.e., I, 369 (er-raôiâde adh balık hakkında), a.g.e., I, 701 (Bir caminin çatısının [183] tik ağacı \"sâc\" altın suyu \"mâ'u'z-zeheb\" ile yapılmasına dair, a.g.e., s. 69), a.g.e., II, 587 (Yunanların \"el-halbâk\" adlı müzik aletine dair bkz. a.g.e., s. 123). Metnin bazı bölümlerinin tercümesi ve değerlendirmesi, s. 85, 119, 127, 128, 140, 142, 143, 146, 147, 148 bkz. Marquart, Streifzüge, s. 20, 28, 66, 82, 112f., 162, 165, 208, 215-223, 237, 2391, 2601,384, 4661, 515, 516. Wiedemann, Gesammelte Schriften I, 326-328 (*Yeryüzünün şekline dair farklı ekol mensuplarının değişik görüşleri\" kısmının tercümesi, bkz. İbn Rüste, s. 23); a.g.e., II, 848-850 (Kamış kalemin mucidi hakkındaki bölümün tercümesi, bkz. a.g.e., 191f.); a.g.e., III, 1598 (Bizans'tan getirilen org (erganun) el-urkana hakkında Hârûn b. Yaḥyâ'nın makalesi, bkz. a.g.e., 123); özel., Aufsätze I, 175 (Org urkanâ hakkında), a.g.e., I, 369 (er-raôiâde adh balık hakkında), a.g.e., I, 701 (Bir caminin çatısının [183] tik ağacı \"sâc\" altın suyu \"mâ'u'z-zeheb\" ile yapılmasına dair, a.g.e., s. 69), a.g.e., II, 587 (Yunanların \"el-halbâk\" adlı müzik aletine dair bkz. a.g.e., s. 123).",
+      "gas": "GAS XIV, 182 (PDF 182, § 3) / GAS XIV, 182 (PDF 182, § 4) / GAS XIV, 182–183 (PDF 182, § 5)"
+    }
+  ],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [],
+    "nesir_tercume": [
+      {
+        "eser": "el-A‘lâku’n-nefîse",
+        "dil": "Kaynak kaydında belirtilen diller",
+        "konu": "yayıncı: Michael Jan de Goeje, Leiden 1892 (Bibl. Geogr. Arab. No. VII, Ya qübi'nin K. al-Buldān'ıyla birlikte) (Tekrar basım, İslamic Geography Cilt 40); Özet: M.J. de Goeje, Selections from Arabic Geographical literature, Leiden 1907; Armand Kyas, Übersetzung ausgewählter Kapitel aus dem arabischen Geographen İbn Rusta (nach dem Originaltexte) , Jahresbericht des öffentlichen Stifts-Obergymnasiums der Benediktiner zu Braunau in Böhmen am Schluß des Jahres 1905, Braunau 1905, s. 3-63 (Tekrar basım, İslamic Geography Cilt 32, s. 37-97); Frans. tercü.: G. Wiet Les atours précieux, başlığıyla, Kahire 1955 (Tekrar basım İslamic Geography Cilt 297); kismi tercüme ve yayın: M. Hadj-Sadok, Description du Maghreb et de l'Europe au IIIe = IXe siècle, Alger 1949, s. 62-77. Metnin bazı bölümlerinin tercümesi ve değerlendirmesi, s. 85, 119, 127, 128, 140, 142, 143, 146, 147, 148 bkz. Marquart, Streifzüge, s. 20, 28, 66, 82, 112f., 162, 165, 208, 215-223, 237, 2391, 2601,384, 4661, 515, 516. Wiedemann, Gesammelte Schriften I, 326-328 (*Yeryüzünün şekline dair farklı ekol mensuplarının değişik görüşleri\" kısmının tercümesi, bkz. İbn Rüste, s. 23); a.g.e., II, 848-850 (Kamış kalemin mucidi hakkındaki bölümün tercümesi, bkz. a.g.e., 191f.); a.g.e., III, 1598 (Bizans'tan getirilen org (erganun) el-urkana hakkında Hârûn b. Yaḥyâ'nın makalesi, bkz. a.g.e., 123); özel., Aufsätze I, 175 (Org urkanâ hakkında), a.g.e., I, 369 (er-raôiâde adh balık hakkında), a.g.e., I, 701 (Bir caminin çatısının [183] tik ağacı \"sâc\" altın suyu \"mâ'u'z-zeheb\" ile yapılmasına dair, a.g.e., s. 69), a.g.e., II, 587 (Yunanların \"el-halbâk\" adlı müzik aletine dair bkz. a.g.e., s. 123).",
+        "gas": "GAS XIV, 182 (PDF 182, § 3) / GAS XIV, 182 (PDF 182, § 4) / GAS XIV, 182–183 (PDF 182, § 5)"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "GAS’ın verdiği kaynak ve araştırma künyeleri",
+        "konu": "D. Chwolson, ZDMG 22/1868/334-336; de Goeje, Önsöz; Brockelmann, G I, 227, S I, 406; Marquart, Streifzüge 24, 208-223 (İstanbul'la ilgili kısımın tercümesi), 239vd., 260-261 (Roma'yla ilgili kısımın tercümesi); Le Strange, Bagdad 314; özel., Caliphate 12; Fr. Storbeck, Die Berichte der arabischen Geographen des Mittelalters über Ostafrika, Mitteilungen des Seminars für [182] Orientalische Sprachen, 2. Abt. Westasiatische Studien (Berlin) 17/1914/97- 169 (Tekrar basım, İslamic Geography, Cilt 145, s. 221-293), özel., s. 105-106; Ferrand, Relations I, 6; J. Ruska, Zur geographischen Li- teratur im islamischen Kulturbereich, Geographische Zeitschrift (Berlin) 33/1927/519- 528, 589-599 (Tekrar basım, İslamic Geography Cilt 28, s. 309-329), özel., s. 591; S. Reich, Notes archéologiques sur Médine, Revue des Études Islamiques (Paris) 10/1936/105-112, özel., s. 108 (Tekrar basım, İslamic Geography, Cilt 92, s. 259-266, özel., s. 262); G. Wiet, tercümeye önsöz (bkz. aş. 182); Kračkovskij, s. 159-161 (Arap. tercü. s. 164-165); A. Zajaczkowski, Khazarian culture and its inheritors, Acta Orientalia Hungarica (Budapest) 12/1961/298-307; 2 Miquel I, 192-202; S. Maqbul Ahmad , Er III, 920-921; J.E. Montgomery, İbn Rusta's Lack of \"Eloquence\" the Rús, and Samanid Cosmography, J.S. Meisami (Yayinci), Concepts and Practice of Eloquent Discourse in Persian and Arabic Literature = Edebiyât (London) 12/2001/73-93.",
+        "gas": "GAS XIV, 181–182 (PDF 182, § 2)"
+      }
+    ],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Yedi iklim bilgisinin ansiklopedik aktarımı",
+      "tur": "Kaynağın değerlendirilmesi",
+      "ozet": "Bu malzeme yeni bir iklim ölçümü değildir.",
+      "gas": "GAS XIV, 180 (PDF 181, § 2)"
+    },
+    {
+      "baslik": "Mekke ve Medine’nin yapı ve çevre tarihi",
+      "tur": "Kaynağın değerlendirilmesi",
+      "ozet": "Yazarın şehirde bulunması bütün haberleri bizzat gördüğü anlamına gelmez.",
+      "gas": "GAS XIV, 180–181 (PDF 181, § 3)"
+    },
+    {
+      "baslik": "İstanbul’a ilişkin esaret tanıklığının korunması",
+      "tur": "Kaynağın değerlendirilmesi",
+      "ozet": "Takip eden Roma tasviri farklı, muhtemelen dolaylı bir kaynağa dayanır.",
+      "gas": "GAS XIV, 181 (PDF 181, § 4)"
+    },
+    {
+      "baslik": "İsfahan ve kuzey kavimlerine ilişkin tasvirler",
+      "tur": "Kaynağın değerlendirilmesi",
+      "ozet": "Kuzey halkları hakkındaki bilgiyi kişisel seyahat olarak okumak mümkün değildir.",
+      "gas": "GAS XIV, 181 (PDF 182, § 1)"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS XIV, 179–180 (PDF 180, § 8)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "Ebû ʿAlî Aḥmed b. ʿUmer b. Rüste, günümüze ulaşan bibliyografya kaynaklarında adıyla ilgili bir bilgi yoktur. Eserindeki kıt [180] sayıdaki ipuçlarına dayanarak Isfahanlı' olduğunu, hac nedeniyle 290/903 yılında Medine' de bulunduğunu söyleyebiliyoruz.' Halife el-Mu'tedid'in (hük. 279/892-289/902) 282/895 yılında Mescid-i Nebevi'yi tamir et- tirmesine dair açıklamalarından Halife el-Mu'tedid döneminde kitabın en azından bir kısmını elden geçirdiği çıkarımını yapabiliyoruz."
+    },
+    {
+      "gas": "GAS XIV, 180 (PDF 180, § 9)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "İbn Rüste'nin günümüze ulaşan coğrafya kitabı büyük ihtimalle yedi cıltlik ansiklopedisinin bir parçasıydı, diğer kısımları ise tamamen kaybolmuştur. Coğrafya bölümü, yazarın kendi seyahat ve gözlemlerine çok az dayanan, derleme bir kitap etkisi bırakmaktadır. Yazarın tertip ve düzen konusuna fazla ehemmiyet vermemesi ise derlemenin başarısını olumsuz yönde etkilemektedir. Giriş bölümünde o dönemin genel astronomi bilgileri yüzeysel olarak aktarılmıştır; astronomi ise astroloji ve coğrafya ile birlikte ele alınmaktadır. Astronomi sahasında verdiği bilgilerden yerkürenin evrenin herhangi bir noktasında ama merkezinde olmadığı, yeryüzünün kendi ekseninde döndüğü fakat güneşin ya da gökyüzünün en dış kısmının dünya çevresinde dönmediğine dair görüşlerden haberdar olduğunu anlıyoruz. Ayrıca evrenin sonsuz olduğunu,"
+    },
+    {
+      "gas": "GAS XIV, 180 (PDF 180, § 10)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^1] Ebû Nuʿaym el-İṣfehânî, Târîḫ-i İşfehân I, 105 kitabında 393/1002 yılında vefat etmiş Aḥmed b. Rüste b. ʿUmer adlı bir kimseden bahseder. Bu kişi galip ihtimalle yazarımızın neslinden gelen biridir."
+    },
+    {
+      "gas": "GAS XIV, 180 (PDF 180, § 11)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^2] K. el-Aʿlâḳu'n-nefise, s. 73-75."
+    },
+    {
+      "gas": "GAS XIV, 180 (PDF 180, § 12)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^3] A.g.e., s. 74."
+    },
+    {
+      "gas": "GAS XIV, 180 (PDF 181, § 1)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "yerkürenin de onunla birlikte sonsuzluğa doğru gittiği görüşüne de vakıftır (el-A ʿlâku'n-nefise, s. 23-24)."
+    },
+    {
+      "gas": "GAS XIV, 180 (PDF 181, § 2)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "Yedi iklim bölgesine dair verdiği bilgileri kaynak olarak da gösterdiği el-Ferğânî'nin (bkz. GAS XIII, 240-242) kitabından aynen almıştır.' Kaynakları arasında İbn Hurdâzbih, Aḥmed b. Muḥammed b. eṭ-Ṭayyib es-Seraḫsî ve Ebû Maʿşer bulunur."
+    },
+    {
+      "gas": "GAS XIV, 180–181 (PDF 181, § 3)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "Mekke ve Medine'yi tasvir ederken fiziksel coğrafyanın tabiatı hakkında söyledikleriyle, Kâbe'nin ölçüleri, taşları, tuğlaları ve kirişlerine dair verdiği tafsilatlı bilgiler gayet ilginçtir. Fakat Mekke üzerine anlattıklarını Ezrekî'nin Târîḫu Mekke adlı eserinden, Medine'ye dair malumatları ise Muḥammed b. el-Ḥasan İbn Zebâle'nin (ö. 2./8. yy.'ın sonuna doğru, bkz. aş. 343) Medine hakkındaki kitabından bire bir aldığı kesindir:? Yeryüzünün [181] harikaları ve denizler hakkında verdiği malumatlar, İstanbul Boğazı'nın Marmara Denizi'ne bağlandığı noktada 3 mil (yaklaşık 5,5 km) genişliğe (a.g.e., s. 86) ulaştığına dair Batlamyus coğrafyasına hatta halife Meʾmûn coğrafyasına göre önemli bir tashih sayılan verisinden hariç yeni bir bilgi içermez. Fakat bu bilgiyi nereden edindiği sorusu ise cevapsız kalmıştır."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 4)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "İstanbul hakkında yazdıkları, (s. 119-130) von Rosen'in 1879 yılında yayımlaması ve Rusçaya tercüme etmesinden bu yana coğrafya çevrelerinde büyük ilgi görmektedir.? İbn Rüste bu bilgileri ise esareti sırasında şehri ve insanlarını tanıma imkanı elde etmiş olan Hârûn b. Yaḥyâ'dan (bkz. GAS XV, 97) almıştır.+ Bazı parçaları el-Ḳazvînî'de yer alan İstanbul hakkındaki bu eserin bilinen en eski kaynağı İbn Rüste'nin kitabıdır (bkz. GAS XV, 60). İstanbul hakkındaki malumatlardan sonra kitapta bir Roma tasviri yer alır (s. 130-132) ama bu özgün bir anlatı değildir, tahminen dolaylı olarak Süryani kaynaklarına dayanmaktadır."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 5)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "İbn Rüste kimliği tespit edilemeyen Ebû ʿAbdullâh Muḥammed b. İsḥâḳ (s. 132-139) adlı bir kimseden Hindistan'a dair ilginç sayılabilecek bilgiler aktarmaktadır. Doğrusu bu ismin arkasında Yâḳût'un Mu cemü'-üdebâʾ adlı kitabında babasının adıyla karıştırdığı Ebû ʿAbdullâh Muḥammed b. İsḥâḳ İbnü'l-Faḳîh'in olabileceğini düşünüyorum."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 6)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "Fark edilir bir sıralama olmaksızın İbn Rüste Hazarlar (s. 139-140), Burtaṣlars (a.g.e., 140-141), Bulgarlar (s. 141-142), Macarlar (s. 142-"
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 7)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^1] Bkz. Honigmann. Sieben Klimata, s. 166."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 8)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^2] Bkz. el-A ʿlâku'n-nefise, s. 59vd."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 9)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^3] Bkz. Kračkovskij, s. 133 (Arap. tercü. s. 135)."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 10)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^4] Bkz. Marquart, Streifzüge, s. 206 vd."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 181, § 11)",
+      "bolum": "Ana madde · dipnot",
+      "icerik": "[^5] Bkz. Marquart, a.g.y., s. XXIV."
+    },
+    {
+      "gas": "GAS XIV, 181 (PDF 182, § 1)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "143), Slavlar (s. 143-145) ve Rusları (s. 145-147) anlatır. Memleketi İsfahan'a (151-163) ise görece daha çok yer ayırır, bu şehirde çok tecrübesi olduğu için Isfahan'ı \"'¡yân\" anlattığını belli eder (s. 151). Yol güzergâhlarına dair izahatlarının (s. 163-191) da değeri az değildir."
+    },
+    {
+      "gas": "GAS XIV, 181–182 (PDF 182, § 2)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "D. Chwolson, ZDMG 22/1868/334-336; de Goeje, Önsöz; Brockelmann, G I, 227, S I, 406; Marquart, Streifzüge 24, 208-223 (İstanbul'la ilgili kısımın tercümesi), 239vd., 260-261 (Roma'yla ilgili kısımın tercümesi); Le Strange, Bagdad 314; özel., Caliphate 12; Fr. Storbeck, Die Berichte der arabischen Geographen des Mittelalters über Ostafrika, Mitteilungen des Seminars für [182] Orientalische Sprachen, 2. Abt. Westasiatische Studien (Berlin) 17/1914/97- 169 (Tekrar basım, İslamic Geography, Cilt 145, s. 221-293), özel., s. 105-106; Ferrand, Relations I, 6; J. Ruska, Zur geographischen Li- teratur im islamischen Kulturbereich, Geographische Zeitschrift (Berlin) 33/1927/519- 528, 589-599 (Tekrar basım, İslamic Geography Cilt 28, s. 309-329), özel., s. 591; S. Reich, Notes archéologiques sur Médine, Revue des Études Islamiques (Paris) 10/1936/105-112, özel., s. 108 (Tekrar basım, İslamic Geography, Cilt 92, s. 259-266, özel., s. 262); G. Wiet, tercümeye önsöz (bkz. aş. 182); Kračkovskij, s. 159-161 (Arap. tercü. s. 164-165); A. Zajaczkowski, Khazarian culture and its inheritors, Acta Orientalia Hungarica (Budapest) 12/1961/298-307; 2 Miquel I, 192-202; S. Maqbul Ahmad , Er III, 920-921; J.E. Montgomery, İbn Rusta's Lack of \"Eloquence\" the Rús, and Samanid Cosmography, J.S. Meisami (Yayinci), Concepts and Practice of Eloquent Discourse in Persian and Arabic Literature = Edebiyât (London) 12/2001/73-93."
+    },
+    {
+      "gas": "GAS XIV, 182 (PDF 182, § 3)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "K. al-A lâku'n-nefise Elyazmaları Londra, Brit. Libr., Add. 23378 (260 vd., Hicri 652, bkz. Kat., s. 604; No. 1310, Cambridge, Or. 920/8, 227 vd., yeni, bkz. Cat. Suppl. No. 1006, Q, s. 165); yayıncı: Michael Jan de Goeje, Leiden 1892 (Bibl. Geogr. Arab. No. VII, Ya qübi'nin K. al-Buldān'ıyla birlikte) (Tekrar basım, İslamic Geography Cilt 40); Özet: M.J. de Goeje, Selections from Arabic Geographical literature, Leiden 1907; Armand Kyas, Übersetzung ausgewählter Kapitel aus dem arabischen Geographen İbn Rusta (nach dem Originaltexte) , Jahresbericht des öffentlichen Stifts-Obergymnasiums der Benediktiner zu Braunau in Böhmen am Schluß des Jahres 1905, Braunau 1905, s. 3-63 (Tekrar basım, İslamic Geography Cilt 32, s. 37-97); Frans. tercü.: G. Wiet Les atours précieux, başlığıyla, Kahire 1955 (Tekrar basım İslamic Geography Cilt 297); kismi tercüme ve yayın: M. Hadj-Sadok, Description du Maghreb et de l'Europe au IIIe = IXe siècle, Alger 1949, s. 62-77."
+    },
+    {
+      "gas": "GAS XIV, 182 (PDF 182, § 4)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "Metnin bazı bölümlerinin tercümesi ve değerlendirmesi, s. 85, 119, 127, 128, 140, 142, 143, 146, 147, 148 bkz. Marquart, Streifzüge, s. 20, 28, 66, 82, 112f., 162, 165, 208, 215-223, 237, 2391, 2601,384, 4661, 515, 516."
+    },
+    {
+      "gas": "GAS XIV, 182–183 (PDF 182, § 5)",
+      "bolum": "Ana madde · metin ve bibliyografya",
+      "icerik": "Wiedemann, Gesammelte Schriften I, 326-328 (*Yeryüzünün şekline dair farklı ekol mensuplarının değişik görüşleri\" kısmının tercümesi, bkz. İbn Rüste, s. 23); a.g.e., II, 848-850 (Kamış kalemin mucidi hakkındaki bölümün tercümesi, bkz. a.g.e., 191f.); a.g.e., III, 1598 (Bizans'tan getirilen org (erganun) el-urkana hakkında Hârûn b. Yaḥyâ'nın makalesi, bkz. a.g.e., 123); özel., Aufsätze I, 175 (Org urkanâ hakkında), a.g.e., I, 369 (er-raôiâde adh balık hakkında), a.g.e., I, 701 (Bir caminin çatısının [183] tik ağacı \"sâc\" altın suyu \"mâ'u'z-zeheb\" ile yapılmasına dair, a.g.e., s. 69), a.g.e., II, 587 (Yunanların \"el-halbâk\" adlı müzik aletine dair bkz. a.g.e., s. 123)."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 190, 792, 795, 872"
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 73, 74, 197, 510, 742, 780"
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 343, 399, 408"
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 381, 442, 450"
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 8, 116, 147, 155, 280, 471"
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 12, 141, 330, 349, 405, 417"
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 9, 41, 57, 69, 94, 96, 106, 115, 116, 132, 146, 147, 152, 182, 246, 264, 321, 336, 340, 341, 342, 343, 344, 345, 347, 356, 358, 360, 361, 363"
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 8, 31, 34, 38, 39, 41, 70, 81, 83, 88, 89, 90, 104, 105, 134, 146, 154, 351, 367, 370, 371, 372, 373, 374, 375, 376, 377, 381, 383, 386, 387, 388, 389, 391, 392, 394, 396"
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 39"
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 506, 521"
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 303, 502, 509"
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "ana",
+      "ozet": "Ana madde ve bibliyografya."
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 65, 93, 99, 100, 123, 230, 251, 272, 312, 356, 357, 362, 370, 373, 374, 380, 381, 390, 391, 392, 394, 402, 406, 411, 415"
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 11, 224, 285, 314"
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 303, 349, 396, 403, 442"
+    }
+  ]
+}

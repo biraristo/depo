@@ -149,7 +149,8 @@
     "sorgu": "battani|bettani|albategnius",
     "aktif_cilt_sayisi": 10,
     "govde_sayfa": 146,
-    "dosya_kb": 440.0
+    "dosya_kb": 440.0,
+    "durum": "tamamlandi"
   },
   {
     "sira": 15,
@@ -159,7 +160,8 @@
     "sorgu": "ebu maser|albumasar",
     "aktif_cilt_sayisi": 10,
     "govde_sayfa": 114,
-    "dosya_kb": 370.3
+    "dosya_kb": 370.3,
+    "durum": "tamamlandi"
   },
   {
     "sira": 16,
@@ -349,7 +351,8 @@
     "sorgu": "ceyhani",
     "aktif_cilt_sayisi": 8,
     "govde_sayfa": 39,
-    "dosya_kb": 118.5
+    "dosya_kb": 118.5,
+    "durum": "tamamlandi"
   },
   {
     "sira": 35,
@@ -359,7 +362,8 @@
     "sorgu": "istahri",
     "aktif_cilt_sayisi": 10,
     "govde_sayfa": 47,
-    "dosya_kb": 153.0
+    "dosya_kb": 153.0,
+    "durum": "tamamlandi"
   },
   {
     "sira": 36,
@@ -369,7 +373,8 @@
     "sorgu": "ibn havkal|havkal",
     "aktif_cilt_sayisi": 6,
     "govde_sayfa": 59,
-    "dosya_kb": 196.9
+    "dosya_kb": 196.9,
+    "durum": "tamamlandi"
   },
   {
     "sira": 37,
@@ -379,7 +384,8 @@
     "sorgu": "el-makdisi|mukaddesi",
     "aktif_cilt_sayisi": 14,
     "govde_sayfa": 102,
-    "dosya_kb": 321.0
+    "dosya_kb": 321.0,
+    "durum": "tamamlandi"
   },
   {
     "sira": 38,
@@ -389,7 +395,8 @@
     "sorgu": "el-idrisi|idrisi",
     "aktif_cilt_sayisi": 11,
     "govde_sayfa": 231,
-    "dosya_kb": 733.2
+    "dosya_kb": 733.2,
+    "durum": "tamamlandi"
   },
   {
     "sira": 39,
@@ -399,7 +406,8 @@
     "sorgu": "ibn ruste|ruste",
     "aktif_cilt_sayisi": 16,
     "govde_sayfa": 140,
-    "dosya_kb": 450.0
+    "dosya_kb": 450.0,
+    "durum": "tamamlandi"
   },
   {
     "sira": 40,
@@ -409,7 +417,8 @@
     "sorgu": "el-yakubi|yakubi",
     "aktif_cilt_sayisi": 16,
     "govde_sayfa": 121,
-    "dosya_kb": 408.5
+    "dosya_kb": 408.5,
+    "durum": "tamamlandi"
   },
   {
     "sira": 41,
@@ -419,6 +428,7 @@
     "sorgu": "suhrab|ibn serabiyun",
     "aktif_cilt_sayisi": 9,
     "govde_sayfa": 41,
-    "dosya_kb": 135.1
+    "dosya_kb": 135.1,
+    "durum": "tamamlandi"
   }
 ]

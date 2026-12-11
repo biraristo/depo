@@ -522,7 +522,7 @@
     "ad": "el-Battânî",
     "alan": "Astronomi & Trigonometri",
     "sorgu": "battani|bettani|albategnius",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 74,
@@ -530,7 +530,7 @@
     "ad": "Ebû Ma‘şer el-Belhî",
     "alan": "Astroloji & Astronomi",
     "sorgu": "ebu maser|albumasar",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 75,
@@ -682,7 +682,7 @@
     "ad": "el-Ceyhânî",
     "alan": "Coğrafya",
     "sorgu": "ceyhani",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 94,
@@ -690,7 +690,7 @@
     "ad": "Ebû İshâk el-İstahrî",
     "alan": "Coğrafya & Haritacılık",
     "sorgu": "istahri",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 95,
@@ -698,7 +698,7 @@
     "ad": "İbn Havkal",
     "alan": "Coğrafya & Haritacılık",
     "sorgu": "ibn havkal|havkal",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 96,
@@ -706,7 +706,7 @@
     "ad": "el-Makdisî (el-Mukaddesî)",
     "alan": "Coğrafya & Beşerî Coğrafya",
     "sorgu": "el-makdisi|mukaddesi",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 97,
@@ -714,7 +714,7 @@
     "ad": "eş-Şerîf el-İdrîsî",
     "alan": "Coğrafya & Haritacılık",
     "sorgu": "el-idrisi|idrisi",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 98,
@@ -722,7 +722,7 @@
     "ad": "İbn Rüste",
     "alan": "Matematiksel & Beşerî Coğrafya",
     "sorgu": "ibn ruste|ruste",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 99,
@@ -730,7 +730,7 @@
     "ad": "el-Ya‘kûbî",
     "alan": "Coğrafya & Tarih",
     "sorgu": "el-yakubi|yakubi",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 100,
@@ -738,6 +738,6 @@
     "ad": "Sührâb (İbn Serâbiyûn)",
     "alan": "Matematiksel Coğrafya & Haritacılık",
     "sorgu": "suhrab|ibn serabiyun",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   }
 ]

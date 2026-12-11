@@ -1,0 +1,718 @@
+{
+  "id": "el-battani",
+  "ad_kisa": "el-Battânî",
+  "ad_tam": "Ebû Abdullah Muhammed b. Câbir b. Sinân el-Battânî",
+  "arapca_ad": "أبو عبد الله محمد بن جابر بن سنان البتاني",
+  "lakaplar": [],
+  "bati_adlari": [
+    "Albategnius"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "doga-mat",
+  "donem": "Abbâsî dönemi",
+  "yuzyil_hicri": 4,
+  "dogum": "Tarih belirlenemedi (GAS VI, TR s. 157, PDF s. 173 · özgün s. 182–183 (§11))",
+  "vefat": "317/929 (GAS VI, TR s. 157, PDF s. 173 · özgün s. 182–183 (§11))",
+  "sehirler": [
+    "Rakka",
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Kaynakta ayrıca belirtilmemiş",
+      "gas": "GAS VI, TR s. 157, PDF s. 173 · özgün s. 182–183 (§11)",
+      "not": "Başvurulan biyografide doğduğu şehir açıkça verilmez."
+    },
+    "olum_yeri": {
+      "sehir": "Bağdat veya Bağdat–Rakka yolu",
+      "bolge": "Kaynakta ayrıca belirtilmemiş",
+      "gas": "GAS VI, TR s. 157, PDF s. 173 · özgün s. 182–183 (§11) / GAS XIII, TR s. 241, PDF s. 255 · özgün s. 252–253 (§7)",
+      "not": "Biyografideki ölüm yeri rivayeti."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Rakka",
+        "bolge": "Kaynakta ayrıca belirtilmemiş",
+        "rol": "Gözlem yeri",
+        "donem": "Abbâsî dönemi",
+        "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Rakka’dan sonra yerleştiği şehir",
+        "donem": "Abbâsî dönemi",
+        "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2)"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sehir": "Rakka",
+        "bolge": "Kaynakta ayrıca belirtilmemiş",
+        "sira": 1,
+        "aciklama": "İlk rasatlar ve ardından Bağdat’a göç.",
+        "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2)"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "sira": 2,
+        "aciklama": "GAS XIII’teki dönüş yolculuğu rivayeti.",
+        "gas": "GAS XIII, TR s. 241, PDF s. 255 · özgün s. 252–253 (§7)"
+      },
+      {
+        "sehir": "Rakka (hedef)",
+        "bolge": "Kaynakta ayrıca belirtilmemiş",
+        "sira": 3,
+        "aciklama": "GAS XIII’teki dönüş yolculuğu rivayeti.",
+        "gas": "GAS XIII, TR s. 241, PDF s. 255 · özgün s. 252–253 (§7)"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Astronomi",
+    "Trigonometri",
+    "Matematiksel coğrafya"
+  ],
+  "epigraf_ozet": "Güneş apojesini sabit kabul eden modele karşı apojenin hareketini ele aldı.",
+  "metodoloji_notu": "Madde GAS’ın Türkçe metninden hazırlanmıştır. PDF sayfası ve ilgili paragraf her kayıtta gösterilir. Eser fişlerinde GAS’ın nüsha, atıf ve nispet kayıtları korunmuştur. Sadece fihristte adı bilinen ve korunma durumu belirlenemeyen başlıklarda Şüpheli statüsü korunma durumunu belirtir. Kaynakta bildirilen bir ihtimal, kesin nispet sayılmamıştır.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Güneş apojesinin hareketi",
+      "deger": "Astronomi",
+      "ozet": "Güneş apojesini sabit kabul eden modele karşı apojenin hareketini ele aldı.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    },
+    {
+      "baslik": "Ekinoksun gözlenmesi ve yıl uzunluğu",
+      "deger": "Astronomi",
+      "ozet": "Rakka’daki ekinoks gözlemini yıl uzunluğunu ele aldığı bölümde yer ve zaman bildirerek kaydetti.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    }
+  ],
+  "biyografi": [
+    "Üçüncü hicrî yüzyılın ikinci yarısında çalıştı. Rakka’da yaptığı ekinoks gözlemini zîcinin 27. bölümünde anlattı. Latinceye çevrilen bu eser, Batı’da Albategnius adıyla tanınmasında belirleyici oldu. GAS VI ölüm yerini Bağdat olarak verirken XIII. cilt Bağdat’tan Rakka’ya dönüş yolunu bildirir. (GAS VI, TR s. 157, PDF s. 173 · özgün s. 182–183 (§11))",
+    "Rakka gözleminin kaydı ve ölüm yeri hakkındaki ikinci rivayet için GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1) ve GAS XIII, TR s. 241, PDF s. 255 · özgün s. 252–253 (§7).",
+    "Matematik cildi ilk gözlemlerini Rakka’da 264/877 yılına tarihler ve ardından Bağdat’a göç ettiğini bildirir. Ebü’l-Kāsım et-Tenûhî’nin biyografisinde Battânî onun hocası olarak anılır. (GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2) / GAS XVII, TR s. 123, PDF s. 137 · özgün s. 129 (§2))"
+  ],
+  "ilmi_sahsiyet": [
+    "Güneş apojesini sabit kabul eden modele karşı apojenin hareketini ele aldı. Gözlem güçlüğü hareketin presesyonla özdeş olup olmadığını belirlemesini engelledi. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1))",
+    "Rakka’daki ekinoks gözlemini yıl uzunluğunu ele aldığı bölümde yer ve zaman bildirerek kaydetti. Schram ile verilen fark modern bir karşılaştırmadır. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1))",
+    "Güneş çapının değişebildiğini ve halkalı bir tutulmanın mümkün olduğunu bildirdi. Verilen uç değerler açısal çaplardır. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1))",
+    "Dışmerkezlik için 0,017326 değerini verdi. Karşılaştırma için seçilen tarih sonucu etkiler. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1))",
+    "Yeni aydan sonra hilâlin hangi koşullarda görülebileceğini ele aldı. Görünürlük koşulları ile tutulma hesabı ayrı problemlerdir. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2))",
+    "Ay tutulmasında kararan bölümün hesaplanmasına çözüm verdi. Burada anlatılan hesap Ay’a aittir. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2))",
+    "Merkür ve Venüs için paralaksın fark edilemeyeceği görüşünü sorguladı. Sezgin karşı çıkışı özellikle bu iki gezegen için belgeler. (GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2))",
+    "Güneş saati milinin boyu ile gölgesini trigonometrik bir hesap içinde kullandı. Azimut hesabındaki önceliği Sezgin Mâhânî’ye ve ardından Sâbit’e verir. (GAS V, TR s. 256, PDF s. 276 · özgün s. 288 (§5))",
+    "Zîcinde 93 ülke ve eyalet ile 180 şehre ait toplam 273 koordinatı iklimler, denizler ve yeryüzünün şekli hakkındaki açıklamalarla birlikte verdi. Müellifin açıklamasında 94 merkezden söz edilse de Sezgin fiilî tabloda 93 ülke ve eyalet sayar. (GAS XIII, TR s. 243, PDF s. 257 · özgün s. 254 (§2))",
+    "Batmayan bir yıldızın üst ve alt geçiş yüksekliklerinden kutup yüksekliğini belirleme yöntemini verdi. Yöntemin ilk defa kendisi tarafından geliştirildiği ileri sürülemez. (GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§2))",
+    "Zîcinde trepidasyon meselesini tartıştı ve varsayımı reddetti. Reddedilen varsayım ile presesyonun sayısal değeri ayrı meselelerdir. (GAS VI, TR s. 160, PDF s. 176 · özgün s. 185 (§1))",
+    "Bîrûnî’nin aktardığına göre enlem ve boylam dairelerini düz çizgilerle gösteren bir harita düzeni kullandı. Hüküm Bîrûnî’nin kıble hakkındaki eleştirisi üzerinden kurulmaktadır. (GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§3))",
+    "Kavuşum ve tutulmaları birlikte ele aldığı eserde Batlamyus’un Tetrabiblos’unu temel aldı. Bundan ayrı olarak dört makalelik bir eser de kaydedilir. (GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§2))",
+    "Astronomik hesaplarda tam kirişin yerini sinüsün aldığı geometrik işlemleri kullandı. Sezgin bu uygulamayı modern trigonometrik denklem çözümüyle özdeşleştirmez. (GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2))"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Güneş apojesinin hareketi",
+      "alt_baslik": "Güneş apojesinin hareketi",
+      "alan": "Astronomi",
+      "metin": "Güneş apojesini sabit kabul eden modele karşı apojenin hareketini ele aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "nına ait değeri 23° 35'ü bilmektedir. Uzunluğunun gözleminin zorluğu yüzünden bunun devinimle aynı olup olmadığını belirleyemese de birkaç Arap selefifi gibi başlı başına bir Güneş apojesi hareketinden bahsetmiştir'. Anlaşıldığı kadarıyla Batlamyus'un Güneş apojesinin bahar noktasından uzaklığının değişmezliği konusundaki fikrinin doğru olmadığını ve zaman denkleminin ortalama apoje hareketinin yavaşça hızlanmasıyla değiştiğini bilmekteydi?. Bu devinim için S̱âbit b. Ḳurre'nin öngördüğü 66 yılda 1° değerini vermektedir ki bu değer Batlamyus'un verdiği 100 yılda 1° değerindense gerçek değer olan 72 yılda 1°'a daha yakın gelmektedir. Yılın uzunluğu konusundaki açıklamalarında (kitabının 27. bölümünde) gece-gündüz eşitliğini gözlemlediği yeri Raḳḳa olarak vermektedir ki bu 18 Eylül 13h 15' (Greenw. saati) de meydana gelmiştir. Bunun R. Schram'ın gözlemiyle arasında sadece 1h 10' vardır*. Batlamyus'un aksine [185] el-Battânî görünüşteki Güneş çapının en az 31' 20\" ile en çok 33' 40\" arasındaki değişkenliğini bilmektedir. Nallino'yla birlikte çalışan Schiaparelli'ye göre el-Battânî'nin bu ve- rileri Oppolzer, Ginzel ve Schram'ın hesaplamalarıyla uyuşmaktadır. Ayrıca daire şeklinde Güneş tutulmalarının ihtimalinden de bahsetmektedir®. Batlamyus'taki 0.0208 ile (0.0175 yerine) fazlasıyla yüksek değerin aksine Güneş dairesinin dışmerkezliliğine dair değeri 0.017326 (M.S. 880'deki 0.016771 yerine) olarak vermektedir",
+      "onculler": "Batlamyus’un modeli ve önceki Arap astronomları.",
+      "ihtiyat_kaydi": "Gözlem güçlüğü hareketin presesyonla özdeş olup olmadığını belirlemesini engelledi.",
+      "sonraki_etki": "Sezgin bu değerlendirmeyi zaman denkleminin değişimiyle birlikte inceler.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    },
+    {
+      "no": 2,
+      "baslik": "Ekinoksun gözlenmesi ve yıl uzunluğu",
+      "alt_baslik": "Ekinoksun gözlenmesi ve yıl uzunluğu",
+      "alan": "Astronomi",
+      "metin": "Rakka’daki ekinoks gözlemini yıl uzunluğunu ele aldığı bölümde yer ve zaman bildirerek kaydetti.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "nına ait değeri 23° 35'ü bilmektedir. Uzunluğunun gözleminin zorluğu yüzünden bunun devinimle aynı olup olmadığını belirleyemese de birkaç Arap selefifi gibi başlı başına bir Güneş apojesi hareketinden bahsetmiştir'. Anlaşıldığı kadarıyla Batlamyus'un Güneş apojesinin bahar noktasından uzaklığının değişmezliği konusundaki fikrinin doğru olmadığını ve zaman denkleminin ortalama apoje hareketinin yavaşça hızlanmasıyla değiştiğini bilmekteydi?. Bu devinim için S̱âbit b. Ḳurre'nin öngördüğü 66 yılda 1° değerini vermektedir ki bu değer Batlamyus'un verdiği 100 yılda 1° değerindense gerçek değer olan 72 yılda 1°'a daha yakın gelmektedir. Yılın uzunluğu konusundaki açıklamalarında (kitabının 27. bölümünde) gece-gündüz eşitliğini gözlemlediği yeri Raḳḳa olarak vermektedir ki bu 18 Eylül 13h 15' (Greenw. saati) de meydana gelmiştir. Bunun R. Schram'ın gözlemiyle arasında sadece 1h 10' vardır*. Batlamyus'un aksine [185] el-Battânî görünüşteki Güneş çapının en az 31' 20\" ile en çok 33' 40\" arasındaki değişkenliğini bilmektedir. Nallino'yla birlikte çalışan Schiaparelli'ye göre el-Battânî'nin bu ve- rileri Oppolzer, Ginzel ve Schram'ın hesaplamalarıyla uyuşmaktadır. Ayrıca daire şeklinde Güneş tutulmalarının ihtimalinden de bahsetmektedir®. Batlamyus'taki 0.0208 ile (0.0175 yerine) fazlasıyla yüksek değerin aksine Güneş dairesinin dışmerkezliliğine dair değeri 0.017326 (M.S. 880'deki 0.016771 yerine) olarak vermektedir",
+      "onculler": "Zîcin 27. bölümü.",
+      "ihtiyat_kaydi": "Schram ile verilen fark modern bir karşılaştırmadır.",
+      "sonraki_etki": "Sonraki hesapla karşılaştırmada bir saat on dakikalık fark bulundu.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    },
+    {
+      "no": 3,
+      "baslik": "Güneş’in görünen çapı ve halkalı tutulma",
+      "alt_baslik": "Güneş’in görünen çapı ve halkalı tutulma",
+      "alan": "Astronomi",
+      "metin": "Güneş çapının değişebildiğini ve halkalı bir tutulmanın mümkün olduğunu bildirdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "nına ait değeri 23° 35'ü bilmektedir. Uzunluğunun gözleminin zorluğu yüzünden bunun devinimle aynı olup olmadığını belirleyemese de birkaç Arap selefifi gibi başlı başına bir Güneş apojesi hareketinden bahsetmiştir'. Anlaşıldığı kadarıyla Batlamyus'un Güneş apojesinin bahar noktasından uzaklığının değişmezliği konusundaki fikrinin doğru olmadığını ve zaman denkleminin ortalama apoje hareketinin yavaşça hızlanmasıyla değiştiğini bilmekteydi?. Bu devinim için S̱âbit b. Ḳurre'nin öngördüğü 66 yılda 1° değerini vermektedir ki bu değer Batlamyus'un verdiği 100 yılda 1° değerindense gerçek değer olan 72 yılda 1°'a daha yakın gelmektedir. Yılın uzunluğu konusundaki açıklamalarında (kitabının 27. bölümünde) gece-gündüz eşitliğini gözlemlediği yeri Raḳḳa olarak vermektedir ki bu 18 Eylül 13h 15' (Greenw. saati) de meydana gelmiştir. Bunun R. Schram'ın gözlemiyle arasında sadece 1h 10' vardır*. Batlamyus'un aksine [185] el-Battânî görünüşteki Güneş çapının en az 31' 20\" ile en çok 33' 40\" arasındaki değişkenliğini bilmektedir. Nallino'yla birlikte çalışan Schiaparelli'ye göre el-Battânî'nin bu ve- rileri Oppolzer, Ginzel ve Schram'ın hesaplamalarıyla uyuşmaktadır. Ayrıca daire şeklinde Güneş tutulmalarının ihtimalinden de bahsetmektedir®. Batlamyus'taki 0.0208 ile (0.0175 yerine) fazlasıyla yüksek değerin aksine Güneş dairesinin dışmerkezliliğine dair değeri 0.017326 (M.S. 880'deki 0.016771 yerine) olarak vermektedir",
+      "onculler": "Batlamyus’un Güneş modeli.",
+      "ihtiyat_kaydi": "Verilen uç değerler açısal çaplardır.",
+      "sonraki_etki": "Schiaparelli gözlem değerlerini daha sonraki hesaplarla karşılaştırdı.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    },
+    {
+      "no": 4,
+      "baslik": "Güneş yörüngesinin dışmerkezliği",
+      "alt_baslik": "Güneş yörüngesinin dışmerkezliği",
+      "alan": "Astronomi",
+      "metin": "Dışmerkezlik için 0,017326 değerini verdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "nına ait değeri 23° 35'ü bilmektedir. Uzunluğunun gözleminin zorluğu yüzünden bunun devinimle aynı olup olmadığını belirleyemese de birkaç Arap selefifi gibi başlı başına bir Güneş apojesi hareketinden bahsetmiştir'. Anlaşıldığı kadarıyla Batlamyus'un Güneş apojesinin bahar noktasından uzaklığının değişmezliği konusundaki fikrinin doğru olmadığını ve zaman denkleminin ortalama apoje hareketinin yavaşça hızlanmasıyla değiştiğini bilmekteydi?. Bu devinim için S̱âbit b. Ḳurre'nin öngördüğü 66 yılda 1° değerini vermektedir ki bu değer Batlamyus'un verdiği 100 yılda 1° değerindense gerçek değer olan 72 yılda 1°'a daha yakın gelmektedir. Yılın uzunluğu konusundaki açıklamalarında (kitabının 27. bölümünde) gece-gündüz eşitliğini gözlemlediği yeri Raḳḳa olarak vermektedir ki bu 18 Eylül 13h 15' (Greenw. saati) de meydana gelmiştir. Bunun R. Schram'ın gözlemiyle arasında sadece 1h 10' vardır*. Batlamyus'un aksine [185] el-Battânî görünüşteki Güneş çapının en az 31' 20\" ile en çok 33' 40\" arasındaki değişkenliğini bilmektedir. Nallino'yla birlikte çalışan Schiaparelli'ye göre el-Battânî'nin bu ve- rileri Oppolzer, Ginzel ve Schram'ın hesaplamalarıyla uyuşmaktadır. Ayrıca daire şeklinde Güneş tutulmalarının ihtimalinden de bahsetmektedir®. Batlamyus'taki 0.0208 ile (0.0175 yerine) fazlasıyla yüksek değerin aksine Güneş dairesinin dışmerkezliliğine dair değeri 0.017326 (M.S. 880'deki 0.016771 yerine) olarak vermektedir",
+      "onculler": "Batlamyus’un 0,0208 değeri.",
+      "ihtiyat_kaydi": "Karşılaştırma için seçilen tarih sonucu etkiler.",
+      "sonraki_etki": "Sezgin bunu 880 yılı için hesaplanan değerle karşılaştırır.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    },
+    {
+      "no": 5,
+      "baslik": "Hilâlin görünürlüğü",
+      "alt_baslik": "Hilâlin görünürlüğü",
+      "alan": "Astronomi",
+      "metin": "Yeni aydan sonra hilâlin hangi koşullarda görülebileceğini ele aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Yeni aydan sonra ayın gözükme şartlarının belirlenmesine dair teorisi de dikkate değerdir®. Buna ek olarak bir Ay tutulmasında kararan ayın hesaplanmasındaki zarif çözümü de vardır®. Birçok Arap selefleri gibi el-Battânî de gezegen uzaklıklarının ve paralaksların hesaplanmasıyla ilgilenmiştir; hiç olmazsa Merkür ve Venüs konusunda el-Battânî, selefi el-Ferğânî gibi, beş gezegenin paralakslarının fark edilmez olduğunu söyleyen Batlamyus'a karşı çıkmıştır'°",
+      "onculler": "Ay’ın gözlenmesi ve astronomik hesap.",
+      "ihtiyat_kaydi": "Görünürlük koşulları ile tutulma hesabı ayrı problemlerdir.",
+      "sonraki_etki": "GAS VI ilgili incelemeyi zîcin değerlendirilmesinde kaydeder.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2)"
+    },
+    {
+      "no": 6,
+      "baslik": "Ay tutulmasında kararan kısmın hesabı",
+      "alt_baslik": "Ay tutulmasında kararan kısmın hesabı",
+      "alan": "Astronomi",
+      "metin": "Ay tutulmasında kararan bölümün hesaplanmasına çözüm verdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Yeni aydan sonra ayın gözükme şartlarının belirlenmesine dair teorisi de dikkate değerdir®. Buna ek olarak bir Ay tutulmasında kararan ayın hesaplanmasındaki zarif çözümü de vardır®. Birçok Arap selefleri gibi el-Battânî de gezegen uzaklıklarının ve paralaksların hesaplanmasıyla ilgilenmiştir; hiç olmazsa Merkür ve Venüs konusunda el-Battânî, selefi el-Ferğânî gibi, beş gezegenin paralakslarının fark edilmez olduğunu söyleyen Batlamyus'a karşı çıkmıştır'°",
+      "onculler": "Tutulma geometrisi.",
+      "ihtiyat_kaydi": "Burada anlatılan hesap Ay’a aittir.",
+      "sonraki_etki": "Sezgin çözümü hilâl görünürlüğü teorisinden ayrı değerlendirir.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2)"
+    },
+    {
+      "no": 7,
+      "baslik": "Gezegen paralakslarının incelenmesi",
+      "alt_baslik": "Gezegen paralakslarının incelenmesi",
+      "alan": "Astronomi",
+      "metin": "Merkür ve Venüs için paralaksın fark edilemeyeceği görüşünü sorguladı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Yeni aydan sonra ayın gözükme şartlarının belirlenmesine dair teorisi de dikkate değerdir®. Buna ek olarak bir Ay tutulmasında kararan ayın hesaplanmasındaki zarif çözümü de vardır®. Birçok Arap selefleri gibi el-Battânî de gezegen uzaklıklarının ve paralaksların hesaplanmasıyla ilgilenmiştir; hiç olmazsa Merkür ve Venüs konusunda el-Battânî, selefi el-Ferğânî gibi, beş gezegenin paralakslarının fark edilmez olduğunu söyleyen Batlamyus'a karşı çıkmıştır'°",
+      "onculler": "Batlamyus ve [[el-fergani|el-Fergânî]].",
+      "ihtiyat_kaydi": "Sezgin karşı çıkışı özellikle bu iki gezegen için belgeler.",
+      "sonraki_etki": "GAS VI paralaks probleminin Arap astronomlarındaki sürekliliğini gösterir.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2)"
+    },
+    {
+      "no": 8,
+      "baslik": "Gölge üçgeniyle Güneş yüksekliğinin hesabı",
+      "alt_baslik": "Gölge üçgeniyle Güneş yüksekliğinin hesabı",
+      "alan": "Astronomi",
+      "metin": "Güneş saati milinin boyu ile gölgesini trigonometrik bir hesap içinde kullandı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "[288] Burada (I) güneş milinin uzunluğu, (x) gölge uzunluğu, (h) güneş yüksekliğidir. Bu hesaplamayı gölge üçgenine dayanarak oluşturdu'.",
+      "onculler": "[[sabit-b-kurre|Sâbit b. Kurre]] ve gölge üçgeni.",
+      "ihtiyat_kaydi": "Azimut hesabındaki önceliği Sezgin Mâhânî’ye ve ardından Sâbit’e verir.",
+      "sonraki_etki": "Bu ayırım sonraki matematik tarihlerinde yapılan bir öncelik atfını düzeltir.",
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 288 (§5)"
+    },
+    {
+      "no": 9,
+      "baslik": "Yer koordinatlarının cetvel halinde düzenlenmesi",
+      "alt_baslik": "Yer koordinatlarının cetvel halinde düzenlenmesi",
+      "alan": "Astronomi",
+      "metin": "Zîcinde 93 ülke ve eyalet ile 180 şehre ait toplam 273 koordinatı iklimler, denizler ve yeryüzünün şekli hakkındaki açıklamalarla birlikte verdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Kronolojik ve astronomik tabloları kapsamında (94 değil) 93 ülkenin ve eyaletin (bunların arasında adaların) koordinatlarını bildirmekte ve buna hiçbir açıklamaya yer vermeden doğrudan doğruya 180 şehrin koordinatlarını eklemektedir (Arapça metin, s. 234-241; Nallino, Al-Battāni II, 33-54). Bunları Ṣûretü'l-ard'dan aldığını bildirmekte ve verilerin bazılarının sınandığını vurgulamaktadır.'",
+      "onculler": "Batlamyus ve Me’mûn dönemi coğrafyası.",
+      "ihtiyat_kaydi": "Müellifin açıklamasında 94 merkezden söz edilse de Sezgin fiilî tabloda 93 ülke ve eyalet sayar.",
+      "sonraki_etki": "Dünyanın genel tasviri birden fazla Avrupa diline çevrildi.",
+      "gas": "GAS XIII, TR s. 243, PDF s. 257 · özgün s. 254 (§2)"
+    },
+    {
+      "no": 10,
+      "baslik": "Kutup yüksekliğinin yıldıza göre tayini",
+      "alt_baslik": "Kutup yüksekliğinin yıldıza göre tayini",
+      "alan": "Astronomi",
+      "metin": "Batmayan bir yıldızın üst ve alt geçiş yüksekliklerinden kutup yüksekliğini belirleme yöntemini verdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Onun kitabında İslam dünyasında geliştirilen matematiksel coğrafyanın kuramsal ilkeleri bakımından el-Ḫârizmî'den de bildiğimiz kutup yüksekliğinin kuzey veya güney yarımkürede geceleri yıl boyunca görünen bir yıldızın yörüngesinin en üst ve en alt noktasından geçiş yüksekliğine dayanılarak belirlenmesi yer almaktadır.!",
+      "onculler": "Aynı ilke [[el-harizmi|el-Hârizmî]]’de de görülür.",
+      "ihtiyat_kaydi": "Yöntemin ilk defa kendisi tarafından geliştirildiği ileri sürülemez.",
+      "sonraki_etki": "Sezgin bunu matematiksel coğrafyanın kuramsal araçları arasında inceler.",
+      "gas": "GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§2)"
+    },
+    {
+      "no": 11,
+      "baslik": "Trepidasyon varsayımının eleştirisi",
+      "alt_baslik": "Trepidasyon varsayımının eleştirisi",
+      "alan": "Astronomi",
+      "metin": "Zîcinde trepidasyon meselesini tartıştı ve varsayımı reddetti.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "el-Battânî yaşça kendisinden büyük çağdaṣı S̱âbit b. Ḳurre'de de bilgisi bulunan trepidasyon meselesinden de bahsedip (s. 190-192) bunu reddetmiştir .",
+      "onculler": "Sâbit b. Kurre’nin de bildiği tartışma.",
+      "ihtiyat_kaydi": "Reddedilen varsayım ile presesyonun sayısal değeri ayrı meselelerdir.",
+      "sonraki_etki": "GAS değerlendirmesi zîcin ilgili sayfalarına dayanır.",
+      "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 185 (§1)"
+    },
+    {
+      "no": 12,
+      "baslik": "Dünya haritasının izdüşümü ve kıble",
+      "alt_baslik": "Dünya haritasının izdüşümü ve kıble",
+      "alan": "Astronomi",
+      "metin": "Bîrûnî’nin aktardığına göre enlem ve boylam dairelerini düz çizgilerle gösteren bir harita düzeni kullandı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "el-Bîrûnî'nin (Tahdîd), el-Bettânî'nin semtü'l-kıble'sı ile ilgili yazdıkları ve eleştirdikleri onun dünya haritasının projeksiyonu sırasında enlem ve boylam dairelerini Marinos gibi düz çizgiler şeklinde çizmesidir? Bunun anlamı onun sadece Batlamyus'un kartografik açıklamalarını değil, aynı zamanda Meʾmûn coğrafyacılarından beri İslam dünyasındaki matematiksel coğrafyaya da yerleşmiş olan eğri çizgi temel presibini dikkate almamasıdır. el-Bettânî, iklim tablosunu burçların yükselme tabloları (cedvelü meṭâli i'l-burûc fi'l-ekâlîm bi tefâduli rub'i sâ'atin ve ʿaşerati eczâ') kapsamında ve ayın ıraklık açıları tablolarında enlem ve boylam olarak (cedâvilü ihtilâfi manzari'l kamer fi'ṭ-ṭûl ve'l-' ard lil-iklîm...)3 vermektedir. Onun tabloları temel olarak Meʾmûn coğratyacılarınınkinden sapmalar ve Ferğânî'ninkilerle önemli benzerlikler göstermektedir.",
+      "onculler": "Marinos’un doğrusal gösterimi ve eğri çizgili projeksiyon geleneği.",
+      "ihtiyat_kaydi": "Hüküm Bîrûnî’nin kıble hakkındaki eleştirisi üzerinden kurulmaktadır.",
+      "sonraki_etki": "Bîrûnî, Tahdîd’de bu gösterimin sonuçlarını tartıştı.",
+      "gas": "GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§3)"
+    },
+    {
+      "no": 13,
+      "baslik": "Kavuşumlar ve tutulmaların astrolojik yorumu",
+      "alt_baslik": "Kavuşumlar ve tutulmaların astrolojik yorumu",
+      "alan": "Astronomi",
+      "metin": "Kavuşum ve tutulmaları birlikte ele aldığı eserde Batlamyus’un Tetrabiblos’unu temel aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "1. - K. fi Dela ili l-kirânat ve l-küsüfät, kavuşumların ve tutulmaların önemi hakkında kitap, burada el-Battânî Ptolemaios'un Tetrabiblos kitabını esas alıyor. Yazmalar: Ankara, Saib 199/2 (27ª-42ᵇ, h. 7. yy.). Baṣı: lemmâ kâne'n-nazaru fî umûri 'l-mülk ve evkâti'd-düvel ve ehvâli'l-mülük ve mebâdi' ẕâlike ve evkâti teğayyürâtihi min ecli mâ tekaddemet bihi'l-maʿrife min ṣinâ ati'n-nücûmi ve-künnâ kad vakafnâ ʿalâ mâ tekelleme bihî fî ẕâlike kesîrun min ehlihâ fî zemâninâ ... Anlaşılan burada kast edilen kitap ʿAlî İbn Ebi'r-Ricâl'in zikrettiği ve el-Battânî'nin tıpkı Ptolemaios gibi gezegen kavuşumları yıllarında gerçekleşen tutulmalardan yola çıkarak astrolojik kehanetlere özel bir önem addettiğini belirttiği kitap ile aynı (bkz. Beyazıt 4654 yazması, 165°). Buna ilk işaret eden kişi olan Nallino İbn Ebi'r-Ricâl'in verdiği bilgiyi el-Battânî'nin Tetrabiblos hakkındaki kitabıyla ilişkilendirdi. K. ed-Delâʾil yazmasının keşfinin ardından bu tahmin artık dayanaksız kaldı (krş. V. Hartner, Dict. Sc. Bibl. 1/1970/513; Nallino, el-Battâni I, giriş yazısı XXIII). Anlaşılan el-Bîrûnî'nin K. ed-Delâ' il adlı eseri Maḳâle ʿl-Irşâd ...'da alıntılanıyor (bkz. aş., s. 190). el-Battânî'nin yazısını İbn Ṭâvûs (Ferecü'l-mehmûm, 207) K. el-Kirânât ve'l-küsûfât başlığı altında biliyordu. Onemli olaylarda geriye dönüp bakarak hesaplanan kavuşumlar Hz. Peygamber'e peygamberliğin verilmesinden Yezîd b. Muʿâviye'nin halife olmasına kadarki zaman aralığını kapsıyor.",
+      "onculler": "Tetrabiblos ve hükümdarlık astrolojisi.",
+      "ihtiyat_kaydi": "Bundan ayrı olarak dört makalelik bir eser de kaydedilir.",
+      "sonraki_etki": "Ankara Sâib 199/2’nin tanınması, İbn Ebü’r-Ricâl’in atfıyla ilgili eski teşhisin düzeltilmesini sağladı.",
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§2)"
+    },
+    {
+      "no": 14,
+      "baslik": "Kiriş yerine sinüsün kullanılması",
+      "alt_baslik": "Kiriş yerine sinüsün kullanılması",
+      "alan": "Astronomi",
+      "metin": "Astronomik hesaplarda tam kirişin yerini sinüsün aldığı geometrik işlemleri kullandı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Bati'da Albategnius ismiyle bilinen Ebû ʿAbdullâh Muḥammed b. Câbir b. Sinân el-Bettânî önceleri er-Raḳḳa'da yaşadı ve ilk gözlemlerini orada 264/877 yılında yaptı, daha sonra Bağdat'a göç etti. 317/929 yılında Bağdat'tan er-Raḳḳa'ya giderken yolda öldü. Oncelikle astronomdu. Fakat trigonometrik hesaplamalarından ve yerleşim yerlerinin elemlerine ve boylamlarına ilişkin verileri ve bu yerlerin birbirine olan uzaklıklarını saptamasından dolayı Arap matematiğinin ve coğrafyasının tarihinde de önemli bir yere sahiptir. Yaşça daha büyük çağdaṣı Ḥabeş'te (bkz. yk., s. 275) olduğu gibi el-Bettânî'nin eserlerinin de karakteristik özelliği, tam kirişlerin yerine sinüsü koymasıdır. Fakat el-Bettânî, daha önce Cantor'un (I, 737-738) da saptadığı gibi, \"hala Ptolemaios'un ve de Hintlilerin bir öğrencisi olmaya devam ediyor. Trigonometrik denklemler hakkında hiçbir şey bilmiyor, cebirsel biçim değişiklikleri hakkında bir şey bilmiyor; yalnızca şekiller üzerinde kanıtlanabilen geometrik önermelerden haberdar. Onun, tıpkı Ḥabeş'inkiler gibi Ptolemaios'un kiriş tablosu kalıbına göre oluşturulmuş olan sinüs tabloları doğruluk bakımından buna kıyasla önemli bir gelişme sağlamıyor (krş. C. Schoy, Beiträge zur arabischen Trigonometrie, Isis 5/1923/393).",
+      "onculler": "[[habes-el-hasib|Habeş el-Hâsib]] ve geometrik ispat geleneği.",
+      "ihtiyat_kaydi": "Sezgin bu uygulamayı modern trigonometrik denklem çözümüyle özdeşleştirmez.",
+      "sonraki_etki": "Tivolili Plato’nun tercümesi ve Regiomontanus’un şerhi zîcin Avrupa’daki aktarımını belgelendirir.",
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2)"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-fergani",
+      "ad": "el-Fergânî",
+      "tur": "İlmî ilişki",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "Batlamyus ve [[el-fergani|el-Fergânî]].",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2)"
+    },
+    {
+      "hedef": "sabit-b-kurre",
+      "ad": "Sâbit b. Kurre",
+      "tur": "İlmî ilişki",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "[[sabit-b-kurre|Sâbit b. Kurre]] ve gölge üçgeni.",
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 288 (§5)"
+    },
+    {
+      "hedef": "el-harizmi",
+      "ad": "el-Hârizmî",
+      "tur": "İlmî ilişki",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "Aynı ilke [[el-harizmi|el-Hârizmî]]’de de görülür.",
+      "gas": "GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§2)"
+    },
+    {
+      "hedef": "habes-el-hasib",
+      "ad": "Habeş el-Hâsib",
+      "tur": "İlmî ilişki",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "[[habes-el-hasib|Habeş el-Hâsib]] ve geometrik ispat geleneği.",
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2)"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "az-Zîc veya el-Câmiʿ fi Hisâbi'n-nücûm ve mevâdi' mesîrihe'l-mumtehan: Es- curial 908 (229 vr., h. 7. yy.), bir bölümü Tahran'da, Meclis, Tungâbunî, 110 (s. 35-46, h. 10. yy.), Tunus, Zeytûne, 2843 (bir parça, 6 vr.), Milano, Ambros. C. 86 (bir parça, 167ª-168ᵇ, bkz. RSO VII, 124), Oxford, Bodl., Thurst. 3 (94ª-94ᵇ, h. 675); Biruni tarandan alıntılanmıştır, Tahdid, 95, 103, 196, 203i 292, 293, 296i 300; İfrâdu'l-mekâl, 51, 52, 53. Biruni'nin verdiği bilgiye göre kendisi Celâ' el-ehân Yayımlayan, Latinceye tercüme edip yorumlayan C. A. Nallino, Al- Battâni sive Albatenii opus astronomicum, ad fidem Codicis escurialensis arabice editum, latine versum, adnotationibus instructum: Milano 1-III, 1899-1907 (kitap tenkidi H. Suter: Bibl. Math. 3. F. 1/1900/285-286, 5/1904/78-88, 9/1908-1909/83-88). Latince tercümesi (matematik cetvelleri olmadan) Tivolili Platon (12. yy.) tarafından De scientia astrorum başlığı altında, yazmalar için bkz. Carmody, s. 129-130, Nürnberg, 1537, Bolonya, 1645 (bkz. Nallino. EI, I, 709°). Robertus Retinensis veya Ketenensis (ö. M.S. 1143'ten sonra) tarafından yapılmış olan Latince tercümesi günümüze ulaşmamıştır (bkz. Nallino, a.g.e.). [187] Arapça orijinaline dayanarak İspanyolca bir tercümesinin yapılmasına Kastilyalı X. Alfons (1252-1282) önayak olmuştur; bunun hakkında tam olmayan bir yazma Paris'te, Bibliothèque de l'Arsenal'de günümüze ulaşmıştır (bkz. Nallino, EI, 1, 709; W. Hartner, a.g.y., 512-515). Matematiğin Batı' da bundan sonra gösterdiği gelişime el-Bettânî' nin etkisi geometri alanında özellikle Regiomontan'ın onun yıldızların hareketi hakkındaki eseri (yani onun Zîc'i) için kaleme aldığı şerh aracılıgıyla gerçekleşti; bu eser daha 12. yüzyılda Tivolili Plato tarafından Latinceye tercüme edilmişti. Kronolojik ve astronomik tabloları kapsamında (94 değil) 93 ülkenin ve eyaletin (bunların arasında adaların) koordinatlarını bildirmekte ve buna hiçbir açıklamaya yer vermeden doğrudan doğruya 180 şehrin koordinatlarını eklemektedir (Arapça metin, s. 234-241; Nallino, Al-Battāni II, 33-54). Bunları Ṣûretü'l-ard'dan aldığını bildirmekte ve verilerin bazılarının sınandığını vurgulamaktadır.'",
+      "nushalar": [
+        "Tahran'da, Meclis, Tungâbunî, 110 (s. 35-46, h. 10. yy.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 186 (§6) / GAS VI, TR s. 160, PDF s. 176 · özgün s. 186 (§7) / GAS VI, TR s. 161, PDF s. 177 · özgün s. 186 (§1) / GAS VI, TR s. 161, PDF s. 177 · özgün s. 186 (§2) / GAS VI, TR s. 161, PDF s. 177 · özgün s. 186 (§3) / GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§4) / GAS V, TR s. 256, PDF s. 276 · özgün s. 288 (§7) / GAS XIII, TR s. 243, PDF s. 257 · özgün s. 254 (§2)"
+    },
+    {
+      "no": 2,
+      "ad": "Tecrîdü usûli terkîbi’l-cüyûb",
+      "alan": "Astronomi",
+      "statu": "Şüpheli",
+      "ozet": "Tecrid uṣûl terkibi l-cüyûb, sinüşlerin bulunuşu hakkında, Cârullâh, 1499/3 (81', h. 677, bu metin otantik mi? Bağımsız mı?, bkz. Hartner, a.g.y., s. 513).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§5)"
+    },
+    {
+      "no": 3,
+      "ad": "Fî semti’l-kıble",
+      "alan": "Astronomi",
+      "statu": "Şüpheli",
+      "ozet": "Biruni muhtemelen kıblenin yönü hakkında, el-Battânî'nin fî Semti'l-kıble adında bir makalesini kullanmıştı (Tahdîd' de, s. 233).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§6)"
+    },
+    {
+      "no": 4,
+      "ad": "Ma‘rifetü metâli‘i’l-burûc fîmâ beyne erbâ‘i’l-felek",
+      "alan": "Astronomi",
+      "statu": "Şüpheli",
+      "ozet": "K. Maʿrifet meṭâli i'l-bürûc fimâ beyn erbâ\" el-felek, \"Burçların gökkubenin kadrantları arasındaki doğuşu\", İbnü'n-Nedîm bahsetmektedir 279, bkz. Nallino: El, I, 709. Bu başlık Zîc'in 55. bölümünün başlığıyla aynıdır (s. 198-203), bkz. Hartner, a.g.y, s. 508ª.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§7)"
+    },
+    {
+      "no": 5,
+      "ad": "Risâle fî bu‘di’l-kevâkib",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "R. fi Bu'di'l-kevâkib, gezegenlerin uzaklıkları hakkında, İbn Yûnus tarafından alıntılanmıştır, Zîc, s. 75.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§8)"
+    },
+    {
+      "no": 6,
+      "ad": "Fî delâili’l-kırânât ve’l-küsûfât",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "K. fi Dela ili l-kirânat ve l-küsüfät, kavuşumların ve tutulmaların önemi hakkında kitap, burada el-Battânî Ptolemaios'un Tetrabiblos kitabını esas alıyor. Yazmalar: Ankara, Saib 199/2 (27ª-42ᵇ, h. 7. yy.). Baṣı: lemmâ kâne'n-nazaru fî umûri 'l-mülk ve evkâti'd-düvel ve ehvâli'l-mülük ve mebâdi' ẕâlike ve evkâti teğayyürâtihi min ecli mâ tekaddemet bihi'l-maʿrife min ṣinâ ati'n-nücûmi ve-künnâ kad vakafnâ ʿalâ mâ tekelleme bihî fî ẕâlike kesîrun min ehlihâ fî zemâninâ ... Anlaşılan burada kast edilen kitap ʿAlî İbn Ebi'r-Ricâl'in zikrettiği ve el-Battânî'nin tıpkı Ptolemaios gibi gezegen kavuşumları yıllarında gerçekleşen tutulmalardan yola çıkarak astrolojik kehanetlere özel bir önem addettiğini belirttiği kitap ile aynı (bkz. Beyazıt 4654 yazması, 165°). Buna ilk işaret eden kişi olan Nallino İbn Ebi'r-Ricâl'in verdiği bilgiyi el-Battânî'nin Tetrabiblos hakkındaki kitabıyla ilişkilendirdi. K. ed-Delâʾil yazmasının keşfinin ardından bu tahmin artık dayanaksız kaldı (krş. V. Hartner, Dict. Sc. Bibl. 1/1970/513; Nallino, el-Battâni I, giriş yazısı XXIII). Anlaşılan el-Bîrûnî'nin K. ed-Delâ' il adlı eseri Maḳâle ʿl-Irşâd ...'da alıntılanıyor (bkz. aş., s. 190). el-Battânî'nin yazısını İbn Ṭâvûs (Ferecü'l-mehmûm, 207) K. el-Kirânât ve'l-küsûfât başlığı altında biliyordu. Onemli olaylarda geriye dönüp bakarak hesaplanan kavuşumlar Hz. Peygamber'e peygamberliğin verilmesinden Yezîd b. Muʿâviye'nin halife olmasına kadarki zaman aralığını kapsıyor.",
+      "nushalar": [
+        "Ankara, Saib 199/2 (27ª-42ᵇ, h. 7. yy.). Baṣı: lemmâ kâne'n-nazaru fî umûri 'l-mülk ve evkâti'd-düvel ve ehvâli'l-mülük ve mebâdi' ẕâlike ve evkâti teğayyürâtihi min ecli mâ tekaddemet bihi'l-maʿrife min ṣinâ ati'n-nücûmi ve-künnâ kad vakafnâ ʿalâ mâ tekelleme bihî fî ẕâlike kesîrun min ehlihâ fî zemâninâ ... Anlaşılan burada kast edilen kitap ʿAlî İbn Ebi'r-Ricâl'in zikrettiği ve el-Battânî'nin tıpkı Ptolemaios gibi gezegen kavuşumları yıllarında gerçekleşen tutulmalardan yola çıkarak astrolojik kehanetlere özel bir önem addettiğini belirttiği kitap ile aynı (bkz. Beyazıt 4654 yazması, 165°). Buna ilk işaret eden kişi olan Nallino İbn Ebi'r-Ricâl'in verdiği bilgiyi el-Battânî'nin Tetrabiblos hakkındaki kitabıyla ilişkilendirdi. K. ed-Delâʾil yazmasının keşfinin ardından bu tahmin artık dayanaksız kaldı (krş. V. Hartner, Dict. Sc. Bibl. 1/1970/513; Nallino, el-Battâni I, giriş yazısı XXIII). Anlaşılan el-Bîrûnî'nin K. ed-Delâ' il adlı eseri Maḳâle ʿl-Irşâd ...'da alıntılanıyor (bkz. aş., s. 190). el-Battânî'nin yazısını İbn Ṭâvûs (Ferecü'l-mehmûm, 207) K. el-Kirânât ve'l-küsûfât başlığı altında biliyordu. Onemli olaylarda geriye dönüp bakarak hesaplanan kavuşumlar Hz. Peygamber'e peygamberliğin verilmesinden Yezîd b. Muʿâviye'nin halife olmasına kadarki zaman aralığını kapsıyor."
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§2)"
+    },
+    {
+      "no": 7,
+      "ad": "el-Erba‘ makālât fî ahkâmi ilmi’n-nücûm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "K. el-Erba' (el-)makâlât flahkâmi ʿilm (!) i'n-nücûm, Escurial 969/2 (20°-81, h. 939), ya da el-Makâlâtü'l-erbe'a fi'l-kadâ' bi'n-nücûm ʿale'l-havâdis, Berlin 5875 (62 vr.). Bu yazının Tetrabiblos ile ilişkisinin ne olduğu sorusu (şerh mi yoksa özet mi?) Nallino'ya rağmen hala açığa kavuşturulmadı (krş. Hartner, a.g.e., s. 513). Nallino Yunanca orijinalindeki dört makalenin tüm bölümlerini Latince tercümesindekilerle ve Berlin yazmasıyla karşılaştırdı ve Arapça yazının Tetrabiblos'un bir özeti olduğu izlenimini edindi (el-Battâni I, giriş yazısı XX-XXIII). Hartner ise el-Battânî'nin yazısını Ptolemaios'un Tetrabiblos'u için yazılmış bir şerh olarak görme eğiliminde.",
+      "nushalar": [
+        "Escurial 969/2 (20°-81, h. 939)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§3)"
+    },
+    {
+      "no": 8,
+      "ad": "Risâle fî tahkîki akdâri’l-ittisâlât",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "R. Tahkiki ekdâri l-ittişâlât, Ebü'l-Ḥasan b. el-Furât için kaleme alındı, aplikasyonların büyüklüklerinin tam olarak saptanmasına dair, İbnü'n-Nedîm tarafından zıkrediliyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§4) / GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§5)"
+    }
+  ],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "GAS biyografisinin kaynak listesi",
+        "nitelik": "GAS’ta topluca verilen bibliyografya",
+        "bilgi": "De lambre, Astronomie du moyen âge 10-62; Brock. I, 222; Suter, s. 4547; C. A. Nallino, Al Battâni sive Albatenii Opus Astronomicum ... : 1-III, Mailand 1899-1907; a. mlf., ʿIlmu'-felek, s. 42, 119-120, 214-215; a. mlf., EI, I, 709; Duhem, Système du Monde II, 230-233; E. Wiedemann, Zur Kenntnis der Naturwissenschaften in der muslimischen Welt: Geschichtsblätter f. Technik, Industrie und Gewerbe 5/1918/111; M. Millás Vallicrosa, Les sources de l'œuvre astronomique de R. Abraham Bar-Hiyya de Barcelone: Arch. Int. Hist. Sc. 1949, 855-863; M. A. Catalá, Consideraciones sobre la tabla de coordenadas estelares: Andalus, 30/1965/46-47; Kennedy, İsl. Astron. Tables, s. 132-133; W. Hartner. Dict. Sc. Biogr., 1/1970/507-516; P. Kunitsch, New Ligth on al-Battâni's Zic: Centaurus 18/1974/270-274.",
+        "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 186 (§5)"
+      }
+    ],
+    "nesir_tercume": [],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Güneş apojesinin hareketi",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Gözlem güçlüğü hareketin presesyonla özdeş olup olmadığını belirlemesini engelledi.",
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)"
+    },
+    {
+      "baslik": "Kiriş yerine sinüsün kullanılması",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Sezgin bu uygulamayı modern trigonometrik denklem çözümüyle özdeşleştirmez.",
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2)"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS VI, TR s. 157, PDF s. 173 · özgün s. 182–183 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Biyografi"
+    },
+    {
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 183–185 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Rakka gözlemi · Güneş apojesinin hareketi · Ekinoksun gözlenmesi ve yıl uzunluğu · Güneş’in görünen çapı ve halkalı tutulma · Güneş yörüngesinin dışmerkezliği"
+    },
+    {
+      "gas": "GAS XIII, TR s. 241, PDF s. 255 · özgün s. 252–253 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Ölüm yeri rivayeti"
+    },
+    {
+      "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 186 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 186 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 186 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 186 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 186 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 288 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm)"
+    },
+    {
+      "gas": "GAS XIII, TR s. 243, PDF s. 257 · özgün s. 254 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm) · Yer koordinatlarının cetvel halinde düzenlenmesi"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Tecrîdü usûli terkîbi’l-cüyûb"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Fî semti’l-kıble"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Ma‘rifetü metâli‘i’l-burûc fîmâ beyne erbâ‘i’l-felek"
+    },
+    {
+      "gas": "GAS VI, TR s. 161, PDF s. 177 · özgün s. 187 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Risâle fî bu‘di’l-kevâkib"
+    },
+    {
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Fî delâili’l-kırânât ve’l-küsûfât · Kavuşumlar ve tutulmaların astrolojik yorumu"
+    },
+    {
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Erba‘ makālât fî ahkâmi ilmi’n-nücûm"
+    },
+    {
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Risâle fî tahkîki akdâri’l-ittisâlât"
+    },
+    {
+      "gas": "GAS VII, TR s. 139, PDF s. 159 · özgün s. 159 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Risâle fî tahkîki akdâri’l-ittisâlât"
+    },
+    {
+      "gas": "GAS VI, TR s. 159, PDF s. 175 · özgün s. 185 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Hilâlin görünürlüğü · Ay tutulmasında kararan kısmın hesabı · Gezegen paralakslarının incelenmesi"
+    },
+    {
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 288 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Gölge üçgeniyle Güneş yüksekliğinin hesabı"
+    },
+    {
+      "gas": "GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kutup yüksekliğinin yıldıza göre tayini"
+    },
+    {
+      "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 185 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Trepidasyon varsayımının eleştirisi"
+    },
+    {
+      "gas": "GAS XIII, TR s. 242, PDF s. 256 · özgün s. 253 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Dünya haritasının izdüşümü ve kıble"
+    },
+    {
+      "gas": "GAS V, TR s. 256, PDF s. 276 · özgün s. 287 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kiriş yerine sinüsün kullanılması · Rakka ve Bağdat"
+    },
+    {
+      "gas": "GAS VI, TR s. 160, PDF s. 176 · özgün s. 186 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Biyografik kaynaklar"
+    },
+    {
+      "gas": "GAS X, TR s. 244, PDF s. 276 · özgün s. 265 (§15)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Koordinat cetvellerinin aktarımı"
+    },
+    {
+      "gas": "GAS XI, TR s. 21, PDF s. 35 · özgün s. 23–24 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Astronomik metinlerin dolaşımı"
+    },
+    {
+      "gas": "GAS XIV, TR s. 172, PDF s. 188 · özgün s. 189 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Zîcin coğrafi malzemesi"
+    },
+    {
+      "gas": "GAS XV, TR s. 47, PDF s. 61 · özgün s. 54 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Nallino neşrine gönderme"
+    },
+    {
+      "gas": "GAS XVII, TR s. 123, PDF s. 137 · özgün s. 129 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Öğrencisi Ebü’l-Kāsım et-Tenûhî"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm) · Gölge üçgeniyle Güneş yüksekliğinin hesabı · Kiriş yerine sinüsün kullanılması · Rakka ve Bağdat"
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "ana",
+      "ozet": "Biyografi · Rakka gözlemi · Güneş apojesinin hareketi · Ekinoksun gözlenmesi ve yıl uzunluğu · Güneş’in görünen çapı ve halkalı tutulma · Güneş yörüngesinin dışmerkezliği · ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm) · Tecrîdü usûli terkîbi’l-cüyûb · Fî semti’l-kıble · Ma‘rifetü metâli‘i’l-burûc fîmâ beyne erbâ‘i’l-felek · Risâle fî bu‘di’l-kevâkib · Hilâlin görünürlüğü · Ay tutulmasında kararan kısmın hesabı · Gezegen paralakslarının incelenmesi · Trepidasyon varsayımının eleştirisi · Biyografik kaynaklar"
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "Fî delâili’l-kırânât ve’l-küsûfât · Kavuşumlar ve tutulmaların astrolojik yorumu · el-Erba‘ makālât fî ahkâmi ilmi’n-nücûm · Risâle fî tahkîki akdâri’l-ittisâlât"
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "var",
+      "ozet": "Koordinat cetvellerinin aktarımı"
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "var",
+      "ozet": "Astronomik metinlerin dolaşımı"
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "ana",
+      "ozet": "Ölüm yeri rivayeti · ez-Zîc (el-Câmi‘ fî hisâbi’n-nücûm) · Yer koordinatlarının cetvel halinde düzenlenmesi · Kutup yüksekliğinin yıldıza göre tayini · Dünya haritasının izdüşümü ve kıble"
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "Zîcin coğrafi malzemesi"
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "var",
+      "ozet": "Nallino neşrine gönderme"
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "Öğrencisi Ebü’l-Kāsım et-Tenûhî"
+    }
+  ]
+}

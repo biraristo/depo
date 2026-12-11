@@ -1,0 +1,1541 @@
+{
+  "id": "ibnus-sikkit",
+  "ad_kisa": "İbnü's-Sikkît",
+  "ad_tam": "Ebû Yûsuf Ya‘kûb b. İshâk",
+  "arapca_ad": "أبو يوسف يعقوب بن إسحاق ابن السكيت",
+  "lakaplar": [
+    "İbnü’s-Sikkît"
+  ],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "Abbâsî dönemi",
+  "yuzyil_hicri": 3,
+  "dogum": "186/802 (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6))",
+  "vefat": "243/857, ayrıca 244 ve 246 rivayetleri (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6))",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)",
+      "not": "GAS biyografisindeki yer bilgisi."
+    },
+    "olum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Kaynakta ayrıca belirtilmemiş",
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)",
+      "not": "Bu biyografik pasaj ölüm şehrini açıkça vermez."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Biyografide kaydedilen faaliyet veya ikamet yeri",
+        "donem": "Abbâsî dönemi",
+        "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sehir": "Belirlenemedi",
+        "bolge": "Kaynakta ayrıca belirtilmemiş",
+        "sira": 1,
+        "aciklama": "Güzergâhın tamamı belirlenemedi.",
+        "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Sözlükbilim",
+    "Şiir rivayeti",
+    "Sarf"
+  ],
+  "epigraf_ozet": "Islâhu’l-mantık’ın ilk kısmında fiil kalıplarını örnek kök etrafında sıralayarak kalıp değişiminin anlam alanını örneklerle gösterdi.",
+  "metodoloji_notu": "Madde GAS’ın Türkçe metninden hazırlanmıştır. PDF sayfası ve ilgili paragraf her kayıtta gösterilir. Eser fişlerinde GAS’ın nüsha, atıf ve nispet kayıtları korunmuştur. Sadece fihristte adı bilinen ve korunma durumu belirlenemeyen başlıklarda Şüpheli statüsü korunma durumunu belirtir. Kaynakta bildirilen bir ihtimal, kesin nispet sayılmamıştır.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Kök kalıplarını anlam farklarıyla öğretme",
+      "deger": "Sözlükbilim",
+      "ozet": "Islâhu’l-mantık’ın ilk kısmında fiil kalıplarını örnek kök etrafında sıralayarak kalıp değişiminin anlam alanını örneklerle gösterdi.",
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§5)"
+    },
+    {
+      "baslik": "Eş anlamlı kelimelerin konuya göre düzenlenmesi",
+      "deger": "Sözlükbilim",
+      "ozet": "el-Elfâz’da yakın anlamlı kelimeleri 157 bölümde topladı.",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§4)"
+    }
+  ],
+  "biyografi": [
+    "Ailesi Hûzistan’ın Devrak şehrindendi. Bağdat’ta ilk derslerini babasından aldı. Kûfe dil çevresinde yetişirken Basralı [[el-asmai|el-Asmaî]] ve [[ebu-ubeyde|Ebû Ubeyde]]’den de ders aldı. Öğrencileri arasında [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] vardı. Halife Mütevekkil’in emriyle öldürülmesine ilişkin rivayetler tarih bakımından ayrılır. (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6))",
+    "“Sikkît” babasının lakabıydı. Sezgin, günümüze ulaşmayan sözlüklerinin malzemesinin sonraki sözlüklerdeki alıntılardan kısmen geri kazanılabileceğini belirtir. Bu yüzden bir eserin metninin kaybı ile o eserdeki dil malzemesinin kaybı aynı şey değildir. (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6) / GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§7))"
+  ],
+  "ilmi_sahsiyet": [
+    "Islâhu’l-mantık’ın ilk kısmında fiil kalıplarını örnek kök etrafında sıralayarak kalıp değişiminin anlam alanını örneklerle gösterdi. Tertip bütün kitapta aynı değildir. İkinci kısım konu esasına döner. (GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§5))",
+    "el-Elfâz’da yakın anlamlı kelimeleri 157 bölümde topladı. 157 sayısı el-Elfâz’ın bölüm sayısıdır. (GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§4))",
+    "Şair divanlarının tertibine ve önceki derlemelerin okunmasına katkıda bulundu. Bazı rivayetlerde başka râvilerin okuyuşlarını eleştirdi. Sezgin bazı şairler için düzenleme ile şerhi ayırt etmenin güçlüğünü korur. (GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4))",
+    "Arazi, dağ ve vadi adlarını müstakil bir eserde bir araya getirdi. Başlığın bilinmesi eserin bütün maddelerinin yeniden kurulmasına yetmez. (GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§20))",
+    "Envâ ile günler ve gecelere ilişkin kelime malzemesini iki ayrı eserde işledi. Sonraki alıntıların her birini iki kitaptan birine kesin olarak dağıtmak güçtür. (GAS VII, TR s. 304, PDF s. 324 · özgün s. 347 (§6))",
+    "Bitki ve ağaçları konu alan eserinde sonraki botanik ve sözlük literatürüne aktarılan bir tasvir malzemesi topladı. Silberberg’in onu Dîneverî’nin başlıca botanik hocası sayması modern bir değerlendirmedir. (GAS IV, TR s. 300, PDF s. 314 · özgün s. 335 (§2))",
+    "Yer adlarını açıklarken şahit beyitler kullandı. Bekrî’nin koruduğu parçalar bu yöntemin topografyayı aşan kapsamını gösterir. Bekrî’nin ad vermediği kaynak ile Necâşî’nin bildirdiği kitap arasındaki özdeşlik kuvvetli bir ihtimaldir. (GAS XV, TR s. 11, PDF s. 25 · özgün s. 12–13 (§4))",
+    "Şairler arasında ortaklaşan ifadeleri ve şiir intihallerini müstakil bir başlık altında ele aldı. Başlıkta tevâredû ve ittefekū biçimleri aktarılır. (GAS II, TR s. 62, PDF s. 78 · özgün s. 64 (§7))"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Kök kalıplarını anlam farklarıyla öğretme",
+      "alt_baslik": "Kök kalıplarını anlam farklarıyla öğretme",
+      "alan": "Sözlükbilim",
+      "metin": "Islâhu’l-mantık’ın ilk kısmında fiil kalıplarını örnek kök etrafında sıralayarak kalıp değişiminin anlam alanını örneklerle gösterdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "6. - Günümüze pek çok yazmada ulaşan ve yayınlanan, ayrıca pek çok kez de şerh edilen İşlahu'l-manṭık (bkz. a.g.e., s. 130 vd.), eserde yer alan sözcüksel materyal ileri düzeyde morfolojik bakımdan düzenlenmiştir. İbnü's-Sikkît başlangıçta birbirini sistematik olarak izleyen konu başlıklarının temelini örnek kök fe aleye göre olan formları dayandırmıştır ve değişen her kök formunun anlam alanlarına dair örnekler vermiştir. Eserinin ikinci kısmında konular açısından diğer kitaplar ile kesiştiği görülmektedir, bunları söyle sıralayabiliriz; K. el-Müzekker ve'l-mü'ennes (bkz. yk., No. 2, el-Ferrânın etkisi altında kalarak, bkz. yk., s. 133), K. el-Müs̱ennâ ve'l-mükennâ (bkz. yk., No. 5) ve K. el-Elfâẓ (bkz. GAS VIII, 132). Sözdizim alanında ise mâ ve lâ ile yapılan olumsuzlama üzerine bir bölüm yer almaktadır (Kahire edisyonu 1949, s. 424-436).",
+      "onculler": "Fe‘ale kökü ve Arapça kullanım örnekleri.",
+      "ihtiyat_kaydi": "Tertip bütün kitapta aynı değildir. İkinci kısım konu esasına döner.",
+      "sonraki_etki": "Eserin şerh ve ihtisarları VIII. ciltte sıralanır.",
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§5)"
+    },
+    {
+      "no": 2,
+      "baslik": "Eş anlamlı kelimelerin konuya göre düzenlenmesi",
+      "alt_baslik": "Eş anlamlı kelimelerin konuya göre düzenlenmesi",
+      "alan": "Sözlükbilim",
+      "metin": "el-Elfâz’da yakın anlamlı kelimeleri 157 bölümde topladı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "1. - K. el-Elfaz , 157 bölümden oluşan bir eş anlamlılar kitabıdır, beş eser listesinde adı geçer (krş. İbn Ḫayr, Fihrist 329-330; P. Sbath: MIE 49/1946/8, no. 143), şunların kaynağıdır: Ezherî (bkz. I, 23); Ṣaġânî, Tekmile (bkz. I, 8); a.mlf., ʿUbâb (bkz. I, 28); Ḥubeyş et-Tiflisî (ö. 629/1232), Kânûnu'l-edeb (bkz. RAAD 50/1975/401); Aḥmed b. Yûsuf el-Fihrî (ö. 691/1292), Tuḥfetü'l-mecdi'ṣ-şarîh (bkz. RAAD 35/1960/542); Bağdâdî, Ḫizâne (bkz. I, 11).",
+      "onculler": "Önceki sözlükçülük ve şiir rivayeti.",
+      "ihtiyat_kaydi": "157 sayısı el-Elfâz’ın bölüm sayısıdır.",
+      "sonraki_etki": "Ezherî, Sagānî ve Tiflîsî eserden yararlandı.",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§4)"
+    },
+    {
+      "no": 3,
+      "baslik": "Eski şiirin rivayeti ve eleştirisi",
+      "alt_baslik": "Eski şiirin rivayeti ve eleştirisi",
+      "alan": "Sözlükbilim",
+      "metin": "Şair divanlarının tertibine ve önceki derlemelerin okunmasına katkıda bulundu. Bazı rivayetlerde başka râvilerin okuyuşlarını eleştirdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "1. - Divân düzenlemeleri ve mevcut derlemelere sıkça yapılan yorumlar. Zeccâcî Mecâlis s. 44-49'de başka râviler' ile ilgili eleştirileri; Ḥamza el-İṣfahânî, Tenbih, s. 89 ve Ebû Aḥmed el-ʿAskerî, Taṣhif, s. 180-182'de kendi okuma tarzı ile ilgili eleştirileri verilmiştir. Literatürde adı geçen veya yazma olarak muhafaza edilebilenler: Mu'allakât'a dair yorumlar (İbn Ḳâḍî Şühbe, Ṭabaḳât ve İsmâʿîl el-Bağdâdî, Hediyye II, 536; bkz. R. ʿAbdüttevvâb, İbnü's- Sikkît, K. el-Ḥurûf, Kahire 1969, Giriş, s. 24, GAS II, [303] 50'ye ilave) ve Nâbiġa ez-Zübyânî (bkz. GAS II, 112, 113), Ṭarafa (GAS II, 117), Züheyr b. Ebû Sülmâ (GAS II, 120), İmrulkays (GAS II, 124), Lebîd b. Rebî a (GAS II, 127)iAmr b. Külsûm (GAS II, 128), Ḥâris̱ b. Hillize (GAS II, 129), el-Aʿşâ Meymûn (GAS II, 132), Süleyk b. es-Süleke (GAS II, 140), ʿUrve b. el-Verd (GAS II, 142), el-Kattâl el-Kilâbî (İbn Ḳâḍî Şühbe, Ṭabaḳât ve Bağdâdî, Hediyye II, 536'ya göre; bkz. R. ʿAbdüttevvâb, a.g.e., s. 24, GAS II, 144'e ilave), Mühelhil (GAS II, 149), ʿAmr b. Kamî a (İbn Ḳâḍî Şühbe ve Bağdâdî, Hediyye II, 536'ye göre; bkz. R. ʿAbdüttevvâb, a.g.e., s. 24, GAS II, 153'e ilave), Ebû Dü âd el-İyâdî (GAS II, 168), Evs b. Ḥacer (GAS II, 172), Aʿşâ Bâhile (GAS II, 187), belki Selâme b. Cendel (GAS II, 193), İbn Ahmar el-Bâhilî (GAS II, 196), Süheym b. Vesîl er-Riyâhî (GAS II, 203), Ṭufeyl el-Ganevî (GAS II, 211), Bişr b. Ebû Ḥâzim (GAS II, 212), el-Hutay'a (GAS II, 237, 238), Müzerrid (GAS II, 241), (el-) ʿAbbâs b. Mirdâs (GAS II, 243), ʿÂmir b. eṭ-Ṭufeyl (GAS II, 245), en-Nâbiġa el-Caʿdî (GAS II, 246), Ḥumeyd b. Sevr (GAS II, 248), İbn Mukbil (GAS II, 249), Ḳays b. el-Ḥaṭîm (GAS II, 286), Hassan b. S̱âbit (GAS II, 291), Ebû Mihcen es-Sakafî (GAS II, 301), el-Ḫansâʾ (GAS II, 313), el-Ahṭal (GAS II, 319), Ḥumeyd el-Erkat (GAS II, 333), el-Kümeyt (GAS II, 348), Ebü'n-Necm el-'İclî (bkz. Zübeydî, Ṭabaḳât, s. 223; Ḳıfṭî, İnbâh IV, 54, GAS II, 371'e ilave), belki eṭ-Ṭirimmâh (GAS II, 371), Cerîr (GAS II, 358), el-Ferezdaḳ (GAS II, 362), el-Baʿîs̱ el-Mücâṣiî (bkz. Bekrî, Muʿcem, s. 1340, GAS II, 364'e ilave), Küşeyyir ʿAzze (GAS II, 409),",
+      "onculler": "Daha eski râvilerin aktardığı şiir derlemeleri.",
+      "ihtiyat_kaydi": "Sezgin bazı şairler için düzenleme ile şerhi ayırt etmenin güçlüğünü korur.",
+      "sonraki_etki": "Zeccâcî onun eleştirilerini, Hamza el-İsfahânî ise kendi okuyuşuna yöneltilen eleştirileri aktarır.",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 4,
+      "baslik": "Yer adlarının filolojik derlenmesi",
+      "alt_baslik": "Yer adlarının filolojik derlenmesi",
+      "alan": "Sözlükbilim",
+      "metin": "Arazi, dağ ve vadi adlarını müstakil bir eserde bir araya getirdi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "11. - K. el-Aradîn ve'l-cibâl ve'l-evdiye, Necâṣî tarafından zikredilir, bkz Coğrafya bl.",
+      "onculler": "Arap yer adları ve dil rivayeti.",
+      "ihtiyat_kaydi": "Başlığın bilinmesi eserin bütün maddelerinin yeniden kurulmasına yetmez.",
+      "sonraki_etki": "Necâşî’nin kaydı coğrafya bölümüne uzanan kaynak zincirini belgeler.",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§20)"
+    },
+    {
+      "no": 5,
+      "baslik": "Takvim ve hava bilgisi söz varlığı",
+      "alt_baslik": "Takvim ve hava bilgisi söz varlığı",
+      "alan": "Sözlükbilim",
+      "metin": "Envâ ile günler ve gecelere ilişkin kelime malzemesini iki ayrı eserde işledi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Bu iki eserden muhtemelen alınan alıntıların geçtiği yerler: Merzükî, Ezmine I, 229, 291-292, 300-301, 321, 323, 328, 337, II, 32, 33, 42; İbn ʿÂṣim, Envâʾ, 10ª, 10h, 12\", 13h, 15%; İbn Sîde, Muhaṣṣaş (201 alıntı, kitabın en önemli kaynaklarından biri, neredeyse her bölümde alıntılanıyor), Ezherî II, 376-377.",
+      "onculler": "Arap envâ geleneği.",
+      "ihtiyat_kaydi": "Sonraki alıntıların her birini iki kitaptan birine kesin olarak dağıtmak güçtür.",
+      "sonraki_etki": "VII. cilt iki kitabın sonraki meteoroloji literatüründeki izlerini birlikte ele alır.",
+      "gas": "GAS VII, TR s. 304, PDF s. 324 · özgün s. 347 (§6)"
+    },
+    {
+      "no": 6,
+      "baslik": "Bitki ve ağaç adlarının tasviri",
+      "alt_baslik": "Bitki ve ağaç adlarının tasviri",
+      "alan": "Sözlükbilim",
+      "metin": "Bitki ve ağaçları konu alan eserinde sonraki botanik ve sözlük literatürüne aktarılan bir tasvir malzemesi topladı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Kûfeli filolog Ebû Yûsuf Yaʿḳûb b. İsḥâḳ (ö. 244/858, bkz. GAS II), İbnü'n-Nedîm (s. 73) tarafından K. en-Nebât ve'ş-şecer adlı bir eserin müellifi olarak zikredilmektedir. Botanik eserleri ve sözlüklerdeki alıntılar İBNÜ'S-SİKKÎT'in kitabının çok kapsamlı olduğu izlenimi vermektedir; örneğin İBN SÎDEH'in K. el-Muhaṣṣaş adlı eserinin 10., 11. ve 12. ciltlerinde 200'den fazla atıf günümüze ulaşmıştır. İB- NÜ'S-SİKKÎT'teki bitki tasvirlerinin güzelliğini vurgulayan SILBER- BERG'e' göre EBÛ HANÎFE ed-Dîneverî'nin (bkz. aş., s. 338) botanik alanındaki baş hocasıdır. ʿALÎ b. HAMZA el-BAŞRÎ (bkz. GAS II) İBNÜ'S-SİKKÎT'e botanikte EBÛ HANÎFE'den daha üstün bir yer SEZ",
+      "onculler": "Kûfe dil araştırmaları ile bitkilerin Arapça adları.",
+      "ihtiyat_kaydi": "Silberberg’in onu Dîneverî’nin başlıca botanik hocası sayması modern bir değerlendirmedir.",
+      "sonraki_etki": "İbn Sîde’nin el-Muhassas’ının 10, 11 ve 12. ciltlerinde 200’den fazla atıf yer alır.",
+      "gas": "GAS IV, TR s. 300, PDF s. 314 · özgün s. 335 (§2)"
+    },
+    {
+      "no": 7,
+      "baslik": "Coğrafi adların şiirle belgelenmesi",
+      "alt_baslik": "Coğrafi adların şiirle belgelenmesi",
+      "alan": "Sözlükbilim",
+      "metin": "Yer adlarını açıklarken şahit beyitler kullandı. Bekrî’nin koruduğu parçalar bu yöntemin topografyayı aşan kapsamını gösterir.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Muhtemelen bu eser en-Necâṣî (K. er-Ricâl, basım yeri belirsiz [İran] tarihsiz, s. 350) tarafından sözü edilen K. el-Aradîn ve'l-cibâl ve'l-evdiye adlı kitapla özdeştir (bkz. GAS VIII, 135). el-Bekrî adını vermediği kaynağı sıkça tekrarladığı üzere (Muʿcem, s. 308, 614, 619, 677, 830, 1207) müellif nüshasından kullanmıştır. Aynı şekilde K. el-Ebyât, K el-Ebdâl ve K. el-Ebnâ' gibi eserler de el-Bekrî'ye yapıtı için coğrafi malzeme sağlamıştır. İbnü's-Sikkît' in eserinin günümüze ulaşan kısımları, eserın guçlu taratının, kullanılan şahıt beyıtlerı oldugu yonunde bir intiba bırakır. Eserin muhteviyatının sadece topogratya konularından müteşekkil [13] olmadığı eldeki alıntılardan belli olmaktadır. Ulrich Thilo'nun', İbnü's-Sikkît'in verdiği bilgilerin sadece Arabistan'ın batısı ile alakalı olduğu ve dolayısıyla eserini kaleme alırken Medine ekolüne ait bir kitaptan istifade ettiği yönündeki görüşüne katılmıyorum. Örneğin İbnü's-Sikkît, hem Irak'ın kuzeyindeki Şa'rân dağından ve bu dağa dair iklim, flora ve fauna durumlarından (bkz. a.g.e., Y âküt III, 298) hem de Nil nehrini besleyen Kiryevn kolundan (a.g.e., IV, 271) bahsetmiştir. Mesafe ile bilgileri arada sırada mil (bkz. a.g.e., 1, 591) ya da fersah (Bekrî, Muʿcem 820) olarak vermiştir.",
+      "onculler": "Arap şiirinde geçen yer adları.",
+      "ihtiyat_kaydi": "Bekrî’nin ad vermediği kaynak ile Necâşî’nin bildirdiği kitap arasındaki özdeşlik kuvvetli bir ihtimaldir.",
+      "sonraki_etki": "Bekrî, çeşitli yerlerde müellif nüshasını kullandığını kaydeder.",
+      "gas": "GAS XV, TR s. 11, PDF s. 25 · özgün s. 12–13 (§4)"
+    },
+    {
+      "no": 8,
+      "baslik": "Şiirde ortak söyleyiş ve intihal",
+      "alt_baslik": "Şiirde ortak söyleyiş ve intihal",
+      "alan": "Sözlükbilim",
+      "metin": "Şairler arasında ortaklaşan ifadeleri ve şiir intihallerini müstakil bir başlık altında ele aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "1. - K. Serikāti ş-şuʿarâʾ ve mâ tevâredû (varyasyonu ittefeku) ʿaleyhi, Ya'küb b. İsḥâḳ İbnü's-Sikkît (ö. 244/858 civarı) tarafından kaleme alındı, bkz. İbnü'n-Nedîm 73; 7./13. yy.'da Halep'te hâlâ biliniyordu (bkz. P. Sbath, MIE 49/1946/28, no. 508).",
+      "onculler": "Erken şiir eleştirisinin serikāt literatürü.",
+      "ihtiyat_kaydi": "Başlıkta tevâredû ve ittefekū biçimleri aktarılır.",
+      "sonraki_etki": "Kitabın 7./13. yüzyıl Halep’inde bilindiği kayıtlıdır.",
+      "gas": "GAS II, TR s. 62, PDF s. 78 · özgün s. 64 (§7)"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-asmai",
+      "ad": "el-Asmaî",
+      "tur": "İlmî ilişki",
+      "kategori": "aile-ogrenci",
+      "alan": "Sözlükbilim",
+      "ozet": "Ailesi Hûzistan’ın Devrak şehrindendi. Bağdat’ta ilk derslerini babasından aldı. Kûfe dil çevresinde yetişirken Basralı [[el-asmai|el-Asmaî]] ve [[ebu-ubeyde|Ebû Ubeyde]]’den de ders aldı. Öğrencileri arasında [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] vardı. Halife Mütevekkil’in emriyle öldürülmesine ilişkin rivayetler tarih bakımından ayrılır. (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6))",
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)"
+    },
+    {
+      "hedef": "ebu-ubeyde",
+      "ad": "Ebû Ubeyde",
+      "tur": "İlmî ilişki",
+      "kategori": "aile-ogrenci",
+      "alan": "Sözlükbilim",
+      "ozet": "Ailesi Hûzistan’ın Devrak şehrindendi. Bağdat’ta ilk derslerini babasından aldı. Kûfe dil çevresinde yetişirken Basralı [[el-asmai|el-Asmaî]] ve [[ebu-ubeyde|Ebû Ubeyde]]’den de ders aldı. Öğrencileri arasında [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] vardı. Halife Mütevekkil’in emriyle öldürülmesine ilişkin rivayetler tarih bakımından ayrılır. (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6))",
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)"
+    },
+    {
+      "hedef": "ebu-hanife-ed-dineveri",
+      "ad": "Ebû Hanîfe ed-Dîneverî",
+      "tur": "İlmî ilişki",
+      "kategori": "aile-ogrenci",
+      "alan": "Sözlükbilim",
+      "ozet": "Ailesi Hûzistan’ın Devrak şehrindendi. Bağdat’ta ilk derslerini babasından aldı. Kûfe dil çevresinde yetişirken Basralı [[el-asmai|el-Asmaî]] ve [[ebu-ubeyde|Ebû Ubeyde]]’den de ders aldı. Öğrencileri arasında [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] vardı. Halife Mütevekkil’in emriyle öldürülmesine ilişkin rivayetler tarih bakımından ayrılır. (GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6))",
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Islâhu’l-mantık",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "İşlâhu'l-manṭık, onun en bilinen ve herkes tarafından rağbet gören kitabı, diğerlerinin yanı sıra Ezherî' nin (bkz. I, 23) ve Ṣaġânî'nin, Tekmile (bkz. I, mukaddime, s. 8) kaynaklarındandır, bunun rivayetine dair bkz. B. Lewin: Oriens 3/1950/326-327, krş. İbn Hair, Fihrist 330-333; P. Sbath: MIE 49/1946/7, no. 114. Yazmalar: Brit. Libr., Or. 3074 (96 vr., h. 6. veya 7. yy., bkz. ek no. 831), Ch. Beatty 3263 (267 vr., h. 6. yy.), Oxford, Bodl., Poc. 228/1 (vr. 1-77, bkz. kat. II, 181-182, no. 213), Leiden, Or. 446 (et-Tibrîzî'ye ait Tehẕîb'in içerisinde, bkz. aşağıda), Berlin, or. oct.. 3880, vaktiyle Dahdâh 170 (182 vr.), Escorial 29 (134 vr., h. 627), a.y. 112 (186 vr., h. 531, krş. Fihr. maht. I, 341), Leningrad, Az. Muz. (Inst. Nar. Azii), bkz. RIMA 23,2/1977/136, Sofya, O. P. 1973 (194 vr., bkz. kat. Dervîş II, 3-8), Köprülü 1207 (256 vr., h. 488, krş. B. Lewin, a.g.e., s. 326), a.e., 1208 (253 vr., h. 557, krş. B. Lewin, a.g.e.), a.e. 1209 (vr. 1-177°, h. 447), Köprülü II, 256 (vr. 1-147ª, h. 1162), Feyzullah 1560 (172 vr., h. 6. yy., krş. O. Rescher: ZDMG 68/1914/377), Nuruosmaniye 4692 (209 vr., h. 6. yy., h. 395 tarihli bir nüshaya göre, krş. B. Lewin, a.g.e.), Laleli 3534 (1ᵇ-171ª, h. 569), a.e. 3535 (2ᵇ-168ª, h. 525), a.y. 3536 (1°-177°, h. 616, her üçü için krş. B. Lewin, a.g.e.), Atıf 2712 (vr. 1-207ª, el-Haṭib et-Tibrîzî'nin h. 481 tarihli icazetiyle birlikte), Selimağa 1218 (185 vr., h. 470), Esat Ef. Medr. 115 (259 vr., h. 5. yy.), Kasidecizade 657 (150 vr., h. 10 yy.), Kastamonu 1230 (200 vr., 6. yy.), Bağdat, Evkâf 6016 (238 vr., tahminen h. 5. yy., bkz. Ṭalas no. 2240; kat. Cubûrî III, 216, no. 5118), Kahire, Dâr, luğa 341 (h. 476), a.e., luğa 27 m (h. 785) a.e., luğa 28 m (h. 1136, h.360 tarihli bir nüshaya göre, bkz. kat. II, 2), İskenderiye, Belediyye 2013 d (2. c., h. 418), a.e., 3830 ğ (h. 650 tarihli bir icazet ile birlikte, h. 324 tarihli bir nüshaya göre, bkz. kat. 1, şb. Luğa 61), Manşûra (h. 372 tarihli semâ kayıtlı, 1951'de Kral Fârûk'a hediye edilmiştir, bkz. ʿA. ʿAbdüttevvâb: RIMA 4/1958/278, no. 98), bunun bir nüshası Kahire, Dâr 4580 h, Marakeş, Yûsufiyye 257 (h. 572, günümüzde tahminen Rabat'tadır), Rabat, Mektebetü'l-Melik 180 (yaklaşık 200 vr., h. 591, yazma iyi durumda), bunun bir nüshası Kahire, Ma hedü'l-Mahṭûṭât, a.y., Bibl. Gén., D 975 [131] (94 vr., h. 1329), a.e., D 975'e kadar (98 vr., h. 957, bkz. kat. Allouche I, 363-364), a.e., Hamzaviyye 162/1 (2. cüz, krş. M. el-Mennûnî: Tiṭvân 8/1963/157); Manşûra, Kahire ve Escorial yazmaları üzerinden nşr. A. M. Şâkir ve ʿA. M. Hârûn, Kahire 1949, 21956, buna dair bkz. B. Lewin: Oriens 3/1950/325-328, başka filologların buna paralel metinleriyle karşılaştırmalı olarak bundan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşûş khi'l-luğa el-ʿarabiyye, c. I, Beyrut 1970, s. 378-388. Ayrıca bkz. Ekler aş., s. 272.",
+      "nushalar": [
+        "Brit. Libr., Or. 3074 (96 vr., h. 6. veya 7. yy., bkz. ek no. 831), Ch. Beatty 3263 (267 vr., h. 6. yy.), Oxford, Bodl., Poc. 228/1 (vr. 1-77, bkz. kat. II, 181-182, no. 213), Leiden, Or. 446 (et-Tibrîzî'ye ait Tehẕîb'in içerisinde, bkz. aşağıda), Berlin, or. oct.. 3880, vaktiyle Dahdâh 170 (182 vr.), Escorial 29 (134 vr., h. 627), a.y. 112 (186 vr., h. 531, krş. Fihr. maht. I, 341), Leningrad, Az. Muz. (Inst. Nar. Azii), bkz. RIMA 23,2/1977/136, Sofya, O. P. 1973 (194 vr., bkz. kat. Dervîş II, 3-8), Köprülü 1207 (256 vr., h. 488, krş. B. Lewin, a.g.e., s. 326), a.e., 1208 (253 vr., h. 557, krş. B. Lewin, a.g.e.), a.e. 1209 (vr. 1-177°, h. 447), Köprülü II, 256 (vr. 1-147ª, h. 1162), Feyzullah 1560 (172 vr., h. 6. yy., krş. O. Rescher: ZDMG 68/1914/377), Nuruosmaniye 4692 (209 vr., h. 6. yy., h. 395 tarihli bir nüshaya göre, krş. B. Lewin, a.g.e.), Laleli 3534 (1ᵇ-171ª, h. 569), a.e. 3535 (2ᵇ-168ª, h. 525), a.y. 3536 (1°-177°, h. 616, her üçü için krş. B. Lewin, a.g.e.), Atıf 2712 (vr. 1-207ª, el-Haṭib et-Tibrîzî'nin h. 481 tarihli icazetiyle birlikte), Selimağa 1218 (185 vr., h. 470), Esat Ef. Medr. 115 (259 vr., h. 5. yy.), Kasidecizade 657 (150 vr., h. 10 yy.), Kastamonu 1230 (200 vr., 6. yy.), Bağdat, Evkâf 6016 (238 vr., tahminen h. 5. yy., bkz. Ṭalas no. 2240; kat. Cubûrî III, 216, no. 5118), Kahire, Dâr, luğa 341 (h. 476), a.e., luğa 27 m (h. 785) a.e., luğa 28 m (h. 1136, h.360 tarihli bir nüshaya göre, bkz. kat. II, 2), İskenderiye, Belediyye 2013 d (2. c., h. 418), a.e., 3830 ğ (h. 650 tarihli bir icazet ile birlikte, h. 324 tarihli bir nüshaya göre, bkz. kat. 1, şb. Luğa 61), Manşûra (h. 372 tarihli semâ kayıtlı, 1951'de Kral Fârûk'a hediye edilmiştir, bkz. ʿA. ʿAbdüttevvâb: RIMA 4/1958/278, no. 98), bunun bir nüshası Kahire, Dâr 4580 h, Marakeş, Yûsufiyye 257 (h. 572, günümüzde tahminen Rabat'tadır), Rabat, Mektebetü'l-Melik 180 (yaklaşık 200 vr., h. 591, yazma iyi durumda), bunun bir nüshası Kahire, Ma hedü'l-Mahṭûṭât, a.y., Bibl. Gén., D 975 [131] (94 vr., h. 1329), a.e., D 975'e kadar (98 vr., h. 957, bkz. kat. Allouche I, 363-364), a.e., Hamzaviyye 162/1 (2. cüz, krş. M. el-Mennûnî: Tiṭvân 8/1963/157); Manşûra, Kahire ve Escorial yazmaları üzerinden nşr. A. M. Şâkir ve ʿA. M. Hârûn, Kahire 1949, 21956, buna dair bkz. B. Lewin: Oriens 3/1950/325-328, başka filologların buna paralel metinleriyle karşılaştırmalı olarak bundan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşûş khi'l-luğa el-ʿarabiyye, c. I, Beyrut 1970, s. 378-388. Ayrıca bkz. Ekler aş., s. 272."
+      ],
+      "nesir_tercume": "nşr. A. M. Şâkir ve ʿA. M. Hârûn, Kahire 1949, 21956, buna dair bkz. B. Lewin: Oriens 3/1950/325-328, başka filologların buna paralel metinleriyle karşılaştırmalı olarak bundan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşûş khi'l-luğa el-ʿarabiyye, c. I, Beyrut 1970, s. 378-388. Ayrıca bkz. Ekler aş., s. 272.",
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 130 (§11) / GAS VIII, TR s. 119, PDF s. 137 · özgün s. 130–131 (§1) / GAS VIII, TR s. 119, PDF s. 137 · özgün s. 131 (§2) / GAS VIII, TR s. 119, PDF s. 137 · özgün s. 131 (§3)"
+    },
+    {
+      "no": 2,
+      "ad": "Kitâb el-Bahs",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. el-Bahs, İbnü'n-Nedîm, Ḳıfṭî ve Yâḳût'ta zikredilir, Ṣaġânî'nin bir kaynağıdır, ʿUbâb (bkz. I, 28) üç cüz halinde Kahire yazması, Dâr, Teymûr, luğa 138 (başṣı eksik, 65 vr., h. 1326, krş. Fihr. maht. I, 342).",
+      "nushalar": [
+        "Kahire yazması, Dâr, Teymûr, luğa 138 (başṣı eksik, 65 vr., h. 1326, krş. Fihr. maht. I, 342)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 120, PDF s. 138 · özgün s. 132 (§17)"
+    },
+    {
+      "no": 3,
+      "ad": "et-Tevsi a (fî kelâmi'l-ʿarab)",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "et-Tevsi a (fî kelâmi'l-ʿarab), bkz. Keşfü'ṭ-ṭunîn 507, 1406, alıntı bkz. Suyûṭî, Eşbâh I, 272 (krş. R. ʿAbdüttevvâb, İbnü's-Sikkît, K. el-Hurüf'un mukaddimesi, Kahire 1969, s. 21). Ayrıca bkz. Ekler aş., s. 272.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 120, PDF s. 138 · özgün s. 132 (§18)"
+    },
+    {
+      "no": 4,
+      "ad": "Kitâb ez-Zibric",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. ez-Zibric, İbnü'n-Nedîm ve üç diğer listede, İbn Sîde'nin kaynakları arasındadır, Muhaṣṣaş (bkz. I, 12).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§1)"
+    },
+    {
+      "no": 5,
+      "ad": "Kitâb en-Nevâdir",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "K. en-Nevâdir, günümüze ulaşmamıştır, bkz. GAS II, 88.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§2)"
+    },
+    {
+      "no": 6,
+      "ad": "Kitâb el-Elfaz",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. el-Elfaz , 157 bölümden oluşan bir eş anlamlılar kitabıdır, beş eser listesinde adı geçer (krş. İbn Ḫayr, Fihrist 329-330; P. Sbath: MIE 49/1946/8, no. 143), şunların kaynağıdır: Ezherî (bkz. I, 23); Ṣaġânî, Tekmile (bkz. I, 8); a.mlf., ʿUbâb (bkz. I, 28); Ḥubeyş et-Tiflisî (ö. 629/1232), Kânûnu'l-edeb (bkz. RAAD 50/1975/401); Aḥmed b. Yûsuf el-Fihrî (ö. 691/1292), Tuḥfetü'l-mecdi'ṣ-şarîh (bkz. RAAD 35/1960/542); Bağdâdî, Ḫizâne (bkz. I, 11). [133] Yazmalar: Fes, Karaviyyûn 365/80 (1. ve 3. cüz, 200 vr., h. 511'de okunmuştur, bkz. Liste de manuscrits 48, no. 204, krş. RAAD 33/1958/684-685; kat. Bel 98, no. 1244), bunun nüshası Kahire, Ma hedü'l-Mahṭûṭât, Rabat, Bibl. Gén., Hamzaviyye 27 (h. 607, krş. M. el-Mennûnî: Tiṭvân 8/1963/137), Paris 2432 (261 vr., h. 1200, krş. Vajda 255), Londra, India Off., Ar. 3225 (bkz. F. Krenkow: Islamica 7/1938/2).",
+      "nushalar": [
+        "Fes, Karaviyyûn 365/80 (1. ve 3. cüz, 200 vr., h. 511'de okunmuştur, bkz. Liste de manuscrits 48, no. 204, krş. RAAD 33/1958/684-685; kat. Bel 98, no. 1244), bunun nüshası Kahire, Ma hedü'l-Mahṭûṭât, Rabat, Bibl. Gén., Hamzaviyye 27 (h. 607, krş. M. el-Mennûnî: Tiṭvân 8/1963/137), Paris 2432 (261 vr., h. 1200, krş. Vajda 255), Londra, India Off., Ar. 3225 (bkz. F. Krenkow: Islamica 7/1938/2)."
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§4) / GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§5)"
+    },
+    {
+      "no": 7,
+      "ad": "Kitâb el-Eḍdâd",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. el-Eḍdâd, beş eser listesinde adı geçer (krş. İbn Ḫayr, Fihrist 382; P. Sbath: MIE 49/1946/7, no. 124), Ebû ʿUbeyde ve el-Eṣma î'den alıntılarla birlikte, tahminen her ikisinin aynı isimli eserlerinden. Yazmalar: Reisülküttap 875 (43 vr., h. 8. yy., krş. O. Rescher: MFO 5/1912/509), B. Vehbi 1947 (6 vr., h. 13. yy.); nşr. A. Haffner, Drei arabische Quellenwerke über die Addād (Talätat kutub fil-addād), Beyrut 1912, s. 163-220. Ayrıca bkz. Ekler aş., s. 272. Yüksek ihtimalle Viyana yazması 355/6 (139ª-149ᵇ, h. 4. yy.) bu eserin başka bir reaksiyonunu içermektedir, bkz. R. Abdel-Tawab, Das Kitāb al-Garib al-Muşannaf ..., Heppenheim 1962, s. 94; a.mlf., K. el-Eḍdâd li'l-Eṣmaʿî leyse li'l-Eṣmaʿî: el-Mektebe (Müs̱ennâ) no. 55 (1966). Yazmadaki bir veri nedeniyle el-Eṣmaʿî'ye ait bir eser olarak A. Haffner tarafından edisyonu yapılmıştır, a.g.c., s. 5-70. Başka eddâd' a dair kitaplarla karşılaştırması için bunun içerisinden yapılan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşüş fikhı'l-luğa el-ʿarabiyye, c. II, Beyrut 1971, s. 193-201.",
+      "nushalar": [
+        "Reisülküttap 875 (43 vr., h. 8. yy., krş. O. Rescher: MFO 5/1912/509), B. Vehbi 1947 (6 vr., h. 13. yy.)"
+      ],
+      "nesir_tercume": "nşr. A. Haffner, Drei arabische Quellenwerke über die Addād (Talätat kutub fil-addād), Beyrut 1912, s. 163-220. Ayrıca bkz. Ekler aş., s. 272. Yüksek ihtimalle Viyana yazması 355/6 (139ª-149ᵇ, h. 4. yy.) bu eserin başka bir reaksiyonunu içermektedir, bkz. R. Abdel-Tawab, Das Kitāb al-Garib al-Muşannaf ..., Heppenheim 1962, s. 94; a.mlf., K. el-Eḍdâd li'l-Eṣmaʿî leyse li'l-Eṣmaʿî: el-Mektebe (Müs̱ennâ) no. 55 (1966). Yazmadaki bir veri nedeniyle el-Eṣmaʿî'ye ait bir eser olarak A. Haffner tarafından edisyonu yapılmıştır, a.g.c., s. 5-70. Başka eddâd' a dair kitaplarla karşılaştırması için bunun içerisinden yapılan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşüş fikhı'l-luğa el-ʿarabiyye, c. II, Beyrut 1971, s. 193-201.",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§8) / GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§9)"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâb el-Kalb ve'l-ibdâl",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. el-Kalb ve'l-ibdâl, dört eser listesinde adı verilir (ayrıca bkz. İbn Cinnî, Haşâ'iş II, 88; İbn Ḫayr, Fihrist 381); Ezherî (bkz. I, 23) ve Ṣaġânî'nin, Tekmile (bkz. I, mukaddime, s. 8) ve ʿUbâb (bkz. I, 28) kaynakları arasındadır, alıntılar için bkz. Cevheri (II) 891, 911, (III) 998, (V) 2005; Bekrî, Muʿcem 543 (K. fi'l-Ibdâl); İbn ʿUşfûr, Mumti ' 616; Ḫizâne (bkz. Meymenî, İḳlîd 83); Suyûṭî, Müzhir (bkz. İndeks II, 638: K el-İbdâl). Ebû ʿUbeyde ve el-Eṣmaʿî'den de alıntılar vardır. Bunlar tahminen aynı adı taşıyan eserlerindendir. Yazmalar: Laleli 1903/2 (24ª-76ᵇ, h. 7. yy., krş. O. Rescher: MO 7/1913/104; Fihr. maht. I, 364); Selimağa 893/3 (158ª-190ᵇ, h. 1114, krş. O. Rescher: ZDMG 68/1914/57), Yeni Cami 1195/3 (110ª-147ᵇ, h. 505, bkz. Fihr. maht. I, 364), Milano, Ambrosiana X 95 (83 vr., eksik, h. 900 civarında, bkz. kat. Löfgren/Traini I, 155, no. 289, krş. RIMA 3/1957/347); Laleli yazması üzerinden nşr. A. Haffner, Texte zur arabischen Lexikographie (al-Kanz al-lugawi fil-lasan al-'arabi), Leipzig 1905, s. 3-65, başka filologların buna paralel metinleriyle karşılaştırmalı olarak alıntı, pasajlar es-Seyyid Y. Bekr'de, a.g.e., s. 273-302.",
+      "nushalar": [
+        "Laleli 1903/2 (24ª-76ᵇ, h. 7. yy., krş. O. Rescher: MO 7/1913/104; Fihr. maht. I, 364); Selimağa 893/3 (158ª-190ᵇ, h. 1114, krş. O. Rescher: ZDMG 68/1914/57), Yeni Cami 1195/3 (110ª-147ᵇ, h. 505, bkz. Fihr. maht. I, 364), Milano, Ambrosiana X 95 (83 vr., eksik, h. 900 civarında, bkz. kat. Löfgren/Traini I, 155, no. 289, krş. RIMA 3/1957/347); Laleli yazması üzerinden nşr. A. Haffner, Texte zur arabischen Lexikographie (al-Kanz al-lugawi fil-lasan al-'arabi), Leipzig 1905, s. 3-65, başka filologların buna paralel metinleriyle karşılaştırmalı olarak alıntı, pasajlar es-Seyyid Y. Bekr'de, a.g.e., s. 273-302."
+      ],
+      "nesir_tercume": "nşr. A. Haffner, Texte zur arabischen Lexikographie (al-Kanz al-lugawi fil-lasan al-'arabi), Leipzig 1905, s. 3-65, başka filologların buna paralel metinleriyle karşılaştırmalı olarak alıntı, pasajlar es-Seyyid Y. Bekr'de, a.g.e., s. 273-302.",
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§10) / GAS VIII, TR s. 122, PDF s. 140 · özgün s. 133 (§1)"
+    },
+    {
+      "no": 9,
+      "ad": "el-Müsennâ ve’l-mükennâ ve’l-mübennâ ve’l-muvâhâ ve’l-müşbeh ve’l-münhal",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Müs̱ennâ ve'l-mükennâ ve'l-mübennâ' ve'l-muvâhâ ve'l-müşbeh ve'lmünhal (eser bu adıyla Suyûṭî' de, Müzhir II, 191), İbnü'n-Nedîm tarafından zikredilir, Ṣaġânî, Tekmile (okz. 1, mukaddime, s. 8), Aḥmed b. Yüsuf el-Fihri nin (ö. 691/1292), Tuhfat al-mağd aş-şarih šarh K. al-Faşih (bkz. RAAD 35/1960/542) kaynakları arasındadır, ayrıca İbn Sîde'nin, Muhaṣṣaş (bkz. I, 12, ilgili bölüm XIII, 169-222) ve Suyûṭî'nin, Müzhir (bkz. İndeks II, 648) kaynaklarındandır, Ebû Aḥmed el-ʿAskerî'nin eleştirisi, Taṣhif 181. İbn Sîde ve Suyûṭi' deki (bölüm başlıkları da verilmektedir) alıntılara göre, isim kalıpları hakkındaki cüz, Bâbü'l-bedîhe (bkz. Muhaṣṣaş XIII, 221- 222; Müzhir I, 530-531) bölümleriyle birlikte bir Bâb zû bölümü içerir (bkz. Muhaṣṣaş XIII, 220, alıntılar 221'den itibaren; Müzhir I, 530). İkili kalıplar hakkındaki cüzlerde şu başlıklar vardır: Bâb mâ câ'e müşennen mine'l-esmâʾ (Muhaṣṣaş XIII, 223-226'da geniş kapsamlı olarak şevâhid ile de birlikte, Müzhir II, 173-182'de ise bütün bölüm özet biçimde ve şevahid olmaksızın), Bab el-ismeyn yağlubu ehadühüma alâ şahibihi (bkz. aşağıda), Bâb mâ câ'e müsennen mine'l-esmâ li ttifâki'l-ismeyn (Muhaṣṣaş XIII, 229; Müzhir II, 187), (Bâb) mimmâ câ'e müsennen mimmâ hüve (şıfat) lakab leyse bi ism (Muhaṣṣaş XIII, 230; Müzhir II, 188-189), Bâb mâ câ'e mecmû an ve innemâ hüve isnani ev vahid fi'l-aşl (bkz. aşağıda). Kitabın diğer cüzleri şöyle başlıklar içermektedir (takribi olarak): Bâb el-mecmü' ʿale'ł-tağlib (bkz. Müzhir II, 204), Bâb el-elfaz elleti tukâlü li l-meçhûl (a.e., s. 244), Bâb eymâni'l-ʿarab (a.e., s. 261-262), \"vav\" ile başlayan sıradan yemin kalıplarının istisnaları hakkında bir bölüm (a.e., s. 262-263) ve Bâb mâ yüd'â bihî ʿalayhi? (a.e., s. 263-270). Kesin olarak bu kitaptan iki, belki de dört bölüm günümüze ulaşmıştır: 1. - Bâb hurûfin teka'u müste ʿâreten, 2. - Bāb el- ḥurûf elletî cevvezethe'l-ʿarab ev ğaliṭat fihâ, 3. - Bâb el-ismeyn yağlübü ehadühümâ ʿalâ ṣâhibihî ve 4. - Bâb mâ câ'a mecmû' an ve innemâ hüve isnâni ev vâhid fi'l-aṣl, Reisülküttap yazması 879/4 (100ª-102ᵇ, h. 11. yy.), bundan bir nüsha Kahire, Üniversite 22967, bunun sureti Kahire, Dâr, luğa 6 ş/3 (vr. 17-19, eş-Şankîṭî nüshası h. 1292), a.e., Teymûr, luğa 332/3 (vr. 38-48, h. 1328); K. el-Ḥurûf elleti yütekellemü bihâfi ğayri mevdi hâ adıyla nşr. R. ʿAbdüttevvâb, Kahire 1969.",
+      "nushalar": [],
+      "nesir_tercume": "nşr. R. ʿAbdüttevvâb, Kahire 1969.",
+      "gas": "GAS VIII, TR s. 122, PDF s. 140 · özgün s. 134 (§3) / GAS VIII, TR s. 122, PDF s. 140 · özgün s. 134 (§4)"
+    },
+    {
+      "no": 10,
+      "ad": "Mecâzü mâ câ’e fi’ş-şi‘r ve hurrife an cihetihî",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "Mecâzü mâ câ'e fi'ş-şiʿr ve hurrife ʿan cihetihî (İbn Ḳâḍî Şühbe, Ṭabakât' ta bu şekilde) veya Mâ câ'e fi'ş-şiʿr ve mâ hurrife ʿan cihetihî (Ḳıfṭî). Belki de Reisülküttap 879/4'ün dört bölümünün ilk iki bölümü buradan gelmektedir (bkz. yk. No 4 - ).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 134 (§1)"
+    },
+    {
+      "no": 11,
+      "ad": "Kitâb el-Ecnâs",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Ecnâs, \"büyük bir kitap\" (İbnü'n-Nedîm), dört listede adı geçer, el-Ḫaṭîb el-İskâfi'ye ait Mecâlis' in sonunda yer alan bir alıntı muhtemelen buradandır, Köprülü 209, vr. 124°.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 134 (§2)"
+    },
+    {
+      "no": 12,
+      "ad": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma ʿnâhu",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. Mâ ittefeka lafzuhû ve ihtelefe ma ʿnâhu, sadece Necâṣi' de. [135]",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 134–135 (§3)"
+    },
+    {
+      "no": 13,
+      "ad": "Kitâb el-Aṣvât",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Aṣvât, Ḳıfṭî, Necâṣî ve İbn Ḫallikân tarafından zikredilir (ayrıca bkz. İbn Ḫayr, Fihrist 382), İbn Sîde'nin kaynaklarından biridir, Muhaṣṣaş (bkz. I, 12), alıntılar bkz. Suyûṭî, Müzhir (İndeks II, 638).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§4)"
+    },
+    {
+      "no": 14,
+      "ad": "Kitâb el-Emsâl",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Emsâl, İbnü'n-Nedîm, Yâḳût ve İbn Ḫallikân tarafından zikredilir, 7./13. yy.'da Halep'teki bir kütüphanede bulunuyordu (bkz. P. Sbath: MIE 49/1946/8, no. 153), alıntılar el-Meydânî' de (bkz. ʿA. et-Tikrîtî: Mevrid 3,⅔/1974/106-107), ayrıca Eğ., ed. Brünnow, XXI, 189-190, 192-193, 203-204; Ḥamza el-İṣfahânî, ed-Dürretü ʿl-fâhira 152, 244, 507 (burada eserin adı verilmiş), 546; Bekrî, Faşlü'l-makâl, Beyrut 1971, s. 108, 336, krş. Zeccâcî, Mecâlis 49, ayrıca bkz. Sellheim, Sprichwörter 112.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§6)"
+    },
+    {
+      "no": 15,
+      "ad": "Kitâb ed-Du á",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. ed-Du á , alıntı el-Bekrî, a.g.e., s. 80, bekli de ona ait K. el-Müsânnâ'nın ilgili bölümü (bkz. yukarıda).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§7)"
+    },
+    {
+      "no": 16,
+      "ad": "Kitâb el-Ebnâ",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Ebnâ alıntı bkz. Bekrî, Muʿcem 917, belki de keza K. el-Müs̱ennâ dan (bkz. yukarıda).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§8)"
+    },
+    {
+      "no": 17,
+      "ad": "Kitâb Halk el-insân",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. Halk el-insân, İspanya'da biliniyordu (bkz. İbn Ḫayr, Fihrist 382), alıntı bkz. İbnü's-Sîd, İktidâb 145.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§10)"
+    },
+    {
+      "no": 18,
+      "ad": "Kitâb el-Fark",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Fark, İbnü'n-Nedîm ve üç diğer listede adı verilir, İspanya'da biliniyordu (bkz. İbn Ḫayr, a.g.y.). İbn Sîde, Muhaṣṣaş (bkz. I, 12), Ṣaġânî, Tekmile (bkz. 1. cüz, mukaddime, s. 8) ve ʿUbâb (bkz. I, 28) ve Cevâlikî'nin, Mu'arreb (bkz. ör. s. 301) kaynakları arasındadır:",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§11)"
+    },
+    {
+      "no": 19,
+      "ad": "Kitâb el-Vuḥûş",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Vuḥûş, Necâṣî, Yâḳût, Ḳıfṭî ve İbn Ḫallikân'da zikredilir, 7./13. yy.' da Halep'teki bir kütüphanede bulunuyordu (P. Sbath: MIE 49/1946/50, no. 904), muhtemel alıntılar Demîri' de, Ḥayevân (bkz. J. De Somogyi: JA 213/1928/17.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§12)"
+    },
+    {
+      "no": 20,
+      "ad": "Kitâb el-İbil",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. el-İbil, İbnü'n-Nedîm ve üç diğer listededir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§13)"
+    },
+    {
+      "no": 21,
+      "ad": "Kitâb el-Haşerât",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Haşerât, Yâḳût, Ḳıfṭî ve İbn Ḫallikân zikredilir, 7./13. yy.'da Halep'teki bir kütüphanede bulunuyordu (bkz. P. Sbath, a.g.e., s. 17, no. 313).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§14)"
+    },
+    {
+      "no": 22,
+      "ad": "Kitâb eṭ-Ṭayr",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. eṭ-Ṭayr, Necâṣî tarafından zikredilir; Bağdâdî, Hediyye II, 537'de belki sehven, bir K. Mantık eṭ-ṭayr zikredilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§15)"
+    },
+    {
+      "no": 23,
+      "ad": "Kitâb en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât)",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât), beş listede adı geçer, İspanya'da biliniyordu (bkz. İbn Ḫayr, Fihrist 382), 7./13. yy.'da Halep'teki bir kütüphanede mevcuttu (bkz. P. Sbath, a.g.e., s. 48, no. 869), alıntılar bkz. GAS IV, 335. Kûfeli filolog Ebû Yûsuf Yaʿḳûb b. İsḥâḳ (ö. 244/858, bkz. GAS II), İbnü'n-Nedîm (s. 73) tarafından K. en-Nebât ve'ş-şecer adlı bir eserin müellifi olarak zikredilmektedir. Botanik eserleri ve sözlüklerdeki alıntılar İBNÜ'S-SİKKÎT'in kitabının çok kapsamlı olduğu izlenimi vermektedir; örneğin İBN SÎDEH'in K. el-Muhaṣṣaş adlı eserinin 10., 11. ve 12. ciltlerinde 200'den fazla atıf günümüze ulaşmıştır. İB- NÜ'S-SİKKÎT'teki bitki tasvirlerinin güzelliğini vurgulayan SILBER- BERG'e' göre EBÛ HANÎFE ed-Dîneverî'nin (bkz. aş., s. 338) botanik alanındaki baş hocasıdır. ʿALÎ b. HAMZA el-BAŞRÎ (bkz. GAS II) İBNÜ'S-SİKKÎT'e botanikte EBÛ HANÎFE'den daha üstün bir yer SEZ vermektedir*.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§16) / GAS IV, TR s. 300, PDF s. 314 · özgün s. 335 (§2) / GAS IV, TR s. 300, PDF s. 314 · özgün s. 335 (§3)"
+    },
+    {
+      "no": 24,
+      "ad": "Kitâb es-Serc ve'l-licâm",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. es-Serc ve'l-licâm, İbnü'n-Nedîm ve üç diğer listede yer alır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§17)"
+    },
+    {
+      "no": 25,
+      "ad": "Kitâb el-Envâʾ",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Envâʾ, İbn Ḳâḍî Şühbe ve Bağdâdî, Hediyye II, 537, alıntılar için bkz. GAS VII, 347.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§18)"
+    },
+    {
+      "no": 26,
+      "ad": "Kitâb el-Eyyâm ve'l-leyâlî",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Eyyâm ve'l-leyâlî, İbnü'n-Nedîm ve Yâḳût'ta zikredilir, 7./13. yy.'da Halep'teki bir kütüphanededir (bkz. P. Sbath, a.g.e., s. 10, no. 177), alıntılar bkz. GAS VII, 347.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§19)"
+    },
+    {
+      "no": 27,
+      "ad": "Kitâb el-Aradîn ve'l-cibâl ve'l-evdiye",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Aradîn ve'l-cibâl ve'l-evdiye, Necâṣî tarafından zikredilir, bkz Coğrafya bl. Muhtemelen bu eser en-Necâṣî (K. er-Ricâl, basım yeri belirsiz [İran] tarihsiz, s. 350) tarafından sözü edilen K. el-Aradîn ve'l-cibâl ve'l-evdiye adlı kitapla özdeştir (bkz. GAS VIII, 135). el-Bekrî adını vermediği kaynağı sıkça tekrarladığı üzere (Muʿcem, s. 308, 614, 619, 677, 830, 1207) müellif nüshasından kullanmıştır. Aynı şekilde K. el-Ebyât, K el-Ebdâl ve K. el-Ebnâ' gibi eserler de el-Bekrî'ye yapıtı için coğrafi malzeme sağlamıştır. İbnü's-Sikkît' in eserinin günümüze ulaşan kısımları, eserın guçlu taratının, kullanılan şahıt beyıtlerı oldugu yonunde bir intiba bırakır. Eserin muhteviyatının sadece topogratya konularından müteşekkil [13] olmadığı eldeki alıntılardan belli olmaktadır. Ulrich Thilo'nun', İbnü's-Sikkît'in verdiği bilgilerin sadece Arabistan'ın batısı ile alakalı olduğu ve dolayısıyla eserini kaleme alırken Medine ekolüne ait bir kitaptan istifade ettiği yönündeki görüşüne katılmıyorum. Örneğin İbnü's-Sikkît, hem Irak'ın kuzeyindeki Şa'rân dağından ve bu dağa dair iklim, flora ve fauna durumlarından (bkz. a.g.e., Y âküt III, 298) hem de Nil nehrini besleyen Kiryevn kolundan (a.g.e., IV, 271) bahsetmiştir. Mesafe ile bilgileri arada sırada mil (bkz. a.g.e., 1, 591) ya da fersah (Bekrî, Muʿcem 820) olarak vermiştir. Alintılar: Bekrî, Muʿcem, s. 91-92, 98, 141, 183, 195, 201, 215, 236, 247, 264, 308, 334, 337, 378, 396, 397, 398, 467, 543, 612, 619, 652, 677, 685, 716, 732, 750, 769,",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§20) / GAS XV, TR s. 11, PDF s. 25 · özgün s. 12–13 (§4) / GAS XV, TR s. 11, PDF s. 25 · özgün s. 13 (§5)"
+    },
+    {
+      "no": 28,
+      "ad": "Ġarîbü'l-Ḳurʾân",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "Ġarîbü'l-Ḳurʾân, erken dönem eser listelerinde bilinmemektedir, sadece Bağdâdî'de mevcuttur, Hediyye II, 536.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 124, PDF s. 142 · özgün s. 136 (§2)"
+    },
+    {
+      "no": 29,
+      "ad": "Kitâb el-Maḳṣûr ve'l-memdûd",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Maḳṣûr ve'l-memdûd, dört listede belirtilmiştir, Ezherî (bkz. I, 23) ve İbn Sîde'nin kaynağı, Muhaṣṣaş (bkz. I, 12, K. el-Medd ve'l-kaşr), alıntılar için bkz. Süyûṭî, Müzhir (indeks II, 649), diğer alıntılar için bkz. R. ʿAbdüttevvâb: Mecelletü Küll. el-Lugati'l-'Arabiyye (Riyad) 7/1977/80. Bu kitap muhtemelen R. el-Maḳṣûr ve'l-memdûd adıyla yazarı Ebû Yûsuf adı altında altında Medine'de bulunmaktadır, ʿÂrif Hikmet, nahv 73 (16 vr.), Riyad Üniversitesi'nde yer alan bir fotofilm (bkz. A. ʿA. Herîdî: RIMA 20,½/1974/55).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 126, PDF s. 142 · özgün s. 137 (§11) / GAS IX, TR s. 126, PDF s. 142 · özgün s. 137 (§12)"
+    },
+    {
+      "no": 30,
+      "ad": "Kitâb el-Müzekker ve'l-mü'ennes",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. el-Müzekker ve'l-mü'ennes, dört listede yer almaktadır, Ezherî' nin bir kaynağı (bkz. I, 23 K. et-Te'nîs ve'ł-tezkîr olarak), alıntılar için bkz. Bağdâdî, Ebyâtü'l-Muğni IV, 146-147, V, 242; a. mlf, Ḫizâne (Meymenî, İklid 100), buna dair bkz. N. M. Çetin: Şarkiyat mecm. 1/1956/93; R. ʿAbdüttevvâb, et-Tezkîr ve'-te'nîs fi'l-luga, Kahire 1967, s. 15.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 126, PDF s. 142 · özgün s. 137 (§14)"
+    },
+    {
+      "no": 31,
+      "ad": "Kitâb Fe'ale ve ef'ale",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. Fe'ale ve ef'ale, İbnü'n-Nedîm ve diğer üç listede yer almıştır, K. Fe'altü ve ef altü olarak Aḥmed b. Yûsuf el-Fihrî (ö. 691/1292) tarafından kendi eseri Tuh- Jetü l-mecdi'ş-şarîh fişerhi K. el-Faṣih içinde gösterilen bir kaynak (bkz. RAAD 35/1960/542).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 137 (§2)"
+    },
+    {
+      "no": 32,
+      "ad": "Kitâb et-Taşğir",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. et-Taşğir, Şâğānî' de gösterilen bir kaynak: Tekmile (bkz. 1, Giriş, S. 8) ve ʿUbâb (bkz. I, 28).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§3)"
+    },
+    {
+      "no": 33,
+      "ad": "Me‘âni’ş-şi‘ri’l-kebîr",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "K. Me ʿâni'ş-şiʿr, İbnü'n-Nedîm, Yâḳût, Ḳıfṭî, İbn Ḫallikân ve başkalarına göre (bkz. GAS II, 59) biri \"büyük\" ve biri \"küçük\" nüsha olarak mevcuttu. Bu kitap Ezherî, Tehẕîb (bkz. GAS I, 23), eṣ-Ṣaġânî, Tekmile (bkz. I, Giriş, s. 8) ve İbn Sîde, Muhaṣṣaş (bkz. GAS I, 12) için kullanılan kaynaklardan biri idi. İspanya'da Me ʿâni'l-ebyât adı altında biliniyordu (bkz. İbn Ḫayr, Fihrist s. 382) ve büyük bir ihtimalle Beki'nin (Muʿcem, s. 337, 396-397, 786, 1001, 1189 - burada tam başlıkla) içinde alıntı yaptığı ve Ḫizânetü'l-edeb (I, 9) adlı eserin kaynaklarından biri olan (alıntılar için bkz. Meymenî, İklid, s. 1) K. Ebyât el-me ʿânî adlı eser ile aynıdır. Ebyâtü'l-me ʿânî başlığı altında Bağdâdî, [304] Ebyâtï'l-Muğnî V, 242, VI, 109'da alıntılanmıştır. 13. - K. Me ʿâni'ş-şiʿri'l-kebîr ve K. Me âni'ṣ-ṣi'ri'ṣ-şagir, Ya'küb b. İsḥâḳ İbnü's-Sikkît (ö. 244/858 civarı) tarafından kaleme alındı, bkz. İbnü'n-Nedîm 73; ilki K. el-Me ʿâni'l-kebîr başlığı altında el-Ḳālî tarafından (Emâlî II, 279) alıntılanıyor, el-Ḳālî'nin İspanya'ya getirdiği K. Me ʿâni'l-ebyât (bkz. İbn Ḫayr, Fihrist 382) ve Ḫizâne'de defalarca alıntılanan K. Ebyâti'l-me ʿânî (bkz. Meymenî, İklid 1) ile belki aynıdır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303–304 (§2) / GAS II, TR s. 57, PDF s. 73 · özgün s. 59 (§1)"
+    },
+    {
+      "no": 34,
+      "ad": "Ṭabakâtü 'ş-şuʿarâ",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Ṭabakâtü 'ş-şuʿarâ, sadece İbn Ḳâḍî Şühbe (yazma nüsha) tarafından belirtilmektedir, bkz. R. ʿAbdüttevvâb, a.g.e., s. 24.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 304 (§4)"
+    },
+    {
+      "no": 35,
+      "ad": "Me‘âni’ş-şi‘ri’s-sagîr",
+      "alan": "Şiir",
+      "statu": "Şüpheli",
+      "ozet": "K. Me ʿâni'ş-şiʿri'l-kebîr ve K. Me âni'ṣ-ṣi'ri'ṣ-şagir, Ya'küb b. İsḥâḳ İbnü's-Sikkît (ö. 244/858 civarı) tarafından kaleme alındı, bkz. İbnü'n-Nedîm 73; ilki K. el-Me ʿâni'l-kebîr başlığı altında el-Ḳālî tarafından (Emâlî II, 279) alıntılanıyor, el-Ḳālî'nin İspanya'ya getirdiği K. Me ʿâni'l-ebyât (bkz. İbn Ḫayr, Fihrist 382) ve Ḫizâne'de defalarca alıntılanan K. Ebyâti'l-me ʿânî (bkz. Meymenî, İklid 1) ile belki aynıdır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, TR s. 57, PDF s. 73 · özgün s. 59 (§1)"
+    },
+    {
+      "no": 36,
+      "ad": "Serikātü’ş-şuarâ ve mâ tevâredû aleyhi",
+      "alan": "Şiir",
+      "statu": "Şüpheli",
+      "ozet": "K. Serikāti ş-şuʿarâʾ ve mâ tevâredû (varyasyonu ittefeku) ʿaleyhi, Ya'küb b. İsḥâḳ İbnü's-Sikkît (ö. 244/858 civarı) tarafından kaleme alındı, bkz. İbnü'n-Nedîm 73; 7./13. yy.'da Halep'te hâlâ biliniyordu (bkz. P. Sbath, MIE 49/1946/28, no. 508).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, TR s. 62, PDF s. 78 · özgün s. 64 (§7)"
+    },
+    {
+      "no": 37,
+      "ad": "Kitâbü’l-Ebyât",
+      "alan": "Şiir",
+      "statu": "İktibas",
+      "ozet": "K. el-Ebyât, Ya'küb b. İsḥâḳ İbnü's-Sikkît (ö. 243/857) tarafından kaleme alındı, Bekrî, Muʿcem 396'da alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, TR s. 91, PDF s. 107 · özgün s. 91 (§9)"
+    },
+    {
+      "no": 38,
+      "ad": "Tashîf üzerine eser (nispeti ihtimalli)",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "[^1] Bir taşhîfkitabı da yazmış gibi görünmektedir, bkz. el-Muʿâfâ b. Zekeriyyâʾ en-Nehrevânî (ö. 390/1000), K. el-Celis eş-şâlih (bkz. GAS I, 523, XVII, 144), Hds. Ẓâhiriyye (H. el-Câsir, Luğde el-İṣfahânî, Bilâdü'l-ʿarab adlı eserin girişi, Riyad 1968, s. 44).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 303 (§5)"
+    },
+    {
+      "no": 39,
+      "ad": "Muallakāt şerhi",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "İbn Kādî Şühbe ve İsmâil el-Bağdâdî, Muallakāt üzerine yorumlarını kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 40,
+      "ad": "Nâbiġa ez-Zübyânî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: bkz. GAS II, 112, 113.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 41,
+      "ad": "Ṭarafa divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 117.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 42,
+      "ad": "Züheyr b. Ebû Sülmâ divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 120.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 43,
+      "ad": "İmrulkays divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 124.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 44,
+      "ad": "Lebîd b. Rebî a divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 127.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 45,
+      "ad": "Amr b. Külsûm divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 128.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 46,
+      "ad": "Ḥâris̱ b. Hillize divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 129.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 47,
+      "ad": "el-Aʿşâ Meymûn divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 132.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 48,
+      "ad": "Süleyk b. es-Süleke divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 140.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 49,
+      "ad": "ʿUrve b. el-Verd divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 142.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 50,
+      "ad": "el-Kattâl el-Kilâbî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: İbn Ḳâḍî Şühbe, Ṭabaḳât ve Bağdâdî, Hediyye II, 536'ya göre; bkz. R. ʿAbdüttevvâb, a.g.e., s. 24, GAS II, 144'e ilave.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 51,
+      "ad": "Mühelhil divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 149.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 52,
+      "ad": "ʿAmr b. Kamî a divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: İbn Ḳâḍî Şühbe ve Bağdâdî, Hediyye II, 536'ye göre; bkz. R. ʿAbdüttevvâb, a.g.e., s. 24, GAS II, 153'e ilave.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 53,
+      "ad": "Ebû Dü âd el-İyâdî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 168.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 54,
+      "ad": "Evs b. Ḥacer divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 172.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 55,
+      "ad": "Aʿşâ Bâhile divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 187.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 56,
+      "ad": "Selâme b. Cendel divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 193. Nispet ihtimallidir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 57,
+      "ad": "İbn Ahmar el-Bâhilî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 196.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 58,
+      "ad": "Süheym b. Vesîl er-Riyâhî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 203.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 59,
+      "ad": "Ṭufeyl el-Ganevî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 211.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 60,
+      "ad": "Bişr b. Ebû Ḥâzim divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 212.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 61,
+      "ad": "el-Hutay'a divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 237, 238.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 62,
+      "ad": "Müzerrid divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 241.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 63,
+      "ad": "ʿAbbâs b. Mirdâs divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 243.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 64,
+      "ad": "ʿÂmir b. eṭ-Ṭufeyl divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 245.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 65,
+      "ad": "en-Nâbiġa el-Caʿdî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 246.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 66,
+      "ad": "Ḥumeyd b. Sevr divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 248.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 67,
+      "ad": "İbn Mukbil divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 249.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 68,
+      "ad": "Ḳays b. el-Ḥaṭîm divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 286.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 69,
+      "ad": "Hassan b. S̱âbit divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 291.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 70,
+      "ad": "Ebû Mihcen es-Sakafî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 301.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 71,
+      "ad": "el-Ḫansâʾ divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 313.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 72,
+      "ad": "el-Ahṭal divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 319.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 73,
+      "ad": "Ḥumeyd el-Erkat divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 333.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 74,
+      "ad": "el-Kümeyt divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 348.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 75,
+      "ad": "Ebü'n-Necm el-'İclî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: bkz. Zübeydî, Ṭabaḳât, s. 223; Ḳıfṭî, İnbâh IV, 54, GAS II, 371'e ilave.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 76,
+      "ad": "eṭ-Ṭirimmâh divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 371.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 77,
+      "ad": "Cerîr divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 358.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 78,
+      "ad": "el-Ferezdaḳ divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 362.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 79,
+      "ad": "el-Baʿîs̱ el-Mücâṣiî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: bkz. Bekrî, Muʿcem, s. 1340, GAS II, 364'e ilave.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 80,
+      "ad": "Küşeyyir ʿAzze divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 409.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)"
+    },
+    {
+      "no": 81,
+      "ad": "Câmiʿ b. Murhiye el-Kilâbî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 413.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303 (§1)"
+    },
+    {
+      "no": 82,
+      "ad": "ʿUmer b. Ebû Rebí a divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: İbn Ḳâḍî Şühbe, Ṭabaḳât ve Bağdâdî, Hediyye II, 536'ya göre; bkz. R. ʿAbdüttevvâb, a.g.e., s. 24, GAS II, 416'ya ilave.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303 (§1)"
+    },
+    {
+      "no": 83,
+      "ad": "Ebû Vecze es-Sülemî divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 429.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303 (§1)"
+    },
+    {
+      "no": 84,
+      "ad": "İbn Herme divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 445.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303 (§1)"
+    },
+    {
+      "no": 85,
+      "ad": "Ebû Nüvâs divanı üzerine çalışma",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin bu şairin divanını İbnü’s-Sikkît’in düzenlediği veya yorumladığı derlemeler arasında anar. İlgili kaynak kaydı: GAS II, 546.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303 (§1)"
+    }
+  ],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "GAS biyografisinin kaynak listesi",
+        "nitelik": "GAS’ta topluca verilen bibliyografya",
+        "bilgi": "[130]Ebü'ṭ-Ṭayyib, Merâtib, 95-96; Zübeydî 221-223; İbnü'n-Nedîm 72-73; Merzübânî, Muḳtebes 319-320; Tenûḫî, Târîḫu'l-ʿulemâʾ 87ª; Enbârî, Nüzhe' 238-241, 2122-124; Târîḫu Bağdâd XIV, 273-274; Necâṣî, Ricâl 349-350; İbn Ḫallikân II, 408- 411; Yâḳût, İrşâd ʿVII, 300-302, ?XX, 50-52; Ḳıfṭî, İnbâh IV, 50-57; anon. filologlar kitabı Şehit Ali 2515/2, 228ª-230%; İbn Faḍlullâh, Mesâlik IV, s. 231-233; İbn Ḳâḍî Şühbe yazması, s. 542-544; Suyûṭî, Buğye 418-419. - Flügel, Gramm. Schulen 158-161; Br. G I, 117, S I, 180-181; Rescher, Abriß II, 178-180; M. Ben Cheneb: EI, ʿII, 445, ayrica bkz. a.y. ?III, 940-941; Ziriklî IX, 255; Keḥḥâle XIII, 243-244; R. ʿAbdüttevvâb, K. el-Hurüf,un mukaddimesi, Kahire 1969; M. T. İbrâhîm, İbnüs-Sikkît el-luğavi, Bağdat 1969 (bkz. Mevrid 7,1/1978/265.",
+        "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 130 (§8)"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Islâhu’l-mantık",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. A. M. Şâkir ve ʿA. M. Hârûn, Kahire 1949, 21956, buna dair bkz. B. Lewin: Oriens 3/1950/325-328, başka filologların buna paralel metinleriyle karşılaştırmalı olarak bundan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşûş khi'l-luğa el-ʿarabiyye, c. I, Beyrut 1970, s. 378-388. Ayrıca bkz. Ekler aş., s. 272.",
+        "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 130 (§11) / GAS VIII, TR s. 119, PDF s. 137 · özgün s. 130–131 (§1) / GAS VIII, TR s. 119, PDF s. 137 · özgün s. 131 (§2) / GAS VIII, TR s. 119, PDF s. 137 · özgün s. 131 (§3)"
+      },
+      {
+        "eser": "Kitâb el-Eḍdâd",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. A. Haffner, Drei arabische Quellenwerke über die Addād (Talätat kutub fil-addād), Beyrut 1912, s. 163-220. Ayrıca bkz. Ekler aş., s. 272. Yüksek ihtimalle Viyana yazması 355/6 (139ª-149ᵇ, h. 4. yy.) bu eserin başka bir reaksiyonunu içermektedir, bkz. R. Abdel-Tawab, Das Kitāb al-Garib al-Muşannaf ..., Heppenheim 1962, s. 94; a.mlf., K. el-Eḍdâd li'l-Eṣmaʿî leyse li'l-Eṣmaʿî: el-Mektebe (Müs̱ennâ) no. 55 (1966). Yazmadaki bir veri nedeniyle el-Eṣmaʿî'ye ait bir eser olarak A. Haffner tarafından edisyonu yapılmıştır, a.g.c., s. 5-70. Başka eddâd' a dair kitaplarla karşılaştırması için bunun içerisinden yapılan alıntı pasajlar için bkz. es-Seyyid Y. Bekr, Nuşüş fikhı'l-luğa el-ʿarabiyye, c. II, Beyrut 1971, s. 193-201.",
+        "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§8) / GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§9)"
+      },
+      {
+        "eser": "Kitâb el-Kalb ve'l-ibdâl",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. A. Haffner, Texte zur arabischen Lexikographie (al-Kanz al-lugawi fil-lasan al-'arabi), Leipzig 1905, s. 3-65, başka filologların buna paralel metinleriyle karşılaştırmalı olarak alıntı, pasajlar es-Seyyid Y. Bekr'de, a.g.e., s. 273-302.",
+        "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§10) / GAS VIII, TR s. 122, PDF s. 140 · özgün s. 133 (§1)"
+      },
+      {
+        "eser": "el-Müsennâ ve’l-mükennâ ve’l-mübennâ ve’l-muvâhâ ve’l-müşbeh ve’l-münhal",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. R. ʿAbdüttevvâb, Kahire 1969.",
+        "gas": "GAS VIII, TR s. 122, PDF s. 140 · özgün s. 134 (§3) / GAS VIII, TR s. 122, PDF s. 140 · özgün s. 134 (§4)"
+      }
+    ],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Kök kalıplarını anlam farklarıyla öğretme",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Tertip bütün kitapta aynı değildir. İkinci kısım konu esasına döner.",
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§5)"
+    },
+    {
+      "baslik": "Şiirde ortak söyleyiş ve intihal",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Başlıkta tevâredû ve ittefekū biçimleri aktarılır.",
+      "gas": "GAS II, TR s. 62, PDF s. 78 · özgün s. 64 (§7)"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Biyografi"
+    },
+    {
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 129 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Öğrenim ve ölüm tarihi rivayetleri"
+    },
+    {
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 130 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Islâhu’l-mantık"
+    },
+    {
+      "gas": "GAS VIII, TR s. 119, PDF s. 137 · özgün s. 130–131 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Islâhu’l-mantık"
+    },
+    {
+      "gas": "GAS VIII, TR s. 119, PDF s. 137 · özgün s. 131 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Islâhu’l-mantık"
+    },
+    {
+      "gas": "GAS VIII, TR s. 119, PDF s. 137 · özgün s. 131 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Islâhu’l-mantık"
+    },
+    {
+      "gas": "GAS VIII, TR s. 120, PDF s. 138 · özgün s. 132 (§17)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Bahs"
+    },
+    {
+      "gas": "GAS VIII, TR s. 120, PDF s. 138 · özgün s. 132 (§18)",
+      "bolum": "Metin tanıkları",
+      "icerik": "et-Tevsi a (fî kelâmi'l-ʿarab)"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb ez-Zibric"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb en-Nevâdir"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 132 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Elfaz · Eş anlamlı kelimelerin konuya göre düzenlenmesi"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Elfaz"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Eḍdâd"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§9)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Eḍdâd"
+    },
+    {
+      "gas": "GAS VIII, TR s. 121, PDF s. 139 · özgün s. 133 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Kalb ve'l-ibdâl"
+    },
+    {
+      "gas": "GAS VIII, TR s. 122, PDF s. 140 · özgün s. 133 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Kalb ve'l-ibdâl"
+    },
+    {
+      "gas": "GAS VIII, TR s. 122, PDF s. 140 · özgün s. 134 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Müsennâ ve’l-mükennâ ve’l-mübennâ ve’l-muvâhâ ve’l-müşbeh ve’l-münhal"
+    },
+    {
+      "gas": "GAS VIII, TR s. 122, PDF s. 140 · özgün s. 134 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Müsennâ ve’l-mükennâ ve’l-mübennâ ve’l-muvâhâ ve’l-müşbeh ve’l-münhal"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 134 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Mecâzü mâ câ’e fi’ş-şi‘r ve hurrife an cihetihî"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 134 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Ecnâs"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 134–135 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma ʿnâhu"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Aṣvât"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Emsâl"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb ed-Du á"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Ebnâ"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Halk el-insân"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Fark"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§12)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Vuḥûş"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§13)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-İbil"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§14)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Haşerât"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§15)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb eṭ-Ṭayr"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§16)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât)"
+    },
+    {
+      "gas": "GAS IV, TR s. 300, PDF s. 314 · özgün s. 335 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât) · Bitki ve ağaç adlarının tasviri"
+    },
+    {
+      "gas": "GAS IV, TR s. 300, PDF s. 314 · özgün s. 335 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât)"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§17)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb es-Serc ve'l-licâm"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§18)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Envâʾ"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§19)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Eyyâm ve'l-leyâlî"
+    },
+    {
+      "gas": "GAS VIII, TR s. 123, PDF s. 141 · özgün s. 135 (§20)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Aradîn ve'l-cibâl ve'l-evdiye · Yer adlarının filolojik derlenmesi"
+    },
+    {
+      "gas": "GAS XV, TR s. 11, PDF s. 25 · özgün s. 12–13 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Aradîn ve'l-cibâl ve'l-evdiye · Coğrafi adların şiirle belgelenmesi"
+    },
+    {
+      "gas": "GAS XV, TR s. 11, PDF s. 25 · özgün s. 13 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Aradîn ve'l-cibâl ve'l-evdiye"
+    },
+    {
+      "gas": "GAS VIII, TR s. 124, PDF s. 142 · özgün s. 136 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Ġarîbü'l-Ḳurʾân"
+    },
+    {
+      "gas": "GAS IX, TR s. 126, PDF s. 142 · özgün s. 137 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Maḳṣûr ve'l-memdûd"
+    },
+    {
+      "gas": "GAS IX, TR s. 126, PDF s. 142 · özgün s. 137 (§12)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Maḳṣûr ve'l-memdûd"
+    },
+    {
+      "gas": "GAS IX, TR s. 126, PDF s. 142 · özgün s. 137 (§14)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Müzekker ve'l-mü'ennes"
+    },
+    {
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 137 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Fe'ale ve ef'ale"
+    },
+    {
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb et-Taşğir"
+    },
+    {
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303–304 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Me‘âni’ş-şi‘ri’l-kebîr"
+    },
+    {
+      "gas": "GAS II, TR s. 57, PDF s. 73 · özgün s. 59 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Me‘âni’ş-şi‘ri’l-kebîr · Me‘âni’ş-şi‘ri’s-sagîr · el-Kālî’nin iktibası"
+    },
+    {
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 304 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Ṭabakâtü 'ş-şuʿarâ"
+    },
+    {
+      "gas": "GAS II, TR s. 62, PDF s. 78 · özgün s. 64 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Serikātü’ş-şuarâ ve mâ tevâredû aleyhi · Şiirde ortak söyleyiş ve intihal"
+    },
+    {
+      "gas": "GAS II, TR s. 91, PDF s. 107 · özgün s. 91 (§9)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâbü’l-Ebyât"
+    },
+    {
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 303 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Tashîf üzerine eser (nispeti ihtimalli)"
+    },
+    {
+      "gas": "GAS XVI, TR s. 274, PDF s. 298 · özgün s. 302–303 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Muallakāt şerhi · Nâbiġa ez-Zübyânî divanı üzerine çalışma · Ṭarafa divanı üzerine çalışma · Züheyr b. Ebû Sülmâ divanı üzerine çalışma · İmrulkays divanı üzerine çalışma · Lebîd b. Rebî a divanı üzerine çalışma · Amr b. Külsûm divanı üzerine çalışma · Ḥâris̱ b. Hillize divanı üzerine çalışma · el-Aʿşâ Meymûn divanı üzerine çalışma · Süleyk b. es-Süleke divanı üzerine çalışma · ʿUrve b. el-Verd divanı üzerine çalışma · el-Kattâl el-Kilâbî divanı üzerine çalışma · Mühelhil divanı üzerine çalışma · ʿAmr b. Kamî a divanı üzerine çalışma · Ebû Dü âd el-İyâdî divanı üzerine çalışma · Evs b. Ḥacer divanı üzerine çalışma · Aʿşâ Bâhile divanı üzerine çalışma · Selâme b. Cendel divanı üzerine çalışma · İbn Ahmar el-Bâhilî divanı üzerine çalışma · Süheym b. Vesîl er-Riyâhî divanı üzerine çalışma · Ṭufeyl el-Ganevî divanı üzerine çalışma · Bişr b. Ebû Ḥâzim divanı üzerine çalışma · el-Hutay'a divanı üzerine çalışma · Müzerrid divanı üzerine çalışma · ʿAbbâs b. Mirdâs divanı üzerine çalışma · ʿÂmir b. eṭ-Ṭufeyl divanı üzerine çalışma · en-Nâbiġa el-Caʿdî divanı üzerine çalışma · Ḥumeyd b. Sevr divanı üzerine çalışma · İbn Mukbil divanı üzerine çalışma · Ḳays b. el-Ḥaṭîm divanı üzerine çalışma · Hassan b. S̱âbit divanı üzerine çalışma · Ebû Mihcen es-Sakafî divanı üzerine çalışma · el-Ḫansâʾ divanı üzerine çalışma · el-Ahṭal divanı üzerine çalışma · Ḥumeyd el-Erkat divanı üzerine çalışma · el-Kümeyt divanı üzerine çalışma · Ebü'n-Necm el-'İclî divanı üzerine çalışma · eṭ-Ṭirimmâh divanı üzerine çalışma · Cerîr divanı üzerine çalışma · el-Ferezdaḳ divanı üzerine çalışma · el-Baʿîs̱ el-Mücâṣiî divanı üzerine çalışma · Küşeyyir ʿAzze divanı üzerine çalışma · Eski şiirin rivayeti ve eleştirisi"
+    },
+    {
+      "gas": "GAS XVI, TR s. 275, PDF s. 299 · özgün s. 303 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Câmiʿ b. Murhiye el-Kilâbî divanı üzerine çalışma · ʿUmer b. Ebû Rebí a divanı üzerine çalışma · Ebû Vecze es-Sülemî divanı üzerine çalışma · İbn Herme divanı üzerine çalışma · Ebû Nüvâs divanı üzerine çalışma"
+    },
+    {
+      "gas": "GAS IX, TR s. 127, PDF s. 143 · özgün s. 138 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kök kalıplarını anlam farklarıyla öğretme"
+    },
+    {
+      "gas": "GAS VII, TR s. 304, PDF s. 324 · özgün s. 347 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Takvim ve hava bilgisi söz varlığı"
+    },
+    {
+      "gas": "GAS VIII, TR s. 118, PDF s. 136 · özgün s. 130 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Biyografik kaynaklar"
+    },
+    {
+      "gas": "GAS XV, TR s. 11, PDF s. 25 · özgün s. 12 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Coğrafya sözlüklerinin kaynağı"
+    },
+    {
+      "gas": "GAS XVII, TR s. 271, PDF s. 285 (§34)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kalb ve’l-ibdâl neşri"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Me‘âni’ş-şi‘ri’l-kebîr · Me‘âni’ş-şi‘ri’s-sagîr · el-Kālî’nin iktibası · Serikātü’ş-şuarâ ve mâ tevâredû aleyhi · Şiirde ortak söyleyiş ve intihal · Kitâbü’l-Ebyât"
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "ana",
+      "ozet": "Kitâb en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât) · Bitki ve ağaç adlarının tasviri"
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Takvim ve hava bilgisi söz varlığı"
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "ana",
+      "ozet": "Biyografi · Öğrenim ve ölüm tarihi rivayetleri · Islâhu’l-mantık · Kitâb el-Bahs · et-Tevsi a (fî kelâmi'l-ʿarab) · Kitâb ez-Zibric · Kitâb en-Nevâdir · Kitâb el-Elfaz · Eş anlamlı kelimelerin konuya göre düzenlenmesi · Kitâb el-Eḍdâd · Kitâb el-Kalb ve'l-ibdâl · el-Müsennâ ve’l-mükennâ ve’l-mübennâ ve’l-muvâhâ ve’l-müşbeh ve’l-münhal · Mecâzü mâ câ’e fi’ş-şi‘r ve hurrife an cihetihî · Kitâb el-Ecnâs · Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma ʿnâhu · Kitâb el-Aṣvât · Kitâb el-Emsâl · Kitâb ed-Du á · Kitâb el-Ebnâ · Kitâb Halk el-insân · Kitâb el-Fark · Kitâb el-Vuḥûş · Kitâb el-İbil · Kitâb el-Haşerât · Kitâb eṭ-Ṭayr · Kitâb en-Nebât ve'ş-şecer (eş-Şecer ve'n-nebât) · Kitâb es-Serc ve'l-licâm · Kitâb el-Envâʾ · Kitâb el-Eyyâm ve'l-leyâlî · Kitâb el-Aradîn ve'l-cibâl ve'l-evdiye · Yer adlarının filolojik derlenmesi · Ġarîbü'l-Ḳurʾân · Biyografik kaynaklar"
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "ana",
+      "ozet": "Kitâb el-Maḳṣûr ve'l-memdûd · Kitâb el-Müzekker ve'l-mü'ennes · Kitâb Fe'ale ve ef'ale · Kitâb et-Taşğir · Kök kalıplarını anlam farklarıyla öğretme"
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "ana",
+      "ozet": "Kitâb el-Aradîn ve'l-cibâl ve'l-evdiye · Coğrafi adların şiirle belgelenmesi · Coğrafya sözlüklerinin kaynağı"
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "Me‘âni’ş-şi‘ri’l-kebîr · Ṭabakâtü 'ş-şuʿarâ · Tashîf üzerine eser (nispeti ihtimalli) · Muallakāt şerhi · Nâbiġa ez-Zübyânî divanı üzerine çalışma · Ṭarafa divanı üzerine çalışma · Züheyr b. Ebû Sülmâ divanı üzerine çalışma · İmrulkays divanı üzerine çalışma · Lebîd b. Rebî a divanı üzerine çalışma · Amr b. Külsûm divanı üzerine çalışma · Ḥâris̱ b. Hillize divanı üzerine çalışma · el-Aʿşâ Meymûn divanı üzerine çalışma · Süleyk b. es-Süleke divanı üzerine çalışma · ʿUrve b. el-Verd divanı üzerine çalışma · el-Kattâl el-Kilâbî divanı üzerine çalışma · Mühelhil divanı üzerine çalışma · ʿAmr b. Kamî a divanı üzerine çalışma · Ebû Dü âd el-İyâdî divanı üzerine çalışma · Evs b. Ḥacer divanı üzerine çalışma · Aʿşâ Bâhile divanı üzerine çalışma · Selâme b. Cendel divanı üzerine çalışma · İbn Ahmar el-Bâhilî divanı üzerine çalışma · Süheym b. Vesîl er-Riyâhî divanı üzerine çalışma · Ṭufeyl el-Ganevî divanı üzerine çalışma · Bişr b. Ebû Ḥâzim divanı üzerine çalışma · el-Hutay'a divanı üzerine çalışma · Müzerrid divanı üzerine çalışma · ʿAbbâs b. Mirdâs divanı üzerine çalışma · ʿÂmir b. eṭ-Ṭufeyl divanı üzerine çalışma · en-Nâbiġa el-Caʿdî divanı üzerine çalışma · Ḥumeyd b. Sevr divanı üzerine çalışma · İbn Mukbil divanı üzerine çalışma · Ḳays b. el-Ḥaṭîm divanı üzerine çalışma · Hassan b. S̱âbit divanı üzerine çalışma · Ebû Mihcen es-Sakafî divanı üzerine çalışma · el-Ḫansâʾ divanı üzerine çalışma · el-Ahṭal divanı üzerine çalışma · Ḥumeyd el-Erkat divanı üzerine çalışma · el-Kümeyt divanı üzerine çalışma · Ebü'n-Necm el-'İclî divanı üzerine çalışma · eṭ-Ṭirimmâh divanı üzerine çalışma · Cerîr divanı üzerine çalışma · el-Ferezdaḳ divanı üzerine çalışma · el-Baʿîs̱ el-Mücâṣiî divanı üzerine çalışma · Küşeyyir ʿAzze divanı üzerine çalışma · Eski şiirin rivayeti ve eleştirisi · Câmiʿ b. Murhiye el-Kilâbî divanı üzerine çalışma · ʿUmer b. Ebû Rebí a divanı üzerine çalışma · Ebû Vecze es-Sülemî divanı üzerine çalışma · İbn Herme divanı üzerine çalışma · Ebû Nüvâs divanı üzerine çalışma"
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "el-Kalb ve’l-ibdâl neşri"
+    }
+  ]
+}

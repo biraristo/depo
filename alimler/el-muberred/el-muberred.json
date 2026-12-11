@@ -1,0 +1,1286 @@
+{
+  "id": "el-muberred",
+  "ad_kisa": "el-Müberred",
+  "ad_tam": "Ebü’l-Abbâs Muhammed b. Yezîd b. Abdülekber es-Sümâlî el-Ezdî",
+  "arapca_ad": "أبو العباس محمد بن يزيد بن عبد الأكبر الثمالي الأزدي",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "Abbâsî dönemi",
+  "yuzyil_hicri": 3,
+  "dogum": "210/825 (GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8))",
+  "vefat": "285/898, diğer rivayette 286 (GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8))",
+  "sehirler": [
+    "Basra",
+    "Sâmerrâ",
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Basra",
+      "bolge": "Irak",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)",
+      "not": "GAS biyografisindeki yer bilgisi."
+    },
+    "olum_yeri": {
+      "sehir": "Bağdat (muhtemel)",
+      "bolge": "Kaynakta ayrıca belirtilmemiş",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)",
+      "not": "Biyografideki ölüm yeri rivayeti."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Basra",
+        "bolge": "Irak",
+        "rol": "Biyografide kaydedilen faaliyet veya ikamet yeri",
+        "donem": "Abbâsî dönemi",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+      },
+      {
+        "sehir": "Sâmerrâ",
+        "bolge": "Irak",
+        "rol": "Biyografide kaydedilen faaliyet veya ikamet yeri",
+        "donem": "Abbâsî dönemi",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Biyografide kaydedilen faaliyet veya ikamet yeri",
+        "donem": "Abbâsî dönemi",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sehir": "Basra",
+        "bolge": "Irak",
+        "sira": 1,
+        "aciklama": "Biyografideki yolculuk sırası.",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+      },
+      {
+        "sehir": "Sâmerrâ",
+        "bolge": "Irak",
+        "sira": 2,
+        "aciklama": "Biyografideki yolculuk sırası.",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "sira": 3,
+        "aciklama": "Biyografideki yolculuk sırası.",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Nahiv",
+    "Sözlükbilim",
+    "Edebiyat"
+  ],
+  "epigraf_ozet": "Basralıların dilbilgisi görüşlerini ortak bir düzen içinde ele alıp Kûfelilerin ayrıldığı meseleleri görünür kıldı.",
+  "metodoloji_notu": "Madde GAS’ın Türkçe metninden hazırlanmıştır. PDF sayfası ve ilgili paragraf her kayıtta gösterilir. Eser fişlerinde GAS’ın nüsha, atıf ve nispet kayıtları korunmuştur. Sadece fihristte adı bilinen ve korunma durumu belirlenemeyen başlıklarda Şüpheli statüsü korunma durumunu belirtir. Kaynakta bildirilen bir ihtimal, kesin nispet sayılmamıştır.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Basra nahiv görüşlerinin sistemleştirilmesi",
+      "deger": "Nahiv",
+      "ozet": "Basralıların dilbilgisi görüşlerini ortak bir düzen içinde ele alıp Kûfelilerin ayrıldığı meseleleri görünür kıldı.",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+    },
+    {
+      "baslik": "Sîbeveyh’in delillerinin eleştirisi",
+      "deger": "Nahiv",
+      "ozet": "Önceki görüşleri tek tek sorgulayan reddiyeler kaleme aldı.",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§4)"
+    }
+  ],
+  "biyografi": [
+    "Basra’da doğdu. [[el-cahiz|el-Câhiz]], Ebû Hâtim es-Sicistânî ve Mâzinî’den ders aldı. 246/860’ta Sâmerrâ’ya giderek Mütevekkil’in çevresine katıldı. Halifenin ölümünden sonra Bağdat’a geçti. Öğrencileri arasında [[el-ahfes-el-asgar|el-Ahfeş el-Asgar]] ve İbnü’s-Serrâc bulunuyordu. (GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8))",
+    "Dil öğretimiyle edebiyat kuramı aynı meclislerde buluşuyordu. Ahmed b. el-Vâsik’in şiirle nesir arasında hangisinin daha beliğ olduğu yolundaki sorusuna cevap vermesi bunun belgelenebilen bir örneğidir. Münih ve Berlin’deki tanıklar soru ile cevabı birlikte aktarır. (GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§7))"
+  ],
+  "ilmi_sahsiyet": [
+    "Basralıların dilbilgisi görüşlerini ortak bir düzen içinde ele alıp Kûfelilerin ayrıldığı meseleleri görünür kıldı. Basra geleneğinin önceki birikimi biyografide açıkça belirtilir. (GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8))",
+    "Önceki görüşleri tek tek sorgulayan reddiyeler kaleme aldı. Sezgin daha sonra eleştirel eserlerinden birinden uzaklaşmış olabileceğini kaydeder. (GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§4))",
+    "el-Kâmil’de teşbihi hasen, mürekkeb, basît ve müfrat olmak üzere dört türde ele aldı. Sınıflama müellifin terimleriyle aktarılmıştır. (GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§5))",
+    "Ahmed b. el-Vâsik’in sorusuna verdiği cevapta şiir ve nesrin ifade değerini tartıştı. Soru Ahmed’e, cevap Müberred’e aittir. (GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§7))",
+    "Mevsim ve zaman bilgisiyle ilgili sözlük malzemesini el-Envâ ve’l-ezmine’de işledi. Kitabın içerik kapsamı sonraki alıntılardan izlenir. (GAS VII, TR s. 306, PDF s. 326 · özgün s. 350 (§4))",
+    "Aynı lafzın Kur’an’daki farklı anlamlarını müstakil bir eserde ele aldı. GAS I ve VIII’deki kayıtlar aynı başlığa tanıklık eder. (GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§6))",
+    "Kafiye adlarını ve bu adların türetildiği kelimeleri birlikte ele aldı. Başlığın verdiği program ile eldeki tanıkların kapsamı ayrıdır. (GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37–38 (§2))"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Basra nahiv görüşlerinin sistemleştirilmesi",
+      "alt_baslik": "Basra nahiv görüşlerinin sistemleştirilmesi",
+      "alan": "Nahiv",
+      "metin": "Basralıların dilbilgisi görüşlerini ortak bir düzen içinde ele alıp Kûfelilerin ayrıldığı meseleleri görünür kıldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Ebü'l-\"ʿAbbâs Muḥammed b. Yezîd b. ʿAbdül' ekber es-Sümâlî el-Ez- dî 210/825 yılında Basra'da doğmuştur. 246/860 yılında Samarra'ya Halife el-Mütevekkil'in yanına varmış; onun ölümünden sonra (h. 247) ise Bağdat'a gitmiştir. Görünüşe göre 285/898 (başkalarına göre h. 286) yılında ölene kadar yaşamını burada geçirmiştir. Hocaları arasında el-Câḥiẓ, Ebû Ḥâtim es-Sicistâni, Ebû ʿUs̱mân el-Mâzinî ve Ebü'l-Faḍl er-Riyâṣî vardır. Ondan ise el-Aḫfeş el-Aşgar, İbnü's-Serrâc, İbn Dürüsteveyh, Ebû İsḥâḳ ez-Zeccâc ve başkaları Ḳurʾân öğrenmiş ve dinlemişlerdir. el-Müberred eğlendirmeye dayalı edebiyat (bkz.), edebiyat tarihi (bkz.), sözlükbilim (bkz.) ve dilbilgisinin farklı konuları üzerine ellinin üzerinde eser yazmıştır. Dilbilgisi alanında Basralı seleflerinin kurallarını olduğu gibi kabul etmekle yetinmemiştir. Birkaç görüşünde Sîbeveyh'in dilbilgisi görüşlerine karşı çıkmıştır. Basralıların dilbilgisi konusundaki düşüncelerini bir ortak bakış açısı içinde özetleyen ve Küfelilerin bunlardan ayrılan görüşlerine karşıt olarak sunan ilk kişidir (krş. G. Weil, zu Anbări, Inṣāf 75). Bu yüzden Basralı geleneğin yaratıcısı sayılmıştır. Popülerliğini yazdığı geniş kapsamlı edebiyat eseri el-Kâmil'e borçludur.",
+      "onculler": "Basra dilcileri ve Sîbeveyh’in el-Kitâb’ı.",
+      "ihtiyat_kaydi": "Basra geleneğinin önceki birikimi biyografide açıkça belirtilir.",
+      "sonraki_etki": "İbnü’s-Serrâc, Ahfeş el-Asgar ve Zeccâc öğretim çevresindeydi.",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+    },
+    {
+      "no": 2,
+      "baslik": "Sîbeveyh’in delillerinin eleştirisi",
+      "alt_baslik": "Sîbeveyh’in delillerinin eleştirisi",
+      "alan": "Nahiv",
+      "metin": "Önceki görüşleri tek tek sorgulayan reddiyeler kaleme aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "2. - K. er-Redd ʿalâ Sîbeveyh, İbnü'n-Nedîm ve diğerlerinde belirtilmiştir, s. 26. Hizâne' de pek çok alıntı (bkz. Meymenî, İklid 89). Sîbeveyh'e karşı eleştirel kitaplarından bir tanesinden el-Müberred sonraki yıllarda uzaklaşmış olmalıdır (bkz. İbn Cinnî, Haṣâ ʿiş III, 287; Süyûṭî, Müzhir II, 372).",
+      "onculler": "Sîbeveyh’in nahiv açıklamaları.",
+      "ihtiyat_kaydi": "Sezgin daha sonra eleştirel eserlerinden birinden uzaklaşmış olabileceğini kaydeder.",
+      "sonraki_etki": "Hizâne’de iktibaslar, GAS IX’da cevap ve savunma metinleri kayıtlıdır.",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§4)"
+    },
+    {
+      "no": 3,
+      "baslik": "Teşbihin türlere ayrılması",
+      "alt_baslik": "Teşbihin türlere ayrılması",
+      "alan": "Nahiv",
+      "metin": "el-Kâmil’de teşbihi hasen, mürekkeb, basît ve müfrat olmak üzere dört türde ele aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Ebü'l-ʿAbbâs Muḥammed b. Yezîd b. ʿAbdülekber es-Sümâlî el-Ezdî (ö. 285/898, başklarına göre H. 286, bkz. GAS VII, 350, VIII, 98, IX, 78-80), döneminin Basra dilbilgisi okulunun en bilinen temsilcisiydi. Sözlükçülük, dilbilgisi, eğlendirici edebiyat alanlarında çok verimli bir yazar olduğu gibi (bkz. yukarıda s. 283 ve GAS XVII, 59) edebiyat kuramına da ilgi gösteriyordu. Ele aldığı edebiyat kuramı konularını geniş kapsamlı bir edeb kitabı olan el-Kâmil adlı eserinden öğreniyoruz. Edebiyat kuramlarından biri teşbíh'tir ve ona göre bunun dört türü vardır: et-teşbih el-hasen, et-teşbih el-mürekkeb, et-teşbih el-basiṭ, et-teşbih el-mufraṭ. Ayrıca I. ʿAbbâs ve Mecîd ʿAbdülḥamîd Nâcî'nin dikkatimizi çektikleri gibi el-isti ʿâre, el-muṭâbaka, el-kinâye, el-îcâz, et-ta ʿkîd el-ma' nevi, et-tekellüf, iltifât ve hurûcu'l-lafz ʿan ṭâhiri ma'nâhu dan da bahsetmektedir. Şiirsel değerlendirmelerinde, yeni şiirin eski şiir karşısındaki ilerleyişinin inkâr edilmemesi gerektiğine dair çağdaş temayülü savunmaktadır.",
+      "onculler": "Şiirde benzetme örnekleri.",
+      "ihtiyat_kaydi": "Sınıflama müellifin terimleriyle aktarılmıştır.",
+      "sonraki_etki": "Sezgin edebiyat kuramını yeniden kurarken el-Kâmil’in ilgili bahislerine dayanır.",
+      "gas": "GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§5)"
+    },
+    {
+      "no": 4,
+      "baslik": "Şiir ve nesrin belâgatinin karşılaştırılması",
+      "alt_baslik": "Şiir ve nesrin belâgatinin karşılaştırılması",
+      "alan": "Nahiv",
+      "metin": "Ahmed b. el-Vâsik’in sorusuna verdiği cevapta şiir ve nesrin ifade değerini tartıştı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "1. - Risâletü Aḥmed b. el-Vâsik ilâ Ebi'l-ʿAbbâs Muḥammed b. Yezîd es-Sümâlî yes'elühû ʿan efdali'l-belâğateyn şi'ran em nesran ve cevâbü Ebi'l-ʿAbbâs ʿanhâ, yazmalar: Münih 791, 2 (27 ve devamı, İbnü'l-Bevvâb'ın nüshası, H. 413 öncesi), Berlin 7177 (parça); nşr. G. von Grunebaum, Al- Mubarrad's Epistle on Poetry and Prose, Orientalia (Roma) N.S. 10/1941/ 372-382; nşr. R. ʿAbdüttevvâb, Havliyyyâtu Külliyyeti'l-Adâb (ʿAynüşşems",
+      "onculler": "Bir muhatabın iki anlatım biçimini karşılaştıran sorusu.",
+      "ihtiyat_kaydi": "Soru Ahmed’e, cevap Müberred’e aittir.",
+      "sonraki_etki": "Cevabı aktaran Münih ve Berlin nüshaları ile neşirler kaydedilmiştir.",
+      "gas": "GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§7)"
+    },
+    {
+      "no": 5,
+      "baslik": "Envâ ve zaman söz varlığı",
+      "alt_baslik": "Envâ ve zaman söz varlığı",
+      "alan": "Nahiv",
+      "metin": "Mevsim ve zaman bilgisiyle ilgili sözlük malzemesini el-Envâ ve’l-ezmine’de işledi.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "Buradan alintılar: Merzûkî, Ezmine I, 29-30, 163, 230, 251, 259, 263, II, 36, 315-318 (?), 351; İbn Sîde, Muhaṣṣaş IX birçok yerde.",
+      "onculler": "Arap filologlarının envâ derlemeleri.",
+      "ihtiyat_kaydi": "Kitabın içerik kapsamı sonraki alıntılardan izlenir.",
+      "sonraki_etki": "Merzûkî’nin Ezmine’sindeki alıntılar kaydedilir.",
+      "gas": "GAS VII, TR s. 306, PDF s. 326 · özgün s. 350 (§4)"
+    },
+    {
+      "no": 6,
+      "baslik": "Kur’an kelimelerinde anlam ayrımı",
+      "alt_baslik": "Kur’an kelimelerinde anlam ayrımı",
+      "alan": "Nahiv",
+      "metin": "Aynı lafzın Kur’an’daki farklı anlamlarını müstakil bir eserde ele aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "1. - K. Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd), İbnü'n-Nedîm ve diğerlerinde adı geçer, alıntılar bkz. Suyûṭî, Müzhir I, 388; a. mlf., Şerḥu şevâhidi'l-Muğnî 195, bunun bir yazması vaktiyle bir mecmua içinde Bursa, Ulu Cami'de 1268/7 bulunuyordu, bugün artık mevcut değildir. Bankipore' deki bir yazmaya dayanarak nşr. ʿA. el-Meymenî, Kahire 1931.",
+      "onculler": "Kelâmın bağlamına göre farklılaşan anlamlara ilişkin erken filoloji.",
+      "ihtiyat_kaydi": "GAS I ve VIII’deki kayıtlar aynı başlığa tanıklık eder.",
+      "sonraki_etki": "Metin Kur’an filolojisinin eser listelerine girmiştir.",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§6)"
+    },
+    {
+      "no": 7,
+      "baslik": "Kafiye terimlerinin kökeni",
+      "alt_baslik": "Kafiye terimlerinin kökeni",
+      "alan": "Nahiv",
+      "metin": "Kafiye adlarını ve bu adların türetildiği kelimeleri birlikte ele aldı.",
+      "dayanak_turu": "GAS metninde tanıklık",
+      "dayanak": "2. - el-Kavâfî ve mâ iştakkat elkâbuhâ minhu, Yâḳût (İrşâd III, 54), bunun Ebû Manṣûr el-Cevâlîkî (ö. 540/1115) tarafından istinsah edilen bir örneğini kullanmıştır. Kahire yazması, Dâr el-kütüb, Teymûr, mec. 236 (s. [38] 283- 298, H. 1171); nşr. Ramaḍân ʿAbdüttevvâb, Kahire 1972.",
+      "onculler": "Şiir dilinin kafiye ve aruz terminolojisi.",
+      "ihtiyat_kaydi": "Başlığın verdiği program ile eldeki tanıkların kapsamı ayrıdır.",
+      "sonraki_etki": "Yâkūt’un İrşâd’ı eser için bibliyografik tanıklık eder.",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37–38 (§2)"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-cahiz",
+      "ad": "el-Câhiz",
+      "tur": "İlmî ilişki",
+      "kategori": "aile-ogrenci",
+      "alan": "Nahiv",
+      "ozet": "Basra’da doğdu. [[el-cahiz|el-Câhiz]], Ebû Hâtim es-Sicistânî ve Mâzinî’den ders aldı. 246/860’ta Sâmerrâ’ya giderek Mütevekkil’in çevresine katıldı. Halifenin ölümünden sonra Bağdat’a geçti. Öğrencileri arasında [[el-ahfes-el-asgar|el-Ahfeş el-Asgar]] ve İbnü’s-Serrâc bulunuyordu. (GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8))",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+    },
+    {
+      "hedef": "el-ahfes-el-asgar",
+      "ad": "el-Ahfeş el-Asgar",
+      "tur": "İlmî ilişki",
+      "kategori": "aile-ogrenci",
+      "alan": "Nahiv",
+      "ozet": "Basra’da doğdu. [[el-cahiz|el-Câhiz]], Ebû Hâtim es-Sicistânî ve Mâzinî’den ders aldı. 246/860’ta Sâmerrâ’ya giderek Mütevekkil’in çevresine katıldı. Halifenin ölümünden sonra Bağdat’a geçti. Öğrencileri arasında [[el-ahfes-el-asgar|el-Ahfeş el-Asgar]] ve İbnü’s-Serrâc bulunuyordu. (GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8))",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Kitâb Şerḥ kelâmi'l-ʿarab ve telhîşi elfâzihâ (ve müzâveceti kelâmihâ ve takrîbi ma'ânîhâ)",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. Şerḥ kelâmi'l-ʿarab ve telhîşi elfâzihâ (ve müzâveceti kelâmihâ ve takrîbi ma'ânîhâ), İbnü'n-Nedîm ve diğerlerinde zikredilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 89, PDF s. 107 · özgün s. 98 (§14)"
+    },
+    {
+      "no": 2,
+      "ad": "Kitâb el-Iştikâq",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Iştikâq, İbnü'n-Nedîm ve diğerlerinde zikredilir, alıntılar bkz. İbn Cinnî, Haşâ'iş I, 24; İbn Ḫallikân I, 628.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§1)"
+    },
+    {
+      "no": 3,
+      "ad": "Kitâb Esmâʾ ed-devâhî ʿinde'l-ʿarab",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. Esmâʾ ed-devâhî ʿinde'l-ʿarab, İbnü'n-Nedîm ve diğerlerinde zikredilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§3)"
+    },
+    {
+      "no": 4,
+      "ad": "Kitâb el-Envâʾ ve'l-ezmine",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "K. el-Envâʾ ve'l-ezmine, alıntılar bkz. GAS VII, 350, İbnü's-Sîd, İktidâb 469 (ayrıca bkz. ona ait el-Müzekker ve'l-mü' ennes, Kahire 1970, mukaddime, s. 53, no. 23).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§4)"
+    },
+    {
+      "no": 5,
+      "ad": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd)",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd), İbnü'n-Nedîm ve diğerlerinde adı geçer, alıntılar bkz. Suyûṭî, Müzhir I, 388; a. mlf., Şerḥu şevâhidi'l-Muğnî 195, bunun bir yazması vaktiyle bir mecmua içinde Bursa, Ulu Cami'de 1268/7 bulunuyordu, bugün artık mevcut değildir. Bankipore' deki bir yazmaya dayanarak nşr. ʿA. el-Meymenî, Kahire 1931. 12. Mâ ittefeka lafzuhû ve ihtelefe ma ʿnûhu mine'l-Kur'âni'l-mecid, Muḥammed b. Yezîd el-Müberred (ö. 285/898, bkz. Brockelmann I, 108).",
+      "nushalar": [
+        "Kahire 1931"
+      ],
+      "nesir_tercume": "nşr. ʿA. el-Meymenî, Kahire 1931. 12. Mâ ittefeka lafzuhû ve ihtelefe ma ʿnûhu mine'l-Kur'âni'l-mecid, Muḥammed b. Yezîd el-Müberred (ö. 285/898, bkz. Brockelmann I, 108).",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§6) / GAS I, TR s. 47, PDF s. 65 · özgün s. 48 (§1)"
+    },
+    {
+      "no": 6,
+      "ad": "Kitâb Me ʿâni'l-Ḳurʾân veya el-Kitâbüt-tâm",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. Me ʿâni'l-Ḳurʾân veya el-Kitâbüt-tâm, İbnü'n-Nedîm ve diğerlerinde adı geçer, ayrıca bkz. Târîḫu Bağdâd III, 387; Enbârî, Nüzhe 149. Muhtemelen Bundan alıntılanmış Ḳurʾan'ın bazı yerlerine ilişkin açıklamalar içeren bir bölüm, Berlin, Mq. 125/2 (17ᵇ-18ª, bkz. Ah/wardt no. 1013).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§7)"
+    },
+    {
+      "no": 7,
+      "ad": "Kitâb el-Ḥurûf (fi me ʿâni'l-Ḳurʾân ilâ sûreti Ṭâhâ)",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Ḥurûf (fi me ʿâni'l-Ḳurʾân ilâ sûreti Ṭâhâ), Suyûṭî hariç bütün eser listelerinde geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§8)"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâb İhticâc el-kurrâ' (doğrusu: el-kırâ'e)",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. İhticâc el-kurrâ' (doğrusu: el-kırâ'e) İbnü'n-Nedîm ve Ḳıfṭî'de zikredilir. Yâḳût'ta, bir sonraki eser adıyla bağlantılı olarak: K. İhticâc el-kurrâ' ve i'râbi'- Ḳurʾân olarak geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§9)"
+    },
+    {
+      "no": 9,
+      "ad": "Kitâb İ'râb (el-Ḳurʾân)",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. İ'râb (el-Ḳurʾân), İbnü'n-Nedîm, Yâḳût (bir öncekinden ayrı olarak) ve Suyûṭî' de yer alır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§10)"
+    },
+    {
+      "no": 10,
+      "ad": "Kitâb (Me ânî) şıfât Allâh",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "K. (Me ânî) şıfât Allâh, İbnü'n-Nedîm ve diğerlerinde geçer, 7./13. yy.' da Halep'teki bir kütüphanede bulunuyordu (bkz. P. Sbath: MIE 49/1946/32, no. 585).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§11)"
+    },
+    {
+      "no": 11,
+      "ad": "Kitâb el-'Ibâre ʿan esmâʾ Allâh",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "K. el-'Ibâre ʿan esmâʾ Allâh, İbnü'n-Nedîm ve Yâḳût tarafından zikredilir. Tahminen buradan Ebû ʿAbdullâh Muḥammed b. Muḥammed eş-Şubhî (?, bkz. aş., s. 258) tarafından bir alıntı, K. el-İştiḳâḳ, Berlin yazması 7042 (or. quart 39), 6°.",
+      "nushalar": [
+        "Berlin yazması 7042 (or. quart 39)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§12)"
+    },
+    {
+      "no": 12,
+      "ad": "el-Muktedab (fi'n-nahv)",
+      "alan": "Nahiv ve sarf",
+      "statu": "Mevcut",
+      "ozet": "el-Muktedab (fi'n-nahv), \"en büyük ve değerli kitabı, ancak hiç kimse onun yararını anlamadı\" (Yâküt, İrşâd VII, 143), tenkit için bkz. a.g.e., ve Enbârî, Nüzhe 156, yayılması konusunda bkz. İbn Ḫayr, Fihrist 307; P.Sbath: MIE 49/1946/46, No. 831. el-Kâmil içinde kendisinden alıntılar (bkz. indeks, s. 998), ayrıca literatürde yer alan az alıntılar, bkz. örn. Ebû Ḥayyân el-Endelüsî, Teẕkiretü'n-nühât (bkz. yk., s. 26), s. 525. Yazmalar: Köprülü 1507 ve 1508 (2 cilt içinde 4 bölüm, 312 ve 339 vr., h. 347, içerik konusunda bkz. O. Rescher: ZDMG 64/1910/207), Kahire'de bir fotofilm, Dâr, nahv 1525 (bkz. Kat.? II, 163), bu fotofilmden bir kopya, a.g.e., 1909 (461 vr., h. 1351, bkz. Kat. 2 VII, 57); nşr. M. ʿA. ʿUdayme, 4 cilt, Kahire 1964-1968. Çalışma: A. ʿA. ʿAlî es-Seyyid, yüksek lisans tezi, Kahire 1960 (bkz. R. ʿAbdüttevvâb, el-Müberred'in K. el-Belâğa'sına giriş, s. 48). Ayrıca bkz. aş. ek, s. 243.",
+      "nushalar": [
+        "Köprülü 1507 ve 1508 (2 cilt içinde 4 bölüm, 312 ve 339 vr., h. 347, içerik konusunda bkz. O. Rescher: ZDMG 64/1910/207), Kahire'de bir fotofilm, Dâr, nahv 1525 (bkz. Kat.? II, 163), bu fotofilmden bir kopya, a.g.e., 1909 (461 vr., h. 1351, bkz. Kat. 2 VII, 57)"
+      ],
+      "nesir_tercume": "nşr. M. ʿA. ʿUdayme, 4 cilt, Kahire 1964-1968. Çalışma: A. ʿA. ʿAlî es-Seyyid, yüksek lisans tezi, Kahire 1960 (bkz. R. ʿAbdüttevvâb, el-Müberred'in K. el-Belâğa'sına giriş, s. 48). Ayrıca bkz. aş. ek, s. 243.",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§2)"
+    },
+    {
+      "no": 13,
+      "ad": "Kitâb el-Müdhal fi'n-nahv",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Müdhal fi'n-nahv, eksiksiz olarak İspanya'da bir cüz' içinde tanınmıştır (bkz. İbn Ḫayr, Fihrist 398).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§7)"
+    },
+    {
+      "no": 14,
+      "ad": "Kitâb eş-Şerḥ",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. eş-Şerḥ, ez-Zeccâc (mahlas) tarafından, İ râbü'l-Ḳurʾân, Kahire 1963-65, s. 357'de, tahfifü l-hemz ve hemze beyne beyn konusu altında alıntılanmıştır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§10)"
+    },
+    {
+      "no": 15,
+      "ad": "Kitâb Ṭabakāti'n-naḥviyyîn el-baṣriyyîn ve ahbârihim",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. Ṭabakāti'n-naḥviyyîn el-baṣriyyîn ve ahbârihim, alıntılar için bkz. yk., s. 14.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§11)"
+    },
+    {
+      "no": 16,
+      "ad": "Kitâb el-Ḫaṭṭ ve'l-hicâ",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Ḫaṭṭ ve'l-hicâ, İbnü'n-Nedîm ve diğerlerinde belirtilmiştir, el-Ḫaṭîb el-Bağdâdî'nin mülkiyeti altında bulunmuştur (bkz. Mâlikî, Tesmiye ..., el-'Uş, el-Ḫaṭîb el-Bağdâdî de 104, No. 273).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§13)"
+    },
+    {
+      "no": 17,
+      "ad": "Kitâb el-Maḳṣûr ve'l-memdúd",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Maḳṣûr ve'l-memdúd, İbnü'n-Nedîm ve diğerlerinde belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§14)"
+    },
+    {
+      "no": 18,
+      "ad": "Kitâb el-Müzekker ve'l-mü'ennes",
+      "alan": "Nahiv ve sarf",
+      "statu": "Mevcut",
+      "ozet": "K. el-Müzekker ve'l-mü'ennes, İbnü'n-Nedîm ve diğerleri tarafından belirtilmiştir, yazmalar: Ẓâhiriyye, ʿâmm 3849/11 (131ª-147ª, h. 5. yy., krş. [80] Kat. Luğa, s. 151-152), Kahire, Dâr, Teymûr, luga 401 (h. 1339); nşr. R. ʿAbdüttevvâb ve Ş. el-Ḥâdî, Kahire 1970.",
+      "nushalar": [
+        "Ẓâhiriyye, ʿâmm 3849/11 (131ª-147ª, h. 5. yy., krş. [80] Kat. Luğa, s. 151-152), Kahire, Dâr, Teymûr, luga 401 (h. 1339)"
+      ],
+      "nesir_tercume": "nşr. R. ʿAbdüttevvâb ve Ş. el-Ḥâdî, Kahire 1970.",
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79–80 (§15)"
+    },
+    {
+      "no": 19,
+      "ad": "Kitâb et-Taṣrîf",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. et-Taṣrîf, İbnü'n-Nedîm ve Yâküt'ta geçmiştir, İspanya'da K. et-Teşârîf olarak tanınmıştır (bkz. İbn Ḫayr, Fihrist 312).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§1)"
+    },
+    {
+      "no": 20,
+      "ad": "Tefsirü mâ agfele Sîbeveyh istikşâ'ü'l-hücce fihi",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "Tefsirü mâ agfele Sîbeveyh istikşâ'ü'l-hücce fihi, eser listelerinde yoktur, belki İbnü'n-Nedîm ve Yāqut'taki ez-Ziyâdetü'l-münteze'a min Kitâbi Sîbeveyh ile aynıdır. Yazma:. Konya, Yusuf Ağa 4914/2 (vr. 136 ve devamı, 142ª, h. 7. yy. sonuna kadar, krş. Liste des manuscrits 22, No. 116; A. Ateş: Belleten 16/1952/60).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§3)"
+    },
+    {
+      "no": 21,
+      "ad": "Kitâb er-Redd ʿalâ Sîbeveyh",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. er-Redd ʿalâ Sîbeveyh, İbnü'n-Nedîm ve diğerlerinde belirtilmiştir, s. 26. Hizâne' de pek çok alıntı (bkz. Meymenî, İklid 89). Sîbeveyh'e karşı eleştirel kitaplarından bir tanesinden el-Müberred sonraki yıllarda uzaklaşmış olmalıdır (bkz. İbn Cinnî, Haṣâ ʿiş III, 287; Süyûṭî, Müzhir II, 372).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§4)"
+    },
+    {
+      "no": 22,
+      "ad": "Kitâb Ma'nâ (yanlışlıkla Fakr) Kitâbü Sîbeveyh",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. Ma'nâ (yanlışlıkla Fakr) Kitâbü Sîbeveyh, İbnü'n-Nedîm ve diğerleri tarafi ndan belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§13)"
+    },
+    {
+      "no": 23,
+      "ad": "el-Müdhal ilâ Kitâbi Sîbeveyh",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Müdhal ilâ|fî Kitâbi Sîbeveyh, İbnü'n-Nedîm ve diğerleri tarafından belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§14)"
+    },
+    {
+      "no": 24,
+      "ad": "Kitâb Ma nâ (yanlışlıkla Fakr) K. el-Evsaṭ li'l-Aḫfeş",
+      "alan": "Nahiv ve sarf",
+      "statu": "Şüpheli",
+      "ozet": "K. Ma nâ (yanlışlıkla Fakr) K. el-Evsaṭ li'l-Aḫfeş, bu eser de yine İbnü'n-Nedîm ve diğerleri tarafından belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§15)"
+    },
+    {
+      "no": 25,
+      "ad": "Kitâb eş-Şâfi",
+      "alan": "Nahiv ve sarf",
+      "statu": "İktibas",
+      "ozet": "K. eş-Şâfi , el takısı üzerine buradan bir alıntı Süyûṭî, Eşbâh III, 4'te.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§17)"
+    },
+    {
+      "no": 26,
+      "ad": "Şiir ile nesrin belâgati hakkında Ahmed b. el-Vâsik’e cevap",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "Risâletü Aḥmed b. el-Vâsik ilâ Ebi'l-ʿAbbâs Muḥammed b. Yezîd es-Sümâlî yes'elühû ʿan efdali'l-belâğateyn şi'ran em nesran ve cevâbü Ebi'l-ʿAbbâs ʿanhâ, yazmalar: Münih 791, 2 (27 ve devamı, İbnü'l-Bevvâb'ın nüshası, H. 413 öncesi), Berlin 7177 (parça); nşr. G. von Grunebaum, Al- Mubarrad's Epistle on Poetry and Prose, Orientalia (Roma) N.S. 10/1941/ 372-382; nşr. R. ʿAbdüttevvâb, Havliyyyâtu Külliyyeti'l-Adâb (ʿAynüşşems Üniv. Kahire) 9/1964/41-114; a.y., Kahire 1965 ve Mukhtâr al-Din Ahmad, Aligarh 1967.",
+      "nushalar": [
+        "Münih 791, 2 (27 ve devamı, İbnü'l-Bevvâb'ın nüshası, H. 413 öncesi), Berlin 7177 (parça)"
+      ],
+      "nesir_tercume": "nşr. G. von Grunebaum, Al- Mubarrad's Epistle on Poetry and Prose, Orientalia (Roma) N.S. 10/1941/ 372-382; nşr. R. ʿAbdüttevvâb, Havliyyyâtu Külliyyeti'l-Adâb (ʿAynüşşems Üniv. Kahire) 9/1964/41-114; a.y., Kahire 1965 ve Mukhtâr al-Din Ahmad, Aligarh 1967.",
+      "gas": "GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§7) / GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37 (§1)"
+    },
+    {
+      "no": 27,
+      "ad": "el-Kavâfî ve mâ iştakkat elkâbuhâ minhu",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "el-Kavâfî ve mâ iştakkat elkâbuhâ minhu, Yâḳût (İrşâd III, 54), bunun Ebû Manṣûr el-Cevâlîkî (ö. 540/1115) tarafından istinsah edilen bir örneğini kullanmıştır. Kahire yazması, Dâr el-kütüb, Teymûr, mec. 236 (s. [38] 283- 298, H. 1171); nşr. Ramaḍân ʿAbdüttevvâb, Kahire 1972.",
+      "nushalar": [
+        "Kahire 1972"
+      ],
+      "nesir_tercume": "nşr. Ramaḍân ʿAbdüttevvâb, Kahire 1972.",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37–38 (§2)"
+    },
+    {
+      "no": 28,
+      "ad": "Risâle fi A'câz ebyât tuğni fi't-temşil ʿan şudüriha",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "R. fi A'câz ebyât tuğni fi't-temşil ʿan şudüriha, Kahire yazması, Azhar, 7323 Abăza (= mağ. 1181), nşr. ʿAbdüsselâm Hârûn, Nevâdiru'l- mahtûṭât I, Kahire 1951, s. 163-173.",
+      "nushalar": [
+        "Kahire yazması, Azhar, 7323"
+      ],
+      "nesir_tercume": "nşr. ʿAbdüsselâm Hârûn, Nevâdiru'l- mahtûṭât I, Kahire 1951, s. 163-173.",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§3)"
+    },
+    {
+      "no": 29,
+      "ad": "Kavâ idü'ş-şiʿr",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Kavâ idü'ş-şiʿr, İbnü'n-Nedîm, s. 59; Yâḳût, İrşâd VII, 144; Ḳıfṭî, İnbâhu'r-ruvât III, 251'de belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§4)"
+    },
+    {
+      "no": 30,
+      "ad": "Darûratü'ş-şiʿr",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Darûratü'ş-şiʿr, İbnü'n-Nedîm, s. 59; Yâḳût, İrşâd VII, 144; Ḳıfṭî, İnbâhu'r-ruvât III, 252'de belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§5)"
+    },
+    {
+      "no": 31,
+      "ad": "el-I'tinân",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "el-I'tinân, Cerîr ve Ferazdak arasındaki düşmanlık hakkında, ʿAbdülḳâdir el-Bağdadî, Hizanetü l-edeb I, 305.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§6)"
+    },
+    {
+      "no": 32,
+      "ad": "el-ʿArûḍ",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "el-ʿArûḍ, İbnü'n-Nedîm, s. 59; Yâḳût, İrşâd VII, 144; Ḳıfṭî, İnbâhu'r-ruvât III, 252' de belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§7)"
+    },
+    {
+      "no": 33,
+      "ad": "Nesebü Kahtân ve ʿAdnân",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "Nesebü Kahtân ve ʿAdnân, İstanbul yazması, Atıf 2003/1 (1a-11a, H. 1100), Veliyeddin 3178/1 (1a-6a, el-Cevâlikî'nin nüshasına göre, H. 11. yy.), Escorial 1705/6 (59a-68b, H. 499, el-Cevâlikî tarafından yazılmıştır); nşr. ʿAbdülazîz el-Meymenî, Kahire 1936; Mukbil et-Tâm ʿÂmir el-Ahmedî, Şam 2008.",
+      "nushalar": [
+        "İstanbul yazması, Atıf 2003/1 (1a-11a, H. 1100)"
+      ],
+      "nesir_tercume": "nşr. ʿAbdülazîz el-Meymenî, Kahire 1936; Mukbil et-Tâm ʿÂmir el-Ahmedî, Şam 2008.",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§9)"
+    },
+    {
+      "no": 34,
+      "ad": "Kitâb et-Te ʿâzî ve ʿl-merâsi",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "K. et-Te ʿâzî ve ʿl-merâsi, eser listelerinde bilinir, hocası ʿAlîb. Muḥammed Medâʾinî'nin (bkz. GAS IX, 257 ve devamı) K. et-Te'âzî adlı eserine ilaveten yazılmıştır. Yazmalar: Escorial 534/1 (vrk. 1-132, H. 563), Rabat, Bibl. Gen., Augâf 226 (104 ve devamı, H. 757, krş. Liste de manuscrits 53, No. 226), fotoğrafi için bkz. Kahire, Ma'hed i'-Mahṭûṭât, nşr. M. ed-Dîbâcî, Şam 1976, Muh. b. Tâvît eṭ-Ṭancî incelemesi, Havle K. et-Te ʿâzî ve'l-merâsi li'l-Müberred, el-Mevrid (Bağdat) 111,4/1974/311-313. 9. - K. et-Te âzî ve'l-merâsi, Muḥammed b. Yezîd el-Müberred (ö. 285/898) tarafından kaleme alındı, günümüze ulaştı, bkz. Filoloji bölümü.",
+      "nushalar": [
+        "Escorial 534/1 (vrk. 1-132, H. 563), Rabat, Bibl. Gen., Augâf 226 (104 ve devamı, H. 757, krş. Liste de manuscrits 53, No. 226), fotoğrafi için bkz. Kahire, Ma'hed i'-Mahṭûṭât, nşr. M. ed-Dîbâcî, Şam 1976, Muh. b. Tâvît eṭ-Ṭancî incelemesi, Havle K. et-Te ʿâzî ve'l-merâsi li'l-Müberred, el-Mevrid (Bağdat) 111,4/1974/311-313. 9. - K. et-Te âzî ve'l-merâsi, Muḥammed b. Yezîd el-Müberred (ö. 285/898) tarafından kaleme alındı, günümüze ulaştı, bkz. Filoloji bölümü."
+      ],
+      "nesir_tercume": "nşr. M. ed-Dîbâcî, Şam 1976, Muh. b. Tâvît eṭ-Ṭancî incelemesi, Havle K. et-Te ʿâzî ve'l-merâsi li'l-Müberred, el-Mevrid (Bağdat) 111,4/1974/311-313. 9. - K. et-Te âzî ve'l-merâsi, Muḥammed b. Yezîd el-Müberred (ö. 285/898) tarafından kaleme alındı, günümüze ulaştı, bkz. Filoloji bölümü.",
+      "gas": "GAS XVI, TR s. 256, PDF s. 280 · özgün s. 284 (§10) / GAS II, TR s. 64, PDF s. 80 · özgün s. 65 (§7)"
+    },
+    {
+      "no": 35,
+      "ad": "Şerḥu Şevahidi Kitabi Sibeveyh",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Şerḥu Şevahidi Kitabi Sibeveyh, eser listelerinde belirtilmektedir, alıntı için bkz. Ḫizânetü'l-edeb II, 193.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§2)"
+    },
+    {
+      "no": 36,
+      "ad": "er-Ravda",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "K. er-Ravda (GAS II, 439), muhafaza edilen yazması Hintli âlim ʿAbdülazîz el-Meymenî tarafından ayrıntılı bilgi verilmeden kendisi tarafından düzenlenen K. el-Fâḍıl (Kahire 1956) s. 34, 43, 96, 101'de anılan muhdes şairlere yönelik bir antoloji. İbn ʿAbdürabbih'e göre (el-'İkdü ʿl-ferîd VI, 77) el-Müberred, her bir şair için bulduğu en soğuk (ebred, en cansız) şiirleri derlemiştir; krş. ayrıca İbnü'l-Enbârî, Nüzhe, s. 156, Ebû Aḥmed el-ʿAskerî, Taṣhif, s. 26. Parçaların derlemesi için bkz. / Abdülkerîm Ḥabîb, Mecelletü Ma hedi'l-Mahṭûṭâti'l-'Arabiyye (Kuveyt) 37/1993/153-202.",
+      "nushalar": [
+        "Kahire 1956"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§4)"
+    },
+    {
+      "no": 37,
+      "ad": "Kitâb er-Riyâḍ el-mu nika",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "K. er-Riyâḍ el-mu nika, Suyûṭî dışında eser listelerinde mevcuttur; muhtemelen bir antolojidir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§5)"
+    },
+    {
+      "no": 38,
+      "ad": "Kitâb el-Memâdih ve'l-mekâbih",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Memâdih ve'l-mekâbih, Suyûṭî dışındaki eser listelerinde vardır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§6)"
+    },
+    {
+      "no": 39,
+      "ad": "Kıssatü Bişr ve Hind",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "el-Müberred'e nisbet edilen eserler: Kışşatu Bişr ve Hind, Kahire yazması, Dâr, Ṭal'at, edeb 4875 (79b-87a, H. 11. yüzyıl) ve Huṭbetü takri', Musul yazması, Medresetü'l-Hacciyyât (derlemede 13. bölüm, bkz. Kat. Çelebî, s. 103).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§7)"
+    },
+    {
+      "no": 40,
+      "ad": "Hutbetü takrî‘",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "el-Müberred'e nisbet edilen eserler: Kışşatu Bişr ve Hind, Kahire yazması, Dâr, Ṭal'at, edeb 4875 (79b-87a, H. 11. yüzyıl) ve Huṭbetü takri', Musul yazması, Medresetü'l-Hacciyyât (derlemede 13. bölüm, bkz. Kat. Çelebî, s. 103).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§7)"
+    },
+    {
+      "no": 41,
+      "ad": "Şerhu Lâmiyyeti’l-Arab",
+      "alan": "Edebiyat",
+      "statu": "Reddedilen",
+      "ozet": "el-Müberred'e yanlışlıkla bir Şerḥu Lâmiyyeti'l-ʿarab eserinin yazması ve baskısı nisbet edilir. Oysa bu şerh, S̱aʿleb'in şerhidir (bkz. GAS II, 135).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§8)"
+    },
+    {
+      "no": 42,
+      "ad": "el-Kâmil",
+      "alan": "Edeb",
+      "statu": "Mevcut",
+      "ozet": "K. el-Kâmil (fi'l-edeb/ tüm eser listelerinde birçok alıntı yapılmıştır, örneğin:' Yazmalar: İstanbul, Reisülküttap 870 ve 871 (160 ve 186 ve devamı, H. 529), a.g.e., 872 (235 ve devamı, H. 6. yy.), Fatih 4022 (248 ve devamı, H. 574 öncesi), Şehit Ali 2142 (179 ve devamı, H. 6. yy.), Laleli 1901 (Ib-261b, H. 12. yy.), a.g.e., 1902 (1b-408b, H. 10. yy.), Hamidiye 1177 (302 ve devamı, H. 10. yy.), Feyzullah 1682 (297 ve devamı, H. 1047), Carullah 1962 (150 ve devamı, son parça, H. 1058), Nuruosmaniye 4107 (317 ve devamı, H. 11. yy.), a.g.e., 4108 (289 ve devamı, H. 1173), a.g.e., 4109 (283 ve devamı, H. 1139), a.g.e., 4110 (298 ve devamı, H. 11. yy.), Ayasofya 4191 (310 ve devamı, H. 1146), Halet 338 (344 ve devamı), Hüsrev 6161 (236 ve devamı), Ragip 1178 (268 ve devamı, H. 1151), Atıf 2237/2 (257 ve devamı, H. 1150), Servili 241 (la-321b, H. 11. yy.), Saray, Ahmet III, 2353 (410 ve devamı, H. 1127, krş. Kat. IV, 216, No 8201), a.g.e., Emanet 1474 (322 ve devamı, 1170 H.), 1475 (268 ve devamı, H. 1160), 1476 (251 ve devamı, H. 1160), 1532 (219 ve devami, 1120 H., bkz. a.g.e., 216-217, No. 8202-8205), Edirne, Selimiye (283 ve devamı, H. 1084), Amasya, Mustafa Tevfik (2. yarısı, 265 ve devamı, H. 592, bkz. Şeşen, Nevâdir II, 371), Escorial 221 (172 ve devamı, H. 512, krş. Fihr. maht. I, 511), Leiden, Or. 2380 (2 cilt halinde, 280 ve 206 ve devamı, 2. cilt: H. 488, 1. cilt: daha yeni tarihli), a.g.e., Or. 587 (s. 915, bkz. Voorhoeve, s. 150), Berlin 8315 (617 ve devamı, H. 13. yy.), Gotha 184 (180 ve devamı, eksik, eski, bkz. Pertsch I, 223, başka [60] yazma eser bilgileri ile birlikte), Viyana, Nationalbibl. 230 (225 ve devamı), Sofya, Kiril i Metodij, Or. 1707 (287 ve devamı, H. 12. yy., bkz. Kat. ʿİzzeddin, s. 80), Bağdat, Evkâf 5669 (385 ve devamı, H. 1284, bkz. Kat. Cubûrî III, 47, No. 4528), a.g.e., Methaf 916 (643 ve devamı, H. 1172, bkz. G. ʿAvvâd, Sumer, Bağdat 14/1958/40), Basra, Üniversite, el-Muhâmî koleksiyonu (H. 1169, bkz. Mecelletü Ma hedü'l-Mahṭûṭâti'l-'Arabiyye, Kahire 1/1955/167), Şam, Ẓâhiriyye, ʿâmm 3310 (320 ve devamı, H. 1131), a.g.e., ʿâmm 6958 (306 ve devamı, H. 1144), a.g.e., ʿâmm 7816 (250 ve devamı, H. 1173), a.g.e., ʿâmm 7359 (210 ve devamı, 1. parça, eski), a.g.e., âmm 8904 (210 ve devamı, H. 1274, bkz. Kat. Lüğa, s. 134-141), Akka, Ahmediyye 25 (223 ve devamı, H. 1147, bkz. Kat., s. 22), Medine, ʿArif Hikmet, edeb 117 (558 ve devamı, H. 1160), a.g.e., edeb 119 (502 ve devam1, H. 1143, bkz. Keḥḥâle, Müntehab, s. 67-68), a.g.e., Mahmûdiyye, luğa 15 (4. cüz, 257 ve devamı, kenar notlar ile birlikte, H. 421 öncesi), fotoğrafları için bkz. Kahire, Ma'hedi'l-Mahṭûṭât (bkz. Mecelletü Ma'hedi'l-Mahṭûṭâti'l-'Arabiyye, Kahire 23/1977/34, No. 331), Kahire, Dâr, edeb 9047 (355 ve devamı, H. 1268, bkz. Kat. VII, 199), a.g.e., edeb 46 ş (eski) ve edeb 75 m (H. 1184, bkz. R. F. Rezzûk, el-Mevrid, Bağdat 3, 1/1974/249), a.g.e., 20565 z (232 ve devamı, bir parçası, H. 1131), a.g.e., 22471 z (156 ve devamı, eksik, bkz. Suppl. II, 232-233), Rabat, Bibl. Gén., Hamzaviyye 49 (2 parça halinde, H. 468, krş. M. el-Mennûnî, Tiṭvân 8/1963/137), a.g.e., Evkâf 141 (226 ve devamı, H. 592, bkz. Liste de manuscrits, s. 53, No. 227), fotoğrafları için bkz. Kahire, Maʿhedü'l-Mahṭûṭât. Baskılar: 4 yazmaya göre, nşr. W. Wright, cilt I, Leipzig 1864-1874, cilt II, a.g.e., 1892, tıpkıbasım, Bağdat (?), yıl belirtilmemiş, İstanbul baskısı 1869; nşr. M. b. M. al-Asyûṭî, 2 cilt halinde, Kahire 1890-1891; a.g.e. 1895 baskısı, 2 cilt halinde, a.g.e., 1905 baskısı (kenarında el-Câḥiẓ'in K. el-Fuṣûl adlı eserinden alıntılar mevcuttur); a.g.e., 1906 baskısı; nşr. I. el-Ezherî, kenarında şerhlerle birlikte, 3 cilt halinde, Kahire 1921; Kahire 1929, 1936, 1937 baskıs1 ve yılı belirtilmeyen bir çok başka baskı; nşr. Z. Mübârek ve A. M. Şakir, 3 cilt halinde, Kahire 1936-1937; nşr. ayrıca Ebü'l-Faḍl İbrâhîm ve es-Seyyid Şahâte, 4 cilt halinde, Kahire 1956-1958; ayrıca Beyrut ve Riyad'da yıl belirtilmeden basılmıştır; nşr. Muḥammed Aḥmed ed-Dâlî, 4 cilt halinde, Beyrut 1986, ikinci baskı, Beyrut 1994. Haricîler hakkındaki bölümün O. Rescher tarafından yapılan Almanca tercümesi, Ein Specimen der älteren arabischen Adab-Literatur, Stuttgart 1922. 6. - el-Kâmil, Muḥammed b. Yezid el-Müberred (ö. 285/898) tarafından kaleme alındı, müellif malzemesini anlaşılan konusal olarak düzenlemeye çalışmış, fakat buna rağmen bölüm başlıklarının çoğu eksik. Kitap günümüze ulaştı ve edisyonu yapıldı, bkz. Filoloji bölümü.",
+      "nushalar": [
+        "İstanbul, Reisülküttap 870 ve 871 (160 ve 186 ve devamı, H. 529), a.g.e., 872 (235 ve devamı, H. 6. yy.), Fatih 4022 (248 ve devamı, H. 574 öncesi), Şehit Ali 2142 (179 ve devamı, H. 6. yy.), Laleli 1901 (Ib-261b, H. 12. yy.), a.g.e., 1902 (1b-408b, H. 10. yy.), Hamidiye 1177 (302 ve devamı, H. 10. yy.), Feyzullah 1682 (297 ve devamı, H. 1047), Carullah 1962 (150 ve devamı, son parça, H. 1058), Nuruosmaniye 4107 (317 ve devamı, H. 11. yy.), a.g.e., 4108 (289 ve devamı, H. 1173), a.g.e., 4109 (283 ve devamı, H. 1139), a.g.e., 4110 (298 ve devamı, H. 11. yy.), Ayasofya 4191 (310 ve devamı, H. 1146), Halet 338 (344 ve devamı), Hüsrev 6161 (236 ve devamı), Ragip 1178 (268 ve devamı, H. 1151), Atıf 2237/2 (257 ve devamı, H. 1150), Servili 241 (la-321b, H. 11. yy.), Saray, Ahmet III, 2353 (410 ve devamı, H. 1127, krş. Kat. IV, 216, No 8201), a.g.e., Emanet 1474 (322 ve devamı, 1170 H.), 1475 (268 ve devamı, H. 1160), 1476 (251 ve devamı, H. 1160), 1532 (219 ve devami, 1120 H., bkz. a.g.e., 216-217, No. 8202-8205), Edirne, Selimiye (283 ve devamı, H. 1084), Amasya, Mustafa Tevfik (2. yarısı, 265 ve devamı, H. 592, bkz. Şeşen, Nevâdir II, 371), Escorial 221 (172 ve devamı, H. 512, krş. Fihr. maht. I, 511), Leiden, Or. 2380 (2 cilt halinde, 280 ve 206 ve devamı, 2. cilt: H. 488, 1. cilt: daha yeni tarihli), a.g.e., Or. 587 (s. 915, bkz. Voorhoeve, s. 150), Berlin 8315 (617 ve devamı, H. 13. yy.), Gotha 184 (180 ve devamı, eksik, eski, bkz. Pertsch I, 223, başka [60] yazma eser bilgileri ile birlikte), Viyana, Nationalbibl. 230 (225 ve devamı), Sofya, Kiril i Metodij, Or. 1707 (287 ve devamı, H. 12. yy., bkz. Kat. ʿİzzeddin, s. 80), Bağdat, Evkâf 5669 (385 ve devamı, H. 1284, bkz. Kat. Cubûrî III, 47, No. 4528), a.g.e., Methaf 916 (643 ve devamı, H. 1172, bkz. G. ʿAvvâd, Sumer, Bağdat 14/1958/40), Basra, Üniversite, el-Muhâmî koleksiyonu (H. 1169, bkz. Mecelletü Ma hedü'l-Mahṭûṭâti'l-'Arabiyye, Kahire 1/1955/167), Şam, Ẓâhiriyye, ʿâmm 3310 (320 ve devamı, H. 1131), a.g.e., ʿâmm 6958 (306 ve devamı, H. 1144), a.g.e., ʿâmm 7816 (250 ve devamı, H. 1173), a.g.e., ʿâmm 7359 (210 ve devamı, 1. parça, eski), a.g.e., âmm 8904 (210 ve devamı, H. 1274, bkz. Kat. Lüğa, s. 134-141), Akka, Ahmediyye 25 (223 ve devamı, H. 1147, bkz. Kat., s. 22), Medine, ʿArif Hikmet, edeb 117 (558 ve devamı, H. 1160), a.g.e., edeb 119 (502 ve devam1, H. 1143, bkz. Keḥḥâle, Müntehab, s. 67-68), a.g.e., Mahmûdiyye, luğa 15 (4. cüz, 257 ve devamı, kenar notlar ile birlikte, H. 421 öncesi), fotoğrafları için bkz. Kahire, Ma'hedi'l-Mahṭûṭât (bkz. Mecelletü Ma'hedi'l-Mahṭûṭâti'l-'Arabiyye, Kahire 23/1977/34, No. 331), Kahire, Dâr, edeb 9047 (355 ve devamı, H. 1268, bkz. Kat. VII, 199), a.g.e., edeb 46 ş (eski) ve edeb 75 m (H. 1184, bkz. R. F. Rezzûk, el-Mevrid, Bağdat 3, 1/1974/249), a.g.e., 20565 z (232 ve devamı, bir parçası, H. 1131), a.g.e., 22471 z (156 ve devamı, eksik, bkz. Suppl. II, 232-233), Rabat, Bibl. Gén., Hamzaviyye 49 (2 parça halinde, H. 468, krş. M. el-Mennûnî, Tiṭvân 8/1963/137), a.g.e., Evkâf 141 (226 ve devamı, H. 592, bkz. Liste de manuscrits, s. 53, No. 227), fotoğrafları için bkz. Kahire, Maʿhedü'l-Mahṭûṭât. Baskılar: 4 yazmaya göre, nşr. W. Wright, cilt I, Leipzig 1864-1874, cilt II, a.g.e., 1892, tıpkıbasım, Bağdat (?), yıl belirtilmemiş, İstanbul baskısı 1869"
+      ],
+      "nesir_tercume": "nşr. W. Wright, cilt I, Leipzig 1864-1874, cilt II, a.g.e., 1892, tıpkıbasım, Bağdat (?), yıl belirtilmemiş, İstanbul baskısı 1869; nşr. M. b. M. al-Asyûṭî, 2 cilt halinde, Kahire 1890-1891; a.g.e. 1895 baskısı, 2 cilt halinde, a.g.e., 1905 baskısı (kenarında el-Câḥiẓ'in K. el-Fuṣûl adlı eserinden alıntılar mevcuttur); a.g.e., 1906 baskısı; nşr. I. el-Ezherî, kenarında şerhlerle birlikte, 3 cilt halinde, Kahire 1921; Kahire 1929, 1936, 1937 baskıs1 ve yılı belirtilmeyen bir çok başka baskı; nşr. Z. Mübârek ve A. M. Şakir, 3 cilt halinde, Kahire 1936-1937; nşr. ayrıca Ebü'l-Faḍl İbrâhîm ve es-Seyyid Şahâte, 4 cilt halinde, Kahire 1956-1958; ayrıca Beyrut ve Riyad'da yıl belirtilmeden basılmıştır; nşr. Muḥammed Aḥmed ed-Dâlî, 4 cilt halinde, Beyrut 1986, ikinci baskı, Beyrut 1994. Haricîler hakkındaki bölümün O. Rescher tarafından yapılan Almanca tercümesi, Ein Specimen der älteren arabischen Adab-Literatur, Stuttgart 1922. 6. - el-Kâmil, Muḥammed b. Yezid el-Müberred (ö. 285/898) tarafından kaleme alındı, müellif malzemesini anlaşılan konusal olarak düzenlemeye çalışmış, fakat buna rağmen bölüm başlıklarının çoğu eksik. Kitap günümüze ulaştı ve edisyonu yapıldı, bkz. Filoloji bölümü.",
+      "gas": "GAS XVII, TR s. 56, PDF s. 70 · özgün s. 59 (§4) / GAS XVII, TR s. 56, PDF s. 70 · özgün s. 59 (§5) / GAS XVII, TR s. 57, PDF s. 71 · özgün s. 59–60 (§1) / GAS XVII, TR s. 57, PDF s. 71 · özgün s. 60 (§3) / GAS XVII, TR s. 57, PDF s. 71 · özgün s. 60 (§4) / GAS II, TR s. 82, PDF s. 98 · özgün s. 82 (§4)"
+    },
+    {
+      "no": 43,
+      "ad": "Kitâb el-Fâḍıl (eser listelerinde el-Fâḍıl ve'l-mefdûl)",
+      "alan": "Edeb",
+      "statu": "Mevcut",
+      "ozet": "K. el-Fâḍıl (eser listelerinde el-Fâḍıl ve'l-mefdûl), İstanbul yazması, Esat 3598/2 (70a-120b, H. 6. yy.), kopyası için bkz. Kahire, Dâr, luğa 401, fotoğrafi , a.g.e., 15220 z (bkz. R. F. Rezzûk, a.g.e., s. 248-249); nşr. ʿAbdülazîz el-Meymenî, Kahire 1956.",
+      "nushalar": [
+        "İstanbul yazması, Esat 3598/2 (70a-120b, H. 6. yy.)"
+      ],
+      "nesir_tercume": "nşr. ʿAbdülazîz el-Meymenî, Kahire 1956.",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§3)"
+    },
+    {
+      "no": 44,
+      "ad": "Kitâb el-Câmiʿ",
+      "alan": "Edeb",
+      "statu": "İktibas",
+      "ozet": "K. el-Câmiʿ, Suyûṭi haricinde tüm eser listelerinde verilmiştir, tamamlanmamış eser, alıntı için bkz. Ḫizâne IV, 68.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§6)"
+    },
+    {
+      "no": 45,
+      "ad": "Kitâb el-İḫtiyâr",
+      "alan": "Edeb",
+      "statu": "İktibas",
+      "ozet": "K. el-İḫtiyâr, eser listelerinde mevcut olmayıp, K. el-Kâmil, Kahire 1956, cilt IV, 76'da yazarı tarafından alıntılanmıştır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§7)"
+    },
+    {
+      "no": 46,
+      "ad": "Kitâb el-Kâfî (fi'l-aḫbâr)",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Kâfî (fi'l-aḫbâr), sadece İbn Ḳâḍî Şühbe'de belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§8)"
+    },
+    {
+      "no": 47,
+      "ad": "Kitâb el-Veşy",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Veşy, Suyûṭî haricindeki eser listelerinde verilmiştir, muhtemelen bir edeb eseri.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§9)"
+    },
+    {
+      "no": 48,
+      "ad": "Kitâb el-Has ʿale'l-edeb ve'ṣ-ṣıdk",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "K. el-Has ʿale'l-edeb ve'ṣ-ṣıdk, İbnü'n-Nedîm, Yâḳût, ve İbn Ḳâḍî Şühbe'de belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§10)"
+    },
+    {
+      "no": 49,
+      "ad": "Kitâb Edebü l-celîs",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "K. Edebü l-celîs, Suyûṭî haricinde tüm eser listelerinde verilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§11)"
+    },
+    {
+      "no": 50,
+      "ad": "Kitâb en-Nâṭık",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "K. en-Nâṭık, İbnü'n-Nedîm'de, Yâḳût ve İbn Ḳâḍî Şühbe'de belirtilmiştir. Muhtemelen İbn Ḫallâd er-Râmehürmüzî'nin kitabı gibi K. Edebü'n-nâṭık olarak anlaşılmalıdır (bkz. aşağıda, s. 171).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§12)"
+    },
+    {
+      "no": 51,
+      "ad": "Risâle fî habâisi’l-Hasan b. Recâ",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "R. fî Habâ'işi'l-Ḥasan b. Recâʾ (bununla ilgili olarak bkz. GAS II, 617), Tevhîdi, Ahlâku'l-vezîreyn, s. 74'te belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§13)"
+    },
+    {
+      "no": 52,
+      "ad": "el-Fiten ve'l-mihen",
+      "alan": "Edeb",
+      "statu": "Şüpheli",
+      "ozet": "el-Fiten ve'l-mihen, İbnü'n-Nedîm, Yâḳût, İrşâd ve İbnü'l-Kıfṭi'de belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§14)"
+    }
+  ],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "GAS biyografisinin kaynak listesi",
+        "nitelik": "GAS’ta topluca verilen bibliyografya",
+        "bilgi": "Zeccâcî, Mecâlis 107-110, 115, 119-126, 134-137, 218-226, 349-350; Ebü'ṭ-Ṭayyib, Merâtib 83; Zübeydî 108-120; Sîrâ , Aḫbâr 96'-108, 722-80; İbnü'n-Nedîm 59; Merzübânî, Muḳtebes 324-333; Tenûḫî, Târîḫu'l-ʿulemâʾ 74b-76ª; Ḳıfṭî, İnbâh III, 241-253;",
+        "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§9)"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd)",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. ʿA. el-Meymenî, Kahire 1931. 12. Mâ ittefeka lafzuhû ve ihtelefe ma ʿnûhu mine'l-Kur'âni'l-mecid, Muḥammed b. Yezîd el-Müberred (ö. 285/898, bkz. Brockelmann I, 108).",
+        "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§6) / GAS I, TR s. 47, PDF s. 65 · özgün s. 48 (§1)"
+      },
+      {
+        "eser": "el-Muktedab (fi'n-nahv)",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. M. ʿA. ʿUdayme, 4 cilt, Kahire 1964-1968. Çalışma: A. ʿA. ʿAlî es-Seyyid, yüksek lisans tezi, Kahire 1960 (bkz. R. ʿAbdüttevvâb, el-Müberred'in K. el-Belâğa'sına giriş, s. 48). Ayrıca bkz. aş. ek, s. 243.",
+        "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§2)"
+      },
+      {
+        "eser": "Kitâb el-Müzekker ve'l-mü'ennes",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. R. ʿAbdüttevvâb ve Ş. el-Ḥâdî, Kahire 1970.",
+        "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79–80 (§15)"
+      },
+      {
+        "eser": "Şiir ile nesrin belâgati hakkında Ahmed b. el-Vâsik’e cevap",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. G. von Grunebaum, Al- Mubarrad's Epistle on Poetry and Prose, Orientalia (Roma) N.S. 10/1941/ 372-382; nşr. R. ʿAbdüttevvâb, Havliyyyâtu Külliyyeti'l-Adâb (ʿAynüşşems Üniv. Kahire) 9/1964/41-114; a.y., Kahire 1965 ve Mukhtâr al-Din Ahmad, Aligarh 1967.",
+        "gas": "GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§7) / GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37 (§1)"
+      },
+      {
+        "eser": "el-Kavâfî ve mâ iştakkat elkâbuhâ minhu",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. Ramaḍân ʿAbdüttevvâb, Kahire 1972.",
+        "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37–38 (§2)"
+      },
+      {
+        "eser": "Risâle fi A'câz ebyât tuğni fi't-temşil ʿan şudüriha",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. ʿAbdüsselâm Hârûn, Nevâdiru'l- mahtûṭât I, Kahire 1951, s. 163-173.",
+        "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§3)"
+      },
+      {
+        "eser": "Nesebü Kahtân ve ʿAdnân",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. ʿAbdülazîz el-Meymenî, Kahire 1936; Mukbil et-Tâm ʿÂmir el-Ahmedî, Şam 2008.",
+        "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§9)"
+      },
+      {
+        "eser": "Kitâb et-Te ʿâzî ve ʿl-merâsi",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. M. ed-Dîbâcî, Şam 1976, Muh. b. Tâvît eṭ-Ṭancî incelemesi, Havle K. et-Te ʿâzî ve'l-merâsi li'l-Müberred, el-Mevrid (Bağdat) 111,4/1974/311-313. 9. - K. et-Te âzî ve'l-merâsi, Muḥammed b. Yezîd el-Müberred (ö. 285/898) tarafından kaleme alındı, günümüze ulaştı, bkz. Filoloji bölümü.",
+        "gas": "GAS XVI, TR s. 256, PDF s. 280 · özgün s. 284 (§10) / GAS II, TR s. 64, PDF s. 80 · özgün s. 65 (§7)"
+      },
+      {
+        "eser": "el-Kâmil",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. W. Wright, cilt I, Leipzig 1864-1874, cilt II, a.g.e., 1892, tıpkıbasım, Bağdat (?), yıl belirtilmemiş, İstanbul baskısı 1869; nşr. M. b. M. al-Asyûṭî, 2 cilt halinde, Kahire 1890-1891; a.g.e. 1895 baskısı, 2 cilt halinde, a.g.e., 1905 baskısı (kenarında el-Câḥiẓ'in K. el-Fuṣûl adlı eserinden alıntılar mevcuttur); a.g.e., 1906 baskısı; nşr. I. el-Ezherî, kenarında şerhlerle birlikte, 3 cilt halinde, Kahire 1921; Kahire 1929, 1936, 1937 baskıs1 ve yılı belirtilmeyen bir çok başka baskı; nşr. Z. Mübârek ve A. M. Şakir, 3 cilt halinde, Kahire 1936-1937; nşr. ayrıca Ebü'l-Faḍl İbrâhîm ve es-Seyyid Şahâte, 4 cilt halinde, Kahire 1956-1958; ayrıca Beyrut ve Riyad'da yıl belirtilmeden basılmıştır; nşr. Muḥammed Aḥmed ed-Dâlî, 4 cilt halinde, Beyrut 1986, ikinci baskı, Beyrut 1994. Haricîler hakkındaki bölümün O. Rescher tarafından yapılan Almanca tercümesi, Ein Specimen der älteren arabischen Adab-Literatur, Stuttgart 1922. 6. - el-Kâmil, Muḥammed b. Yezid el-Müberred (ö. 285/898) tarafından kaleme alındı, müellif malzemesini anlaşılan konusal olarak düzenlemeye çalışmış, fakat buna rağmen bölüm başlıklarının çoğu eksik. Kitap günümüze ulaştı ve edisyonu yapıldı, bkz. Filoloji bölümü.",
+        "gas": "GAS XVII, TR s. 56, PDF s. 70 · özgün s. 59 (§4) / GAS XVII, TR s. 56, PDF s. 70 · özgün s. 59 (§5) / GAS XVII, TR s. 57, PDF s. 71 · özgün s. 59–60 (§1) / GAS XVII, TR s. 57, PDF s. 71 · özgün s. 60 (§3) / GAS XVII, TR s. 57, PDF s. 71 · özgün s. 60 (§4) / GAS II, TR s. 82, PDF s. 98 · özgün s. 82 (§4)"
+      },
+      {
+        "eser": "Kitâb el-Fâḍıl (eser listelerinde el-Fâḍıl ve'l-mefdûl)",
+        "dil": "GAS’taki neşir kaydı",
+        "konu": "nşr. ʿAbdülazîz el-Meymenî, Kahire 1956.",
+        "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§3)"
+      }
+    ],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Basra nahiv görüşlerinin sistemleştirilmesi",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Basra geleneğinin önceki birikimi biyografide açıkça belirtilir.",
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)"
+    },
+    {
+      "baslik": "Kafiye terimlerinin kökeni",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Başlığın verdiği program ile eldeki tanıkların kapsamı ayrıdır.",
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37–38 (§2)"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Biyografi · Basra nahiv görüşlerinin sistemleştirilmesi"
+    },
+    {
+      "gas": "GAS VIII, TR s. 89, PDF s. 107 · özgün s. 98 (§14)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Şerḥ kelâmi'l-ʿarab ve telhîşi elfâzihâ (ve müzâveceti kelâmihâ ve takrîbi ma'ânîhâ)"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Iştikâq"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Esmâʾ ed-devâhî ʿinde'l-ʿarab"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Envâʾ ve'l-ezmine"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd) · Kur’an kelimelerinde anlam ayrımı"
+    },
+    {
+      "gas": "GAS I, TR s. 47, PDF s. 65 · özgün s. 48 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd) · Kur’an filolojisi"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Me ʿâni'l-Ḳurʾân veya el-Kitâbüt-tâm"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Ḥurûf (fi me ʿâni'l-Ḳurʾân ilâ sûreti Ṭâhâ)"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§9)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb İhticâc el-kurrâ' (doğrusu: el-kırâ'e)"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb İ'râb (el-Ḳurʾân)"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb (Me ânî) şıfât Allâh"
+    },
+    {
+      "gas": "GAS VIII, TR s. 90, PDF s. 108 · özgün s. 98 (§12)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-'Ibâre ʿan esmâʾ Allâh"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Muktedab (fi'n-nahv)"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Müdhal fi'n-nahv"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb eş-Şerḥ"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Ṭabakāti'n-naḥviyyîn el-baṣriyyîn ve ahbârihim"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§13)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Ḫaṭṭ ve'l-hicâ"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79 (§14)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Maḳṣûr ve'l-memdúd"
+    },
+    {
+      "gas": "GAS IX, TR s. 73, PDF s. 89 · özgün s. 79–80 (§15)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Müzekker ve'l-mü'ennes"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb et-Taṣrîf"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Tefsirü mâ agfele Sîbeveyh istikşâ'ü'l-hücce fihi"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb er-Redd ʿalâ Sîbeveyh · Sîbeveyh’in delillerinin eleştirisi"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§13)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Ma'nâ (yanlışlıkla Fakr) Kitâbü Sîbeveyh"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§14)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Müdhal ilâ Kitâbi Sîbeveyh"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§15)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Ma nâ (yanlışlıkla Fakr) K. el-Evsaṭ li'l-Aḫfeş"
+    },
+    {
+      "gas": "GAS IX, TR s. 74, PDF s. 90 · özgün s. 80 (§17)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb eş-Şâfi"
+    },
+    {
+      "gas": "GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Şiir ile nesrin belâgati hakkında Ahmed b. el-Vâsik’e cevap · Şiir ve nesrin belâgatinin karşılaştırılması"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Şiir ile nesrin belâgati hakkında Ahmed b. el-Vâsik’e cevap"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 37–38 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kavâfî ve mâ iştakkat elkâbuhâ minhu · Kafiye terimlerinin kökeni"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Risâle fi A'câz ebyât tuğni fi't-temşil ʿan şudüriha"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kavâ idü'ş-şiʿr"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Darûratü'ş-şiʿr"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-I'tinân"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-ʿArûḍ"
+    },
+    {
+      "gas": "GAS XVI, TR s. 35, PDF s. 59 · özgün s. 38 (§9)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Nesebü Kahtân ve ʿAdnân"
+    },
+    {
+      "gas": "GAS XVI, TR s. 256, PDF s. 280 · özgün s. 284 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb et-Te ʿâzî ve ʿl-merâsi"
+    },
+    {
+      "gas": "GAS II, TR s. 64, PDF s. 80 · özgün s. 65 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb et-Te ʿâzî ve ʿl-merâsi · Mersiye derlemesi"
+    },
+    {
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§2)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Şerḥu Şevahidi Kitabi Sibeveyh"
+    },
+    {
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "er-Ravda"
+    },
+    {
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb er-Riyâḍ el-mu nika"
+    },
+    {
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Memâdih ve'l-mekâbih"
+    },
+    {
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kıssatü Bişr ve Hind · Hutbetü takrî‘"
+    },
+    {
+      "gas": "GAS XVI, TR s. 257, PDF s. 281 · özgün s. 284 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Şerhu Lâmiyyeti’l-Arab"
+    },
+    {
+      "gas": "GAS XVII, TR s. 56, PDF s. 70 · özgün s. 59 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kâmil"
+    },
+    {
+      "gas": "GAS XVII, TR s. 56, PDF s. 70 · özgün s. 59 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kâmil"
+    },
+    {
+      "gas": "GAS XVII, TR s. 57, PDF s. 71 · özgün s. 59–60 (§1)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kâmil"
+    },
+    {
+      "gas": "GAS XVII, TR s. 57, PDF s. 71 · özgün s. 60 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kâmil"
+    },
+    {
+      "gas": "GAS XVII, TR s. 57, PDF s. 71 · özgün s. 60 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kâmil"
+    },
+    {
+      "gas": "GAS II, TR s. 82, PDF s. 98 · özgün s. 82 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Kâmil"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§3)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Fâḍıl (eser listelerinde el-Fâḍıl ve'l-mefdûl)"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§6)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Câmiʿ"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§7)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-İḫtiyâr"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§8)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Kâfî (fi'l-aḫbâr)"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§9)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Veşy"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§10)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb el-Has ʿale'l-edeb ve'ṣ-ṣıdk"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§11)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb Edebü l-celîs"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§12)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Kitâb en-Nâṭık"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§13)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Risâle fî habâisi’l-Hasan b. Recâ"
+    },
+    {
+      "gas": "GAS XVII, TR s. 59, PDF s. 73 · özgün s. 62 (§14)",
+      "bolum": "Metin tanıkları",
+      "icerik": "el-Fiten ve'l-mihen"
+    },
+    {
+      "gas": "GAS XVI, TR s. 34, PDF s. 58 · özgün s. 37 (§5)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Teşbihin türlere ayrılması · Teşbih ve istiâre"
+    },
+    {
+      "gas": "GAS VII, TR s. 306, PDF s. 326 · özgün s. 350 (§4)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Envâ ve zaman söz varlığı"
+    },
+    {
+      "gas": "GAS IX, TR s. 72, PDF s. 88 · özgün s. 78 (§9)",
+      "bolum": "Metin tanıkları",
+      "icerik": "Biyografik kaynaklar"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd) · Kur’an filolojisi"
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Kitâb et-Te ʿâzî ve ʿl-merâsi · Mersiye derlemesi · el-Kâmil"
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Envâ ve zaman söz varlığı"
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "ana",
+      "ozet": "Kitâb Şerḥ kelâmi'l-ʿarab ve telhîşi elfâzihâ (ve müzâveceti kelâmihâ ve takrîbi ma'ânîhâ) · Kitâb el-Iştikâq · Kitâb Esmâʾ ed-devâhî ʿinde'l-ʿarab · Kitâb el-Envâʾ ve'l-ezmine · Kitâb Mâ ittefeka lafzuhû ve ihtelefe ma nâhu (fi'l-Kur'âni'l-mecîd) · Kur’an kelimelerinde anlam ayrımı · Kitâb Me ʿâni'l-Ḳurʾân veya el-Kitâbüt-tâm · Kitâb el-Ḥurûf (fi me ʿâni'l-Ḳurʾân ilâ sûreti Ṭâhâ) · Kitâb İhticâc el-kurrâ' (doğrusu: el-kırâ'e) · Kitâb İ'râb (el-Ḳurʾân) · Kitâb (Me ânî) şıfât Allâh · Kitâb el-'Ibâre ʿan esmâʾ Allâh"
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "ana",
+      "ozet": "Biyografi · Basra nahiv görüşlerinin sistemleştirilmesi · el-Muktedab (fi'n-nahv) · Kitâb el-Müdhal fi'n-nahv · Kitâb eş-Şerḥ · Kitâb Ṭabakāti'n-naḥviyyîn el-baṣriyyîn ve ahbârihim · Kitâb el-Ḫaṭṭ ve'l-hicâ · Kitâb el-Maḳṣûr ve'l-memdúd · Kitâb el-Müzekker ve'l-mü'ennes · Kitâb et-Taṣrîf · Tefsirü mâ agfele Sîbeveyh istikşâ'ü'l-hücce fihi · Kitâb er-Redd ʿalâ Sîbeveyh · Sîbeveyh’in delillerinin eleştirisi · Kitâb Ma'nâ (yanlışlıkla Fakr) Kitâbü Sîbeveyh · el-Müdhal ilâ Kitâbi Sîbeveyh · Kitâb Ma nâ (yanlışlıkla Fakr) K. el-Evsaṭ li'l-Aḫfeş · Kitâb eş-Şâfi · Biyografik kaynaklar"
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Bu sürümde bu ciltten ayrı bir pasaj fişlenmedi."
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "Şiir ile nesrin belâgati hakkında Ahmed b. el-Vâsik’e cevap · Şiir ve nesrin belâgatinin karşılaştırılması · el-Kavâfî ve mâ iştakkat elkâbuhâ minhu · Kafiye terimlerinin kökeni · Risâle fi A'câz ebyât tuğni fi't-temşil ʿan şudüriha · Kavâ idü'ş-şiʿr · Darûratü'ş-şiʿr · el-I'tinân · el-ʿArûḍ · Nesebü Kahtân ve ʿAdnân · Kitâb et-Te ʿâzî ve ʿl-merâsi · Şerḥu Şevahidi Kitabi Sibeveyh · er-Ravda · Kitâb er-Riyâḍ el-mu nika · Kitâb el-Memâdih ve'l-mekâbih · Kıssatü Bişr ve Hind · Hutbetü takrî‘ · Şerhu Lâmiyyeti’l-Arab · Teşbihin türlere ayrılması · Teşbih ve istiâre"
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "ana",
+      "ozet": "el-Kâmil · Kitâb el-Fâḍıl (eser listelerinde el-Fâḍıl ve'l-mefdûl) · Kitâb el-Câmiʿ · Kitâb el-İḫtiyâr · Kitâb el-Kâfî (fi'l-aḫbâr) · Kitâb el-Veşy · Kitâb el-Has ʿale'l-edeb ve'ṣ-ṣıdk · Kitâb Edebü l-celîs · Kitâb en-Nâṭık · Risâle fî habâisi’l-Hasan b. Recâ · el-Fiten ve'l-mihen"
+    }
+  ]
+}
