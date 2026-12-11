@@ -287,48 +287,42 @@
     {
       "konu": "Sayılar Kuramı (Arkadaş Sayılar)",
       "oncul": "Pisagorcular, Öklid ve Nikomakhos yalnızca 220 ve 284 arkadaş sayı çiftini biliyordu; genel bulma kuralı yoktu.",
-      "kindi": "p = 3·2ⁿ−1, q = 3·2ⁿ⁻¹−1 ve r = 9·2²ⁿ⁻¹−1 asallık şartına dayalı genel arkadaş sayılar teoremi ve kanıtı.",
-      "alim": "p = 3·2ⁿ−1, q = 3·2ⁿ⁻¹−1 ve r = 9·2²ⁿ⁻¹−1 asallık şartına dayalı genel arkadaş sayılar teoremi ve kanıtı.",
+      "katki": "p = 3·2ⁿ−1, q = 3·2ⁿ⁻¹−1 ve r = 9·2²ⁿ⁻¹−1 asallık şartına dayalı genel arkadaş sayılar teoremi ve kanıtı.",
       "modern": "5./11. yy. anonim İslam aritmetik literatürü (Fatih 3439/16) ve modern sayılar kuramında 'Sâbit b. Kurre kuralı'.",
       "gas": "GAS V, 36, 264–265, 270, 394; VII, 405"
     },
     {
       "konu": "Sonsuz Küçükler & İntegral Hesabı",
       "oncul": "Arşimet'in Konoidler ve Mekanik Yöntem eserleri Arapçada bilinmiyordu; Arşimet yalnızca parabol ekseni etrafındaki dönel paraboloidlerle ilgilenmişti.",
-      "kindi": "Aritmetik dizi oluşturan eşit olmayan alt aralıklarla integral toplamları (∫√(px) dx) ve parabolün yan ekseni etrafında dönen 9 tür paraboloidin hacim hesabı.",
-      "alim": "Aritmetik dizi oluşturan eşit olmayan alt aralıklarla integral toplamları (∫√(px) dx) ve parabolün yan ekseni etrafında dönen 9 tür paraboloidin hacim hesabı.",
+      "katki": "Aritmetik dizi oluşturan eşit olmayan alt aralıklarla integral toplamları (∫√(px) dx) ve parabolün yan ekseni etrafında dönen 9 tür paraboloidin hacim hesabı.",
       "modern": "İbrâhîm b. Sinân, Ebû Sehl el-Kûhî ve İbnü'l-Heysem üzerinden gelişen klasik integral geometrisi.",
       "gas": "GAS V, 37–39, 41, 44, 128, 265–267, 292–293, 316, 359–360"
     },
     {
       "konu": "Küresel Trigonometri & Bileşik Orantı",
       "oncul": "Menelaos ve Batlamyus çift çember kirişine dayanıyordu; bileşik orantılar Yunanca metinlerde uygulanmış ancak sistematik olarak gerekçelendirilmemişti.",
-      "kindi": "Çift çember kirişi yerine sinüs fonksiyonunun kullanılması, transversal önermeye özgün kanıt ve bileşik orantının 18 biçiminin aritmetik temellendirilmesi.",
-      "alim": "Çift çember kirişi yerine sinüs fonksiyonunun kullanılması, transversal önermeye özgün kanıt ve bileşik orantının 18 biçiminin aritmetik temellendirilmesi.",
+      "katki": "Çift çember kirişi yerine sinüs fonksiyonunun kullanılması, transversal önermeye özgün kanıt ve bileşik orantının 18 biçiminin aritmetik temellendirilmesi.",
       "modern": "İbnü'd-Dâye, Ebû Nasr İbn Irâk, Nasîrüddîn et-Tûsî ve Latince Liber de figura sectore üzerinden Avrupa trigonometrisi.",
       "gas": "GAS V, 36–37, 160, 265, 268–269, 289–290; VI, 166, 168"
     },
     {
       "konu": "Öklid Geometrisi & Pisagor Teoremi",
       "oncul": "Pisagor teoremi dik üçgenlere özgüydü; Öklid'in 5. postulası kanıtsız aksiyom olarak bırakılmıştı.",
-      "kindi": "Pisagor bağıntısının her türlü üçgen için genelleştirilmesi ve 5. postulaya kinematik kanıt getirilmesi.",
-      "alim": "Pisagor bağıntısının her türlü üçgen için genelleştirilmesi ve 5. postulaya kinematik kanıt getirilmesi.",
+      "katki": "Pisagor bağıntısının her türlü üçgen için genelleştirilmesi ve 5. postulaya kinematik kanıt getirilmesi.",
       "modern": "İbnü'l-Heysem'in paraleller teorisi; Avrupa'da John Wallis (1616–1703) ve Clairaut le Cadet (1731) tarafından yeniden keşif.",
       "gas": "GAS V, 39, 77, 98, 267–269, 271"
     },
     {
       "konu": "Astronomi (Ekinoks Devinimi & Güneş Apojesi)",
       "oncul": "Batlamyus, Hiparkus'tan aldığı 100 yılda 1° (36\"/yıl) presesyon değerini ve sabit güneş apojesini esas alıyordu.",
-      "kindi": "Güneş apojesinin burçlar kuşağına doğru hareketinin tespiti, 66 yılda 1° (55\"/yıl) devinim değeri ve trepidasyon (ikbâl ve idbâr) modeli.",
-      "alim": "Güneş apojesinin burçlar kuşağına doğru hareketinin tespiti, 66 yılda 1° (55\"/yıl) devinim değeri ve trepidasyon (ikbâl ve idbâr) modeli.",
+      "katki": "Güneş apojesinin burçlar kuşağına doğru hareketinin tespiti, 66 yılda 1° (55\"/yıl) devinim değeri ve trepidasyon (ikbâl ve idbâr) modeli.",
       "modern": "el-Battânî ve Roger Bacon tarafından benimsenen 66 yılda 1° değeri; Peurbach, Regiomontanus ve Kopernik'e uzanan Avrupa astronomi tartışmaları.",
       "gas": "GAS VI, 26–27, 46–54, 163–164, 168–169, 184–186; X, 276"
     },
     {
       "konu": "Cebir & Geometrik İspat",
       "oncul": "el-Hârizmî ikinci dereceden denklemlerin geometrik sağlamasını somut sayı örnekleri üzerinden yapıyordu.",
-      "kindi": "Üç temel ikinci derece denklem tipinin (usûl) sayı örnekleri yerine genel geometrik kanıtlarla ve temiz birim uzunluk kavramıyla doğrulanması.",
-      "alim": "Üç temel ikinci derece denklem tipinin (usûl) sayı örnekleri yerine genel geometrik kanıtlarla ve temiz birim uzunluk kavramıyla doğrulanması.",
+      "katki": "Üç temel ikinci derece denklem tipinin (usûl) sayı örnekleri yerine genel geometrik kanıtlarla ve temiz birim uzunluk kavramıyla doğrulanması.",
       "modern": "Cebirin soyut geometrik temellendirme geleneği.",
       "gas": "GAS V, 267–268, 270"
     }
@@ -339,7 +333,7 @@
       "hedef": "sinan-b-sabit",
       "ad": "Ebû Sa‘îd Sinân b. Sâbit b. Kurre el-Harrânî (ö. 331/942)",
       "tur": "Oğlu & İlmî Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp, Matematik, Astronomi & Astrometeoroloji",
       "ozet": "Sâbit'in Bağdat'ta yaşayan matematikçi, astronom ve hekim oğlu. Sâbit ez-Zahîre'yi ona ithaf etmiştir; Sinân da babasının 30 yıllık Irak gözlemlerini ve Galen derlemesini sonraki nesillere aktarmış, K. el-Envâ' ile astrometeoroloji çizgisini sürdürmüştür.",
       "gas": "GAS II, 106; III, 261; V, 291; VI, 96; VII, 270, 331"
@@ -348,7 +342,7 @@
       "hedef": "ibrahim-b-sinan",
       "ad": "Ebû İshâk İbrâhîm b. Sinân b. Sâbit b. Kurre (296/909–335/946)",
       "tur": "Torunu & İlmî Geliştiricisi",
-      "kategori": "etkiledigi",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik (Sonsuz Küçükler) & Gnomonik",
       "ozet": "Sâbit'in torunu. Dedesinin parabol kareleştirme hesaplamalarını 3 önermeli çok daha kısa bir yöntemle geliştirmiş; güneş saatleri konusunda ise dedesi dâhil seleflerini kanıt göstermemekle eleştirerek yatay saat çizgilerinin eğimini ispatlayıp dedesini aşmıştır.",
       "gas": "GAS V, 41, 267, 292–293; VI, 24, 91, 194"
@@ -357,7 +351,7 @@
       "hedef": "sabit-b-sinan",
       "ad": "Ebü'l-Hasen Sâbit b. Sinân (ö. 365/976)",
       "tur": "Torunu (Müelliflik İnkârı)",
-      "kategori": "etkiledigi",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp",
       "ozet": "Sinân'ın oğlu, Sâbit'in torunu. İbnü'l-Kıftî'nin (Hukemâ', 120) aktardığına göre büyükbabasının ez-Zahîre fî ‘ilmi't-tıbb üzerindeki müellifliğini inkâr etmiştir; ancak Sezgin bu inkârı er-Râzî tanıklığıyla reddeder.",
       "gas": "GAS III, 261"
@@ -366,7 +360,7 @@
       "hedef": "isa-b-useyd-en-nasrani",
       "ad": "‘Îsâ b. Üseyd en-Nasrânî",
       "tur": "Öğrencisi & Mütercimi",
-      "kategori": "etkiledigi",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp",
       "ozet": "Sâbit b. Kurre'nin talebesi. Sâbit'in el-Kindî'ye reddiye olarak Süryanice telif ettiği K. fi'l-Vakfât risalesini Arapçaya tercüme etmiş, Sâbit de bu tercümeyi bizzat düzeltmiştir.",
       "gas": "GAS III, 262"
@@ -375,7 +369,7 @@
       "hedef": "halife-el-mutedid",
       "ad": "Halife el-Mu‘tedıd",
       "tur": "Hâmisi",
-      "kategori": "hami-kurum",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp",
       "ozet": "Sâbit b. Kurre onun için el-Künnâş adlı tıp eserini kaleme almıştır.",
       "gas": "GAS III, 262"
@@ -384,7 +378,7 @@
       "hedef": "benu-musa",
       "ad": "Benû Mûsâ (ve Muhammed b. Mûsâ el-Müneccim)",
       "tur": "Hâmi, İş Ortağı & Öncül",
-      "kategori": "hami-kurum",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik, Astronomi, Zooloji & Meteoroloji",
       "ozet": "Sâbit, Muhammed b. Mûsâ el-Müneccim için Aristoteles'in K. el-Hayevân özetini çıkardı; Apollonius'un Konikler'inin V–VII. kitaplarını tercüme etti ve Benû Mûsâ tamamını düzeltti; Arşimet'in Dairenin Ölçümü tercümesini Benû Mûsâ esas aldı; gökyüzü ve hava olayları gözlemleri ortak/alternatif atıfla kaydedildi; Bîrûnî R. fî Seneti'ş-şems'i Benû Mûsâ'ya da atfeder. Muhammed b. Mûsâ ayrıca transversal şekil alanında Sâbit'in selefidir.",
       "gas": "GAS III, 352; V, 36, 131, 137, 139, 142 dn. 2; VI, 166; VII, 270"
@@ -393,7 +387,7 @@
       "hedef": "ibn-vehb",
       "ad": "İbn Vehb",
       "tur": "Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Geometri",
       "ozet": "Sâbit, geometrik konstrüksiyonların elde edilme yolu hakkındaki K. ilâ İbn Vehb fi't-te'ettî li-stihrâci ‘ameli'l-mesâ'ili'l-hendesiyye risalesini ona hitaben kaleme almıştır.",
       "gas": "GAS V, 271; VII, 404"
@@ -402,7 +396,7 @@
       "hedef": "ishak-b-huneyn",
       "ad": "İshâk b. Huneyn",
       "tur": "Bağdatlı Çağdaşı & İş Ortağı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik, Astronomi, Botanik & Tıp",
       "ozet": "Bağdat'ta yaşayan çağdaşı. Sâbit, İshâk'ın Öklid Elementler, Öklid Data, Batlamyus Almagest, Autolykos K. el-Küreti'l-müteharrike ve Nikolaus/Aristoteles K. en-Nebât tercümelerini ıslah etti; trepidasyon risalesini ona hitaben yazdı. İshâk da Sâbit'in K. fi'l-Vakfât risalesini çokça övmüştür.",
       "gas": "GAS III, 262; IV, 314; V, 82–83, 88, 90, 96, 104, 116; VI, 89, 168"
@@ -411,7 +405,7 @@
       "hedef": "huneyn-b-ishak",
       "ad": "Huneyn b. İshâk",
       "tur": "Yaşça Büyük Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp & Tercüme",
       "ozet": "Sâbit onun genç muasırı olarak Galenik tıbbın şerh ve düzenlenmesinde aynı geleneği paylaştı. Huneyn, Sâbit'in Galen'in K. fi'l-Kîmûs'unu Arapçaya tercüme ettiğini bildirir; Sâbit ise Huneyn'den farklı olarak İslam öncesi ve İslam dönemi hekimlerinden de yararlanmıştır.",
       "gas": "GAS III, 75, 118, 260"
@@ -420,7 +414,7 @@
       "hedef": "kusta-b-luka",
       "ad": "Kustâ b. Lûkâ",
       "tur": "Çağdaşı (Tercüme Islahı)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Geometri",
       "ozet": "Sâbit, Kustâ'nın tercüme ettiği Öklid Elementler XIV–XV. kitaplarını (Hypsikles) ve Theodosios'un K. el-Üker tercümesini düzeltmiştir (Islâh).",
       "gas": "GAS V, 96, 155"
@@ -429,7 +423,7 @@
       "hedef": "hilal-b-ebi-hilal-el-himsi",
       "ad": "Hilâl b. Ebî Hilâl el-Hımsî",
       "tur": "Çağdaşı (Ortak Tercüme)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Geometri (Konikler)",
       "ozet": "Apollonius'un K. el-Mahrûtât eserinin ilk dört kitabını Hilâl, V–VII. kitaplarını Sâbit b. Kurre tercüme etmiştir.",
       "gas": "GAS V, 137, 139"
@@ -438,7 +432,7 @@
       "hedef": "el-kindi",
       "ad": "el-Kindî",
       "tur": "Çağdaşı & Polemik Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "polemik",
       "alan": "Tıp, Matematik & Coğrafya",
       "ozet": "Sâbit, K. fi'l-Vakfât risalesinde el-Kindî'ye reddiye yazmış; el-Kindî de R. fî Cevâbi Sâbit b. Kurre fîmâ sü'ile ‘anh kaleme almıştır. Ayrıca el-Kindî için kötü çevrilen Batlamyus Coğrafyası'nı Sâbit daha iyi tercüme etmiş; Autolykos'un K. el-Küreti'l-müteharrike'sinde ikisinin ıslah ilişkisi tartışılmıştır.",
       "gas": "GAS III, 262; V, 82–83, 263 dn. 3; XIII, 204, 242"
@@ -447,7 +441,7 @@
       "hedef": "es-serahsi",
       "ad": "Ahmed b. et-Tayyib es-Serahsî (ö. 286/899)",
       "tur": "Çağdaşı & Tenkit Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "polemik",
       "alan": "Felsefe, Meteoroloji & Matematik",
       "ozet": "Sâbit, es-Serahsî'yi özellikle Aristoteles'e bağlı kaldığı için eleştirmiştir; es-Serahsî'nin de R. fî Cevâbi Sâbit b. Kurre fîmâ sü'ile ‘anhü adlı bir risalesi vardır.",
       "gas": "GAS V, 263 (Dizin); VII, 269"
@@ -456,7 +450,7 @@
       "hedef": "habes-el-hasib",
       "ad": "Habeş el-Hâsib",
       "tur": "Çağdaşı & İstidrâk Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "polemik",
       "alan": "Astronomi",
       "ozet": "Çağdaşı olan astronom; Sâbit, K. fi'l-‘Amel bi'l-Mümtehan ve-tercemetihi me'stedrekehû ‘alâ Habeş fi'l-Mümtehan adlı eserinde Habeş'e yönelik düzeltmeler yapmıştır.",
       "gas": "GAS V, 39; VI, 169 (Dizin)"
@@ -465,7 +459,7 @@
       "hedef": "sind-b-ali",
       "ad": "Sind b. Alî",
       "tur": "Çağdaşı & Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi",
       "ozet": "Sâbit, onun sorduğu birçok soruya cevap olarak Cevâbât lehû ‘an ‘iddet mesâ'il se'ele ‘anhâ Sind b. Alî eserini yazmıştır.",
       "gas": "GAS VI, 169–170"
@@ -474,7 +468,7 @@
       "hedef": "ebu-sehl-en-nevbahti",
       "ad": "Ebû Sehl en-Nevbahtî",
       "tur": "Çağdaşı & Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astroloji",
       "ozet": "Sâbit onun sorularına Cevâbuhû ‘an mesâ'ile se'elehû ‘anhâ Ebû Sehl en-Nevbahtî risalesiyle cevap vermiştir.",
       "gas": "GAS VII, 152 (Dizin)"
@@ -483,7 +477,7 @@
       "hedef": "el-mahani",
       "ad": "el-Mâhânî",
       "tur": "Çağdaşı & Karşılıklı Etkileşim",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Geometri, Trigonometri & Gnomonik",
       "ozet": "Azimutu hesaplama başarısında Sâbit'in öncülü ve transversal konuda çağdaşıdır; el-Mâhânî ayrıca Sâbit'in Öklid V. kitaptaki orantı tanımına getirdiği eleştiriden hareketle Eudoksion-Arşimet aksiyomundaki içeriği önerme olarak kanıtlamıştır.",
       "gas": "GAS V, 36, 101, 160, 288"
@@ -492,7 +486,7 @@
       "hedef": "el-battani",
       "ad": "el-Battânî (ö. 317/929)",
       "tur": "Genç Çağdaşı & Tenkitçisi",
-      "kategori": "etkiledigi",
+      "kategori": "polemik",
       "alan": "Astronomi, Gnomonik & Coğrafya",
       "ozet": "Sâbit'in 66 yılda 1° ekinoks devinimi değerini ve güneş saati miliyle güneş yüksekliği hesaplama tarzını almış, ancak trepidasyon meselesini reddetmiştir. Nallino'ya göre Sûretü'l-ard ile Sâbit'in Batlamyus Coğrafya tercümesini kastetmiştir.",
       "gas": "GAS V, 288; VI, 184–186; XIII, 255"
@@ -501,7 +495,7 @@
       "hedef": "ibn-kernib",
       "ad": "Ebû Ahmed el-Hüseyn b. İshâk b. İbrâhîm İbn Kernîb (4./10. yy.)",
       "tur": "Tenkitçisi",
-      "kategori": "etkiledigi",
+      "kategori": "polemik",
       "alan": "Tıp",
       "ozet": "Sâbit'in ölümünden sonra onun K. fi'l-Vakfât adlı nabız risalesine karşı bir reddiye kaleme almıştır.",
       "gas": "GAS III, 262"
@@ -627,7 +621,7 @@
       "hedef": "ebubekir-er-razi",
       "ad": "Ebû Bekr Muhammed b. Zekeriyyâ er-Râzî",
       "tur": "Etkilediği Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Tıp",
       "ozet": "er-Râzî, K. el-Fâhir'de Sâbit'in ez-Zahîre'sini, el-Hâvî'de (XI, 235, 245–246) ise K. fî Veca‘i'l-mefâsıl'ını iktibas etmiştir. Çiçek ve kızamık tedavisinde Sâbit, er-Râzî'den önce yazmış görünmektedir.",
       "gas": "GAS III, 108, 260–262"
@@ -636,7 +630,7 @@
       "hedef": "ibnud-daye",
       "ad": "İbnü'd-Dâye (Ahmed b. Yûsuf el-Mısrî, ö. 330/944 civ.)",
       "tur": "Etkilediği Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Matematik (Bileşik Orantı & Trigonometri)",
       "ozet": "Bileşik orantı ve transversal şekil konusunda Sâbit'in çizgisini sürdürmüş, 18 kombinasyonun sıralamasını daha sistematik hâle getirmiştir.",
       "gas": "GAS V, 289–290"
@@ -645,7 +639,7 @@
       "hedef": "el-mesudi",
       "ad": "el-Mes‘ûdî",
       "tur": "Etkilediği Tarihçi/Kaynak",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Astronomi & Bilim Tarihi",
       "ozet": "et-Tenbîh ve'l-işrâf'ta Sâbit'in güneş apojesinin hareketini tespitine ve Galen'den yaptığı derlemeye dair önemli tanıklıklar aktarır.",
       "gas": "GAS VI, 78–79, 96, 163"
@@ -654,7 +648,7 @@
       "hedef": "yahya-b-adi",
       "ad": "Yahyâ b. Adî",
       "tur": "Müstensih / Aktarıcı",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Meteoroloji",
       "ozet": "Sâbit'in Epaphroditos şerhi tercümesinin (el-Âsâru'l-‘ulviyye) el yazması nüshasını elinde bulundurmuş; İbnü'n-Nedîm ve el-Kıftî bu nüsha üzerinden bilgi aktarmıştır.",
       "gas": "GAS VII, 230"
@@ -663,7 +657,7 @@
       "hedef": "es-siczi",
       "ad": "Ebû Sa‘îd es-Siczî",
       "tur": "Müstensih & Takipçisi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Matematik",
       "ozet": "Sâbit'in açının üçe bölünmesi yöntemini aktarmış ve h. 358–359 yıllarında Paris 2457 mecmuasında Sâbit'in pek çok temel matematik risalesini bizzat kopyalamıştır.",
       "gas": "GAS V, 130, 265, 268–271, 330"
@@ -672,7 +666,7 @@
       "hedef": "el-kuhi",
       "ad": "Ebû Sehl el-Kûhî",
       "tur": "Etkilediği & Geliştirdiği Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Geometri (Sonsuz Küçükler)",
       "ozet": "Paraboloidlerin ölçülmesi problemini Sâbit'ten daha kısa bir yoldan (3 önerme ile) çözmüştür.",
       "gas": "GAS V, 44, 267, 316, 365"
@@ -681,7 +675,7 @@
       "hedef": "ibn-yunus",
       "ad": "İbn Yûnus",
       "tur": "Etkilediği Astronom",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "ez-Zîcü'l-kebîr el-Hâkimî'de Sâbit'in R. fî Seneti'ş-şems ve trepidasyon risalesinden (R. ilâ İshâk b. Huneyn) alıntılar yapmıştır.",
       "gas": "GAS VI, 166, 168"
@@ -690,7 +684,7 @@
       "hedef": "el-mecriti",
       "ad": "Ebü'l-Kâsım Mesleme b. Ahmed el-Mecrîtî (ö. 398/1007 civ.)",
       "tur": "Etkilediği & Ek Yazan Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Trigonometri",
       "ozet": "Sâbit'in R. fi'ş-Şekli'l-mülakkab bi'l-kattâ‘ eserine Escurial 972/2'de korunan bir ekleme yazmıştır.",
       "gas": "GAS V, 335; VI, 168"
@@ -699,7 +693,7 @@
       "hedef": "ebu-mesleme-el-mecriti",
       "ad": "Ebû Mesleme el-Mecrîtî",
       "tur": "İktibas Eden",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Astrolojik Büyü",
       "ozet": "Gâyetü'l-hakîm'de Sâbit'in Makâle fi't-Tilesmât eserini alıntılamıştır.",
       "gas": "GAS VII, 152"
@@ -708,7 +702,7 @@
       "hedef": "el-biruni",
       "ad": "el-Bîrûnî",
       "tur": "Etkilediği & Alıntılayan Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Astronomi, Coğrafya & Meteoroloji",
       "ozet": "el-Âsârü'l-bâkiye, el-Kânûnü'l-Mes‘ûdî, Tahdîd nihâyâti'l-emâkin ve Tastîhu's-suver eserlerinde Sâbit'in R. fî Seneti'ş-şems, K. el-Envâ' (30 yıllık gözlemler) ve Batlamyus Coğrafya tercümesinden alıntılar yapmıştır.",
       "gas": "GAS III, 260; V, 144; VI, 163, 166; VII, 270; XIII, 204"
@@ -717,7 +711,7 @@
       "hedef": "ibnul-heysem",
       "ad": "İbnü'l-Heysem",
       "tur": "Etkilediği & Eleştiren Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "polemik",
       "alan": "Geometri (Sonsuz Küçükler & Paraleller)",
       "ozet": "Sâbit'in paraboloid ölçüm yöntemini zor ve uzun bularak eleştirip geliştirmiş, paraleller sorununda sürekli hareket kavramını ilerletmiş ve h. 415'te Apollonius Konikler tercümesini (Ayasofya 2762) bizzat kopyalamıştır.",
       "gas": "GAS V, 44, 98, 140, 267, 316, 359–360"
@@ -726,7 +720,7 @@
       "hedef": "ebu-nasr-ibn-irak",
       "ad": "Ebû Nasr b. Alî İbn Irâk",
       "tur": "Etkilediği & Tanıklık Eden Halefi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Küresel Trigonometri",
       "ozet": "Tashîhu Zîci's-safâ'ih'te Sâbit'in en büyük küresel açı önermesini gereksiz kılan bir önerme kurduğunu belirterek onu alanın öncüsü saymıştır.",
       "gas": "GAS V, 37, 137, 160, 265"
@@ -735,7 +729,7 @@
       "hedef": "el-hazini",
       "ad": "Abdurrahmân el-Hâzinî (5./11.–6./12. yy.)",
       "tur": "Aktarıcı",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "K. ez-Zîc eserinde Sâbit'in R. fî Hisâb rü'yeti'l-ehille risalesinin bir versiyonunu korumuştur.",
       "gas": "GAS VI, 166"
@@ -744,7 +738,7 @@
       "hedef": "ibnul-mutran",
       "ad": "İbnü'l-Mutrân",
       "tur": "İktibas Eden",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Tıp",
       "ozet": "Bustânü'l-etibbâ'da Sâbit'in Galen özetlerinden (Mevlûdîn ve Esnâf...) parçalar alıntılamıştır.",
       "gas": "GAS VII, 381"
@@ -753,7 +747,7 @@
       "hedef": "nasiruddin-et-tusi",
       "ad": "Nasîrüddîn et-Tûsî",
       "tur": "Etkilediği & Düzenleyicisi",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Matematik & Trigonometri",
       "ozet": "Sâbit'in K. el-Mefrûdât'ını Tahrîr etmiş, İshâk–Sâbit Elementler ve Data redaksiyonlarını kullanıp değerlendirmiş, transversal şekilde Sâbit'in sinüs kullanımına tanıklık etmiştir.",
       "gas": "GAS V, 37, 88, 96, 104, 116, 122, 271"
@@ -762,7 +756,7 @@
       "hedef": "kutbeddin-es-sirazi",
       "ad": "Kutbeddîn eş-Şîrâzî",
       "tur": "Aktarıcı",
-      "kategori": "etkiledigi",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "Oxford Thurst. 3'teki Fasl fi't-Tarîk... parçasını tahminen Sâbit'e atfetmiştir.",
       "gas": "GAS VI, 168"
@@ -771,7 +765,7 @@
       "hedef": "gerhard-von-cremona",
       "ad": "Gerhard von Cremona",
       "tur": "Latince Mütercimi",
-      "kategori": "batili-etki",
+      "kategori": "bati",
       "alan": "Matematik & Astronomi",
       "ozet": "Sâbit'in eş-Şeklü'l-kattâ‘ (Liber de figura sectore) ve R. fî Seneti'ş-şems eserleri ile ıslah/tercüme ettiği Öklid Data, Autolykos ve Arşimet Dairenin Ölçümü metinlerini Latinceye çevirmiştir.",
       "gas": "GAS V, 83, 116, 131, 268; VI, 167"
@@ -780,7 +774,7 @@
       "hedef": "albertus-magnus-ve-roger-bacon",
       "ad": "Albertus Magnus, Roger Bacon, Robertus Anglicus ve X. Alfons",
       "tur": "Ortaçağ Avrupa Takipçileri",
-      "kategori": "batili-etki",
+      "kategori": "bati",
       "alan": "Astronomi & Astroloji",
       "ozet": "13. yüzyıl Avrupa'sında trepidasyon teorisi (De motu octave sphere) ve De imaginibus üzerinden Sâbit'e dayanmışlar; Roger Bacon Sâbit'in 66 yılda 1° devinim değerini Hiparkus ve Batlamyus'a tercih etmiş, Robertus Anglicus ise Sâbit'in ekliptik eğimi değerine (23° 33' 30\") yakın bir değer kullanmıştır.",
       "gas": "GAS VI, 46–50; VII, 152; XI, 279"
@@ -789,7 +783,7 @@
       "hedef": "peurbach-regiomontanus-kopernik",
       "ad": "Peurbach, Regiomontanus, Kopernik, Erasmus ve Reinhold",
       "tur": "Rönesans Avrupa Etkisi",
-      "kategori": "batili-etki",
+      "kategori": "bati",
       "alan": "Astronomi",
       "ozet": "Georg von Peurbach ve Johannes Regiomontanus, Theoricae novae planetarum ve Epitome eserlerinde Sâbit'in astronomi teorilerini aktarmış; Kopernik, Erasmus ve Reinhold bu aktarımlardan yararlanmıştır.",
       "gas": "GAS VI, 54; X, 276"
@@ -798,7 +792,7 @@
       "hedef": "john-wallis-clairaut",
       "ad": "John Wallis ve Clairaut le Cadet",
       "tur": "Modern Yeniden Keşif",
-      "kategori": "batili-etki",
+      "kategori": "bati",
       "alan": "Geometri",
       "ozet": "Sâbit'in Pisagor teoremini her türlü üçgen için genelleştirdiği yöntemi 17–18. yüzyıllarda yeniden keşfetmişlerdir.",
       "gas": "GAS V, 39, 77, 267"
@@ -842,7 +836,8 @@
       "nushalar": [
         "Halep, Bâsîl (Sbath, Fihris I, 93, No. 792)"
       ],
-      "gas": "GAS III, 261"
+      "gas": "GAS III, 261",
+      "nesir_tercume": ""
     },
     {
       "no": 3,
@@ -854,7 +849,8 @@
       "nushalar": [
         "Halep, el-Mâşita (Sbath, Fihris I, 93, No. 795)"
       ],
-      "gas": "GAS III, 261"
+      "gas": "GAS III, 261",
+      "nesir_tercume": ""
     },
     {
       "no": 4,
@@ -866,7 +862,8 @@
       "nushalar": [
         "Oxford, Bodleian, Marsh. 137/1 (vr. 1–65, h. 960; Uri, s. 136, No. 574)"
       ],
-      "gas": "GAS III, 261; VII, 381"
+      "gas": "GAS III, 261; VII, 381",
+      "nesir_tercume": ""
     },
     {
       "no": 5,
@@ -880,7 +877,8 @@
         "Halep, el-Mâşita (Sbath, Fihris I, 93, No. 794)",
         "Leningrad, Gosudarstvennaja Bibl., F. 130 (11a–13b, h. 396)"
       ],
-      "gas": "GAS III, 261; VII, 381"
+      "gas": "GAS III, 261; VII, 381",
+      "nesir_tercume": ""
     },
     {
       "no": 6,
@@ -891,7 +889,8 @@
       "nushalar": [
         "Leningrad, Gosudarstvennaja Bibl., F. 130 (8a–11b, h. 396)"
       ],
-      "gas": "GAS III, 261; VII, 381"
+      "gas": "GAS III, 261; VII, 381",
+      "nesir_tercume": ""
     },
     {
       "no": 7,
@@ -899,7 +898,9 @@
       "alan": "Zooloji & Veterinerlik",
       "statu": "Mevcut",
       "ozet": "Veterinerlik (el-Baytara) hakkında günümüze ulaşmış kitap.",
-      "gas": "GAS III, 261, 377–378"
+      "gas": "GAS III, 261, 377–378",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 8,
@@ -911,7 +912,8 @@
       "nushalar": [
         "Halep, el-Mâşita (Sbath, Fihris I, 93, No. 793)"
       ],
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nesir_tercume": ""
     },
     {
       "no": 9,
@@ -922,7 +924,8 @@
       "nushalar": [
         "Tahran, Senâ, 3190/46 (2 vr., h. 1004; Neşriyye VI, 565)"
       ],
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nesir_tercume": ""
     },
     {
       "no": 10,
@@ -933,7 +936,8 @@
       "nushalar": [
         "Leningrad, Gosudarstvennaja Bibl., F. 130 (3b–7b, h. 396)"
       ],
-      "gas": "GAS VII, 381"
+      "gas": "GAS VII, 381",
+      "nesir_tercume": ""
     },
     {
       "no": 11,
@@ -941,7 +945,9 @@
       "alan": "Tıp",
       "statu": "İktibas",
       "ozet": "Halife el-Mu‘tedıd için kaleme aldığı tıp derlemesi; İstanbul Ayasofya 3715, 92ii'de kaynak olarak kullanılır.",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 12,
@@ -949,7 +955,9 @@
       "alan": "Tıp Tarihi & Biyografi",
       "statu": "Mevcut",
       "ozet": "Yunanlar arasındaki Hipokrat adlı çok sayıda hekim üzerine kısa monografi; İbnü'n-Nedîm'in (el-Fihrist, s. 293–294) eserinde eksiksiz biçimde korunmuştur.",
-      "gas": "GAS III, 24–25"
+      "gas": "GAS III, 24–25",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 13,
@@ -957,7 +965,9 @@
       "alan": "Tıp (Nabız & Fizyoloji)",
       "statu": "Kayıp",
       "ozet": "Atardamarın iki zıt hareketi arasındaki sükûnda bulunan duraklamalar hakkında. İbn Ebî Usaybi‘a'ya (I, 218–220) göre iki risale hâlinde Süryanice telif edilmiş olup el-Kindî'ye reddiyedir. Talebesi ‘Îsâ b. Üseyd en-Nasrânî Arapçaya çevirmiş, Sâbit düzeltmiş, İshâk b. Huneyn övmüş, İbn Kernîb ise reddiye yazmıştır.",
-      "gas": "GAS III, 262; V, 263 dn. 3"
+      "gas": "GAS III, 262; V, 263 dn. 3",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 14,
@@ -965,7 +975,9 @@
       "alan": "Tıp",
       "statu": "Kayıp",
       "ozet": "İbn Ebî Usaybi‘a (I, 218–220) tarafından zikredilen tıp soruları kitabı.",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 15,
@@ -973,7 +985,9 @@
       "alan": "Tıp (Embriyoloji)",
       "statu": "Kayıp",
       "ozet": "Ceninin oluşumunun niteliği hakkında; İbn Ebî Usaybi‘a (I, 218–220) kaydıyla bilinir.",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 16,
@@ -981,7 +995,9 @@
       "alan": "Tıp (Diyetetik)",
       "statu": "Kayıp",
       "ozet": "Besinler/yiyecekler hakkında tıp kitabı (GAS III Dizin kaydı).",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 17,
@@ -989,7 +1005,9 @@
       "alan": "Tıp",
       "statu": "Kayıp",
       "ozet": "Nutfenin düşmesi için vaktin seçimi hakkında tıp/astroloji bağlantılı eser (GAS III Dizin kaydı).",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 18,
@@ -997,7 +1015,9 @@
       "alan": "Tıp (Farmakoloji)",
       "statu": "Kayıp",
       "ozet": "Hap/pastil (kurs) tarifi hakkında risale (GAS III Dizin kaydı).",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 19,
@@ -1005,7 +1025,9 @@
       "alan": "Tıp & Felsefe",
       "statu": "Kayıp",
       "ozet": "Tıp ve hikmet öğrenimine teşvik hakkında eser (GAS III Dizin kaydı).",
-      "gas": "GAS III, 263"
+      "gas": "GAS III, 263",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 20,
@@ -1013,7 +1035,9 @@
       "alan": "Tıp",
       "statu": "Kayıp",
       "ozet": "İbn Ebî Usaybi‘a (I, 218–220) tıp eserleri listesinin sonunda geçen başlık (tarama kesintisi nedeniyle son kelimesi eksiktir).",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 21,
@@ -1037,7 +1061,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 3631 (34a–38b, h. 6. yy.; Ritter–Walzer 832)"
       ],
-      "gas": "GAS III, 108, 261"
+      "gas": "GAS III, 108, 261",
+      "nesir_tercume": ""
     },
     {
       "no": 23,
@@ -1049,7 +1074,8 @@
         "İstanbul, Ayasofya, 3631 (38b–45a [s. 117'de 38b–45b], h. 6. yy. [s. 117'de h. 8. yy.]; Ritter–Walzer 832)",
         "Oxford, Bodleian, Marsh. 215/3 (7 vr.; Uri, s. 137, No. 579)"
       ],
-      "gas": "GAS III, 116–117, 261"
+      "gas": "GAS III, 116–117, 261",
+      "nesir_tercume": ""
     },
     {
       "no": 24,
@@ -1060,7 +1086,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 3631 (45b–55a, h. 6. yy.; Ritter–Walzer 832)"
       ],
-      "gas": "GAS III, 118, 261–262"
+      "gas": "GAS III, 118, 261–262",
+      "nesir_tercume": ""
     },
     {
       "no": 25,
@@ -1071,7 +1098,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 3631 (55a–58b, h. 6. yy.; Ritter–Walzer 832)"
       ],
-      "gas": "GAS III, 101, 262"
+      "gas": "GAS III, 101, 262",
+      "nesir_tercume": ""
     },
     {
       "no": 26,
@@ -1085,7 +1113,8 @@
         "Tahran, Meclis, 3821 (148b, h. 1006)",
         "Leningrad, Gosudarstvennaja Bibl., 163 (2a–10a, h. 6. yy.)"
       ],
-      "gas": "GAS III, 113, 262; VII, 381"
+      "gas": "GAS III, 113, 262; VII, 381",
+      "nesir_tercume": ""
     },
     {
       "no": 27,
@@ -1097,7 +1126,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 3631 (62a–65a, h. 6. yy.; Ritter–Walzer 832)"
       ],
-      "gas": "GAS III, 89, 262; VII, 381"
+      "gas": "GAS III, 89, 262; VII, 381",
+      "nesir_tercume": ""
     },
     {
       "no": 28,
@@ -1108,7 +1138,8 @@
       "nushalar": [
         "Gotha, 2029 (vr. 1–10; muhtemelen bu eser)"
       ],
-      "gas": "GAS III, 116, 262"
+      "gas": "GAS III, 116, 262",
+      "nesir_tercume": ""
     },
     {
       "no": 29,
@@ -1116,7 +1147,9 @@
       "alan": "Tıp (Tercüme)",
       "statu": "Tercüme",
       "ozet": "Galen'in iyi ve kötü hıltlar (chymos) hakkındaki kitabının Sâbit b. Kurre tarafından yapılan Arapça tercümesi; Huneyn b. İshâk (Galen-Übers. No. 76) tarafından tanıklık edilir.",
-      "gas": "GAS III, 118"
+      "gas": "GAS III, 118",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 30,
@@ -1125,7 +1158,9 @@
       "alan": "Tıp (Galen Özeti)",
       "statu": "Kayıp",
       "ozet": "Galen'in küçük nabız kitabının (ilâ Tusrûn) ihtisarı; İbn Ebî Usaybi‘a I, 128, 218–220'de kaydedilir.",
-      "gas": "GAS III, 82–83, 262"
+      "gas": "GAS III, 82–83, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 31,
@@ -1133,7 +1168,9 @@
       "alan": "Tıp (Galen Düzenlemesi)",
       "statu": "Kayıp",
       "ozet": "Galen'in ağrıyan organlar kitabının düzenlemesi; İbn Ebî Usaybi‘a I, 220'de zikredilir.",
-      "gas": "GAS III, 92"
+      "gas": "GAS III, 92",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 32,
@@ -1141,7 +1178,9 @@
       "alan": "Tıp (Galen Düzenlemesi)",
       "statu": "Kayıp",
       "ozet": "Galen'in büyük nabız kitabının (en-Nabdu'l-kebîr) düzenlemesi; İbn Ebî Usaybi‘a I, 219'da kaydedilir.",
-      "gas": "GAS III, 94"
+      "gas": "GAS III, 94",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 33,
@@ -1149,7 +1188,9 @@
       "alan": "Tıp (Galen Özeti)",
       "statu": "Kayıp",
       "ozet": "Galen'in K. el-Buhrân eserinin ihtisarı (GAS III Dizin kaydı).",
-      "gas": "GAS III, 96"
+      "gas": "GAS III, 96",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 34,
@@ -1157,7 +1198,9 @@
       "alan": "Tıp (Galen Özeti)",
       "statu": "Kayıp",
       "ozet": "Galen'in GAS III No. 19'daki kitabının ihtisarı; İbn Ebî Usaybi‘a I, 220'de zikredilir.",
-      "gas": "GAS III, 97"
+      "gas": "GAS III, 97",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 35,
@@ -1165,7 +1208,9 @@
       "alan": "Tıp (Galen Özeti)",
       "statu": "Kayıp",
       "ozet": "Galen'in Hipokrat görüşüne göre unsurlar kitabının (K. fi'l-Ustukusât ‘alâ re'yi Bukrât) ihtisarı (GAS III Dizin kaydı).",
-      "gas": "GAS III, 87, 263"
+      "gas": "GAS III, 87, 263",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 36,
@@ -1173,7 +1218,9 @@
       "alan": "Tıp (Galen/Hipokrat Düzenlemesi)",
       "statu": "Kayıp",
       "ozet": "Galen'in Hipokrat'a ait Havalar, Sular ve Ülkeler kitabı şerhinin düzenlemesi (GAS III Dizin kaydı).",
-      "gas": "GAS III, 37, 263"
+      "gas": "GAS III, 37, 263",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 37,
@@ -1181,7 +1228,9 @@
       "alan": "Tıp (Galen Düzenlemesi)",
       "statu": "Şüpheli",
       "ozet": "er-Râzî'nin el-Hâvî VII, 178'de müellif adı vermeden andığı Galen özeti; Sezgin eserin Huneyn b. İshâk'a mı yoksa Sâbit b. Kurre'ye mi ait olduğunu belirsiz bırakır.",
-      "gas": "GAS III, 108"
+      "gas": "GAS III, 108",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 38,
@@ -1189,7 +1238,9 @@
       "alan": "Tıp (Galen Düzenlemesi)",
       "statu": "Kayıp",
       "ozet": "Galen'in kara safra (De colera nigra) kitabının düzenlemesi; İbn Ebî Usaybi‘a I, 218'de zikredilir.",
-      "gas": "GAS III, 114, 262"
+      "gas": "GAS III, 114, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 39,
@@ -1197,7 +1248,9 @@
       "alan": "Tıp (Galen Özeti)",
       "statu": "Kayıp",
       "ozet": "Galen'in besinlerin kuvvetleri hakkındaki kitabının 3 risale hâlinde ihtisarı; İbn Ebî Usaybi‘a I, 219'da zikredilir.",
-      "gas": "GAS III, 118"
+      "gas": "GAS III, 118",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 40,
@@ -1206,7 +1259,9 @@
       "alan": "Tıp (Galen Düzenlemesi)",
       "statu": "Kayıp",
       "ozet": "Galen'in el-Hass ‘alâ te‘allümi't-tıbb (Protreptikos) eserinin düzenlemesi; İbn Ebî Usaybi‘a I, 218'de kaydedilir.",
-      "gas": "GAS III, 138, 262"
+      "gas": "GAS III, 138, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 41,
@@ -1214,7 +1269,9 @@
       "alan": "Tıp (Galen Düzenlemesi)",
       "statu": "Kayıp",
       "ozet": "Galen'in K. el-Kerme adlı eserinin düzenlemesi; İbn Ebî Usaybi‘a I, 218–220'de zikredilir.",
-      "gas": "GAS III, 262"
+      "gas": "GAS III, 262",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 42,
@@ -1225,7 +1282,8 @@
       "nushalar": [
         "Tahran, Yahyâ Mehdevî şahsi kütüphanesi (fotoğrafı: Tahran, Dânişgâh, mec. 2443, vr. 43–87, h. 590; Fihrist-i Mîkrûfîlmhâ, s. 694)"
       ],
-      "gas": "GAS III, 352"
+      "gas": "GAS III, 352",
+      "nesir_tercume": ""
     },
     {
       "no": 43,
@@ -1271,7 +1329,9 @@
       "alan": "Matematik & Astronomi (Küresel Trigonometri)",
       "statu": "Kayıp",
       "ozet": "Bürger ve Kohl'e (s. 80) göre Sâbit'in Almagest'teki çapraz/transversal şekil hakkında kaleme aldığı muhtemel ikinci ve daha ileri düzey çalışma.",
-      "gas": "GAS V, 269; VI, 90, 168"
+      "gas": "GAS V, 269; VI, 90, 168",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 46,
@@ -1299,7 +1359,8 @@
         "Kahire, Dâr, riyâd. 40 m (155b–159a, h. 1159; Kat. V¹, 200)",
         "Paris, BNF, 2457/43 (vr. 188–191, h. 359, es-Siczî'nin kopyası — K. ilâ İbn Vehb başlığıyla)"
       ],
-      "gas": "GAS V, 269, 271, 401; VII, 404"
+      "gas": "GAS V, 269, 271, 401; VII, 404",
+      "nesir_tercume": ""
     },
     {
       "no": 48,
@@ -1310,7 +1371,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 4832/6 (42a–45a, h. 5. yy.; Krause, 454)"
       ],
-      "gas": "GAS V, 269"
+      "gas": "GAS V, 269",
+      "nesir_tercume": ""
     },
     {
       "no": 49,
@@ -1338,7 +1400,8 @@
       "nushalar": [
         "Kahire, Dâr, riyâd. m 40 (200b–202a, h. 1159; Kat. V¹, 201)"
       ],
-      "gas": "GAS V, 98, 105, 271, 402"
+      "gas": "GAS V, 98, 105, 271, 402",
+      "nesir_tercume": ""
     },
     {
       "no": 51,
@@ -1470,7 +1533,8 @@
       "nushalar": [
         "Paris, BNF, 2457/45 (vr. 192–195, h. 359, es-Siczî'nin kopyası)"
       ],
-      "gas": "GAS V, 265, 271, 330"
+      "gas": "GAS V, 265, 271, 330",
+      "nesir_tercume": ""
     },
     {
       "no": 61,
@@ -1481,7 +1545,8 @@
       "nushalar": [
         "Tahran, Dânişkede-i Edebiyyât, Cum‘a 284/5 (2 vr., h. 10. yy.)"
       ],
-      "gas": "GAS V, 271"
+      "gas": "GAS V, 271",
+      "nesir_tercume": ""
     },
     {
       "no": 62,
@@ -1530,7 +1595,9 @@
       "alan": "Matematik (Geometri)",
       "statu": "İktibas",
       "ozet": "Anonim Mesâ'il müteferrika hendesiyye (Kahire, Dâr, riyâd. 40 m/1) eserinin 11. sorusunda alıntılanan Öklid açıklaması.",
-      "gas": "GAS V, 271, 397"
+      "gas": "GAS V, 271, 397",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 65,
@@ -1542,7 +1609,8 @@
         "İstanbul, Ayasofya, 4832/14 (60b–62a, h. 5. yy.; Krause, 456)",
         "Haydarabat, Osmania Univ. Libr., A. 1402 (4b–7b, h. 993)"
       ],
-      "gas": "GAS V, 80 ve dn. 4"
+      "gas": "GAS V, 80 ve dn. 4",
+      "nesir_tercume": ""
     },
     {
       "no": 66,
@@ -1554,7 +1622,8 @@
         "Tahran, Melik, 6188 (derleme içinde, 7 vr., h. 11. yy.)",
         "Râmpûr, Rızâ, 2367 (vr. 155–188, h. 11. yy.)"
       ],
-      "gas": "GAS V, 80 ve dn. 5; VII, 269–270"
+      "gas": "GAS V, 80 ve dn. 5; VII, 269–270",
+      "nesir_tercume": ""
     },
     {
       "no": 67,
@@ -1579,7 +1648,8 @@
         "Oxford, Bodleian, Marsh. 713 (200a–205b, h. 765, şekillerle)",
         "İstanbul, Topkapı Sarayı, Hazine, 455 (74a–78b, h. 10. yy.)"
       ],
-      "gas": "GAS VI, 166"
+      "gas": "GAS VI, 166",
+      "nesir_tercume": ""
     },
     {
       "no": 69,
@@ -1592,7 +1662,8 @@
         "Kahire, Tal‘at, mec. 377 (67a–68b, h. 1160)",
         "Leningrad, Gosudarstvennaja Bibl., F. 130 (1a–3a, h. 396)"
       ],
-      "gas": "GAS VI, 166, 293"
+      "gas": "GAS VI, 166, 293",
+      "nesir_tercume": ""
     },
     {
       "no": 70,
@@ -1604,7 +1675,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 4832/11 (53b–54a, h. 5. yy.; Krause, 456)"
       ],
-      "gas": "GAS VI, 166"
+      "gas": "GAS VI, 166",
+      "nesir_tercume": ""
     },
     {
       "no": 71,
@@ -1654,7 +1726,8 @@
       "nushalar": [
         "Oxford, Bodleian, Thurst. 3 (101b–102a, h. 675)"
       ],
-      "gas": "GAS VI, 90, 168"
+      "gas": "GAS VI, 90, 168",
+      "nesir_tercume": ""
     },
     {
       "no": 75,
@@ -1664,7 +1737,8 @@
       "statu": "Tercüme",
       "ozet": "İshâk b. Huneyn'e hitaben yazılan ve sekizinci feleğin ileri-geri salınımı (trepidasyon) öğretisini açıklayan meşhur risale. Arapçası İbn Yûnus'un Zîc'inde (59, 115–116) iktibas edilir; Latince tercümesi tam olarak günümüze ulaşmıştır.",
       "nesir_tercume": "Latince neşir: J. M. Millás Vallicrosa (Al-Andalus 10/1945/89–108); F. J. Carmody (1960, s. 102 vd.). İngilizce trc. O. Neugebauer (Proceed. Am. Philos. Soc. 106/1962/290–299).",
-      "gas": "GAS VI, 164, 168–169"
+      "gas": "GAS VI, 164, 168–169",
+      "nushalar": []
     },
     {
       "no": 76,
@@ -1688,7 +1762,8 @@
       "statu": "Şüpheli",
       "ozet": "Latince tercümesinde Sâbit müellif olarak görünmekle birlikte H. Hermelink'e göre (Isis 54/1963/502) Sâbit'e sonradan isnat edilmiştir.",
       "nesir_tercume": "Neşir: F. J. Carmody (1960, s. 145–148).",
-      "gas": "GAS VI, 169"
+      "gas": "GAS VI, 169",
+      "nushalar": []
     },
     {
       "no": 78,
@@ -1698,7 +1773,8 @@
       "statu": "Reddedilen",
       "ozet": "Küre tasavvuru hakkında Latince metin; H. Hermelink'e göre (Isis 54/1963/502) gerçek değildir (sahtedir).",
       "nesir_tercume": "Neşir: F. J. Carmody (1960, s. 140–144).",
-      "gas": "GAS VI, 169"
+      "gas": "GAS VI, 169",
+      "nushalar": []
     },
     {
       "no": 79,
@@ -1707,7 +1783,9 @@
       "alan": "Astronomi (Aletler)",
       "statu": "İktibas",
       "ozet": "Usturlabın kullanımı hakkında; Hiparkus'u usturlabın mucidi olarak anar. Yanlışlıkla el-Bîrûnî'ye atfedilen el-Mikyâsü'l-müreccah kitabında (Kahire, Tal‘at, mîkât 155, 1b–2a) alıntılanır.",
-      "gas": "GAS VI, 78 ve dp. 3, 169"
+      "gas": "GAS VI, 78 ve dp. 3, 169",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 80,
@@ -1715,7 +1793,9 @@
       "alan": "Astronomi & Matematik",
       "statu": "Kayıp",
       "ozet": "İskenderiyeli Theon'un Güneş ve Ay tutulmalarının hesaplanmasında yaptığı hatalar hakkında; el-Kıftî (118) ve İbn Ebî Usaybi‘a (I, 220) tarafından zikredilir.",
-      "gas": "GAS V, 184 ve dn. 2"
+      "gas": "GAS V, 184 ve dn. 2",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 81,
@@ -1723,7 +1803,9 @@
       "alan": "Astronomi (Zîcler)",
       "statu": "Kayıp",
       "ozet": "Yahyâ b. Ebî Mansûr'un Halife el-Me'mûn için hazırladığı ez-Zîcü'l-mümtehan ile Batlamyus'un Almagest cetvelleri arasındaki farklılıkların sebebi üzerine monografi (el-Kıftî, 120, 358).",
-      "gas": "GAS V, 168 ve dn. 3, 227; VI, 137"
+      "gas": "GAS V, 168 ve dn. 3, 227; VI, 137",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 82,
@@ -1731,7 +1813,9 @@
       "alan": "Astronomi (Zîcler)",
       "statu": "Kayıp",
       "ozet": "ez-Zîcü'l-mümtehan ile amel etme ve Habeş el-Hâsib'e yönelik istidrak/düzeltmeler hakkında (GAS VI Dizin kaydı).",
-      "gas": "GAS VI, 169"
+      "gas": "GAS VI, 169",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 83,
@@ -1739,7 +1823,9 @@
       "alan": "Astronomi",
       "statu": "Kayıp",
       "ozet": "Sind b. Alî'nin Sâbit'e sorduğu birçok soruya cevapları (el-Kıftî, 120; İbn Ebî Usaybi‘a I, 220).",
-      "gas": "GAS VI, 169–170"
+      "gas": "GAS VI, 169–170",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 84,
@@ -1747,7 +1833,9 @@
       "alan": "Astronomi",
       "statu": "Kayıp",
       "ozet": "Astronomi hesaplarının sınanmasıyla ilgili kitap (İbn Ebî Usaybi‘a I, 219).",
-      "gas": "GAS VI, 170"
+      "gas": "GAS VI, 170",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 85,
@@ -1755,7 +1843,9 @@
       "alan": "Astronomi",
       "statu": "Kayıp",
       "ozet": "Astronomi el kitabı (İbn Ebî Usaybi‘a I, 220).",
-      "gas": "GAS VI, 170"
+      "gas": "GAS VI, 170",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 86,
@@ -1763,7 +1853,9 @@
       "alan": "Astronomi & Doğa Felsefesi",
       "statu": "Kayıp",
       "ozet": "Galen'in çeşitli kitaplarında Güneş ve Ay'ın bu dünyadaki etkileri üzerine söylediklerini derlediği makale (el-Mes‘ûdî, Tenbîh, 72–73; İbn Ebî Usaybi‘a I, 102). Wiedemann'ın yanlışlıkla astrolojik sandığı bu eser İbn Ebî Usaybi‘a'ya göre bir astronomi makalesidir.",
-      "gas": "GAS VI, 96"
+      "gas": "GAS VI, 96",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 87,
@@ -1776,7 +1868,8 @@
         "Kastamonu, 607 (15 kitap, takriben 200 vr., h. 8. yy.)",
         "Escurial, 907 (15 kitap)"
       ],
-      "gas": "GAS V, 88, 90, 96–97, 104–105"
+      "gas": "GAS V, 88, 90, 96–97, 104–105",
+      "nesir_tercume": ""
     },
     {
       "no": 88,
@@ -1812,7 +1905,9 @@
       "alan": "Astronomi (Tahrîr)",
       "statu": "Mevcut",
       "ozet": "Öklid'in Phaenomena adlı eserinin Sâbit b. Kurre tarafından yapılan düzenlemesi.",
-      "gas": "GAS VI, 74, 168"
+      "gas": "GAS VI, 74, 168",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 91,
@@ -1834,7 +1929,9 @@
       "alan": "Matematik (Islah)",
       "statu": "Mevcut",
       "ozet": "Nasîrüddîn et-Tûsî'ye göre Arşimet'in Küre ve Silindir eserinin ilk anonim Arapça tercümesi Sâbit b. Kurre tarafından düzeltilmiştir.",
-      "gas": "GAS V, 122"
+      "gas": "GAS V, 122",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 93,
@@ -1846,7 +1943,8 @@
         "Paris, BNF, 2457/44 (vr. 191–192, h. 358, es-Siczî'nin kopyası)",
         "Cambridge, Univ. Libr., T-S. 41.64 (Geniza Fragmanı, muhtemelen aynısı)"
       ],
-      "gas": "GAS V, 130"
+      "gas": "GAS V, 130",
+      "nesir_tercume": ""
     },
     {
       "no": 94,
@@ -1873,7 +1971,9 @@
       "alan": "Matematik (Tercüme & Redaksiyon)",
       "statu": "Mevcut",
       "ozet": "J. Tropfke'nin tespitine göre Sözde-Arşimet'e ait Lemmalar kitabının Sâbit b. Kurre tarafından yapılan tercüme ve redaksiyonu.",
-      "gas": "GAS V, 134"
+      "gas": "GAS V, 134",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 96,
@@ -1912,7 +2012,9 @@
       "alan": "Matematik (Islah)",
       "statu": "Kayıp",
       "ozet": "İki makaleden oluşan anonim tercümenin ilk makalesini Sâbit b. Kurre ıslah etmiş, ikinci makaleyi ise uğraşlarına rağmen anlayamamıştır (İbnü'n-Nedîm, s. 267).",
-      "gas": "GAS V, 137, 144"
+      "gas": "GAS V, 137, 144",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 99,
@@ -1930,7 +2032,8 @@
         "New York, H. P. Kraus özel kütüphanesi (h. 7. yy.)",
         "Cezayir, 1446/6 (seçki, vr. 107–109)"
       ],
-      "gas": "GAS V, 155, 401"
+      "gas": "GAS V, 155, 401",
+      "nesir_tercume": ""
     },
     {
       "no": 100,
@@ -1938,7 +2041,9 @@
       "alan": "Astronomi & Matematiksel Coğrafya (Tahrîr)",
       "statu": "Mevcut",
       "ozet": "Theodosios'un dünyanın meskûn bölümleri hakkındaki kitabının Sâbit b. Kurre düzenlemesi.",
-      "gas": "GAS VI, 81, 168"
+      "gas": "GAS VI, 81, 168",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 101,
@@ -1946,7 +2051,9 @@
       "alan": "Astronomi (Tahrîr)",
       "statu": "Mevcut",
       "ozet": "Theodosios'un günler ve geceler (Peri hēmerōn kai nyktōn) hakkındaki kitabının Sâbit b. Kurre düzenlemesi.",
-      "gas": "GAS VI, 168"
+      "gas": "GAS VI, 168",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 102,
@@ -1954,7 +2061,9 @@
       "alan": "Astronomi (Tahrîr)",
       "statu": "Mevcut",
       "ozet": "Hypsikles'in doğuşlarla ilgili kitabının (Anaphorikos) Sâbit b. Kurre düzenlemesi.",
-      "gas": "GAS VI, 80, 168"
+      "gas": "GAS VI, 80, 168",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 103,
@@ -1974,7 +2083,9 @@
       "alan": "Matematik & Astronomi (Tercüme)",
       "statu": "Tercüme",
       "ozet": "Pappos'un Batlamyus'un Planisphaerium eseri için yazdığı şerhin Sâbit b. Kurre tarafından yapılan Arapça tercümesi (İbnü'n-Nedîm tanıklığı).",
-      "gas": "GAS V, 175"
+      "gas": "GAS V, 175",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 105,
@@ -1990,7 +2101,8 @@
         "Paris, BNF, 2482 (131 vr., h. 618, cümel)",
         "Escurial, 914 (Traktate V–IX, 131 vr.)"
       ],
-      "gas": "GAS VI, 89"
+      "gas": "GAS VI, 89",
+      "nesir_tercume": ""
     },
     {
       "no": 106,
@@ -2013,7 +2125,9 @@
       "alan": "Coğrafya (Tercüme)",
       "statu": "Tercüme",
       "ozet": "Batlamyus'un Geōgraphikē Hyphēgēsis eserinin el-Kindî için yapılan yetersiz tercümeden sonra Sâbit b. Kurre tarafından Arapçaya yapılmış daha iyi tercümesi (İbnü'n-Nedîm, 268). el-Bîrûnî (Tahdîd ve Tastîhu's-suver) tarafından K. Cuğrâfiyâ adıyla alıntılanır; Nallino'ya göre el-Battânî'nin Sûretü'l-ard kaynağıdır.",
-      "gas": "GAS XIII, 204, 242, 255"
+      "gas": "GAS XIII, 204, 242, 255",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 108,
@@ -2035,7 +2149,9 @@
       "alan": "Astrolojik Büyü",
       "statu": "İktibas",
       "ozet": "Tılsımlar hakkında makale; Ebû Mesleme el-Mecrîtî'nin Gâyetü'l-hakîm'inde (s. 37) alıntılanır ve tılsım hazırlama sanatını yıldızbiliminin en yüksek basamağı olarak andığı aktarılır.",
-      "gas": "GAS VII, 132, 151–152"
+      "gas": "GAS VII, 132, 151–152",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 110,
@@ -2043,7 +2159,9 @@
       "alan": "Astroloji",
       "statu": "Kayıp",
       "ozet": "Gezegenlerin doğası ve etkileri üzerine kitap (el-Kıftî, 117; İbn Ebî Usaybi‘a I, 220).",
-      "gas": "GAS VII, 151"
+      "gas": "GAS VII, 151",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 111,
@@ -2051,7 +2169,9 @@
       "alan": "Astroloji",
       "statu": "Kayıp",
       "ozet": "Batlamyus'un Tetrabiblos eserinin ilk makalesinin önemli bölümlerinin özeti/düzenlemesi (İbnü'n-Nedîm, 268; el-Kıftî, 118; İbn Ebî Usaybi‘a I, 220).",
-      "gas": "GAS VII, 44, 151"
+      "gas": "GAS VII, 44, 151",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 112,
@@ -2059,7 +2179,9 @@
       "alan": "Astroloji",
       "statu": "Kayıp",
       "ozet": "Batlamyus'un Tetrabiblos şerhi (İbn Ebî Usaybi‘a I, 219).",
-      "gas": "GAS VII, 151"
+      "gas": "GAS VII, 151",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 113,
@@ -2067,7 +2189,9 @@
       "alan": "Astroloji",
       "statu": "Kayıp",
       "ozet": "İbn Tâvûs (Ferecü'l-mehmûm, s. 202) tarafından geç döneme kadar bilinen astroloji kitabı.",
-      "gas": "GAS VII, 152"
+      "gas": "GAS VII, 152",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 114,
@@ -2075,7 +2199,9 @@
       "alan": "Astroloji",
       "statu": "Kayıp",
       "ozet": "Ebû Sehl en-Nevbahtî'nin sorularına verdiği cevaplar (GAS VII Dizin kaydı).",
-      "gas": "GAS VII, 152"
+      "gas": "GAS VII, 152",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 115,
@@ -2083,7 +2209,9 @@
       "alan": "Astrometeoroloji (Parapegma)",
       "statu": "Kayıp",
       "ozet": "Ağırlıklı noktası astrometeoroloji olan Parapegma niteliğinde eser; Irak'ta 30 yıl boyunca yürütülen gözlemlerin tamamlanamadan müellifin vefat etmesi bağlamında oğlu Sinân tarafından el-Bîrûnî'ye (el-Âsârü'l-bâkiye, 243) aktarılmıştır (el-Kıftî, 118–119; İbn Ebî Usaybi‘a I, 220).",
-      "gas": "GAS VII, 270"
+      "gas": "GAS VII, 270",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 116,
@@ -2091,7 +2219,9 @@
       "alan": "Meteoroloji",
       "statu": "Mevcut",
       "ozet": "Benû Mûsâ veya Sâbit b. Kurre tarafından gökyüzünde ve havada gözlemlenen atmosferik olay ve alâmetlerin kaydı.",
-      "gas": "GAS VII, 270"
+      "gas": "GAS VII, 270",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 117,
@@ -2099,7 +2229,9 @@
       "alan": "Meteoroloji (Tercüme)",
       "statu": "Kayıp",
       "ozet": "Geç antik dönem matematikçisi Epaphroditos'un (M.S. 5.–6. yy.) Aristoteles'in Meteoroloji'sindeki hale ve gökkuşağı bahsine yazdığı şerhin Sâbit b. Kurre tarafından yapılan Arapça tercümesi; İbnü'n-Nedîm (254) bunu Yahyâ b. Adî'nin el yazısıyla biliyordu (el-Kıftî, 59).",
-      "gas": "GAS VII, 230"
+      "gas": "GAS VII, 230",
+      "nushalar": [],
+      "nesir_tercume": ""
     },
     {
       "no": 118,
@@ -2111,7 +2243,8 @@
       "nushalar": [
         "İstanbul, Ayasofya, 4832 (54b–56a, h. 5. yy.; Krause, 456)"
       ],
-      "gas": "GAS VII, 329"
+      "gas": "GAS VII, 329",
+      "nesir_tercume": ""
     },
     {
       "no": 119,
@@ -2119,7 +2252,9 @@
       "alan": "Meteoroloji & Fizikî Coğrafya",
       "statu": "Kayıp",
       "ozet": "Denizlerin tuzlu oluşunun sebebi hakkında risale (GAS VII, 270 Dizin kaydı).",
-      "gas": "GAS VII, 270"
+      "gas": "GAS VII, 270",
+      "nushalar": [],
+      "nesir_tercume": ""
     }
   ],
   "nusha_dagilimi": [
@@ -2556,22 +2691,107 @@
     }
   ],
   "cilt_matrisi": [
-    { "cilt": "I", "konu": "İslami İlimler", "durum": "var", "ozet": "Yalnızca dipnot/dizin kaydı (GAS I, 387 n.)." },
-    { "cilt": "II", "konu": "Şiir", "durum": "var", "ozet": "Oğlu Sinân b. Sâbit b. Kurre maddesi bağlamında anılır (II, 105–106; II, 291 adaş Hassân b. Sâbit)." },
-    { "cilt": "III", "konu": "Tıp, Farmakoloji, Zooloji, Veterinerlik", "durum": "ana", "ozet": "Ana tıp maddesi (260–263), ez-Zahîre, Galen Cevâmi‘ ve İhtisâr'ları (75–138), el-Bukrâtûn (25), Aristoteles Hayevân özeti (352), el-Baytara (377–378)." },
-    { "cilt": "IV", "konu": "Simya, Kimya, Botanik, Ziraat", "durum": "var", "ozet": "Bağdat Harrânlılar çevresi ve Platon Tetralogie yorumu (97), Nikolaus/Aristoteles K. en-Nebât ıslahı (314)." },
-    { "cilt": "V", "konu": "Matematik", "durum": "ana", "ozet": "Ana matematik maddesi (264–271); arkadaş sayılar, parabol/paraboloid integrali, transversal teoremi, bileşik orantı, Pisagor genelleştirmesi, paraleller, cebir ve Yunan metinlerinin tercüme/ıslahları." },
-    { "cilt": "VI", "konu": "Astronomi", "durum": "ana", "ozet": "Ana astronomi maddesi (163–170); güneş apojesi, 66 yılda 1° devinim, trepidasyon (De motu octave sphere), gnomonik, Almagest/Planetary Hypotheses ıslahları ve Batı Avrupa etkisi." },
-    { "cilt": "VII", "konu": "Astroloji, Meteoroloji ve İlgili İlimler", "durum": "ana", "ozet": "Astroloji (151–152), meteoroloji (269–270, 30 yıllık Irak gözlemleri, el-Müşrika, Epaphroditos), astrometeoroloji (329) ile Tıp (381) ve Matematik (404–405) eklemeleri." },
-    { "cilt": "VIII", "konu": "Sözlükçülük (Leksikografi)", "durum": "yok", "ozet": "Kayıt yok." },
-    { "cilt": "IX", "konu": "Dilbilgisi (Gramer)", "durum": "yok", "ozet": "Kayıt yok (IX, 289–292 bağlamında yalnızca adaş Hassân b. Sâbit)." },
-    { "cilt": "X", "konu": "Matematiksel Coğrafya & Haritacılık I", "durum": "var", "ozet": "Avrupa astronomi geleneğindeki etkisi bağlamında geçer (X, 276)." },
-    { "cilt": "XI", "konu": "Matematiksel Coğrafya & Haritacılık II", "durum": "var", "ozet": "P. Tannery'ye göre 23° 33' 30\" ekliptik eğimi değeri (XI, 279)." },
-    { "cilt": "XII", "konu": "Haritalar Atlası", "durum": "yok", "ozet": "Harita kaydı yok." },
-    { "cilt": "XIII", "konu": "Matematiksel Coğrafya & Haritacılık III", "durum": "var", "ozet": "Batlamyus Coğrafyası'nın (K. Sûretü'l-ard) Arapça tercümesi, el-Bîrûnî alıntıları ve el-Battânî ilişkisi (XIII, 204, 242, 255)." },
-    { "cilt": "XIV", "konu": "İnsan & Kültür Coğrafyası I", "durum": "var", "ozet": "Dizin kaydı (XIV, 429)." },
-    { "cilt": "XV", "konu": "İnsan & Kültür Coğrafyası II", "durum": "yok", "ozet": "Kayıt yok (yalnızca XIV. cilt dizininde geçiş)." },
-    { "cilt": "XVI", "konu": "Edebiyat & Nesir I", "durum": "yok", "ozet": "Kayıt yok (XVI, 439'da oğlu Sinân b. Sâbit geçer)." },
-    { "cilt": "XVII", "konu": "Edebiyat & Nesir II", "durum": "yok", "ozet": "Kayıt yok." }
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Yalnızca dipnot/dizin kaydı (GAS I, 387 n.)."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Oğlu Sinân b. Sâbit b. Kurre maddesi bağlamında anılır (II, 105–106; II, 291 adaş Hassân b. Sâbit)."
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp, Farmakoloji, Zooloji, Veterinerlik",
+      "durum": "ana",
+      "ozet": "Ana tıp maddesi (260–263), ez-Zahîre, Galen Cevâmi‘ ve İhtisâr'ları (75–138), el-Bukrâtûn (25), Aristoteles Hayevân özeti (352), el-Baytara (377–378)."
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya, Kimya, Botanik, Ziraat",
+      "durum": "var",
+      "ozet": "Bağdat Harrânlılar çevresi ve Platon Tetralogie yorumu (97), Nikolaus/Aristoteles K. en-Nebât ıslahı (314)."
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana matematik maddesi (264–271); arkadaş sayılar, parabol/paraboloid integrali, transversal teoremi, bileşik orantı, Pisagor genelleştirmesi, paraleller, cebir ve Yunan metinlerinin tercüme/ıslahları."
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "ana",
+      "ozet": "Ana astronomi maddesi (163–170); güneş apojesi, 66 yılda 1° devinim, trepidasyon (De motu octave sphere), gnomonik, Almagest/Planetary Hypotheses ıslahları ve Batı Avrupa etkisi."
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji, Meteoroloji ve İlgili İlimler",
+      "durum": "ana",
+      "ozet": "Astroloji (151–152), meteoroloji (269–270, 30 yıllık Irak gözlemleri, el-Müşrika, Epaphroditos), astrometeoroloji (329) ile Tıp (381) ve Matematik (404–405) eklemeleri."
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükçülük (Leksikografi)",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi (Gramer)",
+      "durum": "yok",
+      "ozet": "Kayıt yok (IX, 289–292 bağlamında yalnızca adaş Hassân b. Sâbit)."
+    },
+    {
+      "cilt": 10,
+      "konu": "Matematiksel Coğrafya & Haritacılık I",
+      "durum": "var",
+      "ozet": "Avrupa astronomi geleneğindeki etkisi bağlamında geçer (X, 276)."
+    },
+    {
+      "cilt": 11,
+      "konu": "Matematiksel Coğrafya & Haritacılık II",
+      "durum": "var",
+      "ozet": "P. Tannery'ye göre 23° 33' 30\" ekliptik eğimi değeri (XI, 279)."
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar Atlası",
+      "durum": "yok",
+      "ozet": "Harita kaydı yok."
+    },
+    {
+      "cilt": 13,
+      "konu": "Matematiksel Coğrafya & Haritacılık III",
+      "durum": "var",
+      "ozet": "Batlamyus Coğrafyası'nın (K. Sûretü'l-ard) Arapça tercümesi, el-Bîrûnî alıntıları ve el-Battânî ilişkisi (XIII, 204, 242, 255)."
+    },
+    {
+      "cilt": 14,
+      "konu": "İnsan & Kültür Coğrafyası I",
+      "durum": "var",
+      "ozet": "Dizin kaydı (XIV, 429)."
+    },
+    {
+      "cilt": 15,
+      "konu": "İnsan & Kültür Coğrafyası II",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca XIV. cilt dizininde geçiş)."
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat & Nesir I",
+      "durum": "yok",
+      "ozet": "Kayıt yok (XVI, 439'da oğlu Sinân b. Sâbit geçer)."
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat & Nesir II",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    }
   ]
 }

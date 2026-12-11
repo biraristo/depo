@@ -210,21 +210,21 @@
       "konu": "Öğle/Zeval Çizgisinin Belirlenmesi ve Analemma Aktarımı",
       "oncul": "Yunancası kayıp olup 3./9. yy. ortalarından önce Arapçaya çevrilen Diodoros'un Analemma'sı (Ptolemaios'un Analemma'sı Araplarda bilinmiyordu)",
       "katki": "Güneş saati milinin 3 eşit olmayan gölge çizgisi ve 1. dikeyde güneş yüksekliği yöntemleriyle öğle çizgisinin çekilmesini ilk geometrik kanıtıyla ortaya koyması",
-      "sonraki": "Gnomonik ve kıble hesaplamaları (en-Neyrîzî ve el-Merrâkuşî ile anılması); C. Schoy (1922) ve P. Luckey (1948) araştırmaları",
+      "modern": "Gnomonik ve kıble hesaplamaları (en-Neyrîzî ve el-Merrâkuşî ile anılması); C. Schoy (1922) ve P. Luckey (1948) araştırmaları",
       "gas": "GAS V, 157, 170, 263–264; VI, 24, 159"
     },
     {
       "konu": "el-Mu‘allakât Şerhi Geleneği",
       "oncul": "Basra ve Kûfe filologlarının (Ebû ‘Amr eş-Şeybânî, İbnü'l-A‘râbî) erken dönem şiir rivayeti",
       "katki": "GAS II, 50'de Mu‘allakât şerhleri arasında 1. sırada yer alan ve Kahire Dâr edeb 3900'da korunan Şerhu'l-Mu‘allakât'ı telif etmesi",
-      "sonraki": "Paris 3280 (H. 616) anonim Mu‘allakât şerhinde sıklıkla alıntılanması; İbn Kuteybe, el-Merzübânî ve Yâkût aktarımları",
+      "modern": "Paris 3280 (H. 616) anonim Mu‘allakât şerhinde sıklıkla alıntılanması; İbn Kuteybe, el-Merzübânî ve Yâkût aktarımları",
       "gas": "GAS II, 50, 53; XVI, 328"
     },
     {
       "konu": "Bağdat Filolojisinin Nîşâbur'a Aktarımı",
       "oncul": "Irak'taki büyük filologlar (Ebû ‘Amr eş-Şeybânî, İbnü'l-A‘râbî) ve erken fusahâ’u'l-a‘râb rivayetleri",
       "katki": "Bağdat'tan Nîşâbur'a taşınarak Vali Abdullâh b. Tâhir çevresinde faaliyet göstermesi ve Ebû Hâmid el-Yezîdî'yi yetiştirmesi",
-      "sonraki": "Öğrencisi el-Yezîdî'nin dilbilgisi uzmanları üzerine bilinen en eski kitabı yazması; Şemir (K. el-Cîm) ve el-Ezherî üzerinden aktarım",
+      "modern": "Öğrencisi el-Yezîdî'nin dilbilgisi uzmanları üzerine bilinen en eski kitabı yazması; Şemir (K. el-Cîm) ve el-Ezherî üzerinden aktarım",
       "gas": "GAS VIII, 26, 167; IX, PDF 188; XVI, 328"
     }
   ],
@@ -234,7 +234,7 @@
       "hedef": "ebu-amr-es-seybani",
       "ad": "Ebû ‘Amr eş-Şeybânî",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Şiir",
       "ozet": "Bağdatlı Ahmed b. Hâlid (Ebû Sa‘îd ed-Darîr), Ebû ‘Amr eş-Şeybânî gibi önemli filologlardan dersler almıştır.",
       "gas": "GAS VIII, 167"
@@ -243,7 +243,7 @@
       "hedef": "ibnul-arabi",
       "ad": "İbnü'l-A‘râbî",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Şiir",
       "ozet": "Ebû Sa‘îd ed-Darîr (Ahmed b. Hâlid), İbnü'l-A‘râbî'den dersler almış önemli bir sözlükbilimci ve ediptir.",
       "gas": "GAS VIII, 167"
@@ -252,7 +252,7 @@
       "hedef": "ebu-hamid-el-yezidi",
       "ad": "Ebû Hâmid Ahmed b. Muhammed b. Şeybân el-Yezîdî (ö. muht. 250/864)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "Vali Abdullâh b. Tâhir tarafından Horasan'a davet edilen filologlardan olan ve dilbilgisi uzmanları üzerine bilinen en eski kitabı yazan el-Yezîdî, Alî b. Muhammed el-Kâtib ve anonim bir nakle göre Ebû Sa‘îd ed-Darîr'in öğrencisidir.",
       "gas": "GAS IX, PDF 188"
@@ -270,7 +270,7 @@
       "hedef": "sabit-b-kurre",
       "ad": "Sâbit b. Kurre",
       "tur": "Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik & Gnomonik",
       "ozet": "Sezgin, Ebû Sa‘îd ed-Darîr'i Sâbit b. Kurre'nin çağdaşı olarak anar ve Ptolemaios'un Analemma'sının Arapçaya çevrilmediğini vurgularken Ebû Sa‘îd'in öğle çizgisi makalesinin Diodoros'un incelemesiyle ilişkili olduğunu belirtir.",
       "gas": "GAS V, 170"
@@ -279,7 +279,7 @@
       "hedef": "abdullah-b-tahir",
       "ad": "Abdullâh b. Tâhir (Horasan Valisi, ö. 230/844)",
       "tur": "İdarî Çevre / Hami",
-      "kategori": "saray-hami",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Dilbilgisi",
       "ozet": "3./9. yüzyılın ilk çeyreğinde Nîşâbur'a bir grup fusahâ’u'l-a‘râb ve filolog (aralarında öğrencisi el-Yezîdî de bulunur) atayıp davet etmiştir; Bağdatlı filolog Ebû Sa‘îd ed-Darîr de Nîşâbur'daki söz konusu âlimler arasında yer alır.",
       "gas": "GAS VIII, 26; IX, PDF 188"
@@ -288,7 +288,7 @@
       "hedef": "semir",
       "ad": "Şemir (K. el-Cîm müellifi)",
       "tur": "Çağdaşı (Nîşâbur Çevresi)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim",
       "ozet": "Irak'ta uzun bir ikametten sonra İran'a dönüp Nîşâbur'daki âlimlerle (aralarında Bağdatlı filolog Ebû Sa‘îd ed-Darîr de yer alır) buluşmuş ve aktarımlarını K. el-Cîm vasıtasıyla sonraki nesillere erişilebilir kılmıştır.",
       "gas": "GAS VIII, 26"
@@ -297,7 +297,7 @@
       "hedef": "el-huseyn-b-el-fadl-el-beceli",
       "ad": "el-Hüseyn b. el-Fadl el-Becelî",
       "tur": "İlişkili Filolog (Metin Kesintili)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim",
       "ozet": "GAS VIII, 167–168'deki Ebû Sa‘îd ed-Darîr (Ahmed b. Hâlid) maddesinde 'Daha sonraları, diğer iki filolog el-Hüseyn b. el-Fadl el-Becelî ve Ebû İshâk el-Kureşî...' bağlamında zikredilir (168. sayfa devamı taramada yoktur).",
       "gas": "GAS VIII, 167–168"
@@ -306,7 +306,7 @@
       "hedef": "ebu-ishak-el-kuresi",
       "ad": "Ebû İshâk el-Kureşî",
       "tur": "İlişkili Filolog (Metin Kesintili)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim",
       "ozet": "GAS VIII, 167–168'deki Ebû Sa‘îd ed-Darîr maddesinde el-Hüseyn b. el-Fadl el-Becelî ile birlikte anılan iki filologdan biridir (168. sayfa devamı taramada yoktur).",
       "gas": "GAS VIII, 167–168"
@@ -315,7 +315,7 @@
       "hedef": "en-neyrizi",
       "ad": "en-Neyrîzî",
       "tur": "Paralel Otorite & Kaynak Tanığı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematik & Astronomi",
       "ozet": "Öklid şerhinde (s. 33, 65) iki yerde Diodoros'a atıf yaparak Ebû Sa‘îd'in Analemma kaynağının tespitine yardımcı olur; ayrıca GAS VI, 24'te kıblenin bulunmasında hesaplama yöntemleri bağlamında Ebû Sa‘îd ed-Darîr ve el-Merrâkuşî ile birlikte anılır.",
       "gas": "GAS V, 157; VI, 24"
@@ -324,7 +324,7 @@
       "hedef": "el-biruni",
       "ad": "el-Bîrûnî",
       "tur": "Paralel Tanık (Analemma)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematik & Astronomi",
       "ozet": "K. İfrâdi'l-makâl (s. 116) adlı eserinde Diodoros'un Analemma'sını açık biçimde alıntılayarak bu metnin Arapçaya çevrildiğini ve Ebû Sa‘îd ed-Darîr'in esas aldığı metinle büyük olasılıkla aynı olduğunu gösteren temel tanıklıktır.",
       "gas": "GAS V, 157"
@@ -333,7 +333,7 @@
       "hedef": "el-merrakusi",
       "ad": "Ebû Alî el-Hasan b. Alî el-Merrâkuşî (7./13. yy.)",
       "tur": "Aynı Hesaplama Geleneğinde Anılan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi & Gnomonik",
       "ozet": "GAS VI, 24'te kıblenin bulunması probleminin çözümünde hesaplama yöntemleri kullananlar arasında en-Neyrîzî ve Ebû Sa‘îd ed-Darîr ile birlikte zikredilir.",
       "gas": "GAS VI, 24"
@@ -342,7 +342,7 @@
       "hedef": "ibn-kuteybe",
       "ad": "İbn Kuteybe",
       "tur": "Klasik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat",
       "ozet": "‘Uyûnü'l-ahbâr (II, 16) adlı eserinde Bağdatlı sözlükbilimci ve edîb Ebû Sa‘îd ed-Darîr'i (Ahmed b. Hâlid) anan klasik kaynaklardandır.",
       "gas": "GAS XVI, 328"
@@ -351,7 +351,7 @@
       "hedef": "el-merzubani",
       "ad": "el-Merzübânî",
       "tur": "Klasik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Şiir",
       "ozet": "el-Muvaşşah (s. 45, 325–326) adlı eserinde Ebû Sa‘îd ed-Darîr'den (Ahmed b. Hâlid) söz eden temel klasik kaynaklardandır.",
       "gas": "GAS XVI, 328"
@@ -691,103 +691,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Şerhu'l-Mu‘allakât (50), Paris 3280 alıntısı (53) & K. el-Ebyât dizin (91)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (263–264): 2 eser, Diodoros Analemma'sı (157, 170) & dizin"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (159): İstihrâc hatti nısfi'n-nehâr & kıble hesaplamaları (24)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (167–168), Nîşâbur fusahâ'sı (26) & dizin (86, K. en-Nevâdir ?)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "Öğrencisi Ebû Hâmid el-Yezîdî (PDF 188) & dizin kaydı (262)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Madde (327–328): Nîşâbur'a taşınma, ö. 282/895 söylentisi, 2 eser"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "İndeks: Ahmed b. Hâlid (TR 310) & K. el-Ebyât XVI, 327 (TR 400)"

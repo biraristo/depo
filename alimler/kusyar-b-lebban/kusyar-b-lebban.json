@@ -180,28 +180,28 @@
       "konu": "Yeniçağ Ruffini-Horner Kök Alma Yönteminin Erken İslâm Matematiğindeki Tatbiki",
       "oncul": "Hint rakamlarıyla tam sayılarda ondalık hesaplama ve toz tahtası (silme/yerine yazma) işlemleri",
       "katki": "Kûşyâr b. Lebbân'ın *R. fî Usûli hisâbi'l-Hind*'de karekök ve ondalık küpkök alma işlemlerini sonradan Ruffini ve Horner tarafından yeniden keşfedilen yöntemle örnek üzerinde formüle etmesi ve altmışlık çarpım tablosunu (*cedvelü's-sittîn*) standartlaştırması",
-      "sonraki": "en-Nesevî'nin *el-Mukni‘*'de Kûşyâr'a bağlı kalarak bu yöntemi sürdürmesi ve *‘Iyyûn ha‘ikkârîm* İbranice tercümesi üzerinden Batı'ya (Jordanus Nemorarius öncülüğü) etki etmesi",
+      "modern": "en-Nesevî'nin *el-Mukni‘*'de Kûşyâr'a bağlı kalarak bu yöntemi sürdürmesi ve *‘Iyyûn ha‘ikkârîm* İbranice tercümesi üzerinden Batı'ya (Jordanus Nemorarius öncülüğü) etki etmesi",
       "gas": "GAS V, 344–346, 404"
     },
     {
       "konu": "Küresel Trigonometri ve Tanjant Fonksiyonunun Müstakil Zîc Yapısı İçinde Kuramsallaşması",
       "oncul": "Menelaos'un *Sphaerica*'sı, Batlamyus'un *Almagest*'i ve İbnü'l-A‘lem, el-Battânî, Habeş gibi seleflerin cetvelleri",
       "katki": "*ez-Zîcü'l-câmi‘* (353/964) eserinin 4. makalesinde küresel ve düzlemsel trigonometrinin, küresel sinüs önermesinin ve tanjant fonksiyonunun delilleriyle ortaya konulması (muhtemelen küresel trigonometride en eski Arapça eser)",
-      "sonraki": "5./11. yüzyıl anonim *Câmi‘ kavânîn ‘ilmi'l-hey'e* eserinde küresel üçgen hesabının temel kaynaklarından biri olarak kullanılması",
+      "modern": "5./11. yüzyıl anonim *Câmi‘ kavânîn ‘ilmi'l-hey'e* eserinde küresel üçgen hesabının temel kaynaklarından biri olarak kullanılması",
       "gas": "GAS V, 344–345; VI, 65–66, 246–248"
     },
     {
       "konu": "Matematiksel Coğrafyada Sıfır Meridyeninin Toledo'nun 28°30' Batısına Kaydırılması",
       "oncul": "*Me'mûn Coğrafyası*'nın Bağdat–Atlantik arası eski boylam değerleri",
       "katki": "90 şehirlik yedi iklim tablosunda boylamları Toledo'nun 28°30' (Kanarya Adaları'nın 17°30') batısındaki sıfır meridyenine göre veren bilinen en eski tablonun sunulması ve Roma (45°25') ile Konstantinopolis'in (59°50') bilinen en eski düzeltilmiş boylamlarının kaydedilmesi",
-      "sonraki": "*Me'mûn Coğrafyası* düzeltmeleri için bir *terminus post quem* oluşturması ve Abraham bar Hiyya Savasorda (ö. 1136) ile el-Merrâküşî tablolarında aynı sıfır meridyeni sisteminin sürmesi",
+      "modern": "*Me'mûn Coğrafyası* düzeltmeleri için bir *terminus post quem* oluşturması ve Abraham bar Hiyya Savasorda (ö. 1136) ile el-Merrâküşî tablolarında aynı sıfır meridyeni sisteminin sürmesi",
       "gas": "GAS X, 164–165; XIII, 271–273, 277–279"
     },
     {
       "konu": "Astronomi ile Astroloji Arasındaki Epistemolojik Ayrım",
       "oncul": "Klasik astroloji külliyatı içinde astronomi ve ahkâm-ı nücûmun iç içe yürütülmesi",
       "katki": "Astronomiyi geometrik kanıtlara dayanan alet ve gözlem bilimi olarak tanımlarken, bizzat el kitabı (*el-Müdhal*) yazdığı astrolojiyi kanıtlanamayan tahmin ve kuruntuya dayalı bir disiplin diye nitelendirmesi",
-      "sonraki": "Bir yandan *el-Müdhal*'ın 49 Arapça yazma ve Farsça/Türkçe tercümelerle standart başvuru kitabı haline gelmesi, diğer yandan bilimsel delillendirme ölçütünün öne çıkarılması",
+      "modern": "Bir yandan *el-Müdhal*'ın 49 Arapça yazma ve Farsça/Türkçe tercümelerle standart başvuru kitabı haline gelmesi, diğer yandan bilimsel delillendirme ölçütünün öne çıkarılması",
       "gas": "GAS VI, 246, 248; VII, 182–183"
     }
   ],
@@ -233,7 +233,7 @@
       "hedef": "el-biruni",
       "ad": "Ebü'r-Reyhân el-Bîrûnî",
       "tur": "Çağdaşı & Alıntılayan Otorite",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematik, Astronomi & Astroloji",
       "ozet": "el-Bîrûnî tarafından alıntılanmıştır (GAS V, 343); ayrıca anonim 5./11. yüzyıl Zîc kitabı (Düstûru'l-müneccimîn, Paris 5968), Câmi‘ kavânîn ‘ilmi'l-hey'e (Saray Ahmet III, 3342), Sefînetü'l-ahkâm ve el-Harakî'nin Münteha'l-idrâk'ında aynı ilmî otoriteler listesinde yan yana zikredilirler.",
       "gas": "GAS V, 343; VI, 64–66, 151 dn. 1; VII, 24"
@@ -242,7 +242,7 @@
       "hedef": "ebul-hasan-en-nesevi",
       "ad": "Ebü'l-Hasen ‘Alî b. Ahmed en-Nesevî",
       "tur": "Küpkök Yönteminde Takipçisi (Tartışmalı Öğrencilik)",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik & Astronomi",
       "ozet": "Klasik rivayette en-Nesevî'nin Kûşyâr b. Lebbân'ın (ve Ebû Ma‘şer'in) öğrencisi olduğu aktarılsa da Sezgin bunun kulağa pek muhtemel gelmediğini belirtir (GAS V, 345–346). Bununla birlikte Luckey, en-Nesevî'nin küpkök alma yönteminde Kûşyâr'a çok bağlı kaldığını ve ikisinin Jordanus Nemorarius'un selefleri olduğunu göstermiştir (GAS V, 344, 346); ayrıca ikisi de sık sık el-Battânî'nin Zîc'ine atıf yapar (GAS VI, 186).",
       "gas": "GAS V, 344–346; VI, 186"
@@ -251,7 +251,7 @@
       "hedef": "ibnul-alem-el-bagdadi",
       "ad": "İbnü'l-A‘lem eş-Şerîf el-Bağdâdî",
       "tur": "Kaynak & Eseri Kûşyâr'da Korunan Öncül",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi",
       "ozet": "375/985'te vefat eden İbnü'l-A‘lem'in çok övülen ez-Zîcü'l-‘Adudî adlı eseri Kûşyâr b. Lebbân'ın Zîc'inde günümüze kısmen ulaşmış ve Kennedy'ye göre Kûşyâr'ın başlıca cetvel kaynaklarından biri olmuştur.",
       "gas": "GAS V, 309; VI, 247"
@@ -260,7 +260,7 @@
       "hedef": "el-battani",
       "ad": "el-Battânî",
       "tur": "Temel Zîc Kaynağı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi & Matematiksel Coğrafya",
       "ozet": "Kûşyâr b. Lebbân'ın sık sık Zîc'ine atıfta bulunduğu ve Kennedy'ye göre cetvellerini kaynak olarak kullandığı başlıca astronomlardandır.",
       "gas": "GAS VI, 186, 247"
@@ -269,7 +269,7 @@
       "hedef": "habes-el-hasib",
       "ad": "Habeş el-Hâsib",
       "tur": "Cetvel Kaynağı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi",
       "ozet": "E. S. Kennedy'nin tespitine göre Kûşyâr b. Lebbân'ın Zîc'inde cetvellerini kaynak olarak kullandığı erken dönem İslâm astronomlarından biridir.",
       "gas": "GAS VI, 247"
@@ -278,7 +278,7 @@
       "hedef": "yahya-b-ebi-mansur",
       "ad": "Yahyâ b. Ebî Mansûr",
       "tur": "Cetvel Kaynağı & Şüpheli Risale Bağlantısı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi",
       "ozet": "Kûşyâr b. Lebbân'ın kaynak olarak cetvellerini kullandığı öncülerdendir (GAS VI, 247). Ayrıca Yahyâ b. Ebî Mansûr'un ez-Zîcü'l-mümtehan'ında (Escurial 927) geçen 'R. ‘Amel ta‘dîli'l-eyyâm (li-Kûşyâr!)' parçasının Kûşyâr b. Lebbân'a ait olup olmadığı belirsizdir (GAS VI, 137).",
       "gas": "GAS VI, 137, 247"
@@ -287,7 +287,7 @@
       "hedef": "ebu-maser-el-belhi",
       "ad": "Ebû Ma‘şer el-Belhî",
       "tur": "Astronomi/Astroloji Kaynağı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi & Astroloji",
       "ozet": "Kennedy'ye göre Kûşyâr b. Lebbân astronomi tablolarında Ebû Ma‘şer'in cetvellerinden yararlanmıştır; ayrıca astroloji literatüründe aynı otoriteler geleneği içinde yer alırlar.",
       "gas": "GAS VI, 247; VII, 20, 24"
@@ -296,7 +296,7 @@
       "hedef": "hypsikles",
       "ad": "Hypsikles",
       "tur": "Benzer Başlıklı Eser Mukayesesi",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Matematik & Astronomi",
       "ozet": "Arapların bildiği Hypsikles'e ait K. el-Ecrâm ve'l-eb‘âd kitabının bir matematik bölümüne sahip olduğu tahminini Sezgin, Kûşyâr b. Lebbân'ın aynı başlıklı anlatımıyla benzerliğine dayandırır.",
       "gas": "GAS V, 144"
@@ -305,7 +305,7 @@
       "hedef": "batlamyus",
       "ad": "Batlamyus (Ptolemaios)",
       "tur": "Kuramsal Öncül & Almagest Eksiklerini Tamamlama",
-      "kategori": "tenkit",
+      "kategori": "oncul",
       "alan": "Astronomi & Coğrafya",
       "ozet": "Kûşyâr b. Lebbân, ez-Zîcü'l-câmi‘ önsözünde önceki eserlerde Almagest cetvellerinin eksik kaldığını belirterek bunları tamamladığını ifade eder (GAS VI, 248); coğrafî tablosunda ise Akdeniz/Batı boylamları Me'mûn değerlerinden saparak Toledo 28°30' batısı sıfır meridyenine oturur (GAS X, 164–165; XIII, 277–278).",
       "gas": "GAS VI, 248; X, 164–165; XIII, 277–278"
@@ -314,7 +314,7 @@
       "hedef": "ibn-yunis",
       "ad": "İbn Yûnis",
       "tur": "Çağdaş (H. Suter Kronoloji Tartışması)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi",
       "ozet": "H. Suter, Kûşyâr'ın Zîc'inin İbn Yûnis (ö. 399/1009) tarafından alıntılanmamasından hareketle h. 399'dan sonra yazıldığını tahmin etmişti; ancak h. 393 müellif nüshasından kopyalanan İskenderiye yazması bu tahmini çürütmüştür. Sezgin'e göre Kûşyâr'ın tabloları İbn Yûnis'e muhtemelen hiç ulaşmamıştır.",
       "gas": "GAS V, 344"
@@ -323,7 +323,7 @@
       "hedef": "salom-ben-yosef-enabi",
       "ad": "Şalom Ben Yosef Enabi",
       "tur": "İbranice Mütercimi",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematik",
       "ozet": "Kûşyâr'ın R. fî Usûli hisâbi'l-Hind kitabının ilk bölümünü ‘Iyyûn ha‘ikkârîm başlığıyla İbraniceye serbest tercümeyle aktarmıştır (Oxford, Bodl. Oppenh. 272 A. Qu.).",
       "gas": "GAS V, 345–346"
@@ -332,7 +332,7 @@
       "hedef": "muhammed-b-umer-et-tebrizi",
       "ad": "Muhammed b. ‘Umer b. ‘Alî Tâlib et-Tebrîzî",
       "tur": "Farsça Mütercimi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "Kâtip Çelebi'ye (II, 971) göre Kûşyâr'ın Zîc'ini —muhtemelen ez-Zîcü'l-câmi‘'i— Selçuklu sultanı Melikşah için h. 483 yılında Farsçaya tercüme etmiştir.",
       "gas": "GAS VI, 248"
@@ -341,7 +341,7 @@
       "hedef": "ibnus-salah",
       "ad": "Ebü'l-Fütûh Ahmed b. Muhammed b. es-Serî (İbnü's-Salâh)",
       "tur": "Usturlap Risalesi Münekkidi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Astronomi & Alet Yapımı",
       "ozet": "ö. 548/1153; Kûşyâr b. Lebbân'ın K. el-Asturlâb risalesini eleştirmiştir (Kat. Tahran, Meclis XIX, 344).",
       "gas": "GAS VI, 249"
@@ -350,7 +350,7 @@
       "hedef": "ed-damgani",
       "ad": "Ebû Sa‘îd Mansûr b. ‘Alî Bundâr ed-Dâmğânî",
       "tur": "Eserini Kullanan Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "507/1113'te kaleme aldığı Mecmû‘u ekâvîli'l-hukemâ’ adlı kapsamlı doğum astrolojisi derlemesinde Kûşyâr b. Lebbân el-Cîlî'yi (`k` kısaltmasıyla) kaynakları arasında kullanmıştır.",
       "gas": "GAS VII, 21"
@@ -359,7 +359,7 @@
       "hedef": "nasiruddin-et-tusi",
       "ad": "Ebû Ca‘fer Nasîrüddîn et-Tûsî",
       "tur": "Astroloji Eserini İktibas Eden",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "ö. 672/1274; Sefînetü'l-ahkâm adlı kapsamlı astroloji eserinin kaynakları arasında 'kitâbu Kûşyâr el-Fârisî' (s. 23) ve özellikle 'Kûşyâr b. Lebbân'dan: Mücmelü'l-usûl'ü (s. 24) alıntılamıştır.",
       "gas": "GAS VII, 23–24"
@@ -368,7 +368,7 @@
       "hedef": "et-tikriti",
       "ad": "Yahyâ b. Cerîr et-Tikrîtî / İbn Berdeveyh",
       "tur": "Astroloji Kaynak Listesi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "5./11. yüzyılın ikinci yarısına ait el-Kitâb el-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye'nin (Nuruosmaniye 2804) kullandığı kaynaklar indeksinde Kûşyâr b. Lebbân da zikredilir.",
       "gas": "GAS VII, 19–20"
@@ -377,7 +377,7 @@
       "hedef": "muhammed-el-mihalici",
       "ad": "Muhammed b. Husrev el-Mîhâlîcî",
       "tur": "Türkçe Mütercimi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "Kûşyâr b. Lebbân'ın el-Müdhal fî sinâ‘ati ahkâmi'n-nücûm adlı eserini Türkçeye tercüme etmiştir (Hamidiye 835).",
       "gas": "GAS VII, 183"
@@ -386,7 +386,7 @@
       "hedef": "ed-dukali",
       "ad": "Ebû ‘Abdullâh b. ‘Abdülkerîm ed-Dukâlî",
       "tur": "Şârihi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "Kûşyâr b. Lebbân'ın el-Müdhal fî sinâ‘ati ahkâmi'n-nücûm eseri üzerine bir şerh yazmıştır (Tunis, Bibl. Nat. 526 m).",
       "gas": "GAS VII, 183"
@@ -395,7 +395,7 @@
       "hedef": "ebu-nasr-el-kummi",
       "ad": "Ebû Nasr el-Müneccim el-Kummî",
       "tur": "Yazma Tablosu Aidiyet Karışıklığı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Matematiksel Coğrafya & Astroloji",
       "ozet": "Oxford, Bodl. Or. 137 (18r) yazmasında el-Kummî'nin eseri içinde bulunan 99 koordinatlı coğrafî tablo gerçekte Kûşyâr b. Lebbân'a aittir; el-Kummî ayrıca el-Kitâb el-muhtâr ve Sefînetü'l-ahkâm kaynaklarında Kûşyâr ile birlikte anılır.",
       "gas": "GAS VII, 20, 24; XIII, 272–273"
@@ -404,7 +404,7 @@
       "hedef": "el-hareki",
       "ad": "Ebû Bekr Muhammed b. Ahmed el-Harakî",
       "tur": "Eserinden Yararlanan / Anan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "ö. 533/1138; yanlışlıkla el-Fergânî'ye atfedilen Münteha'l-idrâk fî tekâsîmi'l-eflâk (Bağdat, Evkâf 5497) eserinde presesyon değerini incelerken Kûşyâr b. Lebbân'ı otoriteler arasında anar.",
       "gas": "GAS VI, 151 dn. 1"
@@ -413,7 +413,7 @@
       "hedef": "abraham-bar-hiyya",
       "ad": "Abraham bar Hiyya Savasorda",
       "tur": "Aynı Sıfır Meridyeni Geleneği",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematiksel Coğrafya",
       "ozet": "ö. 1136; Sefer ha-Ibbur cetvelindeki koordinatları Kûşyâr b. Lebbân'ın tablosunda olduğu gibi Toledo'nun 28°30' batısındaki sıfır meridyenine göre hesaplamıştır.",
       "gas": "GAS X, 165; XIII, 272"
@@ -422,7 +422,7 @@
       "hedef": "ibnul-kemmad",
       "ad": "Ebû Ca‘fer Ahmed b. Yûsuf İbnü'l-Kemmâd",
       "tur": "Sıfır Meridyeni & Akdeniz Ekseni Düzeltmesi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematiksel Coğrafya",
       "ozet": "6./11. yüzyılın ikinci yarısında Endülüs'te hazırladığı coğrafî koordinatlar Toledo–Bağdat mesafesinin 3°'lik farka kadar düzeltilmiş halini ökümenin büyük kısmı için gösterir (GAS X, 165–166).",
       "gas": "GAS X, 165–166"
@@ -431,7 +431,7 @@
       "hedef": "ebul-hasan-el-merrakusi",
       "ad": "Ebü'l-Hasan el-Merrâküşî",
       "tur": "Aynı Sıfır Meridyeni Geleneği",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematiksel Coğrafya",
       "ozet": "Kûşyâr b. Lebbân'ın tablolarında ilk kez görülen Toledo'nun 28°30' batısındaki sıfır meridyenine göre kaydedilmiş şehirlerin büyük bir kısmı el-Merrâküşî'de de ortaya çıkmaktadır.",
       "gas": "GAS XIII, 272"
@@ -440,7 +440,7 @@
       "hedef": "el-hemdani",
       "ad": "el-Hemdânî",
       "tur": "Boylam Sayım Yönü Mukayesesi",
-      "kategori": "cagdas",
+      "kategori": "oncul",
       "alan": "Matematiksel Coğrafya",
       "ozet": "Theodoricus Ruffi'nin cetvellerinde boylam derecelerini doğu sınırından başlamayı tercih etmesi bağlamında el-Hemdânî ve Kûşyâr birlikte zikredilir.",
       "gas": "GAS X, 243–244"
@@ -449,7 +449,7 @@
       "hedef": "theodoricus-ruffi",
       "ad": "Theodoricus Ruffi",
       "tur": "Ortaçağ Batı Coğrafya Tablosu Mukayesesi",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematiksel Coğrafya",
       "ozet": "Arap-Toledo ekolünün astronomlarına bağımlılık gösteren Ruffi, boylam derecelerini saymada el-Hemdânî ve Kûşyâr ile karşılaştırılır.",
       "gas": "GAS X, 243–244"
@@ -458,7 +458,7 @@
       "hedef": "jordanus-nemorarius",
       "ad": "Jordanus Nemorarius",
       "tur": "Kök Alma Yönteminde Dolaylı Etki",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematik",
       "ozet": "P. Luckey'in gösterdiği üzere yalnızca en-Nesevî değil, kitabı İbranice tercümesiyle Batı'da bilinen Kûşyâr b. Lebbân da Jordanus Nemorarius'un karekök ve küpkök alma yönteminin selefidir.",
       "gas": "GAS V, 346"
@@ -467,7 +467,7 @@
       "hedef": "el-beyhaki",
       "ad": "el-Beyhakî",
       "tur": "Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "Tetimme (s. 83) adlı eserinde Kûşyâr b. Lebbân hakkında temel klasik biyografik bilgiyi verir.",
       "gas": "GAS V, 345"
@@ -476,7 +476,7 @@
       "hedef": "el-kifti",
       "ad": "İbnü'l-Kıftî",
       "tur": "Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "İhbârü'l-‘ulemâ’ bi-ahbâri'l-hukemâ’ (s. 97) eserinde Kûşyâr b. Lebbân'ı kaydeder.",
       "gas": "GAS V, 345"
@@ -485,7 +485,7 @@
       "hedef": "katip-celebi",
       "ad": "Kâtip Çelebi",
       "tur": "Bibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Bibliyografi & Astronomi",
       "ozet": "Keşfü'z-zunûn (II, 971) adlı eserinde Kûşyâr'ın Zîc'inin —muhtemelen ez-Zîcü'l-câmi‘— h. 483'te Melikşah için Farsçaya çevrildiğini bildirir.",
       "gas": "GAS VI, 248"
@@ -494,7 +494,7 @@
       "hedef": "es-siczi",
       "ad": "Ebû Sa‘îd Ahmed b. Muhammed b. ‘Abdülcelîl es-Siczî",
       "tur": "Çağdaş & Ortak Kaynak Atfı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi & Astroloji",
       "ozet": "5./11. yüzyıl anonim Zîc kitabı (Paris 5968), Câmi‘ kavânîn ‘ilmi'l-hey'e (Saray Ahmet III, 3342), ed-Dâmğânî'nin Mecmû‘u (507/1113) ve Nasîrüddîn et-Tûsî'nin Sefînetü'l-ahkâm'ında Kûşyâr b. Lebbân ile birlikte temel kaynaklar arasında yer alır.",
       "gas": "GAS VI, 65–66; VII, 21, 24"
@@ -503,7 +503,7 @@
       "hedef": "el-kindi",
       "ad": "Ya‘kûb b. İshâk el-Kindî",
       "tur": "Astroloji Kaynak Geleneği",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "el-Kitâb el-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye, ed-Dâmğânî'nin Mecmû‘u ve Nasîrüddîn et-Tûsî'nin Sefînetü'l-ahkâm'ında Kûşyâr b. Lebbân ile birlikte temel astrolojik otoriteler arasında sayılır.",
       "gas": "GAS VII, 19–21, 23–24"
@@ -1380,103 +1380,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Şahıs Dizininde (TR 388 / PDF 410) 'Kûşyâr b. Lebbân 311' kaydı yer alır; s. 311 gövde metni tarama dosyasında mevcut değildir."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (343–345) & Ek (404): 323–333 doğumu, 353/964 Zîc telifi, İskenderiye h. 393 yazmasıyla Suter tashihi, toz tahtası, Ruffini-Horner kök alma, cedvelü's-sittîn, küresel sinüs/tanjant, 3 eser (R. fî Usûli hisâbi'l-Hind, ‘Uyûnü'l-usûl, ez-Zîcü'l-câmi‘), dn. 1a–b tashihleri & Hypsikles (144), İbnü'l-A‘lem (309), en-Nesevî (345–346)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (246–249) & Ek (294): Kennedy tenkidi, 4. makale küresel trigonometri, ez-Zîcü'l-câmi‘ (10 yazma + h. 483 Farsça tercüme + el-Eb‘âd ve'l-ecrâm tespiti), ez-Zîcü'l-bâliğ, K. el-Asturlâb (16 yazma + İbnü's-Salâh eleştirisi), doksografik alıntılar (64–66, 151, 186) & Escurial 927 şüphesi (137)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Madde (182–183): Astroloji eleştirisi (Yeni Cami 53b), astrometeoroloji, el-Müdhal / el-Mücmel (4 makale, 49 Arapça yazma, Farsça/Türkçe tercümeler, ed-Dukâlî şerhi), Dizin (183: K. el-İhtiyârât, R. Delâlâtü'l-kevâkib, K. el-Kırânât) & kaynak alıntıları (19–21, 23–24)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Boylam Düzeltmeleri (164–166, 243–244): Toledo 28°30' batısı sıfır meridyenine göre Roma (45°25') ve Konstantinopolis'in (59°50') bilinen en eski düzeltilmiş boylamları; İbnü'l-Kemmâd & Theodoricus Ruffi mukayeseleri"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Şahıs ve Konu İndeksleri (TR 511, 545 / PDF 525, 559): Kûşyâr b. Lebbân b. Bâşehrî el-Cîlî ve Kûşyâr b. Lebbân Cetveli (X, 164, 165, 243)"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "ana",
       "ozet": "Ana Madde (277–279) & Öncül/Tablo Tashihi (271–273): 90 şehirlik yedi iklim koordinat tablosu (Leiden Or. 8, 88b; Fatih 3418, 89a), Toledo 28°30' batısı sıfır meridyeni, Hûr koordinatı, bilinçsiz derleme tespiti ve Bodl. Or. 137 (18r) tablosunun Kûşyâr'a iadesi"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok"

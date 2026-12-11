@@ -200,21 +200,21 @@
       "konu": "Dilbilgisi ve Felsefi Mantık Hiyerarşisi",
       "oncul": "el-Fârâbî'nin dil–mantık incelemeleri ve Bağdat'ta es-Sîrâfî ile Mattâ b. Yûnus çevresindeki tartışmalar",
       "katki": "Makâle fî Tebyîni'l-fasl beyne sınâ‘ateyi'l-mantıki'l-felsefî ve'n-nahvi'l-‘arabî ile diğer ilimlerin değerini yok saymadan mantığı en üst sıraya yerleştirmesi",
-      "sonraki": "Öğrencisi Ebû Süleymân el-Mantıkî'nin mantığı öncülemekle beraber dilbilgisine daha fazla ağırlık vererek tartışmayı sürdürmesi",
+      "modern": "Öğrencisi Ebû Süleymân el-Mantıkî'nin mantığı öncülemekle beraber dilbilgisine daha fazla ağırlık vererek tartışmayı sürdürmesi",
       "gas": "GAS IX, 230, 235"
     },
     {
       "konu": "Matematik Kavramlarının Felsefi Temellendirilmesi",
       "oncul": "Yunan ve erken İslam düşüncesindeki sayı, süreklilik, sonsuzluk ve köşegen–kenar ölçülemezliği problemleri",
       "katki": "Sürekliliğin bölünemez parçalara ayrılamayacağını (anti-atomcu süreklilik tezi), sayının ve büyüklüğün sonsuz olamayacağını ve Ebü'l-Habeş en-Nahvî'nin sonsuzluk iddiasının geçersizliğini felsefi risalelerle savunması",
-      "sonraki": "İbnü'n-Nedîm, İbnü'l-Kıftî, İbn Ebî Usaybi‘a ve H. Suter aracılığıyla matematik-felsefe literatüründe belgelenmesi",
+      "modern": "İbnü'n-Nedîm, İbnü'l-Kıftî, İbn Ebî Usaybi‘a ve H. Suter aracılığıyla matematik-felsefe literatüründe belgelenmesi",
       "gas": "GAS V, 309"
     },
     {
       "konu": "Aristotelesçi Şerh ve Metin Aktarımında Çift Yönlü Tercüme",
       "oncul": "Afrodisyaslı İskender ve Epaphroditos'un Aristoteles Meteoroloji şerhleri; Sâbit b. Kurre ve Yahyâ b. el-Bıtrîk tercümeleri",
       "katki": "Afrodisyaslı İskender şerhini Arapçaya çevirerek sonradan Süryaniceye tercümesine zemin hazırlaması, Aristo fihristini ve Epaphroditos şerhini el yazısıyla kaydetmesi",
-      "sonraki": "İbnü'n-Nedîm'in el-Fihrist ve İbnü'l-Kıftî'nin Hukemâ’ eserlerinde doğrudan kaynak otoritesi olarak kullanılması",
+      "modern": "İbnü'n-Nedîm'in el-Fihrist ve İbnü'l-Kıftî'nin Hukemâ’ eserlerinde doğrudan kaynak otoritesi olarak kullanılması",
       "gas": "GAS I, 387 dn. 9; III, 349; VII, 227, 231"
     }
   ],
@@ -224,7 +224,7 @@
       "hedef": "el-farabi",
       "ad": "el-Fârâbî",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Felsefe & Mantık",
       "ozet": "GAS IX, 230'da 'el-Fârâbî'nin bir öğrencisi', GAS IX, 235'te 'el-Fârâbî'nin en önemli öğrencilerinden', GAS XVII, 175'te ise 'el-Fârâbî'nin talebesi' olarak tanımlanır.",
       "gas": "GAS IX, 230, 235; XVII, 175"
@@ -233,7 +233,7 @@
       "hedef": "ebu-suleyman-el-mantiki",
       "ad": "Ebû Süleymân el-Mantıkî",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Mantık & Dilbilgisi",
       "ozet": "GAS IX, 230'da doğrudan Yahyâ b. Adî'nin öğrencisi olduğu belirtilir; hocasının dilbilgisi–mantık ayrımı sorusunu ele alarak mantığı öncülese de dilbilgisine çok daha fazla önem verdiği kaydedilir.",
       "gas": "GAS IX, 230, İçindekiler XII"
@@ -242,7 +242,7 @@
       "hedef": "ebu-hayyan-et-tevhidi",
       "ad": "Ebû Hayyân et-Tevhîdî",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Felsefe & Edebiyat",
       "ozet": "GAS XVII, 175'te Bağdat'ta es-Sîrâfî, er-Rummânî, el-Merverrûzî, eş-Şâşî ve Ebû Süleymân el-Mantıkî'nin yanı sıra el-Fârâbî'nin talebesi olan Yahyâ b. Adî'nin yanında felsefe okuduğu bildirilir.",
       "gas": "GAS XVII, 175"
@@ -251,7 +251,7 @@
       "hedef": "isa-b-ali-el-cerrah",
       "ad": "Ebü'l-Kâsım Îsâ b. Alî b. Îsâ b. Dâvûd el-Cerrâh",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Felsefe & Tercüme",
       "ozet": "GAS XVI, 448–449 [Dizin PDF 429, TR 405] kaydında, 302/915'te Bağdat'ta doğup 391/1001'de ölen kâtip/vezirin İbn Düreyd'den filoloji ve Yahyâ b. Adî'den (ö. 364/975) felsefe dersleri aldığı belirtilir.",
       "gas": "GAS XVI, 448–449 [PDF 429 / TR 405]"
@@ -260,7 +260,7 @@
       "hedef": "matta-b-yunus",
       "ad": "Mattâ b. Yûnus",
       "tur": "Bağdat Tercüme ve Felsefe Çevresi Selefi/Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Mantık & Tercüme",
       "ozet": "GAS IX, 235'teki Yahyâ b. Adî maddesinde, 320/932 ile 330/942 yılları arasında Bağdat'ta etkisini sürdürerek Eski Yunancadan Arapçaya kitaplar çeviren mütercim olarak es-Sîrâfî ile birlikte zikredilir.",
       "gas": "GAS IX, 235"
@@ -269,7 +269,7 @@
       "hedef": "es-sirafi",
       "ad": "Ebû Sa‘îd es-Sîrâfî",
       "tur": "Bağdat Dilbilgisi–Mantık Çevresi Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Mantık",
       "ozet": "GAS IX, 235'teki Yahyâ b. Adî maddesinde Mattâ b. Yûnus ile birlikte anılır; GAS XVII, 175'te ise Ebû Hayyân et-Tevhîdî'nin hocaları arasında Yahyâ b. Adî ile beraber yer alır.",
       "gas": "GAS IX, 235; XVII, 175"
@@ -278,7 +278,7 @@
       "hedef": "er-rummani",
       "ad": "Ebü'l-Hasan Alî b. Îsâ er-Rummânî",
       "tur": "Reddiye Yazan Muhatabı",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Kelâm (Teslis Eleştirisi)",
       "ozet": "GAS VIII, 113 ve 367'de er-Rummânî'nin eserleri arasında, Yahyâ b. Adî'ye (ö. 364/974) karşı yöneltilmiş teslis öğretisi eleştirisi olan K. Nakd et-teslîs (‘alâ Yahyâ b. Adî) zikredilir.",
       "gas": "GAS VIII, 113, 340–341, 367"
@@ -287,7 +287,7 @@
       "hedef": "ebu-isa-el-varrak",
       "ad": "Ebû Îsâ Muhammed b. Hârûn el-Varrâk",
       "tur": "Reddiye Yazdığı Öncül Kelâmcı",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Kelâm & Dinler Tarihi",
       "ozet": "GAS I, 621'de Bağdatlı Ebû Îsâ el-Varrâk'ın (ö. 247/861) üç Hristiyan mezhebine karşı yazdığı K. er-Red ‘ale'l-firak es-selâs mine'n-nasârâ adlı eserinin, Jakoben Yahyâ b. Adî'nin (ö. 364/974) reddiyesinde muhafaza edildiği kaydedilir.",
       "gas": "GAS I, 621"
@@ -296,7 +296,7 @@
       "hedef": "ebul-habes-en-nahvi",
       "ad": "Ebü'l-Habeş en-Nahvî",
       "tur": "Matematik/Felsefe Cevabının Muhatabı",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Matematik & Felsefe",
       "ozet": "GAS V, 309'da Yahyâ b. Adî'nin, onun sayının sonsuz olduğunu zannettiği kitabındaki bir bölüme cevap olarak (Cevâbü Yahyâ b. Adî ‘an) Fasl min kitâbi Ebi'l-Habeş en-Nahvî fîmâ zannehû enne'l-‘aded gayru mütenâhî risalesini yazdığı belirtilir.",
       "gas": "GAS V, 309, Dizin PDF 454 [TR 434]"
@@ -305,7 +305,7 @@
       "hedef": "sabit-b-kurre",
       "ad": "Sâbit b. Kurre",
       "tur": "Tercümesini El Yazısıyla Aktardığı Öncül",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Meteoroloji & Tercüme",
       "ozet": "GAS VII, 231'de Epaphroditos'un Aristoteles'in Meteoroloji şerhine Sâbit b. Kurre tarafından yapılan Arapça tercümeyi İbnü'n-Nedîm'in (s. 254; Tahran ed. 314) Yahyâ b. Adî'nin el yazısıyla bildiği aktarılır.",
       "gas": "GAS VII, 231"
@@ -314,7 +314,7 @@
       "hedef": "yahya-b-el-bitrik",
       "ad": "Yahyâ b. el-Bıtrîk",
       "tur": "Tercümesi Mukayese Edilen Öncül Mütercim",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Zooloji & Tercüme",
       "ozet": "GAS III, 349'da Aristoteles'in Historia animalium (K. el-Hayevân) eserinin bilinen en eski Arapça tercümesi Yahyâ b. el-Bıtrîk'a atfedilirken, Süryanice bilenlerin elinde Yahyâ b. Adî'nin daha iyi bulduğu daha eski bir tercümenin bulunduğu belirtilir.",
       "gas": "GAS III, 349"
@@ -323,7 +323,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Temel Klasik Kaynak & El Yazısı Tanığı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi & Kaynaklar",
       "ozet": "el-Fihrist'inde Yahyâ b. Adî'nin el yazısıyla Aristo'nun kitaplarının fihristini (s. 252) ve Epaphroditos şerhinin Sâbit b. Kurre tercümesini (s. 254) kullanmış; Historia animalium (s. 251), İskender şerhi (s. 251) ve biyografisi (s. 264) için temel kaynak olmuştur.",
       "gas": "GAS I, 387 dn. 9; III, 349; V, 309; VII, 227, 231"
@@ -332,7 +332,7 @@
       "hedef": "el-kifti",
       "ad": "İbnü'l-Kıftî",
       "tur": "Klasik Biyobibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "Hukemâ’ (s. 361–364) eserinde Yahyâ b. Adî'nin biyografisi ile iki matematik risalesini (*Makâle fî enne'l-kutr...* ve *Makâle fî ennehû leyse şey’ mevcûd...*) aktarmış; Hukemâ’ (s. 59) içinde de Epaphroditos şerhinin adını Yahyâ b. Adî'ye dayanarak el-Âsâru'l-‘ulviyye olarak bildirmiştir.",
       "gas": "GAS V, 309; VII, 231; IX, 235"
@@ -341,7 +341,7 @@
       "hedef": "ibn-ebi-usaybia",
       "ad": "İbn Ebî Usaybi‘a",
       "tur": "Klasik Biyobibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tıp & Biyobibliyografi",
       "ozet": "‘Uyûnü'l-enbâ’ (I, 235) eserinde Yahyâ b. Adî'nin tıp eseri *K. fî Menâfi‘i'l-bâh* ile matematik ve felsefe biyografisinin temel kaynaklarından biridir.",
       "gas": "GAS III, 304; V, 309"
@@ -350,7 +350,7 @@
       "hedef": "afrodisyasli-iskender",
       "ad": "Afrodisyaslı İskender",
       "tur": "Şerhini Tercüme Ettiği Antik Filozof",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Meteoroloji & Felsefe",
       "ozet": "GAS VII, 227'de Afrodisyaslı İskender'in Aristoteles'in Meteoroloji'sine yazdığı şerhin Yahyâ b. Adî tarafından Arapçaya tercüme edildiği ve bu dolaşımdaki Arapça tercümenin Süryaniceye çevrildiği kaydedilir.",
       "gas": "GAS VII, 227"
@@ -359,7 +359,7 @@
       "hedef": "epaphroditos",
       "ad": "Epaphroditos",
       "tur": "Şerhini El Yazısıyla Kaydettiği Antik Matematikçi",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Meteoroloji",
       "ozet": "GAS VII, 231'de 5. veya 6. yüzyıl matematikçisi Epaphroditos'un Aristoteles'in Meteoroloji'deki hale ve gökkuşağı bahislerine yazdığı şerhin Sâbit b. Kurre tercümesini İbnü'n-Nedîm'in Yahyâ b. Adî'nin el yazısıyla bildiği ve İbnü'l-Kıftî'nin şerhin adını ona dayanarak kaydettiği belirtilir.",
       "gas": "GAS VII, 231"
@@ -368,7 +368,7 @@
       "hedef": "aristoteles",
       "ad": "Aristoteles",
       "tur": "Fihristini Hazırladığı ve Tercümelerini Değerlendirdiği Antik Filozof",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Felsefe, Zooloji & Meteoroloji",
       "ozet": "Yahyâ b. Adî, Aristoteles'in kitaplarının fihristini el yazısıyla kaydetmiş (GAS I, 387 dn. 9), Historia animalium tercümelerini karşılaştırmış (GAS III, 349) ve Meteoroloji şerhlerinin (İskender, Epaphroditos) Arapça aktarımında rol oynamıştır (GAS VII, 227, 231).",
       "gas": "GAS I, 387 dn. 9; III, 349; VII, 227, 231"
@@ -730,103 +730,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "Tarih (387 dn. 9): El yazısıyla Aristo'nun kitaplarının fihristi (Fihrist 252). Kelâm (621): Ebû Îsâ el-Varrâk'ın üç Hristiyan mezhebine reddiyesini kendi reddiyesi içinde muhafaza etmesi (Paris 167, 168; ö. 364/974)."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Tıp Ana Madde (303–304): K. fî Menâfi‘i'l-bâh (Halep, Cedd). Zooloji (349): Historia animalium'un Yahyâ b. el-Bıtrîk tercümesinden eski bir tercümeyi daha iyi bulması & dizinler."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Matematik Ana Madde (309): Et-Tekrîtî nisbesi, matematik konularını felsefi açıdan ele alışı; günümüze ulaşan 6 risale (Felsefe bölümü atfı) + İbnü'l-Kıftî'nin andığı 2 risale & dizinler."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Meteoroloji (227, 231): Afrodisyaslı İskender şerhi Arapça tercümesinin Süryaniceye çevrilmesi; Epaphroditos şerhinin Sâbit b. Kurre tercümesini el yazısıyla aktarması & dizin."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "er-Rummânî maddesi (113): Yahyâ b. Adî'ye (ö. 364/974) karşı yöneltilmiş K. Nakd et-teslîs (‘alâ Yahyâ b. Adî) eseri & şahıs/eser dizinleri (340–341, 367)."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Dilbilgisi–Mantık (230) & Ana Madde (235): el-Fârâbî öğrencisi olarak Makâle fî Tebyîni'l-fasl... yazısı, mantığa öncelik vermesi, öğrencisi Ebû Süleymân el-Mantıkî, es-Sîrâfî ve Mattâ b. Yûnus çevresi."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "Îsâ b. Alî el-Cerrâh maddesi (448–449 [PDF 429]): Bağdatlı öğrencisine felsefe dersi vermesi (ö. 364/975 kaydıyla; ayrıca XVII Dizin'de XVI, 448 atfı)."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Aidiyet tespiti (55): Tehzîbü'l-ahlâk'ın Yahyâ b. Adî'ye ait oluşu (Ahlak bölümü atfı). Öğrencisi Ebû Hayyân et-Tevhîdî'ye Bağdat'ta felsefe okutması (175) & şahıs dizini (TR 366)."

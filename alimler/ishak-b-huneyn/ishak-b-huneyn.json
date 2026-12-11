@@ -183,7 +183,7 @@
       "hedef": "sabit-b-kurre",
       "ad": "Sâbit b. Kurre",
       "tur": "Tercümenin tashihi",
-      "kategori": "ilmi",
+      "kategori": "islam-etki",
       "alan": "Geometri",
       "ozet": "[[sabit-b-kurre|Sâbit b. Kurre]], İshâk’ın Öklid tercümesini düzeltti.",
       "gas": "GAS V, TR s. 81, PDF s. 101"
@@ -655,105 +655,105 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "Aristoteles, es-Semâ‘ü’t-tabîî"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "Ma rifetü'l-bevl, Risâle fî sirri’l-belâzur, el-Muhtasar fi’t-tıb, er-Risâletü’ş-şâfiye, Târîḫu'l-eṭıbbâ', K. el-Edviyeti'l-mevcûde bi-külli mekân, K. el-Edviyeti'l-müfrede, Kitâbü’t-Tiryâk, Islâhu’l-edviyeti’l-müshile, Islâhu Cevâmii’l-İskenderâniyyîn bi-şerhi Câlînûs li-Kitâbi’l-Fusûl, Fi’n-nabz alâ ciheti’t-taksîm, Sınâatü’l-ilâc bi’l-hadîd, Hekimlerin tarihini müstakil eser hâlinde yazmak, Biyografi, Galen, el-Hâce ile’n-nabz, Galen, Âletü’ş-şemm, Galen, Fî kütübi Bukrât es-sahîha ve gayri’s-sahîha, Hipokrat külliyatının aidiyet tartışmalarını aktarması, Themistios, Cevâmi‘u Kitâbi Aristâtâlîs fî ma‘rifeti tabâii’l-hayevân"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Öklid, el-Usûl, Öklid, el-Mu‘tayât, Menelaos, el-Üker, Autolykos, el-Küretü’l-müteharrike, Geometri ve optiğin Arapçaya aktarılması, Öklid, el-Menâzır, Unsurü’l-mûsikî, Askalonlu Eutokios’un Küre ve Silindir şerhi, Arşimet, Küre ve Silindir (kısmî tercüme), Arşimet şerhinin aktarımı"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "ez-Zîc, Batlamyus, el-Mecistî, Mecistî tercümesi ve zîc kaydı"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Proklos’a nispet edilen Mesâil fi’l-eşyâi’t-tabîiyye, Olympiodoros’un Meteoroloji şerhinin ıslahı, Meteoroloji şerhinin Arapça düzenlemesi, Takımyıldızları üzerine de bilgi içeren tercüme"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "Aristoteles, el-Hitâbe"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

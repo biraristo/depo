@@ -209,14 +209,14 @@
       "konu": "Klasik Sözlük ve Şiir Antolojilerinin Düzenleme ve Şerh Yoluyla Korunması",
       "oncul": "Ebû Zeyd el-Ensârî (*K. en-Nevâdir*, *K. el-Mesâ’iyye*), el-Asma‘î (*K. en-Nebât*, *Asma‘iyyât*) ve el-Mufaddal ed-Dabbî (*Mufaddaliyyât*)",
       "katki": "Dağınık veya farklı rivayetlere sahip bu temel filoloji ve şiir derlemelerini şerhli düzenlemelere ve ikili seçki özetine (*K. el-İhtiyâreyn*) dönüştürerek yazma geleneğinde korunmalarını sağlaması",
-      "sonraki": "‘Abdülkâdir el-Bağdâdî (*Hâşiye* I, 390, 644), İbn Manzûr (Teymûr luğa 375), İbn Hayr (*Fihrist* 390–391) ve 1894 Beyrut / 1974 Şam neşirleri",
+      "modern": "‘Abdülkâdir el-Bağdâdî (*Hâşiye* I, 390, 644), İbn Manzûr (Teymûr luğa 375), İbn Hayr (*Fihrist* 390–391) ve 1894 Beyrut / 1974 Şam neşirleri",
       "gas": "GAS VIII, 76, 77–78, 174; IX, 314; XVI, 336"
     },
     {
       "konu": "Şair İsimli Şevahid Beyitlerle Coğrafî Sözlükçülük (ed-Dârât)",
       "oncul": "el-Asma‘î'nin Arabistan risalesi ve 16–17 *dâre* adını derleyen *K. ed-Dârât*'ı",
       "katki": "*Dârâtü'l-‘arab* risalesinde 17 coğrafî *dâre* tabirini açıklarken tüm şahit beyitleri istisnasız şairlerinin adlarıyla birlikte kaydederek coğrafî-edebî belgelemeyi sistemleştirmesi",
-      "sonraki": "İbn Fâris'in ~40 kayda ulaşan risalesi, el-Bekrî'nin *Mu‘cem*'i ve Yâkût'un *Mu‘cemü'l-büldân* II, 526'daki 60 *dâre* kaydı",
+      "modern": "İbn Fâris'in ~40 kayda ulaşan risalesi, el-Bekrî'nin *Mu‘cem*'i ve Yâkût'un *Mu‘cemü'l-büldân* II, 526'daki 60 *dâre* kaydı",
       "gas": "GAS XV, 19–20"
     }
   ],
@@ -226,7 +226,7 @@
       "hedef": "el-muberred",
       "ad": "el-Müberred",
       "tur": "Hocası",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi, Sözlükbilim & Edebiyat",
       "ozet": "el-Ahfeş el-Asgar, Bağdat'ta İbnü's-Serrâc, İbn Dürüsteveyh ve ez-Zeccâc ile birlikte el-Müberred'den (ö. 285/898 veya 286) Kur’ân öğrenmiş ve ders dinlemiştir.",
       "gas": "GAS VIII, 174; IX, 78"
@@ -235,7 +235,7 @@
       "hedef": "saleb",
       "ad": "Sa‘leb",
       "tur": "Hocası",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Sözlükbilim",
       "ozet": "el-Ahfeş el-Asgar, Bağdat'ta Ebü'l-‘Abbâs Sa‘leb'in (ö. 291/904) öğrencileri arasında yer almıştır.",
       "gas": "GAS VIII, 174; IX, 141"
@@ -244,7 +244,7 @@
       "hedef": "ibnus-serrac",
       "ad": "İbnü's-Serrâc",
       "tur": "Ders Arkadaşı & Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "Bağdat'ta el-Müberred'den birlikte Kur’ân öğrenip ders dinlemişler; İbn Fadlullâh el-‘Umerî'nin kronolojik dilbilgisi uzmanları listesinde ardı ardına sıralanmışlardır.",
       "gas": "GAS IX, 22, 78"
@@ -253,7 +253,7 @@
       "hedef": "ibn-durusteveyh",
       "ad": "İbn Dürüsteveyh",
       "tur": "Ders Arkadaşı & Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Filoloji",
       "ozet": "Bağdat'ta el-Müberred'den birlikte ders dinlemişler ve İbn Fadlullâh el-‘Umerî'nin 27 dilbilgisi uzmanı listesinde birlikte yer almışlardır.",
       "gas": "GAS IX, 22, 78"
@@ -262,7 +262,7 @@
       "hedef": "ez-zeccac",
       "ad": "ez-Zeccâc",
       "tur": "Ders Arkadaşı & Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Kur’ân Filolojisi",
       "ozet": "Bağdat'ta el-Müberred'den birlikte Kur’ân öğrenip ders dinlemişler; daha sonra en-Nehhâs, ez-Zeccâcî, el-Âmidî ve Ebû ‘Alî el-Kâlî gibi öğrencilere birlikte hocalık yapmışlardır.",
       "gas": "GAS VIII, 253; IX, 22, 78, 88, 102, 208"
@@ -271,7 +271,7 @@
       "hedef": "en-nehhas",
       "ad": "Ebû Ca‘fer en-Nehhâs",
       "tur": "Öğrencisi ve Râvisi",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Kur’ân Filolojisi",
       "ozet": "Mısır'dan Bağdat'a gelerek el-Müberred, ‘Alî b. Süleymân el-Ahfeş el-Asgar, ez-Zeccâc ve Niftaveyh'in yanında okumuş ve el-Ahfeş'ten rivayet etmiştir.",
       "gas": "GAS VIII, 174; IX, 208"
@@ -280,7 +280,7 @@
       "hedef": "el-merzubani",
       "ad": "el-Merzübânî",
       "tur": "Öğrencisi, Râvisi ve Eleştirmeni",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Filoloji",
       "ozet": "el-Ahfeş el-Asgar'dan rivayet etmiş, ancak Muktebes (s. 341) adlı eserinde hocasının ahbâr rivayeti ve ilimde çok birikim sahibi olmadığını kaydetmiştir.",
       "gas": "GAS VIII, 174"
@@ -289,7 +289,7 @@
       "hedef": "el-muafa-b-zekeriyya",
       "ad": "el-Mu‘âfâ b. Zekeriyyâ’ el-Cerîrî",
       "tur": "Öğrencisi ve Râvisi",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Filoloji",
       "ozet": "el-Ahfeş el-Asgar'dan rivayette bulunan öğrencileri arasında zikredilmiştir.",
       "gas": "GAS VIII, 174"
@@ -298,7 +298,7 @@
       "hedef": "ez-zeccaci",
       "ad": "ez-Zeccâcî",
       "tur": "Öğrencisi",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "Nihâvendli Ebü'l-Kâsım ez-Zeccâcî'nin (ö. 337/949) Bağdat'taki hocaları arasında ez-Zeccâc, İbn Keysân, İbnü's-Serrâc ve el-Ahfeş el-Asgar vardır.",
       "gas": "GAS IX, 88"
@@ -307,7 +307,7 @@
       "hedef": "el-amidi",
       "ad": "el-Âmidî",
       "tur": "Öğrencisi",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Edebiyat Kuramı",
       "ozet": "Basra doğumlu el-Müvâzene ve el-Mü’telif yazarı el-Âmidî'nin (ö. 371/981) Bağdat'taki hocaları arasında İbn Düreyd, el-Ahfeş el-Asgar, ez-Zeccâc ve İbnü's-Serrâc yer alır.",
       "gas": "GAS IX, 102"
@@ -316,7 +316,7 @@
       "hedef": "ebu-ali-el-kali",
       "ad": "Ebû ‘Alî el-Kâlî",
       "tur": "Öğrencisi",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Edebiyat",
       "ozet": "305/917 sonrası Bağdat'ta okuyan ve Doğulu âlimlerin eserlerini Endülüs'e taşıyan Ebû ‘Alî el-Kâlî'nin (ö. 356/967) hocaları arasında el-Ahfeş el-Asgar da yer alır.",
       "gas": "GAS VIII, 253"
@@ -325,7 +325,7 @@
       "hedef": "ebu-ali-ahmed-ed-dineveri",
       "ad": "Ebû ‘Alî Ahmed b. Ca‘fer ed-Dîneverî (ö. 289/902)",
       "tur": "Eski Öğrencisi ve Eleştirmeni",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "Yâkût ve Süyûtî'ye göre el-Ahfeş el-Asgar'ın eski öğrencilerindendir ve K. el-Mühezzeb (krş. GAS IX, 205) adlı eserinde el-Ahfeş'in dilbilgisi üzerine yazdığı kitabı eleştirmiştir.",
       "gas": "GAS IX, 161"
@@ -388,7 +388,7 @@
       "hedef": "yahya-b-ali-b-el-munaccim",
       "ad": "Yahyâ b. ‘Alî b. el-Müneccim & Hârûn b. ‘Alî el-Müneccim",
       "tur": "K. el-Eğânî Rivayet Ortağı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Edebiyat",
       "ozet": "K. el-Eğânî XIV, 323, 331 ve 348–349'da Ebü'l-Ferec el-İsfahânî'nin alıntıları, el-Ahfeş el-Asgar ve Hârûn b. ‘Alî b. Yahyâ el-Müneccim üzerinden ‘Alî b. Mehdî'ye dayanmaktadır (Yahyâ b. ‘Alî'nin K. el-Bâhir'i bağlamında).",
       "gas": "GAS XVI, 219"
@@ -397,7 +397,7 @@
       "hedef": "ibnul-cerrah",
       "ad": "İbnü'l-Cerrâh",
       "tur": "Eserini Dolaylı Aktardığı Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Şair Biyografileri",
       "ozet": "Ebü'l-Ferec el-İsfahânî, İbnü'l-Cerrâh'ın K. eş-Şi‘r ve'ş-şu‘arâ’ adlı eserini sıkça el-Hasan b. Muhammed, ‘Ubeydullâh b. ‘Ammâr, Ahmed b. ‘Abdülazîz ve el-Ahfeş el-Asgar'ın eserleri aracılığıyla alıntılamaktadır.",
       "gas": "GAS XVI, 223"
@@ -415,7 +415,7 @@
       "hedef": "ebul-ferec-el-isfahani",
       "ad": "Ebü'l-Ferec el-İsfahânî",
       "tur": "K. el-Eğânî'de Eserlerinden Yararlanan Tarihçi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Şiir Tarihi",
       "ozet": "K. el-Eğânî'de el-Ahfeş el-Asgar'ın eserleri ve rivayetleri üzerinden Muhammed b. Habîb, er-Riyâşî, ‘Alî b. Mehdî (el-Müneccim), İbnü'l-Cerrâh ve muhtemelen Ebü'l-‘Aynâ’ metinlerinden yararlanmıştır.",
       "gas": "GAS XVI, 158, 162, 219, 223; XVII, 55"
@@ -424,7 +424,7 @@
       "hedef": "el-bekri",
       "ad": "Ebû ‘Ubeyd el-Bekrî",
       "tur": "Arabistan Risalesini Alıntıladığı Tahmin Edilen Coğrafyacı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Topografya & Coğrafî Sözlükler",
       "ozet": "el-Bekrî'nin Mu‘cem adlı eserindeki çok sayıda kaydın (s. 92, 140, 145, 174, 177, 225, 323, 357, 392, 421, 548, 553, 647–648, 771, 816...) el-Ahfeş el-Asgar'ın Arabistan hakkındaki risalesinden yapıldığı tahmin edilmektedir.",
       "gas": "GAS XV, 20"
@@ -433,7 +433,7 @@
       "hedef": "ibn-faris",
       "ad": "İbn Fâris (ö. 395/1005)",
       "tur": "Dâre Risalesi Geleneğindeki Ardılı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Topografya & Sözlükbilim",
       "ozet": "Yâkût'un Mu‘cemü'l-büldân II, 526'da verdiği bilgiye göre İbn Fâris, el-Asma‘î (16–17) ve el-Ahfeş el-Asgar'ın (17) ardından dâre türündeki risalesinde yaklaşık 40 coğrafî kayda yer vermiştir.",
       "gas": "GAS XV, 20"
@@ -442,7 +442,7 @@
       "hedef": "yakut-el-hamevi",
       "ad": "Yâkût el-Hamevî (ö. 628/1229)",
       "tur": "Biyografisini ve Dâre Geleneğini Aktaran Âlim",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi & Coğrafya",
       "ozet": "İrşâd V¹, 220–225 / XIII², 246–257'de biyografi ve eser listesini aktarmış; Mu‘cemü'l-büldân II, 526'da dâre konusunda 60 kayıt sıralamıştır.",
       "gas": "GAS VIII, 174; IX, 161; XV, 20; XVI, 336"
@@ -451,7 +451,7 @@
       "hedef": "abdulkadir-el-bagdadi",
       "ad": "‘Abdülkâdir el-Bağdâdî",
       "tur": "Şerhine Sahip Olan ve Alıntılayan Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim & Şerh",
       "ozet": "Hâşiye ‘alâ Şerhi Bânet Sü‘âd (I, 390, 644)'da hem Ebû Zeyd'in K. en-Nevâdir temel metnine hem de el-Ahfeş el-Asgar'ın şerhine sahip olduğunu gösterir ve K. el-Mesâ’iyye'den alıntı yapar.",
       "gas": "GAS IX, 314"
@@ -460,7 +460,7 @@
       "hedef": "es-suyuti",
       "ad": "Celâlüddîn es-Süyûtî",
       "tur": "Eserini Alıntılayan ve Biyografisini Aktaran",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi & Tabakat",
       "ozet": "Buğye s. 338'de biyografisini ve eser listesini aktarmış, el-Müzhir II, 149'da ise K. el-Vâhid ve'l-cem‘'inden alıntı yapmıştır.",
       "gas": "GAS VIII, 174; IX, 161, 162; XVI, 336"
@@ -469,7 +469,7 @@
       "hedef": "el-ahfes-el-evsat",
       "ad": "el-Ahfeş el-Evsat (Sa‘îd b. Mes‘ade)",
       "tur": "Kendisiyle Karıştırılan Öncül",
-      "kategori": "tenkit",
+      "kategori": "oncul",
       "alan": "Dilbilgisi & Edebiyat",
       "ozet": "Şerhu K. Sîbeveyh isnadında (GAS IX, 161) ve el-Hansâ’ maddesinde (GAS IX, 313 -> 278 düzeltmesi) el-Ahfeş el-Asgar ile karıştırılma durumu Sezgin ve M. H. Mahmûd (GAS IX, 243) tarafından incelenmiştir.",
       "gas": "GAS IX, 22, 161, 243, 278"
@@ -1126,103 +1126,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Doğrudan eşleşme yok (XVI, 336'da Mufaddaliyyât ve Asma‘iyyât için II, 53–56'ya gönderme yapılır)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "GAS XV, 19'da GAS VII, 353'e gönderme yapılır (taramada Cilt VII eşleşmesi yoktur)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (174): Biyografi, Ebû Zeyd K. en-Nevâdir & K. el-Mesâ’iyye düzenlemeleri (77–78), el-Asma‘î K. en-Nebât şerhi (76), Ebû ‘Alî el-Kâlî (253) & 6 dizin kaydı (K. el-Envâ’, Dârât el-‘arab, K. el-Cerâd)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (161–162): 5 nahiv eseri (58, 161–162), Mesâlik listesi (22), hoca/öğrenci ağı (78, 88, 102, 141, 208), Ekler (243, 248, 278, 314) & 5 dizin kaydı"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "ana",
       "ozet": "Ana Madde (19–20): ed-Dârât (Ayasofya 4836), Arabistan risalesi (el-Bekrî alıntıları) & 5 dizin/indeks kaydı"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Madde (336–[337]): K. el-İhtiyâreyn (2 yazma, 2 neşir) & K. el-Eğânî rivayetleri (158, 162, 219, 223)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Ebü'l-‘Aynâ’ rivayet kanalı (55) & XVI–XVII Eser İndeksi'nde K. el-Emâlî (XVI, 337) kaydı"

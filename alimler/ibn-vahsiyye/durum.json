@@ -3,5 +3,7 @@
   "ad": "İbn Vahşiyye",
   "chatgpt_durum": "tamamlandi",
   "claude_durum": "bekliyor",
-  "gemini_durum": "atandi_chatgpt"
+  "gemini_durum": "atandi_chatgpt",
+  "eser_sayisi": 16,
+  "katki_sayisi": 5
 }

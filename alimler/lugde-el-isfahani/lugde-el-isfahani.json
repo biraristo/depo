@@ -215,14 +215,14 @@
       "konu": "Arabistan Topografyası Monografilerinin Derlenmesi",
       "oncul": "el-‘Âmirî (2./8. yy. ilk yarısı), el-Asma‘î, İbnü'l-A‘râbî ve diğer bedevi/filolog monografileri",
       "katki": "Irak'taki uzun ikameti sırasında bu dağınık erken monografileri *Bilâdü'l-‘arab* derlemesinde bir araya getirerek günümüze ulaşmasını sağlaması",
-      "sonraki": "Bağdat Evkâf ve Beyrut yazmaları ile H. el-Câsir – S. el-‘Alî'nin 1968 Riyad neşri üzerinden modern Arap coğrafya tarihi araştırmaları",
+      "modern": "Bağdat Evkâf ve Beyrut yazmaları ile H. el-Câsir – S. el-‘Alî'nin 1968 Riyad neşri üzerinden modern Arap coğrafya tarihi araştırmaları",
       "gas": "GAS XV, 1, 8, 12, 18–20, 247"
     },
     {
       "konu": "Konularına Göre Lugatçilik ve Şiir–Hadîs Eleştiriciliği",
       "oncul": "Ebû Zeyd el-Ensârî (*K. el-Heşeşe ve'l-beşeşe*), Ebû ‘Ubeyd (*Garîbü'l-hadîs*), İbn Kuteybe ve Ebû Nasr el-Bâhilî",
       "katki": "Küçük hacimli tematik sözlükler (*K. es-Sıfât*) ile hem *Garîbü'l-hadîs* otoritelerine hem İslâm öncesi şairlere yönelik sistematik reddiye geleneğini geliştirmesi",
-      "sonraki": "Ebû Hanîfe ed-Dîneverî'nin *K. er-Red ‘alâ Luğde el-İsfahânî*'si, ed-Deymertî'nin *K. es-Sıfât*'ı, Ebû Hilâl el-‘Askerî'nin *K. et-Telhîs* eleştirileri ve Hamza el-İsfahânî'nin derlemesi",
+      "modern": "Ebû Hanîfe ed-Dîneverî'nin *K. er-Red ‘alâ Luğde el-İsfahânî*'si, ed-Deymertî'nin *K. es-Sıfât*'ı, Ebû Hilâl el-‘Askerî'nin *K. et-Telhîs* eleştirileri ve Hamza el-İsfahânî'nin derlemesi",
       "gas": "GAS VI, 159 dn. 1; VIII, 86, 165–167, 170; XVI, 279, 324"
     }
   ],
@@ -232,7 +232,7 @@
       "hedef": "ebu-hanife-ed-dineveri",
       "ad": "Ebû Hanîfe ed-Dîneverî",
       "tur": "Çağdaşı, Tartışma Muhatabı ve Reddiye Yazarı",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Sözlükbilim & Edebiyat",
       "ozet": "Luğde'nin çağdaşıdır (ö. 282/895 civarı); Yâkût'a göre (İrşâd III, 82) aralarında dil meselelerine dair tartışmalar yaşanmış, Luğde ona reddiye yazmış, Ebû Hanîfe de Luğde'nin K. er-Red ‘ale'ş-şu‘arâ’'sına karşı K. er-Red ‘alâ Luğde el-İsfahânî'yi telif etmiştir (Flügel Fihrist'inde 'rasad el-İsfahânî' olarak tahrif edilmiştir).",
       "gas": "GAS VI, 159 dn. 1, 496; VIII, 166, 170; XVI, 324"
@@ -241,7 +241,7 @@
       "hedef": "ibn-kuteybe",
       "ad": "İbn Kuteybe",
       "tur": "Çağdaşı ve Eleştirdiği Müellif",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Hadîs Filolojisi & Sözlükbilim",
       "ozet": "Luğde'nin çağdaşıdır (ö. 276/889); Luğde, İbn Kuteybe'nin Garîbü'l-hadîs'ine yönelik er-Red ‘alâ İbn Kuteybe fî Garîbi'l-hadîs adlı reddiyeyi yazmıştır (günümüze ulaşmamıştır).",
       "gas": "GAS VIII, 165, 166, 167"
@@ -250,7 +250,7 @@
       "hedef": "ebu-ubeyd-el-kasim",
       "ad": "Ebû ‘Ubeyd el-Kâsım b. Sellâm",
       "tur": "Eleştirdiği Öncül",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Hadîs Filolojisi & Sözlükbilim",
       "ozet": "Luğde, Ebû ‘Ubeyd'in (ö. 224/839) Garîbü'l-hadîs'ine yönelik er-Red ‘alâ Ebî ‘Ubeyd (fî Garîbi'l-hadîs) adlı eleştiriyi kaleme almıştır (günümüze ulaşmamıştır).",
       "gas": "GAS VIII, 86, 167"
@@ -277,7 +277,7 @@
       "hedef": "ebu-hilal-el-askeri",
       "ad": "Ebû Hilâl el-Askerî",
       "tur": "Eserinden Yararlanan ve Kendisini Eleştiren Ardıl",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Sözlükbilim & Şiir Şerhi",
       "ozet": "Luğde'nin K. es-Sıfât'ı Ebû Hilâl el-‘Askerî'nin K. et-Telhîs'inin selefidir; Ebû Hilâl, Luğde'nin şevahid şiirlerini yorumlamadaki gereksiz detaylara girmesini ve kelime açıklamalarındaki hatalarını eleştirir (K. et-Telhîs, s. 2–3, 201, 232, 247, 312, 465, 649).",
       "gas": "GAS VIII, 167"
@@ -286,7 +286,7 @@
       "hedef": "ed-deymerti",
       "ad": "ed-Deymertî",
       "tur": "K. es-Sıfât Geleneğinde Ardılı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "Luğde el-İsfahânî'nin konularına göre düzenlenmiş K. es-Sıfât'ı, ed-Deymertî'nin aynı adı taşıyan kitabının (GAS VIII, 205) selefidir.",
       "gas": "GAS VIII, 167, PDF 359"
@@ -295,7 +295,7 @@
       "hedef": "hamza-el-isfahani",
       "ad": "Hamza el-İsfahânî",
       "tur": "Reddiyelerini Toplayan ve Kaynak Aktaran",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim & Edebiyat",
       "ozet": "Yâkût (İrşâd III, 83) aracılığıyla aktarıldığına göre Luğde'nin filologlara, şiir ravilerine ve şairlere karşı yazdığı reddiye yazılarını bir kitapta toplamıştır (Sezgin bunun K. et-Tenbîh ile aynı görünmediğini belirtir); ayrıca K. Halk el-insân ve K. Halk el-feres de Hamza'ya istinaden Yâkût'ta zikredilir.",
       "gas": "GAS VIII, 166, 166 dn. 1, 167"
@@ -304,7 +304,7 @@
       "hedef": "ahmed-b-alluye-el-isfahani",
       "ad": "Ahmed b. ‘Allûye el-İsfahânî (el-Kirmânî)",
       "tur": "Arkadaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Kitâbet",
       "ozet": "Edebiyat kitapları da yazan kâtib şair ve Emîr Ahmed b. ‘Abdülazîz b. Ebî Dülef el-‘İclî'nin yoldaşıdır (310/922'de 98 yaşında olduğu söylenir); GAS XVII, 164'te 'Filolog Ebû ‘Alî Luğde el-İsfahânî'nin arkadaşı' olarak anılır.",
       "gas": "GAS XVII, 164"
@@ -313,7 +313,7 @@
       "hedef": "bundar-b-lerre",
       "ad": "Bündâr b. ‘Abdülhamîd b. Lerre el-Kerhî el-İsfahânî",
       "tur": "Çağdaşı & Paralel Şârih",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Edebiyat",
       "ozet": "İsfahanlı olup Bağdat ve Sâmerrâ'da yaşamış ve yine 280/893 dolaylarında ölmüş çağdaş edip ve eski şiir uzmanıdır; Luğde gibi Ebû Nasr el-Bâhilî'nin K. el-Me‘ânî adlı eserine şerh yazmıştır.",
       "gas": "GAS VIII, 167; XVI, 279, 324"
@@ -322,7 +322,7 @@
       "hedef": "el-muafa-b-zekeriyya",
       "ad": "el-Mu‘âfâ b. Zekeriyyâ’ en-Nehrevânî (ö. 390/1000)",
       "tur": "Eserini Tanımlayan Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Şiir Eleştirisi",
       "ozet": "K. el-Celîs es-sâlih (Zâhiriyye yazması, vr. 36) adlı eserinde Luğde el-İsfahânî'nin K. er-Red ‘ale'ş-şu‘arâ’ kitabını (İmrulkays, Züheyr, en-Nâbiğa ve el-A‘şâ eleştirilerini) tanımlamıştır.",
       "gas": "GAS XVI, 324"
@@ -918,103 +918,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "K. en-Nevâdir no. 39 (88) & 3 dizin kaydı"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Fihrist tashîfi: K. er-Red ‘alâ Luğde el-İsfehânî (159 dn. 1) & dizin (496)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (166–167): 7+2 eser, Ebû Zeyd (79), Ebû ‘Ubeyd (86), İbn Kuteybe (165), Dîneverî (170) & 12 dizin kaydı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (158): K. (el-)Muhtasar / K. en-Nahv (Rabat yazması & neşir), K. ‘İleli'n-nahv & K. Nakdi ‘ileli'n-nahv dizini"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "ana",
       "ozet": "Ana Madde (18–20): Bilâdü'l-‘arab, 13 monografik kaynak (1, 8, 12), 4 yazma, 1968 neşri (247) & 4 dizin kaydı"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Madde (324): K. Şerh Me‘âni'l-Bâhilî (279, 324), K. er-Red ‘ale'ş-şu‘arâ’, dizeler & H. el-Câsir atıfları (303 dn. 1, 321)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Ahmed b. ‘Allûye'nin arkadaşı (164) & XVI–XVII indeksleri (58, 117 atıfları dahil)"

@@ -174,7 +174,7 @@
       "hedef": "el-kindi",
       "ad": "el-Kindî",
       "tur": "Tercümenin düzenlenmesi",
-      "kategori": "ilmi",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "[[el-kindi|Kindî]], Kustâ’nın Hypsikles tercümesini düzenledi. Tûsî bu metni yeniden ele aldı.",
       "gas": "GAS V, TR s. 130, PDF s. 150"
@@ -1161,105 +1161,105 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "R. fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl, R. fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ', K. fi'l-I'dâ', Fî illeti tûli’l-umr ve kısarihî, Biyografi, R. fi'd-Dares, Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ, R. fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ, Maḳāle fi'l-Vebâ, R. Ji Hifzı ṣ-şıhha fis-sefer, Risâle fî tedbîri’l-beden, R. fi's-Seher, K. fi'İleli'ş-şa'r, Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben, K. fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi, Belirli koşullar için koruyucu hekimlik, K. fi'l-Bâh, Kelâm fi'l-'aṭaş, K. fi'l-Balgam ve ʿilelihi ve müdâvâtihî, Maḳāle fi'd-Dem, Maḳāle fi'l-Mirrati'ş-şafrâ', Maḳāle fi'l-Mirrati's-sevdâ', Maḳāle fi'ştirâki t-ṭabâ'i', Mürevvehât bi'l-edhân, K. fi'l-Vezn ve'l-keyl, K. ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim, K. fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi, K. fi'l-Foşd, K. fî ʿIlleti'l-mevt füc'eten, R. fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha, K. fî Terkîbi'l-'ayn ve ʿilelihâ, K. fi'l-Ağziye, K. en-Nebiz ve şürbihi fil-velâ im, K. el-Hammâm, K. fi'l-Kuvve ve'd-da'f, K. fi Da 'şâb, Fî da‘fi’l-kalb, Tıbbî ölçü ve ağırlıkların kaydı, Fi’n-nabz, Fi’n-nevm ve’r-rü’yâ, Fi’l-hummeyât, Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl, Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd, K. Ji Def i darari's-sümüm, Fî evcâi’l-mi‘de, Fî evcâi’n-nikris, Fî evcâi’l-üzün, Fî evcâi’l-enf, K. fî Maradi ʿl-istiskä', K. fi'ş-Şudü', R. fi Tertîbi kırâ'eti kütübi Câlînûs, Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde, et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ, el-Müdhal ilâ ʿilmi'ṭ-ṭıbb, Başlıksız tıp kitabı (Rampur), Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "Sözde Plutarkhos, Placita philosophorum"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn, el-Müdhal ile'l-hendese, Diophantos’un Arithmetika tercümesi, Şükûkü Kitâbi Uklîdis, İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis, Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis, Usûlü’l-hendese, Elementler’e eklenen XIV. kitap, Elementler’e eklenen XV. kitap, Heron, Ref‘ü’l-eskāl, Heron’un mekaniğinin Arapça aktarımı, Theodosios, el-Üker, Arşimet, el-Küre ve’l-üstuvâne, Çift yanlış hesabının iki ispatı"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Küresel usturlap üzerine risale, Küresel usturlap öğretimi, K. el-Mudhal ilâ ʿilmi'n-nücûm, R. fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî, Aristarkhos, Cirmü’n-neyyireyn, Autolykos, et-Tulû‘ ve’l-gurûb, Hypsikles, el-Metâli‘, Theodosios, el-Eyyâm ve’l-leyâlî, Theodosios, el-Mesâkin, Mecistî öncesi astronomi öğretimi"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

@@ -284,36 +284,36 @@
     {
       "konu": "Fonetik Alfabe ve Yazı Sistemi",
       "oncul": "Geleneksel Arap yazısı; Câbir b. Hayyân ve el-Kindî'nin yazının yetersizliğine dair eleştirileri",
-      "serahsi": "Hem Arapçayı hem de pek çok yabancı dili doğru biçimde yazıya geçirebilen 40 harflik evrensel alfabe icadı",
-      "sonraki": "Hamza el-İsfahânî (K. et-Tenbîh) aracılığıyla İslam sesbilim tarihine kayıt",
+      "katki": "Hem Arapçayı hem de pek çok yabancı dili doğru biçimde yazıya geçirebilen 40 harflik evrensel alfabe icadı",
+      "modern": "Hamza el-İsfahânî (K. et-Tenbîh) aracılığıyla İslam sesbilim tarihine kayıt",
       "gas": "GAS IX, TR 210, 233"
     },
     {
       "konu": "Dilbilgisi ve Mantık Sınırı",
       "oncul": "Dilbilgisi uzmanlarının mantıkçıları dışlayan yadsıyıcı tavrı; Huneyn b. İshâk'ın Yunan yöntemli nahiv denemesi",
-      "serahsi": "K. fi'l-Fark beyne nahvi'l-‘Arab ve'l-mantık ile iki disiplin arasındaki farkları ilk kez sistematik olarak ele alma",
-      "sonraki": "er-Râzî (et-Tıbbü'r-rûhânî), 320/932 Mettâ b. Yûnus–es-Sîrâfî münazarası ve el-Fârâbî'nin sentezi",
+      "katki": "K. fi'l-Fark beyne nahvi'l-‘Arab ve'l-mantık ile iki disiplin arasındaki farkları ilk kez sistematik olarak ele alma",
+      "modern": "er-Râzî (et-Tıbbü'r-rûhânî), 320/932 Mettâ b. Yûnus–es-Sîrâfî münazarası ve el-Fârâbî'nin sentezi",
       "gas": "GAS IX, TR 210, 233; XVII, 163"
     },
     {
       "konu": "Dünya Haritacılığı ve Afrika'nın Biçimi",
       "oncul": "Batlamyus geleneği ve Halife el-Me'mûn Dünya Haritası",
-      "serahsi": "el-Kindî ile birlikte Me'mûn geleneğinde Afrika'yı etrafı dolaşılabilir yarımada/üçgen şeklinde gösteren ve günümüze ulaşan en eski dünya haritası (Harita No. 2)",
-      "sonraki": "Oxford Laud. Or. 317 (977/1570) nüshası; Marco Polo ve 13.–14. yüzyıl Çin dünya haritalarıyla paralellikler",
+      "katki": "el-Kindî ile birlikte Me'mûn geleneğinde Afrika'yı etrafı dolaşılabilir yarımada/üçgen şeklinde gösteren ve günümüze ulaşan en eski dünya haritası (Harita No. 2)",
+      "modern": "Oxford Laud. Or. 317 (977/1570) nüshası; Marco Polo ve 13.–14. yüzyıl Çin dünya haritalarıyla paralellikler",
       "gas": "GAS X, 136–137, 316–317, 563; XII, 11, 22; XIII, 242–245, 414–415"
     },
     {
       "konu": "Meddücezir (Gelgit) Açıklaması",
       "oncul": "Yeraltı buharları veya yalnızca dinî işaret/rüzgâr temelli açıklamalar",
-      "serahsi": "Hocası el-Kindî ile tam görüş birliği içinde ay ve gezegen döngülerinden doğan sıcaklıkla su hacminin değişmesine dayalı fiziksel açıklama",
-      "sonraki": "el-Mes‘ûdî (Mürûc ve Tenbîh) tarafından klasik meteoroloji teorileri arasında aktarılması",
+      "katki": "Hocası el-Kindî ile tam görüş birliği içinde ay ve gezegen döngülerinden doğan sıcaklıkla su hacminin değişmesine dayalı fiziksel açıklama",
+      "modern": "el-Mes‘ûdî (Mürûc ve Tenbîh) tarafından klasik meteoroloji teorileri arasında aktarılması",
       "gas": "GAS VII, 269, 277; XIV, 220"
     },
     {
       "konu": "Tıbbî Otoritelerin Eleştirisi",
       "oncul": "Galen'in acı tat öğretisi ve Huneyn b. İshâk'ın tıbba giriş (el-Mesâ'il / el-Müdhal) sistemi",
-      "serahsi": "Galen'in acı tat görüşüne reddiye (er-Redd ‘alâ Câlînûs) ve Huneyn'in giriş kitabının eleştirisi (el-Müdhal ilâ sınâ‘ati't-tıbb)",
-      "sonraki": "er-Râzî'nin Galen'i savunmak için es-Serahsî'ye karşı müstakil reddiye kaleme alması",
+      "katki": "Galen'in acı tat görüşüne reddiye (er-Redd ‘alâ Câlînûs) ve Huneyn'in giriş kitabının eleştirisi (el-Müdhal ilâ sınâ‘ati't-tıbb)",
+      "modern": "er-Râzî'nin Galen'i savunmak için es-Serahsî'ye karşı müstakil reddiye kaleme alması",
       "gas": "GAS III, 259"
     }
   ],
@@ -331,7 +331,7 @@
       "hedef": "el-kindi",
       "ad": "Ya‘kûb b. İshâk el-Kindî",
       "tur": "Hocası & Ortak Müellif",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Polimat",
       "ozet": "es-Serahsî, el-Kindî'nin en önemli talebesidir; hocasının Sâbiîler ve Keldânîler kitabını kendi el yazısıyla aktarmış, meddücezirde tam görüş birliğine varmış, astroloji, meteoroloji, dil felsefesi ve coğrafyada onu izlemiş ve birlikte Me'mûn geleneğinde Dünya Haritası'nı (Harita No. 2) çizmiştir.",
       "gas": "GAS I, 388; III, 259; VII, 137, 269–270, 277; IX, TR 210, 233; X, 136–137; XIII, 242–245"
@@ -340,7 +340,7 @@
       "hedef": "halife-el-mutedid",
       "ad": "Halife el-Mu‘tedid billâh",
       "tur": "Hami & Sefer Arkadaşı",
-      "kategori": "saray-hami",
+      "kategori": "aile-ogrenci",
       "alan": "Coğrafya & Tarih",
       "ozet": "es-Serahsî, Halife el-Mu‘tedid'in 271/885 yılında Bağdat'tan Fırat yukarısı ve Suriye üzerinden Ramle'ye düzenlediği sefere eşlik etmiş ve bu seferi K. fî Rihleti'l-Mu‘tedid ile'r-Ramle eserinde tasvir etmiştir.",
       "gas": "GAS XIII, 244–245; XIV, 439"
@@ -403,7 +403,7 @@
       "hedef": "ibn-ruste",
       "ad": "Ebû Alî Ahmed b. Ömer İbn Rüste",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi, Astroloji & Coğrafya",
       "ozet": "K. el-A‘lâku'n-nefîse'de astronomi, gök cisimleri uzaklıkları ve coğrafya kaynakları arasında es-Serahsî'ye yer vermiş ve K. Erkânu'l-felsefe'den bir fragman (s. 6–7) korumuştur.",
       "gas": "GAS VI, 160; VII, 137; XIV, 180"
@@ -412,7 +412,7 @@
       "hedef": "el-mesudi",
       "ad": "el-Mes‘ûdî",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Coğrafya & Meteoroloji",
       "ozet": "Mürûc ve Tenbîh eserlerinde es-Serahsî'nin meddücezir görüşünü, K. el-Mesâlik ve'l-memâlik, R. fi'l-Bihâr ve'l-miyâh ve'l-cibâl ile R. fî Ashâbi'l-Kehf ve'r-rakîm kitaplarını alıntılamıştır.",
       "gas": "GAS VII, 269, 277; XIII, 245; XIV, 220"
@@ -421,7 +421,7 @@
       "hedef": "el-biruni",
       "ad": "el-Bîrûnî",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji & Tıp Bibliyografyası",
       "ozet": "Chronologie'de (s. 132 ve 206) es-Serahsî'nin K. fî Kırâni'n-nahseyn fî burci's-saratân'ından (Keneke kehaneti dâhil) alıntı yapmış; Risâle'de (s. 13) er-Râzî'nin es-Serahsî reddiyesini kaydetmiştir.",
       "gas": "GAS III, 259; VII, 95, 137"
@@ -430,7 +430,7 @@
       "hedef": "hamza-el-isfahani",
       "ad": "Hamza b. el-Hasen el-İsfahânî",
       "tur": "Aktaran / Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dil Felsefesi & Fonetik",
       "ozet": "K. et-Tenbîh (s. 35–36) adlı eserinde es-Serahsî'nin yabancı dillere ilgisini ve 40 harflik kendi alfabe sistemini icat ettiğini kaydetmiştir.",
       "gas": "GAS IX, 233"
@@ -439,7 +439,7 @@
       "hedef": "ebul-ferec-el-isfahani",
       "ad": "Ebü'l-Ferec el-İsfahânî",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Müzik & Edebiyat",
       "ozet": "es-Serahsî'nin K. el-Lehv ve'l-melâhî adlı eseri, Ebü'l-Ferec'in el-Eğânî'sinin kaynakları arasında yer alır.",
       "gas": "GAS XVII, 163"
@@ -448,7 +448,7 @@
       "hedef": "ebu-hayyan-et-tevhidi",
       "ad": "Ebû Hayyân et-Tevhîdî",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat",
       "ozet": "Mesâlib (s. 235–247), Mukâbesât (s. 62) ve Besâ'ir (III, 155–157) eserlerinde es-Serahsî'nin er-Resâ'il ve Merâhu'r-rûh kitaplarından parçalar korumuştur.",
       "gas": "GAS XVII, 163"
@@ -457,7 +457,7 @@
       "hedef": "et-tenuhi",
       "ad": "el-Muhassin b. Alî et-Tenûhî",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Tarih",
       "ozet": "Nişvârü'l-muhâdara'da (I, 128–129; III, 202) K. Fedâ'ilü Bağdâd'ı anmış ve Ebû Tâlib b. el-Buhlûl aracılığıyla es-Serahsî'den rivayet aktarmıştır.",
       "gas": "GAS XIII, 245; XVII, 137"
@@ -466,7 +466,7 @@
       "hedef": "yakut-el-hamevi",
       "ad": "Yâkût el-Hamevî",
       "tur": "Biyografi & İktibas",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Coğrafya & Biyografi",
       "ozet": "İrşâd'da (I, 158–160) biyografisini vermiş; Mu‘cemü'l-büldân ve el-Müşterik'te K. fî Rihleti'l-Mu‘tedid ile'r-Ramle'den çok sayıda pasaj iktibas etmiştir.",
       "gas": "GAS XIII, 244–245; XVII, 162"
@@ -475,7 +475,7 @@
       "hedef": "ibnul-adim",
       "ad": "İbnü'l-Adîm",
       "tur": "Kaynak Aldı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Coğrafya & Edebiyat",
       "ozet": "Buğyetü't-taleb'de es-Serahsî'nin K. el-Mesâlik ve'l-memâlik, Ahbâru mesîri'l-Mu‘tedid (Rihle), R. fi'l-Bihâr ve'l-miyâh ve'l-cibâl, Zâdü'l-müsâfir ve Hidmetü'l-mülûk eserlerinden geniş alıntılar yapmıştır.",
       "gas": "GAS XIII, 242, 244–245; XIV, 439–440"
@@ -484,7 +484,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Biyobibliyografi & Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Bibliyografi & Dinler Tarihi",
       "ozet": "el-Fihrist'te (s. 149, 171, 261–262, 300, 318–320) es-Serahsî'nin eser listesini vermiş ve Sâbiîler ile Keldânîler için onun el yazısındaki el-Kindî kitabını kullanmıştır.",
       "gas": "GAS I, 388; III, 259; V, 263; VI, 163; VII, 137; XIII, 245; XVII, 162–163"
@@ -1161,103 +1161,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "el-Kindî'nin Sâbiîler kitabının es-Serahsî el yazması (388); diğer 4 adaş ayrıştırıldı"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Madde (259): 5 tıp eseri, Galen & Huneyn eleştirileri"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "İskenderiye, Baalbek ve Antakya Stoacı okulları tanıklığı (156)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (263): K. el-Arismâtîkî & Sâbit b. Kurre cevabı"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (162–163), es-Semev'el (66) & İbn Rüste (160)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "2 Ana Madde (137, 269–270), Karpos (45), Keneke (95), Mes‘ûdî (277)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok (yalnızca künye benzeri Ebü't-Tayyib el-Veşşâ')"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (233, TR 210): 40 harflik alfabe & dilbilgisi–mantık farkı"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "var",
       "ozet": "el-Kindî–es-Serahsî Dünya Haritası (136–137, 316–317, 560, 563)"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
       "ozet": "Dünya Haritası dizin kaydı (492, 524, 563)"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "ana",
       "ozet": "Harita No. 2: Oxford Bodleiana Laud. Or. 317 (s. 11, 22)"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "ana",
       "ozet": "Ana Madde (244–245), Ramle seferi, 5+2 eser & Oxford yazması (414–415)"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "İbn Rüste (180), Mes‘ûdî/Wiedemann (220), İbnü'l-Adîm (439–440)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "var",
       "ozet": "Cilt XIV şahıs ve kitap indeks kayıtları (Tâcüddîn es-Serahsî ayrıştırıldı)"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok (yalnızca el-Fadl ve el-Hasan b. Sehl es-Serahsî)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Madde (162–163): 7 eser, K. Âdâbü'l-mülûk (Ankara Saib 44988) & Tenûhî (137)"

@@ -189,29 +189,29 @@
     {
       "konu": "Gök Cisimlerinin Boyut ve Uzaklıkları",
       "oncul": "Batlamyus yalnızca Güneş ve Ay için geometrik delil (*burhân hendesî*) sunmuş; diğer *ecrâm ve eb‘âd* yazarları kalan gezegenleri delilsiz ve taklit yoluyla aktarmıştır",
-      "kabisi": "*R. fi'l-Eb‘âd ve'l-ecrâm*'da tüm gezegenlerin büyüklük ve uzaklıkları için geometrik kanıtlar getirme ve önceki verilere ilaveler yapma",
-      "sonraki": "[[el-biruni|el-Bîrûnî]] tarafından *el-Kânûnü'l-Mes‘ûdî* (s. 1306, 1311) içinde kaynak olarak alıntılanması",
+      "katki": "*R. fi'l-Eb‘âd ve'l-ecrâm*'da tüm gezegenlerin büyüklük ve uzaklıkları için geometrik kanıtlar getirme ve önceki verilere ilaveler yapma",
+      "modern": "[[el-biruni|el-Bîrûnî]] tarafından *el-Kânûnü'l-Mes‘ûdî* (s. 1306, 1311) içinde kaynak olarak alıntılanması",
       "gas": "GAS VI, 209–210"
     },
     {
       "konu": "Astronomi – Astroloji Sınırı ve Meslekî Sınav",
       "oncul": "Astronomi ve astrolojinin *sınâ‘atü'n-nücûm* adı altında iç içe görülmesi ve devlet denetiminin bulunmaması",
-      "kabisi": "Astronomiyi astrolojiden bağımsız ve üstün konumlandırma; astronomları 4 sınıfa ayırıp 30 soruluk sınav düzenleme; astrolojiyi 5 kısma bölüp acemilerden koruma",
-      "sonraki": "Hamîsi Seyfüddevle'nin sınav tesis etmekten çekinmesine rağmen meslekî standartları belirleyen nadir metodoloji metni (*R. fî İmtihâni'l-müneccimîn*)",
+      "katki": "Astronomiyi astrolojiden bağımsız ve üstün konumlandırma; astronomları 4 sınıfa ayırıp 30 soruluk sınav düzenleme; astrolojiyi 5 kısma bölüp acemilerden koruma",
+      "modern": "Hamîsi Seyfüddevle'nin sınav tesis etmekten çekinmesine rağmen meslekî standartları belirleyen nadir metodoloji metni (*R. fî İmtihâni'l-müneccimîn*)",
       "gas": "GAS V, 312; VI, 210; VII, 170–171"
     },
     {
       "konu": "Batlamyus Eleştirisi & Presesyon Mirası",
       "oncul": "Batlamyus'un *Almagest* otoritesi ve verileri",
-      "kabisi": "*Almagest* dersleri yanında *Şukûku'l-Mecistî* ve *‘İlelü'z-zîcât*'ı yazması; *Şerhu'l-Fusûl*'de Arap astronomlarının (Benû Mûsâ) 66 yılda 1° presesyon değerini kayda geçirmesi",
-      "sonraki": "Ebü'l-Vefâ' el-Bûzecânî'nin de dâhil olduğu *Almagest* şüpheleri literatürü; ancak Sezgin'e göre eserleri hâlâ büyük ölçüde Batlamyus'a bağımlıdır",
+      "katki": "*Almagest* dersleri yanında *Şukûku'l-Mecistî* ve *‘İlelü'z-zîcât*'ı yazması; *Şerhu'l-Fusûl*'de Arap astronomlarının (Benû Mûsâ) 66 yılda 1° presesyon değerini kayda geçirmesi",
+      "modern": "Ebü'l-Vefâ' el-Bûzecânî'nin de dâhil olduğu *Almagest* şüpheleri literatürü; ancak Sezgin'e göre eserleri hâlâ büyük ölçüde Batlamyus'a bağımlıdır",
       "gas": "GAS VI, 91, 208–210"
     },
     {
       "konu": "Astroloji Sentezi ve Latin Dünyasına Aktarım",
       "oncul": "Dorotheos, el-Enderzegar (*K. el-Mevâlîd*) ve el-Fezârî'nin (*el-Urcûze fi'l-Hudûd*) dağınık öncül metinleri",
-      "kabisi": "5 fasıllık *K. el-Müdhal ilâ ‘ilmi'n-nücûm* ile erken kaynakları derleyip sistemleştirmesi ve Alî b. Îsâ'ya karşı astrolojiyi savunması",
-      "sonraki": "11. yüzyıldan itibaren Latinceye çevrilerek `Alcabizio` adıyla erken ve yüksek Rönesans 'Latin Aristotelizmi' zihniyetini etkilemesi",
+      "katki": "5 fasıllık *K. el-Müdhal ilâ ‘ilmi'n-nücûm* ile erken kaynakları derleyip sistemleştirmesi ve Alî b. Îsâ'ya karşı astrolojiyi savunması",
+      "modern": "11. yüzyıldan itibaren Latinceye çevrilerek `Alcabizio` adıyla erken ve yüksek Rönesans 'Latin Aristotelizmi' zihniyetini etkilemesi",
       "gas": "GAS VI, 123; VII, 14, 26, 29, 38, 81, 102, 170"
     }
   ],
@@ -738,103 +738,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok (taramada eşleşen Ebü'l-Hasan Alî b. Muhammed el-Kâbisî [460, 464, 466, 482–484], İdrîs el-Kâbisî [463] ve Halîfe b. Abdullâh el-Kabîsî [TR 798] adaş olarak ayrıştırıldı)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok (Seyfüddevle için yazdığı gökkuşağı şiiri Cilt V, 312'de belgelenmiştir)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok (5./11. yy. simyacısı İfrûzîn [?] b. Ma‘mer el-Kâbisî [291, TR 330] adaş olarak ayrıştırıldı)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (311–312): hayatı, el-İmrânî ilişkisi, Almagest dersleri, gökkuşağı şiiri, imtihan makalesi; dizinde Introductorius minor, Fergânî ve parçalı ...li'l-‘ilm (312)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (208–210) ve yan kayıtlar: Şukûku'l-Mecistî (91), el-Fezârî iktibası (123), Alî b. Îsâ reddiyesi (145), el-Fergânî şerhi (151), 7 astronomi eseri"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Madde (170–171) ve yan kayıtlar: Batı aktarımı (14), K. el-Muhtâr (19), astroloji savunusu (26, 29), Dorotheos (38), el-Enderzegar (81), el-Fezârî (102), el-İmrânî (167), K. el-Müdhal ve K. Kirânâtü'l-kevâkib (171)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok (taramada eşleşen Ebü'l-Hasen el-Kâbisî [215–216; Dizin TR 325, 331] adaş olarak ayrıştırıldı)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok (İbn Şeref'in hocası Ebü'l-Hasan el-Kâbisî [113] adaş olarak ayrıştırıldı)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok (Nasr b. Sadaka el-Kâbisî en-Nahvî [200] ve Ebü'l-Hasan el-Kâbisî [İndeks TR 301, 313] adaş olarak ayrıştırıldı)"

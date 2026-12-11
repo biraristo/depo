@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `el-mesudi`
-- **Madde Seviyesi / Şablon:** A / tarihçi-coğrafyacı-ansiklopedist
+- **Madde Seviyesi / Şablon:** A / cografya
 - **Lakaplar:** GAS'ta kayıtlı bir lakap yok
 - **Batı Kaynaklarındaki Adları:** al-Mas‘ûdî / al-Mas‘udi (GAS I, 333–334'teki literatür başlıklarında), Maçoudi, El-Masoudi, Masoudi (GAS I, 333'teki literatür başlıklarında)
 - **Dönem:** Abbasî Dönemi, 4./10. yüzyıl
@@ -354,11 +354,11 @@ X, 330'a göre Nil'in doğuya doğru giden ve Hint Okyanusu'na akan bir kolu var
 - **Ebû ‘Ubeyd el-Bekrî** (`ebu-ubeyd-el-bekri`) — [islam-etki / Kaynak Olarak Kullanan (Tartışmalı) | Coğrafya]: Ferré, Tenbîh ve Mürûc'u el-Bekrî'nin kaynakları arasında sayar (XIV, 260); Sezgin, Rosen ve Kunik'in Slav bilgileri için etkilenme görüşünü kanıtlanmış saymaz (XIV, 259). (GAS XIV, 259–260)
 - **İbn Haldûn** (`ibn-haldun`) — [islam-etki / Yöntemini Takdir Eden | Tarih Yazımı]: Fischel'e göre İbn Haldûn Mes‘ûdî'nin yöntemini takdir etmiştir; Sezgin Mes‘ûdî'nin eserlerini İbn Haldûn'un Mukaddime'sinin olası öncülerinden sayar. (GAS XIV, 207–209)
 - **el-Bîrûnî** (`el-biruni`) — [islam-etki / Olası Sonraki Benzer Çalışma | Kültür Tarihi]: Sezgin Mes‘ûdî'nin eserlerini 'belki' Bîrûnî'nin Hindistan'ı ve el-Âsârü'l-bâkiye'sinin öncüleri sayar. (el-Kânûnü'l-Mes‘ûdî Sultan Mes‘ûd'a ithaf edilmiştir; Mes‘ûdî ile ilgisi yoktur; bkz. adaş uyarısı.) (GAS XIV, 207–209)
-- **J.-T. Reinaud** (`reinaud`) — [modern-arastirma / Modern Araştırmacı | Coğrafya Tarihi]: Mes‘ûdî'nin coğrafya tarihi bakımından önemini vurgulamış, Ceylon ve Çin Denizi'ne gittiği görüşünü ileri sürmüştür; Sezgin bu görüşün kesin kaynaklara dayanmadığını söyler. (GAS XIV, 207–208, 215)
-- **André Miquel** (`andre-miquel`) — [modern-arastirma / Modern Araştırmacı | Coğrafya]: Mes‘ûdî'yi bir İsmâ‘îliyye misyoneri olarak açıklar; Sezgin bunu 'biraz basite indirgeyerek' yapılmış bir açıklama sayar. (GAS XIV, 215)
-- **Baron Carra de Vaux** (`carra-de-vaux`) — [modern-arastirma / Modern Araştırmacı | Edisyon / Çeviri]: Tenbîh'in Fransızca tercümesini yapmış ve L'Abrégé des Merveilles'i neşretmiş, müelliflikten şüphe etmiştir. (GAS I, 335; XIV, 208; XV, 43)
-- **Ursula Sezgin** (`ursula-sezgin`) — [modern-arastirma / Modern Araştırmacı | Harikalar Literatürü]: İbn Cülcül aracılığıyla İbn Vasîf es-Sâbi'nin Mes‘ûdî'nin çağdaşı olduğunu saptamıştır. (GAS XV, 44–45)
-- **Charles Pellat** (`charles-pellat`) — [modern-arastirma / Modern Araştırmacı | Edisyon / İmâmet]: Mürûc'un yeni baskısını yapmış (Beyrut 1965–74) ve Mes‘ûdî'nin imâmiyyeciliği ile Müslüman İspanya'sına dair çalışmalar yayımlamıştır. (GAS XIV, 220–221)
+- **J.-T. Reinaud** (`reinaud`) — [bati / Modern Araştırmacı | Coğrafya Tarihi]: Mes‘ûdî'nin coğrafya tarihi bakımından önemini vurgulamış, Ceylon ve Çin Denizi'ne gittiği görüşünü ileri sürmüştür; Sezgin bu görüşün kesin kaynaklara dayanmadığını söyler. (GAS XIV, 207–208, 215)
+- **André Miquel** (`andre-miquel`) — [bati / Modern Araştırmacı | Coğrafya]: Mes‘ûdî'yi bir İsmâ‘îliyye misyoneri olarak açıklar; Sezgin bunu 'biraz basite indirgeyerek' yapılmış bir açıklama sayar. (GAS XIV, 215)
+- **Baron Carra de Vaux** (`carra-de-vaux`) — [bati / Modern Araştırmacı | Edisyon / Çeviri]: Tenbîh'in Fransızca tercümesini yapmış ve L'Abrégé des Merveilles'i neşretmiş, müelliflikten şüphe etmiştir. (GAS I, 335; XIV, 208; XV, 43)
+- **Ursula Sezgin** (`ursula-sezgin`) — [bati / Modern Araştırmacı | Harikalar Literatürü]: İbn Cülcül aracılığıyla İbn Vasîf es-Sâbi'nin Mes‘ûdî'nin çağdaşı olduğunu saptamıştır. (GAS XV, 44–45)
+- **Charles Pellat** (`charles-pellat`) — [bati / Modern Araştırmacı | Edisyon / İmâmet]: Mürûc'un yeni baskısını yapmış (Beyrut 1965–74) ve Mes‘ûdî'nin imâmiyyeciliği ile Müslüman İspanya'sına dair çalışmalar yayımlamıştır. (GAS XIV, 220–221)
 - **Ebû Hanîfe ed-Dîneverî** (`ebu-hanife-ed-dineveri`) — [islam-etki / Hakkında Haber Aktardığı Âlim | Filoloji]: Mürûc III, 442'ye göre İbn Kuteybe, Ebû Hanîfe'nin eserlerinden kaynak göstermeden birçok alıntı yapmış ve bunları kendisine nispet etmiştir (Sezgin bu haberi VIII, 169'da aktarır). (GAS VIII, 169)
 - **İbn Kuteybe** (`ibn-kuteybe`) — [polemik / Hakkında İddia Aktardığı Âlim | Filoloji]: Mes‘ûdî'nin iddiasına göre İbn Kuteybe, Ebû Hanîfe ed-Dîneverî'nin eserlerinden kaynak göstermeden alıntı yapmıştır; GAS iddiayı aktarır, ayrıca sınamaz. (GAS VIII, 169)
 - **el-İdrîsî** (`el-idrisi`) — [islam-etki / Kaynak Olarak Anan | Coğrafya]: Sezgin'in aktardığı bir modern değerlendirmeye göre el-İdrîsî, harita ve tasvirlerindeki olağanüstü haberlerin kaynağı olarak 'Massudi'nin mucize kitabı'nı göstermiştir. (GAS XIII, 327)

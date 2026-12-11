@@ -8,7 +8,7 @@
     "Abû Hanîfa ad-Dînawarî (Silberberg, Das Pflanzenbuch des Abû Hanîfa)"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "filolog-ansiklopedist",
+  "sablon_tipi": "polimat",
   "donem": "Abbasî Dönemi, 3./9. yüzyıl",
   "yuzyil_hicri": 3,
   "dogum": "GAS'ta belirtilmiyor",
@@ -473,35 +473,35 @@
     {
       "konu": "Bitki tasvirinin amacı",
       "oncul": "Theophrast: bitki doğasının keşfi; Dioskurides: şifalı bitkileri bulmayı kolaylaştırma",
-      "dineveri": "Bitki yapısının çeşitliliğini, şairlerin andığı bitkileri doğru tanımlamak için ayrıntılı tasvir",
+      "katki": "Bitki yapısının çeşitliliğini, şairlerin andığı bitkileri doğru tanımlamak için ayrıntılı tasvir",
       "modern": "Silberberg (1910–1911)",
       "gas": "GAS IV, 338–339"
     },
     {
       "konu": "Karşılaştırma yöntemi",
       "oncul": "Theophrast: az sayıda örnek türle bilinçli ve sistemli karşılaştırma",
-      "dineveri": "Yaklaşık 200 bilinen bitkiyle daha rastlantısal ama çok yönlü karşılaştırma",
+      "katki": "Yaklaşık 200 bilinen bitkiyle daha rastlantısal ama çok yönlü karşılaştırma",
       "modern": "Silberberg; Bretzl",
       "gas": "GAS IV, 341–342"
     },
     {
       "konu": "Sınıflandırma",
       "oncul": "—",
-      "dineveri": "Kışa dayanıklılık ve gövde tipine göre 3 × 3 sistem",
+      "katki": "Kışa dayanıklılık ve gövde tipine göre 3 × 3 sistem",
       "modern": "Silberberg",
       "gas": "GAS IV, 341"
     },
     {
       "konu": "Arap botaniğinin kaynağı",
       "oncul": "Meyer: Yunanca tercümelere borçlu; Leclerc: kendiliğinden gelişim, belki Cündişâpûr",
-      "dineveri": "Silberberg: bedevî görgüsü ve dili; Sezgin: Arami mirası dahil çok kaynaklı önceki gelişim",
+      "katki": "Silberberg: bedevî görgüsü ve dili; Sezgin: Arami mirası dahil çok kaynaklı önceki gelişim",
       "modern": "Sezgin, GAS IV, 305–308",
       "gas": "GAS IV, 305–308"
     },
     {
       "konu": "Astrolojinin meşruiyeti",
       "oncul": "Gök cisimlerine bağımsız etki yükleyen astroloji",
-      "dineveri": "Etkiyi Tanrı'ya bağlayan, gök cisimlerini bu etkinin izlerini taşıyan araçlar sayan görüş",
+      "katki": "Etkiyi Tanrı'ya bağlayan, gök cisimlerini bu etkinin izlerini taşıyan araçlar sayan görüş",
       "modern": "—",
       "gas": "GAS VI, 158"
     }
@@ -1561,103 +1561,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "K. eş-Şi‘r ve'ş-şu‘arâ'; Sıffîn şairleri (95, 162)."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp",
       "durum": "var",
       "ozet": "Kullanımlar ve Van Vloten (315–316, 368)."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya-Kimya-Botanik-Tarım",
       "durum": "ana",
       "ozet": "Botanik ana maddesi (305–344); Câbir bağlantısı (133)."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Matematik eserleri (262–263, 428)."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Astronomi maddesi (158–159, 64, 212)."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji-Meteoroloji",
       "durum": "var",
       "ozet": "Envâ maddesi (349, 342, 359, 364–369)."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana madde (168–170) ve çapraz kayıtlar."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Gramer",
       "durum": "yok",
       "ozet": "Yalnızca adaşlar."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematik Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "Bitki coğrafyası; isnadsız üslup (41, 105, 175)."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "en-Nebâtî (152)."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Tarih (İlave)",
       "durum": "ana",
       "ozet": "Tarihçi olarak ana kayıt (216–217, 324)."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Dizin",
       "durum": "yok",
       "ozet": "Yalnızca adaş dizini."

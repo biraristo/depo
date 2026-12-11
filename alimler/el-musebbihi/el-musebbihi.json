@@ -212,21 +212,21 @@
       "konu": "Fâtımî Dönemi Mısır Yerel ve Şehir Tarihçiliği (*Ahbâru Mısr*)",
       "oncul": "GAS I, 360 bağlamındaki Mısır yerel/şehir tarihi geleneği (‘Umer b. Muhammed el-Kindî, İbn Zûlâk)",
       "katki": "Mısır'ın faziletleri, acayipleri, mekânları, eserleri ve vali/emîr biyografilerini 40+ ciltlik (13.000 varak rivayet edilen) kapsamlı bir tarihte birleştirmesi",
-      "sonraki": "el-Makrîzî'nin *Hıtat*'ında ~50 kez anılması; Yâkût, İbn Hallikân, İbn Sa‘îd, ez-Zehebî, İbn Tağrîbirdî ve İbn İyâs tarafından yoğun kullanımı; C. H. Becker tarafından dönemin ana kaynağı sayılması",
+      "modern": "el-Makrîzî'nin *Hıtat*'ında ~50 kez anılması; Yâkût, İbn Hallikân, İbn Sa‘îd, ez-Zehebî, İbn Tağrîbirdî ve İbn İyâs tarafından yoğun kullanımı; C. H. Becker tarafından dönemin ana kaynağı sayılması",
       "gas": "GAS VII, 185 dn. 2; XIV, 524; XVI, 378"
     },
     {
       "konu": "Çok Disiplinli Mısır Âlimi Profili (Tarih + Edebiyat + Astroloji)",
       "oncul": "4./10. yüzyıl *Me‘âni'ş-şi‘r* (Ebû ‘Alî el-Fârisî, Ebû Hilâl el-‘Askerî) ve Arap astroloji literatürü",
       "katki": "1000 varaklık *K. et-Telvîh ve't-tasrîh*, 1500 sayfalık *Cevnetü'l-Mâşıta*, tematik edeb/edebiyat risaleleri ve en az iki geniş kapsamlı astroloji eserini aynı külliyatta toplaması",
-      "sonraki": "GAS II, VII, XVI ve XVII ciltlerinde ayrı ayrı müstakil madde/kayıt olarak işlenen çok yönlü âlim tipi",
+      "modern": "GAS II, VII, XVI ve XVII ciltlerinde ayrı ayrı müstakil madde/kayıt olarak işlenen çok yönlü âlim tipi",
       "gas": "GAS II, 60; VII, 185–186; XVI, 377–378; XVII, 228"
     },
     {
       "konu": "Nil ve Mısır Coğrafya-Kozmografya İktibasları",
       "oncul": "*Ahbâru Mısr* içindeki Mısır'ın acayip ve garip olayları ile bölgeler/eserler tasviri",
       "katki": "Nil kaynakları ve Mısır coğrafyasına dair bilgilerin bağımsız coğrafî ve kozmografik derlemelere aktarılması",
-      "sonraki": "Nil kaynakları haritalı *Mebde'u'n-Nîl* (Brit. Libr. Or. 1535) ile İbn İyâs'ın *Nüzhetü'l-ümem* / *Neşku'l-ezhâr* eserlerinde kaynak olarak kullanılması",
+      "modern": "Nil kaynakları haritalı *Mebde'u'n-Nîl* (Brit. Libr. Or. 1535) ile İbn İyâs'ın *Nüzhetü'l-ümem* / *Neşku'l-ezhâr* eserlerinde kaynak olarak kullanılması",
       "gas": "GAS XIV, 519–520, 524; XV, TR 297"
     }
   ],
@@ -244,7 +244,7 @@
       "hedef": "el-hakim-biemrillah",
       "ad": "el-Hâkim Biemrillâh (Fâtımî Halifesi)",
       "tur": "Hâmî & Hizmetinde Bulunduğu Halife",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Devlet Hizmeti & Tarih",
       "ozet": "GAS XVI, 377'de Harranlı el-Müsebbihî'nin Mısır'a yerleştiği ve Fâtımî halifesi el-Hâkim Biemrillâh'ın hizmetine girdiği açıkça kaydedilir.",
       "gas": "GAS XVI, 377"
@@ -253,7 +253,7 @@
       "hedef": "el-makrizi",
       "ad": "el-Makrîzî",
       "tur": "İktibas Eden Tarihçi & Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tarih & Edebiyat",
       "ozet": "C. H. Becker'e göre tek başına el-Makrîzî, *Hıtat*'ta el-Müsebbihî'yi yaklaşık 50 kez (çok kez uzunca bölümler bağlamında) zikreder ve çok kez de anmaksızın kullanır (GAS VII, 185 dn. 2); ayrıca *Mukaffâ* (Leiden Or. 1366, 77a) eserinde *el-Hamme ... zikri mâ verede fi'l-hamâm* kitabına tanıklık eder (GAS XVI, 378).",
       "gas": "GAS VII, 185 dn. 2; XVI, 378"
@@ -262,7 +262,7 @@
       "hedef": "ibn-hallikan",
       "ad": "İbn Hallikân",
       "tur": "Biyobibliyografik Kaynak & Tarih Kullanıcısı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tarih, Şiir & Edebiyat",
       "ozet": "*Vefeyâtü'l-a‘yân* (I, 653–654) eserinde el-Müsebbihî'nin biyografisini ve eserlerini (*et-Telvîh ve't-tasrîh* 1000 varak, *Muhtâru'l-Eğânî*, *Cevnetü'l-Mâşıta* 1500 sayfa, *er-Râh ve'l-irtiyâh*, *Ahbâru Mısr* 13.000 varak) aktarır ve C. H. Becker'e göre tarihini sıkça kullanır.",
       "gas": "GAS II, 60; VII, 185 dn. 1–2; XVI, 378; XVII, 228"
@@ -271,7 +271,7 @@
       "hedef": "ibn-said",
       "ad": "İbn Sa‘îd",
       "tur": "Biyobibliyografik Kaynak & Tarih Kullanıcısı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tarih & Edebiyat",
       "ozet": "*el-Muğrib fî hule'l-Mağrib* (ed. Tallqvist, s. 96–99; ed. Z. M. Hasan, Kahire 1953, s. 266) eserinde el-Müsebbihî'nin biyografisini ve eser listesini (*Muhtâru'l-Eğânî*, *el-Hamme...*, *Cevnetü'l-Mâşıta*, *er-Râh ve'l-irtiyâh*, *el-Cev‘ân ve'l-‘uryân*, *el-Bahale ve'l-ekele*) verir ve C. H. Becker'e göre tarihini sıkça kullanır.",
       "gas": "GAS VII, 185 dn. 1–2; XVI, 378; XVII, 228"
@@ -280,7 +280,7 @@
       "hedef": "es-safedi",
       "ad": "es-Safedî",
       "tur": "Biyobibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyografi & Edebiyat",
       "ozet": "*el-Vâfî bi'l-vefeyât* (IV, 7–8) adlı eseri, el-Müsebbihî'nin biyografisi ve eser listesi için temel klasik kaynaklar arasında anılır.",
       "gas": "GAS VII, 185 dn. 1; XVII, 228"
@@ -289,7 +289,7 @@
       "hedef": "yakut",
       "ad": "Yâkût",
       "tur": "İktibas Eden Tarihçi & Coğrafyacı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tarih",
       "ozet": "C. H. Becker'in aktarımına göre el-Müsebbihî'nin *Ahbâru Mısr* tarihini sıkça kullanan müellifler arasında yer alır.",
       "gas": "GAS VII, 185 dn. 2"
@@ -298,7 +298,7 @@
       "hedef": "ez-zehebi",
       "ad": "ez-Zehebî",
       "tur": "İktibas Eden Tarihçi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tarih",
       "ozet": "C. H. Becker'in aktarımına göre el-Müsebbihî'nin *Ahbâru Mısr* tarihini sıkça kullanan tarihçilerden biridir.",
       "gas": "GAS VII, 185 dn. 2"
@@ -307,7 +307,7 @@
       "hedef": "ibn-tagribirdi",
       "ad": "İbn Tağrîbirdî (Tağrîbirdî)",
       "tur": "İktibas Eden Tarihçi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tarih",
       "ozet": "C. H. Becker'in aktarımına göre el-Müsebbihî'nin *Ahbâru Mısr* tarihini sıkça kullanan tarihçilerdendir.",
       "gas": "GAS VII, 185 dn. 2"
@@ -325,7 +325,7 @@
       "hedef": "el-vezir-el-magribi",
       "ad": "el-Vezîr el-Mağribî",
       "tur": "Aynı Bölge / Dönem Tasnifi (Mısır)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat",
       "ozet": "GAS XVI İçindekiler bölümünde [PDF 13 / TR 350] '6. Mısır' başlığı altında art arda (s. 341 ve 342 [TR]) tasnif edilen Mısır edebiyat muhiti temsilcileridir.",
       "gas": "GAS XVI, PDF 13 [TR 350]"
@@ -723,103 +723,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Doğrudan madde yok (GAS I, 566 ve TR 620 eşleşmesi *el-müşebbihîn* kelimesi kaynaklı biçimsel çakışmadır; yalnızca VII, 185 dn. 2'de Mısır yerel tarihleri bağlamında GAS I, 360'a ek atıf yapılır)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "*K. Ebyâti'l-me‘ânî / Me‘âni'ş-şi‘r* (#31, s. 60): *K. et-Telvîh ve't-tasrîh fî me‘âni'ş-şi‘r ve gayrihî* (1000 varak, İbn Hallikân I, 653) & Dizinler (TR 739, 740, 773)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Madde (185–186) & İçindekiler (PDF 10): Harranlı/Mısır'a yerleşmiş, 366/977–420/1029, en az iki astroloji eseri (`...cûm`, s. 186), dn. 2'de *Ahbâru Mısr* (Escurial 534/2, C. H. Becker değerlendirmesi) & Dizinler (TR 388, 389, 394, 411)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "*Mebde'u'n-Nîl* (519–520 [PDF 475]): Nil haritalı eserde iktibas edilen kaynaklar arasında; İbn İyâs (524 [PDF 479]): *K. Ahbâru Mısr* kısmen kullanılmıştır"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "var",
       "ozet": "Cilt XIV–XV Dizinleri (TR 255, 278, 297): Şahıs indeksinde XIV, 519, 524 atfı; kitap indeksinde *K. Ahbâri Mısr (el-Müsebbihî)* XIV, 524 kaydı"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Madde (377–378) & İçindekiler ('6. Mısır', TR 350): el-Hâkim Biemrillâh hizmeti, 6 edebî eser (*Muhtâru'l-Eğânî*, *el-Hamme...*, *Cevnetü'l-Mâşıta*, *et-Telvîh ve't-tasrîh*, *er-Râh ve'l-irtiyâh*, *el-Cev‘ân ve'l-‘uryân*) ve Th. Bianquis EI² VII, 650–652 atfı"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Madde (227–228) & İçindekiler (PDF 10): 'Edeb' başlığı (*el-Bahale ve'l-ekele*, *el-Kıvâm ve't-temâm*, *Men sabar fe nâle'z-zafer* dizin kayıtları; 'ö. 366/977' sehvi) & Dizinler (TR 223, 238, 300, 325, 354, 380, 387, 440)"

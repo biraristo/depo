@@ -285,21 +285,21 @@
     {
       "konu": "Betimleyici Abbâsî Şiiri (*Vasf*) ve Dîvân Tertibi",
       "oncul": "Klasik Abbâsî saray şiiri ve eş-Şanevberî ile paylaşılan tabiat-nesne betimleme duyarlığı",
-      "kusacim": "Dîvânının el-Hamdûnî tarafından konusal ve alfabetik olarak tertip edilmesi; *vaṣf* (betimleme) sanatının şiirinin ana ekseni hâline gelmesi",
+      "katki": "Dîvânının el-Hamdûnî tarafından konusal ve alfabetik olarak tertip edilmesi; *vaṣf* (betimleme) sanatının şiirinin ana ekseni hâline gelmesi",
       "modern": "Alma Giese (*Waṣf bei Kušāğim*, 1981) ve ‘İsâm Abdül‘alî'nin (1980/1981) Abbâsî betimleyici şiir tarihi incelemeleri",
       "gas": "GAS II, 500–502; IX, 294; XVI, 405–406"
     },
     {
       "konu": "Avcılık, Şahincilik ve Eleştirel Zooloji",
       "oncul": "[[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr*'i ve erken dönem avcılık risâleleri",
-      "kusacim": "*K. el-Meşâyid ve'l-metârid*'de Ebû Hâtim'in tenkit edilmesi ve 18 hayvan türünün sistematik zoolojik tasviri; *K. en-Nüzeh*'te at ve şahin risâlelerinin yer alması",
+      "katki": "*K. el-Meşâyid ve'l-metârid*'de Ebû Hâtim'in tenkit edilmesi ve 18 hayvan türünün sistematik zoolojik tasviri; *K. en-Nüzeh*'te at ve şahin risâlelerinin yer alması",
       "modern": "D. Möller'in (*Falknereiliteratur*, 1965) şahincilik literatürü tahlili ve Es‘ad Talas'ın (1954) neşri",
       "gas": "GAS III, 368, 378; XVI, 406"
     },
     {
       "konu": "Çok Yönlü Saray Nedîmliği ve Kâtiplik Literatürü",
       "oncul": "Erken Abbâsî kâtip (*küttâb*) ve musâhip geleneği",
-      "kusacim": "Nedîmlik adabı (*K. Edebi'n-nedîm*), kâtiplik (*Kenzü'l-küttâb*), mutfak sanatı (*K. et-Tabîh*) ve müziği (*Hasâ'isu't-tarab*) tek bir müellif profilinde birleştirmesi",
+      "katki": "Nedîmlik adabı (*K. Edebi'n-nedîm*), kâtiplik (*Kenzü'l-küttâb*), mutfak sanatı (*K. et-Tabîh*) ve müziği (*Hasâ'isu't-tarab*) tek bir müellif profilinde birleştirmesi",
       "modern": "el-Kalkaşendî'nin (*Subhu'l-a‘şâ*) iktibasları ve Bûlâk / İskenderiye matbu neşirleri",
       "gas": "GAS II, 499–501; XVI, 405"
     }
@@ -373,7 +373,7 @@
       "hedef": "ebu-hatim-es-sicistani",
       "ad": "Ebû Hâtim es-Sicistânî",
       "tur": "Tenkit Edilen Öncül",
-      "kategori": "elestiri",
+      "kategori": "polemik",
       "alan": "Zooloji & Şahincilik",
       "ozet": "Ebû Hâtim es-Sicistânî'nin *K. et-Tayri'l-kebîr* adlı eseri, Küşâcim'in *K. el-Meşâyid ve'l-metârid* adlı kitabında tenkit edilmiştir (Möller, Falknereiliteratur, s. 59, 65).",
       "gas": "GAS III, 368"
@@ -1094,103 +1094,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "Yahyâ b. Alî el-Müneccim maddesinde kaynak: Küşâcim, Meşâyid, 174 (s. 375)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "ana",
       "ozet": "Ana Madde (499–501): Biyografi, 8 eser, 14 Dîvân yazması; eş-Şanevberî (501–502), en-Nâşî (565), es-Serî er-Reffâ’ (626)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Zooloji–Veterinerlik Maddesi (378): K. el-Meşâyid (18 hayvan), K. en-Nüzeh / K. el-Baytara; Ebû Hâtim tenkidi (368)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok (matematikle ilgilendiği GAS XVI, 405'te zikredilir)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok (astronomiyle ilgilendiği GAS II, 499'da zikredilir)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "II. Cilt Zeyli (294): Dîvân ilaveleri (İ. Abbâs 1976), Ş. Cebrî (1943), A. Giese (1981) & ‘İ. Abd‘alî (1980/1981)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Edebî Nesir Maddesi (405–406, Suriye): İlgi alanları, Dîvân neşir/incelemeleri ve K. el-Meşâyid (Tahran yazması & Talas 1954)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "İndeksler: Küşâcim (TR 344–345), Dîvân, Edebü'n-nedîm, K. el-Meşâyid, K. er-Resâ'il, K. et-Tabîh, Kenzü'l-küttâb (XVI, 405–406)"

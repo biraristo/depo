@@ -12,7 +12,7 @@
     "Abubetrus (Opera parva Abubetri)"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "hekim-filozof",
+  "sablon_tipi": "polimat",
   "donem": "Abbasî Dönemi (Rey'de Prens Mansûr b. İshâk b. Ahmed b. Esed'in idaresi)",
   "yuzyil_hicri": 3,
   "dogum": "251/865, Rey (el-Bîrûnî'ye göre; GAS III, 274; IV, 275)",
@@ -631,49 +631,49 @@
     {
       "konu": "Görme",
       "oncul": "Öklid ve Galen: görme gözden çıkan ışın/görme ruhuyla olur; Huneyn de bu görüşte",
-      "razi": "Görmenin gözden çıkan ışık hüzmeleriyle olmadığı; Öklid'in bazı önermelerinin yanlışlığı; sonunda Aristoteles'in öğretisinden yana",
+      "katki": "Görmenin gözden çıkan ışık hüzmeleriyle olmadığı; Öklid'in bazı önermelerinin yanlışlığı; sonunda Aristoteles'in öğretisinden yana",
       "modern": "Meyerhof ve Prüfer'in tespitleri; Sezgin'e göre Arap tıbbının yaratıcı dönemi için tarihleme ipucu",
       "gas": "GAS III, 18, 75–77, 277, 290"
     },
     {
       "konu": "Tıbbın Temeli",
       "oncul": "Galen'in otoritesi ve hastalık teorisi",
-      "razi": "Teoride Galenci, pratikte Hipokratik; Galen'in hatalarını tek tek tespit eden Şükûk",
+      "katki": "Teoride Galenci, pratikte Hipokratik; Galen'in hatalarını tek tek tespit eden Şükûk",
       "modern": "Neuburger; Mokhtar, Rhases contra Galenum",
       "gas": "GAS III, 18, 27, 77, 275"
     },
     {
       "konu": "Tedavi Yöntemi",
       "oncul": "GAS'ta açıkça adlandırılmaz; Râzî'nin öğüdü ilaç ve bileşik ilaç kullanımını sınırlamaya yöneliktir",
-      "razi": "Önce beslenme ve hijyen; basit ilaç yetiyorsa bileşik ilaç yok; hastalığın seyrinin gözlemine dayalı bireysel tedavi",
+      "katki": "Önce beslenme ve hijyen; basit ilaç yetiyorsa bileşik ilaç yok; hastalığın seyrinin gözlemine dayalı bireysel tedavi",
       "modern": "Neuburger II, 168–170",
       "gas": "GAS III, 275–276"
     },
     {
       "konu": "Çiçek Hastalığı",
       "oncul": "Ahron'un tasviri; Sâbit b. Kurre'nin incelemesi",
-      "razi": "Klinik seyir ve iki yollu tedaviyle müstakil monografi",
+      "katki": "Klinik seyir ve iki yollu tedaviyle müstakil monografi",
       "modern": "Neuburger; Opitz tercümesi",
       "gas": "GAS III, 167, 260, 276, 283"
     },
     {
       "konu": "Simya",
       "oncul": "Câbir'in çok yönlü, felsefi simya sistemi",
-      "razi": "Maddeler, aletler ve işlemlerin özlü tasviriyle pratik kimya",
+      "katki": "Maddeler, aletler ve işlemlerin özlü tasviriyle pratik kimya",
       "modern": "Ruska, Stapleton, Karimov",
       "gas": "GAS IV, 276–280"
     },
     {
       "konu": "Yerin Hareketi",
       "oncul": "Hint astronomlarının (Aryabhata) dönme görüşü",
-      "razi": "Batlamyus'la birlikte yerin hareketsizliği; yıldızların doğup batması göğün hareketinden",
+      "katki": "Batlamyus'la birlikte yerin hareketsizliği; yıldızların doğup batması göğün hareketinden",
       "modern": "Bîrûnî'nin el-Kânûn'daki tartışması",
       "gas": "GAS VI, 30, 187–188"
     },
     {
       "konu": "Galen Bibliyografyası",
       "oncul": "Huneyn'in Galen tercümeleri risalesi",
-      "razi": "Huneyn'in anmadığı Galen kitaplarına dair tamamlama",
+      "katki": "Huneyn'in anmadığı Galen kitaplarına dair tamamlama",
       "modern": "Galenus Arabus araştırmaları",
       "gas": "GAS III, 293"
     }
@@ -4386,103 +4386,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "Ebû Hâtim er-Râzî'nin reddiyesi (573)."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Eczacılık",
       "durum": "ana",
       "ozet": "Ana madde (274–294) ve onlarca atıf."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya, Kimya, Botanik, Ziraat",
       "durum": "ana",
       "ozet": "Simya maddesi (275–282), botanik (345), Câbir tartışması."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Köşegen risalesi (282) ve III/IV ilaveleri (405–425)."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Astronomi maddesi (187–188); 30; 172."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji, Meteoroloji",
       "durum": "var",
       "ozet": "Astroloji (160), meteoroloji (271–272), ilaveler (378–397)."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Yalnız adaş (Muhammed b. Ebû Bekr er-Râzî)."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "et-Tıbbü'r-rûhânî (229)."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematik Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Harita",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Harita Atlası",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "İklim (149), el-Furûk (375)."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "Kazvînî'nin kaynağı (58)."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Dil/Edebiyat",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat (Câhız)",
       "durum": "var",
       "ozet": "Câhız'a karşı kitap (27)."

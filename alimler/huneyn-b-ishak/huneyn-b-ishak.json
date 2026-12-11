@@ -9,7 +9,7 @@
     "Hunain ibn Ishaq"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "mutercim-hekim",
+  "sablon_tipi": "polimat",
   "donem": "Erken Abbasî Dönemi (GAS'ta Huneyn bağlamında anılan halifeler: el-Mu‘tasım, el-Vâsık, el-Mütevekkil, el-Mu‘temid)",
   "yuzyil_hicri": 3,
   "dogum": "194/809 (GAS III, 247; VII, 134, 261)",
@@ -414,49 +414,49 @@
     {
       "konu": "Tercüme Yöntemi",
       "oncul": "Sergios, İbn Şehdâ, Eyyûb: tek ve bozuk yazmadan, anlamı kavramadan yapılan Süryanice tercümeler",
-      "huneyn": "Yunanca yazmaları toplayıp karşılaştırarak düzeltilmiş metin kurma; Süryanicenin kurallarına uyarak Yunancaya en yakın ifade",
+      "katki": "Yunanca yazmaları toplayıp karşılaştırarak düzeltilmiş metin kurma; Süryanicenin kurallarına uyarak Yunancaya en yakın ifade",
       "modern": "Bergsträsser ve Meyerhof'un Galenus Arabus araştırmaları; metin tenkidinin erken örneği",
       "gas": "GAS III, 79–87, 93, 110"
     },
     {
       "konu": "Tıp Bibliyografyası",
       "oncul": "Galen'in Pinax'ı ve İskenderiyelilerin 16 kitaplık müfredatı",
-      "huneyn": "244/858'de ~140 tercümeyi mütercim, hami, yaş ve yazma bilgisiyle kaydeden tercüme tarihi",
+      "katki": "244/858'de ~140 tercümeyi mütercim, hami, yaş ve yazma bilgisiyle kaydeden tercüme tarihi",
       "modern": "Galen eserlerinin sahihlik ve kayıp tespitinde temel kaynak (Meyerhof 1926–1928)",
       "gas": "GAS III, 74–79, 145"
     },
     {
       "konu": "Oftalmoloji",
       "oncul": "Galen ve Yûhannâ b. Mâseveyh'in 'hiçbir olağanüstü başarısı olmayan' göz kitabı",
-      "huneyn": "Arapçada ilk sistematik göz hekimliği ders kitabı (10 makale) ve 207 soruluk göz kitabı",
+      "katki": "Arapçada ilk sistematik göz hekimliği ders kitabı (10 makale) ve 207 soruluk göz kitabı",
       "modern": "Hirschberg: 'en eski sistematik oftalmoloji ders kitabı'; Constantinus Africanus ve Demetrius'un Latince tercümeleri",
       "gas": "GAS III, 15, 248, 251–252"
     },
     {
       "konu": "Dolu Oluşumu",
       "oncul": "Aristoteles: donma havada, su damlacıklarının buza dönüşmesiyle ve yalnızca alt bölgede",
-      "huneyn": "Dolu bulutun içinde, buharın suya dönüşümü sırasında oluşur; hem üst hem alt bölgede; sıcak ülkelerde antiperistasis ile ikinci tür",
+      "katki": "Dolu bulutun içinde, buharın suya dönüşümü sırasında oluşur; hem üst hem alt bölgede; sıcak ülkelerde antiperistasis ile ikinci tür",
       "modern": "Sezgin: el-Kindî'nin açıklamalarıyla dikkat çekici benzerlik",
       "gas": "GAS VII, 264"
     },
     {
       "konu": "Deniz Suyu ve Tuzluluk",
       "oncul": "Aristoteles: su miktarı değişmez; tuzluluk toprağımsı maddelerin yanma artığı",
-      "huneyn": "Su miktarı zamanla artıp azalabilir ama bir iki insan ömründe görülmez; tuzluluk güneşin döngüsüyle oluşan sıcaklığın nemle karışmasından",
+      "katki": "Su miktarı zamanla artıp azalabilir ama bir iki insan ömründe görülmez; tuzluluk güneşin döngüsüyle oluşan sıcaklığın nemle karışmasından",
       "modern": "el-Bîrûnî'nin denizlerin küçülüp kaybolacağı görüşüne yönelik eleştirisiyle karşılaştırılır",
       "gas": "GAS VII, 264–265"
     },
     {
       "konu": "Şimşek ve Gök Gürültüsü",
       "oncul": "Aristoteles: gök gürültüsü zamanca şimşekten önce gelir",
-      "huneyn": "İkisi aynı anda oluşur",
+      "katki": "İkisi aynı anda oluşur",
       "modern": "Yahyâ b. el-Bitrîk tercümesinde yalnızca algıdaki zaman farkı tartışılır",
       "gas": "GAS VII, 266–267"
     },
     {
       "konu": "Samanyolu",
       "oncul": "Aristoteles: atmosfer olayı; doksografik tartışmalar",
-      "huneyn": "Doksografiyi atar, Demokrit'in Samanyolu'nun küçük yıldızlardan oluştuğu görüşünü kabul eder",
+      "katki": "Doksografiyi atar, Demokrit'in Samanyolu'nun küçük yıldızlardan oluştuğu görüşünü kabul eder",
       "modern": "Sezgin: 'bugün de geçerli olan' görüş",
       "gas": "GAS VII, 267"
     }
@@ -4005,103 +4005,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Yalnızca adaş (Huneyn Savaşı, ‘İyâd b. Küneyz)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Madde (247–256) + Galen bölümü (68–140)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "Hermetik/tılsım tercümeleri; botanik (337–338)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Aidiyet notları + Cilt III ekleri (405–410)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Almagest notu; astronomi tercümesi yok (105)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "3 Ana Madde (134, 261–268, 327–328) + ekler"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "el-Ahvel müstensihi (138)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (232–233)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "Bağdat tercümeleri ve el-Ya‘kûbî (176–177)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Yalnızca adaş yer adı (161)"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "Yahyâ b. ‘Alî risalesi (225); adaş Huneyn el-Hîrî"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok"

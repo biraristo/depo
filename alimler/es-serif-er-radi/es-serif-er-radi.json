@@ -211,21 +211,21 @@
       "konu": "Kur'ân ve Hadis Mecâzlarının Müstakil Filolojik Disiplin Hâline Gelmesi",
       "oncul": "Klasik me‘ânî ve garîb tefsir/hadis literatürü",
       "katki": "*Telhîsu'l-beyân fî mecâzâti'l-Kur’ân* ve *Mecâzâtü'l-âsâri'n-nebeviyye* ile hem Kur'ân hem de hadis metinlerindeki mecâzî anlatımı müstakil kitaplar hâlinde sistemleştirmesi",
-      "sonraki": "İbn Cinnî'nin 'kendi türü içerisinde alışılmadık bir kitap' değerlendirmesi ve el-Kef‘amî'nin *İhtisâru'l-Mecâzâti'n-nebeviyye*'si",
+      "modern": "İbn Cinnî'nin 'kendi türü içerisinde alışılmadık bir kitap' değerlendirmesi ve el-Kef‘amî'nin *İhtisâru'l-Mecâzâti'n-nebeviyye*'si",
       "gas": "GAS VIII, 186"
     },
     {
       "konu": "Hz. Alî Hitabet ve Vecizelerinin Edebî Derleme Formunda Kanonlaşması (*Nehcü'l-belâğa*)",
       "oncul": "Hz. Alî b. Ebî Tâlib adıyla rivayet edilen hutbe, mektup ve hikmetli sözler (fedâ’il ve ahbâr literatürü)",
       "katki": "Sanatsal nesir üslubu ve seçki tekniğiyle *Nehcü'l-belâğa* derlemesini oluşturması ve kendi eserlerinde ona atıfta bulunması",
-      "sonraki": "İbn Ebi'l-Hadîd'in 20 ciltlik şerhi başta olmak üzere 210'a ulaşan şerh külliyatı ve modern otantiklik araştırmaları",
+      "modern": "İbn Ebi'l-Hadîd'in 20 ciltlik şerhi başta olmak üzere 210'a ulaşan şerh külliyatı ve modern otantiklik araştırmaları",
       "gas": "GAS XVII, 149–150"
     },
     {
       "konu": "Şiirin Tarihsel Belge ve Çağdaş İlişki Kaydına Dönüşmesi",
       "oncul": "Klasik medih ve mersiye (ağıt) kasîdesi geleneği",
       "katki": "374–405 H. arasında tarihlenmiş şiirler ve Bağdat'ın önde gelen isimlerine (es-Sâbi’, İbnü'l-Haccâc, es-Sâhib b. Abbâd, İbrâhîm b. Nâsıruddevle) yazdığı ağıtlarla hem dönemin tarihine hem de manzum-mensur dostluk yazışmalarına (*Mukâtebât*) kaynaklık etmesi",
-      "sonraki": "İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* şerhi ve Mihyâr ed-Deylemî'nin Bağdat okulunda yetişmesi",
+      "modern": "İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* şerhi ve Mihyâr ed-Deylemî'nin Bağdat okulunda yetişmesi",
       "gas": "GAS II, 566, 593, 595–597; XVI, 356, 447–448; XVII, 150–151"
     }
   ],
@@ -235,7 +235,7 @@
       "hedef": "es-serif-el-murtada",
       "ad": "eş-Şerîf el-Murtazâ (355/967–436/1044)",
       "tur": "Ağabeyi & Çağdaş Âlim / Şair",
-      "kategori": "aile-nesep",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir, Edebiyat, Fıkıh & İmâmiyye İlimleri",
       "ozet": "eş-Şerîf er-Radî'nin ağabeyidir; *eş-Şihâb fi'ş-şeyb ve'ş-şebâb* ve *Tayfü'l-hayâl* kitaplarında er-Radî'nin Dîvânından bir şiir aktarmıştır. Bazı yazmalarda *Nehcü'l-belâğa* ve *Hasâ’isu'l-e’imme* kendisine atfedilmiş; er-Radî'nin *K. Ta‘lîk Hilâfi'l-fukahâ’* eseri de belki onun *Mesâ’ilü'l-hilâf*'ı üzerine yazılmıştır.",
       "gas": "GAS II, 597–598; VIII, 186; XVII, 150, 152–153"
@@ -244,7 +244,7 @@
       "hedef": "ebu-said-es-sirafi",
       "ad": "Ebû Sa‘îd el-Hasen b. Abdullâh es-Sîrâfî (ö. 368/979)",
       "tur": "Gramer Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "er-Radî daha genç yaşlarında ileri düzeydeki zekâsıyla gramer hocası Ebû Sa‘îd es-Sîrâfî'nin dikkatini çekmiştir (GAS VIII, 185'te es-Sîrâfî veya oğlu İbnü's-Sîrâfî yanında gramer öğrendiği kaydedilir).",
       "gas": "GAS II, 595; VIII, 185"
@@ -253,7 +253,7 @@
       "hedef": "ibnus-sirafi",
       "ad": "İbnü's-Sîrâfî (ö. 385/995)",
       "tur": "Muhtemel Gramer Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "GAS VIII, 185'te eş-Şerîf er-Radî'nin genç yaşlardayken Ebû Sa‘îd es-Sîrâfî'nin veya onun oğlu İbnü's-Sîrâfî'nin (ö. 385/995) yanında gramer öğrendiği belirtilir.",
       "gas": "GAS VIII, 185"
@@ -262,7 +262,7 @@
       "hedef": "ebu-ishak-et-taberi",
       "ad": "Ebû İshâk İbrâhîm b. Ahmed et-Taberî el-Mukri’ el-Mâlikî (ö. 393/1003)",
       "tur": "Kur'ân Tilaveti (Kıraat) Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Kıraat & Kur'ân İlimleri",
       "ozet": "İbn Ebi'l-Hadîd'in *Şerhu Nehci'l-belâğa* önsözünde (I, 34, 41) bildirdiği üzere eş-Şerîf er-Radî Kur'ân tilavetini Ebû İshâk et-Taberî'den almıştır.",
       "gas": "GAS VIII, 185"
@@ -271,7 +271,7 @@
       "hedef": "es-seyh-el-mufid",
       "ad": "Ebû Abdullâh Muhammed b. Muhammed eş-Şeyh el-Müfîd (333/944–413/1022)",
       "tur": "Fıkıh Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "İslâm Hukuku (Fıkıh)",
       "ozet": "İbn Ebi'l-Hadîd'in *Şerhu Nehci'l-belâğa* önsözünde (I, 34, 41) bildirdiği üzere eş-Şerîf er-Radî, eş-Şeyh el-Müfîd'den İslâm hukuku öğrenimi görmüştür.",
       "gas": "GAS VIII, 185–186"
@@ -280,7 +280,7 @@
       "hedef": "mihyar-ed-deylemi",
       "ad": "Mihyâr ed-Deylemî (ö. 428/1037)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Edebiyat",
       "ozet": "Zerdüşt bir ailenin oğlu olan Mihyâr b. Merzeveyh Bağdat'a göç ettikten sonra hocası eş-Şerîf er-Radî'nin onu 394/1003 yılında İslam'ı kabul etmeye ikna ettiği belirtilmektedir.",
       "gas": "GAS II, 566"
@@ -289,7 +289,7 @@
       "hedef": "ebu-ishak-es-sabi",
       "ad": "Ebû İshâk İbrâhîm b. Hilâl es-Sâbi’ (ö. 384/994)",
       "tur": "Dostu, Mektuplaşma Muhatabı & Ağıt Konusu",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir, İnşâ & Antoloji",
       "ozet": "Dostça bağlı olduğu ve 376/986–384/994 arasında manzum-mensur mektuplaştığı (*K. Mâ dâre beynehû ve beyne Ebî İshâk mine'r-resâ’il* / *Nüsahu'l-mukâtebât*) muhatabıdır; şiirlerinden bir seçki (*K. Muhtâri şi‘ri Ebî İshâk es-Sâbi’*) derlemiş ve 384/994'teki vefatı üzerine İbn Cinnî tarafından şerh edilen ağıtını yazmıştır.",
       "gas": "GAS II, 592, 595–598; XVI, 356, 447–448; XVII, 150–151"
@@ -298,7 +298,7 @@
       "hedef": "ibn-cinni",
       "ad": "Ebü'l-Feth Osmân İbn Cinnî (ö. 392/1002)",
       "tur": "Takdir Eden Çağdaşı & Şiirlerinin Şârihi",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Şiir Şerhi & Kur'ân Filolojisi",
       "ozet": "er-Radî'nin *Me‘âni'l-Kur’ân*'ını övmüş, *Telhîsu'l-beyân*'ını 'kendi türü içerisinde alışılmadık bir kitap' diye nitelemiş ve dört şiiri üzerine *K. Tefsîr el-‘Aleviyyât* (ya da *K. Tefsîr merâsî's-selâse ve'l-kasîde er-râ’iyye*) adlı ayrıntılı şerhi yazmıştır.",
       "gas": "GAS VIII, 186; XVI, 356; XVII, TR 435"
@@ -307,7 +307,7 @@
       "hedef": "ibnul-haccac",
       "ad": "İbnü'l-Haccâc (yak. 330/941–391/1001)",
       "tur": "Çağdaş Şair & Seçki/Ağıt Konusu",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Antoloji",
       "ozet": "eş-Şerîf er-Radî, Bağdatlı çağdaşı İbnü'l-Haccâc'ın şiirlerinden *K. el-Ceyyid min şi‘ri İbni'l-Haccâc* ve *K. ez-Ziyârât fî şi‘ri İbni'l-Haccâc* başlıklı seçki kitaplarını derlemiş ve 391/1001'de ölümü üzerine bir ağıt kaleme almıştır.",
       "gas": "GAS II, 593, 594, 597–598"
@@ -316,7 +316,7 @@
       "hedef": "bahauddevle",
       "ad": "Bahâ’üddevle (Büveyhî Hükümdarı)",
       "tur": "Unvan Veren Hükümdar",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Siyaset & Himaye",
       "ozet": "398/1007 yılında eş-Şerîf er-Radî'ye *er-Radî* ve 401/1011 yılında *eş-Şerîf* unvanını vermiştir.",
       "gas": "GAS II, 595"
@@ -325,7 +325,7 @@
       "hedef": "es-sahib-b-abbad",
       "ad": "es-Sâhib b. Abbâd",
       "tur": "Ağıt Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir (Mersiye)",
       "ozet": "İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* adlı eserinde şerh ettiği er-Radî'nin dört şiiri arasında es-Sâhib b. Abbâd'a yazılan ağıt da bulunmaktadır.",
       "gas": "GAS XVI, 356"
@@ -334,7 +334,7 @@
       "hedef": "ebu-tahir-ibn-nasruddevle",
       "ad": "Ebü't-Tâhir İbrâhîm b. Nâsıruddevle (Büveyhî)",
       "tur": "Ağıt Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir (Mersiye)",
       "ozet": "İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât*'ta şerh ettiği dört şiir arasında Büveyhî Ebü't-Tâhir İbrâhîm b. Nâsıruddevle'nin ölümüne yazılan ağıt yer alır.",
       "gas": "GAS XVI, 356"
@@ -439,36 +439,194 @@
       "statu": "Mevcut",
       "ozet": "10 yaşından itibaren yazmaya başladığı ve tarihli örnekleri 374–405/1015 yılları arasına uzanan şiirlerinin arkadaşları tarafından derlenen ve es-Safedî'ye (*Vâfî* II, 375) göre üç ciltten oluşan külliyatıdır. Yazmaların çoğunda Abdullâh b. İbrâhîm el-Harî'nin (ö. 476/1083) şiirleri 5 bölüm hâlinde içeriğine göre ve bölümler içinde alfabetik sıraladığı tertibiyle günümüze ulaşmıştır. Sonradan *el-Hicâziyyât* (Ebû Amr Zekeriyyâ el-Kemûnî, 618/1221), *İnşirâhu's-sadr* (Sadrüddîn İbnü'l-Bârizî, 841/1437), *el-Muhtâr min şi‘ri'ş-Şerîf er-Radî* (Medine, Ârif Hikmet edeb 90) ve Rabat 602/1 gibi seçkiler ile *Yetîme*, *el-Müntehabü'l-Mîkâlî*, Râğıb (*Muhâdarât* I–III, 36 yerde), Husrî, İbnü'ş-Şecerî (*Hamâse*) ve *el-Hamâsetü'l-mağribiyye* gibi antolojilerde de şiirleri aktarılmıştır.",
       "nushalar": [
-        { "sehir": "İstanbul", "kutuphane": "Köprülü 1242", "vr": "224 vr.", "tarih": "H. 668", "not": "Fihr. maht. I, 460–461" },
-        { "sehir": "İstanbul", "kutuphane": "Reisülküttap 968", "vr": "306 vr.", "tarih": "H. 9. yy." },
-        { "sehir": "İstanbul", "kutuphane": "Hamidiye 1097", "vr": "304 vr.", "not": "O. Rescher, ZA 27/1912/153–154" },
-        { "sehir": "İstanbul", "kutuphane": "Ragıp 1110", "vr": "396 vr.", "tarih": "H. 1008" },
-        { "sehir": "İstanbul", "kutuphane": "Ragıp 1219", "tarih": "H. 1097" },
-        { "sehir": "İstanbul", "kutuphane": "Üniv. Ktp. A. 3177", "not": "Son cilt (GAS II, 594'te İbnü'l-Haccâc Dîvânı için de aynı numara geçer)" },
-        { "sehir": "Tahran", "kutuphane": "Sipahsâlâr 2747", "vr": "200 vr.", "tarih": "H. 13. yy.", "not": "Es‘ad Tales, RAAD 22/1947/510–511, no. 36" },
-        { "sehir": "Meşhed", "kutuphane": "Ridâ (yer numarası yok, 3 örnek)", "vr": "336 vr. / 191 vr. / 171 vr.", "tarih": "H. 1291 / 927 / 1002", "not": "kat. III, 164–165, no. 23–25" },
-        { "sehir": "Şam", "kutuphane": "Zâhiriyye, âmm 8753", "vr": "265 vr.", "not": "Çok genç kopya; kat. İzzet Hasen II, 169" },
-        { "sehir": "Şam", "kutuphane": "Zâhiriyye, âmm 8768", "vr": "357 vr.", "not": "Çok genç kopya; kat. İzzet Hasen II, 170" },
-        { "sehir": "Kahire", "kutuphane": "Dâr, edeb 140", "tarih": "H. 6. yy.", "not": "kat. III, 133–134" },
-        { "sehir": "Kahire", "kutuphane": "Dâr, edeb 518", "tarih": "H. 1074", "not": "3., 4. ve 5. cüz'; kat. III, 134" },
-        { "sehir": "Paris", "kutuphane": "Bibliothèque nationale 6228", "vr": "328 vr.", "tarih": "H. 1286", "not": "Blochet 216, krş. Vajda 304" },
-        { "sehir": "Paris", "kutuphane": "Bibliothèque nationale 6440", "vr": "275 vr.", "tarih": "H. 584", "not": "1. bölüm; Blochet 269; Vajda, Album de paléographie arabe, pl. 7" },
-        { "sehir": "Berlin", "kutuphane": "7599", "vr": "150 vr.", "tarih": "H. 1217", "not": "1. bölüm ve 2. bölümün başı" },
-        { "sehir": "Berlin", "kutuphane": "7600", "vr": "198 vr.", "tarih": "H. 1034", "not": "2. bölüm" },
-        { "sehir": "Escurial", "kutuphane": "349", "vr": "104 vr.", "not": "Gazelleri içeriyor" },
-        { "sehir": "Cambridge", "kutuphane": "Or. 212/9", "vr": "473 vr.", "tarih": "H. 1090", "not": "Browne, Suppl. no. 549" },
-        { "sehir": "Londra", "kutuphane": "Brit. Mus., Add. 19410", "vr": "132 vr.", "not": "3. bölüm; kat. no. 1072, s. 488" },
-        { "sehir": "Londra", "kutuphane": "Brit. Mus., Add. 25750", "vr": "286 vr.", "tarih": "H. 1046", "not": "kat. no. 1526, s. 694" },
-        { "sehir": "Londra", "kutuphane": "Brit. Mus., Or. 7757", "vr": "89 vr.", "tarih": "H. 9. yy.", "not": "Ellis, Descr. List 58" },
-        { "sehir": "Musul", "kutuphane": "ed-Dîvecî şahıs koleksiyonu", "not": "RIMA 9/1963/214, No. 133 (GAS IX, 303)" },
-        { "sehir": "Bağdat", "kutuphane": "Câmi‘atü'l-Hikme, Slg. Serkîs", "vr": "90 vr.", "tarih": "H. 9. yy.", "not": "Kat. 48, No. 74 (GAS IX, 303)" },
-        { "sehir": "Bağdat", "kutuphane": "Bağdat Üniv., Küll. el-Benât 6", "vr": "524 vr.", "not": "2 bölüm; Z. F. Zerrûk: Mevrid 2,1/1973/150–151 (GAS IX, 303)" },
-        { "sehir": "Bağdat", "kutuphane": "Evkâf 12182", "vr": "354 vr.", "tarih": "H. 1304", "not": "GAS IX, 303" },
-        { "sehir": "Bağdat", "kutuphane": "Evkâf, mec. 5740/1", "vr": "vr. 1–435", "tarih": "H. 1285", "not": "Kat. Cübûrî III, 98–99 (GAS IX, 303)" },
-        { "sehir": "Rabat", "kutuphane": "Mektebetü'l-Melik 604", "vr": "190 vr.", "not": "1. kısım; fotoğrafı Kahire Ma‘hedü'l-Mahtûtât (GAS IX, 303)" },
-        { "sehir": "Rabat", "kutuphane": "Mektebetü'l-Melik 7278", "vr": "tahminen 100 vr.", "not": "Başlangıç ve sonu eksik; fotoğrafı Kahire Ma‘hedü'l-Mahtûtât (GAS IX, 303)" },
-        { "sehir": "Tübingen / Leiden / Berlin / Gotha / Londra / İstanbul", "kutuphane": "Seçki ve tekil şiir yazmaları: Tübingen 51 (122 vr., h. 1266); Leiden Or. 2681 (135 vr.); Berlin 7601 (76 vr., h. 1089), 7602 (vr. 257–274), 7603/1–6, 8255/51 (vr. 158–173), 8265 (vr. 93–94a), 4822/5 (vr. 95a), 7433/4 (vr. 160 vd.), 7603/3 (vr. 95a); Gotha 26 (vr. 151a); Brit. Mus. Add. 7580 Rich./2; Atıf 2053 (vr. 35–50, h. 983); Vehbi 1516/2 (vr. 51a–80b)", "not": "GAS II, 597" },
-        { "sehir": "Basra / Şam / İstanbul / Kahire / Medine / Rabat", "kutuphane": "Sonraki seçkiler: el-Hicâziyyât (el-Kemûnî) -> Basra Abbâsiyye d-6, Zâhiriyye âmm 3324 (vr. 76–94a, h. 618); İnşirâhu's-sadr (İbnü'l-Bârizî) -> Saray III. Ahmet 2372 (88 vr., h. 845), Kahire Dâr edeb 11 m (h. 1020) & edeb 2078 (h. 1326), Zâhiriyye âmm 3339 (149 vr., h. 1026); el-Muhtâr -> Medine Ârif Hikmet edeb 90 (150 vr., h. 10. yy., fot. Kahire); Anonim derleme -> Rabat Mektebetü'l-Melik 602/1 (vr. 1–51)", "not": "GAS II, 597; IX, 304" }
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Köprülü 1242",
+          "vr": "224 vr.",
+          "tarih": "H. 668",
+          "not": "Fihr. maht. I, 460–461"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Reisülküttap 968",
+          "vr": "306 vr.",
+          "tarih": "H. 9. yy."
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Hamidiye 1097",
+          "vr": "304 vr.",
+          "not": "O. Rescher, ZA 27/1912/153–154"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ragıp 1110",
+          "vr": "396 vr.",
+          "tarih": "H. 1008"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ragıp 1219",
+          "tarih": "H. 1097"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Üniv. Ktp. A. 3177",
+          "not": "Son cilt (GAS II, 594'te İbnü'l-Haccâc Dîvânı için de aynı numara geçer)"
+        },
+        {
+          "sehir": "Tahran",
+          "kutuphane": "Sipahsâlâr 2747",
+          "vr": "200 vr.",
+          "tarih": "H. 13. yy.",
+          "not": "Es‘ad Tales, RAAD 22/1947/510–511, no. 36"
+        },
+        {
+          "sehir": "Meşhed",
+          "kutuphane": "Ridâ (yer numarası yok, 3 örnek)",
+          "vr": "336 vr. / 191 vr. / 171 vr.",
+          "tarih": "H. 1291 / 927 / 1002",
+          "not": "kat. III, 164–165, no. 23–25"
+        },
+        {
+          "sehir": "Şam",
+          "kutuphane": "Zâhiriyye, âmm 8753",
+          "vr": "265 vr.",
+          "not": "Çok genç kopya; kat. İzzet Hasen II, 169"
+        },
+        {
+          "sehir": "Şam",
+          "kutuphane": "Zâhiriyye, âmm 8768",
+          "vr": "357 vr.",
+          "not": "Çok genç kopya; kat. İzzet Hasen II, 170"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dâr, edeb 140",
+          "tarih": "H. 6. yy.",
+          "not": "kat. III, 133–134"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dâr, edeb 518",
+          "tarih": "H. 1074",
+          "not": "3., 4. ve 5. cüz'; kat. III, 134"
+        },
+        {
+          "sehir": "Paris",
+          "kutuphane": "Bibliothèque nationale 6228",
+          "vr": "328 vr.",
+          "tarih": "H. 1286",
+          "not": "Blochet 216, krş. Vajda 304"
+        },
+        {
+          "sehir": "Paris",
+          "kutuphane": "Bibliothèque nationale 6440",
+          "vr": "275 vr.",
+          "tarih": "H. 584",
+          "not": "1. bölüm; Blochet 269; Vajda, Album de paléographie arabe, pl. 7"
+        },
+        {
+          "sehir": "Berlin",
+          "kutuphane": "7599",
+          "vr": "150 vr.",
+          "tarih": "H. 1217",
+          "not": "1. bölüm ve 2. bölümün başı"
+        },
+        {
+          "sehir": "Berlin",
+          "kutuphane": "7600",
+          "vr": "198 vr.",
+          "tarih": "H. 1034",
+          "not": "2. bölüm"
+        },
+        {
+          "sehir": "Escurial",
+          "kutuphane": "349",
+          "vr": "104 vr.",
+          "not": "Gazelleri içeriyor"
+        },
+        {
+          "sehir": "Cambridge",
+          "kutuphane": "Or. 212/9",
+          "vr": "473 vr.",
+          "tarih": "H. 1090",
+          "not": "Browne, Suppl. no. 549"
+        },
+        {
+          "sehir": "Londra",
+          "kutuphane": "Brit. Mus., Add. 19410",
+          "vr": "132 vr.",
+          "not": "3. bölüm; kat. no. 1072, s. 488"
+        },
+        {
+          "sehir": "Londra",
+          "kutuphane": "Brit. Mus., Add. 25750",
+          "vr": "286 vr.",
+          "tarih": "H. 1046",
+          "not": "kat. no. 1526, s. 694"
+        },
+        {
+          "sehir": "Londra",
+          "kutuphane": "Brit. Mus., Or. 7757",
+          "vr": "89 vr.",
+          "tarih": "H. 9. yy.",
+          "not": "Ellis, Descr. List 58"
+        },
+        {
+          "sehir": "Musul",
+          "kutuphane": "ed-Dîvecî şahıs koleksiyonu",
+          "not": "RIMA 9/1963/214, No. 133 (GAS IX, 303)"
+        },
+        {
+          "sehir": "Bağdat",
+          "kutuphane": "Câmi‘atü'l-Hikme, Slg. Serkîs",
+          "vr": "90 vr.",
+          "tarih": "H. 9. yy.",
+          "not": "Kat. 48, No. 74 (GAS IX, 303)"
+        },
+        {
+          "sehir": "Bağdat",
+          "kutuphane": "Bağdat Üniv., Küll. el-Benât 6",
+          "vr": "524 vr.",
+          "not": "2 bölüm; Z. F. Zerrûk: Mevrid 2,1/1973/150–151 (GAS IX, 303)"
+        },
+        {
+          "sehir": "Bağdat",
+          "kutuphane": "Evkâf 12182",
+          "vr": "354 vr.",
+          "tarih": "H. 1304",
+          "not": "GAS IX, 303"
+        },
+        {
+          "sehir": "Bağdat",
+          "kutuphane": "Evkâf, mec. 5740/1",
+          "vr": "vr. 1–435",
+          "tarih": "H. 1285",
+          "not": "Kat. Cübûrî III, 98–99 (GAS IX, 303)"
+        },
+        {
+          "sehir": "Rabat",
+          "kutuphane": "Mektebetü'l-Melik 604",
+          "vr": "190 vr.",
+          "not": "1. kısım; fotoğrafı Kahire Ma‘hedü'l-Mahtûtât (GAS IX, 303)"
+        },
+        {
+          "sehir": "Rabat",
+          "kutuphane": "Mektebetü'l-Melik 7278",
+          "vr": "tahminen 100 vr.",
+          "not": "Başlangıç ve sonu eksik; fotoğrafı Kahire Ma‘hedü'l-Mahtûtât (GAS IX, 303)"
+        },
+        {
+          "sehir": "Tübingen / Leiden / Berlin / Gotha / Londra / İstanbul",
+          "kutuphane": "Seçki ve tekil şiir yazmaları: Tübingen 51 (122 vr., h. 1266); Leiden Or. 2681 (135 vr.); Berlin 7601 (76 vr., h. 1089), 7602 (vr. 257–274), 7603/1–6, 8255/51 (vr. 158–173), 8265 (vr. 93–94a), 4822/5 (vr. 95a), 7433/4 (vr. 160 vd.), 7603/3 (vr. 95a); Gotha 26 (vr. 151a); Brit. Mus. Add. 7580 Rich./2; Atıf 2053 (vr. 35–50, h. 983); Vehbi 1516/2 (vr. 51a–80b)",
+          "not": "GAS II, 597"
+        },
+        {
+          "sehir": "Basra / Şam / İstanbul / Kahire / Medine / Rabat",
+          "kutuphane": "Sonraki seçkiler: el-Hicâziyyât (el-Kemûnî) -> Basra Abbâsiyye d-6, Zâhiriyye âmm 3324 (vr. 76–94a, h. 618); İnşirâhu's-sadr (İbnü'l-Bârizî) -> Saray III. Ahmet 2372 (88 vr., h. 845), Kahire Dâr edeb 11 m (h. 1020) & edeb 2078 (h. 1326), Zâhiriyye âmm 3339 (149 vr., h. 1026); el-Muhtâr -> Medine Ârif Hikmet edeb 90 (150 vr., h. 10. yy., fot. Kahire); Anonim derleme -> Rabat Mektebetü'l-Melik 602/1 (vr. 1–51)",
+          "not": "GAS II, 597; IX, 304"
+        }
       ],
       "nesir_tercume": "Bombay 1306; Bağdat ts.; Beyrut I, 1307 (Ahmed Abbâs el-Ezherî şerhiyle), II, 1309 (Muhammed b. Selîm el-Lebâbîdî şerhiyle); nşr. M. Muhyiddîn Abdülhamîd, Kahire I, 1949, II, 1958; 2 cilt halinde Beyrut, Dâru Sâdır 1961; nşr. A. M. el-Hilv, 1. kısım Bağdat 1971 (GAS II, 597; IX, 303).",
       "gas": "GAS II, 595–597; IX, 303–304"
@@ -531,8 +689,17 @@
       "statu": "Mevcut",
       "ozet": "Kur'ân'daki müteşâbih ayetlerin te'vîlini ele alan eseridir. Yalnızca 5. cüzü günümüze ulaşmıştır; Irak'taki özel kütüphanelerde bulunan nüshalardan birinden yayımlanmıştır. Ayrıca içinde *Nehcü'l-belâğa*'ya atıf bulunmaktadır (GAS XVII, 150).",
       "nushalar": [
-        { "sehir": "Meşhed", "kutuphane": "Ridâ 1320", "tarih": "H. 533", "not": "Sadece 5. cüz; RIMA 6/1960/330; Zerî‘a VII, 32–33" },
-        { "sehir": "Irak (çeşitli şehirler)", "kutuphane": "Irak'taki özel kütüphaneler", "not": "5. cüz nüshaları" }
+        {
+          "sehir": "Meşhed",
+          "kutuphane": "Ridâ 1320",
+          "tarih": "H. 533",
+          "not": "Sadece 5. cüz; RIMA 6/1960/330; Zerî‘a VII, 32–33"
+        },
+        {
+          "sehir": "Irak (çeşitli şehirler)",
+          "kutuphane": "Irak'taki özel kütüphaneler",
+          "not": "5. cüz nüshaları"
+        }
       ],
       "nesir_tercume": "nşr. A. el-Hillî ve M. R. Âl Kâşif el-Gitâ’, Necef 1936 (krş. A‘yânü'ş-şî‘a c. 44, s. 178).",
       "gas": "GAS VIII, 186; XVII, 150, PDF 403 [TR 389]"
@@ -545,9 +712,24 @@
       "statu": "Mevcut",
       "ozet": "İbn Cinnî'nin 'kendi türü içerisinde alışılmadık bir kitap' şeklinde övdüğü (Kıftî, *İnbâh* III, 115; İbn Hallikân II, 3) Kur'ân mecâzları eseridir. Daha sonra *Hakâ’iku't-te’vîl* yazılmıştır; tamamıyla eksiksiz olarak günümüze ulaşmamıştır (ancak M. el-Cezâ’irî'nin mülkiyetinde h. 13. yy. tarihli eksiksiz bir yazmadan neşredilmiştir). İçinde *Nehcü'l-belâğa*'ya atıf yer alır (GAS XVII, 150).",
       "nushalar": [
-        { "sehir": "Tahran", "kutuphane": "Dânişgâh 1034", "vr": "234 vr.", "tarih": "H. 6. yy.", "not": "kat. I, 67; Zerî‘a XIX, 351–352 (kopyası Kahire, Ma‘hedü'l-Mahtûtât)" },
-        { "sehir": "Londra veya Cambridge", "kutuphane": "Belshah koleksiyonu", "not": "E. Edwards: Or. Stud. Browne 137" },
-        { "sehir": "Irak (özel mülk)", "kutuphane": "M. el-Cezâ’irî özel koleksiyonu", "tarih": "H. 13. yy.", "not": "Eksiksiz yazma (Bağdat 1955–56 neşrine esas)" }
+        {
+          "sehir": "Tahran",
+          "kutuphane": "Dânişgâh 1034",
+          "vr": "234 vr.",
+          "tarih": "H. 6. yy.",
+          "not": "kat. I, 67; Zerî‘a XIX, 351–352 (kopyası Kahire, Ma‘hedü'l-Mahtûtât)"
+        },
+        {
+          "sehir": "Londra veya Cambridge",
+          "kutuphane": "Belshah koleksiyonu",
+          "not": "E. Edwards: Or. Stud. Browne 137"
+        },
+        {
+          "sehir": "Irak (özel mülk)",
+          "kutuphane": "M. el-Cezâ’irî özel koleksiyonu",
+          "tarih": "H. 13. yy.",
+          "not": "Eksiksiz yazma (Bağdat 1955–56 neşrine esas)"
+        }
       ],
       "nesir_tercume": "M. el-Mişkât tarafından H. A. Mahfûz'un önsözüyle faksimile baskısı, Tahran 1953 (krş. M. Behcet el-Eserî: RAAD 31/1956/122–123); nşr. M. Abdülganî Hasan, Kahire 1955 (krş. Ş. Cebrî: RAAD 30/1955/458–460); nşr. M. es-Seyyid Câsim, Bağdat 1955–56.",
       "gas": "GAS VIII, 186; XVII, 150"
@@ -560,7 +742,12 @@
       "statu": "Mevcut",
       "ozet": "en-Necâşî (*Ricâl* 311) tarafından kaydedilen ve peygamber hadislerindeki mecâzî ifadeleri tahlil eden eseridir. *Nehcü'l-belâğa*'ya atıf içerir (GAS XVII, 150). Takiyüddîn İbrâhîm b. Alî el-Kef‘amî (ö. 905/1500) tarafından *İhtisâru'l-Mecâzâti'n-nebeviyye* adıyla özetlenmiş ve bu ihtisar el-Kef‘amî'nin kendi hattıyla özel mülkteki bir mecmua içinde korunmuştur (Zerî‘a I, 356, 358).",
       "nushalar": [
-        { "sehir": "Bağdat", "kutuphane": "Bağdat Üniv., Küll. el-Âdâb (vaktiyle H. A. Mahfûz)", "tarih": "H. 982", "not": "RIMA 6/1960/26" }
+        {
+          "sehir": "Bağdat",
+          "kutuphane": "Bağdat Üniv., Küll. el-Âdâb (vaktiyle H. A. Mahfûz)",
+          "tarih": "H. 982",
+          "not": "RIMA 6/1960/26"
+        }
       ],
       "nesir_tercume": "el-Mecâzâtü'n-nebeviyye başlığıyla nşr. H. Sadreddîn, Bağdat 1328 (krş. Zerî‘a XIX, 351) ve M. Mustafâ, Kahire 1937.",
       "gas": "GAS VIII, 186; XVII, 150, PDF 397 [TR 300]"
@@ -603,12 +790,38 @@
       "statu": "Mevcut",
       "ozet": "Alî b. Ebî Tâlib'in adı ile dolaşan sözlerden ve konuşmalardan oluşan, eş-Şerîf er-Radî tarafından derlenmiş meşhur eserdir. Bazı yazmalarda ağabeyi eş-Şerîf el-Murtazâ'ya (ö. 436/1044) atfedilmiş olmasına rağmen er-Radî bizzat *Telhîsu'l-beyân*, *Hakâ’iku't-te’vîl* ve *el-Mecâzâtü'n-nebeviyye* adlı kitaplarında bu derlemeye atıfta bulunmaktadır (bkz. Abdülfettâh el-Hilv, 1986, s. 319–321). Âğâ Buzurg et-Tihrânî 1961'de (*ez-Zerî‘a* XIV, 113–166) takriben 140 şerh, Hüseyn Cum‘a el-‘Âmilî (Beyrut 1983) ise 210 şerh kaydetmiştir; en önemlilerinden biri İbn Ebi'l-Hadîd'in (ö. 655/1257) 20 ciltlik şerhidir.",
       "nushalar": [
-        { "sehir": "Kum", "kutuphane": "Bibl. el-Mar‘aşî 3827", "vr": "171 vr. ve dev.", "tarih": "H. 499" },
-        { "sehir": "İstanbul", "kutuphane": "Ayasofya 4344", "tarih": "H. 598" },
-        { "sehir": "İstanbul", "kutuphane": "Ayasofya 4346", "tarih": "H. 679" },
-        { "sehir": "İstanbul", "kutuphane": "Ayasofya 4342", "tarih": "H. 700" },
-        { "sehir": "İstanbul", "kutuphane": "Ayasofya 4343", "tarih": "H. 884" },
-        { "sehir": "İstanbul", "kutuphane": "Köprülü 1407", "vr": "240 vr. ve dev.", "tarih": "H. 7. yy." }
+        {
+          "sehir": "Kum",
+          "kutuphane": "Bibl. el-Mar‘aşî 3827",
+          "vr": "171 vr. ve dev.",
+          "tarih": "H. 499"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ayasofya 4344",
+          "tarih": "H. 598"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ayasofya 4346",
+          "tarih": "H. 679"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ayasofya 4342",
+          "tarih": "H. 700"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ayasofya 4343",
+          "tarih": "H. 884"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Köprülü 1407",
+          "vr": "240 vr. ve dev.",
+          "tarih": "H. 7. yy."
+        }
       ],
       "nesir_tercume": "Beyrut 1885; Kahire 1905, 1910, 1925; Beyrut 1983; Kum, el-Mar‘aşî 3827 yazmasının tıpkıbasımı H. 1406 ve diğerleri.",
       "gas": "GAS XVII, 149–150, PDF 404 [TR 390]"
@@ -621,8 +834,16 @@
       "statu": "Mevcut",
       "ozet": "383/993 yılında başlanmış olup önsözüne göre Oniki İmam hakkında biyografik içeriğe sahip olacaktı. Yalnızca Alî b. Ebî Tâlib hakkındaki bölüm Necef ve Tahran özel arşivlerinde muhafaza edilmiştir (Zerî‘a VII, 164–165); kısmen ağabeyi eş-Şerîf el-Murtazâ'ya atfedilmiştir. Ayrıca krş. Abdülfettâh el-Hilv, *eş-Şerîf er-Radî*, I, 310–314.",
       "nushalar": [
-        { "sehir": "Necef", "kutuphane": "Necef özel arşivi", "not": "Yalnızca Alî b. Ebî Tâlib hakkındaki bölüm (Zerî‘a VII, 164–165)" },
-        { "sehir": "Tahran", "kutuphane": "Tahran özel arşivi", "not": "Yalnızca Alî b. Ebî Tâlib hakkındaki bölüm (Zerî‘a VII, 164–165)" }
+        {
+          "sehir": "Necef",
+          "kutuphane": "Necef özel arşivi",
+          "not": "Yalnızca Alî b. Ebî Tâlib hakkındaki bölüm (Zerî‘a VII, 164–165)"
+        },
+        {
+          "sehir": "Tahran",
+          "kutuphane": "Tahran özel arşivi",
+          "not": "Yalnızca Alî b. Ebî Tâlib hakkındaki bölüm (Zerî‘a VII, 164–165)"
+        }
       ],
       "nesir_tercume": "Hasâ’isu Emîri'l-Mü’minîn Alî b. Ebî Tâlib başlığı altında Necef 1368 (GAS II, 278 dn. 1) ve Necef 1949 (GAS XVII, 150).",
       "gas": "GAS II, 278 dn. 1; XVII, 150, PDF 404 [TR 390]"
@@ -645,7 +866,13 @@
       "statu": "Mevcut",
       "ozet": "en-Necâşî (*Ricâl*, s. 311) ve İbn Ebi'l-Hadîd (*Şerhu Nehci'l-belâğa* I, 36–37) tarafından kaydedilen, dostça bağlı olduğu Ebû İshâk İbrâhîm b. Hilâl es-Sâbi’ (ö. 384/994) ile 376/986 ilâ 384/994 yılları arasındaki şiir ve nesir ihtiva eden yazışmaları ile es-Sâbi’'in vefatından sonra 393/1003 yılına kadar er-Radî'nin şiirlerini içeren derlemedir. Sezgin, bunun belki de İbnü'n-Nedîm'in (s. 134) *Mürâselâtü'ş-Şerîf er-Radî* olarak tanımladığı derleme olduğunu belirtir (GAS XVI, 448).",
       "nushalar": [
-        { "sehir": "Tunus", "kutuphane": "Eskiden H. H. Abdülvehhâb'ın özel arşivi", "vr": "48 vr. ve dev. (GAS XVI, 448'de 45 vr. ve dev.)", "tarih": "Takriben H. 8. yy.", "not": "Mansûr Kataloğunda değildir; krş. Fihr. maht. I, 520" }
+        {
+          "sehir": "Tunus",
+          "kutuphane": "Eskiden H. H. Abdülvehhâb'ın özel arşivi",
+          "vr": "48 vr. ve dev. (GAS XVI, 448'de 45 vr. ve dev.)",
+          "tarih": "Takriben H. 8. yy.",
+          "not": "Mansûr Kataloğunda değildir; krş. Fihr. maht. I, 520"
+        }
       ],
       "nesir_tercume": "nşr. M. Y. Necm, *Resâ’ilü's-Sâbi’ ve'ş-Şerîf er-Radî*, Kuveyt 1961 (krş. el-Hilv I, 316–317).",
       "gas": "GAS XVI, 447–448; XVII, 151, PDF 442 [TR 69]"
@@ -1129,103 +1356,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Doğrudan tarama eşleşmesi yok (ancak GAS VIII, 185'te hocası eş-Şeyh el-Müfîd için GAS I, 549–551'e atıf yapılır)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "ana",
       "ozet": "Ana Madde (595–597): tam biyografi, 5 eser (*Dîvân* + 4 seçki), 20+ yazma, seçkiler ve baskılar; ayrıca 278 dn. 1, 566 (Mihyâr ed-Deylemî), 592 (es-Sâbi’), 593–594 (İbnü'l-Haccâc) ve 5 dizin satırı"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "İçindekiler (PDF 10) ve Ana Madde (185–186): hocaları (es-Sîrâfî/İbnü's-Sîrâfî, et-Taberî, el-Müfîd), Kur'ân filolojisi, fıkıh, tarih ve gramerde 7 eser (*Me‘âni'l-Kur’ân*, *Hakâ’iku't-te’vîl*, *Telhîsu'l-beyân*, *Mecâzâtü'l-âsâri'n-nebeviyye*, *K. Ta‘lîk Hilâfi'l-fukahâ’*, *Ahbâru kudâti Bağdâd*, *K. Ta‘lîka fî Îdâh*) ve 7 dizin satırı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "*el-Îdâh* şerhi no. 2: *K. Ta‘lîka fi'l-Îdâh* (103); GAS II ekleri (303–304): 7 ek *Dîvân* yazması, Medine/Rabat seçkileri, el-Hilv neşri, Kâşifü'l-Gitâ’/Abd‘alî/Şeleş çalışmaları ve 6 dizin satırı"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "İbn Cinnî'nin 4 şiiri üzerine şerhi (*K. Tefsîr el-‘Aleviyyât* / *merâsî's-selâse*, s. 356) ve XVI Dizininde (PDF 428, s. 447–448) İÜ A.Y. 3515 ağıtı ile Tunus *Nüsahu'l-mukâtebât* / *Mürâselât* kaydı"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "İçindekiler (TR IX) ve Ana Madde (149–151): *Nehcü'l-belâğa*, *Hasâ’is el-e’imme*, *Resâ’il*, *K. Mâ dâre beynehû ve beyne Ebî İshâk*, *Sîretü vâlidihi et-Tâhir*; kardeşi el-Murtazâ maddesi (152–153) ve 8 dizin satırı"

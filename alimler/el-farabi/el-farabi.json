@@ -238,35 +238,35 @@
       "konu": "Tıbbın Epistemolojik Statüsü",
       "oncul": "Antik/İskenderiye geleneği: Tıbbın teorik ve pratik ikiye ayrılması; klinik ağırlık",
       "katki": "Tıbbı yedi sistematik kısma ayırarak kuramsal-felsefî bir bilim tanımı içinde temellendirdi",
-      "sonraki": "Maimonides üzerinden Batı tıbbını etkiledi; İbn Sînâ (el-Kânûn) teorik abartıyı dengeledi",
+      "modern": "Maimonides üzerinden Batı tıbbını etkiledi; İbn Sînâ (el-Kânûn) teorik abartıyı dengeledi",
       "gas": "GAS III, 10–11, 298–300"
     },
     {
       "konu": "Galen – Aristoteles Polemiği",
       "oncul": "Galen'in Aristoteles'i anatomik ve mantıksal konularda sert eleştirisi",
       "katki": "Terminoloji farkı (sebîl/sinir), Hipokrat çifte standardı, otopsi sınırı ve mantık hakemliğiyle Aristoteles savunusu",
-      "sonraki": "Maimonides ve İbn Rüşd'ün (Averroes contra Galenum) Galen tenkitlerine zemin hazırladı",
+      "modern": "Maimonides ve İbn Rüşd'ün (Averroes contra Galenum) Galen tenkitlerine zemin hazırladı",
       "gas": "GAS III, 78, 108, 299–300"
     },
     {
       "konu": "Bilimler Tasnifi & Kozmoloji",
       "oncul": "Câbir b. Hayyân (K. el-Hudûd): Botanik/ziraat bağımsız değil; On Akıl dizgesi yok",
       "katki": "İhsâ'ü'l-‘ulûm'da dilbilimini başa, botanik ve zoolojiyi doğa bilimlerine yerleştirdi; ilk kez On Akıl dizgesini kurdu",
-      "sonraki": "İhvânü's-Safâ, el-Hârizmî, İbn Fürey‘ûn; İbn Sînâ sonrası bütün Arap-İslam felsefî kozmolojileri",
+      "modern": "İhvânü's-Safâ, el-Hârizmî, İbn Fürey‘ûn; İbn Sînâ sonrası bütün Arap-İslam felsefî kozmolojileri",
       "gas": "GAS I, 384–385; III, 343; IV, 227–228, 285"
     },
     {
       "konu": "Dilbilgisi ve Mantık Sentezi",
       "oncul": "Mettâ b. Yûnus – es-Sîrâfî polemiğinde mantık ile nahvin keskin kutuplaşması",
       "katki": "Her iki disiplini uzlaştırdı; Arapça edatları beş grupta sınıflandırıp dilin kökenini ve halkların dillerini inceledi",
-      "sonraki": "İbnü's-Serrâc (K. el-Usûli'l-kebîr) ile Arap nahvinde yeni dönem; Yahyâ b. Adî ve Ebû Süleymân el-Mantıkî",
+      "modern": "İbnü's-Serrâc (K. el-Usûli'l-kebîr) ile Arap nahvinde yeni dönem; Yahyâ b. Adî ve Ebû Süleymân el-Mantıkî",
       "gas": "GAS IX, 31, 83, 229–235"
     },
     {
       "konu": "Poetika ve Hayal Kuramı",
       "oncul": "Aristoteles'in Poetika'sı: Muhâkât (mimesis) var, tahyîl (phantasia) ile birleşimi henüz yok",
       "katki": "K. eş-Şi‘r'de muhâkât ve tahyîl kavramlarını ilk kez bir araya getirerek felsefî şiir kuramını inşa etti",
-      "sonraki": "İbn Sînâ, İbn Rüşd, Hâzim el-Kartâcennî ve İslam estetiği / mantıksal poetika geleneği",
+      "modern": "İbn Sînâ, İbn Rüşd, Hâzim el-Kartâcennî ve İslam estetiği / mantıksal poetika geleneği",
       "gas": "GAS XVI, 60–62"
     }
   ],
@@ -420,7 +420,7 @@
       "hedef": "metta-b-yunus",
       "ad": "Ebû Bişr Mettâ b. Yûnus",
       "tur": "Çağdaş & Bağlam",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Mantık, Dil & Poetika",
       "ozet": "Aristoteles'in Poetika'sını Arapçaya çevirdi; 320/932 sonrası es-Sîrâfî ile yaptığı münazara el-Fârâbî'nin mantık–dilbilgisi sentezine zemin oluşturdu.",
       "gas": "GAS IX, 229, 235; XVI, XXIII"
@@ -429,7 +429,7 @@
       "hedef": "es-sirafi",
       "ad": "Ebû Sa‘îd es-Sîrâfî",
       "tur": "Çağdaş & Bağlam",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Mantık",
       "ozet": "Mettâ b. Yûnus ile yaptığı ünlü mantık–dilbilgisi münazarası el-Fârâbî'nin iki disiplini uzlaştırma çabasına arka plan teşkil etti.",
       "gas": "GAS IX, 229, 235"
@@ -546,7 +546,7 @@
       "hedef": "arib-b-sad-el-kurtubi",
       "ad": "Arîb b. Sa‘d el-Kurtubî",
       "tur": "Yanlış Atıf Tashihi",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp",
       "ozet": "K. Halku'l-cenîn ve tedbîrü'l-habâlâ eserinden bir kısım Oxford Bodl. Marsh. 215 yazmasında yanlışlıkla el-Fârâbî'ye atfedilmiş, Dr. Ursula Weisser tarafından düzeltilmiştir.",
       "gas": "GAS VII, 386"
@@ -1577,103 +1577,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "İhsâ'ü'l-‘ulûm; el-Mes‘ûdî ve el-Medînetü'l-fâdıla"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "2 Ana Madde (298–300, 378), 7 kısımlı tıp, Galen tenkidi"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Botanik",
       "durum": "ana",
       "ozet": "Ana Simya Maddesi (288–289), On Akıl, botanik tasnifi"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (295–296), Öklid I–V şerhi + Cilt III Eki (413)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (195–196), Şerhu'l-Mecistî, astroloji reddiyeleri"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Astroloji tartışmaları, Platon Nomoi, Meteoroloji şerhi, Arîb tashihi"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok (yalnızca adaş el-Fârâbî el-Luğavî & Yahyâ b. Ahmed)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Dil Felsefesi Maddesi (233–235), İbnü's-Serrâc, Yahyâ b. Adî"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "var",
       "ozet": "ez-Zerkâlî maddesinde Steinschneider Al-Farabi atfı (310)"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Edebiyat Kuramı Maddesi (59–64) + Cilt III, V, VI, IX Ekleri"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Ebû Hayyân et-Tevhîdî (175) & XVI–XVII dizinleri"

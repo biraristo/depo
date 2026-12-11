@@ -181,28 +181,28 @@
       "konu": "Bileşik Orantıların 18 Yazım Biçiminde Sistematik Düzen ve Doğrudan Transversal İspat",
       "oncul": "Ptolemaios'un transversal şekil yöntemi ve Sâbit b. Kurre'nin bileşik orantının 18 yazım biçimini aritmetik kanıtlara dayandıran durum temelli düzeni (GAS V, 160, 288–290).",
       "katki": "K. fi'n-Nisbe ve't-tenâsüb'de 6 büyüklükten 15 -> 30 -> 18 mümkün durum çıkarımı yaparak 1. büyüklüğü 2., 3. ve 5. ile ilişkilendiren daha sistematik bir sıra kurması ve her durumu doğrudan transversal şekille geometrik olarak kanıtlaması.",
-      "sonraki": "Gerhard von Cremona tercümesi üzerinden Pisalı Leonardo, Jordanus Nemorarius ve Luca Pacioli'nin eserlerine aktarılması; ancak transversal şekil yerine sinüs önermesini koyan Ebü'l-Vefâ’ el-Hucendî ve İbn ‘İrâk'tan önceki ara evreyi temsil etmesi (GAS V, 160, 289–290).",
+      "modern": "Gerhard von Cremona tercümesi üzerinden Pisalı Leonardo, Jordanus Nemorarius ve Luca Pacioli'nin eserlerine aktarılması; ancak transversal şekil yerine sinüs önermesini koyan Ebü'l-Vefâ’ el-Hucendî ve İbn ‘İrâk'tan önceki ara evreyi temsil etmesi (GAS V, 160, 289–290).",
       "gas": "GAS V, 160, 288–290"
     },
     {
       "konu": "Benzer Yaylar/Kirişler ve Avrupa Geometrisi Bağlantısı",
       "oncul": "Küresel geometri ve transversal şekil literatürü (GAS V, 288–290).",
       "katki": "R. fi'l-Kusiyyi'l-müteşâbihe risalesiyle benzer yaylar/kirişler problemini işlemesi.",
-      "sonraki": "Gerhard von Cremona'nın Liber de similibus arcubus tercümesinin Jordanus Nemorarius (13. yy.) tarafından muhtemel kullanımı ve Curtze (1887) ile Busard–Koningsveld (1973) modern neşirleri (GAS V, 289–290, 402).",
+      "modern": "Gerhard von Cremona'nın Liber de similibus arcubus tercümesinin Jordanus Nemorarius (13. yy.) tarafından muhtemel kullanımı ve Curtze (1887) ile Busard–Koningsveld (1973) modern neşirleri (GAS V, 289–290, 402).",
       "gas": "GAS V, 288–290, 402"
     },
     {
       "konu": "Astrolojide Doğa Bilimleri ve Felsefe Destekli Şerh Geleneği",
       "oncul": "Sözde Batlamyus eseri K. es-Semere (Karpos) ve Arapça tercümeleri (GAS VII, 44–45).",
       "katki": "Günümüze ulaşan en eski Karpos şerhinde (Tefsîru K. eş-Şemere) kuramsal astrolojiyi sık sık doğa bilimleri, felsefe ve Galen'in K. Eyyâmü'l-buhrân'ı ile açıklaması.",
-      "sonraki": "H. 371/981 es-Sûfî istinsahı, Nûreddîn el-Belhî (Sırru'l-esrâr), el-Kitâbu'l-muhtâr, Nasîrüddîn et-Tûsî (Sefînetü'l-ahkâm ve Farsça Karpos şerhi) ile Yunanca ve Latince tercümeler (GAS VI, 233; VII, 20, 24, 45, 157–158, 177).",
+      "modern": "H. 371/981 es-Sûfî istinsahı, Nûreddîn el-Belhî (Sırru'l-esrâr), el-Kitâbu'l-muhtâr, Nasîrüddîn et-Tûsî (Sefînetü'l-ahkâm ve Farsça Karpos şerhi) ile Yunanca ve Latince tercümeler (GAS VI, 233; VII, 20, 24, 45, 157–158, 177).",
       "gas": "GAS VI, 233; VII, 20, 24, 45, 157–158, 177"
     },
     {
       "konu": "Astronomlara Adanmış Bilinen En Eski Biyografik Eser",
       "oncul": "Klasik Arap tabakât ve ahbâr tarihçiliği ile babası Yûsuf b. İbrâhîm'in hekimler/edipler tarihçiliği (GAS I, 373–374; VI, 61).",
       "katki": "Ahbâru'l-müneccimîn (GAS VI, 61'de Ahmed'e atfedilir; VI, 193'te baba–oğul aidiyeti belirsiz bırakılır).",
-      "sonraki": "es-Safedî'nin el-Vâfî bi'l-vefeyât'ı (I, 54; VIII, 283) ve İbn Ebî Usaybi‘a tarafından kaynak olarak kullanılması (GAS I, 374; VI, 61, 193).",
+      "modern": "es-Safedî'nin el-Vâfî bi'l-vefeyât'ı (I, 54; VIII, 283) ve İbn Ebî Usaybi‘a tarafından kaynak olarak kullanılması (GAS I, 374; VI, 61, 193).",
       "gas": "GAS I, 374; VI, 61, 193"
     }
   ],
@@ -212,7 +212,7 @@
       "hedef": "yusuf-b-ibrahim-ibnud-daye",
       "ad": "Ebü'l-Hasan Yûsuf b. İbrâhîm İbnü'd-Dâye (el-Hâbis)",
       "tur": "Babası / Eser Aidiyeti Karışıklığı Yaşanan Müellif",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Tarih, Tıp Tarihi & Edebiyat",
       "ozet": "GAS V, 288'de Ahmed b. Yûsuf 'ünlü bir tıp tarihçisinin ve yazarın oğlu' olarak tanıtılır (bkz. GAS I, 373; III, 231). Babası Yûsuf b. İbrâhîm (ö. ~265/878) el-Mu‘tasım'ın süt kardeşi ve İbrâhîm b. el-Mehdî'nin sırdaşıydı; aynı şöhret adını taşımaları nedeniyle *Ahbâru'l-müneccimîn*, *Ahbâru'l-etıbbâ’* ve *K. Ahbâr İbrâhîm b. el-Mehdî* eserlerinin aidiyeti kısmen karışmıştır.",
       "gas": "GAS I, 373–374; III, 231; V, 288; VI, 193"
@@ -221,7 +221,7 @@
       "hedef": "sabit-b-kurre",
       "ad": "Sâbit b. Kurre",
       "tur": "Matematiksel Öncülü",
-      "kategori": "oncul-halef",
+      "kategori": "oncul",
       "alan": "Matematik & Geometri",
       "ozet": "Transversal şekil ve bileşik orantının 18 kombinasyonu problemlerinde İbnü'd-Dâye, Sâbit b. Kurre'nin çizgisini izlemiş; Sâbit gibi 18 kombinasyonla çalışmakla birlikte daha sistematik bir düzen kurmuş ve aritmetik kanıtlar yerine her durumu doğrudan transversal şekille geometrik olarak kanıtlamıştır.",
       "gas": "GAS V, 160, 288–290"
@@ -230,7 +230,7 @@
       "hedef": "ebul-vefa-el-hucendi",
       "ad": "Ebü'l-Vefâ’ el-Hucendî (GAS V, 289 metnindeki biçimiyle)",
       "tur": "Transversal Şekil Tarihindeki Halef Kuşak",
-      "kategori": "oncul-halef",
+      "kategori": "islam-etki",
       "alan": "Matematik & Trigonometri",
       "ozet": "GAS V, 289'da İbnü'd-Dâye'nin transversal şeklin gelişim tarihinde 4./10. yüzyılın en büyük matematikçileri olarak anılan Sâbit b. Kurre ile Ebü'l-Vefâ’ el-Hucendî ve İbn ‘İrâk arasında durduğu belirtilir.",
       "gas": "GAS V, 289"
@@ -239,7 +239,7 @@
       "hedef": "ebu-nasr-ibn-irak",
       "ad": "İbn ‘İrâk",
       "tur": "Transversal Şekil Tarihindeki Halef Kuşak",
-      "kategori": "oncul-halef",
+      "kategori": "islam-etki",
       "alan": "Matematik & Trigonometri",
       "ozet": "GAS V, 289'da İbnü'd-Dâye'nin transversal şeklin gelişim tarihinde Sâbit b. Kurre ile Ebü'l-Vefâ’ el-Hucendî ve İbn ‘İrâk arasında yer aldığı ifade edilir.",
       "gas": "GAS V, 289"
@@ -248,7 +248,7 @@
       "hedef": "batlamyus",
       "ad": "Batlamyus (Ptolemaios — Gerçek ve Sözde Eserleri)",
       "tur": "Temel Otorite & Şerh Edilen Müellif",
-      "kategori": "oncul-halef",
+      "kategori": "oncul",
       "alan": "Matematik, Astronomi & Astroloji",
       "ozet": "İbnü'd-Dâye *K. fi'n-Nisbe ve't-tenâsüb*'de transversal şekil için Ptolemaios'un yöntemini izlemiş (GAS V, 160, 290); ayrıca sözde Ptolemaios eseri *K. eş-Şemere* (*Karpos*) üzerine günümüze ulaşan en eski şerhi yazarak bu şerhte Ptolemaios'un *K. el-Erbe‘a* (*Tetrabiblos*) eserini isim vererek alıntılamıştır (GAS VII, 45, 157).",
       "gas": "GAS V, 160, 289–290; VI, 193; VII, 45, 157"
@@ -257,7 +257,7 @@
       "hedef": "galen",
       "ad": "Calînûs (Galen)",
       "tur": "Şerhinde İsim Vererek Alıntıladığı Kaynak",
-      "kategori": "oncul-halef",
+      "kategori": "oncul",
       "alan": "Tıp & Astroloji",
       "ozet": "İbnü'd-Dâye *Tefsîru K. eş-Şemere li-Batlamiyûs* şerhinde isim vererek alıntıladığı iki kaynaktan biri olarak Galen'in *K. Eyyâmü'l-buhrân* adlı eserine başvurmuştur.",
       "gas": "GAS VII, 157"
@@ -266,7 +266,7 @@
       "hedef": "ibn-abdurrahman-es-sufi",
       "ad": "Ebû ‘Alî Hüseyn b. ‘Abdurrahmân es-Sûfî er-Râzî",
       "tur": "Eserinin Müstensihi (H. 371/981)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji & Astronomi",
       "ozet": "İbnü'd-Dâye'nin *Tefsîru K. eş-Şemere* (*Centiloquium* şerhi) adlı eserini H. 371/981 yılında istinsah etmiştir (Tahran Melik 5924 bu nüshadan kopya edilmiştir); bu şerhin bulunması sayesinde İbn ‘Abdurrahmân es-Sûfî'nin künyesi ve yaşadığı dönem aydınlığa kavuşmuştur.",
       "gas": "GAS VI, 233; VII, 157"
@@ -275,7 +275,7 @@
       "hedef": "ebul-abbas-el-isbehani",
       "ad": "Ebü'l-‘Abbâs Ahmed b. ‘Alî el-İşbehânî el-Kâtib",
       "tur": "Aynı Eserin Paralel Şârihi",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "4./10. yüzyılda yaşamış olması muhtemel el-İşbehânî de *K. eş-Şemere* (*Karpos*) üzerine bir şerh yazmış; Nasîrüddîn et-Tûsî Farsça şerhinde İbnü'd-Dâye ile el-İşbehânî'nin iki şerhini birlikte esas almıştır.",
       "gas": "GAS VII, 45"
@@ -284,7 +284,7 @@
       "hedef": "ebul-kasim-el-belhi-nureddin",
       "ad": "Nûreddîn Ebü'l-Kâsım ‘Alî b. Ahmed el-Belhî",
       "tur": "Eserini Zikreden Halef",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "4./10. yüzyılın ikinci yarısında faaliyet gösteren Nûreddîn el-Belhî, *Sırru'l-esrâr fî hakîkati't-tesyîr ve'l-istimrâr* adlı eserinde Zerdüşt ve Ebû Ma‘şer ile birlikte Ahmed b. Yûsuf b. ed-Dâye'yi zikretmektedir.",
       "gas": "GAS VII, 176–177"
@@ -293,7 +293,7 @@
       "hedef": "el-ibrisemi-et-tikriti",
       "ad": "el-İbrîsemî el-Mavsılî / Yahyâ b. Cerîr et-Tikrîtî",
       "tur": "Şerhini Kaynak İndeksine Alan Derleyici",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "Nuruosmaniye 2804'te Ebû Mansûr Süleymân el-İbrîsemî'ye, diğer iki yazmada Ebû Nasr Yahyâ b. Cerîr et-Tikrîtî'ye atfedilen *el-Kitâbu'l-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye* kitabının kaynaklar indeksinde *Ahmed b. Yûsuf (b. ed-Dâye) müfessirü's-Semere* anılır.",
       "gas": "GAS VII, 19–20"
@@ -302,7 +302,7 @@
       "hedef": "nasiruddin-et-tusi",
       "ad": "Nasîrüddîn et-Tûsî (ö. 672/1274)",
       "tur": "Şerhini Esas Alan ve İktibas Eden Halef",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "*Sefînetü'l-ahkâm* adlı eserinin birinci bölümünde (Dublin MS vr. 6a) İbnü'd-Dâye'nin şerhinde yer alan *K. eş-Şemere* bölümüne yer vermiş; ayrıca Bahâ’üddîn Muhammed el-Cüveynî için yazdığı Farsça şerhinde İbnü'd-Dâye ile el-İşbehânî'nin şerhlerini esas almıştır.",
       "gas": "GAS VII, 23–24, 45"
@@ -311,7 +311,7 @@
       "hedef": "sevvar-b-ebu-suraa",
       "ad": "Sevvâr b. Ebû Şurâ‘a (ö. 305/918)",
       "tur": "Eserinde Bilgi Aktardığı Şair ve Edip",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Edebiyat & Ahbâr",
       "ozet": "İbnü'd-Dâye, *el-Mükâfe'e* (Kahire 1941, s. 82–84) adlı eserinde Basralı şair, edip ve ahbâr âlimi Sevvâr b. Ebû Şurâ‘a hakkında bilgi aktarmıştır.",
       "gas": "GAS XVI, 285–286"
@@ -320,7 +320,7 @@
       "hedef": "es-safedi",
       "ad": "Salâhaddîn b. Aybek es-Safedî",
       "tur": "Klasik Kaynak & İktibas Eden",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyografi & Astronomi Tarihi",
       "ozet": "*el-Vâfî bi'l-vefeyât*'ta (I, 54; VIII, 282–283) İbnü'd-Dâye maddesini verir ve *Ahbâru'l-müneccimîn*'i (baba–oğul aidiyeti tartışmalı) kaynak olarak kullanır.",
       "gas": "GAS I, 374; III, 231; VI, 61, 193"
@@ -329,7 +329,7 @@
       "hedef": "yakut-el-hamevi",
       "ad": "Yâkût el-Hamevî",
       "tur": "Temel Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "*İrşâdü'l-erîb* (V², 154–160) eserinde Ahmed b. Yûsuf İbnü'd-Dâye hakkında temel biyobibliyografik bilgileri aktarır ve *K. Ahbâru'l-müneccimîn*'den bahseder.",
       "gas": "GAS V, 289; VI, 193"
@@ -338,7 +338,7 @@
       "hedef": "el-kifti",
       "ad": "el-Kıftî (İbnü'l-Kıftî)",
       "tur": "Temel Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "*İhbâru'l-‘ulemâ’ bi-ahbâri'l-hukemâ’* (s. 78) eserinde Ahmed b. Yûsuf İbnü'd-Dâye'ye yer verir.",
       "gas": "GAS V, 289; VI, 193"
@@ -347,7 +347,7 @@
       "hedef": "gerhard-von-cremona",
       "ad": "Gerhard von Cremona",
       "tur": "Latince Mütercimi",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematik & Tercüme Hareketi",
       "ozet": "İbnü'd-Dâye'nin *K. fi'n-Nisbe ve't-tenâsüb* eserini *Liber Hameti de proportione et proportionalitate*, *R. fi'l-Kusiyyi'l-müteşâbihe* risalesini ise *Liber de similibus arcubus* başlığı altında Latinceye tercüme etmiştir.",
       "gas": "GAS V, 289–290"
@@ -356,7 +356,7 @@
       "hedef": "pisali-leonardo",
       "ad": "Pisalı Leonardo (13. yüzyıl)",
       "tur": "Eserlerinden Etkilenen Batılı Matematikçi",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematik",
       "ozet": "İbnü'd-Dâye'nin Latinceye tercüme edilen üç yazısı (*K. fi'n-Nisbe ve't-tenâsüb*, *R. fi'l-Kusiyyi'l-müteşâbihe* ve *Centiloquium* şerhi) 13. yüzyılda Pisalı Leonardo üzerinde büyük bir etki bırakmıştır.",
       "gas": "GAS V, 289"
@@ -365,7 +365,7 @@
       "hedef": "jordanus-nemorarius",
       "ad": "Jordanus Nemorarius (13. yy.)",
       "tur": "Eserlerinden Etkilenen Batılı Matematikçi",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematik",
       "ozet": "İbnü'd-Dâye'nin Latinceye tercüme edilen üç yazısı üzerinde büyük etki bırakmış; Nemorarius muhtemelen Gerhard von Cremona'nın *Liber de similibus arcubus* tercümesini de kullanmıştır (Curtze neşri Nemorarius'un Geometri eserine ek olarak yayımlanmıştır).",
       "gas": "GAS V, 289–291"
@@ -374,7 +374,7 @@
       "hedef": "luca-pacioli",
       "ad": "Luca Pacioli (takriben 1445–1515)",
       "tur": "Eserini Zikreden Rönesans Matematikçisi",
-      "kategori": "etki",
+      "kategori": "bati",
       "alan": "Matematik",
       "ozet": "*Summa de arithmetica geometria proportioni et proportionalitate* adlı ve *K. fi'n-Nisbe ve't-tenâsüb*'ü anımsatan eserinde İbnü'd-Dâye'yi zikretmektedir.",
       "gas": "GAS V, 289"
@@ -905,103 +905,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler & Tarih",
       "durum": "var",
       "ozet": "Asıl madde babası Yûsuf b. İbrâhîm b. ed-Dâye'ye aittir (373–374); *Ahbâru'l-etıbbâ’* kaydında oğlu Ahmed ile karıştırıldığı uyarısı yer alır ve *Ahbâru'l-müneccimîn* anılır (Dizin TR 813–814)."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Ebû Nüvâs maddesinde babası Yûsuf b. ed-Dâye'nin *Ahbârü Ebî Nüvâs* ve *K. İbrâhîm b. el-Mehdî* eserleri geçer (545–546; Dizin TR 378)."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "Kısa madde (231) ve dizinler (TR 382, 386, 395) babası Yûsuf b. İbrâhîm el-Hâbis'e aittir; GAS V, 288 buraya gönderme yapar."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana matematik maddesi (288–290), Menelaos/transversal şekil (160) ve ekler (402): *K. fi'n-Nisbe ve't-tenâsüb*, *R. fi'l-Kusiyyi'l-müteşâbihe*, Latince tercümeler, Pisalı Leonardo/Nemorarius/Pacioli etkileri ve dizinler."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana astronomi maddesi (193), *Ahbâru'l-müneccimîn* (61), İbn ‘Abdurrahmân es-Sûfî istinsahı (233), Suter tashihi (193 dn. 1) ve dizinler."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana astroloji maddesi (157–158), *Tefsîru K. eş-Şemere* (45–46, 157–158), *el-Kitâbu'l-muhtâr* (20), *Sefînetü'l-ahkâm* (24), Nûreddîn el-Belhî (177) ve dizin."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "Sevvâr b. Ebû Şurâ‘a maddesinde (285) *el-Mükâfe'e* (Kahire 1941, s. 82–84) kaynak olarak alıntılanır."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Mısır Edebiyatı bölümü (İçindekiler TR 213 / s. 225–226), *el-Mukâfe'e* neşirleri (Kaynakça TR 275 / s. 284) ve 6 kitap kaydı (*el-Mükâfe'e*, *et-Tabîh*, *Hüsn el-‘ukbâ*, *Ahbâr gılmân İbn Tûlûn*, *Sîret Hârûn b. Ebi'l-Gayş*, *Ahbâr İbrâhîm b. el-Mehdî*)."

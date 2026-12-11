@@ -456,105 +456,105 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "Kitâbü’s-Sümûm, Tıp literatüründe kaynakların tanıtılması"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "K. el-Uşûli'l-kebîr veya Uşûlü'l-hikme, Kenzü'l-esrâr veya Kenzü'l-hikme, Keşfü'r-rumûz ve işâretü'l-hükemâ' ile'l-haceri'l-aʿẓam, K. el-Vâdıh fitertibi'l-ʿamel ve'l-vâdıh, R. fî ma'rifetil-hacer, K. et-Ta fin veya K. Esrâri'ş-şems ve'l-kamer, Nüzhetü'l-ahdâk tertîbi'l-evfâk, K. eṭ-Ṭilesmât, Simya metinlerinin aktarımını belgeleyen külliyat, el-Filâhatü’n-Nebatiyye, Nabatî ziraat bilgisinin Arapçaya aktarımı, Biyografi"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Renklendirme hakkında başlıksız makale, Simya literatüründe renklendirme metninin aktarılması"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Esrârü’l-felek fî ahkâmi’n-nücûm, Tankalûşâ’nın Suverü dereci’l-felek’inin tercümesi, Kitâbü’l-Edvâr tercümesi, Esrâru Utârid, Kitâbü Tıbkânâ tercümesi, Eski astroloji kaynaklarının seçilmesi ve notlandırılması"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

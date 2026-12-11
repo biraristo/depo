@@ -222,28 +222,28 @@
       "konu": "Mukıllûn Şiiri ve Hicviye Epigramı",
       "oncul": "Abbâsî kâtib-şair çevrelerinin hiciv ve nükte geleneği (Sa‘îd b. Humeyd, Ebû ‘Alî el-Basîr)",
       "katki": "30 varaklık Dîvânı, K. fî Zemmi Ahmed b. el-Hasîb eseri ve Sa‘îd b. Humeyd ile girdiği hicviye epigramı atışmalarıyla mukıllûn hiciv ustaları arasında yer alması",
-      "sonraki": "İbnü'l-Mu‘tez (Tabakât), el-Merzübânî (Mu‘cem), el-Husrî, Yâkût ve ed-Dürrü'l-ferîd gibi antolojilerde fragmanların korunması",
+      "modern": "İbnü'l-Mu‘tez (Tabakât), el-Merzübânî (Mu‘cem), el-Husrî, Yâkût ve ed-Dürrü'l-ferîd gibi antolojilerde fragmanların korunması",
       "gas": "GAS II, 519–520, 583–584; XVII, 57"
     },
     {
       "konu": "Nevâdir, Muhâtabât ve İnşâ (Resâ’il) Derlemeciliği",
       "oncul": "Basra–Bağdat filologlarının (el-Asma‘î, Ebû ‘Ubeyde, Ebû Zeyd el-Ensârî, el-Esrem) sözlü ve yazılı ahbâr aktarımı",
       "katki": "el-Asma‘î, İbrâhîm b. el-Mehdî ve el-Kahzemî rivayetleriyle kendi belâgat/kitabet örneklerini K. en-Nevâdir ve Resâ’il çizgisinde birleştirmesi",
-      "sonraki": "el-Âbî'nin Nesrü'd-dürer'inde (Köprülü 1403) müstakil derleme; İbn Kuteybe, Müberred, İbn Abdürabbih, Tevhîdî, Husrî ve Ahmed Zekî Safvet (Cemheretü resâ’il) aktarımları",
+      "modern": "el-Âbî'nin Nesrü'd-dürer'inde (Köprülü 1403) müstakil derleme; İbn Kuteybe, Müberred, İbn Abdürabbih, Tevhîdî, Husrî ve Ahmed Zekî Safvet (Cemheretü resâ’il) aktarımları",
       "gas": "GAS VIII, 90; XVII, 56, 58 [PDF 69]"
     },
     {
       "konu": "K. el-Eğânî Kaynak Mimarisi",
       "oncul": "el-‘Utbî (ö. 228/842), İshâk el-Mevsılî ve erken 3./9. yy. edebiyat tarihçileri",
       "katki": "13 otoriteyi ve kendi gözlemlerini işlediği edebiyat kitabının 10 müellif (es-Sûlî, Kudâme b. Ca‘fer, İbnü'l-Merzübân, el-Ahfeş el-Asgar vb.) üzerinden K. el-Eğânî'ye kaynaklık etmesi",
-      "sonraki": "Sevvâr b. Ebû Şurâ‘a, en-Nevbahtî, Ca‘fer b. Kudâme, el-Merzübânî (Muvaşşah) ve Ebü'l-Ferec el-İsfahânî tarafından temel kaynak olarak kullanılması",
+      "modern": "Sevvâr b. Ebû Şurâ‘a, en-Nevbahtî, Ca‘fer b. Kudâme, el-Merzübânî (Muvaşşah) ve Ebü'l-Ferec el-İsfahânî tarafından temel kaynak olarak kullanılması",
       "gas": "GAS XVI, 236, 286, 317, 339; XVII, 58 [PDF 69]"
     },
     {
       "konu": "Şahsiyet Merkezli Ahbâr Biyografisi",
       "oncul": "Meclis ve nedîmlik kültüründeki sözlü nükte anlatıları",
       "katki": "Hazırcevaplılığı ve hicivli sözlerinin çağdaşı Tayfûr tarafından Ahbâru Ebi'l-‘Aynâ’ adıyla derlenmesiyle müstakil bir şahsiyet literatürüne konu olması",
-      "sonraki": "Alî b. Ubeyde er-Reyhânî (K. el-Hâşimî), es-Sâhib b. Abbâd (Ahbâru Ebi'l-‘Aynâ’) ve modern dönemde el-‘Ubûdî (Riyad 1978)",
+      "modern": "Alî b. Ubeyde er-Reyhânî (K. el-Hâşimî), es-Sâhib b. Abbâd (Ahbâru Ebi'l-‘Aynâ’) ve modern dönemde el-‘Ubûdî (Riyad 1978)",
       "gas": "GAS XVI, 247; XVII, 56, 58, 86"
     }
   ],
@@ -289,7 +289,7 @@
       "hedef": "saleb",
       "ad": "Sa‘leb",
       "tur": "Ortak Hocadan Öğrenci (Ders Arkadaşı)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Dilbilgisi",
       "ozet": "Ebü'l-Hasan el-Esrem'in ismen zikredilen dört öğrencisi (ez-Zübeyr b. Bekkâr, Ebü'l-‘Aynâ’, Ahmed b. Ebû Hayseme ve Sa‘leb) arasında yer alır.",
       "gas": "GAS VIII, 90"
@@ -379,7 +379,7 @@
       "hedef": "ahmed-b-ebi-tahir-tayfur",
       "ad": "Ahmed b. Ebî Tâhir Tayfûr",
       "tur": "Çağdaşı & İlk Derleyicisi",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Ahbâr",
       "ozet": "Ebü'l-Aynâ'nın hazırcevaplılığı ve hicivli ifadeleri hakkındaki anekdotlarını (*Ahbâru Ebi'l-‘Aynâ’*) derlemiş (İbnü'n-Nedîm, s. 125; GAS XVII, 56, 98), ayrıca *el-Manzûm ve'l-mensûr* (yazma 178a, 230a–b) eserinde metinlerini aktarmıştır.",
       "gas": "GAS XVII, 56, 58 [PDF 69], 98"
@@ -487,7 +487,7 @@
       "hedef": "ali-b-ubeyde-er-reyhani",
       "ad": "Alî b. Ubeyde er-Reyhânî",
       "tur": "Hakkında Kitap Yazan",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Ahlâk",
       "ozet": "Fertler, toplumlar ve özellikleri hakkındaki kitapları arasında Ebü'l-‘Aynâ’ya dair *K. el-Hâşimî* adlı bir eser kaleme almıştır.",
       "gas": "GAS XVII, 86"
@@ -894,103 +894,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "ana",
       "ozet": "Ana Madde (519–520): mukıllûn şair/hicviyeci, 30 vr. Dîvân; Sa‘îd b. Humeyd atışması (583–584) & Dizin (TR 737)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "Ebü'l-Hasan el-Esrem'in öğrencisi olarak zikri (90–91)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "Şahıs dizininde s. 166 atfı (PDF 360 / TR 189; gövde taramada yok)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "en-Nevbahtî (236), es-Sâhib b. Abbâd Ahbâr'ı (247), Sevvâr (286), el-‘Utbî (317), Ca‘fer b. Kudâme (339) & Dizinler (410, 441)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Madde (56–58): doğum 191/807, hocalar, resâ’il, K. en-Nevâdir, K. el-Eğânî kitabı; er-Reyhânî K. el-Hâşimî (86); İndeksler (TR 301, 312, 424)"

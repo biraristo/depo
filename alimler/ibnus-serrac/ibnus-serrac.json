@@ -200,21 +200,21 @@
       "konu": "Arap Dilbilgisinin Mantık Yöntemiyle Yeniden Sistemleştirilmesi",
       "oncul": "Sîbeveyh'in el-Kitâb'ındaki 'sınıflar' (esnâf) düzeni, el-Ahfeş el-Evsat'ın Mesâ’il'i ve el-Müberred'in el-Muktedab'ı",
       "katki": "el-Fârâbî'den öğrendiği mantığın ilkelerini dilbilgisine uygulayarak K. el-Usûl (fi'n-nahv)'da konuları 'taksimler' (taksîm) usulüyle yeniden düzenlemesi",
-      "sonraki": "Sîbeveyh sonrası dilbilgisinde mantık temelli tasnif döneminin başlaması; er-Rummânî, Ebû Alî el-Fârisî, ez-Zeccâcî ve İbn Cinnî'nin ille ve taksim tartışmaları",
+      "modern": "Sîbeveyh sonrası dilbilgisinde mantık temelli tasnif döneminin başlaması; er-Rummânî, Ebû Alî el-Fârisî, ez-Zeccâcî ve İbn Cinnî'nin ille ve taksim tartışmaları",
       "gas": "GAS IX, 31, 69, 83–84, 111, 174"
     },
     {
       "konu": "Etimolojinin (İştikâk) Bağımsız ve Sistematik Bir Filoloji Dalına Dönüşmesi",
       "oncul": "Basra okulunun kelime türetimi ve sözvarlığı birikimi",
       "katki": "es-Suyûtî'nin 'alanında yazılmış olanların en isabetlisi' diye nitelediği K. el-İştikâk ile sözlükbilimcilerin uzlaşı ve ayrılıklarını işleyen K. Tehzîbi'l-luga'yı telif etmesi",
-      "sonraki": "el-Cevâlîkî (Mu‘arreb), Abdülkâdir el-Bağdâdî (Ebyâtü'l-Muğnî), Tâcü'l-‘arûs ve es-Suyûtî'nin (Müzhir) doğrudan iktibas ve takdirleri",
+      "modern": "el-Cevâlîkî (Mu‘arreb), Abdülkâdir el-Bağdâdî (Ebyâtü'l-Muğnî), Tâcü'l-‘arûs ve es-Suyûtî'nin (Müzhir) doğrudan iktibas ve takdirleri",
       "gas": "GAS VIII, 101; IX, 313"
     },
     {
       "konu": "Dilbilgisi ve Edebiyat Tarihi Eğitiminde Şerh ve Muhtasar Geleneği",
       "oncul": "el-Müberred ve ez-Zeccâc'ın Bağdat tedris halkası",
       "katki": "K. el-Mûcez, K. el-Cümel, Mücmelü'l-Usûl gibi özlü ders metinlerinin yanı sıra şair tabakatı (K. eş-Şi‘r ve'ş-şu‘arâ’) ve K. Me‘ânî eş-şi‘r'i ortaya koyması",
-      "sonraki": "er-Rummânî'nin beş ayrı şerhi, Mekkî b. Ebî Tâlib, İbn Bâbeşâz, İbnü'l-Bâziş, el-Cüzûlî ve el-Ukberî şerh/ihtisarları ile es-Sağânî'nin Tekmile ve ‘Ubâb kaynaklığı",
+      "modern": "er-Rummânî'nin beş ayrı şerhi, Mekkî b. Ebî Tâlib, İbn Bâbeşâz, İbnü'l-Bâziş, el-Cüzûlî ve el-Ukberî şerh/ihtisarları ile es-Sağânî'nin Tekmile ve ‘Ubâb kaynaklığı",
       "gas": "GAS IX, 84, 114; XVI, 170"
     }
   ],
@@ -224,7 +224,7 @@
       "hedef": "el-muberred",
       "ad": "el-Müberred (Ebü'l-Abbâs Muhammed b. Yezîd, 210/825–285/898)",
       "tur": "Başhocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi, Kur'ân & Sözlükbilim",
       "ozet": "İbnü's-Serrâc, el-Müberred'in en sevdiği öğrencilerindendir; Bağdat'ta el-Ahfeş el-Asgar, İbn Dürüsteveyh ve ez-Zeccâc ile birlikte ondan Kur'ân öğrenmiş ve ders dinlemiştir. Bazıları K. el-Usûl'ün el-Müberred'in K. el-Muktedab'ından daha iyi olduğunu belirtmiştir.",
       "gas": "GAS IX, 30–31, 78, 82, 84"
@@ -233,7 +233,7 @@
       "hedef": "ez-zeccac",
       "ad": "ez-Zeccâc (Ebû İshâk İbrâhîm b. es-Serî b. Sehl)",
       "tur": "Hocası & Sınıf Arkadaşı",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Filoloji",
       "ozet": "el-Müberred'in Bağdat'taki halkasında birlikte okumuş olup görünüşe göre İbnü's-Serrâc bizzat ez-Zeccâc'dan da ders almıştır; her ikisi de el-Müberred'in dilbilgisi çalışmalarını Bağdat'ta sürdüren başlıca iki isim olarak öne çıkar.",
       "gas": "GAS IX, 30–31, 78, 82–83"
@@ -242,7 +242,7 @@
       "hedef": "el-farabi",
       "ad": "Ebû Nasr el-Fârâbî",
       "tur": "Mantık Hocası & Dilbilgisi Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Mantık & Dilbilgisi",
       "ozet": "İbn Ebî Usaybi‘a (II, 136) kaydına göre İbnü's-Serrâc mantığı el-Fârâbî'den öğrenmiş, el-Fârâbî de kendisinden dilbilgisi öğrenmiştir; bu etki altında İbnü's-Serrâc Basralıların dilbilgisi anlayışını mantıkçıların usulüne göre düzenlemiştir.",
       "gas": "GAS IX, 31, 83"
@@ -269,7 +269,7 @@
       "hedef": "es-sirafi",
       "ad": "el-Hasen b. Abdullâh es-Sîrâfî",
       "tur": "Öğrencisi & Biyografi Kaynağı",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Tabakat",
       "ozet": "İbnü's-Serrâc'ın öğrencileri arasında yer alır ve *Ahbâr* (108a, 80², 81) adlı eserinde hocası hakkında biyografik bilgi aktarır.",
       "gas": "GAS IX, 84"
@@ -278,7 +278,7 @@
       "hedef": "er-rummani",
       "ad": "Ebü'l-Hasen Alî b. Îsâ er-Rummânî (296/909–384/994)",
       "tur": "Öğrencisi & Başlıca Şârihi (5 Şerh)",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi, Yazım & Kelâm",
       "ozet": "İbnü's-Serrâc'ın yanında eğitim almış; *Şerhu'l-Usûl* (Selim Ağa 1077/6'da kısmen mevcut), *Şerhu'l-Mûcez*, *Şerhu'l-Cümel*, *Şerhu'ş-Şekl ve'n-nakt* ve *Şerhu K. el-Hicâ’* adlı beş şerh kaleme almıştır. Sezgin, dilbilgisini mantıkla karıştırma eğiliminin er-Rummânî'de eleştirildiğini de aktarır.",
       "gas": "GAS IX, 69, 84, 111, 114"
@@ -287,7 +287,7 @@
       "hedef": "ez-zeccaci",
       "ad": "Ebü'l-Kâsım Abdurrahmân b. İshâk ez-Zeccâcî (ö. 337/949)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Filoloji",
       "ozet": "ez-Zeccâc, İbn Keysân ve el-Ahfeş el-Asgar ile birlikte İbnü's-Serrâc'tan ders almış ve eklektik bir dilbilgisi anlayışı geliştirmiştir; ayrıca İbn Cinnî *Hasâ’is* I, 173'te İbnü's-Serrâc ile ez-Zeccâcî'nin *el-‘ille* sınıflamasını birlikte düzeltmiştir.",
       "gas": "GAS IX, 84, 88, 174"
@@ -296,7 +296,7 @@
       "hedef": "ebu-ali-el-farisi",
       "ad": "Ebû Alî el-Fârisî (288/901–377/987)",
       "tur": "Öğrencisi & Şârihi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "307/919'da Bağdat'a geldikten sonra İbn Düreyd, ez-Zeccâc, İbnü's-Serrâc, İbnü'l-Hayyât ve İbn Mücâhid'den ders almıştır; Yâkût'un zikrettiği muhtemelen *K. el-Usûl* üzerine olan *K. el-Mesâ’ili'l-musallaha min K. İbni's-Serrâc* adlı şerhin müellifidir.",
       "gas": "GAS IX, 84, 102, 108"
@@ -305,7 +305,7 @@
       "hedef": "el-amidi",
       "ad": "Ebü'l-Kâsım el-Hasen b. Bişr el-Âmidî (yak. 295/908–371/981)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat Kuramı, Dilbilgisi & Sözlükbilim",
       "ozet": "Basra'dan Bağdat'a geldikten sonra İbn Düreyd, el-Ahfeş el-Asgar, ez-Zeccâc ve İbnü's-Serrâc'tan ders almıştır.",
       "gas": "GAS IX, 102"
@@ -314,7 +314,7 @@
       "hedef": "ebu-bekr-el-hazzaz",
       "ad": "Ahmed b. Muhammed Ebû Bekr el-Hazzâz (ö. 381/991)",
       "tur": "Öğrencisi & Râvisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Ahbâr",
       "ozet": "Bağdatlı üretken edip el-Hazzâz, İbn Düreyd, İbnü's-Serrâc ve İbnü'l-Enbârî'nin talebesidir ve onlardan rivayet etmiştir.",
       "gas": "GAS XVII, 143"
@@ -323,7 +323,7 @@
       "hedef": "el-ahfes-el-asgar",
       "ad": "Alî b. Süleymân el-Ahfeş el-Asgar",
       "tur": "Sınıf Arkadaşı & Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Filoloji",
       "ozet": "el-Müberred'den birlikte Kur'ân öğrenip ders dinlemişler (GAS IX, 78); ez-Zeccâcî ve el-Âmidî'nin ortak hocaları arasında yer almışlar ve İbn Fazlullâh el-Umerî'nin kronolojik dilciler listesinde peş peşe anılmışlardır.",
       "gas": "GAS IX, 22, 78, 88, 102"
@@ -332,7 +332,7 @@
       "hedef": "ibn-durusteveyh",
       "ad": "İbn Dürüsteveyh",
       "tur": "Sınıf Arkadaşı & Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi",
       "ozet": "el-Müberred'den birlikte Kur'ân öğrenip ders dinleyen aynı öğrenci kuşağına mensuptur ve el-Umerî'nin *Mesâlik*'indeki 27 dilci arasında yer alır.",
       "gas": "GAS IX, 22, 78"
@@ -341,7 +341,7 @@
       "hedef": "ibn-dureyd",
       "ad": "Ebû Bekr Muhammed b. el-Hasan b. Düreyd (223/837–321/933)",
       "tur": "Çağdaşı & Ortak Öğrenci Halkası",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim, Dilbilgisi & Meteoroloji",
       "ozet": "Aynı dönem Basra ekolü temsilcilerinden olup er-Rummânî, el-Âmidî, Ebû Alî el-Fârisî ve Ebû Bekr el-Hazzâz hem İbn Düreyd'den hem de İbnü's-Serrâc'tan ders almışlardır.",
       "gas": "GAS VII, 353–354; IX, 85, 102, 111; XVII, 143"
@@ -350,7 +350,7 @@
       "hedef": "ibnul-enbari",
       "ad": "İbnü'l-Enbârî",
       "tur": "Çağdaşı & Ortak Öğrenci (el-Hazzâz)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Edebiyat",
       "ozet": "el-Umerî'nin *Mesâlik* listesindeki çağdaş dilciler arasında ve Ebû Bekr el-Hazzâz'ın ortak hocaları içinde anılmaktadır.",
       "gas": "GAS IX, 22; XVII, 143"
@@ -359,7 +359,7 @@
       "hedef": "ibn-cinni",
       "ad": "Ebü'l-Feth Usmân b. Cinnî (ö. 392/1002)",
       "tur": "Takipçi & Eleştirel Düzeltici",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Dilbilgisi (İllet Teorisi)",
       "ozet": "İbn Cinnî, *el-Hasâ’is* I, 173'te İbnü's-Serrâc'ı (*K. el-Usûl*) alıntılamış, ayrıca İbnü's-Serrâc ve ez-Zeccâcî'nin *el-‘ille* için kurduğu sınıflama prensibini düzeltmiştir.",
       "gas": "GAS IX, 84, 174"
@@ -368,7 +368,7 @@
       "hedef": "el-merzubani",
       "ad": "el-Merzübânî",
       "tur": "Eleştirel Değerlendirmeci",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Dilbilgisi Tarihi",
       "ozet": "Kıftî (*İnbâh* III, 149) aracılığıyla aktarılan değerlendirmesinde İbnü's-Serrâc'ın *K. el-Usûl*'da Sîbeveyh'in bölümlerini mantıkçıların *taksîm* yöntemine çevirerek felsefe taraftarlarının beğenisini kazandığını, fakat bu terim dışında içeriğin tümünün Sîbeveyh'ten geldiğini belirtmiştir.",
       "gas": "GAS IX, 84"
@@ -377,7 +377,7 @@
       "hedef": "ibnus-sirafi",
       "ad": "Yûsuf b. el-Hasen İbnü's-Sîrâfî (ö. 385/995)",
       "tur": "Nüsha İlavesi Bağlantısı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Şevâhid & Filoloji",
       "ozet": "İbnü's-Serrâc'ın *R. fi'l-İştikâk* adlı eserinin Şehit Ali 2358 nüshasındaki ilavede (vr. 44a), İbnü's-Sîrâfî'nin şevâhid yorumları için kullandığı 400 dîvândan bahsedilmektedir.",
       "gas": "GAS XVI, 293"
@@ -386,7 +386,7 @@
       "hedef": "mekki-b-ebi-talib",
       "ad": "Mekkî b. Ebî Tâlib (ö. 437/1045)",
       "tur": "Şârihi (*el-Usûl*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi",
       "ozet": "*K. el-Usûl* üzerine *el-Vusûl ilâ tezkireti K. el-Usûl* adlı eseri kaleme almıştır (günümüze ulaşmamıştır).",
       "gas": "GAS IX, 84"
@@ -395,7 +395,7 @@
       "hedef": "ibn-babesaz",
       "ad": "Ebü'l-Hasen Tâhir b. Ahmed b. Bâbeşâz (ö. yak. 469/1077)",
       "tur": "Şârihi (*el-Usûl*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi",
       "ozet": "*K. el-Usûl* üzerine bir şerh yazmıştır (İbnü'l-İmâd, *Şezerât* III, 334; *Keşfü'z-zunûn* III).",
       "gas": "GAS IX, 84"
@@ -404,7 +404,7 @@
       "hedef": "ibnul-bazis",
       "ad": "Ebü'l-Hasen Alî b. Ahmed b. Halef b. el-Bâziş el-Ensârî (ö. 528/1133)",
       "tur": "Şârihi (*el-Usûl*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi",
       "ozet": "*K. el-Usûl* üzerine bir şerh yazmıştır (İbn Ferhûn, *Dîbâc* 205–206; Suyûtî, *Buğye* 327).",
       "gas": "GAS IX, 84"
@@ -413,7 +413,7 @@
       "hedef": "el-cuzuli",
       "ad": "Ebû Mûsâ Îsâ b. Abdülazîz el-Cüzûlî (ö. yak. 610/1213)",
       "tur": "Şârihi (*el-Usûl*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi",
       "ozet": "*K. el-Usûl* üzerine bir şerh yazmıştır (Suyûtî, *Buğye* 369).",
       "gas": "GAS IX, 84"
@@ -422,7 +422,7 @@
       "hedef": "el-ukberi",
       "ad": "Ebü'l-Bekâ Abdullâh b. el-Hüseyn el-Ukberî (ö. 616/1219)",
       "tur": "Muhtasır / İhtisar Eden (*el-Usûl*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi",
       "ozet": "*K. el-Usûl*'ı ihtisar ederek *Muhtasaru Usûli İbni's-Serrâc*'ı yazmıştır (Safedî, *Vâfî*; Kıftî, *İnbâh* II, 117 dn.).",
       "gas": "GAS IX, 84"
@@ -431,7 +431,7 @@
       "hedef": "el-cevaliki",
       "ad": "el-Cevâlîkî",
       "tur": "Alıntılayan Müellif (*K. el-İştikâk*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "*el-Mu‘arreb* (s. 3, 291) adlı eserinde İbnü's-Serrâc'ın *K. el-İştikâk*'ından alıntılar yapmıştır.",
       "gas": "GAS VIII, 101"
@@ -440,7 +440,7 @@
       "hedef": "abdulkadir-el-bagdadi",
       "ad": "Abdülkâdir el-Bağdâdî",
       "tur": "Alıntılayan Müellif (*K. el-İştikâk*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim & Şevâhid",
       "ozet": "*Ebyâtü'l-Muğnî* (I, 36) adlı eserinde *K. el-İştikâk*'tan alıntı yapmıştır.",
       "gas": "GAS VIII, 101"
@@ -449,7 +449,7 @@
       "hedef": "es-sagani",
       "ad": "es-Sağânî",
       "tur": "Alıntılayan Müellif (*K. Me‘ânî eş-şi‘r*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim & Şiir",
       "ozet": "*et-Tekmile* (birinci baskıya giriş, 8) ve *el-‘Ubâb* (I, 29) adlı eserlerinde İbnü's-Serrâc'ın *K. Me‘ânî eş-şi‘r*'ini kaynak olarak kullanmıştır.",
       "gas": "GAS XVI, 170"
@@ -458,7 +458,7 @@
       "hedef": "ibn-sideh",
       "ad": "İbn Sîdeh",
       "tur": "Dolaylı Kullanıcı (*Şerhu'l-Mûcez*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim & Dilbilgisi",
       "ozet": "*el-Muhassas* (I, 13) adlı eserinde er-Rummânî'nin İbnü's-Serrâc'ın *el-Mûcez*'ine yazdığı *Şerhu'l-Mûcez*'i kaynak olarak kullanmıştır.",
       "gas": "GAS IX, 114"
@@ -467,7 +467,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Temel Biyobibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Bibliyografya",
       "ozet": "*el-Fihrist* (s. 62)'de İbnü's-Serrâc'ın biyografisini ve eser listesini (*K. er-Riyâh ve'l-hevâ’ ve'n-nâr* dahil) kaydetmiştir.",
       "gas": "GAS VII, 353; IX, 84; XVI, 170"
@@ -476,7 +476,7 @@
       "hedef": "el-kifti",
       "ad": "el-Kıftî",
       "tur": "Biyografi & Tashih Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "*İnbâh* III, 145–150 ve *Muhammedûn* 343–346'da İbnü's-Serrâc'ın biyografisi, el-Merzübânî değerlendirmesi, şairliği ve er-Rummânî'nin *Şerhu K. el-Hicâ’* aidiyeti hakkında temel bilgileri aktarır.",
       "gas": "GAS IX, 69, 84, 114; XVI, 170"
@@ -485,7 +485,7 @@
       "hedef": "es-suyuti",
       "ad": "es-Suyûtî",
       "tur": "Tabakat & Övgü Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Dilbilim & Tabakat",
       "ozet": "*el-Müzhir* I, 287'de *K. el-İştikâk*'ı alanında yazılmış en isabetli eser olarak över; *Buğye* s. 44'te eser listesini, *el-Eşbâh* I, 212'de ise er-Rummânî'nin *Şerhu'l-Usûl* alıntısını aktarır.",
       "gas": "GAS VIII, 101; IX, 114; XVI, 170"
@@ -1105,103 +1105,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Şahıs dizininde Muḥammed b. es-Serî yönlendirmesi (PDF 745) ve K. eş-Şi‘r ve'ş-şu‘arâ’ 96 (PDF 787) kaydı ile GAS XVI, 170'teki II, 59 ve 96 atıfları (diğer eşleşmeler adaşlar Tâlib b. Muhammed ve Meşâri‘u'l-‘uşşâk müellifine aittir)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Ulusal meteoroloji bölümü (XII, 353): Ebû Bekr Muḥammed b. Sehl es-Serrâc ve K. er-Riyâh ve'l-hevâ’ ve'n-nâr (İbnü'n-Nedîm s. 62) & 2 dizin satırı"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Basra sözlükbilimcileri (PDF 9, 101): K. el-İştikâk (Şehit Ali 2358/2, alıntılar, Suyûtî/Yâkût), K. er-Riyâh ve'l-hevâ’ ve'n-nâr, Şerhu'l-Mûcez atfı (231) & 3 dizin satırı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (82–85): mantık–dilbilgisi sentezi, el-Müberred/ez-Zeccâc/el-Fârâbî, öğrencileri, K. el-Usûl (4 yazma + neşir + 7 şerh/ihtisar), 8 eser daha; atıflar (22, 31, 69, 78, 88, 102, 108, 111, 114, 174), ekler (244, 313: K. Tehzîbi'l-luga) & 19 dizin kaydı"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Edebiyat Tarihi Maddesi (170): K. eş-Şi‘r ve'ş-şu‘arâ’ (Halep 7./13. yy.), K. el-Muvâsalât ve'l-müzâkerât, K. Me‘ânî eş-şi‘r (es-Sağânî), şairliği (Kıftî); R. fi'l-İştikâk Şehit Ali 2358 f. 44a ilavesi (293)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Ebû Bekr el-Hazzâz'ın hocası (143), XVI–XVII şahıs indeksi (PDF 353) ve 3 eser indeksi satırı (PDF 425, 433, 442)"

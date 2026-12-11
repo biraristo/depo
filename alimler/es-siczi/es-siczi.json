@@ -201,7 +201,7 @@
       "hedef": "el-biruni",
       "ad": "Bîrûnî",
       "tur": "Metinler arası ilişki",
-      "kategori": "ilmi",
+      "kategori": "islam-etki",
       "alan": "Geometri",
       "ozet": "[[el-biruni|Bîrûnî]] iki aleti ve bunların kuruluşuna dair bilgiyi aktarır.",
       "gas": "GAS VI, TR s. 193, PDF s. 209"
@@ -210,7 +210,7 @@
       "hedef": "ebu-maser-el-belhi",
       "ad": "Ebû Ma‘şer",
       "tur": "Metinler arası ilişki",
-      "kategori": "ilmi",
+      "kategori": "oncul",
       "alan": "Geometri",
       "ozet": "[[ebu-maser-el-belhi|Ebû Ma‘şer]]’in astroloji külliyatı.",
       "gas": "GAS VII, TR s. 155, PDF s. 175"
@@ -1458,105 +1458,105 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Misahatü l-üker bi'l-üker, Ecvibe ʿan mesâʾil se ʿelehâ ʿanhü* ba ʿdu mühendisi Şîrâz, Açının üçe bölünmesinde konikler, Dairenin yediye bölünmesi, R. ilâ Ebi'l-Ḥüseyn Muḥammed b. ʿAbdilcelîl havâşṣi'ş-şekli'l-mücessemi'l-hadis min idâreti'l-kaṭ i'z-zâ id ve'l-mükâ, K. fi Havâṣṣi'l-mücessemi'n-nâkış ve'z-zâ' id ve'l-mükâ, R. fi Havâşṣi'-kubbeti'z-zâ'ide ve'l-mükâfiye, R. fi Vaş i'l-mahrûṭıyye, R. Kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye, K. ʿAmeli'l-müsebba\" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye, R. fi İhrâci'l-hutût ʿl-mevdû'a mine'n-nukaṭi'l-mu'ṭât, R. Keyfiyyeti taşavvuri'l-hattayn ellezeyn yakrubân ve lâ yeltekiyân, R. stihraci hatt müstakim ile'l-hattayni'l-müstakimeyni l-mefrüdayn, Cevâbü mesʾele ʿan kitâbi Yûḥannâ b. Yûsuf min inkisâmi hatt müstakim bi-nışfeyn ve tebyînü haṭâi Yühannâ fizâlike, R. ilâ Ebî ʿAlî Nazif b. Yümn el-müteṭabbib fî ʿameli müşelles hâddi'z-zevâyâ min hattayn müstakimeyn muhtelifeyn, R. fi Tahşîli îkā i'n-nisebi'l-mü ellefeti'l-isney ʿaşere fi'ş-şekli'l-kattâ ʿi'l-musattah bi-terceme vâhide ve keyfiyyeti'l-aşl ellezi tetevelledü minhü hâzihi'l-vücûh, R. fi'ş-Şekli'l-kattâ', Tahşîlü'l-kavânîni'l-hendesiyyeti'l-mahdüde, R. fil-Burhâni ʿl-hendesi, R. fî İhrâci'l-hutût min tarafi kuṭri'd-dâʾire ile'l-'amûdi'l-vâkı' ʿalâ hatṭi'lkutr, Havâşşu'l-a ʿmide fi'l-müselles, el-Müdhal ilâ ʿilmi'l-hendese, R. fi Havâşṣi murabba ʿi kuṭri'd-dâʾire, R. fi Cevabi mesâ il hendesiyye, R. fi'l-Mesâ'ili'l-muhtâre, R. fî İhrâci hatt müstakim ilâ hatt mu tâ min nukta mu 'ṭât, R. fi Ma'rifeti'l-hattayni'l-müstakim ve'l-münhani, R. Şan'ati âle tu'ref bihe'l-eb'âd, Ta likāt hendesiyye, Apollonios’un Konika’sında hiperbol çizimi üzerine, Sebtü berâhîni ba'di eşkâli Kitâbi Uklidis fi'l- Uṣûl fi'ş-şekli's-sânî mine'l-makāleti'l-ûlâ, R. fî Berâhîni'l-makāleti'l-ûlâ mine'l-Uṣûl, R fî Berâhîni'l-makāleti's-s̱âniye mine'l-Uṣûl, R. fî Berâhîni'l-makāletis-sâlise mine'l-Uṣûl, R. Berâhîni'l-makāleti'r-râbi'a mine'l-Uṣûl, R. fî Berâhîni'l-makāletis-sâdise mine'l-Uṣûl, R. fi Berâhîni'l-makāleti's-sâlise ʿaṣre mine'l-Uṣûl, R. Berâhîni'l-makāleti'r-râbi a ʿaṣre mine'l-Uṣûl, İstidrâk ve şekk fi'ş-şekli'r-râbi' ʿaşer mine'l-makāleti's-s̱âniye ʿaṣre min Kitâbi'l-Uṣûl li-Uḳlîdis, R. fi Halli şekk fi'ş-şekli's-s̱âlis ve'l-'işrîn, R. fi'l-Cevâb ʿani'l-mesâʾil elleti sü ile halli'l-eşkâli'l-me'hûze min K. el-Me hûzât li-Arşimîdis, Burhân ʿalâ mesʾele min K. Arşimîdis gayru mâ evredehû hüve, K. fî ʿAmeli'l-asṭurlâb, R. Havâşşi'l-kaṭ'i'n-nâkış, Geometrik metinlerin istinsahı, Biyografi"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "K. Terkîbu'l-eflâk, Dünya’nın dönüşünü esas alan usturlap, R. fi Key şan'ati'l-âlâti'n-nücûmiyye, Fî Keyfiyyet şan'at cemî i'l-asṭurlâbât, R. ilâ Ebî Muḥammed ʿAbdullâh b. ʿAlî el-Ḥâsib fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan, Risâletü’l-usturlâb, el-Amel bi’s-safîhati’l-âfâkıyye, Ekliptik eğikliğinin ölçümü, R. fi Semti'l-kible, Zevrakî usturlap üzerine kitap, K. fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi, Kuzey ve güney usturlaplarının birleştirilmesi"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "K. el-Müdhal ilâ ilmi aḥkâmi'n-nücûm, Tahşilü'l-kavânîn li-stinbâṭi'l-aḥkâm, Muntehab K. el-Mevâlîd, K. ez-Zâ'ircât fi'l-hîlâc ve'l-kedhudâh, Astroloji metinlerinin seçimi ve düzenlenmesi, Cevâmiʿ K. Tahvîli sinî'-mevâlîd, K. Mizâcâtü'l-kavâkib fi'ctimâ ʿihâ ve'ftirâkihâ fî mevâdi ihâ mine'l-felek, K. el-Es ʿâr, K. el-İḫtiyârât, Müntehab min K. el-Ulûf, K. el-Me'ânîfi aḥkâmi'n-nücûm, K. ed-Delâʾil flahkâmi'n-nücûm, K. Ma'rifetü fethi'l-ebvâb, K. Hülûlu'l-kevâkibi'l-bürûci'l-işney ʿaşer, K. Zerâduşt şuveri derecâti'l-felek, Ma'rifetü evkâti'ṭ-ṭilesmât ʿalâ ekvâli'l-ḳudemâʾ, K. el-Kirânât ve-tehâvîlü sini'l-ʿâlem, K. el-Mesâʾil esrâri ʿilmi'n-nücûm, K. el-Evkât, K. el-Emṭâr, Yağmur işaretlerinin kaydı, Bir mesahacının sorusuna cevap, Fî ameli’l-burhâni’l-mahrûtî, Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye, Bir dosta ikizkenar üçgenin inşası üzerine mektup, Cevâbü mesâili adediyye ale’t-tarîki’l-küllî, Fî enne’d-dıl‘a gayru müşârik li’l-kutr, Fî resmi’l-müseddes fi’l-murabba‘ ve’l-murabba‘ ale’l-müseddes, Fi’l-müselles, Fi’d-devâiri’l-mütemâsse, Burhânü Kitâbi Arşimedis fi’d-devâiri’l-mütemâsse, Cevâbü mes’ele min darbi’l-ka‘beteyn fi’l-hendese, Amelü berkâri’l-mahrût, Fî enne’l-eşkâle küllehâ mine’d-dâire, İhrâcü’l-hattayni’l-müstakīmeyni min nuktateyn"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

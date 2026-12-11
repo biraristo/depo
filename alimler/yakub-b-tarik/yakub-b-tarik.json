@@ -175,28 +175,28 @@
       "konu": "Hint Trigonometrisinin (Cîb / Kerdecât) ve Siddhânta Cebir Tekniklerinin Arapçaya Kazandırılması",
       "oncul": "Hint *Siddhânta* (m.s. 628) eserindeki yarım-derecelik sinüs tabloları ve 18. bölüm cebir hesapları",
       "katki": "H. 161/777 civarında trigonometrik hesaplamalar üzerine bilinen en eski Arapça eser *K. Taktî‘i kerdecâti'l-cîb*'in yazılması ve alıntılarda birinci/ikinci dereceden denklemlerin rahatça uygulanması",
-      "sonraki": "[[el-harizmi|el-Hârizmî]] öncesi Arap matematiğinin varlığını ve erken Abbâsî bilim düzeyini ortaya koyması, Latinceye *sinus* olarak geçecek *cîb* geleneğinin yerleşmesi",
+      "modern": "[[el-harizmi|el-Hârizmî]] öncesi Arap matematiğinin varlığını ve erken Abbâsî bilim düzeyini ortaya koyması, Latinceye *sinus* olarak geçecek *cîb* geleneğinin yerleşmesi",
       "gas": "GAS V, 11–13, 193–194, 197, 217–218"
     },
     {
       "konu": "Almagest Öncesinde İlk Kapsamlı Arapça Gök Küreleri Kozmolojisi",
       "oncul": "Hint âlimlerinden aktarılan (*‘an ‘ulemâ’i'l-Hind*) kozmolojik tasavvurlar ve geç Sasani astronomisi",
       "katki": "H. 161/777–778'de *Terkîbü'l-eflâk*'ın kaleme alınarak gök ve yerküre boyutları, somut gezegen küreleri ve arkaik terimlerin (*felekü'l-merkez*, *el-felekü'l-evsat*, *terkîbü'l-kutbeyn*) ortaya konması",
-      "sonraki": "[[ibn-hibinta|İbn Hibintâ]], [[ali-b-suleyman-el-hasimi|el-Hâşimî]], [[ibn-mesrur|İbn Mesrûr]] ve [[el-biruni|el-Bîrûnî]] üzerinden aktarılması; [[cabir-b-hayyan|Câbir b. Hayyân]] çevresinde yeni imkânlar açması ve geç tarihleme tezlerini çürütmesi",
+      "modern": "[[ibn-hibinta|İbn Hibintâ]], [[ali-b-suleyman-el-hasimi|el-Hâşimî]], [[ibn-mesrur|İbn Mesrûr]] ve [[el-biruni|el-Bîrûnî]] üzerinden aktarılması; [[cabir-b-hayyan|Câbir b. Hayyân]] çevresinde yeni imkânlar açması ve geç tarihleme tezlerini çürütmesi",
       "gas": "GAS VI, 17, 117, 125–127, 131"
     },
     {
       "konu": "Orta Fars (Zîcü'ş-şâh) ve Hint (Sindhind) Astronomi Geleneklerinin Sentezi",
       "oncul": "Pehlevî *Zîcü'ş-şâh* ve *Brâhmasphutasiddhânta* tercümesi (H. 154/156)",
       "katki": "*ez-Zîcü'l-mahlûl fi's-Sindhind li-derece derece*'de Fars Yezdicird takvimi ve *Zîcü'ş-şâh* boylam/apojelerinin Hint hilâl görünürlüğü yöntemiyle birleştirilmesi",
-      "sonraki": "el-Hârizmî, el-Hasen b. es-Sabbâh, Habeş el-Mervezî ve İbn Emâcûr üzerinden *Sindhind* geleneğinin yaklaşık çeyrek yüzyıl sonra *Almagest* tercümesine zemin hazırlaması",
+      "modern": "el-Hârizmî, el-Hasen b. es-Sabbâh, Habeş el-Mervezî ve İbn Emâcûr üzerinden *Sindhind* geleneğinin yaklaşık çeyrek yüzyıl sonra *Almagest* tercümesine zemin hazırlaması",
       "gas": "GAS V, 200; VI, 117, 124–127"
     },
     {
       "konu": "Batlamyus Geographie'si Öncesinde Matematiksel Coğrafyanın Kuruluşu",
       "oncul": "Hint *Zîc* kitaplarındaki (*Zîcü'l-erkend* vb.) 1.050 parasang yarıçap verisi, *deśāntara* kavramı ve Batlamyus'un *Kanon*'undaki 360 şehir koordinatı",
       "katki": "Güneş ve kutuplara göre enlem tayini, Bağdat (70°), Semerkand (36°0') ve Târeh/Bâreh (190°50', 0°) koordinatları ile iki yönlü meridyen sayımının erken dönemde işlenmesi",
-      "sonraki": "[[el-fezari|el-Fezârî]] ile birlikte İslam dünyasında matematiksel coğrafyayı başlatarak *Me’mûn Coğrafyası*'nın doğuşuna giden yolu açması",
+      "modern": "[[el-fezari|el-Fezârî]] ile birlikte İslam dünyasında matematiksel coğrafyayı başlatarak *Me’mûn Coğrafyası*'nın doğuşuna giden yolu açması",
       "gas": "GAS X, 67–70, 73, 75–76; XIII, 211–212"
     }
   ],
@@ -228,7 +228,7 @@
       "hedef": "el-fezari",
       "ad": "İbrâhîm b. Habîb / Muhammed b. İbrâhîm el-Fezârî",
       "tur": "Çağdaşı & Aynı Ekolün Kurucu Ortağı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik, Astronomi & Matematiksel Coğrafya",
       "ozet": "Halife el-Mansûr döneminde Bağdat'ta Hint *Siddhânta*'sı ile Orta Fars astronomi ve matematiğini özümseyen geç Sasani–Hint ekolünün iki baş temsilcisidirler. İkisi de H. 160–170 civarında *Sindhind* temelli eserler yazmış, parasangı ilk olarak 16.000 arşın sonra 12.000 arşın almış, *Almagest* tanımlamalarını tanımamış, yeryüzü çapını 2.100 parasang, Târeh/Bâreh'i 190°50' (30') boylamda kabul etmiş ve doğu-batı meridyen sayımını bilmiştir (Ya‘kûb ayrıca el-Fezârî gibi 13°30'luk kesişmeden söz etmek yerine Bağdat'ın 70° boylamını batıdan sayımda esas alır).",
       "gas": "GAS V, 11–13, 193–194, 200, 217; VI, 17, 62, 110, 117, 120, 124–125 dn. 3, 131; X, 67–70, 75–76; XIII, 212"
@@ -237,7 +237,7 @@
       "hedef": "el-mensur",
       "ad": "Halife el-Mansûr",
       "tur": "Dönem Halifesi & Saray Çevresi Hâmisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi, Matematik & Astroloji",
       "ozet": "Ya‘kûb b. Târık, Halife el-Mansûr (136/754–158/775) döneminde faaliyet göstermiştir. Halifenin H. 154/770 veya 156/772 yılında Bağdat sarayında Hintli elçiden *Siddhânta*'yı Arapçaya tercüme ettirmesiyle oluşan ilmî çevre Ya‘kûb'un çalışmalarının temel zeminidir.",
       "gas": "GAS V, 12, 16, 193–194, 217; VI, 17, 120, 124; VII, 102; X, 67"
@@ -246,7 +246,7 @@
       "hedef": "brahmagupta",
       "ad": "Brahmagupta",
       "tur": "Temel Hint Kaynağı (Brâhmasphutasiddhânta / es-Sindhind)",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Matematik, Astronomi & Coğrafya",
       "ozet": "Brahmagupta'nın m.s. 628 tarihli 24 bölümlü *Brâhmasphutasiddhânta* (*es-Sindhind*) adlı eseri Ya‘kûb b. Târık'ın *ez-Zîcü'l-mahlûl fi's-Sindhind li-derece derece* eserinin ve matematiksel-astronomik hesaplarının ana temelidir; bununla birlikte Ya‘kûb dünya yarıçapında Brahmagupta ve Paulisa'dan farklı olarak Hint *Zîc*lerindeki (*Zîcü'l-erkend*) 1.050 parasang değerini almıştır.",
       "gas": "GAS V, 11–13, 193–194, 200; VI, 17, 120; X, 67, 70"
@@ -255,7 +255,7 @@
       "hedef": "batlamyus",
       "ad": "Batlamyus (Ptolemaios)",
       "tur": "Kanon Kaynağı (Almagest & Geographie Öncesi)",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi & Matematiksel Coğrafya",
       "ozet": "Ya‘kûb b. Târık Abbâsî döneminin başında tipik *Almagest* tanımlamalarını tanımıyor ve *Geographie* tercümesinden yarım asır önce yaşıyordu; ancak Sezgin'in tespitine göre Batlamyus'un *Kanon* (*Prakheiroi Kanones*) eserini ve 360 şehrin koordinatını mutlaka biliyordu.",
       "gas": "GAS VI, 17, 110, 124; X, 67, 70; XIII, 211"
@@ -264,7 +264,7 @@
       "hedef": "masaallah",
       "ad": "Mâşâ’allâh b. Eserî",
       "tur": "Çağdaşı & Nakledilen Müellif",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi & Astroloji",
       "ozet": "el-Mansûr döneminde faaliyet gösteren çağdaşıdır (GAS V, 217); ayrıca el-Hâşimî'nin *‘İlelü'z-zîcât* (96a, 115a) eserindeki önemli astronomi alıntısına göre Mâşâ’allâh, Ya‘kûb b. Târık tarafından nakille bilinmektedir (GAS VI, 128). İbn Hibintâ (*el-Muğnî*) ve el-Hâşimî tarafından birlikte kaynak olarak anılırlar (GAS VI, 62; VII, 19).",
       "gas": "GAS V, 217; VI, 62, 128; VII, 19"
@@ -273,7 +273,7 @@
       "hedef": "nevbaht",
       "ad": "Nevbaht",
       "tur": "Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi & Astroloji",
       "ozet": "Halife el-Mansûr döneminde Ya‘kûb b. Târık ile aynı çevrede faaliyet gösteren en eski Arap astronom ve astrologlarından biridir.",
       "gas": "GAS V, 217"
@@ -282,7 +282,7 @@
       "hedef": "umer-b-el-ferruhan",
       "ad": "‘Umer b. el-Ferruhân et-Taberî",
       "tur": "Çağdaşı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi & Astroloji",
       "ozet": "Halife el-Mansûr dönemindeki erken Arap astronom ve astrologlarındandır (GAS V, 217); İbn Hibintâ'nın *el-Muğnî*'sinde (GAS VII, 19) ve es-Siczî'nin *K. el-Me‘ânî*'sinde (GAS VII, 181) Ya‘kûb b. Târık ile birlikte otoriteler arasında alıntılanır.",
       "gas": "GAS V, 217; VII, 19, 181"
@@ -291,7 +291,7 @@
       "hedef": "cabir-b-hayyan",
       "ad": "Câbir b. Hayyân",
       "tur": "Etkilenen Erken Dönem Âlimi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi & Matematik",
       "ozet": "Sezgin'in tespitine göre Hintlilere ait astronomi kitaplarının tercümeleri ve el-Fezârî ile Ya‘kûb b. Târık gibi astronomların ortaya koyduğu çalışmalar, Câbir b. Hayyân için tamamen yeni imkânlar açmıştır.",
       "gas": "GAS VI, 131"
@@ -300,7 +300,7 @@
       "hedef": "ibn-hibinta",
       "ad": "İbn Hibintâ",
       "tur": "Başlıca İktibas Kaynağı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi, Astroloji & Matematiksel Coğrafya",
       "ozet": "*el-Muğnî fî ahkâmi'n-nücûm* (I, 8a, 12a–16b, 18b–19a, 27, 38–39) adlı eserinde Ya‘kûb b. Târık'ın *Terkîbü'l-eflâk* eserinin en geniş parçasını, enlem belirleme yöntemini, Bağdat 70° ve Semerkand 36° coğrafî verilerini muhafaza etmiş ve astrolojik iklimler bahsinde onu üç ana kaynağından biri olarak kullanmıştır.",
       "gas": "GAS VI, 117, 125–127; VII, 19, 162; X, 69–70, 75; XIII, 211–212"
@@ -309,7 +309,7 @@
       "hedef": "ali-b-suleyman-el-hasimi",
       "ad": "‘Alî b. Süleymân el-Hâşimî",
       "tur": "Temel Doksografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "*K. ‘İlelü'z-zîcât* (96a, 96b, 97a, 114b, 115a) adlı eserinde Ya‘kûb b. Târık'ın hem *Terkîbü'l-eflâk* hem de *ez-Zîc*/*K. el-‘İlel* eserlerinden alıntılar yapmış, ayrıca Hint astronomisinin özümlenmesi ve Mâşâ’allâh'ın Ya‘kûb üzerinden aktarımı hakkında bilgi vermiştir.",
       "gas": "GAS VI, 62, 117, 126–128"
@@ -318,7 +318,7 @@
       "hedef": "el-biruni",
       "ad": "Ebü'r-Reyhân el-Bîrûnî",
       "tur": "Başlıca Doksografik Kaynak & Tenkitçi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematik, Astronomi & Coğrafya",
       "ozet": "*Tahkîk mâ li'l-Hind*, *el-Kânûnü'l-Mes‘ûdî* (s. 547), *Temhîdü'l-müstekarr*, *İfrâdü'l-mekâl*, *Seyr sehmeyi's-se‘âde*, *Tahdîdü nihâyâti'l-emâkin* ve *Kronoloji* eserlerinde Ya‘kûb'un *Terkîbü'l-eflâk* ve *ez-Zîc*/*K. el-‘İlel* fragmanlarını, parasang hesabını (16.000 arşın), Târeh/Bâreh boylamını (190°30'/50') ve *dîşenter* hesaplarını korumuş, ayrıca yörünge değerlerinin Hint kaynaklarından farklılığına işaret etmiştir.",
       "gas": "GAS V, 13, 16, 200; VI, 120, 125–127, 242; X, 69–70, 75; XIII, 212"
@@ -327,7 +327,7 @@
       "hedef": "ebu-maser-el-belhi",
       "ad": "Ebû Ma‘şer el-Belhî",
       "tur": "İktibas Eden & Eserini Öven Otorite",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "*Esrârü'n-nücûm* (Ankara Saib 199, 22a) adlı eserinde Ya‘kûb b. Târık'ın halifelerin doğum astrolojisi hakkındaki *K. el-Mişâlât*'ını seleflerinin ünlü astroloji eserleri arasında saymış; *el-Kavlu fi'n-Nümûzârât*'ta (Br. Libr. Add. 7473 Rich./17, vr. 173–174) *meskatü'n-nutfe* konusundaki görüşünü alıntılamıştır.",
       "gas": "GAS VII, 102, 146"
@@ -336,7 +336,7 @@
       "hedef": "es-siczi",
       "ad": "es-Siczî",
       "tur": "K. el-Misâlât Alıntısını Koruyan Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astroloji",
       "ozet": "*K. el-Me‘ânî fî ahkâmi'n-nücûm* (Hamidiye 837, 112a) adlı eserinde Ya‘kûb b. Târık'ın *K. el-Misâlât*'ından şu anda bilinen tek alıntıyı muhafaza etmiştir.",
       "gas": "GAS VII, 102, 181"
@@ -345,7 +345,7 @@
       "hedef": "ibn-mesrur",
       "ad": "İbn Mesrûr",
       "tur": "İktibas Eden Astronom",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "*‘İlelü'z-zîcât* (vr. 46–47) adlı eserinde Ya‘kûb b. Târık'ın *Terkîbü'l-eflâk* kitabını alıntılamıştır.",
       "gas": "GAS VI, 127"
@@ -354,7 +354,7 @@
       "hedef": "ebu-muhammed-en-naib-el-amuli",
       "ad": "Ebû Muhammed en-Nâ’ib el-Âmulî",
       "tur": "Güneş Yılı Bilgisini Aktaran Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "el-Bîrûnî (*Kronoloji*, 13) tarafından aktarılan *K. el-Ğurre* adlı eserinin ilk alıntısında Hintlilere göre güneş yılının uzunluğunu Ya‘kûb b. Târık üzerinden nakletmiştir.",
       "gas": "GAS VI, 242"
@@ -363,7 +363,7 @@
       "hedef": "humeyd-b-ali-el-hasib",
       "ad": "Ebü'l-Kâsım Humeyd b. ‘Alî el-Hâsib",
       "tur": "Hilâl Yöntemini Açıklayan Astronom",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "5./11. yüzyıl öncesinde kaleme aldığı *R. fî Takvîmi'l-kevâkib* (Oxford, Bodl., Marsh. 663, s. 202, 207–213) adlı risalesinde Ya‘kûb b. Târık ve Sind b. ‘Alî'nin yeni ayın görülme zamanını belirleme yöntemlerini açıklamıştır.",
       "gas": "GAS VI, 283"
@@ -372,7 +372,7 @@
       "hedef": "sind-b-ali",
       "ad": "Sind b. ‘Alî",
       "tur": "Hilâl Yönteminde Birlikte Anılan Halef",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "Humeyd b. ‘Alî el-Hâsib'in *R. fî Takvîmi'l-kevâkib* eserinde yeni ayın görülme zamanını belirleme yöntemi Ya‘kûb b. Târık'ın yöntemiyle birlikte ele alınmaktadır.",
       "gas": "GAS VI, 283"
@@ -381,7 +381,7 @@
       "hedef": "el-harizmi",
       "ad": "Muhammed b. Mûsâ el-Hârizmî",
       "tur": "Sindhind Geleneği Halefi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Matematik & Astronomi",
       "ozet": "el-Fezârî ve Ya‘kûb b. Târık'ın ardından 3./9. yüzyılın ilk üçte birlik döneminde *Siddhânta*'yı temel alan *ez-Zîc* eserini kaleme almıştır; Sezgin, el-Hârizmî öncesi Arap matematiğinin onların fragmanları üzerinden araştırılması gerektiğini vurgular.",
       "gas": "GAS V, 12–13, 200; VI, 62; VII, 19"
@@ -390,7 +390,7 @@
       "hedef": "habes-el-hasib",
       "ad": "Habeş el-Hâsib (el-Mervezî)",
       "tur": "Sindhind & Astrolojik İklimler Halefi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi & Astroloji",
       "ozet": "*Siddhânta* geleneğini sürdüren zîc müellifleri arasında el-Fezârî ve Ya‘kûb b. Târık'ı izlemiş, ayrıca İbn Hibintâ'nın *el-Muğnî*'sinde (I, 8a) astrolojik iklimlerin üç ana kaynağından biri olarak Ya‘kûb b. Târık ile birlikte anılmıştır.",
       "gas": "GAS V, 200; VI, 62; VII, 19, 162"
@@ -399,7 +399,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Temel Klasik Biyobibliyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "*el-Fihrist* (s. 278) eserinde Ya‘kûb b. Târık maddesini ve *K. ez-Zîcü'l-mahlûl fi's-Sindhind li-derece derece*, *K. Ma‘rtafa‘a min kavs nısfi'n-nehâr* ile *K. Taktî‘i kerdecâti'l-cîb* eserlerini kaydetmiştir.",
       "gas": "GAS V, 218; VI, 126–127"
@@ -408,7 +408,7 @@
       "hedef": "said-el-endelusi",
       "ad": "Sâ‘id el-Endelüsî",
       "tur": "Klasik Bilim Tarihi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Bilim Tarihi",
       "ozet": "*Tabakâtü'l-ümem* (s. 60; ayrıca s. 49–50'de *Sindhind* hikâyesi) eserinde Ya‘kûb b. Târık'ı kaydeden temel klasik kaynaklar arasındadır.",
       "gas": "GAS V, 12 dn. 2, 218; VI, 62, 126"
@@ -417,7 +417,7 @@
       "hedef": "el-kifti",
       "ad": "el-Kıftî",
       "tur": "Klasik Biyobibliyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "*İhbârü'l-‘ulemâ’ bi-ahbâri'l-hukemâ’* (s. 378) eserinde Ya‘kûb b. Târık'ın ana biyobibliyografik kaydını aktarmıştır.",
       "gas": "GAS V, 218; VI, 62, 126"
@@ -823,103 +823,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (217–218), Giriş (11–13, 16) & Hint Kaynakları (193–194, 197, 200): H. 160–170 trigonometri (K. Taktî‘i kerdecâti'l-cîb, H. 161/777), Siddhânta cebri/denklemler, ez-Zîcü'l-mahlûl & Dizin (TR 429, 445, 452, 454, 456)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (124–127) & Özümseme/Aktarımlar (17, 62, 110, 117, 120, 128, 131, 242, 283): Fars takvimi, Zîcü'ş-şâh, Terkîbü'l-eflâk (H. 161) kozmoloji ölçüleri ve dn. tashihleri, 4 eser + Oxford Marsh. 663 hilâl risalesi & Dizin"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Madde (102) & İktibaslar (19, 146, 162, 181): Halife doğum astrolojisi K. el-Misâlât (Mişâlât), Ebû Ma‘şer Esrâr & Nümûzârât, es-Siczî K. el-Me‘ânî ve İbn Hibintâ el-Muğnî (vr. 8a) astrolojik iklimler"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Matematiksel Coğrafyanın Başlangıcı (67–70, 73, 75–76): Geographie öncesi en eski temsilci, yeryüzü çapı 2.100 parasang / ~6.600 çevre, Târeh/Bâreh (190°30'/50', 0°) ve Semerkand (36°0')"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Şahıs, Yer ve Konu İndeksleri (TR 529, 543, 645): X, 67–76 ve XI, 507 atıfları; Târeh/Bâreh boylamı ve el-Fezârî ile usturlap kaydı"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "ana",
       "ozet": "Ana Madde (211–212): Geç Sasani ekolü, Batlamyus'un Kanon'u (360 koordinat), İbn Hibintâ I, 38–39 koordinat tabloları, Bağdat 70° boylamı ve batıdan meridyen sayımı, Semerkand 36°, Târeh 190°50' & Dizin"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok"

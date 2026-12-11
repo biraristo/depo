@@ -263,21 +263,21 @@
       "konu": "Astroloji Reddi ile Astronomi/Envâ’ Bilgisinin Ayrıştırılması",
       "oncul": "Mâlik b. Enes'in *K. en-Nücûm*'u ve Abdurrahmân b. el-Kâsım el-‘Utakî'nin eseri (GAS VII, 339, 373–374)",
       "katki": "K. fi'n-Nücûm'un girişinde astrolojiyi dinen reddederken ay evreleri (28 menzil), 12 burç, zaman hesabı ve karada-denizde yön bulma bilgisini meşrulaştırması ve kitabın sonunda Ptolemaios astronomisinin temel özelliklerini ele alması",
-      "sonraki": "Erken Arap envâ’ ve ay menzilleri terminolojisinin (1., 26. ve 27. menzillerin eski adlarıyla) Endülüs üzerinden korunması",
+      "modern": "Erken Arap envâ’ ve ay menzilleri terminolojisinin (1., 26. ve 27. menzillerin eski adlarıyla) Endülüs üzerinden korunması",
       "gas": "GAS VII, 346, 373–374"
     },
     {
       "konu": "Endülüs Yerel Tarihçiliğinin Doğuşu",
       "oncul": "Mısırlı tarihçilerin (İbn Lehî‘a, el-Leys, İbn Vehb, Sa‘îd b. Kesîr b. Ufeyr) İspanya rivayetleri",
       "katki": "Endülüs'ün kendi içinden çıkan ilk kapsamlı tarih ve soybilim külliyatının (*et-Târîh*, *K. en-Neseb*, *Ahbâr Kureyş*) telif edilmesi",
-      "sonraki": "Ebû ‘Ubeyd el-Bekrî'nin *K. el-Mesâlik ve'l-memâlik* eserinde kaynak olarak kullanılması ve modern Madrid 1991 neşri",
+      "modern": "Ebû ‘Ubeyd el-Bekrî'nin *K. el-Mesâlik ve'l-memâlik* eserinde kaynak olarak kullanılması ve modern Madrid 1991 neşri",
       "gas": "GAS I, 361–362; VIII, 252; XIV, 259 n.; XVII, 233"
     },
     {
       "konu": "Endülüs Çok Yönlü Polimatlık ve Filoloji Sentezi",
       "oncul": "Cûdî b. Osmân el-Mağribî ve el-Ahdeb ile başlayan erken Endülüs dilbilgisi halkaları",
       "katki": "Mâlikî fıkhı, tıp, astronomi, tarih ve eğitici edebiyatın yanında Kur'ân ve hadîs filolojisinde (*K. Ğarîb el-hadîs* vb.) ikinci kuşağın en üretken ve çok yönlü telif profilini kurması",
-      "sonraki": "Yahyâ b. Ömer el-Kinânî gibi hukukçulara Kurtuba'da hocalık yapılması ve Endülüs ilmî geleneğinin çok disiplinli temellerinin atılması",
+      "modern": "Yahyâ b. Ömer el-Kinânî gibi hukukçulara Kurtuba'da hocalık yapılması ve Endülüs ilmî geleneğinin çok disiplinli temellerinin atılması",
       "gas": "GAS I, 468, 475; VIII, 251–252; IX, 218–220; XVII, 232"
     }
   ],
@@ -287,7 +287,7 @@
       "hedef": "malik-b-enes",
       "ad": "Mâlik b. Enes",
       "tur": "Temel Otorite & Doğrudan Alıntılanan Kaynak",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Fıkıh, Hadîs & Envâ’ (Yıldızbilim)",
       "ozet": "Mâlikî mezhebinin kurucusu. Abdülmelik b. Habîb, *K. fi'n-Nücûm* eserinde onun *K. en-Nücûm*'unu esas alıp büyükçe bir bölümü (s. 188–195 başı) kelimesi kelimesine alıntılamış, ayrıca *K. Tefsîr el-Muvatta’* ve *Fedâ’ilü Mâlik b. Enes* eserlerini yazmıştır.",
       "gas": "GAS I, 468; VII, 346, 373–374; VIII, 252"
@@ -296,7 +296,7 @@
       "hedef": "ismail-b-ebi-uveys",
       "ad": "İsmâ‘îl b. Ebî Üveys",
       "tur": "Aracı Râvî / Nakil Kaynağı",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Hadîs & Envâ’",
       "ozet": "ö. 226/841 (bkz. GAS I, 821); Abdülmelik b. Habîb, Mâlik b. Enes'in *K. en-Nücûm* adlı kitabını İsmâ‘îl b. Ebî Üveys'in aktarımından kullanmıştır.",
       "gas": "GAS VII, 373"
@@ -305,7 +305,7 @@
       "hedef": "abdurrahman-b-el-kasim-el-utaki",
       "ad": "Abdurrahmân b. el-Kâsım el-‘Utakî",
       "tur": "Mâlikî Öncülü & Alıntılanan Müellif",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Mâlikî Fıkhı & Envâ’",
       "ozet": "Mâlik b. Enes'in öğrencisi (bkz. GAS I, 465, 468); Abdülmelik b. Habîb *K. fi'n-Nücûm* (s. 195) adlı eserinde anlaşılan onun bu konuya ilişkin bir başka kitabını daha alıntılamaktadır.",
       "gas": "GAS I, 468; VII, 374"
@@ -314,7 +314,7 @@
       "hedef": "yahya-b-umer-el-kinani",
       "ad": "Ebû Zekeriyyâ Yahyâ b. Ömer b. Yûsuf b. Âmir el-Kinânî",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Mâlikî Fıkhı & Hadîs",
       "ozet": "213/828'de Endülüs'te (muhtemelen Kurtuba'da) doğmuş, 289/902'de vefat etmiştir; Kurtuba'daki ilk eğitim yıllarında Abdülmelik b. Habîb'den ders almış, ardından Kayrevân'da Sahnûn'un meclislerine katılmıştır (*K. Ahkâm es-sûk* müellifi).",
       "gas": "GAS I, 475"
@@ -323,7 +323,7 @@
       "hedef": "ebu-umer-yusuf-b-yahya-el-ezdi",
       "ad": "Ebû Ömer Yûsuf b. Yahyâ el-Ezdî",
       "tur": "Doğrudan Râvîsi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi / Envâ’",
       "ozet": "Ait Ayach, Hamzeviyye 80/4 yazmasındaki *K. fi'n-Nücûm*'un başındaki isnadda ('kâle ahberenâ Ebû ‘Umer Yûsuf b. Yahyâ el-Ezdî, kâle ahberenâ ‘Abdülmelik b. Habîb') eseri doğrudan Abdülmelik b. Habîb'den nakleden râvîdir.",
       "gas": "GAS VII, 374"
@@ -332,7 +332,7 @@
       "hedef": "ebu-ishak-ibrahim-b-muhammed-b-huseyn",
       "ad": "Ebû İshâk İbrâhîm b. Muhammed b. Hüseyn",
       "tur": "İkinci Kuşak Râvîsi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi / Envâ’",
       "ozet": "Ait Ayach, Hamzeviyye 80/4 yazmasının başındaki isnadda Ebû Ömer Yûsuf b. Yahyâ el-Ezdî'den *K. fi'n-Nücûm*'u nakleden râvîlerden biridir.",
       "gas": "GAS VII, 374"
@@ -341,7 +341,7 @@
       "hedef": "ebu-cafer-ahmed-b-muhammed",
       "ad": "Ebû Ca‘fer Ahmed b. Muhammed",
       "tur": "İkinci Kuşak Râvîsi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Astronomi / Envâ’",
       "ozet": "Ait Ayach, Hamzeviyye 80/4 yazmasının başındaki isnadda Ebû Ömer Yûsuf b. Yahyâ el-Ezdî'den *K. fi'n-Nücûm*'u nakleden râvîlerden biridir.",
       "gas": "GAS VII, 374"
@@ -350,7 +350,7 @@
       "hedef": "huneyn-b-ishak",
       "ad": "Huneyn b. İshâk",
       "tur": "Tıbbî Atıf İlişkisi (*en-Nevâdir*)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tıp",
       "ozet": "Rabât'ta M. el-Menûnî'nin özel mülkiyetinde bulunan (53 vr., h. 735) ve anlaşılan Huneyn b. İshâk tarafından kaleme alınan *en-Nevâdir* adlı tıp kitabında Galen, Belînâs, Hipokrat, Aristoteles ve İbn Mâseveyh ile birlikte Abdülmelik b. Habîb'e işaret edilir.",
       "gas": "GAS VII, 380"
@@ -359,7 +359,7 @@
       "hedef": "ebu-ubeyd-el-bekri",
       "ad": "Ebû ‘Ubeyd el-Bekrî",
       "tur": "Eserinden Yararlanan Coğrafyacı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Coğrafya & Tarih",
       "ozet": "André Ferré'nin (1986) tespitine göre Ebû ‘Ubeyd el-Bekrî'nin *Kitâbü'l-Mesâlik ve'l-memâlik* adlı eserinin kaynakları arasında Abdülmelik b. Habîb'in *Târîh* adlı kitabı da yer almaktadır.",
       "gas": "GAS XIV, 259 dn. 1; XV, 324"
@@ -368,7 +368,7 @@
       "hedef": "batlamyus",
       "ad": "Batlamyus (Ptolemaios)",
       "tur": "Astronomi Kaynağı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Astronomi",
       "ozet": "Sezgin'in belirttiğine göre Abdülmelik b. Habîb, *K. fi'n-Nücûm* risalesinin son bölümünde Ptolemaios astronomisinin bazı temel özelliklerini ele almaktadır.",
       "gas": "GAS VII, 374"
@@ -377,7 +377,7 @@
       "hedef": "said-b-kesir-b-ufeyr",
       "ad": "Ebû Osmân Sa‘îd b. Kesîr b. Ufeyr el-Mısrî",
       "tur": "Öncül İspanya Tarihçisi",
-      "kategori": "cagdas",
+      "kategori": "oncul",
       "alan": "Tarih",
       "ozet": "146/763–226/840; İspanya tarihine dair müstakil eser (*Ahbâru'l-Endelüs*) yazan en erken tarihçilerden olup GAS I'de Abdülmelik b. Habîb'in hemen önünde yer alır ve her ikisi de Ebû ‘Ubeyd el-Bekrî'nin kaynakları arasında sayılır.",
       "gas": "GAS I, 361–362; XIV, 259 dn. 1"
@@ -386,7 +386,7 @@
       "hedef": "sahnun-b-said",
       "ad": "Sahnûn (Abdüsselâm Sa‘îd b. Habîb et-Tenûhî)",
       "tur": "Çağdaş Mâlikî Fakihi",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Mâlikî Fıkhı",
       "ozet": "d. 160/776; GAS I, 468'de Abdülmelik b. Habîb'in (No. 9) hemen ardından (No. 10) yer alır. Ortak öğrencileri Yahyâ b. Ömer el-Kinânî önce Kurtuba'da Abdülmelik'ten ders almış, ardından Kayrevân'da Sahnûn'un meclislerine katılmıştır.",
       "gas": "GAS I, 468, 475"
@@ -395,7 +395,7 @@
       "hedef": "cudi-b-usman-el-magribi",
       "ad": "Cûdî b. Osmân el-Mağribî",
       "tur": "Öncül Endülüslü Dilbilgisi Uzmanı",
-      "kategori": "cagdas",
+      "kategori": "oncul",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "ö. 198/814; el-Kisâ'î'nin *K. Muhtasari'n-nahv*'ini İspanya'ya ilk kez getiren ve GAS IX'da Endülüslü dilbilgisi uzmanları arasında Abdülmelik b. Habîb'in hemen öncesinde yer alan âlim.",
       "gas": "GAS IX, XI, 220"
@@ -404,7 +404,7 @@
       "hedef": "el-ahdeb",
       "ad": "el-Ahdeb (Ebü'l-Gamr Abdülvâhid b. Sellâm)",
       "tur": "Öncül Endülüslü Dilbilgisi Uzmanı",
-      "kategori": "cagdas",
+      "kategori": "oncul",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "ö. 209/824; GAS IX'da Abdülmelik b. Habîb'in hemen önünde yer alan Kurtubalı dilbilgisi uzmanı.",
       "gas": "GAS IX, XI, 220"
@@ -413,7 +413,7 @@
       "hedef": "abbas-b-nasih-es-sekafi",
       "ad": "Abbâs b. Nâsıh es-Sekafî",
       "tur": "Çağdaş Endülüslü Filolog",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Şiir",
       "ozet": "GAS IX, 218'de ikinci kuşak Endülüslü filologlar arasında Abdülmelik b. Habîb ile birlikte anılır (bkz. GAS II, 673).",
       "gas": "GAS IX, 218"
@@ -422,7 +422,7 @@
       "hedef": "abdullah-b-el-gazi-b-kays",
       "ad": "Abdullâh b. el-Gâzî b. Kays",
       "tur": "Çağdaş Endülüslü Filolog",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji",
       "ozet": "ö. 230/844; GAS IX, 218'de ikinci kuşak Endülüslü filologlar arasında Abdülmelik b. Habîb ile birlikte zikredilir.",
       "gas": "GAS IX, 218"
@@ -431,7 +431,7 @@
       "hedef": "ibn-ferhun",
       "ad": "İbn Ferhûn",
       "tur": "Başlıca Klasik Biyobibliyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi & Mâlikî Tabakâtı",
       "ozet": "*ed-Dîbâcü'l-müzheb* (II, 8–15 ve s. 155) eserinde Abdülmelik b. Habîb'in 1000'den fazla yazı yazdığına dair kendi ifadesini, *K. fi'n-Nücûm* başlığını, 10 ciltlik kitabın bölümü olan *K. Ğarîb el-hadîs*'i ve hukuk, tarih ile eğitici edebiyat eserlerini kaydeder.",
       "gas": "GAS VII, 346, 374; VIII, 251–252; XVII, 232"
@@ -440,7 +440,7 @@
       "hedef": "ibnul-faradi",
       "ad": "İbnü'l-Faradî",
       "tur": "Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Endülüs Biyobibliyografisi",
       "ozet": "*Târîhu ulemâ'i'l-Endelüs* (I, 312–315) eserinde Abdülmelik b. Habîb'in biyografisini ve s. 313'te *K. Ğarîb el-hadîs* eserini aktarır.",
       "gas": "GAS VIII, 251"
@@ -1113,103 +1113,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "ana",
       "ozet": "Tarih (362): 174/790 Hısn Vât doğumu, Brockelmann tashihi, Elvira/Kurtuba (sayfa sonu kesintisi); Fıkıh (468): Mâlikî okulunun en önemli fakihlerinden, K. el-Vâdıha & el-Gâye; (475): Yahyâ b. Ömer'in hocası; 6 Dizin kaydı"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Madde (230): çok yönlülüğü ve günümüze ulaşan tıp eseri Muhtasar fi't-tıbb (Rabât, D 1442, 45 vr.); İçindekiler (IX) ve 5 Dizin satırı (adaşı el-Beledî ve OCR satır uyarısıyla)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Madde (346) & Eklemeler (373–374): 1000+ yazı ifadesi, K. fi'n-Nücûm (Ait Ayach 80/4) içinde Mâlik b. Enes'in en eski ay menzilleri dökümü, astroloji reddi, Ptolemaios astronomisi ve Oxford Hydii 32/3 atıfları; Huneyn b. İshâk'ın en-Nevâdir'inde atıf (380)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (251–252): klasik biyografi kaynakları (İbnü'l-Faradî, ez-Zübeydî, el-Kıftî, İbn Ferhûn, İbn Kunfüz), 6 Kur'ân/hadîs filolojisi eseri (10 ciltlik eserin bölümü K. Ğarîb el-hadîs dâhil), 4 hukuk & 6 tarih tamamlaması; 11 Dizin satırı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "İspanya Dilbilgisi Uzmanları (218–220): ikinci kuşak Endülüslü filologların 'en üretken ve çok yönlü olanı' değerlendirmesi ve ana madde (220); İçindekiler (XI) ve 11 Dizin satırı"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Ebû ‘Ubeyd el-Bekrî maddesi (259 dn. 1): el-Bekrî'nin K. el-Mesâlik ve'l-memâlik kaynakları arasında Abdülmelik b. Habîb'in Târîh adlı eserinin gösterilmesi (Cilt XV İndeksinde ayrıca XIV, 496 atfı yer alır)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "atif",
+      "durum": "var",
       "ozet": "Şahıs İndeksi (TR 232 / PDF 246: XIV, 259 n., 496) ve Eser İndeksi (TR 324 / PDF 338: Târîh XIV, 259 n.)"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Eğitici ve Eğlendirici Edebiyat / İspanya ve Sicilya (232–233): 6 eğitici-öğretici eser ve önceki GAS ciltlerine 5 neşir/inceleme/tercüme ilavesi (*el-Gâye*, *el-Vera‘*, *Vasfu'l-Firdevs*, *et-Târîh*, *Muhtasar fi't-tıb*); İçindekiler (PDF 10) ve 6 İndeks kaydı"

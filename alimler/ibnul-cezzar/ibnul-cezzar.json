@@ -854,105 +854,105 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "el-İ‘timâd fi’l-edviyeti’l-müfrede, Zâdü’l-müsâfir ve kūtü’l-hâdır, Basit ilaç bilgisinin düzenlenmesi, Ṭıbbü'l-fukarâ' ve'l-mesâkîn, K. Ebdâli'l-'akākir, K. el-Mi de, R. fî Siyâseti'ş-şıbyân ve tedbîrihim, K. fi Fünûni ṭ-ṭîb ve'l-'ttr, Kitâbü’l-Havâs, Farklı okuyucular için tıp kitapları, Risâle fi’n-nisyân, el-Bugye, Kitâbü’l-Ahcâr, K. el-ʿUdde li-ṭûli'l-müdde, Kūtü’l-mukīm, Risâle fi’n-nefs ve zikri ihtilâfi’l-evâil fîhâ, et-Tehazzür min ihrâci’d-dem min gayri hâcet, Risâle fi’z-zükâm, Risâle fi’n-nevm ve’l-yakaza, Mücerrebât fi’t-tıbb, Nasâihu’l-ebrâr, el-Muhteberât, İstihâne bi’l-mevt, Fi’l-mak‘ade ve evcâihâ, el-Mükellel fi’l-edeb, el-Bülga fî hıfzı’s-sıhha, Makāle fi’l-hammâmât, et-Ta‘rîf bi-sahîhi’t-târîh, Ahbârü’d-devle, el-Fusûl fî sâiri’l-ulûm ve’l-belâgāt, Afrika tarihine biyografik kaynak sağlaması, Biyografi"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Kitâbü’l-Cüzâm, Kitâbü’l-Yerekān, el-Fusûl fî usûli’t-tıb, Kitâbü’l-İstiskā, Kitâbü’s-Semâim, Kitâbü’l-Edhân, Kitâbü’l-Bedî‘, Kitâbü’l-Et‘ime"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "Ṭıbbü l-meşâyih ve hıfzu şıhhatihim, Maḳâle fi'ṭ-Ṭuhâl, K. fî Ekâvîli Câlînûs fi'l-haṣâi'l-mütevellid ve'l-mesâne, K. ʿAlâ re'yi İbukrâṭ ve-Câlînûs fi's-su'âl ve-esbâbihî ve-ṭarâ' iki ʿilâcihî, K. el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ, Benzer nedenli hastalıklarda ayırıcı tanı, Çocuk sağlığı üzerine müstakil eser, Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr, Acâibü’l-büldân, Mısır’daki salgınların bölgesel açıklaması"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

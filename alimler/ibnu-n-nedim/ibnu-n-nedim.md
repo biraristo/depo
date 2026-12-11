@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `ibnu-n-nedim`
-- **Madde Seviyesi / Şablon:** A / biyobibliyograf-kitapçı
+- **Madde Seviyesi / Şablon:** A / dil-edebiyat
 - **Lakaplar:** Ebü'l-Ferec (künye), el-Varrâk, el-Bağdâdî
 - **Batı Kaynaklarındaki Adları:** Ibn an-Nadim (GAS I, 676; XVII, 272), İbn an-Nadım (GAS VI, 303 dizin yazımı)
 - **Dönem:** Abbasî Dönemi, 4./10. yüzyıl (Fihrist'in telifi H. 377)
@@ -207,10 +207,10 @@ Sezgin'e göre [[el-mesudi|el-Mes‘ûdî]] ile İbnü'n-Nedîm'in (Flügel bask
 - **Yahyâ b. ‘Adî** (`yahya-b-adi`) — [islam-etki / Kaynağı | Felsefe]: Yahyâ b. ‘Adî'nin el yazısıyla Aristo kitapları fihristi kullanılmıştır (Fihrist 252). (GAS I, 387)
 - **Sâbit b. Kurre** (`sabit-b-kurre`) — [islam-etki / Kaynağı | Tıp]: 'Hippokrat' adlı hekimlerin sayısı üzerine müellif nüshası kullanılmıştır (Fihrist 293–294). (GAS I, 388)
 - **İshâk b. Huneyn** (`ishak-b-huneyn`) — [islam-etki / Kaynağı | Tıp]: Târîhu'l-etibbâ'sı Fihrist'in 286, 287, 292. sayfalarında kullanılmıştır. (GAS I, 388)
-- **G. Flügel** (`gustav-flugel`) — [modern-arastirma / Neşreden | Neşir]: Fihrist'in 1871–72'de ilk neşrini hazırladı; Dâr er-Rûm'u 'Konstantinopel' diye çevirmesi ve bazı bozuk okumalar Sezgin tarafından işaret edilir. (GAS I, 388; XIV, 249–250; XVII, 15, 119)
-- **J. Fück** (`johann-fuck`) — [modern-arastirma / İnceleyen ve Neşreden | Neşir ve İnceleme]: Chester Beatty yazmasından bir bölümü yayımladı (1955), Tonk yazmasını ve onuncu makaledeki simya bölümünü (Ambix 1951) inceledi; ZDMG 84/1930/111–124. (GAS I, 387–388; XIV, 249–250)
-- **B. Dodge** (`bayard-dodge`) — [modern-arastirma / Tercüme Eden | Tercüme]: İngilizce tercümenin (New York–London 1970) yazarı; Sezgin Ebû Hayyân yorumunu kabul etmez. (GAS VI, 89, 303; V, 429)
-- **Rıdâ Teceddüd** (`riza-teceddud`) — [modern-arastirma / Neşreden | Neşir]: Tahran 1350 (1971) neşrini hazırladı; Tahran baskısı ile Flügel arasındaki okuma farkları GAS'ta işaretlenir. (GAS VI, 303; XVI, 443; XVII, 119)
+- **G. Flügel** (`gustav-flugel`) — [bati / Neşreden | Neşir]: Fihrist'in 1871–72'de ilk neşrini hazırladı; Dâr er-Rûm'u 'Konstantinopel' diye çevirmesi ve bazı bozuk okumalar Sezgin tarafından işaret edilir. (GAS I, 388; XIV, 249–250; XVII, 15, 119)
+- **J. Fück** (`johann-fuck`) — [bati / İnceleyen ve Neşreden | Neşir ve İnceleme]: Chester Beatty yazmasından bir bölümü yayımladı (1955), Tonk yazmasını ve onuncu makaledeki simya bölümünü (Ambix 1951) inceledi; ZDMG 84/1930/111–124. (GAS I, 387–388; XIV, 249–250)
+- **B. Dodge** (`bayard-dodge`) — [bati / Tercüme Eden | Tercüme]: İngilizce tercümenin (New York–London 1970) yazarı; Sezgin Ebû Hayyân yorumunu kabul etmez. (GAS VI, 89, 303; V, 429)
+- **Rıdâ Teceddüd** (`riza-teceddud`) — [bati / Neşreden | Neşir]: Tahran 1350 (1971) neşrini hazırladı; Tahran baskısı ile Flügel arasındaki okuma farkları GAS'ta işaretlenir. (GAS VI, 303; XVI, 443; XVII, 119)
 - **J. Ruska** (`julius-ruska`) — [polemik / Eleştirmen | Simya]: Fihrist'in verdiği bilgilere önce şüpheyle yaklaşmış, sonra görüşünü değiştirmiş; Sezgin ‘ilmü'ş-şan‘a çevirisi ve Stephanos kimliklendirmelerine katılmaz. (GAS IV, 6, 108, 122, 178, 181)
 - **P. Kraus** (`paul-kraus`) — [polemik / Eleştirmen | Felsefe ve Simya]: Kustâ b. Lûkâ'nın Placita çevirisinin geç tarihli olduğunu ve İbn Vahşiyye hakkındaki beyanları reddeden görüşler Sezgin tarafından sorgulanır. (GAS IV, 187, 213)
 - **Th. Nöldeke** (`theodor-noldeke`) — [polemik / Eleştirmen | Simya ve Botanik]: İbn Vahşiyye'nin yazılarının sahteciliği tartışmasında Fihrist'in beyanlarını reddetmeye eğilimlidir. (GAS IV, 213, 326)

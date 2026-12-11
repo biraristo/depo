@@ -9,7 +9,7 @@
     "Maçoudi, El-Masoudi, Masoudi (GAS I, 333'teki literatür başlıklarında)"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "tarihçi-coğrafyacı-ansiklopedist",
+  "sablon_tipi": "cografya",
   "donem": "Abbasî Dönemi, 4./10. yüzyıl",
   "yuzyil_hicri": 4,
   "dogum": "GAS'ta belirtilmiyor; 'muhtemelen Bağdat'ta doğmuştur' (GAS I, 332; XIV, 207)",
@@ -620,42 +620,42 @@
     {
       "konu": "Marinos ve Batlamyus coğrafyalarının değeri",
       "oncul": "Marinos: iklimlerin boyutları stadion cinsinden; Batlamyus: enlem ve boylamlı Ökümen kitabı",
-      "mesudi": "Me'mûn Coğrafyası'nı öncüllerinden daha iyi sayar; Batlamyus'un koordinatlarını kısmen anlaşılmaz kısmen yanlış bulur",
+      "katki": "Me'mûn Coğrafyası'nı öncüllerinden daha iyi sayar; Batlamyus'un koordinatlarını kısmen anlaşılmaz kısmen yanlış bulur",
       "modern": "Sezgin, X, 30–31, 46–48",
       "gas": "GAS X, 30–31, 46–48"
     },
     {
       "konu": "Me'mûn eserinin niteliği",
       "oncul": "Harita olarak tanıtılan eser (ez-Zührî)",
-      "mesudi": "Birçok âlimin eseri, metin ve harita içeren kitap (Sezgin'in okuması)",
+      "katki": "Birçok âlimin eseri, metin ve harita içeren kitap (Sezgin'in okuması)",
       "modern": "Sezgin; Tibbetts'in okuması reddedilir",
       "gas": "GAS X, 82, 105"
     },
     {
       "konu": "Rüzgârın oluşumu",
       "oncul": "el-Kindî (Sezgin'e göre ilk ulaşan)",
-      "mesudi": "Eksen eğikliği ve geçici ısı farklarına dayanan doğru açıklama",
+      "katki": "Eksen eğikliği ve geçici ısı farklarına dayanan doğru açıklama",
       "modern": "Hadley ve Kant'a atfedilir; Sezgin düzeltir",
       "gas": "GAS XIV, 24; VII, 242–243"
     },
     {
       "konu": "Med-cezirin nedeni",
       "oncul": "el-Kindî ve es-Serahsî: gezegenlerin döngüsü",
-      "mesudi": "Altı görüşü aktarır; kıyı halkı ve denizcilerin kuzey-güney rüzgâr açıklamasına katıldığı anlaşılır",
+      "katki": "Altı görüşü aktarır; kıyı halkı ve denizcilerin kuzey-güney rüzgâr açıklamasına katıldığı anlaşılır",
       "modern": "Sezgin, VII, 276–277",
       "gas": "GAS VII, 276–277"
     },
     {
       "konu": "Astronomi ve astroloji ayrımı",
       "oncul": "Çağdaş astronomlar astrolojik kehanet de yapar",
-      "mesudi": "Astronomiyi iki bölüme ayırır; yıldız yorumculuğu ile kuramsal astrolojiyi ayırır",
+      "katki": "Astronomiyi iki bölüme ayırır; yıldız yorumculuğu ile kuramsal astrolojiyi ayırır",
       "modern": "Sezgin, VI, 198–199",
       "gas": "GAS VI, 198–199"
     },
     {
       "konu": "K. el-‘Acâ'ib müellifliği",
       "oncul": "Carra de Vaux ve Wiet: İbn Vasîf Şâh'a ait olabilir",
-      "mesudi": "Mes‘ûdî'nin K. el-‘Acâ'ib'inin özeti; Mısır bölümleri Evsat'tan",
+      "katki": "Mes‘ûdî'nin K. el-‘Acâ'ib'inin özeti; Mısır bölümleri Evsat'tan",
       "modern": "Sezgin (XV, 43–51): I, 334'teki eski görüşünü yazmalar ışığında değiştirir",
       "gas": "GAS I, 334; XV, 43–51"
     }
@@ -900,7 +900,7 @@
       "hedef": "reinaud",
       "ad": "J.-T. Reinaud",
       "tur": "Modern Araştırmacı",
-      "kategori": "modern-arastirma",
+      "kategori": "bati",
       "alan": "Coğrafya Tarihi",
       "ozet": "Mes‘ûdî'nin coğrafya tarihi bakımından önemini vurgulamış, Ceylon ve Çin Denizi'ne gittiği görüşünü ileri sürmüştür; Sezgin bu görüşün kesin kaynaklara dayanmadığını söyler.",
       "gas": "GAS XIV, 207–208, 215"
@@ -909,7 +909,7 @@
       "hedef": "andre-miquel",
       "ad": "André Miquel",
       "tur": "Modern Araştırmacı",
-      "kategori": "modern-arastirma",
+      "kategori": "bati",
       "alan": "Coğrafya",
       "ozet": "Mes‘ûdî'yi bir İsmâ‘îliyye misyoneri olarak açıklar; Sezgin bunu 'biraz basite indirgeyerek' yapılmış bir açıklama sayar.",
       "gas": "GAS XIV, 215"
@@ -918,7 +918,7 @@
       "hedef": "carra-de-vaux",
       "ad": "Baron Carra de Vaux",
       "tur": "Modern Araştırmacı",
-      "kategori": "modern-arastirma",
+      "kategori": "bati",
       "alan": "Edisyon / Çeviri",
       "ozet": "Tenbîh'in Fransızca tercümesini yapmış ve L'Abrégé des Merveilles'i neşretmiş, müelliflikten şüphe etmiştir.",
       "gas": "GAS I, 335; XIV, 208; XV, 43"
@@ -927,7 +927,7 @@
       "hedef": "ursula-sezgin",
       "ad": "Ursula Sezgin",
       "tur": "Modern Araştırmacı",
-      "kategori": "modern-arastirma",
+      "kategori": "bati",
       "alan": "Harikalar Literatürü",
       "ozet": "İbn Cülcül aracılığıyla İbn Vasîf es-Sâbi'nin Mes‘ûdî'nin çağdaşı olduğunu saptamıştır.",
       "gas": "GAS XV, 44–45"
@@ -936,7 +936,7 @@
       "hedef": "charles-pellat",
       "ad": "Charles Pellat",
       "tur": "Modern Araştırmacı",
-      "kategori": "modern-arastirma",
+      "kategori": "bati",
       "alan": "Edisyon / İmâmet",
       "ozet": "Mürûc'un yeni baskısını yapmış (Beyrut 1965–74) ve Mes‘ûdî'nin imâmiyyeciliği ile Müslüman İspanya'sına dair çalışmalar yayımlamıştır.",
       "gas": "GAS XIV, 220–221"
@@ -2199,103 +2199,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "Tarih (Arap Edebiyatı/Tarih)",
       "durum": "ana",
       "ozet": "Ana madde 332–336; Ömer'e gönderilen rapor 339–340."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "kaynak",
+      "durum": "var",
       "ozet": "Yalnızca kaynak göndermeleri ve adaşlar (II, 86)."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp",
       "durum": "var",
       "ozet": "Hipokrat hikâyesi (24)."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya-Kimya",
       "durum": "var",
       "ozet": "Simya bölümü ve Ruska (6, 121, 123–124)."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Almagest eleştirisi, Batlamyus'un dönemi, 113/731 tercümesi (33, 182–183, 208); Bîrûnî Kânûn'una ait sayfalar adaş."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana madde 198–204; Sâbit, Aratos vb."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji-Meteoroloji",
       "durum": "ana",
       "ozet": "Meteoroloji 276–277; Harran 157–158."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "Ebû Hanîfe ed-Dîneverî hakkındaki iddia (168); adaş el-Kâsım b. Ma‘n (116)."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Gramer",
-      "durum": "kaynak",
+      "durum": "var",
       "ozet": "Yalnızca bir kaynak göndermesi (124)."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematik Coğrafya",
       "durum": "ana",
       "ozet": "Marinos, Batlamyus, Me'mûn Coğrafyası (30–31, 46–48, 81–93)."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Haritalar",
       "durum": "var",
       "ozet": "Tomaschek'ten aktarma (390)."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "Marinos haritası, Atlantik haberi, Me'mûn eseri."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Coğrafya",
       "durum": "ana",
       "ozet": "Ana madde 207–221; genel değerlendirme 22–25."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Coğrafya",
       "durum": "ana",
       "ozet": "K. el-‘Acâ'ib 43–51."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Tarih (İlave)",
-      "durum": "kaynak",
+      "durum": "var",
       "ozet": "Yalnızca kaynak göndermeleri; XVI, 194 ve 317 diğer müelliflere dair."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Dizin/İlaveler",
       "durum": "var",
       "ozet": "XVII, 227 ve ilaveler (123)."

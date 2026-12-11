@@ -245,22 +245,22 @@
     {
       "konu": "Tıp Bilgisinin Ansiklopedik Tertibi",
       "oncul": "Klasik dönem Greko-Arap tıp derlemeleri ve künnâş geleneği",
-      "mesihi": "100 kısımdan oluşan el-Kitâb el-mi'e fi's-sınâ‘ati't-tıbbiyye ile kapsamlı ve sistematik tıp ansiklopedisi",
-      "sonraki": "19 yazma nüsha ile 900 yıllık istinsah geleneği; ancak Sezgin'in notuna göre modern araştırmacılarca henüz tetkik edilmemiştir",
+      "katki": "100 kısımdan oluşan el-Kitâb el-mi'e fi's-sınâ‘ati't-tıbbiyye ile kapsamlı ve sistematik tıp ansiklopedisi",
+      "modern": "19 yazma nüsha ile 900 yıllık istinsah geleneği; ancak Sezgin'in notuna göre modern araştırmacılarca henüz tetkik edilmemiştir",
       "gas": "GAS III, 326–327"
     },
     {
       "konu": "Veba ve Hava Değişimleri Etiyolojisi",
       "oncul": "Galen, Hipokrat, Rufus, Cûrcis, et-Taberî, Oribasios, Paulos, K. el-Ehcâr ve er-Râzî'nin dağınık hava-veba kayıtları",
-      "mesihi": "Tahkîku emri'l-vebâ'da insan-hava zorunluluğu, hava değişimleri, türlerin ayrımı ve veba tedavisini 4 kısımda (cümel) birleştiren yapı",
-      "sonraki": "İstanbul Şehit Ali 2095 ve H. 1255 tarihli Leknev nüshasıyla geç döneme kadar aktarım",
+      "katki": "Tahkîku emri'l-vebâ'da insan-hava zorunluluğu, hava değişimleri, türlerin ayrımı ve veba tedavisini 4 kısımda (cümel) birleştiren yapı",
+      "modern": "İstanbul Şehit Ali 2095 ve H. 1255 tarihli Leknev nüshasıyla geç döneme kadar aktarım",
       "gas": "GAS V, 416; VII, 389–390"
     },
     {
       "konu": "Matematik, Geometri ve Astronomide Karşılıklı Etkileşim",
       "oncul": "Batlamyus'un Almagest'i ve klasik geometri ilkeleri",
-      "mesihi": "İhtisâr K. el-Mecistî, K. fî Mebâdi'i'l-hendese, kavuşum risalesi, Babilce ay adları şiiri ve el-Bîrûnî için 12 fizik-matematik incelemesi",
-      "sonraki": "el-Bîrûnî'nin Tahdîd (170) ve Chronologie (Önsöz 47, metin 63) alıntıları; el-Bîrûnî'nin Teshîlü't-testîh'i Mesîhî için yazması",
+      "katki": "İhtisâr K. el-Mecistî, K. fî Mebâdi'i'l-hendese, kavuşum risalesi, Babilce ay adları şiiri ve el-Bîrûnî için 12 fizik-matematik incelemesi",
+      "modern": "el-Bîrûnî'nin Tahdîd (170) ve Chronologie (Önsöz 47, metin 63) alıntıları; el-Bîrûnî'nin Teshîlü't-testîh'i Mesîhî için yazması",
       "gas": "GAS III, 326; V, 337; VI, 241, 269–270"
     }
   ],
@@ -270,7 +270,7 @@
       "hedef": "ibn-sina",
       "ad": "Ebû Alî İbn Sînâ",
       "tur": "Öğrencisi & Yol Arkadaşı",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp, Felsefe & Astronomi",
       "ozet": "Ebû Sehl el-Mesîhî, İbn Sînâ'nın hocalarından biridir. Heretiklik suçlaması yüzünden talebesi İbn Sînâ ile birlikte Mâzenderân'a kaçarken yolda yakalandığı bir kum fırtınasında 40 yaşında hayatını kaybetmiştir.",
       "gas": "GAS III, 326; VI, 241"
@@ -279,7 +279,7 @@
       "hedef": "el-biruni",
       "ad": "Ebü'r-Reyhân el-Bîrûnî",
       "tur": "İlmî Muhatap & Eser İthaf Ettiği/Aldığı Çağdaş",
-      "kategori": "etki",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik, Fizik & Astronomi",
       "ozet": "Mesîhî, el-Bîrûnî için fizik ve matematik sahalarında 12 inceleme yazmış; *K. fî Mebâdi'i'l-hendese* eseri el-Bîrûnî (*Chronologie* önsözü, 47) tarafından anılmış, risalesi *Tahdîd*'de (170) ve Babilce ay adlarına dair astronomi şiiri *Chronologie*'de (63) iktibas edilmiştir. el-Bîrûnî de *Makâle fî Teshîli't-testîh el-asturlâbî*'yi onun için yazmıştır.",
       "gas": "GAS III, 326; V, 337; VI, 241, 269–270"
@@ -288,7 +288,7 @@
       "hedef": "harizmsah-memun-b-memun",
       "ad": "Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn",
       "tur": "Hami & Eser İsteyen",
-      "kategori": "saray-hami",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp",
       "ozet": "Ebû Sehl el-Mesîhî, dört kısımlı *Tahkîku emri'l-vebâ'* adlı eserini Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn'un emriyle telif etmiştir.",
       "gas": "GAS VII, 389–390"
@@ -845,103 +845,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Madde (326–327): Biyografi, İbn Sînâ hocalığı, el-Bîrûnî için 12 inceleme, el-Kitâb el-mi'e (19 yazma) ve Dizin'de 6 ek tıp başlığı"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (336–337): K. fî Mebâdi'i'l-hendese; Eklemeler/Dizin (416): R. fî Tahkîki'l-vebâ' Leknev nüshası"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (241): İhtisâr K. el-Mecistî, el-Bîrûnî'ye risale (Tahdîd 170), astronomi şiiri (Chronologie 63) & el-Bîrûnî Teshîlü't-testîh ithafı (269–270)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "III. Cilt Ekleri (389–390, S. 327): Tahkîku emri'l-vebâ' (Şehit Ali 2095) analizi ve Ehû Ebî Sehl el-Mesîhî kimlik tashihi"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok"

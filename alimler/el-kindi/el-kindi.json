@@ -300,49 +300,49 @@
     {
       "konu": "Rüzgâr & Sirkülasyon",
       "oncul": "Aristoteles: Kuru buharlaşma + gök kubbe dönüşü; Theophrastos: Atalet",
-      "kindi": "Ekliptik eğikliği + fiziksel genleşme yasası (sıcaktan soğuğa hava akışı) + yerel topografya",
+      "katki": "Ekliptik eğikliği + fiziksel genleşme yasası (sıcaktan soğuğa hava akışı) + yerel topografya",
       "modern": "George Hadley (1685–1744) & Immanuel Kant (1724–1804)",
       "gas": "GAS VII, 206, 242–244; XIV, 24"
     },
     {
       "konu": "Göğün Mavi Rengi",
       "oncul": "Gerçek renk veya belirsiz atmosferik izlenim",
-      "kindi": "Göğün karanlığı + ışıldayan toz/buhar + bulanık katman kalınlığı/yoğunluğu",
+      "katki": "Göğün karanlığı + ışıldayan toz/buhar + bulanık katman kalınlığı/yoğunluğu",
       "modern": "Leonardo da Vinci, Goethe ve özellikle Ernst Brücke (1819–1892)",
       "gas": "GAS VII, 208, 253–254"
     },
     {
       "konu": "Meddücezir (Gelgit)",
       "oncul": "Aristoteles: Güneş kaynaklı pnömatik etki (deprem kıyası)",
-      "kindi": "Ay hareketinden doğan ısı genleşmesi + dolunay/yeniayda güneşin ek etkisi",
+      "katki": "Ay hareketinden doğan ısı genleşmesi + dolunay/yeniayda güneşin ek etkisi",
       "modern": "R. Grosseteste'ye aktarım; kütleçekimi öncesi boşluksuz tek kozmik model",
       "gas": "GAS VI, 47; VII, 210, 254–256"
     },
     {
       "konu": "Sis Oluşumu",
       "oncul": "Aristoteles: Bulut artığı; Arrian: Bulutun ön aşaması",
-      "kindi": "Rüzgârla yere bastırılan bulut + toprağımsı üst katman + yüksek dağ gözlemi",
+      "katki": "Rüzgârla yere bastırılan bulut + toprağımsı üst katman + yüksek dağ gözlemi",
       "modern": "Meteoroloji tarihinde bilinen en eski ayrıntılı sis teorisi",
       "gas": "GAS VII, 246–247"
     },
     {
       "konu": "Hidroloji",
       "oncul": "Aristoteles (Meteorol. 355 b): Yeraltı sularını reddeder",
-      "kindi": "Yeraltı sularının varlığını ilkece kabul eder",
+      "katki": "Yeraltı sularının varlığını ilkece kabul eder",
       "modern": "Modern hidrojeoloji yaklaşımına öncülük",
       "gas": "GAS VII, 257"
     },
     {
       "konu": "Bileşik İlaç Oranları",
       "oncul": "Galen (belirsiz tasnif); Câbir b. Hayyân (1:3:5:8)",
-      "kindi": "Geometrik dizi kanunu (2:4:8:16) ile nicel posoloji",
+      "katki": "Geometrik dizi kanunu (2:4:8:16) ile nicel posoloji",
       "modern": "Cremonalı Gerhard çevirisiyle Rönesans'a dek Avrupa tıbbı",
       "gas": "GAS III, 216, 244–245"
     },
     {
       "konu": "Gnomonik & Ceyb",
       "oncul": "Batlamyus: Yalnızca 60'lık ceyb ve klasik azimut yöntemi",
-      "kindi": "Azimutu farklı yolla bulur; 60'lık Batlamyus ve 150'lik Hint ceyb'ini birleştirir",
+      "katki": "Azimutu farklı yolla bulur; 60'lık Batlamyus ve 150'lik Hint ceyb'ini birleştirir",
       "modern": "Erken İslam trigonometri ve güneş saati sentezi",
       "gas": "GAS VI, 23–24, 152–153"
     }
@@ -3089,103 +3089,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "Müzik, bilimler tasnifi, dinler tarihi"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Babası İshâk; Prens Ahmed"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "2 Ana Madde (244–247, 375–376)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "er-Râzî reddiyesi, 5 ilke, Hermes"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (255–259) + Cilt III Eki"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (151–155), kırılma, ceyb"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "3 Ana Madde + Takvîmü's-sıhha tashihi"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok (yalnızca İbnü's-Sikkît)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (232), Arap yazısı eleştirisi"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "var",
       "ozet": "Projeksiyon, Harita No. 2, Çin/Marco Polo"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
       "ozet": "Dünya Haritası dizin kaydı"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "ana",
       "ozet": "Harita No. 2 (Oxford Laud. Or. 317)"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "ana",
       "ozet": "Ana Madde (242–243), Batlamyus çevirisi"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "Hadley/Kant, Belhî, Hindistan nüshası"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok (yalnızca Ebû Ömer el-Kindî)"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "A. Bedevî Resâ'il felsefiyye zikri"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok (başka el-Kindî nisbeliler)"

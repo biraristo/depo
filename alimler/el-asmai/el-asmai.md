@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `el-asmai`
-- **Madde Seviyesi / Şablon:** A / filolog-şiir-râvîsi
+- **Madde Seviyesi / Şablon:** A / dil-edebiyat
 - **Lakaplar:** el-Asma‘î (GAS VIII, 71), el-Bâhilî (GAS VIII, 71)
 - **Batı Kaynaklarındaki Adları:** 
 - **Dönem:** Abbasî Dönemi, 2./8. yüzyılın ikinci yarısı – 3./9. yüzyılın başı
@@ -496,19 +496,19 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - Paris 5322 (vr. 228–256, h. 12. yy.) ve 5375 (vr. 21–30, h. 12. yy.) (II, 117'de Tarafe dîvânının yazmaları olarak verilir)
 
 ### 11. Lebîd dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 127; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 127; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, dîvânı düzenleyen filologlar arasında sayılır (İbnü'n-Nedîm 158); günümüze ulaşan tertip eṭ-Ṭûsî'nindir, el-Asma‘î tertibinin akıbeti belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 12. el-A‘şâ Meymûn dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 132; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 132; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, dîvânın düzenleyici ve şârihleri arasında sayılır (İbnü'n-Nedîm 158); R. Geyer, elindeki yazmalardan hareketle küçük dîvânın derleyicisi olarak düşünülebilecek tek kişinin el-Asma‘î olduğu sonucuna varır. Hangi tertibin günümüze ulaştığı el-Asma‘î için belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 13. ‘Urve b. el-Verd dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 142; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 142; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre el-Asma‘î, es-Sükkerî ve İbnü's-Sikkît'in düzenlemeleri vardır; sonuncusu bilinen tek yazmada ulaşmıştır. el-Asma‘î'nin inceleme yazısı muhtemelen İbn Düreyd üzerinden el-Kâlî'ye, oradan İspanya'ya geçmiştir.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -539,13 +539,13 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - GAS'ta belirtilmiyor
 
 ### 18. el-Müsakkib el-‘Abdî dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 189; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 189; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Yazmalara göre filolojik düzenlemeler Ebû ‘Amr eş-Şeybânî, Ebû ‘Ubeyde, el-Asma‘î, el-Ahvel ve başkalarınca yapılmıştır; el-Kâlî dîvânı İbn Düreyd'in yanında okuyup bir nüshasını Kordoba'ya götürmüştür. Günümüze ulaşan yazmaların hangi tertibe ait olduğu el-Asma‘î için belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 19. Selâme b. Cendel dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 192–193; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 192–193; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Yazmalara göre dîvân için Ebû ‘Amr eş-Şeybânî ve el-Asma‘î'nin inceleme yazıları mevcuttur; el-Kâlî'nin İspanya'ya götürdüğü nüsha el-Asma‘î'nin inceleme yazısına dayanıyor olabilir; el-Ahvel'in düzenlemesi günümüze ulaşmıştır. (Madde II, 192'de başlar; XVI, 275–276 sayfayı 193 verir.)
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -557,7 +557,7 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - GAS'ta belirtilmiyor
 
 ### 21. Süheym b. Vesîl dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 203; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 203; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbn Hallikân'ın hâlâ bildiği küçük dîvânının el-Asma‘î, İbnü's-Sikkît ve es-Sükkerî tarafından düzenlendiği belirtilir (İbnü'n-Nedîm 158); hangi tertibin ulaştığı el-Asma‘î için belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -575,7 +575,7 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - GAS'ta belirtilmiyor
 
 ### 24. Bişr b. Ebî Hâzim dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 212; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 212; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, İbnü's-Sikkît ve es-Sükkerî diğer inceleme yazılarını kaleme almıştır (İbnü'n-Nedîm 158); edisyonu yapılmış yazmalar bir başka inceleme yazısından alınmıştır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -590,19 +590,19 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - Cambridge Add. 3193 (vr. 33–65, h. 1285; Browne 427)
 
 ### 26. en-Nemir b. Tevleb dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 222; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 222; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın eleştiri yazılarını el-Asma‘î, İbnü'l-A‘râbî ve es-Sükkerî kaleme almıştır; şerhli düzenlemeyi Muhammed b. Habîb yazmıştır. el-Kâlî muhtemelen dîvânı İbn Düreyd'in yanında okumuştur.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 27. ‘Amr b. Şe's el-Esedî dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 228; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 228; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, İbn Habîb ve es-Sükkerî düzenlemiştir (İbnü'n-Nedîm 158); bir bölümünü el-Kâlî 330/942'de İspanya'ya götürmüştür. Günümüze 9 kasîde ve uzunca fragmanlar (toplam 200 beyit) Müntehe't-taleb V'te (Yale vr. 78a–86) ulaşmıştır; bunların el-Asma‘î tertibiyle ilgisi belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 28. el-Hutay'e dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 237; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 237; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î'nin dîvânı Ebû ‘Amr b. el-‘Alâ'nın önünde okuyan Ebû Hâtim üzerinden anılan inceleme yazısı; günümüze ulaşanlar İbnü's-Sikkît ve es-Sükkerî'nin derlemeleridir.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -614,19 +614,19 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - GAS'ta belirtilmiyor
 
 ### 30. en-Nâbiğa el-Ca‘dî dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 246; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 246; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. 2./8. ve 3./9. yüzyılda dîvân el-Asma‘î, İbnü's-Sikkît, eṭ-Ṭûsî, Sa‘leb, İbnü'l-Enbârî ve es-Sükkerî tarafından düzenlenmiştir; hangi tertibin ulaştığı el-Asma‘î için belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 31. Humeyd b. Sevr dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 248; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 248; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, Ebû ‘Amr eş-Şeybânî, İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir; el-Kâlî dîvânı İbn Zekeriyyâ el-Verrâk'ın bir kopyasından bilmekteydi.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 32. İbn Mukbil dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 249; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 249; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î, İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir; bir tahkik el-Kâlî aracılığıyla İspanya'da biliniyordu.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -650,61 +650,61 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - GAS'ta belirtilmiyor
 
 ### 36. Düreyd b. es-Simme dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 267; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 267; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî düzenlemiştir; el-Kâlî dîvânı İbn Düreyd'in yanında okumuştur; ‘Aynî ve Hizâne artık dîvândan söz etmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 37. Ma‘n b. Evs dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 269; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 269; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı düzenleyen filologlar Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî'dir; el-Kâlî dîvânı 330/942'de Kordoba'ya götürmüş, bu inceleme yazısından 10 varak günümüze ulaşmıştır (Escurial legajo 1921, h. 4. yy.); el-Asma‘î tertibiyle ilgisi belirtilmez.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 38. Kays b. el-Hatîm dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 286; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 286; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın en azından mevcut hali el-Kisâ'î, Ebû ‘Amr eş-Şeybânî, Ebû ‘Ubeyde, el-Asma‘î ve eṭ-Ṭûsî gibi 2./8. yüzyıl filologlarının eleştiri yazılarına dayanır; el-Kâlî'nin götürdüğü tahkikin muhtemelen el-Asma‘î'ninki olduğu belirtilir.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 39. Hassân b. Sâbit dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 291; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 291; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Ebû Hâtim dîvânı el-Asma‘î'nin yanında okumuştur; bu inceleme yazısı muhtemelen İspanya'ya ulaşmıştır; es-Sükkerî'nin günümüze ulaşan şerhi ağırlıklı olarak İbn Habîb'in inceleme yazısına dayanır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 40. el-Hansâ' dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 313; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** İktibas (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 313; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î ve Ebû ‘Amr eş-Şeybânî şiirleri üzerinde çalışmıştır; el-Ahfeş'in şerhi İbnü'l-A‘râbî'ye ve el-Asma‘î'ye dayanır ve eksik biçimde günümüze ulaşmıştır.
 - **Yazma Nüshalar (1):**
   - Kahire, Dâr edeb 570 (104 vr., h. 620; el-Ahfeş'in şerhi, eksik)
 
 ### 41. Humeyd el-Erkat dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 333; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 333; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î, İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir; İbnü'l-Müstevfî (ö. 637/1239) bir nüshasını hâlâ kullanıyordu.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 42. Yezîd b. et-Tasriyye dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 336; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 336; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Başka bir inceleme yazısı el-Asma‘î'ye dayanıyordu; eṭ-Ṭûsî'nin düzenlemesi de anılır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 43. A‘şâ Hamdân dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 345; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 345; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î dîvân üzerine bir inceleme yazısı kaleme almış, Ebü'l-Ferec bu inceleme yazısını hâlâ bilmektedir.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 44. Ebü'l-Esved ed-Du'elî dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 346; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 346; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî düzenlemiştir; günümüze ulaşan inceleme yazısı es-Sükkerî'ye aittir.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 45. Cerîr dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 358; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 358; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın inceleme yazılarından birini bizzat el-Asma‘î kaleme almış, bir diğerini Ebû ‘Amr eş-Şeybânî yazmış, sonraki tahkiklerden birini İbnü's-Sikkît yapmıştır (İbnü'n-Nedîm 158).
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -724,25 +724,25 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - Kahire, Dâr edeb 517 (h. 1289), edeb 1839 (h. 1297), edeb 45 ş (135 vr.)
 
 ### 48. Ru'be dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 368–369; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** İktibas (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 368–369; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Ebû ‘Amr b. el-‘Alâ'nın inceleme yazısı el-Asma‘î tarafından şerh edilmiştir (İbnü'n-Nedîm 158); Ebû Hâtim ve İbn Düreyd üzerinden el-Kâlî'ye ulaşmış, 330/942'de İspanya'ya götürülmüştür; ‘Abdülkâdir el-Bağdâdî el-Asma‘î'nin şerhini kullanmıştır (Hizâne I, 39, 41, IV, 267).
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 49. Ziyâd el-A‘cem dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS IX, 282; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS IX, 282; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Ekler: dîvânını düzenleyen el-Asma‘î (İbn Hacer, İsâbe IV, 199–200); II, 374'e ilave.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 50. Müderris b. Rib‘î dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 386; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 386; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı aralarında el-Asma‘î ve es-Sükkerî'nin de bulunduğu çok sayıda filolog düzenlemiştir (İbnü'n-Nedîm 158); Yâkût dîvânı İbnü'l-Aşşâr'ın (ö. 576/1180) el yazısından biliyordu.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 51. er-Râ‘î dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 388–389; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** İktibas (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 388–389; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvân el-Asma‘î'nin inceleme yazısıyla ya da rivayetiyle el-Bekrî'nin Mu‘cem'inde kullanılmıştır; Ebû Hâtim dîvânı onun yanında okumuştur. Bir inceleme yazısı, belki el-Asma‘î'ninki, h. 5. yüzyılda İspanya'da biliniyordu; sonraki tahkikleri es-Sükkerî, Sa‘leb ve İbnü'l-Enbârî yapmıştır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
@@ -757,25 +757,25 @@ Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin 
   - Berlin, Dahdah 231 bis (201 vr.; şimdi Marburg quart 2046; el-Asma‘î'nin inceleme yazısı)
 
 ### 53. İbn Kays er-Rukayyât dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 418; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** İktibas (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 418; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir (İbnü'n-Nedîm, İngilizce trc. 346); günümüze ulaşan, İbn Habîb'in inceleme yazısıdır (es-Sükkerî rivayeti); şerhte 5 yerde el-Asma‘î anılır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 54. İbn Herme dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 445; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Şüpheli (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 445; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. XVI, 276 listede anar; II'deki maddede (444–445) el-Asma‘î'nin dîvânı düzenlediğine dair kayıt bulunmaz, yalnızca el-Asma‘î ve İbnü'l-A‘râbî'ye göre Hicazlı iyi şairler dizisinin onunla bittiği belirtilir (II, 444).
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 55. Ebû Hayye en-Numeyrî dîvânının el-Asma‘î tertibi
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 465; XVI, 275–276
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 465; XVI, 275–276
 - **İçerik:** el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, es-Sükkerî ve başkaları düzenlemiştir (İbnü'n-Nedîm 158); 50 varak olduğu söylenir (İbnü'n-Nedîm 162); on bir şiiri (yaklaşık 550 beyit) Müntehe't-taleb V'te (Yale vr. 20–37) ulaşmıştır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor
 
 ### 56. K. el-Ağleb derlemesi (20 şiir)
-- **Alan:** Şiir (Dîvân) | **Statü:** Belirsiz | **GAS:** GAS II, 163
+- **Alan:** Şiir (Dîvân) | **Statü:** Kayıp (akıbeti GAS'ta belirtilmiyor) | **GAS:** GAS II, 163
 - **İçerik:** XVI, 275–276 listesinde yoktur. II, 163: el-Asma‘î, el-Ağleb'in yalnızca iki buçuk gerçek şiirini bildiğini (Fuhûle 25) söylemiş, buna karşın başka bir vesileyle yirmi şiirlik bir derleme ortaya koymuş ve recez şiirini en iyi bilenlerden biri olarak anılmıştır.
 - **Yazma Nüshalar (1):**
   - GAS'ta belirtilmiyor

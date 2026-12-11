@@ -58,6 +58,8 @@ Bir gözlemin tarif edilmesi ile doğruluk derecesinin belirlenmesi arasındaki 
 
 ### Rasat aletinde küçük açıların okunması
 
+*Doğrusal bölüntülerle dakika düzeyinde açı okuma*
+
 İbn Sînâ, derecelere ayrılmış bir çember yerine doğrusal bölüntüler kullandı. Bir açıyı dakika düzeyinde güvenle okuyabilmek için daha küçük birimlerin ayırt edilmesi gerektiğini savundu. Cûzecânî’nin tanıklığı bu tasarımı eski cetvellerin düzeltilmesi için yürütülen gözlem programına bağlar.
 
 **Dayanak** — Leiden Or. 184/8’deki risale ve Cûzecânî’nin anlatısı.
@@ -71,6 +73,8 @@ Bir gözlemin tarif edilmesi ile doğruluk derecesinin belirlenmesi arasındaki 
 GAS VI, TR s. 238, PDF s. 254 · GAS VI, TR s. 239, PDF s. 255 · GAS VI, TR s. 240, PDF s. 256 · GAS VI, TR s. 241, PDF s. 257
 
 ### Bağdat ile Cürcân arasındaki boylam farkı
+
+*Ay'ın meridyen geçişlerine dayanan boylam ölçümü*
 
 Bîrûnî’ye göre araştırmayı Kâbûs’un kızı Zerrîn istedi. Ay tutulması gözlemeye elverişli bir yıl olmayınca İbn Sînâ, Ay’ın iki yerin meridyeninden geçişindeki yüksekliklerinden yararlandı. Bağdat ile Cürcân arasındaki boylam farkını 9°20′ buldu. Bîrûnî’nin verdiği değer 10°10′ idi.
 
@@ -86,6 +90,8 @@ GAS X, PDF s. 172 · GAS XIII, TR s. 271, PDF s. 285
 
 ### Bulut, yağmur ve çiyin oluşumu
 
+*Soğuma ve sıkışma: yoğuşmanın iki etkeni*
+
 Nemli buhar yağmurun maddesidir. İbn Sînâ yoğuşmayı başlatabilen iki etkeni, soğuma ve sıkışmayı, birbirinden ayırır. Rüzgârın buharı bir yamaca bastırması ile yüksek bölgede soğuması aynı sonuca farklı koşullarda yol açabilir. Çiy için başlangıç noktası olarak yeryüzüne yakın buharı ele alır.
 
 **Dayanak** — Şifâ’nın tabîiyyât bölümü ve kısa meteoroloji risalesi.
@@ -99,6 +105,8 @@ Nemli buhar yağmurun maddesidir. İbn Sînâ yoğuşmayı başlatabilen iki etk
 GAS VII, TR s. 255, PDF s. 275 · GAS VII, TR s. 256, PDF s. 276
 
 ### Depremi yer bilimleri içinde ele almak
+
+*Yer altında sıkışan maddelerin hareketiyle deprem açıklaması*
 
 Şifâ’da deprem, yeryüzünün içinden kaynaklanan değişimler arasında yer alır. Yer altında sıkışan ve basınç uygulayan maddelerin hareketi açıklamanın parçasıdır. Yeraltı suyunun varlığını kabul etmesi de Aristoteles ile arasındaki önemli ayrımlardan biridir.
 
@@ -114,6 +122,8 @@ GAS VII, TR s. 261, PDF s. 281
 
 ### Metallerin türsel dönüşümü
 
+*Eritme ile tür değişimi arasındaki ayrım*
+
 Eritme, metalin görünüşünü veya ona karışan maddeleri değiştirebilir. İbn Sînâ için bir türün başka bir türe dönüşmesi, onu meydana getiren bileşimin çözülüp başka bir oranda kurulmasını gerektirir. Tartışma simyacıların yazılarının ona izafe edilmesiyle karmaşıklaşmıştır. Şifâ’da kükürt-cıva öğretisini kabul eder. Bir taklidin deneyimli gözlemciyi bile yanıltabileceğini belirtir. Dolayısıyla görünüşte benzerlik, bileşimin değiştiğini kanıtlamaz.
 
 **Dayanak** — Şifâ ile Arapçası bilinen Mestûru ilmi’s-san‘a hakkında Sezgin’in karşılaştırması.
@@ -127,6 +137,8 @@ Eritme, metalin görünüşünü veya ona karışan maddeleri değiştirebilir. 
 GAS IV, TR s. 9, PDF s. 23 · GAS IV, TR s. 10, PDF s. 24
 
 ### Tıbbın nazarî ve amelî bilgisi
+
+*Kânûn girişindeki tıp tanımı ve bilgi–uygulama ilişkisi*
 
 Kânûn’un girişindeki tıp tanımı, hekimliğin bilgi ve uygulamayla ilişkisini tartışan yazarlar için başvuru noktasıdır. Sezgin bu metni aktarırken bilmek ile yapmak ve araştırmacı ile uygulayıcı hekim arasındaki ayrımların sonraki yorumlarda nasıl okunduğunu inceler. Sezgin’in aktardığı yorumda kuramsal ve uygulamalı kısımların ikisi de bilgidir. Biri ilkeleri, öteki bir müdahalenin nasıl yapılacağını bilmeyi kapsar.
 
@@ -142,6 +154,8 @@ GAS III, TR s. 9, PDF s. 31 · GAS III, TR s. 10, PDF s. 32
 
 ### Karın dağlarda kalışı ve yükseklik
 
+*Yükseklik, soğuk hava ve güneş ışınlarının etkisi*
+
 İbn Sînâ, yüksek zirvelerde kar ve nemin neden ovadan uzun süre kaldığını sorar. Yüksekte havanın daha soğuk oluşunu ve güneş ışınlarının dağı ovadaki kadar ısıtmamasını birlikte değerlendirir.
 
 **Dayanak** — Şifâ’nın kar bahsi
@@ -155,6 +169,8 @@ GAS III, TR s. 9, PDF s. 31 · GAS III, TR s. 10, PDF s. 32
 GAS VII, TR s. 257, PDF s. 277
 
 ### Dolunun bulut içinde ve farklı yüksekliklerde oluşması
+
+*Damlaların donması ve soğuk rüzgârın bulutu sıkıştırması*
 
 Damlaların buluttan çıkarken de donabileceğini söyler. Soğuk rüzgârın sıcak bulutu sıkıştırdığı bir olayı gözlediğini bildirir. Kuru buz tanelerinin kolayca birbirine yapışmamasını, doluyu küçük parçaların havada topaklanmasıyla açıklayan görüşe itiraz olarak kullanır.
 
@@ -170,6 +186,8 @@ GAS VII, TR s. 257, PDF s. 277
 
 ### Sisin hareketinden hava değişimini okumak
 
+*Alçalan ve yükselen sisin hava durumu göstergesi olarak ayrımı*
+
 Sisin ve bulutun maddesini ortak, kıvamlarını farklı sayar. Yağmur sonrasında alçalan sis ile dağılmadan yükselen sisi ayırır. İlkini havanın açılmasına, ikincisini yaklaşan yağmura işaret sayar.
 
 **Dayanak** — Şifâ’nın sis bahsi
@@ -183,6 +201,8 @@ Sisin ve bulutun maddesini ortak, kıvamlarını farklı sayar. Yağmur sonrası
 GAS VII, TR s. 258, PDF s. 278
 
 ### Rüzgârın maddesi, yön değiştirmesi ve genleşme
+
+*Buharın yükselmesi, soğuması ve saptırılmasıyla rüzgâr oluşumu*
 
 Üst katmana yükselen buharın soğuyarak inmesi, üstteki hava tarafından saptırılması ve alçakta başka bir akımla karşılaşması için ayrı açıklamalar kurar. Isınan havanın genleştiği bir bölgeye komşu havanın akabileceğini de kabul eder.
 
@@ -198,6 +218,8 @@ GAS VII, TR s. 258, PDF s. 278 · GAS VII, TR s. 259, PDF s. 279
 
 ### Gök gürültüsü, şimşek ve yıldırımın nedenleri
 
+*Buluttan madde çıkışı, sürtünme ve ısınmayla ses ve ışık*
+
 Buluttaki maddenin şiddetle dışarı çıkmasını sesin, sürtünme ve sıkışmayla ısınmasını ışığın kaynağı sayar. Tutuşmuş maddenin bulutta sönmesinin de ses çıkarabileceğini düşünür. Yere ulaşan daha yoğun maddeyi yıldırım diye tanımlar.
 
 **Dayanak** — Şifâ’daki fırtına açıklaması
@@ -211,6 +233,8 @@ Buluttaki maddenin şiddetle dışarı çıkmasını sesin, sürtünme ve sıkı
 GAS VII, TR s. 260, PDF s. 280
 
 ### Yıldız kaymaları, göktaşları ve kuyrukluyıldızlar
+
+*Üst havada tutuşan madde miktarı ile ışığın süresi*
 
 Üst havada tutuşan maddenin miktarıyla ışığın görünme süresi arasında bağ kurar. Soğuğun dumanı sıkıştırması ve hızla aşağı itilen maddenin sürtünmeyle tutuşması ihtimallerini karşılaştırır. Kuyrukluyıldız bahsinde de yanma üzerinde durur.
 
@@ -226,6 +250,8 @@ GAS VII, TR s. 260, PDF s. 280 · GAS VII, TR s. 261, PDF s. 281
 
 ### Yeraltı suyunun yer bilimleri içindeki yeri
 
+*Yeraltı suyunun yeryüzü içi olaylar arasında sınıflandırılması*
+
 Yeraltında su bulunmasını kabul eder ve konuyu yeryüzünün içinde gerçekleşen olaylar arasına yerleştirir. Sezgin bu tercih ile deprem bahsinin meteorolojiden ayrılması arasında bağ kurar.
 
 **Dayanak** — Şifâ’nın yeryüzüne ilişkin tabiat bahisleri
@@ -239,6 +265,8 @@ Yeraltında su bulunmasını kabul eder ve konuyu yeryüzünün içinde gerçekl
 GAS VII, TR s. 261, PDF s. 281 · GAS VII, PDF s. 203
 
 ### Gökkuşağının yerini bulutun önündeki pusta aramak
+
+*İnce pus, düz yüzeylerde yansıma ve üç renk*
 
 Gökkuşağını taşıyan ortamı ince pus olarak belirler. Düz yüzeylerde yansımayı esas alır, üç renk ayırt eder ve gözlemlerinin bu açıklamaya ne ölçüde uyduğunu tartışır.
 
@@ -254,6 +282,8 @@ GAS VII, TR s. 262, PDF s. 282 · GAS VII, TR s. 249, PDF s. 269 · GAS VII, TR 
 
 ### Paralaks üzerine on önerme ve gözlemle cetvelleri sınama
 
+*Cûzecânî'nin bildirdiği paralaks önermeleri ve Hemedan gözlemleri*
+
 Cûzecânî, hocasının Şifâ’daki astronomi metnine paralaks üzerine on önerme eklediğini bildirir. Hemedan’da gök cetvellerindeki eksikleri gidermeye yönelik rasat programı da eski parametreleri yeni gözlemlerle karşılaştırma amacını taşır.
 
 **Dayanak** — Cûzecânî’nin tanıklığı ve Şifâ’nın astronomi bölümü
@@ -267,6 +297,8 @@ Cûzecânî, hocasının Şifâ’daki astronomi metnine paralaks üzerine on ö
 GAS VI, TR s. 238, PDF s. 254 · GAS VI, TR s. 239, PDF s. 255
 
 ### Venüs’ün Güneş önünden geçişine ilişkin gözlem kaydı
+
+*Mecistî çalışmasında bildirilen Venüs geçişi*
 
 Sezgin, İbn Sînâ’nın kendi Mecistî çalışmasında Venüs’ün Güneş’in önünden geçtiğini gördüğünü bildirdiğini kaydeder. Gözlemin kaynağı bizzat müellifin anlatımıdır.
 
@@ -282,6 +314,8 @@ GAS VI, TR s. 239, PDF s. 255
 
 ### Yön, doğal yer ve ağır cisimlerin merkeze hareketi
 
+*Yönün cisme göre tanımı ve merkez anlayışı*
+
 Yönü bir cisme göre tanımlar. Derin bir kuyuya bırakılan taş ile yeryüzünün farklı yanlarında duran canlıları aynı merkez anlayışıyla açıklar. Bu örneklerle Dünya’nın merkezde kalması arasında bağ kurar.
 
 **Dayanak** — Dünya’nın konumu üzerine risalenin on bölümü
@@ -295,6 +329,8 @@ Yönü bir cisme göre tanımlar. Derin bir kuyuya bırakılan taş ile yeryüz�
 GAS VI, TR s. 240, PDF s. 256
 
 ### Astrolojik hükümlerin kanıtını sorgulamak
+
+*Gezegen konumlarından hüküm çıkarmanın tahmine dayalılığı*
 
 Gezegen konumlarından ülkelere veya insanlara ilişkin hükümler çıkarmayı tahmine dayalı bir işlem olarak inceler. Bir hükmün Batlamyus gibi yetkin bir astronoma ait olmasının o hükmü kanıtlamaya yetmediğini savunur.
 
@@ -310,6 +346,8 @@ GAS VII, PDF s. 45
 
 ### Öklid geometrisini sözlü öğretime uygun düzenlemek
 
+*Önermeleri gerekli ispatla eşleştiren geometri özeti*
+
 Şifâ için hazırladığı özette düzlem geometrisinin önermelerini doğrudan gerekli ispatla eşleştirir. Problemlerde neyin inşa edileceğini baştan bildirir. Burhân ve Safsata kitapları ise hilallerin kareleştirilmesi çevresindeki geometrik örneklerin mantıktaki kullanımına tanıklık eder.
 
 **Dayanak** — Cûzecânî’nin kaydı ve Lokotsch’un karşılaştırması
@@ -323,6 +361,8 @@ GAS VII, PDF s. 45
 GAS V, TR s. 97, PDF s. 117 · GAS V, TR s. 69, PDF s. 89
 
 ### Görme kuramının eleştirisi ve göz bebeği belirtisinin aktarımı
+
+*Galenik görme kuramının reddi ve klinik belirtinin aktarımı*
 
 Galenik görme kuramını açıkça reddeder. Klinik belirti konusunda ise bir göz kapatılınca diğer göz bebeğinde görülen değişimi Galen’den aktarır. Bu iki kayıt, aynı otoriteye kuramsal ve klinik konularda farklı yaklaşabildiğini gösterir.
 
@@ -338,6 +378,8 @@ GAS III, TR s. 242, PDF s. 264 · GAS III, TR s. 290, PDF s. 312
 
 ### Kânûn’da eski ilaç bilgisinin korunması ve tıbbî öğretim
 
+*Kânûn'un beşinci kitabında korunan eski bileşik ilaç formülü*
+
 Kânûn’un beşinci kitabı, adı en-Nadr’a bağlanan eski bir bileşik ilacın formülünü muhafaza eder. Sezgin başka yerlerde Kriton ve Rufus’la ilgili metinlerin izlerini de Kânûn üzerinden sürer. Huneyn’in soru-cevap biçimindeki tıp kitabına yazdığı şerh öğretim faaliyetinin ayrı bir tanığıdır.
 
 **Dayanak** — Kânûn ve Huneyn’in Mesâil’ine yazılan şerh
@@ -351,6 +393,8 @@ Kânûn’un beşinci kitabı, adı en-Nadr’a bağlanan eski bir bileşik ilac
 GAS III, TR s. 4, PDF s. 26 · GAS III, TR s. 54, PDF s. 76 · GAS III, TR s. 165, PDF s. 187 · GAS III, TR s. 219, PDF s. 241
 
 ### Bîrûnî ile yazışmalarda fizik sorularının tartışılması
+
+*Yer ve gök fiziğine dair karşılıklı soru ve itirazlar*
 
 Üç grup soru ve cevap, yer ve gök fiziğine ilişkin karşılıklı itirazların izlenmesini sağlar. Işıma ve ısınma ilişkisi bu tartışmanın örneklerindendir. Aynı yazışma matematiksel büyüklüklerin ölçülebilirliği tartışmasının da kaynağıdır (V, PDF s. 353).
 
@@ -366,6 +410,8 @@ GAS VII, TR s. 251, PDF s. 271 · GAS VII, TR s. 253, PDF s. 273
 
 ### Şifâ ve Necât’ta bilimleri farklı ayrıntı düzeylerinde sunmak
 
+*Aynı bilginin geniş ve kısa anlatımları*
+
 Aynı astronomi bilgisini geniş bir düzenleme ve daha kısa bir anlatım hâlinde kurar. Ayrıntılı araştırmalar için Levâhik’e işaret eder. Aritmetik kitabının Cûzecânî’nin muhtasarında izlenebilmesi, bu öğretim faaliyetinin bir başka örneğidir.
 
 **Dayanak** — Şifâ, Necât ve aritmetik muhtasarı
@@ -379,6 +425,8 @@ Aynı astronomi bilgisini geniş bir düzenleme ve daha kısa bir anlatım hâli
 GAS VI, TR s. 237, PDF s. 253 · GAS VI, TR s. 239, PDF s. 255 · GAS VI, TR s. 242, PDF s. 258
 
 ### On akıl dizgesinin kozmolojideki yeri
+
+*Sezgin'in Câbir külliyatını tarihlendirmede kullandığı ölçüt*
 
 Sezgin, Câbir külliyatındaki bilim anlayışını tarihlendirirken on akıl dizgesini bir karşılaştırma ölçütü olarak kullanır. Bu dizgenin Fârâbî’de belirdiğini ve İbn Sînâ’dan itibaren felsefî kozmolojilerin yerleşik bir parçası hâline geldiğini kaydeder.
 
@@ -394,6 +442,8 @@ GAS IV, TR s. 205, PDF s. 219
 
 ### Şiir seçkisi, güç beyitlerin açıklanması ve aşk risalesi
 
+*İbnü'r-Rûmî seçkisi ve aşk risalesi*
+
 İbnü’r-Rûmî’nin şiirlerinden seçtiği örneklerin güç yerlerini açıkladığı rivayet edilir. Aşk üzerine risalesi de Sezgin’in klasik şiir araştırmalarında karşılaştırmaya konu ettiği metinlerdendir.
 
 **Dayanak** — Keşfü’z-zunûn üzerinden seçki kaydı ve aşk risalesi hakkında inceleme
@@ -407,6 +457,8 @@ GAS IV, TR s. 205, PDF s. 219
 GAS II, TR s. 576, PDF s. 592 · GAS II, TR s. 649, PDF s. 665
 
 ### Koruyucu hekimlik bilgisinin Farsçaya aktarılması
+
+*Teyâzuk kasidesinin İbn Sînâ'ya nispet edilen Farsça tercümesi*
 
 Sezgin, Teyâzuk’un sağlığın korunmasına ilişkin Arapça kasidesinin İbn Sînâ’ya nispet edilen Farsça tercümesiyle birlikte Bankipore’da kayıtlı olduğunu bildirir. Aynı kasidenin Âdil Şîrâzî tarafından yapılan Farsça tercümesini ayrı bir nüsha kaydıyla verir. Böylece bir tıp metninin farklı çevirilerle dolaşıma girdiği izlenebilir.
 
@@ -513,7 +565,7 @@ GAS VI, TR s. 239, PDF s. 255
 
 ### 5. el-Mecistî (Şifâ’nın matematik bölümü)
 
-Astronomi · Ansiklopedi bölümü
+Astronomi · Mevcut (Ansiklopedi bölümü)
 
 Batlamyus’un anlatımını izleyen bölüm, hesap ayrıntılarının bir kısmını kısaltır. Cûzecânî’ye göre paralaks konusunda on önerme eklenmiştir.
 
@@ -523,7 +575,7 @@ GAS VI, TR s. 239, PDF s. 255
 
 ### 6. el-Mecistî (Necât’ın matematik bölümü)
 
-Astronomi · Ansiklopedi bölümü
+Astronomi · Mevcut (Ansiklopedi bölümü)
 
 Almagest’in daha kısa anlatımı. Sezgin yazmalar için Mehdevî’nin 236. sayfasına gönderir.
 
@@ -563,7 +615,7 @@ GAS VI, TR s. 241, PDF s. 257
 
 ### 10. Makâle fî Keyfiyyeti’r-rasad ve mutâbakatihî mea’l-ilmi’t-tabîî
 
-Astronomi · Kaynaklarda anılan
+Astronomi · Kayıp (Kaynaklarda anılan)
 
 Rasat usulünün fizik bilgisiyle uyumunu konu alır. Sezgin’in kaynağı İbn Ebî Usaybia II, 19’dur.
 
@@ -571,7 +623,7 @@ GAS VI, TR s. 241, PDF s. 257
 
 ### 11. Kitâbü’l-Ersâdi’l-külliyye
 
-Astronomi · Kaynaklarda anılan
+Astronomi · Kayıp (Kaynaklarda anılan)
 
 Cürcân’da Ebû Muhammed eş-Şîrâzî için yazılan çalışma. Türkçe baskı başlığı el-Erşâdu’l-külliyye biçiminde verir.
 
@@ -579,7 +631,7 @@ GAS VI, TR s. 241, PDF s. 257
 
 ### 12. Makâle fî Havâssi hatti’l-istivâ
 
-Matematiksel coğrafya · Kaynaklarda anılan
+Matematiksel coğrafya · Kayıp (Kaynaklarda anılan)
 
 Ekvator çizgisinin özelliklerine ayrılmıştır. İbn Ebî Usaybia II, 19 üzerinden belgelenir.
 
@@ -587,7 +639,7 @@ GAS VI, TR s. 241, PDF s. 257
 
 ### 13. Ma‘rifetü terkîbi’l-eflâk
 
-Astronomi · Kaynaklarda anılan
+Astronomi · Kayıp (Kaynaklarda anılan)
 
 Gök kürelerinin kuruluşuna dair eser. Başlığın tanığı Cûzecânî’nin Muhtasaru’l-Arismâtîkî’sidir.
 
@@ -595,7 +647,7 @@ GAS VI, TR s. 241, PDF s. 257
 
 ### 14. er-Risâletü’l-Alâiyye
 
-Felsefe · Kaynaklarda anılan
+Felsefe · Kayıp (Kaynaklarda anılan)
 
 Cûzecânî’nin eserin son şeklini almasındaki rolü, öğrenciye ayrılan maddede belirtilir.
 
@@ -603,7 +655,7 @@ GAS VI, TR s. 241, PDF s. 257
 
 ### 15. el-Levâhik
 
-Matematiksel bilimler · Müellifin göndermesi
+Matematiksel bilimler · Kayıp (Müellifin göndermesi)
 
 İbn Sînâ, Şifâ’daki astronomi bölümünün girişinde ayrıntılı araştırmalar için bu eklere başvurur.
 
@@ -611,7 +663,7 @@ GAS VI, TR s. 239, PDF s. 255
 
 ### 16. Muhtasaru Uklîdis
 
-Geometri · Şifâ’ya alınan metin
+Geometri · Mevcut (Şifâ’ya alınan metin)
 
 Cûzecânî’nin bildirdiğine göre sonradan Şifâ’ya giren Elementler özeti. K. Lokotsch özellikle düzlem geometrisi kitaplarını incelemiştir.
 
@@ -631,7 +683,7 @@ GAS VII, PDF s. 283
 
 ### 18. el-Meâdin ve’l-âsârü’l-ulviyye (Şifâ, tabîiyyât)
 
-Yer bilimleri ve meteoroloji · Ansiklopedi bölümü
+Yer bilimleri ve meteoroloji · Mevcut (Ansiklopedi bölümü)
 
 Bulut, rüzgâr, gök gürültüsü, optik olaylar ve kuyrukluyıldızlar gibi konular alt bölümler hâlinde işlenir.
 
@@ -653,7 +705,7 @@ GAS VII, PDF s. 45
 
 ### 20. Risâle fî Mestûri ilmi’s-san‘a
 
-Simya tarihi · Nispeti tartışmalı
+Simya tarihi · Şüpheli (Nispeti tartışmalı)
 
 Arapça aslı bulunan risale hem simya taraftarlarının hem de karşıtlarının delillerini tartışır. Aidiyeti hakkındaki görüş ayrılığı Sezgin tarafından incelenir.
 
@@ -663,7 +715,7 @@ GAS IV, TR s. 10, PDF s. 24
 
 ### 21. Huneyn’in el-Mesâil’ine şerh
 
-Tıp · Yazmaları bildirilen
+Tıp · Mevcut (Yazmaları bildirilen)
 
 Huneyn’in kitabının şerhleri arasında ilk sırada verilir. Anawati 144, Mehdevî 110 ve MIDEO III, 383’e gönderme vardır.
 
@@ -671,7 +723,7 @@ GAS III, TR s. 219, PDF s. 241
 
 ### 22. Manzûmü’l-kadâye’l-İbukrâtıyye
 
-Tıp · Muhtemel nispet
+Tıp · Şüpheli (Muhtemel nispet)
 
 Hipokrat’a ilişkin manzum metnin İbn Sînâ’ya aidiyeti muhtemel görülür.
 
@@ -691,7 +743,7 @@ GAS III, TR s. 181, PDF s. 203
 
 ### 24. Galen’in Fî Hısbi’l-beden’inin düzenlemesi veya tercümesi
 
-Tıp ve tercüme · Nispeti ve metin türü tartışmalı
+Tıp ve tercüme · Şüpheli (Nispeti ve metin türü tartışmalı)
 
 Yazmanın İbn Sînâ’nın çevirisini içerdiği rivayet edilir. Sezgin bunun bir düzenleme olabileceğini sorar.
 
@@ -711,7 +763,7 @@ GAS II, TR s. 649, PDF s. 665
 
 ### 26. İbnü’r-Rûmî şiirlerinden seçki ve açıklamalar
 
-Şiir · Rivayet; başlık belirtilmemiş
+Şiir · Kayıp (Rivayet; başlık belirtilmemiş)
 
 Seçki yaptığı ve zor yerleri açıkladığı Keşfü’z-zunûn’a dayanılarak aktarılır. Sayfadaki dîvan yazmaları şairin dîvanına aittir.
 
@@ -719,7 +771,7 @@ GAS II, TR s. 576, PDF s. 592
 
 ### 27. Bîrûnî ile soru-cevap yazışmaları, 1. makale
 
-Doğa felsefesi · Yazışma
+Doğa felsefesi · Mevcut (Yazışma)
 
 Sezgin yazışmaların bu parçasında 17 mesele sayar. Karşılıklı sorular, cevaplar ve itirazlar iki âlimin tartışması içinde okunur.
 
@@ -729,7 +781,7 @@ GAS VII, TR s. 253, PDF s. 273
 
 ### 28. Bîrûnî ile soru-cevap yazışmaları, 2. makale
 
-Doğa felsefesi · Yazışma
+Doğa felsefesi · Mevcut (Yazışma)
 
 Sezgin yazışmaların bu parçasında 10 mesele sayar. Karşılıklı sorular, cevaplar ve itirazlar iki âlimin tartışması içinde okunur.
 
@@ -739,7 +791,7 @@ GAS VII, TR s. 253, PDF s. 273
 
 ### 29. Bîrûnî ile soru-cevap yazışmaları, 3. makale
 
-Doğa felsefesi · Yazışma
+Doğa felsefesi · Mevcut (Yazışma)
 
 Sezgin yazışmaların bu parçasında 8 mesele sayar. Karşılıklı sorular, cevaplar ve itirazlar iki âlimin tartışması içinde okunur.
 
@@ -749,7 +801,7 @@ GAS VII, TR s. 253, PDF s. 273
 
 ### 30. Cürcân ile Bağdat’ın boylam farkına dair risale
 
-Matematiksel coğrafya · Dolaylı aktarım
+Matematiksel coğrafya · İktibas (Dolaylı aktarım)
 
 Bîrûnî, Zerrîn’in isteği üzerine yapılan ölçümü anlatırken İbn Sînâ’nın risalesine dayanır. Başlık burada içeriği tanıtır.
 
@@ -757,7 +809,7 @@ GAS X, PDF s. 172
 
 ### 31. Kitâbü’l-Arismâtîkî
 
-Aritmetik · Muhtasarı belgelenen
+Aritmetik · İktibas (Muhtasarı belgelenen)
 
 Cûzecânî’nin muhtasarı üzerinden de izlenir. Kahire, Tal‘at riyâd. 118, vr. 69–86, H. 1075 kaydı öğrencinin muhtasarına aittir.
 
@@ -765,7 +817,7 @@ GAS VI, TR s. 242, PDF s. 258
 
 ### 32. el-Burhân (Şifâ, mantık)
 
-Mantık ve matematik tarihi · Ansiklopedi bölümü
+Mantık ve matematik tarihi · Mevcut (Ansiklopedi bölümü)
 
 Hilaller ve geometrik ispatlarla ilgili Aristotelesçi malzeme için V. mantık kitabının neşrine başvurulur.
 
@@ -775,7 +827,7 @@ GAS V, TR s. 69, PDF s. 89
 
 ### 33. es-Safsata (Şifâ, mantık)
 
-Mantık ve matematik tarihi · Ansiklopedi bölümü
+Mantık ve matematik tarihi · Mevcut (Ansiklopedi bölümü)
 
 Geometrik örneklerin mantık kitaplarındaki aktarımına ikinci tanıktır.
 

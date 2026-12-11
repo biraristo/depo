@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `ebubekir-er-razi`
-- **Madde Seviyesi / Şablon:** A / hekim-filozof
+- **Madde Seviyesi / Şablon:** A / polimat
 - **Lakaplar:** İkinci Galen (muasırlarının nazarında)
 - **Batı Kaynaklarındaki Adları:** Rhazes, Rasis, Abubetrus (Opera parva Abubetri)
 - **Dönem:** Abbasî Dönemi (Rey'de Prens Mansûr b. İshâk b. Ahmed b. Esed'in idaresi)

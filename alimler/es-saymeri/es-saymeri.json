@@ -226,28 +226,28 @@
       "konu": "Doksografik Astroloji Sentezi",
       "oncul": "Ayrı ayrı dolaşan Yunanca (Dorotheos, Valens, Teukros, Antiochos), Orta İran (Büzürcmihr), Hintçe (Arsâ, Cünnah) ve erken Arapça (Mâşâ’allâh, el-Hasan b. Sehl) risale ve fragmanlar",
       "katki": "K. Aslu'l-usûl'de bu çokkültürlü mirası matematiksel astroloji çerçevesinde derleyerek Mâşâ’allâh'ın K. fî Kıyâmi'l-hulefâ’sını bütünüyle ve çok sayıda kayıp kaynağı fragmanlarıyla muhafaza etmesi",
-      "sonraki": "22 yazma nüshayla geniş bir coğrafyada korunması ve modern bilim tarihinde (Kennedy & Pingree 1971) İslam astroloji tarihinin ana kaynaklarından biri hâline gelmesi",
+      "modern": "22 yazma nüshayla geniş bir coğrafyada korunması ve modern bilim tarihinde (Kennedy & Pingree 1971) İslam astroloji tarihinin ana kaynaklarından biri hâline gelmesi",
       "gas": "GAS VII, 18, 31, 38, 93–94, 104, 123, 137, 152–153"
     },
     {
       "konu": "Matematiksel Hesap ve Zîc Temelli Yıldızbilimi",
       "oncul": "Yalnızca kehanet veya edebiyat odaklı popüler astroloji yaklaşımları",
       "katki": "Matematikle derinlemesine ilgilenerek K. fi'l-Hisâbi'n-nücûmî ve Bursa Genel 2012/4'te 43–45. bölümleri korunan müstakil ez-Zîc cetvellerini ortaya koyması",
-      "sonraki": "İbnü'n-Nedîm (s. 278), Suter (s. 30–31) ve Sezgin'in GAS V Matematik cildinde müstakil yer verilmesi",
+      "modern": "İbnü'n-Nedîm (s. 278), Suter (s. 30–31) ve Sezgin'in GAS V Matematik cildinde müstakil yer verilmesi",
       "gas": "GAS V, 262"
     },
     {
       "konu": "Meslekî ve İlmî Reddiye Geleneği",
       "oncul": "Bağdat saray çevresindeki astroloji, tıp ve kimya pratikleri",
       "katki": "Astrologlara (er-Reddü ‘ale'l-müneccimîn), hekimlere (er-Reddü ‘ale'l-mütetabbibîn) ve eczacı Ebû Mîhâ’îl eş-Şaydenânî'ye (fi'l-kîmiyâ’) karşı müstakil eleştirel reddiyeler yazması",
-      "sonraki": "İbnü'n-Nedîm ve Yâkût listeleri üzerinden 3./9. yüzyıl bilimsel polemik literatürünün belgelenmesi",
+      "modern": "İbnü'n-Nedîm ve Yâkût listeleri üzerinden 3./9. yüzyıl bilimsel polemik literatürünün belgelenmesi",
       "gas": "GAS VII, 152; XVII Dizin PDF 430–431"
     },
     {
       "konu": "Nükteci ve Parodik Hiciv Edebiyatı",
       "oncul": "Klasik Abbâsî hiciv ve nedîmlik geleneği",
       "katki": "el-Mütevekkil ve el-Mu‘temid saraylarında zarif ve nükteci bir hiciv-mizah külliyatı (K. es-Sukalâ’, K. Hendesetü'l-‘akl, K. Fadl es-süllem ‘ale'd-derece vb.) üretmesi",
-      "sonraki": "Alî b. Muhammed b. eş-Şâh et-Tâhirî'nin (ö. ~325/936) es-Saymerî üslubunu doğrudan taklit etmesi ve el-Hemedânî'nin Makâmât'ında anılması",
+      "modern": "Alî b. Muhammed b. eş-Şâh et-Tâhirî'nin (ö. ~325/936) es-Saymerî üslubunu doğrudan taklit etmesi ve el-Hemedânî'nin Makâmât'ında anılması",
       "gas": "GAS XVI, 466; XVII, 93–94, 127"
     }
   ],
@@ -275,7 +275,7 @@
       "hedef": "ibnul-hasib",
       "ad": "İbnü'l-Hasîb (Ebû Bekr el-Hasan b. Ebî el-Hasîb el-Kûfî)",
       "tur": "Çağdaşı & İlmî Muhatabı / Alıntılayıcısı",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Astroloji (Mevâlîd)",
       "ozet": "Kûfeli astrologdur. es-Saymerî H. 230 (844–845) yılında kendisini ziyaret etmiş ('Kâle hadara ‘indî Ebü'l-‘Anbes seneti 230', Hamidiye 856, 60a; Fatih 5411, 137a; ayrıca Bâri‘ 210b); İbnü'l-Hasîb de K. el-Mevâlîd'inde (Hamidiye 856, vr. 16b, 55b, 61b) es-Saymerî'yi alıntılamıştır.",
       "gas": "GAS VII, 122–124, 152 dn. 2"
@@ -293,7 +293,7 @@
       "hedef": "ibnul-bazyar",
       "ad": "İbnü'l-Bâzyâr",
       "tur": "Çağdaş Çevre (Karşılaştırmalı Astroloji)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astroloji",
       "ozet": "Ebû Ma‘şer'in öğrencisidir; Sezgin, Ebû Ma‘şer'in bazı yazılarının kendisinden genç çağdaşı es-Saymerî, öğrencisi İbnü'l-Bâzyâr ve başka haleflerinin yazılarıyla ilişkisinin incelenmesi gerektiğini vurgular.",
       "gas": "GAS VII, 142"
@@ -1256,103 +1256,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Ana âlim için kayıt yok; yalnızca adaşlar Hüseyn b. Alî es-Saymerî (411, 433) ve Muhammed b. Umer es-Saymerî (624) ayrıştırıldı"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (262): K. fi'l-Hisâbi'n-nücûmî & ez-Zîc (bölüm 43–45, Bursa 2012/4) ve 4 dizin kaydı"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Madde (152–153), Doksografik Kaynaklar (18), 11+ alıntı kaydı (31, 38, 93–94, 104, 122–124, 137, 142, 147) & 12 dizin kaydı"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Ana âlim için kayıt yok; yalnızca adaş Ebü'l-Hasan es-Saymerî el-mütekellim (104–105, İbn Düreyd ruk‘ası) ayrıştırıldı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "Bedîüzzamân el-Hemedânî Makâmât'ında es-Saymerî sahnesi (466; vefat baskı hatası: 275/388)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Madde (93–94, s. 94 gövde taramada eksik), Alî b. Muhammed b. eş-Şâh taklidi (127) & 22+ dizin kaydı; adaş Ebü'l-Feth es-Saymerî (191) ayrıştırıldı"

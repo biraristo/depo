@@ -211,35 +211,35 @@
       "konu": "Zooloji ve Veterinerliğin Bilim Tasnifindeki Konumu",
       "oncul": "Araplarda zoolojik malzemenin filolojik eserlerde dağınık biçimde işlenmesi; el-Fârâbî'de zoolojinin (el-hayevân) tabiat bilimleri altında yer alması",
       "katki": "Ansiklopedide ‘ilmü'l-hayevân ve el-baytara bağımsız birer bilim dalı olarak sayıldı; 22. risalede hayvan psikolojisi ve bitki–hayvan–insan sürekliliği sistematikleştirildi",
-      "sonraki": "Dieterici'nin 1858 çalışmasından itibaren Arap tabiat bilimleri ve hayvan psikolojisi tarihinin başlıca kaynaklarından biri oldu",
+      "modern": "Dieterici'nin 1858 çalışmasından itibaren Arap tabiat bilimleri ve hayvan psikolojisi tarihinin başlıca kaynaklarından biri oldu",
       "gas": "GAS III, 343, 379–380"
     },
     {
       "konu": "Botanik Tasvir Yöntemi",
       "oncul": "Önceki botanik literatürü ve genel bitki bilgileri",
       "katki": "21. ve 52. yazılarda bitkilere yedi yaratıcı kuvvet atfedilip hurma ağacının döllenmesi, fideden köke ve gövde anatomisine kadar monografik tasviri yapıldı",
-      "sonraki": "M. Möbius (1937) tarafından botaniğe tamamen yeni bir tasvir şekli getiren yaklaşım olarak değerlendirildi",
+      "modern": "M. Möbius (1937) tarafından botaniğe tamamen yeni bir tasvir şekli getiren yaklaşım olarak değerlendirildi",
       "gas": "GAS IV, 346"
     },
     {
       "konu": "Cebir Terminolojisi & Bilinmeyen Kavramı",
       "oncul": "Eski cebir kitaplarında cebr ile birlikte eş değerde mukâbele ve mâl terimlerinin kullanılması",
       "katki": "Cebiri mukâbele ve mâl kavramlarını kullanmadan tanımladı; cizr ve ‘aded meczûr terimlerini koruyup ‘şey'’i en genel isim olarak tanımladı",
-      "sonraki": "J. Ruska tarafından eski Arap cebir terminolojisinin gelişim evrelerini ve ‘şey'’ kullanımını aydınlatan temel dayanak olarak incelendi",
+      "modern": "J. Ruska tarafından eski Arap cebir terminolojisinin gelişim evrelerini ve ‘şey'’ kullanımını aydınlatan temel dayanak olarak incelendi",
       "gas": "GAS V, 349, 351"
     },
     {
       "konu": "Kozmoloji ve Gezegen Hareket Yönü",
       "oncul": "Batlamyus ve çağdaş Arap astronomlarında gezegenlerin batıdan doğuya ikinci hareketi ve 8/9 felek modelleri",
       "katki": "Güneş'in 11 küreli uzayın ortasında konumlandırılması; gök cisimlerinin yalnızca doğudan batıya döndüğü ve batı–doğu hareketinin günlük 'gecikme' olduğu savı",
-      "sonraki": "Çağdaş Arap astronomlarının (el-Hârizmî vb.) çizgisiyle çelişti; P. Duhem tarafından Antik Yunan kökenleri ve el-Bitrûcî tartışması bağlamında incelendi",
+      "modern": "Çağdaş Arap astronomlarının (el-Hârizmî vb.) çizgisiyle çelişti; P. Duhem tarafından Antik Yunan kökenleri ve el-Bitrûcî tartışması bağlamında incelendi",
       "gas": "GAS VI, 234–240"
     },
     {
       "konu": "Şimşek, Gök Gürültüsü ve Gökkuşağı Renkleri",
       "oncul": "Aristotelesçi meteoroloji açıklamaları",
       "katki": "Şimşek (manevi) ve gök gürültüsünü (maddi) iki buharın sıkışması ve yırtılmasıyla, gökkuşağını kristal yansıma örneğiyle ve 4 renkle açıkladı",
-      "sonraki": "İbn Sînâ'nın (gökkuşağında 3 renk ve farklı şimşek açıklaması) yaklaşımıyla mukayeseli meteoroloji tarihine girdi",
+      "modern": "İbn Sînâ'nın (gökkuşağında 3 renk ve farklı şimşek açıklaması) yaklaşımıyla mukayeseli meteoroloji tarihine girdi",
       "gas": "GAS VII, 285–287"
     }
   ],
@@ -275,7 +275,7 @@
       "hedef": "el-farabi",
       "ad": "el-Fârâbî",
       "tur": "Çağdaş & Bilimler Tasnifi Paraleli",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Bilimler Tasnifi & Zooloji",
       "ozet": "el-Fârâbî İhsâ'ü'l-‘ulûm'da zoolojiyi (el-hayevân) tabiat bilimlerinin bir parçası sayarken, İhvânü's-Safâ ‘ilmü'l-hayevân ve el-baytara'yı bağımsız birer bilim dalı sayar; ikisi de Câbir'in bilimler tasnifi dizgesinden ayrılır.",
       "gas": "GAS III, 343; IV, 227"
@@ -311,7 +311,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Çağdaş & Bağlam",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Zooloji & Veterinerlik",
       "ozet": "Aynı 4./10. yüzyılda İhvânü's-Safâ zooloji ve baytarlığı bağımsız bilimler sayarken, İbnü'n-Nedîm el-Fihrist'te (s. 315) at bakımı ve veterinerlik kitaplarını ayrı bir bölümde sıralamıştır.",
       "gas": "GAS III, 343"
@@ -320,7 +320,7 @@
       "hedef": "ebu-abdullah-el-harizmi",
       "ad": "Ebû Abdullâh Muhammed b. Ahmed b. Yûsuf el-Hârizmî",
       "tur": "Çağdaş & Bilimsel Seviye Karşılaştırması",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Bilimler Tasnifi & Astronomi",
       "ozet": "Mefâtîhu'l-‘ulûm müellifi (ö. 4./10. yy. sonu) İhvânü's-Safâ'dan farklı olarak Arap meslektaşlarının astronomide ulaştığı ileri seviyeden haberdar olduğunu gösterir; bilimler tasnifinde de Câbir dizgesinden ayrılır.",
       "gas": "GAS IV, 227; VI, 240"
@@ -867,103 +867,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Zooloji Maddesi (379–380), 22. risale, bağımsız zooloji/baytara (343–344)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Botanik",
       "durum": "ana",
       "ozet": "Ana Botanik Maddesi (346: 21. & 52. yazılar, hurma ağacı), Câbir karşılaştırması (207, 227–230)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Matematik Maddesi (348–352), sayı kuramı, mukâbelesiz cebir, sihirli kareler"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Astronomi Maddesi (234–240, 307), 9 felek/11 küre, doğu–batı gecikme kuramı, Câbir (132–133)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Meteoroloji Maddesi (284–287), Tûsî (24), Antiochos (31), Theophrast (219), el-Kindî (252)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "Dizin kaydı (183); gövde metni tarama dosyasında mevcut değil"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "var",
       "ozet": "Yer cetveli (395–396): Kimek Türkleri (71°30'), Bulgâr (55°) ve Sibir"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
       "ozet": "Dizin ve dipnot atıfları (26 n.; TR 508, 534, 540)"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "el-Ma‘arrî bibliyografyasında Selîm el-Cündî makalesi (207)"

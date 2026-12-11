@@ -226,28 +226,28 @@
       "konu": "Doğa Nedenselliği (Fizikî ve İlâhî Nedenler)",
       "oncul": "Aristotelesçi doğa felsefesindeki genel neden-madde şeması",
       "katki": "Doğrudan etken yakın neden (*el-‘illetü'l-fâ‘iletü'l-karîbe*), nihai neden/Allah'ın iradesi (*el-‘illetü'l-kusvâ*) ve madde (*el-‘illetü's-sâniye*) arasında açık üçlü ayrım yapması",
-      "sonraki": "Bağdat Methaf 594 yazmasında korunarak H. Daiber (1975) incelemesinde erken İslam meteorolojisi kuramının temel metinlerinden biri olarak incelenmesi",
+      "modern": "Bağdat Methaf 594 yazmasında korunarak H. Daiber (1975) incelemesinde erken İslam meteorolojisi kuramının temel metinlerinden biri olarak incelenmesi",
       "gas": "GAS VII, 279, 282–283"
     },
     {
       "konu": "Kar, Dolu, Gök Gürültüsü & Rüzgâr Kuramları",
       "oncul": "Aristoteles (*Meteoroloji*): kar = sadece bulutun donması; dolu = sadece aşağı bölgede; gök gürültüsü = kuru buharlaşmanın bulutlara çarpması; rüzgâr = kuru *Anathymiasis*",
       "katki": "[[el-kindi|el-Kindî]] çizgisine yaklaşarak rüzgârın maddesinin hava olduğunu savunması, kar oluşumunda havanın etkisini hesaba katması, doluyu hem yukarı hem aşağı bölgede mümkün görmesi ve gök gürültüsünü bulut içi hareketten türetmesi",
-      "sonraki": "Aristoteles'e karşı [[el-kindi|el-Kindî]] yönelimli bağımsız Arap meteoroloji çizgisinin sürdürülmesi (GAS VII, 280–281)",
+      "modern": "Aristoteles'e karşı [[el-kindi|el-Kindî]] yönelimli bağımsız Arap meteoroloji çizgisinin sürdürülmesi (GAS VII, 280–281)",
       "gas": "GAS VII, 279–281"
     },
     {
       "konu": "İklim Sirkülasyonu ve Yeraltı Suları",
       "oncul": "[[el-kindi|el-Kindî]]'nin Mısır yağış azlığı açıklaması ve Aristoteles'in yeraltı sularına ilişkin sınırlayıcı yaklaşımı",
       "katki": "Mısır'a karşı Hindistan'ın yaz musonlarını ekvator/deniz nemi ve kuzey rüzgârı çarpışmasıyla açıklaması; adalardaki tatlı su kaynakları bağlamında Aristoteles'in tersine yeraltı sularının varlığını kesin kabul etmesi",
-      "sonraki": "İklim ve hidroloji sorularının coğrafi-fiziksel nedenlerle açıklanması (GAS VII, 281–282)",
+      "modern": "İklim ve hidroloji sorularının coğrafi-fiziksel nedenlerle açıklanması (GAS VII, 281–282)",
       "gas": "GAS VII, 281–282"
     },
     {
       "konu": "Arapça Fennî Nesir (*et-Taṣnî‘*)",
       "oncul": "‘Abdülhamîd el-Kâtib'in kurduğu erken dönem risale ve kitabet üslubu",
       "katki": "[[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte 4./10. yy. ikinci yarısında dil figürleri ve kafiyeli nesri (seci) öne çıkaran *et-taṣnî‘* akımını Bağdat'tan İran saraylarına taşıması",
-      "sonraki": "Öğrencisi ve halefi [[es-sahib-b-abbad|es-Sâhib b. Abbâd]] ve sonraki İran/Horasan inşâ kalemleri; *Yetîme* III, 158 değerlendirmesi",
+      "modern": "Öğrencisi ve halefi [[es-sahib-b-abbad|es-Sâhib b. Abbâd]] ve sonraki İran/Horasan inşâ kalemleri; *Yetîme* III, 158 değerlendirmesi",
       "gas": "GAS XVI, 397 (TR 358), 404 (TR 364)"
     }
   ],
@@ -284,7 +284,7 @@
       "hedef": "ebu-ishak-es-sabi",
       "ad": "Ebû İshâk es-Sâbi’ (ö. 384/994)",
       "tur": "Paralel Kurucu & Çağdaş",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Fennî Nesir (İnşâ)",
       "ozet": "4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp hızla İran'daki emîr saraylarına ulaşan dil figürlü ve kafiyeli Arapça fennî nesir (*et-taṣnî‘*) akımının İbnü'l-‘Amîd ile birlikte ilk iki temsilcisinden biridir.",
       "gas": "GAS XVI, 397 (TR 358)"
@@ -302,7 +302,7 @@
       "hedef": "ibn-faris",
       "ad": "Ahmed b. Fâris",
       "tur": "Ortak Hoca (es-Sâhib b. Abbâd Çevresi)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Edebiyat",
       "ozet": "es-Sâhib b. Abbâd, Bağdat'ta öğrenimini Ahmed b. Fâris ile Ebü'l-Fadl İbnü'l-‘Amîd'in yanında sürdürmüştür.",
       "gas": "GAS VIII, 206"
@@ -329,7 +329,7 @@
       "hedef": "ruknuddevle",
       "ad": "Rüknüddevle (Büveyhî Hükümdarı, 284/897–366/976)",
       "tur": "Hami & Büveyhî Hükümdarı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Devlet Yönetimi",
       "ozet": "İbnü'l-‘Amîd'in vezirlik yaptığı Büveyhî hükümdarıdır.",
       "gas": "GAS II, 636; VII, 278"
@@ -338,7 +338,7 @@
       "hedef": "adududdevle",
       "ad": "‘Adudüddevle (Büveyhî Emîri)",
       "tur": "Bilimsel Soru Muhatabı & Büveyhî Emîri",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Meteoroloji & Fizik",
       "ozet": "Huzurunda gündeme gelen fizikî ve meteorolojik soruları (*el-mesâ’ilü't-tabî‘iyye*) yöneltmiş, İbnü'l-‘Amîd bu soruları *er-Resâ’ilü'l-‘Amîdiyye* derlemesinde ayrıntılı olarak yanıtlamıştır.",
       "gas": "GAS II, 485; VII, 278, 282"
@@ -374,7 +374,7 @@
       "hedef": "el-mutenebbi",
       "ad": "el-Mütenebbî (ö. 354/965)",
       "tur": "Ziyaretçi Şair",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir",
       "ozet": "351/962–354/965 yılları arasındaki Bağdat ikametinin ardından Güney İran bölgesindeki Errecân'a Büveyhî veziri İbnü'l-‘Amîd'in yanına, oradan da 354/965 yazında Şiraz'a ‘Adudüddevle'nin yanına gitmiştir.",
       "gas": "GAS II, 485"
@@ -383,7 +383,7 @@
       "hedef": "ibn-nubate-es-sadi",
       "ad": "İbn Nübâte es-Sa‘dî (327/939–405/1015)",
       "tur": "Himaye Edilen Şair",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir",
       "ozet": "Bağdat doğumlu şair zaman zaman Halep'te Seyfüddevle'nin yanında, İran'da ise İbnü'l-‘Amîd ve es-Sâhib b. Abbâd'ın yanında yaşamıştır.",
       "gas": "GAS II, 595"
@@ -392,7 +392,7 @@
       "hedef": "ebu-yusuf-er-razi",
       "ad": "Ebû Yûsuf Ya‘kûb b. Muhammed er-Râzî",
       "tur": "Himaye Edilen Matematikçi",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Matematik & Geometri",
       "ozet": "Muhtemelen 4./10. yüzyılın ilk yarısında yaşamış matematikçi; İbnü'l-‘Amîd'in talimatıyla Öklid'in *Elementler* eserinin 10. kitabını şerh etmiştir (*Tefsîrü'l-makâleti'l-‘âşire li-kitâbi Uklîdis*).",
       "gas": "GAS V, 300"
@@ -401,7 +401,7 @@
       "hedef": "abdurrahman-es-sufi",
       "ad": "‘Abdurrahmân es-Sûfî",
       "tur": "Çağdaş Astronom & Aktarıcı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi",
       "ozet": "*Suveru'l-kevâkib* (s. 8, 17) adlı eserinde İbnü'l-‘Amîd'e göndermelerde bulunmuştur.",
       "gas": "GAS VII, 283"
@@ -410,7 +410,7 @@
       "hedef": "ibn-semeke-el-kummi",
       "ad": "Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî (ö. ~350/961)",
       "tur": "Ailesine Katılan Gramerci & Muhatap",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Edebiyat",
       "ozet": "Döneminin öne çıkan gramer bilimcilerinden ve edebiyatçılarından olup İbnü'l-‘Amîd'in ailesine katıldığı rivayet edilir ve ona yönelik 100 varaklık şiir formunda bir *Risâle* kaleme almıştır.",
       "gas": "GAS VIII, 197"
@@ -419,7 +419,7 @@
       "hedef": "muhammed-b-ali-b-semeke",
       "ad": "Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî",
       "tur": "Hizmetindeki Bilgin",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Astronomi, Edebiyat & Tarih",
       "ozet": "Ahmed b. İbrâhîm b. Semeke el-Kummî'nin akrabasıdır; o da (bkz. GAS VI, 207) İbnü'l-‘Amîd'in hizmetindedir.",
       "gas": "GAS VIII, 197 (atıf: GAS VI, 207)"
@@ -428,7 +428,7 @@
       "hedef": "en-nemeri",
       "ad": "Ebû Abdullâh el-Hüseyn b. Alî en-Nemerî (ö. 385/995)",
       "tur": "Rey'de Himaye Edilen Edîb",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Filoloji",
       "ozet": "Basralı olup daha sonra Rey'e gitmiş ve burada İbnü'l-‘Amîd tarafından himaye edilmiştir.",
       "gas": "GAS XVI, 292"
@@ -437,7 +437,7 @@
       "hedef": "abdurrezzak-el-bagdadi",
       "ad": "Ebû Muhammed ‘Abdürrezzâk b. el-Hüseyn (el-Hasan) el-Bağdâdî (ö. ~400/1010)",
       "tur": "Musahib & Mektup Göndereni",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat, Mantık & Geometri",
       "ozet": "Vezir İbnü'l-‘Amîd'in musahibi olmuş, et-Tevhîdî'nin *Mesâlib* (s. 423–427) eserinde yer alan bir risaleyi İbnü'l-‘Amîd'e göndermiş ve hamisi öldükten sonra Horasan'a göç ederek Buhara'ya yerleşmiştir.",
       "gas": "GAS XVI, PDF 449 (TR 425)"
@@ -446,7 +446,7 @@
       "hedef": "kabus-b-vesmgir",
       "ad": "Kâbûs b. Veşmgîr",
       "tur": "Risale Gönderen Hükümdar/Edîb",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "İnşâ & Edebiyat",
       "ozet": "Abdurrahmân b. Alî el-Yezdâdî'nin (633/1236'dan önce) *Kemâlü'l-belâğa* derlemesinde yer alan yazıları arasında Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risale bulunmaktadır.",
       "gas": "GAS XVI, PDF 450 (TR 426)"
@@ -897,103 +897,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "ana",
       "ozet": "Ana Şiir Maddesi (636): Vezirliği, 360/970 ölümü, şiir fragmanları ve oğlu Ebü'l-Feth; ayrıca el-Mütenebbî (485) ve İbn Nübâte es-Sa‘dî (595)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Ebû Yûsuf er-Râzî'nin İbnü'l-‘Amîd'in (ö. 360/971) talimatıyla Öklid X. kitabı şerh etmesi (300); Dizin (TR 109)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Tarama eşleşmesi yok; ancak GAS II, 636 ve GAS VIII, 197'de (s. 207) astronomi cildine çapraz atıf mevcuttur"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "Ana Doğa Bilimleri Maddesi (278–283): Rey H. 349 rasadı, el-Mesâ’ilü't-tabî‘iyye (Methaf 594), R. Fi'l-Humre (Leiden Or. 184/6), K. fî Binâ’i'l-müdun (Tahdîd 48)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "İbn Semeke el-Kummî ve akrabası (197); es-Sâhib b. Abbâd'ın hocalığı, kâtipliği ve halefliği (206); Dizin (TR 302)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "Dizinde kayıt mevcut (TR 337); taramada gövde metni bulunmamaktadır"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "İran İnşâ Ana Maddesi (455–458, taramada s. 457 üstbilgisi); fennî nesir (397, 404); en-Nemerî (292); Rûznâmece (TR 417); Abdürrezzâk (TR 425); Kâbûs (TR 426)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Kişi İndeksi (TR 337, 349: XVI, 397, 403, 455–458, 470–471; XVII, 176, 178), risale indeks parçaları (PDF 383–384) & K. el-Müzehheb fi'l-belâğât (TR 413)"

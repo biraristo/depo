@@ -436,42 +436,42 @@
     {
       "konu": "Boylam Farkı Belirleme",
       "oncul": "Yunan–Hint–Sâsânî ay tutulması gözlemi veya güzergâh tahminleri (Batlamyus, erken dönem zîcler)",
-      "biruni": "Küresel trigonometri (sferik sinüs kuralı) + karasal üçgenleme + 3 iktirânât kombinasyonu (Gazne–Bağdat 6'–40' hata)",
+      "katki": "Küresel trigonometri (sferik sinüs kuralı) + karasal üçgenleme + 3 iktirânât kombinasyonu (Gazne–Bağdat 6'–40' hata)",
       "modern": "17. yy. sonu teleskoplu Jüpiter uyduları gözlemleri ve modern jeodezi",
       "gas": "GAS X, 154–161, 397; XI, 448; XIII, 279–284"
     },
     {
       "konu": "π Sayısı & Kiriş Hesabı",
       "oncul": "Ptolemaios ve Ebü'l-Vefâ: sabit sıkıştırma aralıkları; rasyonel yaklaşım",
-      "biruni": "π'nin irrasyonelliğine ilk işaret; kübik denklem (x³ = 1 + 3x), ardışık yaklaşım ve keyfî doğruluklu üç yöntem",
+      "katki": "π'nin irrasyonelliğine ilk işaret; kübik denklem (x³ = 1 + 3x), ardışık yaklaşım ve keyfî doğruluklu üç yöntem",
       "modern": "Cemşîd el-Kâşî iterasyonu ve modern nümerik analiz / irrasyonel sayılar kuramı",
       "gas": "GAS V, 47–48, 64–66, 376–378"
     },
     {
       "konu": "Trigonometrik İnterpolasyon",
       "oncul": "Doğrusal (lineer) interpolasyon (Ebû Nasr İbn Irâk'ın tanjantta yetersizliğini gösterdiği yöntem)",
-      "biruni": "el-Kânûnu'l-Mes‘ûdî tablolarında ikinci mertebeden diferansların ilk kez kullanımı",
+      "katki": "el-Kânûnu'l-Mes‘ûdî tablolarında ikinci mertebeden diferansların ilk kez kullanımı",
       "modern": "Yüksek mertebeden sonlu farklar ve nümerik interpolasyon",
       "gas": "GAS V, 48, 339, 376"
     },
     {
       "konu": "Güneş Apojesi & Hız Analizi",
       "oncul": "Sâbit b. Kurre (apojenin hareketi tespiti) ve klasik geometrik modeller",
-      "biruni": "Eşit zaman aralıklarındaki farklar üzerinden hızlanma/yavaşlama yoğunluğu ve anlık hız = orta hız analizi (φ = ωt ± χ(t))",
+      "katki": "Eşit zaman aralıklarındaki farklar üzerinden hızlanma/yavaşlama yoğunluğu ve anlık hız = orta hız analizi (φ = ωt ± χ(t))",
       "modern": "600 yıl sonra geliştirilen sonsuz küçükler (diferansiyel) hesabı (Hartner & Schramm)",
       "gas": "GAS V, 48–49, 378–379; VI, 22, 27, 263"
     },
     {
       "konu": "Hint Okyanusu & Ökümen",
       "oncul": "Batlamyus: Hint Okyanusu kapalı iç deniz; kıtalar güneyde bitişik",
-      "biruni": "Hint Okyanusu hem doğu hem batıdan Çevreleyen Okyanus'a açık; okyanus ötesinde başka meskûn kara parçaları/adalar olabilir",
+      "katki": "Hint Okyanusu hem doğu hem batıdan Çevreleyen Okyanus'a açık; okyanus ötesinde başka meskûn kara parçaları/adalar olabilir",
       "modern": "Açık okyanus coğrafyası ve yeni kıtalar tasavvuru",
       "gas": "GAS X, 128, 553–554; XIII, 139, 291–293; XIV, 36"
     },
     {
       "konu": "Güneş Isısı & Ateş Küresi",
       "oncul": "Aristoteles & İbn Sînâ: Yansıtma açısıyla ısınma, dört temel elementten biri olarak ateş küresi, Antiperistasis",
-      "biruni": "Işınların kendisi sıcaklığın bileşenidir; ateş küresi element olmayıp hava–ay küresi sürtünmesiyle oluşan hilal biçimli yanan havadır; Antiperistasis'ten ayrılış",
+      "katki": "Işınların kendisi sıcaklığın bileşenidir; ateş küresi element olmayıp hava–ay küresi sürtünmesiyle oluşan hilal biçimli yanan havadır; Antiperistasis'ten ayrılış",
       "modern": "Işınım ısısı ve sürtünme temelli fiziksel açıklamalar",
       "gas": "GAS VII, 290–291"
     }
@@ -2876,103 +2876,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "el-Âsâr'da tarih, kelâm, İsmâîliyye iktibasları"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Arap-Hint aruzu, Muhtâr, Ebû Temmâm şerhi"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "K. es-Saydene (30+ kaynak), er-Râzî fihristi"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "Hâlid b. Yezîd ve Câbir b. Hayyân atıfları"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (375–383): π, sin 1°, diferans, 34 eser"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (261–276): Biyografi, Kânûn, İstî‘âb, 60+ eser"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "ana",
       "ozet": "2 Ana Madde (188–192, 288–292): Tefhîm, meteoroloji, zeyl"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "K. el-Cemâhir'de el-Bâhilî ve er-Rummânî atıfları"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "Hind'de Ebü'l-Esved; Cemâhir'de Eşkâlü'l-ekâlîm"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "ana",
       "ozet": "Mat. coğrafya kuruculuğu, 60 şehir, Hindistan/Türkistan"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
       "ozet": "Pemba Adası, Sofala akıntısı, Toscanelli, toplu dizin"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "ana",
       "ozet": "Harita No. 13a–b (K. et-Tefhîm dünya haritası taslağı)"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "ana",
       "ozet": "Ana Madde (279–299): Taḥdîd, 5,5 m yarı küre, 620 şehir"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "Hindistan kültürü, Gerdîzî, Allâmî, Kâtip Çelebi, İbn İyâs"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "var",
       "ozet": "İbnü'l-İbrî, Câmi‘u'l-fünûn, Sauvaget & Roma surları"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Kayıt (479): R. fî Düstûri'l-hat, aruz, Önsöz XXII"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Madde (192–193): Düstûr, 6 hikâye tercümesi, tarihler"

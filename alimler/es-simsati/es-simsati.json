@@ -218,28 +218,28 @@
       "konu": "Maddi Kültür ve Doğa Temalı Antoloji Tasnifi (K. el-Envâr)",
       "oncul": "Eski ve yeni şiiri karşılaştıran genel seçkiler (ör. el-Hâlidiyyân'ın *K. el-Eşbâh*'ı ve müelliflerin konusal olmayan derlemeleri)",
       "katki": "K. el-Envâr ve mehâsini'l-eş‘âr'da Arap şiirini silahlar, zırhlar, atlar, develer, denizcilik/gemiler, mimari/köşkler ve yırtıcı av kuşları ile balık avı gibi 20 somut tematik başlık altında sistematik olarak toplaması",
-      "sonraki": "Dîkü'l-Cinn, en-Nâmî, en-Nâşi' ve Mısır şairlerinin kayıp fragmanlarının Saray III. Ahmet 2392 yazmasında korunması ve 1976–1987 yıllarında neşredilmesi",
+      "modern": "Dîkü'l-Cinn, en-Nâmî, en-Nâşi' ve Mısır şairlerinin kayıp fragmanlarının Saray III. Ahmet 2392 yazmasında korunması ve 1976–1987 yıllarında neşredilmesi",
       "gas": "GAS II, 77–78, 475, 504, 566, 653; IX, PDF 261; XVI, 358"
     },
     {
       "konu": "Dilbilimsel Münazara ve Sözlük İhtisârı",
       "oncul": "el-Halîl b. Ahmed'in *K. el-‘Ayn*'ı ve ez-Zeccâc ile Sa‘leb arasındaki *K. el-Fasîh* tartışmaları",
       "katki": "K. el-‘Ayn'ı kullanılmayan kelimeler, şâhid dizeler ve tekrarlardan arındırarak yeniden düzenlemesi; ez-Zeccâc'ın *el-Mu’âhezât*'ını *K. en-Nüzeh ve'l-ibtihâc* içinde muhtasar olarak muhafaza etmesi ve es-Sîrâfî'yi nahiv konusunda savunması",
-      "sonraki": "ez-Zeccâc–Sa‘leb tartışmasının Yâkût, Süyûtî ve Escorial/Berlin/Leiden/Kahire yazmalarıyla günümüze ulaşması",
+      "modern": "ez-Zeccâc–Sa‘leb tartışmasının Yâkût, Süyûtî ve Escorial/Berlin/Leiden/Kahire yazmalarıyla günümüze ulaşması",
       "gas": "GAS VIII, 56, 100; IX, 183; XVI, 358"
     },
     {
       "konu": "Kapsamlı Manastır Topografyası (K. ed-Deyre / ed-Diyârât)",
       "oncul": "4./10. yüzyıl Irak manastır kayıtları ve edebî tasvirler",
       "katki": "İbnü'n-Nedîm'in 'kebîr' (büyük/kapsamlı) olarak nitelediği manastırlar kitabını kaleme alarak topografik bilgiyi edebî ahbârla birleştirmesi",
-      "sonraki": "İbnü'l-Adîm'in *Buğyetü't-taleb* eserinde 9 ayrı yerde tarihsel-coğrafî kaynak olarak iktibas edilmesi",
+      "modern": "İbnü'l-Adîm'in *Buğyetü't-taleb* eserinde 9 ayrı yerde tarihsel-coğrafî kaynak olarak iktibas edilmesi",
       "gas": "GAS XIV, 29, 439; XV, 22–23"
     },
     {
       "konu": "Astrolojinin Geçersizliği Tartışmasına Katılım",
       "oncul": "el-Fârâbî'nin (ö. 339/950) astroloji eleştirisi risaleleri",
       "katki": "Bir edebiyat ve filoloji âlimi olarak *R. fî İbtâli ahkâmi'n-nücûm* risalesini kaleme alıp gezegen konumlarına dayalı ahkâm çıkarımını sorgulaması",
-      "sonraki": "7./13. yüzyılda İbn Tâvûs'un *Ferecü'l-mehmûm* (s. 123) adlı eserinde atıf ve değerlendirmeye konu olması",
+      "modern": "7./13. yüzyılda İbn Tâvûs'un *Ferecü'l-mehmûm* (s. 123) adlı eserinde atıf ve değerlendirmeye konu olması",
       "gas": "GAS VII, 27–28"
     }
   ],
@@ -321,7 +321,7 @@
       "hedef": "seyfuddevle",
       "ad": "Seyfüddevle el-Hamdânî",
       "tur": "Mektup Muhatabı / Hâmî Çevresi",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "İnşâ & Resâ’il",
       "ozet": "eş-Şimşâtî'nin nesir eserleri arasında yer alan *Resâ’il*'in kendisine yazıldığı Hamdânî emîridir; ayrıca saray şairi en-Nâmî hakkında da risale kaleme almıştır.",
       "gas": "GAS II, 504; XVI, 358"
@@ -420,7 +420,7 @@
       "hedef": "ebu-nadle",
       "ad": "Ebû Nadle Mühelhil b. Yemût eş-Şâmî (ö. 334/946 sonrası)",
       "tur": "Hakkında Risale & Karşılaştırma Yazdığı Şair",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir Eleştirisi",
       "ozet": "eş-Şimşâtî, Ebû Nadle hakkında *R. tete‘allak bi-Ebî Nadle* ve *R. Nakdi şi‘ri Ebî Nadle ve şi‘ri'n-Nâmî ve'l-hukm beynehümâ* adlı iki eser yazmıştır.",
       "gas": "GAS II, 478; XVI, 358"
@@ -429,7 +429,7 @@
       "hedef": "en-nami",
       "ad": "Ebü'l-Abbâs Ahmed b. Muhammed en-Nâmî (ö. 399/1008)",
       "tur": "Çağdaşı & Şiir Karşılaştırması Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Şiir Eleştirisi",
       "ozet": "eş-Şimşâtî, Halep saray şairi en-Nâmî ile Ebû Nadle'nin şiirlerini karşılaştıran *R. Nakdi şi‘ri Ebî Nadle ve şi‘ri'n-Nâmî ve'l-hukm beynehümâ* risalesini yazmış ve en-Nâmî'nin şiirlerinden birkaç fragmanı *K. el-Envâr*'da muhafaza etmiştir.",
       "gas": "GAS II, 504"
@@ -438,7 +438,7 @@
       "hedef": "el-halidiyyan",
       "ad": "el-Hâlidiyyân (Ebû Bekr Muhammed [ö. 380/990] & Ebû ‘Usmân Sa‘îd [ö. 400/1010])",
       "tur": "Çağdaşı (Ortak Türler: Diyârât & Antoloji)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Topografya (Diyârât) & Edebiyat",
       "ozet": "Bağdatlı sözlük yazarı ve edip olarak eş-Şimşâtî ile aynı dönemde günümüze ulaşmayan bir manastır kitabı (*diyârât*) kaleme almışlar; ayrıca eş-Şimşâtî gibi Ebû Temmâm ahbârı ve şiir antolojisi (*K. el-Eşbâh*) alanında çalışmışlardır.",
       "gas": "GAS II, 76–77, 553; XIV, 29; XV, 18–23"
@@ -447,7 +447,7 @@
       "hedef": "el-amidi",
       "ad": "Ebü'l-Kâsım el-Hasen b. Bişr el-Âmidî (ö. 371/981)",
       "tur": "Paralel Çalışma Alanı (Hamâse Şârihi)",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Şiir Şerhi & Eleştiri",
       "ozet": "GAS II, 69'da Ebû Temmâm'ın *el-Hamâse*'sinin kayıp şârihleri arasında eş-Şimşâtî'den hemen önce (4. sırada) ve GAS II, 554'te Ebû Temmâm tenkit eserleri listesinde eş-Şimşâtî'nin hemen üstünde yer alır.",
       "gas": "GAS II, 69, 554"
@@ -465,7 +465,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Çağdaşı & Bibliyografik Kaynağı",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Bibliyografi",
       "ozet": "*el-Fihrist*'i yazdığı 377/987 yılında eş-Şimşâtî'nin henüz hayatta olduğunu bildirmiş, eserlerini (s. 154, 160), *K. ed-Deyre*'nin *kebîr* (kapsamlı) olduğunu ve *K. en-Nüzeh*'in *emâlî* tarzında bulunduğunu kaydetmiştir.",
       "gas": "GAS II, 545, 553; XV, 22; XVI, 357–358"
@@ -1130,103 +1130,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "K. el-Envâr ve mehâsini'l-eş‘âr (77–78); el-Hamâse şerhi (69); Dîkü'l-Cinn (475); Ebû Nadle & en-Nâmî (478, 504); Ebû Nüvâs (545–546); Ebû Temmâm (553–554); en-Nâşi' (566); s. 520 & 653"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Astroloji tartışmaları 9. sıra: R. fî İbtâli ahkâmi'n-nücûm (27–28, Necâşî? 201; İbn Tâvûs Ferecü'l-mehmûm 123)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "K. el-‘Ayn düzenlemesi (56); ez-Zeccâc el-Mu’âhezât / K. en-Nüzeh muhtasarı (100); Ana madde atıf ve dizin eserleri (182–183: Garîb el-Kur’ân, Mâ teşâbehet mebânîhi, el-Müselles)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Gramer Maddesi (183): K. el-Mücrî fi'n-nahv, es-Sîrâfî müdafaası; Ek (PDF 261): K. el-Envâr neşirleri; Dizin: K. el-Maksûr ve'l-memdûd, K. el-Müzekker ve'l-mü’ennes"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "Bağdatlı manastır kitabı (diyârât) müellifleri arasında zikri (29) ve İbnü'l-Adîm'in kayıp kaynakları arasında K. ed-Deyre / ed-Diyârât (439)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "ana",
       "ozet": "Ana Topografya Maddesi (22–23): K. ed-Deyre / ed-Diyârât (İbnü'n-Nedîm 154 kebîr; İbnü'l-Adîm Buğyetü't-taleb'de 9 alıntı)"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Edebiyat Maddesi (357–358): biyografi, 394/1004 Vâsıt tespiti, hocalar/kaynaklar, 8+2 eser, oğlu Ebü'l-Feth el-Hasan (dn. 1); s. 359 eserleri XVII dizininde"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "K. el-Menâkıb ve'l-mesâlib vr. 88a'da ez-Zemkedî (?) hicvi (259); Şahıs/Eser Dizinlerinde XVI, 357–359 eserleri (K. el-Muvessak, K. el-Vâdıh, K. Muhtasar fıkhı ehli'l-beyt)"

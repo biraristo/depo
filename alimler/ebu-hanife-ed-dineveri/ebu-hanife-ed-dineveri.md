@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `ebu-hanife-ed-dineveri`
-- **Madde Seviyesi / Şablon:** A / filolog-ansiklopedist
+- **Madde Seviyesi / Şablon:** A / polimat
 - **Lakaplar:** GAS'ta kayıtlı bir lakap yok
 - **Batı Kaynaklarındaki Adları:** Abû Hanîfa ad-Dînawarî (Silberberg, Das Pflanzenbuch des Abû Hanîfa)
 - **Dönem:** Abbasî Dönemi, 3./9. yüzyıl

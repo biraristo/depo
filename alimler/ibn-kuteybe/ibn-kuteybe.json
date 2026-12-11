@@ -344,42 +344,42 @@
     {
       "konu": "Şiir Eleştirisi & Eski–Yeni Dengesi",
       "oncul": "Erken dönem filologların Cahiliye / eski şairleri kronolojik öncelikleri sebebiyle mutlak ölçüt sayma eğilimi",
-      "ibn_kuteybe": "Lafız–ma‘nâ dengesine dayalı 4'lü şiir tasnifi (durûb) ve dönem/kavim önyargısını reddeden tarafsız estetik eleştiri",
+      "katki": "Lafız–ma‘nâ dengesine dayalı 4'lü şiir tasnifi (durûb) ve dönem/kavim önyargısını reddeden tarafsız estetik eleştiri",
       "modern": "Sistem öncesi edebiyat eleştirisinden Kudâme b. Ca‘fer ve Ebû Hilâl el-‘Askerî'nin sistemsel belâgatına geçiş",
       "gas": "GAS XVI, 2–5, 34–36, 53, 88"
     },
     {
       "konu": "Gramer Okulları (Basra – Kûfe)",
       "oncul": "Basra ve Kûfe nahiv okullarının birbirinden ayrışmış geleneksel yaklaşımları",
-      "ibn_kuteybe": "İki temel okul karşısında dilbilgisinde ilk eklektik sentez ve kâtiplere dönük uygulamalı imlâ/morfoloji (Edebü'l-kâtib)",
+      "katki": "İki temel okul karşısında dilbilgisinde ilk eklektik sentez ve kâtiplere dönük uygulamalı imlâ/morfoloji (Edebü'l-kâtib)",
       "modern": "Bağdat eklektik gramer geleneği ve Doğu–Endülüs kâtip eğitimi şerh literatürü",
       "gas": "GAS VIII, 161; IX, 154–158, 246–247"
     },
     {
       "konu": "Hadis Filolojisi (Garîbü'l-hadîs)",
       "oncul": "Ebû ‘Ubeyd el-Kâsım b. Sellâm ve seleflerinin birbirine benzer ('tek bir kitap gibi') garîbü'l-hadîs yöntemi",
-      "ibn_kuteybe": "Özgün telif yöntemiyle K. Garîbi'l-hadîs ve selefin hatalarını eleştirel biçimde düzelten Islâhu'l-galat",
+      "katki": "Özgün telif yöntemiyle K. Garîbi'l-hadîs ve selefin hatalarını eleştirel biçimde düzelten Islâhu'l-galat",
       "modern": "el-Hattâbî tarafından yöntemsel kırılma olarak tescil edilen eleştirel hadis leksikografisi",
       "gas": "GAS VIII, 86–87, 164–165, 208 dn. 1"
     },
     {
       "konu": "Sözlük Düzenleme Yöntemi",
       "oncul": "Konusal veya fonetik/alfabetik baş harf tertipleri",
-      "ibn_kuteybe": "el-Bendenîcî'nin son kök harfine göre (kafiye) düzenini geliştirerek daha büyük ve kapsamlı K. et-Takfiye'yi oluşturması",
+      "katki": "el-Bendenîcî'nin son kök harfine göre (kafiye) düzenini geliştirerek daha büyük ve kapsamlı K. et-Takfiye'yi oluşturması",
       "modern": "el-Cevherî'nin es-Sıhâh'ında klasikleşen kafiye tertipli Arapça sözlükçülük",
       "gas": "GAS VIII, 162, 171"
     },
     {
       "konu": "Meteoroloji & Astronomi Geleneği",
       "oncul": "Sözlü/dağınık Arap envâ’ rivayetleri ile yeni tercüme edilen Yunan küre astronomisi",
-      "ibn_kuteybe": "Yunan cam küre modeline mesafeli kalarak yerli Arap yıldız ve hava bilgisini günümüze ulaşan en eski envâ’ kitabında sistemleştirmesi",
+      "katki": "Yunan cam küre modeline mesafeli kalarak yerli Arap yıldız ve hava bilgisini günümüze ulaşan en eski envâ’ kitabında sistemleştirmesi",
       "modern": "Klasik envâ’/takvim literatürü ve el-Bîrûnî ile yürüyen bilimsel astronomi–ulusal astronomi tartışması",
       "gas": "GAS VII, 340–346, 350–351, 360, 364"
     },
     {
       "konu": "Edeb, Antoloji & Makâme Gelişimi",
       "oncul": "Bağımsız monografik risaleler ve dağınık ahbâr derlemeleri",
-      "ibn_kuteybe": "10 kitaplık ansiklopedik ‘Uyûnü'l-ahbâr, 12 ciltlik K. el-Me‘ânî'l-kebîr ve Makâmâtü'z-zühhâd pasajları",
+      "katki": "10 kitaplık ansiklopedik ‘Uyûnü'l-ahbâr, 12 ciltlik K. el-Me‘ânî'l-kebîr ve Makâmâtü'z-zühhâd pasajları",
       "modern": "İbn ‘Abdürabbih (el-‘İkd), et-Tevhîdî (el-Besâ’ir) ve el-Hemedânî öncesi makâme türünün olgunlaşması",
       "gas": "GAS II, 58, 82; XVI, 320, 466–467; XVII, 65, 94–95, 177–178, 234"
     }
@@ -2158,103 +2158,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "Kur'ân bilimleri (48), isnat metodu (80, 379), K. el-Ma‘ârif biyografik kaynaklığı, kelâm reddiyeleri (599, 618), el-Kâdî en-Nu‘mân reddiyesi (578) ve rüya tâbiri (633)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Arap Şiiri",
       "durum": "var",
       "ozet": "Kasîde kuramı (9–10), Me‘âni'ş-şi‘r, ‘Uyûnü'ş-şi‘r, K. eş-Şi‘r ve'ş-şu‘arâ’ ve 250'yi aşkın sayfada şair biyografi/tenkit kaynağı"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp, Eczacılık, Zooloji",
       "durum": "ana",
       "ozet": "Zooloji ana maddesi (376–377): ‘Uyûnü'l-ahbâr doğa tarihi, Menkeh ve Hint tıbbı (192–193, 196), Teyâzuk (208), K. el-Cerâsîm tartışması"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya, Botanik, Ziraat",
       "durum": "ana",
       "ozet": "Botanik/Ziraat maddesi (344): Kustûs'un doğrudan Yunanca çevirisi el-Filâhatü'r-Rûmiyye kullanımı (317–318), Hâlid b. Yezîd ve cefr rivayetleri (126, 129–130)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Süfyân es-Sevrî'nin tabiat bilimleriyle ilgisi hakkında ‘Uyûnü'l-ahbâr (III, 199, 256) iktibası (PDF 211 / Dizin 215)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Doksografik bir astronomik kronoloji eserinde kronoloji kaynakları arasında anılması (65)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Meteoroloji",
       "durum": "ana",
       "ozet": "Ulusal meteoroloji ve astronomi ana maddesi (350–351): En eski muhafaza edilen K. el-Envâ’, antik astronomiye mesafesi, el-Bîrûnî eleştirisi, K. er-Riyâh"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Biyografi ve sözlükbilim ana maddesi (161–165, 274): İlk eklektik, K. et-Takfiye, Kur'ân ve hadis filolojisi, K. el-Cerâsîm tashihi (258–259)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Arapça Dilbilgisi",
       "durum": "ana",
       "ozet": "Dilbilgisi ana maddesi (154–158, 246–247): Edebü'l-kâtib (62+ yazma ve şerhleri), Câmi‘u'n-nahv, K. el-Kırâ’ât ve K. Telkîni'l-müte‘allim reddi"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematiksel Coğrafya I",
       "durum": "yok",
       "ozet": "İbn Kuteybe geçmez (yalnızca adaş Kuteybe b. Müslim s. 64)"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Matematiksel Coğrafya II",
       "durum": "yok",
       "ozet": "İbn Kuteybe geçmez (yalnızca adaş Kuteybe b. Müslim indeksi)"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Matematiksel Coğrafya III",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşerî Coğrafya I",
       "durum": "var",
       "ozet": "İsnadsız edebiyatçı tarih yazımı (175–176), el-Bekrî'nin K. el-Ma‘ârif kullanımı (259 dn. 1), Vekî‘ benzerliği (361)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşerî Coğrafya II",
       "durum": "var",
       "ozet": "el-Kuteybî nispet türetme örneği (48 dn. 2) ve XIV–XV. cilt şahıs/kitap indeksleri"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat Kuramı, Tarih & Antolojiler",
       "durum": "ana",
       "ozet": "Üç ana madde: Edebiyat kuramı (34–36), Şiir/Tarih kitapları (206–211) ve Antolojiler (320–321); makâme ara basamağı (466–467)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Eğitici ve Eğlendirici Edebiyat",
       "durum": "ana",
       "ozet": "Ana madde ve Dogma/Fıkıh ekleri (94–98): ‘Uyûnü'l-ahbâr, K. el-‘Arab, K. Delâ’ili'n-nübüvve, kelâm reddiyeleri, K. el-Eşribe, K. el-Kudât, Ta‘bîrü'r-ru’yâ"

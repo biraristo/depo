@@ -328,35 +328,35 @@
     {
       "konu": "Zooloji & Doğa Bilimleri",
       "oncul": "Filolojik hayvan monografileri ve ayrı duran antik/Aristotelesçi doğa tarihi tercümeleri",
-      "el_cahiz": "Mu‘tezile kelâmı ile tabiat felsefesinin terkibi; gözlem, deney ve eleştirel kaynak seçimiyle tabiattaki birlik, insan-mikrokozmos ve 4'lü hayvan tasnifi (K. el-Hayevân)",
+      "katki": "Mu‘tezile kelâmı ile tabiat felsefesinin terkibi; gözlem, deney ve eleştirel kaynak seçimiyle tabiattaki birlik, insan-mikrokozmos ve 4'lü hayvan tasnifi (K. el-Hayevân)",
       "modern": "Arap-İslam zooloji ve ansiklopedik doğa tarihi geleneği (İbn Kuteybe, el-Kazvînî, ed-Demîrî) ve erken evrim/metamorfoz sezgileri",
       "gas": "GAS III, 345–376; XV, 59 dn. 2"
     },
     {
       "konu": "Coğrafya Disiplini",
       "oncul": "İdari yol/mesafe cetvelleri ve dağınık belde haberleri",
-      "el_cahiz": "İnsan-çevre-zaman ilişkisini merkeze alan bilimsel beşerî coğrafya (K. el-Emsâr) ve ithal malları inceleyen en eski ekonomi coğrafyası (K. et-Tebassur bi't-ticâre)",
+      "katki": "İnsan-çevre-zaman ilişkisini merkeze alan bilimsel beşerî coğrafya (K. el-Emsâr) ve ithal malları inceleyen en eski ekonomi coğrafyası (K. et-Tebassur bi't-ticâre)",
       "modern": "İbn Hurdâzbih, İbnü'l-Fakîh, el-Mes‘ûdî ve İbn Havkal çizgisindeki klasik İslam beşerî coğrafyası",
       "gas": "GAS XIV, 10, 104, 151–154"
     },
     {
       "konu": "Edebiyat Kuramı & Belâgat",
       "oncul": "Filologların dar gramer-sözlük şevâhid yaklaşımı ve eski şairlerin kronolojik üstünlüğü kabulü",
-      "el_cahiz": "Ma‘nânın önceliği, şiirde bütünlük (telâhumü'l-eczâ’), garîza–beled–‘ırk üçlüsü, müvelledûnun savunusu, seci‘, tevâzî, bedî‘ ve el-mezhebü'l-kelâmî",
+      "katki": "Ma‘nânın önceliği, şiirde bütünlük (telâhumü'l-eczâ’), garîza–beled–‘ırk üçlüsü, müvelledûnun savunusu, seci‘, tevâzî, bedî‘ ve el-mezhebü'l-kelâmî",
       "modern": "İbnü'l-Mu‘tez, İbn Tabâtabâ, Kudâme b. Ca‘fer ve Ebû Hilâl el-‘Askerî'de sistemleşen Arap belâgat ve edebiyat eleştirisi",
       "gas": "GAS XVI, 5–8, 14, 19, 21, 31–34, 43, 46, 88"
     },
     {
       "konu": "Gelgit (Meddücezir) İzahı",
       "oncul": "Meleğin ayağını koyup kaldırması veya nefes alması gibi halk inanışları",
-      "el_cahiz": "el-Kindî'den önce meddücezirin ayın suyu çekme ve bırakma/itme ölçüsüne bağlanması (K. et-Terbî‘ ve't-tedvîr)",
+      "katki": "el-Kindî'den önce meddücezirin ayın suyu çekme ve bırakma/itme ölçüsüne bağlanması (K. et-Terbî‘ ve't-tedvîr)",
       "modern": "el-Kindî ve el-Mes‘ûdî'de derinleşen fiziksel meteoroloji ve oşinografi açıklamaları",
       "gas": "GAS VII, 210, 240–241, 277"
     },
     {
       "konu": "Tarih Yazımı & Folklor Eleştirisi",
       "oncul": "Hadis usulüne bağlı isnad zinciri aktarımı ve eleştirisiz acâib/denizci anlatıları",
-      "el_cahiz": "İsnadsız edebiyatçı anlatım yöntemi, K. el-Ahbâr'da haber sıhhati ve tarih felsefesi, Saratan gibi denizci masallarının akılcı reddi",
+      "katki": "İsnadsız edebiyatçı anlatım yöntemi, K. el-Ahbâr'da haber sıhhati ve tarih felsefesi, Saratan gibi denizci masallarının akılcı reddi",
       "modern": "el-Ya‘kûbî ve İbn Kuteybe tarzı edebî tarihçilik ile rasyonel tabiat/folklor tenkidi",
       "gas": "GAS XIV, 176; XVII, 33–34, PDF 281 öncesi"
     }
@@ -374,7 +374,7 @@
       "hedef": "en-nazzam",
       "ad": "Ebû İshâk İbrâhîm b. Seyyâr en-Nazzâm (ö. 220/835–230/845 arası)",
       "tur": "Hoca & Tenkit Edilen",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Mu‘tezile Kelâmı & Doğa Felsefesi",
       "ozet": "Basra'da din ve kelâm hocasıdır; el-Câhiz onun muhakemelerini, devekuşu deneylerini ve kümûn teorisini K. el-Hayevân'da çok geniş biçimde aktarmış, K. el-Fütyâ'da K. en-Nakt'ını alımlamış, buna karşılık K. el-Mesâ’il ve'l-cevâbât fi'l-ma‘rife'de bilgi kuramı görüşlerini çürütmüştür.",
       "gas": "GAS I, 618–620; III, 361–362, 370; XVII, 21, 33, 40"
@@ -383,7 +383,7 @@
       "hedef": "sumame-b-esres",
       "ad": "Ebû Ma‘n Sümâme b. Eşres en-Nümeyrî (ö. 213/828)",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Mu‘tezile Kelâmı & Doğa Felsefesi",
       "ozet": "Bağımsız düşünür, doğa felsefecisi ve el-Câhiz'in Basra'daki kelâm hocalarından biridir; kitaplarından ve Ebû Hakîm el-Kîmiyâ’î ile konuşmalarından K. el-Hayevân ve el-Beyân'da geniş parçalar aktarmış, K. et-Tevhîd'de onun Ebû Hanîfe eleştirisini yorumlamıştır.",
       "gas": "GAS I, 398–399, 616; XVII, 21"
@@ -392,7 +392,7 @@
       "hedef": "ebu-ubeyde",
       "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ (ö. 207–213)",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Edeb",
       "ozet": "Basra'da filoloji hocasıdır; Mirbed meydanında bir araya gelmiş, el-Beyân'da (I, 347) onu övmüş ve K. el-Hayevân'da çok sayıda atıf yapmıştır.",
       "gas": "GAS III, 364; VIII, 67; XVII, 20–21"
@@ -401,7 +401,7 @@
       "hedef": "ebu-zeyd-el-ensari",
       "ad": "Ebû Zeyd el-Ensârî (ö. 214/829 veya 215/830)",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Zooloji",
       "ozet": "Basra'da filoloji hocasıdır; K. el-Hayevân'da kendisinden nakiller yapmıştır.",
       "gas": "GAS III, 365; XVII, 20–21"
@@ -410,7 +410,7 @@
       "hedef": "el-asmai",
       "ad": "el-Asma‘î (ö. 216/831)",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Zooloji",
       "ozet": "Basra'da filoloji hocası ve Mirbed meydanında buluştuğu üstatlardandır; K. el-Hayevân'da sıkça kaynak göstermiştir.",
       "gas": "GAS III, 365; XVII, 21"
@@ -419,7 +419,7 @@
       "hedef": "el-ahfes-el-evsat",
       "ad": "el-Ahfeş el-Evsat (ö. 215/830)",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Dilbilgisi",
       "ozet": "Basra'da filoloji hocasıdır; K. el-Hayevân'da (IV, 441) ondan nakil yapmıştır.",
       "gas": "GAS VIII, 80; XVII, 21"
@@ -428,7 +428,7 @@
       "hedef": "yahya-b-nuceym",
       "ad": "Yahyâ b. Nüceym b. Mu‘âviye b. Zema‘a (ö. 215/830 civarı)",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilim & Şiir Rivayeti",
       "ozet": "Basralı dilbilimci ve şiir râvîsi; el-Câhiz'in hocalarından olup Mirbed'de bir araya gelmiş ve Kasîdetü'l-garîb'ini iktibas etmiştir (Beyân I, 59; IV, 23).",
       "gas": "GAS VIII, 80–81; XVII, 21"
@@ -437,7 +437,7 @@
       "hedef": "ebu-malik-amr-b-kirkire",
       "ad": "Ebû Mâlik ‘Amr b. Kirkire el-A‘râbî",
       "tur": "Hoca",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Bedevî Dili",
       "ozet": "Basra'nın Mirbed meydanındaki fusahâ’ü'l-a‘râb'dandır; el-Câhiz ondan dersler almıştır (Beyân IV, 23).",
       "gas": "GAS VIII, 38; XVII, 21"
@@ -446,7 +446,7 @@
       "hedef": "ebu-amr-es-seybani",
       "ad": "Ebû ‘Amr eş-Şeybânî (ö. 205/820 veya 206/213)",
       "tur": "Ders Dinlediği Üstat",
-      "kategori": "hoca",
+      "kategori": "aile-ogrenci",
       "alan": "Kûfe Filolojisi",
       "ozet": "el-Câhiz, zaman zaman Bağdatlı ediplerin ve Ebû ‘Amr eş-Şeybânî gibi Kûfelilerin derslerini dinlediğini belirtir (el-Beyân IV, 23–24).",
       "gas": "GAS XVII, 21"
@@ -455,7 +455,7 @@
       "hedef": "el-muberred",
       "ad": "el-Müberred (Ebü'l-‘Abbâs Muhammed b. Yezîd, 210/825–285/898)",
       "tur": "Öğrenci",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Edeb",
       "ozet": "el-Câhiz'in öğrencisidir; Basra'da 96 yaşında iken kendisine hasta ziyaretinde bulunmuştur (Yâkût, İrşâd VI, 80). el-Kâmil'in Kahire baskılarının kenarında/sonunda el-Câhiz'in çok sayıda risalesi basılmıştır.",
       "gas": "GAS IX, 78; XVII, 21, 28–33, 37–39, 42–43, 60"
@@ -464,7 +464,7 @@
       "hedef": "sevvar-b-ebu-suraa",
       "ad": "Sevvâr b. Ebû Şurâ‘a el-Kaysî (ö. 305/918)",
       "tur": "Râvî & Öğrenci",
-      "kategori": "ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Ahbâr",
       "ozet": "Basralı şair, edip ve ahbâr uzmanı; el-Câhiz ve er-Riyâşî'den rivayet etmiştir.",
       "gas": "GAS XVI, 286"
@@ -473,7 +473,7 @@
       "hedef": "yemut-b-el-muzerri",
       "ad": "Ebû Bekr Yemût b. el-Müzerri‘ el-‘Abdî (ö. 303/915 veya 304)",
       "tur": "Yeğen (Anne Tarafından)",
-      "kategori": "aile",
+      "kategori": "aile-ogrenci",
       "alan": "Edeb & Dilbilgisi",
       "ozet": "el-Câhiz'in anne tarafından yeğeni, Basra doğumlu edip ve dilbilgisi uzmanıdır (oğlu şair Mühelhil b. Yemût).",
       "gas": "GAS XVI, 169"
@@ -482,7 +482,7 @@
       "hedef": "ibnuz-zeyyat",
       "ad": "Muhammed b. ‘Abdülmelik İbnü'z-Zeyyât (173/789–233/847)",
       "tur": "Hâmî & Dost",
-      "kategori": "hami",
+      "kategori": "aile-ogrenci",
       "alan": "Devlet İdaresi & Edeb",
       "ozet": "el-Mu‘tasım ve el-Vâsık'ın veziri; H. 220–233 arası cömert desteği el-Câhiz'in Sâmerrâ, Şam ve Antakya yolculuklarını mümkün kılmıştır. el-Câhiz ona K. el-Hayevân'ı sunmuş, R. fi'l-Gadab ve'r-ridâ ile R. fi'l-Cidd ve'l-hezl'i ithaf etmiş ve gözden geçirdiği Sîbeveyh Kitâb'ı nüshasını hediye etmiştir.",
       "gas": "GAS II, 576; IX, 54; XVII, 21, 40"
@@ -491,7 +491,7 @@
       "hedef": "ahmed-b-ebi-duad",
       "ad": "Başkadı Ahmed b. Ebî Du’âd (ö. 240/854) ve Oğlu Ebü'l-Velîd Muhammed",
       "tur": "Hâmî",
-      "kategori": "hami",
+      "kategori": "aile-ogrenci",
       "alan": "Devlet İdaresi & Mu‘tezile",
       "ozet": "İbnü'z-Zeyyât'ın düşürülmesinden sonra himayelerine katıldığı başkadı ve oğlu; Ahmed b. Ebî Du’âd'a K. el-Fütyâ önsözünü ve (bir yazmaya göre) R. el-Me‘âd ve'l-me‘âş'ı, oğlu Ebü'l-Velîd'e ise R. fî nefyi'l-kavl bi't-teşbîh'i ithaf etmiştir.",
       "gas": "GAS XVII, 21, 29, 39–40, 46"
@@ -500,7 +500,7 @@
       "hedef": "feth-b-hakan",
       "ad": "Vezir Feth b. Hâkân (ö. 247/861)",
       "tur": "Hâmî",
-      "kategori": "hami",
+      "kategori": "aile-ogrenci",
       "alan": "Devlet İdaresi & Edeb",
       "ozet": "Halife el-Mütevekkil'in veziri; er-Red ‘ale'n-nasârâ'dan anlaşıldığı üzere el-Câhiz onun himayesine girmiş ve R. fî Menâkıbi't-Türk'ü onun için yazmıştır.",
       "gas": "GAS XVII, 21, 34–35"
@@ -509,7 +509,7 @@
       "hedef": "yahya-b-mubarek-el-yezidi",
       "ad": "Yahyâ b. Mübârek el-Yezîdî",
       "tur": "Destekçi & Tanıtıcı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Edeb & Filoloji",
       "ozet": "Basralı edip; el-Câhiz'in hilâfet ve diğer konulardaki kitaplarını olumlu bularak Halife el-Me’mûn'un bilgisine sunmuş ve Bağdat'a gelişine zemin hazırlamıştır.",
       "gas": "GAS XVII, 21"
@@ -518,7 +518,7 @@
       "hedef": "aristoteles",
       "ad": "Aristoteles (MÖ 384–322)",
       "tur": "Antik Kaynak & Tenkit Edilen",
-      "kategori": "antik-kaynak",
+      "kategori": "polemik",
       "alan": "Zooloji & Mantık",
       "ozet": "el-Câhiz, Historia animalium'u ~30 yerde 'sâhibü'l-mantık' ve birkaç yerde asıl adıyla iktibas etmiş; ancak kurt-tilki ve kaplan-köpek melezlemesi gibi iddialarına güvenmeyip eleştirmiştir (Hayevân I, 185).",
       "gas": "GAS III, 346, 350–351, 371, 374"
@@ -527,7 +527,7 @@
       "hedef": "galen",
       "ad": "Galen (Câlînûs)",
       "tur": "Antik Kaynak",
-      "kategori": "antik-kaynak",
+      "kategori": "oncul",
       "alan": "Tıp & Zooloji",
       "ozet": "K. el-Hayevân'da 7 yerde (I, 80; III, 365; IV, 126; V, 327; VI, 58; VII, 24, 36) kaynak olarak anılmıştır.",
       "gas": "GAS III, 374"
@@ -536,7 +536,7 @@
       "hedef": "polemon",
       "ad": "Laodikeialı Polemon (Sâhibü'l-firâse)",
       "tur": "Antik Kaynak",
-      "kategori": "antik-kaynak",
+      "kategori": "oncul",
       "alan": "Firâset & Zooloji",
       "ozet": "Güvercinler bağlamında 3 yerde (Hayevân III, 146, 269, 284) 'sâhibü'l-firâse' olarak iktibas edilmiştir (Sezgin bunun K. Firâseti'l-hamâm olduğunu tespit eder).",
       "gas": "GAS III, 353, 374"
@@ -545,7 +545,7 @@
       "hedef": "maserceveyh",
       "ad": "Genç Mâserceveyh (Cündişâpûrlu Hekim)",
       "tur": "Kaynak Aldığı Hekim",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Tıp, Gıdalar & Toksikoloji",
       "ozet": "el-Câhiz onun gıdalar hakkındaki eserini kullanmış, bir fragmanını (Hayevân III, 275) ve akrep hakkındaki iktibaslarını (IV, 221–222; V, 364; ayrıca III, 323; IV, 192) muhafaza etmiştir.",
       "gas": "GAS III, 224–225"
@@ -554,7 +554,7 @@
       "hedef": "bisr-b-el-mutemir",
       "ad": "Bişr b. el-Mu‘temir (ö. 210/825)",
       "tur": "Öncül & Kaynak",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Mu‘tezile Kelâmı, Belâgat & Zooloji",
       "ozet": "el-Câhiz onun belâgat sahîfesini el-Beyân'da (I, 135–145), doğa tarihiyle ilgili iki didaktik kasîdesini ve şerhini ise K. el-Hayevân'da (VI, 283–442) muhafaza etmiştir.",
       "gas": "GAS I, 615; III, 359–360, 373; IV, 130"
@@ -563,7 +563,7 @@
       "hedef": "sehl-b-harun",
       "ad": "Sehl b. Hârûn (ö. 215/830)",
       "tur": "Öncül & Kaynak",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Edeb & Hitabet",
       "ozet": "el-Beyân'da (I, 52) seçkin hatip ve şair olarak övmüş, K. Sa‘le ve-‘Afrâ’sını anmış ve R. fi'l-Buhl adlı risalesini K. el-Buhalâ’ bünyesinde muhafaza etmiştir.",
       "gas": "GAS I, 273; XVII, 8, 81"
@@ -572,7 +572,7 @@
       "hedef": "ibnul-mukaffa",
       "ad": "İbnü'l-Mukaffa‘",
       "tur": "Öncül & Eleştirilen",
-      "kategori": "islam-kaynak",
+      "kategori": "polemik",
       "alan": "Edeb & Kâtiplik",
       "ozet": "K. Mazdek tercümesini bir kâtibin zorunlu okuması gereken kitaplar arasında saymış (er-Red ‘ale'n-nasârâ, s. 42), er-Risâletü'l-Hâşimiyye'sini ise K. el-Mu‘allimîn'de eleştirel olarak tasvir etmiştir.",
       "gas": "GAS XVII, 13, 17"
@@ -581,7 +581,7 @@
       "hedef": "el-halil-b-ahmed",
       "ad": "el-Halîl b. Ahmed (ö. 175/791)",
       "tur": "Öncül & Eleştirilen",
-      "kategori": "islam-kaynak",
+      "kategori": "polemik",
       "alan": "Aruz & Müzik Teorisi",
       "ozet": "Aruz terminolojisinin yaratıcısı olduğunu inkâr etmemekle birlikte bazı terimlerin ondan önce de var olduğunu kanıtlamış (el-Beyân I, 129, 139); müzik/harmoni üzerine iki eseri dolayısıyla onu eleştirmiştir.",
       "gas": "GAS II, 10–11; III, PDF 337; XVI, 32, 118–119"
@@ -590,7 +590,7 @@
       "hedef": "el-medaini",
       "ad": "el-Medâ’inî (ö. 235/850)",
       "tur": "Kaynak & Mukayese Edilen",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Tarih & Zooloji",
       "ozet": "K. el-Hayevân'da hayvan anekdotlarını kullanmıştır; el-İsferâyînî K. Tabâ’i‘i'l-hayevân'da ondan intihal yaptığını iddia etmiş, el-Mes‘ûdî ise ikisini anlatım üslubu bakımından karşılaştırmıştır.",
       "gas": "GAS III, 366–367, 375; XVII, 88"
@@ -599,7 +599,7 @@
       "hedef": "ibnul-arabi",
       "ad": "İbnü'l-A‘râbî (ö. 231/844)",
       "tur": "Kaynak",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Filoloji & Zooloji",
       "ozet": "K. el-Hayevân'da kaynak aldığı erken dönem filologlarındandır.",
       "gas": "GAS III, 366"
@@ -608,7 +608,7 @@
       "hedef": "ibnul-kelbi",
       "ad": "İbnü'l-Kelbî (ö. 204/819 veya 206)",
       "tur": "Kaynak & Eleştirilen",
-      "kategori": "islam-kaynak",
+      "kategori": "polemik",
       "alan": "Ensâb & Zooloji",
       "ozet": "K. el-Hayevân'da (VII, 31–32) eş-Şarkî b. el-Kutâmî ile birlikte eşekarıları hakkında esaslı açıklama yapmayıp yalnızca hayretlerini ifade etmelerini eleştirmiştir.",
       "gas": "GAS III, 347, 371–372"
@@ -617,7 +617,7 @@
       "hedef": "yunus-b-habib",
       "ad": "Yûnus b. Habîb (ö. 182/798)",
       "tur": "Kaynak",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Filoloji & Ahbâr",
       "ozet": "el-Beyân ve K. el-Hayevân'da çok sayıda nakil ve değerlendirmesini (özellikle el-Ferezdak'ın rivayetleri hakkındaki görüşünü) aktarmıştır.",
       "gas": "GAS II, 361; VIII, 57–58; XVI, 272"
@@ -626,7 +626,7 @@
       "hedef": "ebu-amr-b-el-ala",
       "ad": "Ebû ‘Amr b. el-‘Alâ’ (ö. 154/771 veya 157/774)",
       "tur": "Kaynak",
-      "kategori": "islam-kaynak",
+      "kategori": "oncul",
       "alan": "Filoloji & Kıraat",
       "ozet": "el-Beyân'da (I, 320–321) onun evini çatısına kadar dolduran derlemelerini yaşlılığında dindarlıktan ötürü yaktığını kaydetmiştir.",
       "gas": "GAS II, 27; VIII, 10, 50; XVI, 269"
@@ -635,7 +635,7 @@
       "hedef": "muhammed-b-cehm-el-bermeki",
       "ad": "Muhammed b. el-Cehm el-Bermekî (ö. 229/844)",
       "tur": "Çağdaş, Kaynak & Hicvedilen",
-      "kategori": "cagdas",
+      "kategori": "polemik",
       "alan": "Felsefe, Tıp & Edeb",
       "ozet": "Çağdaşıdır; K. el-Hayevân'da (III, 320–324) filozof-hekimler arasında anıp doğrudan rivayet etmiş, aynı zamanda hakkında Hicâ’u Muhammed b. el-Cehm el-Bermekî / R. zemmi ahlâki Muhammed b. el-Cehm risalesini yazmıştır.",
       "gas": "GAS III, 256, 363; XVII, 46, 161–162"
@@ -644,7 +644,7 @@
       "hedef": "ali-b-rabben-et-taberi",
       "ad": "‘Alî b. Rabben et-Taberî",
       "tur": "Çağdaş",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Tıp & Doğa Bilimleri",
       "ozet": "Hint tıp ve bâh kaynaklarının Arapçaya intikali bağlamında el-Câhiz'in çağdaşı olarak anılır.",
       "gas": "GAS III, 192"
@@ -653,7 +653,7 @@
       "hedef": "ali-b-ubeyde-er-reyhani",
       "ad": "‘Alî b. ‘Ubeyde er-Reyhânî (ö. 219/834)",
       "tur": "Çağdaş & Mukayese Edilen",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Kelâm & Edeb",
       "ozet": "Yâkût (İrşâd I, 148) aktarımında el-Câhiz ve Ebû Zeyd el-Belhî ile birlikte dönemin üç büyük kelâmcısı ve edibi arasında mukayese edilmiştir.",
       "gas": "GAS XVI, 410 TR; XVII, 84"
@@ -680,7 +680,7 @@
       "hedef": "ez-ziyadi",
       "ad": "ez-Ziyâdî (el-Mâzinî ve er-Riyâşî ile birlikte)",
       "tur": "Çağdaş Basralı Filolog",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Dilbilgisi",
       "ozet": "el-Câhiz, 248/862'de yazdığı K. el-Büldân'ın Fadlü'l-Basra ve ricâlihî bölümünde Basralı filologlar olarak el-Mâzinî, er-Riyâşî ve ez-Ziyâdî'nin önemini vurgulamıştır.",
       "gas": "GAS IX, 13"
@@ -689,7 +689,7 @@
       "hedef": "ebu-yakub-el-hureymi",
       "ad": "Ebû Ya‘kûb el-Hureymî (ö. 214/829)",
       "tur": "Doğrudan Rivayet Ettiği Şair",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir",
       "ozet": "el-Câhiz onun şiirlerini ve ahbârını bizzat kendisinden rivayet etmiştir (Târîhu Bağdâd VI, 326).",
       "gas": "GAS II, 551"
@@ -698,7 +698,7 @@
       "hedef": "ebu-suraa-el-kaysi",
       "ad": "Ebû Şürâ‘a el-Kaysî (ö. 280/893 civarı)",
       "tur": "Çağdaş & Mersiye Şairi",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Edeb",
       "ozet": "Basralı şair ve edip; el-Câhiz'in 255/869'daki ölümü üzerine bir ağıt yazmıştır.",
       "gas": "GAS II, 509"
@@ -707,7 +707,7 @@
       "hedef": "ebul-ferec-b-necah",
       "ad": "Ebü'l-Ferec Muhammed b. Necâh b. Seleme el-Kâtib",
       "tur": "Mektup Muhatabı",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Edeb & Kâtiplik",
       "ozet": "el-Câhiz ona fi'l-mevedde ve'l-hilta, fi'l-kerem (Ebû ‘Usmân isimli şairler) ve fi'mtihâni ‘ukûli'l-evliyâ’ risalelerini göndermiştir.",
       "gas": "GAS IX, 263; XVII, 37, 41, 52"
@@ -716,7 +716,7 @@
       "hedef": "ebubekir-er-razi",
       "ad": "Ebû Bekr Muhammed b. Zekeriyyâ er-Râzî",
       "tur": "Tenkitçi / Reddiye Müellifi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Tıp & Kelâm / Felsefe",
       "ozet": "el-Câhiz'e karşı iki reddiye yazmıştır: er-Redd ‘ale'l-Câhiz fî münâkadatihi't-tıbb ve K. Tenâkudu kavli'l-Câhiz fî kitâbihî Fadîleti'l-kelâm ve mâ gallata fîhi ‘ale'l-felâsife.",
       "gas": "GAS III, 292; XVII, 27"
@@ -725,7 +725,7 @@
       "hedef": "ebu-cafer-el-iskafi",
       "ad": "Ebû Ca‘fer Muhammed b. ‘Abdullâh el-İskâfî (ö. 240/854)",
       "tur": "Tenkitçi / Reddiye Müellifi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Mu‘tezile Kelâmı & İmâmet",
       "ozet": "Bağdatlı Mu‘tezilî; el-Câhiz'in K. el-‘Usmâniyye'sine karşı Nakdu makâlâti'l-‘Usmâniyye adlı reddiyeyi kaleme almıştır.",
       "gas": "GAS I, 619–620; XVII, 30"
@@ -734,7 +734,7 @@
       "hedef": "es-seyh-el-mufid",
       "ad": "eş-Şeyh el-Müfîd (ö. 413/1022)",
       "tur": "Tenkitçi / Reddiye Müellifi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Şiî Kelâmı & İmâmet",
       "ozet": "el-Câhiz'e karşı er-Red ‘ale'l-Câhiz fi'l-‘Usmâniyye adlı reddiyeyi kaleme almıştır.",
       "gas": "GAS I, 549–551; XVII, 31"
@@ -743,7 +743,7 @@
       "hedef": "hamiduddin-el-kirmani",
       "ad": "Hamîdüddîn el-Kirmânî",
       "tur": "Tenkitçi / Reddiye Müellifi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "İsmâilî Kelâmı",
       "ozet": "Ma‘âsimü'l-hüdâ ve'l-isâbe fî tafdîli ‘Alî ‘ale's-sahâbe adlı eserinde K. el-‘Usmâniyye'ye karşı polemik yazmıştır.",
       "gas": "GAS I, 581"
@@ -752,7 +752,7 @@
       "hedef": "el-biruni",
       "ad": "el-Bîrûnî (ö. 440/1048)",
       "tur": "Tenkitçi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Coğrafya",
       "ozet": "Tahkîk mâ li'l-Hind'de (s. 100/163) Nil ve İndus nehirlerinin ortak kaynağı teorisinden dolayı el-Câhiz'i küçümseyerek eleştirir.",
       "gas": "GAS XIV, 151"
@@ -761,7 +761,7 @@
       "hedef": "el-isferayini",
       "ad": "Şehfûr b. Tâhir el-İsferâyînî (ö. 471/1078)",
       "tur": "Tenkitçi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Kelâm & Zooloji",
       "ozet": "Mu‘tezilî hasmı kelâmcı; K. et-Tebsîr'de (s. 76–78) el-Câhiz'in K. Tabâ’i‘i'l-hayevân'da Aristoteles'i ve el-Medâ’inî'yi intihal ettiğini iddia etmiştir.",
       "gas": "GAS III, 367, 375"
@@ -770,7 +770,7 @@
       "hedef": "ali-b-hamza-el-basri",
       "ad": "‘Alî b. Hamza el-Basrî",
       "tur": "Tenkitçi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Filoloji & Zooloji",
       "ozet": "K. el-Hayevân'a yönelik kayıp bir eleştiri cüzü kaleme almıştır (Yâkût bunu Mısır'da görmüştür).",
       "gas": "GAS VIII, 111"
@@ -779,7 +779,7 @@
       "hedef": "ibn-mendeveyh",
       "ad": "İbn Mendeveyh",
       "tur": "Tenkitçi",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Tıp",
       "ozet": "el-Câhiz'e nispet edilen tıp eleştirisine karşı reddiye yazdığı kaydedilir.",
       "gas": "GAS III, 329–330"
@@ -3256,103 +3256,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "14 erken neseb yazarı (245), kayıp K. et-Tevhîd (398–399), Mu‘tezile büyükleri ve en-Nazzâm nakilleri (597–620), el-‘Usmâniyye reddiyeleri (550, 581, 620) ve K. ez-Zühd (633–637)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Arap Şiiri",
       "durum": "var",
       "ozet": "el-Halîl öncesi aruz terimleri (11), edeb antolojileri (82), K. eş-Şi‘r ve'ş-şu‘arâ’ (95), R. fîmen yüsemmâ ‘Amran & K. el-Mevâlî (100), İbnü'z-Zeyyât (576) ve 150+ sayfada şair kaynağı"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp, Eczacılık, Zooloji",
       "durum": "ana",
       "ozet": "Zooloji ana maddesi (368–375): K. el-Hayevân (~210 hayvan, 4'lü tasnif), K. el-Bigâl, optik (75–76 dn. 1), Menkeh & Mâserceveyh (192, 224–225), er-Râzî & İbn Mendeveyh reddiyeleri (292, 329–330)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya, Botanik, Ziraat",
       "durum": "var",
       "ozet": "Hâlid b. Yezîd (23), Âsaf b. Berahyâ (117), cefr (130), erken zooloji literatürü tanıklığı (304) ve et-Tevhîdî'nin ed-Dîneverî mukayesesi (302 TR)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "K. el-Buhalâ’da Süfyân es-Sevrî'nin doğa bilimleri problemleriyle ilgisine dair pasaj (s. 215 / PDF 211)"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "el-Beyân ve't-tebyîn atfı ve kaynakça kaydı (s. 16, 302)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Meteoroloji",
       "durum": "ana",
       "ozet": "Meteoroloji ana maddesi (240–241): K. et-Terbî‘ ve't-tedvîr'de el-Kindî öncesi meddücezir (gelgit) ve ay açıklamaları (ayrıca 9, 210, 277)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "Mirbed ve fusahâ’ü'l-a‘râb (26, 38), hocaları Yahyâ b. Nüceym & Ebû Mâlik (38, 80–81), ‘Alî b. Hamza'nın K. el-Hayevân eleştirisi (111)"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Arapça Dilbilgisi",
       "durum": "var",
       "ozet": "K. el-Büldân / Fadlü'l-Basra (13), Sîbeveyh Kitâb'ı tashihi (54), öğrencisi el-Müberred (78), K. et-Tabâ’i‘ (189), R. ilâ Ebi'l-Ferec (263), Şi‘ru'l-Câhiz (296)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematiksel Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Matematiksel Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Matematiksel Coğrafya III",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşerî Coğrafya I",
       "durum": "ana",
       "ozet": "Beşerî ve ekonomi coğrafyası ana maddesi (151–154): K. el-Emsâr / K. el-Evtân ve'l-büldân, K. et-Tebassur bi't-ticâre, K. Medhu Mısr (392), Mebde’u'n-Nîl iktibası (475 PDF)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşerî Coğrafya II",
       "durum": "var",
       "ozet": "el-Kazvînî'nin K. el-Hayevân iktibasları (59 dn. 2), en-Nüveyrî'nin K. el-Emsâr kullanımı (77) ve XIV–XV. cilt dizinleri"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat Kuramı, Tarih & Antolojiler",
       "durum": "ana",
       "ozet": "İki ana madde: Edebiyat kuramı (31–34) ve Şiir kitapları (161–162); lafız–ma‘nâ, seci‘, tevâzî, bedî‘, el-mezhebü'l-kelâmî, Nazmu'l-Kur’ân ve İbnü'l-Bevvâb Hayevân parçası (407 TR)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Eğitici ve Eğlendirici Edebiyat",
       "durum": "ana",
       "ozet": "Kapsamlı ana madde (20–56): Tam biyografi, hamileri ve seyahatleri, ~128+ eserlik külliyat, 10 isnat/reddedilen eser, et-Tevhîdî ilişkisi ve Saratan masalı tenkidi"

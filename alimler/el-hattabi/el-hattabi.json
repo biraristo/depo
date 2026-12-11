@@ -220,21 +220,21 @@
       "konu": "el-Buhârî Şerhçiliğinin Başlatılması ve en-Nesefî Rivayetinin Tercihi",
       "oncul": "el-Câmi‘u's-sahîh'in el-Firebrî ve en-Nesefî rivayetleri",
       "katki": "Sahîh'in bilinen ilk şârihi olarak İ‘lâmü's-sünen'i kaleme alması ve daha az metin zorluğu içeren en-Nesefî rivayetini esas alması",
-      "sonraki": "Ebû Nu‘aym el-İsfahânî (ö. 430/1038) ve el-Humeydî'nin (ö. 488/1095) de en-Nesefî rivayetine dayanan çalışmaları",
+      "modern": "Ebû Nu‘aym el-İsfahânî (ö. 430/1038) ve el-Humeydî'nin (ö. 488/1095) de en-Nesefî rivayetine dayanan çalışmaları",
       "gas": "GAS I, 117–118, 211"
     },
     {
       "konu": "Garîbü'l-Hadîs Geleneğinde Yöntem Eleştirisi",
       "oncul": "Ebû ‘Ubeyde, el-Asma‘î, Kutrub, en-Nadr b. Şümeyl, İbrâhîm el-Harbî, Ebû Mu‘âz, Şemir b. Hamdeveyh ve İbn Kuteybe",
       "katki": "Garîbü'l-hadîs önsözünde İbn Kuteybe dışındaki bütün seleflerini yöntem bakımından 'tek bir kitap gibi' olmakla eleştirmesi ve İslâhu galati'l-muhaddisîn ile muhaddis hatalarını tashih etmesi",
-      "sonraki": "Muhammed b. Kâsım b. ‘Azre el-Ezdî'nin Mecmû‘u Garâ’ibi hadîsi'n-Nebî'de Ebû ‘Ubeyd ve İbn Kuteybe ile birlikte el-Hattâbî'yi üç ana kaynaktan biri sayması",
+      "modern": "Muhammed b. Kâsım b. ‘Azre el-Ezdî'nin Mecmû‘u Garâ’ibi hadîsi'n-Nebî'de Ebû ‘Ubeyd ve İbn Kuteybe ile birlikte el-Hattâbî'yi üç ana kaynaktan biri sayması",
       "gas": "GAS I, 211; VIII, 189, 192, 208 ve dn. 1, 261–262"
     },
     {
       "konu": "İ‘câzü'l-Kur’ân'ın Müstakil Monografi Konusu Haline Getirilmesi",
       "oncul": "4./10. yüzyıl öncesi Kur’ân üslubu ve i‘câz tartışmaları ile çağdaşı er-Rummânî",
       "katki": "Beyânü i‘câzi'l-Kur’ân ile Kur’ân üslubunun taklit edilemezliğini müstakil kuramsal bir monografi içinde temellendirmesi",
-      "sonraki": "el-Bâkıllânî'nin İ‘câzü'l-Kur’ân'da Rummânî ve Hattâbî'nin başlattığı yolu bedî‘ araçlarıyla devam ettirmesi ve Abdülkâhir el-Cürcânî ile Selâs resâ’il geleneği",
+      "modern": "el-Bâkıllânî'nin İ‘câzü'l-Kur’ân'da Rummânî ve Hattâbî'nin başlattığı yolu bedî‘ araçlarıyla devam ettirmesi ve Abdülkâhir el-Cürcânî ile Selâs resâ’il geleneği",
       "gas": "GAS XVI, 7–8, 80–81, 89"
     }
   ],
@@ -244,7 +244,7 @@
       "hedef": "ismail-es-saffar",
       "ad": "İsmâ‘îl es-Saffâr",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Edebiyat",
       "ozet": "GAS VIII, 208'de el-Hattâbî'nin filoloji ve edebiyat alanındaki hocaları arasında sayılır.",
       "gas": "GAS VIII, 208"
@@ -253,7 +253,7 @@
       "hedef": "ebu-umer-ez-zahid",
       "ad": "Ebû ‘Umer ez-Zâhid (Gulâm Sa‘leb)",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Filoloji & Edebiyat",
       "ozet": "GAS VIII, 208'de el-Hattâbî'nin filoloji ve edebiyat alanındaki hocaları arasında zikredilir.",
       "gas": "GAS VIII, 208"
@@ -262,7 +262,7 @@
       "hedef": "ebul-abbas-el-esam",
       "ad": "Ebü'l-‘Abbâs el-Esam",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Hadis & Filoloji",
       "ozet": "GAS VIII, 208'de el-Hattâbî'nin filoloji ve edebiyat alanındaki hocaları arasında anılır.",
       "gas": "GAS VIII, 208"
@@ -271,7 +271,7 @@
       "hedef": "ebu-ubeyd-el-herevi",
       "ad": "Ebû ‘Ubeyd Ahmed b. Muhammed el-Herevî (ö. 401/1011)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Hadis Filolojisi",
       "ozet": "el-Ezherî ve Ebû Süleymân el-Hattâbî'den ders almış; Ebû ‘Umer el-Melîhî ve Ebû ‘Usmân eş-Şâbînî de kendisinden rivayet etmiştir.",
       "gas": "GAS VIII, 208, 224"
@@ -280,7 +280,7 @@
       "hedef": "es-sealibi",
       "ad": "es-Se‘âlibî",
       "tur": "Öğrencisi ve Şiirlerinin Nakilcisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Şiir",
       "ozet": "GAS VIII, 208'de öğrencileri arasında sayılır; Yetîmetü'd-dehr IV, 334–336'da el-Hattâbî'nin şiir yeteneğini ve dizelerini aktarmıştır.",
       "gas": "GAS I, 210; VIII, 208"
@@ -289,7 +289,7 @@
       "hedef": "said-er-rebai",
       "ad": "Ebü'l-‘Alâ’ Sâ‘id b. el-Hasan er-Reba‘î el-Bağdâdî (ö. 417/1026)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilim & Edebiyat",
       "ozet": "Musul'da doğup Bağdat'ta yetişen Sâ‘id er-Reba‘î, Ebû Sa‘îd es-Sîrâfî ve Ebû ‘Alî el-Fârisî ile birlikte Ebû Süleymân el-Hattâbî'nin talebesi olmuş ve 380/990 yılına doğru İspanya'ya gelmiştir.",
       "gas": "GAS XVII, 238"
@@ -361,7 +361,7 @@
       "hedef": "el-asmai",
       "ad": "el-Asma‘î",
       "tur": "Yöntemini Eleştirdiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "el-Hattâbî, Garîbü'l-hadîs önsözünde selefi el-Asma‘î'nin eserini yöntem açısından İbn Kuteybe dışındaki diğer Garîbü'l-hadîs kitaplarıyla birlikte 'tek bir kitap gibi' saymıştır.",
       "gas": "GAS VIII, 208 dn. 1"
@@ -370,7 +370,7 @@
       "hedef": "kutrub",
       "ad": "Kutrub",
       "tur": "Yöntemini Eleştirdiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "el-Hattâbî'nin Garîbü'l-hadîs önsözünde zikrettiği selefleri arasında yer alır.",
       "gas": "GAS VIII, 208 dn. 1"
@@ -379,7 +379,7 @@
       "hedef": "en-nadr-b-sumeyl",
       "ad": "en-Nadr b. Şümeyl",
       "tur": "Yöntemini Eleştirdiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "el-Hattâbî'nin Garîbü'l-hadîs önsözünde zikrettiği selefleri arasında yer alır.",
       "gas": "GAS VIII, 208 dn. 1"
@@ -388,7 +388,7 @@
       "hedef": "ibrahim-el-harbi",
       "ad": "İbrâhîm el-Harbî",
       "tur": "Yöntemini Eleştirdiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "el-Hattâbî'nin Garîbü'l-hadîs önsözünde zikrettiği selefleri arasında yer alır.",
       "gas": "GAS VIII, 208 dn. 1"
@@ -397,7 +397,7 @@
       "hedef": "ebu-muaz-el-herevi",
       "ad": "Ebû Mu‘âz (Heratlı Sözlükbilimci)",
       "tur": "Yöntemini Eleştirdiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "3./9. yüzyılın ilk yarısında faaliyet göstermiş Heratlı sözlükbilimci olup el-Hattâbî onun Garîbü'l-hadîs'ini seleflerinin eserleri arasında zikretmiştir (Halîl'in el-‘Ayn râvisi Ebû Mu‘âz Abdullâh b. ‘Â’iz ile aynı kişi değildir).",
       "gas": "GAS VIII, 189, 208 dn. 1"
@@ -406,7 +406,7 @@
       "hedef": "semir-b-hamdeveyh",
       "ad": "Şemir b. Hamdeveyh",
       "tur": "Karşıt Görüş Belirttiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "K. Garîb el-hadîs'inin son derece özgün görüşler içerdiği söylenmesine karşılık el-Hattâbî önsözünde ona karşıt görüş belirterek seleflerini 'tek bir kitap gibi' olmakla nitelemiştir.",
       "gas": "GAS VIII, 192, 208 dn. 1"
@@ -415,7 +415,7 @@
       "hedef": "el-baceddai",
       "ad": "el-Bâceddâ’î (el-Hüseyn b. ‘Ayyâş b. Hâzim, ö. 204/819)",
       "tur": "Yöntemini Eleştirdiği Selef",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "el-Hattâbî'nin Garîbü'l-hadîs önsözünde selefleri arasında andığı erken dönem müellifidir (bkz. İbn Hacer, Tehzîb II, 362–363).",
       "gas": "GAS VIII, 208 dn. 1"
@@ -424,7 +424,7 @@
       "hedef": "ahmed-b-el-hasan-el-kunhi",
       "ad": "Ahmed b. el-Hasan el-Künhî",
       "tur": "Adını Andığı Fakat Tanımadığı Selef",
-      "kategori": "tenkit",
+      "kategori": "oncul",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "el-Hattâbî, Garîbü'l-hadîs önsözünde onu selefleri arasında zikretmekle birlikte Sezgin 'el-Hattâbî onu tanımamaktadır' kaydını düşer.",
       "gas": "GAS VIII, 208 dn. 1"
@@ -442,7 +442,7 @@
       "hedef": "er-rummani",
       "ad": "er-Rummânî",
       "tur": "Çağdaş Kuramsal Ortak (İ‘câzü'l-Kur’ân)",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Kur’ân Belâgatı & İ‘câz",
       "ozet": "el-Hattâbî ve el-Bâkıllânî ile birlikte i‘câzü'l-Kur’ân düşüncesini monografi haline getiren çağdaş öncülerdendir; Hattâbî, sorunsalın tartışılmasında onunla genel olarak uyum göstermektedir.",
       "gas": "GAS XVI, 8, 80, 89"
@@ -451,7 +451,7 @@
       "hedef": "el-bakillani",
       "ad": "Ebû Bekr el-Bâkıllânî (ö. 403/1013)",
       "tur": "Yolunu Sürdüren Kuramcı (İ‘câzü'l-Kur’ân)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Kur’ân Belâgatı & İ‘câz",
       "ozet": "İ‘câzü'l-Kur’ân adlı eserinde Kur’ân'ın taklit edilemezliği meselesini bedî‘in araçlarına dayandırarak Rummânî ve Hattâbî'nin başlattığı yolu devam ettirmiştir.",
       "gas": "GAS XVI, 80, 89"
@@ -460,7 +460,7 @@
       "hedef": "abdulkahir-el-curcani",
       "ad": "Abdülkâhir el-Cürcânî",
       "tur": "Selâs Resâ’il Ortağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Kur’ân Belâgatı & İ‘câz",
       "ozet": "M. Halefullâh ve M. Zağlûl Sellâm'ın Kahire 1955 / 1968 neşrinde er-Rummânî ve el-Hattâbî ile birlikte üç temel i‘câz risalesinden birinin müellifi olarak yayımlanmıştır.",
       "gas": "GAS XVI, 8, 81"
@@ -469,7 +469,7 @@
       "hedef": "ebu-nuaym-el-isfahani",
       "ad": "Ebû Nu‘aym el-İsfahânî (ö. 430/1038)",
       "tur": "en-Nesefî Rivayetinde Paralel Takipçi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Hadis",
       "ozet": "el-Hattâbî ve el-Humeydî ile birlikte Sahîh-i Buhârî çalışmalarında muhtemelen en-Nesefî rivayetini orijinal kaynak olarak kullanmıştır.",
       "gas": "GAS I, 117"
@@ -478,7 +478,7 @@
       "hedef": "el-humeydi",
       "ad": "el-Humeydî (ö. 488/1095)",
       "tur": "en-Nesefî Rivayetinde Paralel Takipçi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Hadis",
       "ozet": "el-Hattâbî ve Ebû Nu‘aym el-İsfahânî ile birlikte Sahîh-i Buhârî çalışmalarında muhtemelen en-Nesefî rivayetini orijinal kaynak olarak kullanmıştır.",
       "gas": "GAS I, 117"
@@ -487,7 +487,7 @@
       "hedef": "muhammed-b-kasim-b-azre-el-ezdi",
       "ad": "Muhammed b. Kâsım b. ‘Azre el-Ezdî (5./11. yy. ilk yarısı)",
       "tur": "Eserinden Derleme Yapan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Garîbü'l-Hadîs",
       "ozet": "Mecmû‘u Garâ’ibi hadîsi'n-Nebî (Brit. Libr. Or. 4589) adlı eserinin kolofonuna göre kitabını Ebû ‘Ubeyd, İbn Kuteybe ve Ebû Süleymân el-Hattâbî'nin Garîbü'l-hadîs'lerinden çıkarmıştır.",
       "gas": "GAS VIII, 261–262"
@@ -496,7 +496,7 @@
       "hedef": "ez-zebidi",
       "ad": "ez-Zebîdî",
       "tur": "Sözlüğüne Kaynak Alan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "Tâcü'l-‘arûs (I, 4) adlı sözlüğünün kaynakları arasında el-Hattâbî'nin İslâhu'l-elfâz adlı eserini zikretmektedir.",
       "gas": "GAS VIII, 208"
@@ -505,7 +505,7 @@
       "hedef": "yakut-el-hamevi",
       "ad": "Yâkût el-Hamevî",
       "tur": "Biyografi & Eser Aktarıcısı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi & Coğrafya",
       "ozet": "İrşâd'da (II¹, 81–87, IV², 246–260, X, 268–272) el-Hattâbî'nin biyografisini, K. el-‘Arûs ve K. el-Gunye ‘ani'l-kelâm'ı zikretmiş; Mu‘cemü'l-büldân'da (II, 222) ise K. el-Emâlî'sinden alıntı yapmıştır.",
       "gas": "GAS I, 211; VIII, 208, 275"
@@ -1214,103 +1214,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "ana",
       "ozet": "Ana Madde (210–211), Buhârî ilk şerhi İ‘lâmü's-sünen (117–118), Ebû Dâvûd şerhi Me‘âlimü's-sünen (150–151, 28 yazma), İslâhu galati'l-muhaddisîn, Garîbü'l-hadîs & 8 dizin kaydı"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Müellife ait kayıt yok (s. 163'te adaş/kök eşleşmesi: ‘Ubeydullâh b. ‘Umer b. el-Hattâb)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Müellife ait kayıt yok (s. 198, 204, 207'de Hattâbiyye fırkası lideri Ebü'l-Hattâb)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (208): Hocaları, öğrencileri, filolojik ve edebî eserleri, Garîbü'l-hadîs önsözü ve yazma tashihi; ayrıca s. 189, 192, 224, 261–262, 275 (K. el-Emâlî) & 10 dizin kaydı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "ez-Zeccâcî K. el-Ahbâr yazmasının (Reisülküttap 879/2) el-Hattâbî nüshasına dayanması (95) & dizin kayıtları (s. 134–135 Kûfeli adaş Abdullâh b. Muhammed el-Hattâbî)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Madde (80–81): Beyânü i‘câzi'l-Kur’ân (3 yazma, 2 neşir, Fransızca çeviri, 5 inceleme), Selâs resâ’il (8) & el-Bâkıllânî üzerindeki etkisi (89)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Öğrencisi Sâ‘id er-Reba‘î kaydı (238) ve şahıs/eser indeksleri (PDF 310, 324, 346, 386, 404, 427, 439)"

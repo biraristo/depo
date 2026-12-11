@@ -8,7 +8,7 @@
     "al-Marzubânî (GAS'ta bu biçimde verilmez; Batı kaynakları olarak Brockelmann S I, 190-191; Rescher II, 254; R. Sellheim, EI² VI, 634-635 anılır, GAS XVI, 242)"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "edebiyat-tarihcisi-ve-kuramcisi",
+  "sablon_tipi": "dil-edebiyat",
   "donem": "Abbasî Dönemi, 4./10. yüzyıl",
   "yuzyil_hicri": 4,
   "dogum": "296/909 veya 297 (GAS XVI, 125; XVI, 242; XVI, 351; XVII, 142; VII, 357)",
@@ -439,35 +439,35 @@
     {
       "konu": "Edebiyat eleştirisinin yazılı geleneği",
       "oncul": "3. ve 4. yüzyıl eleştiri kitapları (İbn Tabâtabâ'nın ‘İyâru'ş-şi‘r'i, el-Asma‘î'nin Fuhûlet eş-şu‘arâ'sı vb.)",
-      "merzubani": "Selefin hükümlerinin doğruluğunu sınayan, kaynaklarını açıkça belirten, kendi görüşünü ve ret kararlarını ekleyen eleştiri",
+      "katki": "Selefin hükümlerinin doğruluğunu sınayan, kaynaklarını açıkça belirten, kendi görüşünü ve ret kararlarını ekleyen eleştiri",
       "modern": "Münîr Sultân; Z. Mübârek; Brockelmann (GAS yalnız kaynak olarak gösterir)",
       "gas": "GAS XVI, 27, 57, 71-72"
     },
     {
       "konu": "Şiirdeki kusurlar",
       "oncul": "Selefin ortaya attığı terimler (lahn, sinâd, îtâ', ikvâ' vb.)",
-      "merzubani": "Terimleri açıklar; ele aldığı kusurlar çoğunlukla kafiye kusurlarıdır, bina kusurları ender",
+      "katki": "Terimleri açıklar; ele aldığı kusurlar çoğunlukla kafiye kusurlarıdır, bina kusurları ender",
       "modern": "—",
       "gas": "GAS XVI, 71-72"
     },
     {
       "konu": "İntihâl (sirkat)",
       "oncul": "—",
-      "merzubani": "Sözcük intihâlini Muvaşşah dışında bırakır; anlam intihâlini edebî eleştiriye dahil eder; ayrıntılar K. eş-Şi‘r'de",
+      "katki": "Sözcük intihâlini Muvaşşah dışında bırakır; anlam intihâlini edebî eleştiriye dahil eder; ayrıntılar K. eş-Şi‘r'de",
       "modern": "—",
       "gas": "GAS XVI, 72-73"
     },
     {
       "konu": "Antoloji türü",
       "oncul": "İbnü'l-Kelbî'nin Hâtim hakkındaki eleştirisi (düzenleme)",
-      "merzubani": "Tek şair, konu ve halife/kadın şair antolojileri; Sezgin'e göre özgün",
+      "katki": "Tek şair, konu ve halife/kadın şair antolojileri; Sezgin'e göre özgün",
       "modern": "—",
       "gas": "GAS XVI, 351-352"
     },
     {
       "konu": "Şair biyografisinin düzeni",
       "oncul": "—",
-      "merzubani": "el-Mu‘cem'de alfabetik (yaklaşık 5000 şair); el-Mu'nik'te tabakât/kronolojik; el-Müstenîr'de muhdes şairler",
+      "katki": "el-Mu‘cem'de alfabetik (yaklaşık 5000 şair); el-Mu'nik'te tabakât/kronolojik; el-Müstenîr'de muhdes şairler",
       "modern": "—",
       "gas": "GAS XVI, 242-243"
     }
@@ -764,8 +764,8 @@
       "no": 2,
       "ad": "K. eş-Şi‘r",
       "alan": "Edebiyat Kuramı",
-      "statu": "Belirsiz",
-      "ozet": "Şiir sanatının güçlü ve zayıf yanları, şiirde intihâller vb. konularda; yazar el-Muvaşşah'ın başında bu esere atıf yapar. İçeriği İbnü'n-Nedîm 133 ve Yâkût VII, 51'de ayrıntılı biçimde aktarılır. Sezgin'e göre el-Merzübânî sözcük intihâlini kapsam dışı bırakmış, anlam intihâlinin edebî eleştiriye girdiğini düşünmüş ve intihâlin ayrıntılarını K. eş-Şi‘r'de işlemiştir. GAS II, 106'ya göre İbnü'n-Nedîm (Tahran 147) eserin 2000 varaktan fazla olduğunu bildirir. Askerî'nin K. Şınâ‘a eş-şi‘r'i ile karıştırılmamalıdır. Günümüze ulaştığına dair kayıt GAS'ta yoktur.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Şiir sanatının güçlü ve zayıf yanları, şiirde intihâller vb. konularda; yazar el-Muvaşşah'ın başında bu esere atıf yapar. İçeriği İbnü'n-Nedîm 133 ve Yâkût VII, 51'de ayrıntılı biçimde aktarılır. Sezgin'e göre el-Merzübânî sözcük intihâlini kapsam dışı bırakmış, anlam intihâlinin edebî eleştiriye girdiğini düşünmüş ve intihâlin ayrıntılarını K. eş-Şi‘r'de işlemiştir. GAS II, 106'ya göre İbnü'n-Nedîm (Tahran 147) eserin 2000 varaktan fazla olduğunu bildirir. Askerî'nin K. Şınâ‘a eş-şi‘r'i ile karıştırılmamalıdır. Günümüze ulaştığına dair kayıt GAS'ta yoktur.",
       "nushalar": [],
       "nesir_tercume": "GAS'ta bildirilmiyor.",
       "gas": "GAS XVI, 72-73; II, 106"
@@ -925,8 +925,8 @@
       "no": 17,
       "ad": "K. el-Ezmine",
       "alan": "Envâ / Meteoroloji",
-      "statu": "Belirsiz",
-      "ozet": "İbnü'n-Nedîm (132)'e göre 2000 varaklık; dört mevsimin hava koşulları, bulutlar, şimşek, rüzgârlar, yağmur, sulama, mevsimlerin özellikleri, gök kubbenin sorunları, güneş, ay, ay evreleri ve bunların Araplardaki betimlemeleri, Arapların ve başka halkların günleri, ayları, yılları ile ilgili hikâye ve şiirler. ez-Zerî‘a I, 531'in yazarına göre İbn Tâvûs bu eserleri kullanmıştır. GAS'ta nüsha bildirilmez. Aynı sayfadaki el-Merzûkî'nin K. el-Ezmine ve'l-emkine'si ayrı bir yazarın eseridir.",
+      "statu": "İktibas",
+      "ozet": "Eser bağımsız bir yazmayla değil, sonraki müelliflerin kullanımı ve aktarımı yoluyla bilinir. İbnü'n-Nedîm (132)'e göre 2000 varaklık; dört mevsimin hava koşulları, bulutlar, şimşek, rüzgârlar, yağmur, sulama, mevsimlerin özellikleri, gök kubbenin sorunları, güneş, ay, ay evreleri ve bunların Araplardaki betimlemeleri, Arapların ve başka halkların günleri, ayları, yılları ile ilgili hikâye ve şiirler. ez-Zerî‘a I, 531'in yazarına göre İbn Tâvûs bu eserleri kullanmıştır. GAS'ta nüsha bildirilmez. Aynı sayfadaki el-Merzûkî'nin K. el-Ezmine ve'l-emkine'si ayrı bir yazarın eseridir.",
       "nushalar": [],
       "nesir_tercume": "GAS'ta bildirilmiyor.",
       "gas": "GAS VII, 357-358"
@@ -992,8 +992,8 @@
       "no": 23,
       "ad": "K. A‘yân eş-şi‘r li'l-medîh ve'l-hicâ' ve'l-fahr",
       "alan": "Şiir Antolojisi",
-      "statu": "Belirsiz",
-      "ozet": "İbnü'n-Nedîm'e göre (Tahran 149) tamamlanmamıştır; krş. Safedî IV, 237.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. İbnü'n-Nedîm'e göre (Tahran 149) tamamlanmamıştır; krş. Safedî IV, 237.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVI, 352"
@@ -1002,8 +1002,8 @@
       "no": 24,
       "ad": "K. et-Te‘âzî",
       "alan": "Tematik Antoloji (Taziye)",
-      "statu": "Belirsiz",
-      "ozet": "Taziye şiirleri; üç listede, yaklaşık 300 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Taziye şiirleri; üç listede, yaklaşık 300 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVI, 352; II, 66"
@@ -1012,8 +1012,8 @@
       "no": 25,
       "ad": "K. el-Merâsî",
       "alan": "Tematik Antoloji (Mersiye)",
-      "statu": "Belirsiz",
-      "ozet": "Yas şiirleri; dört listede, yaklaşık 500 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Yas şiirleri; dört listede, yaklaşık 500 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVI, 352; II, 66"
@@ -1022,8 +1022,8 @@
       "no": 26,
       "ad": "K. et-Tehânî",
       "alan": "Tematik Antoloji (Tebrik)",
-      "statu": "Belirsiz",
-      "ozet": "Tebrik şiirleri; üç listede, yaklaşık 500 sayfa. GAS'ta nüsha bildirilmez.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Tebrik şiirleri; üç listede, yaklaşık 500 sayfa. GAS'ta nüsha bildirilmez.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVI, 352"
@@ -1042,8 +1042,8 @@
       "no": 28,
       "ad": "K. Aḫbâr men temessele (minhum) bi'l-eş‘âr",
       "alan": "Tematik Antoloji",
-      "statu": "Belirsiz",
-      "ozet": "100 sayfadan fazla; tüm listelerde geçer. GAS'ta nüsha bildirilmez.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. 100 sayfadan fazla; tüm listelerde geçer. GAS'ta nüsha bildirilmez.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVI, 352"
@@ -1052,8 +1052,8 @@
       "no": 29,
       "ad": "K. Eş‘âr (tünsebü ilâ)'l-cin / Eş‘âru'l-cin el-mutemessilîn",
       "alan": "Tematik Antoloji (Cin Şiirleri)",
-      "statu": "Belirsiz",
-      "ozet": "Yaklaşık 100 sayfa; tüm listelerde geçer. II, 64'te İbnü'n-Nedîm'e göre 100 varaktan fazla olarak anılır.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Yaklaşık 100 sayfa; tüm listelerde geçer. II, 64'te İbnü'n-Nedîm'e göre 100 varaktan fazla olarak anılır.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVI, 352; II, 64"
@@ -1082,8 +1082,8 @@
       "no": 32,
       "ad": "K. el-Hedâyâ",
       "alan": "Eğlendirici Edebiyat",
-      "statu": "Belirsiz",
-      "ozet": "Yaklaşık 300 sayfa; dört listede geçer; İbnü'n-Nedîm (132-133; Tahran 148) kopyalarından birini bilmekteydi. GAS'ta günümüze ulaştığına dair kayıt yoktur.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Yaklaşık 300 sayfa; dört listede geçer; İbnü'n-Nedîm (132-133; Tahran 148) kopyalarından birini bilmekteydi. GAS'ta günümüze ulaştığına dair kayıt yoktur.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVII, 142"
@@ -1092,8 +1092,8 @@
       "no": 33,
       "ad": "K. el-‘Iyâde",
       "alan": "Eğlendirici Edebiyat",
-      "statu": "Belirsiz",
-      "ozet": "Yaklaşık 400 sayfa; İbnü'n-Nedîm, Kıftî III, 183 ve Yâkût VII, 51'de geçer (Yâkût'ta yanlışlıkla el-‘İbâde).",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Yaklaşık 400 sayfa; İbnü'n-Nedîm, Kıftî III, 183 ve Yâkût VII, 51'de geçer (Yâkût'ta yanlışlıkla el-‘İbâde).",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVII, 143"
@@ -1102,8 +1102,8 @@
       "no": 34,
       "ad": "K. et-Teslîm ve'z-ziyâre",
       "alan": "Eğlendirici Edebiyat",
-      "statu": "Belirsiz",
-      "ozet": "İbnü'n-Nedîm, Kıftî ve Safedî IV, 236'ya göre anılır.",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. İbnü'n-Nedîm, Kıftî ve Safedî IV, 236'ya göre anılır.",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVII, 143"
@@ -1112,8 +1112,8 @@
       "no": 35,
       "ad": "K. el-Ferec",
       "alan": "Eğlendirici Edebiyat",
-      "statu": "Belirsiz",
-      "ozet": "Yaklaşık 100 sayfa; dört listede geçer; 7./13. yüzyılda Halep kütüphanesinde bulunduğu bildirilir (Sbath, MIE 49/1946/38 no. 687).",
+      "statu": "Kayıp",
+      "ozet": "GAS bu eser için yazma bildirmez ve akıbetini ayrıca belirtmez; 'Kayıp' statüsü bu anlamda (bilinen nüshası yok) kullanılmıştır. Yaklaşık 100 sayfa; dört listede geçer; 7./13. yüzyılda Halep kütüphanesinde bulunduğu bildirilir (Sbath, MIE 49/1946/38 no. 687).",
       "nushalar": [],
       "nesir_tercume": "",
       "gas": "GAS XVII, 143"
@@ -1558,103 +1558,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "Kuran Bilimleri, Hadis, Tarih",
       "durum": "var",
       "ozet": "I, 270, 320, 346, 349, 374-378: Muvaşşah'ta korunan kaynaklar ve rivayet ilişkileri; adaşlar (I, 47, 161, 199); diğer kayıtlar yalnız kaynak atfıdır."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Eser listeleri ve şair maddelerinde ‘el-Merzübânî'ye göre’ kayıtları (64-66, 96, 101, 106, 209, 265, 277, 440 vb.); yüzlerce kaynak atfı katkı sayılmamıştır."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya, Kimya, Botanik",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "VI, 124 Zîc-Kasîde bilgisi; VI, 266-267 adaş."
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji, Meteoroloji",
       "durum": "ana",
       "ozet": "VII, 357-358 K. el-Ezmine."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "var",
       "ozet": "VIII, 17, 35, 67, 174, 290; çoğu Muktebes atfıdır."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Gramer",
       "durum": "var",
       "ozet": "IX, 14-20, 83, 271; çoğu Muktebes atfıdır."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Matematik Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya",
       "durum": "yok",
       "ozet": "Kayıt yok."
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "XIV, 440 Buğyetü't-taleb alıntıları; XIV, 28 adaş."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Coğrafya",
       "durum": "var",
       "ozet": "Dizin kayıtları; XV, 20-21 adaş."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat",
       "durum": "ana",
       "ozet": "XVI, 71-73, 125, 242-244, 351-352 ana maddeler; çok sayıda Muvaşşah atfı."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat ve Dizin",
       "durum": "ana",
       "ozet": "XVII, 142-143 eğlendirici edebiyat; dizin."

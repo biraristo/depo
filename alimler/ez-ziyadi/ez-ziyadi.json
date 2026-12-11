@@ -195,21 +195,21 @@
       "konu": "Sîbeveyh'in el-Kitâb'ının Doğrudan Tedristen Şerh Literatürüne Geçişi",
       "oncul": "Sîbeveyh'in el-Kitâb'ı ve bizzat Sîbeveyh'in yanında eserin bir kısmını okuması (el-Ahfeş el-Evsat, el-Cermî, el-Mâzinî halkası)",
       "katki": "İhrâcu (ya da Şerhu) nüketi kitâbi Sîbeveyh ile el-Kitâb'ın ince gramer meselelerini (nüket) müstakil bir şerh/seçki metnine dönüştürmesi",
-      "sonraki": "el-Müberred ve Basra nahiv ekolünün Sîbeveyh merkezli şerh geleneğinin pekişmesi",
+      "modern": "el-Müberred ve Basra nahiv ekolünün Sîbeveyh merkezli şerh geleneğinin pekişmesi",
       "gas": "GAS VIII, 92–93; IX, 58"
     },
     {
       "konu": "Doğa ve Meteoroloji Sözvarlığının Monografik Tasnifi",
       "oncul": "Basra filoloji okulunun erken dönem kelime ve tabiat gözlemi derlemeleri",
       "katki": "K. Esmâ’ es-sehâb ve'r-riyâh ve'l-emtâr ile bulut, rüzgar ve yağmur adlarını müstakil bir envâ’/meteoroloji sözlüğü hâlinde işlemesi",
-      "sonraki": "el-Merzûkî'nin K. el-Ezmine ve'l-emkine'sinde (I, 251) doğrudan iktibas edilen klasik meteoroloji sözvarlığı kaynağı olması",
+      "modern": "el-Merzûkî'nin K. el-Ezmine ve'l-emkine'sinde (I, 251) doğrudan iktibas edilen klasik meteoroloji sözvarlığı kaynağı olması",
       "gas": "GAS VII, 346; VIII, 93"
     },
     {
       "konu": "Basra Filoloji Geleneğinin Öğrenciler ve Rivayet Zinciriyle Kurumsallaşması",
       "oncul": "Ebû ‘Ubeyde, el-Asma‘î ve Ebû ‘Ubeyd'in Garîb/Luğat mirası",
       "katki": "Hem el-Müberred ve el-Bendenîcî'yi yetiştirmesi hem de Şemir b. Hamdeveyh'in Ziyâdât fi'l-Garîbi'l-muşannef'ini el-Ezherî'ye uzanan hatta nakletmesi",
-      "sonraki": "el-Bendenîcî'nin K. et-Takfiye'si (son kök harfine göre sözlük düzeni), el-Ezherî iktibasları ve el-Câhiz'in Fadlü'l-Basra övgüsü",
+      "modern": "el-Bendenîcî'nin K. et-Takfiye'si (son kök harfine göre sözlük düzeni), el-Ezherî iktibasları ve el-Câhiz'in Fadlü'l-Basra övgüsü",
       "gas": "GAS VIII, 84, 92, 170–171; IX, 13–14"
     }
   ],
@@ -219,7 +219,7 @@
       "hedef": "ziyad-b-ebih",
       "ad": "Ziyâd b. Ebîh (ö. 53/673)",
       "tur": "Soy Atası (Nesep)",
-      "kategori": "aile-nesep",
+      "kategori": "aile-ogrenci",
       "alan": "Nesep & Tarih",
       "ozet": "Muaviye'nin üvey kardeşi ve Irak valisi Ziyâd b. Ebîh'tir; Ebû İshâk ez-Ziyâdî onun neslinden gelmektedir.",
       "gas": "GAS I, 261–262; VIII, 92"
@@ -228,7 +228,7 @@
       "hedef": "sibeveyh",
       "ad": "Sîbeveyh",
       "tur": "Hocası (el-Kitâb Müellifi)",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "ez-Ziyâdî, el-Kitâb'ın bir kısmını Sîbeveyh'in yanında bizzat kendisinden okumuş ve üzerine İhrâcu (ya da Şerhu) nüketi kitâbi Sîbeveyh adlı eseri yazmıştır.",
       "gas": "GAS VIII, 92–93; IX, 58"
@@ -237,7 +237,7 @@
       "hedef": "ebu-ubeyde",
       "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Edebiyat",
       "ozet": "Basra okulunun büyük filologlarından Ebû ‘Ubeyde, ez-Ziyâdî'nin hocaları arasındadır.",
       "gas": "GAS VIII, 92"
@@ -246,7 +246,7 @@
       "hedef": "el-asmai",
       "ad": "el-Asma‘î",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Şiir",
       "ozet": "Basra okulunun önde gelen filologlarından el-Asma‘î, ez-Ziyâdî'nin hocaları arasındadır.",
       "gas": "GAS VIII, 92"
@@ -255,7 +255,7 @@
       "hedef": "el-muberred",
       "ad": "el-Müberred",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Sözlükbilim & Edebiyat",
       "ozet": "Basra okulunun meşhur dilbilgisi ve edebiyat âlimi Ebü'l-Abbâs el-Müberred (ö. 285/898 veya 286), ez-Ziyâdî'den ders almıştır.",
       "gas": "GAS VIII, 92"
@@ -264,7 +264,7 @@
       "hedef": "el-bendenici",
       "ad": "Ebû Bişr el-Yemân b. Ebü'l-Yemân el-Bendenîcî (200/815–284/897)",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim",
       "ozet": "Dilin kelimelerini son kök harflerine göre ilk düzenleyen K. et-Takfiye müellifi el-Bendenîcî, Bağdat, Sâmerrâ ve Basra'da bulunduğu sürede İbnü'l-A‘râbî, İbnü's-Sikkît ve er-Riyâşî'nin yanında ez-Ziyâdî'den de okumuştur.",
       "gas": "GAS VIII, 170–171"
@@ -273,7 +273,7 @@
       "hedef": "el-cahiz",
       "ad": "el-Câhiz",
       "tur": "Çağdaşı & Takdir Eden Müellif",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Filoloji Tarihi",
       "ozet": "248/862 yılında yazdığı K. el-Büldân'daki Fadlü'l-Basra ve ricâlihî bölümünde (Kıftî, İnbâh I, 248 üzerinden) Basralı filologların üstün yönlerini anlatırken çağdaşları el-Mâzinî, er-Riyâşî ve ez-Ziyâdî'nin önemini bilhassa vurgulamıştır.",
       "gas": "GAS IX, 13–14"
@@ -282,7 +282,7 @@
       "hedef": "el-mazini",
       "ad": "Ebû ‘Usmân Bekr b. Muhammed el-Mâzinî (ö. 248/862)",
       "tur": "Çağdaş Basralı Filolog & Paralel Sîbeveyh Şârihi",
-      "kategori": "cagdas",
+      "kategori": "islam-etki",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "el-Câhiz'in Fadlü'l-Basra ve ricâlihî'de ez-Ziyâdî ve er-Riyâşî ile birlikte önemini vurguladığı çağdaş Basralı filologdur; ayrıca Sîbeveyh'in el-Kitâb'ına yazdığı şerhler (no. 3–4) ez-Ziyâdî'nin şerhinin (no. 5) hemen önünde yer alır.",
       "gas": "GAS IX, 13–14, 58"
@@ -291,7 +291,7 @@
       "hedef": "er-riyasi",
       "ad": "Ebü'l-Fadl er-Riyâşî",
       "tur": "Çağdaş Basralı Filolog & Ortak Hoca",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Dilbilgisi",
       "ozet": "el-Câhiz'in Fadlü'l-Basra ve ricâlihî'de el-Mâzinî ve ez-Ziyâdî ile birlikte önemini vurguladığı çağdaşıdır (GAS IX, 13); ayrıca el-Bendenîcî hem er-Riyâşî'den hem de ez-Ziyâdî'den okumuştur (GAS VIII, 171).",
       "gas": "GAS VIII, 171; IX, 13–14"
@@ -300,7 +300,7 @@
       "hedef": "semir-b-hamdeveyh",
       "ad": "Şemir b. Hamdeveyh (ö. 255/869)",
       "tur": "Eserini Naklettiği Çağdaşı",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Sözlükbilim",
       "ozet": "Şemir b. Hamdeveyh'in Ebû ‘Ubeyd'e yazdığı Ziyâdât fi'l-Garîbi'l-muşannef adlı eseri ez-Ziyâdî tarafından nakledilmiştir (bkz. el-Ezherî I, 20).",
       "gas": "GAS VIII, 83–84"
@@ -318,7 +318,7 @@
       "hedef": "el-ezheri",
       "ad": "el-Ezherî",
       "tur": "Naklini Aktaran Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "el-Ezherî I, 20'de Şemir b. Hamdeveyh'in Ziyâdât fi'l-Garîbi'l-muşannef'inin ez-Ziyâdî tarafından nakledildiği kaydedilmiştir.",
       "gas": "GAS VIII, 84"
@@ -327,7 +327,7 @@
       "hedef": "el-merzuki",
       "ad": "el-Merzûkî",
       "tur": "Alıntılayan Müellif (Envâ’)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Ulusal Meteoroloji (Envâ’)",
       "ozet": "el-Merzûkî'nin K. el-Ezmine'sinde (I, 251) ez-Ziyâdî'nin K. Esmâ’ü's-sehâbi ve'r-riyâh ve'l-emtâr adlı eserinden alıntılar yer almaktadır.",
       "gas": "GAS VII, 346"
@@ -336,7 +336,7 @@
       "hedef": "ebu-zekvan",
       "ad": "Ebû Zekvân el-Kâsım b. İsmâ‘îl",
       "tur": "Atıfta Bulunan Müellif",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Şiir",
       "ozet": "es-Sûlî'nin K. el-Evrâk I ve II'sinin kaynakları arasında yer alan Abbâsî şairleri hakkındaki kitabında İbrâhîm b. Süfyân ez-Ziyâdî'ye atıfta bulunmaktadır.",
       "gas": "GAS XVI, 284"
@@ -345,7 +345,7 @@
       "hedef": "es-suli",
       "ad": "Ebû Bekr es-Sûlî",
       "tur": "Dolaylı İktibas Eden (K. el-Evrâk)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat Tarihi & Ahbâr",
       "ozet": "K. el-Evrâk I ve II'de kaynak olarak kullandığı Ebû Zekvân el-Kâsım b. İsmâ‘îl üzerinden İbrâhîm b. Süfyân ez-Ziyâdî atıflarını aktarmıştır.",
       "gas": "GAS XVI, 284"
@@ -354,7 +354,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Temel Biyobibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Bibliyografya",
       "ozet": "el-Fihrist (s. 58)'de ez-Ziyâdî'nin biyografisini ve dört temel eserini (K. Esmâ’ es-sehâb ve'r-riyâh ve'l-emtâr, K. el-Emsâl, İhrâcu nüketi kitâbi Sîbeveyh, K. en-Nakt ve'ş-şekl) kaydetmiştir.",
       "gas": "GAS VII, 346; VIII, 93"
@@ -363,7 +363,7 @@
       "hedef": "el-kifti",
       "ad": "el-Kıftî",
       "tur": "Biyografik & Nakil Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi",
       "ozet": "İnbâhü'r-ruvât'ta (I, 166–167) ez-Ziyâdî maddesini aktarmış, ayrıca I, 248'de el-Câhiz'in K. el-Büldân / Fadlü'l-Basra ve ricâlihî bölümündeki ez-Ziyâdî övgüsünü muhafaza etmiştir.",
       "gas": "GAS VIII, 93; IX, 14"
@@ -372,7 +372,7 @@
       "hedef": "ebut-tayyib-el-lugavi",
       "ad": "Ebü't-Tayyib el-Lugavî",
       "tur": "Klasik Tabakat Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tabakat",
       "ozet": "Merâtibü'n-nahviyyîn (s. 75–76) adlı eserinde ez-Ziyâdî hakkında bilgi aktaran klasik kaynaklardandır.",
       "gas": "GAS VIII, 93"
@@ -381,7 +381,7 @@
       "hedef": "es-sirafi",
       "ad": "es-Sîrâfî",
       "tur": "Klasik Tabakat Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tabakat",
       "ozet": "Ahbârü'n-nahviyyîn (s. 88) adlı eserinde ez-Ziyâdî'nin Basra dilcileri arasındaki yerini kaydetmiştir.",
       "gas": "GAS VIII, 93"
@@ -390,7 +390,7 @@
       "hedef": "ez-zubeydi",
       "ad": "ez-Zübeydî",
       "tur": "Klasik Tabakat Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tabakat",
       "ozet": "Tabakâtü'n-nahviyyîn ve'l-lugaviyyîn (s. 106) adlı eserinde ez-Ziyâdî maddesini nakletmiştir.",
       "gas": "GAS VIII, 93"
@@ -399,7 +399,7 @@
       "hedef": "el-merzubani",
       "ad": "el-Merzübânî",
       "tur": "Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyografi & Edebiyat",
       "ozet": "el-Muktebes (s. 219) adlı eserinde ez-Ziyâdî hakkında biyografik kayıt sunmuştur.",
       "gas": "GAS VIII, 93"
@@ -408,7 +408,7 @@
       "hedef": "ibnul-enbari",
       "ad": "İbnü'l-Enbârî",
       "tur": "Klasik Tabakat Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tabakat",
       "ozet": "Nüzhetü'l-elibbâ’ (s. 269) adlı eserinde ez-Ziyâdî biyografisine yer vermiştir.",
       "gas": "GAS VIII, 93"
@@ -417,7 +417,7 @@
       "hedef": "yakut-el-hamevi",
       "ad": "Yâkût el-Hamevî",
       "tur": "Klasik Biyografi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyografi",
       "ozet": "İrşâdü'l-erîb (I, 62–63) adlı eserinde ez-Ziyâdî hakkında biyografik madde vermiştir.",
       "gas": "GAS VIII, 93"
@@ -426,7 +426,7 @@
       "hedef": "es-suyuti",
       "ad": "es-Suyûtî",
       "tur": "Klasik Tabakat & Dil Ansiklopedisi Kaynağı",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Tabakat & Dilbilim",
       "ozet": "Buğyetü'l-vu‘ât (s. 181) ve el-Müzhir (II, 408) adlı eserlerinde ez-Ziyâdî'ye yer vermiştir.",
       "gas": "GAS VIII, 93"
@@ -760,103 +760,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Ana âlim hakkında doğrudan kayıt yok (atası Ziyâd b. Ebîh 249, 261–262 ile adaşları Ebû Hassân ez-Ziyâdî 316 ve Ca‘fer b. Muhammed ez-Ziyâdî 41 geçer)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Ana âlim hakkında kayıt yok (adaşı Ebû Hassân ez-Ziyâdî 94–95 ve Muhammed b. Mansûr b. Ziyâd 601 geçer)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Ana âlim hakkında kayıt yok (dizinde Ebû Ziyâd el-Kilâbî 331–332 geçer)"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Ana âlim hakkında kayıt yok (89 dn. 1'de adaşı Ebû Hassân ez-Ziyâdî hakkındaki B. Dodge teşhisi reddedilir)"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Envâ’ müellifleri (XII, 346): K. Esmâ’ü's-sehâbi ve'r-riyâh ve'l-emtâr, el-Merzûkî Ezmine (I, 251) alıntıları & 4 dizin satırı"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (92–93): biyografi, Sîbeveyh/Ebû ‘Ubeyde/el-Asma‘î, el-Müberred, 4 eser; Şemir b. Hamdeveyh nakli (83–84), el-Bendenîcî (170–171) & 6 dizin satırı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "var",
       "ozet": "el-Câhiz'in Fadlü'l-Basra övgüsü (13–14), Sîbeveyh el-Kitâb şerhi no. 5: Şerhu (ya da İhrâcü) nüketi Sîbeveyh (58) & 3 dizin satırı"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Ana âlim hakkında kayıt yok (175 dn. 1'de Ya‘kûbî kaynağında adaşı Ebû/Ebü'l-Hasan ez-Ziyâdî geçer)"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Ana âlim hakkında kayıt yok (2–3'te Ebû Ziyâd el-Kilâbî geçer)"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "İçindekiler (2. Basra), XVI, 283 (dizin atfı; taramada eksik) ve XVI, 284 (Ebû Zekvân'ın es-Sûlî K. el-Evrâk kaynağı olarak atfı)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Şahıs indeksi (XVI, 283; XVII, 184) ve eser indeksinde (ez-Ziyâdî) kayıtlı 3 şüpheli başlık (K. el-Âbâ’ ve'l-ümmehât, K. Megâzî ‘Urve b. ez-Zübeyr, K. Tenmîk el-ahbâr)"

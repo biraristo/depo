@@ -206,21 +206,21 @@
       "konu": "Tıp & Beslenme / Ruh Sağlığı",
       "oncul": "Klasik müfred ilaçlar, şerbetler (eşribe) ve felsefî teselli literatürü",
       "katki": "İçecekler (*K. el-Eşribe*), yemek terkipleri (*K. eṭ-Ṭabîḫ / Terkîbü'l-bâcât*), müfred ilaçlar (*K. el-Edviyeti'l-müfrede*) ve ölüm üzüntüsünün giderilmesi (*R. fî Defʿi'l-ġamm mine'l-mevt*) ile tıbbı beslenme, farmakoloji ve ruhsal/ahlâkî tedaviyle bütünleştirme",
-      "sonraki": "[[el-biruni|el-Bîrûnî]]'nin *K. eş-Şaydene*'de (31a, 50a–59b) doğrudan iktibasları ve H. 8.–13. yüzyıllar arası İstanbul–Tahran–Ankara yazma geleneği",
+      "modern": "[[el-biruni|el-Bîrûnî]]'nin *K. eş-Şaydene*'de (31a, 50a–59b) doğrudan iktibasları ve H. 8.–13. yüzyıllar arası İstanbul–Tahran–Ankara yazma geleneği",
       "gas": "GAS III, 336"
     },
     {
       "konu": "Hikemiyât & Felsefî Diyalog",
       "oncul": "[[ibnul-mukaffa|İbnü'l-Mukaffa‘]]'ın âdâb metinleri ve [[el-cahiz|el-Câhiz]]'in *İstiṭâletü'l-fehm* eseri",
       "katki": "*Câvîdân ḫired* (*el-Ḥikmetü'l-ḫâlide*) içinde İran ve Arap hikmet mirasını bir araya getirme ve [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]]'nin 175 sorusunu yanıtlayan *el-Hevâmil ve'ş-şevâmil* ile sistematik felsefî-psikolojik soru-cevap yöntemi",
-      "sonraki": "M. Arkoun'un 4./10. yüzyıl Arap hümanizması çözümlemeleri ve İ. ‘Abbâs'ın İran–Arap hikmet edebiyatı paralellik incelemeleri",
+      "modern": "M. Arkoun'un 4./10. yüzyıl Arap hümanizması çözümlemeleri ve İ. ‘Abbâs'ın İran–Arap hikmet edebiyatı paralellik incelemeleri",
       "gas": "GAS XVI, 161–162; XVII, 14–15, 18, 179"
     },
     {
       "konu": "Simya Literatürü & Bilimler Tasnifi",
       "oncul": "[[cabir-b-hayyan|Câbir b. Hayyân]] ve [[ebubekir-er-razi|Ebû Bekr er-Râzî]]'nin simya külliyatı; ilimler mertebesi ve astroloji rivayetleri",
       "katki": "*el-Kenzü'l-kebîr* ve *R. fî Ẕikri'l-ḥaceri'l-aʿẓam* ile simya incelemeleri; *K. Merâtibu'l-ʿulûm ve tertîbü's-seʿâdât* ile ilimler tasnifinde astronom ve astrologlara dair tarihî rivayetleri derleme",
-      "sonraki": "[[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin simya eleştirisi (*İmtâ‘* II, 39) ile [[ibn-tavus|İbn Tâvûs]]'un *Ferecü'l-mehmûm*'da (s. 206, 208) fragman aktarımı ve astroloji inancı yorumu",
+      "modern": "[[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin simya eleştirisi (*İmtâ‘* II, 39) ile [[ibn-tavus|İbn Tâvûs]]'un *Ferecü'l-mehmûm*'da (s. 206, 208) fragman aktarımı ve astroloji inancı yorumu",
       "gas": "GAS IV, 291; V, 425; VII, 16–17, 398"
     }
   ],
@@ -917,103 +917,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "el-Mutavvik'in *K. el-Vüzerâ’* eserini *Tecâribü'l-ümem*'de kullanması (376–377), İbn Zencî bağlamında *Tecârib* I, 10 (377) & el-Utrûş maddesinde *Tecârib* V, 102 (567)"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Kayıp şiir derlemesi *K. el-Müstevfâ* (77; Dizin TR 767), edebî derleme *K. Ünsi'l-ferîd* (83) & et-Tüsterî maddesinde *Tecârib* IV, 52, 58, 128 (623)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Tıp Maddesi (336): 421/1030 vefatı; *K. el-Eşribe*, *K. eṭ-Ṭabîḫ*, *R. fî Defʿi'l-ġamm* (5 yazma) & *K. el-Edviyeti'l-müfrede* (el-Bîrûnî iktibasları)"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "ana",
       "ozet": "Ana Simya Maddesi (291): Câbir ve er-Râzî etkisi, et-Tevhîdî'nin tenkidi, *el-Kenzü'l-kebîr*, *R. fi'l-Kîmiyâ' (?)* & *R. fî Ẕikri'l-ḥaceri'l-aʿẓam*"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Eklemeler (415, 425): IV, 291'deki 2 ve 3 no.'lu simya yazmalarının tek makalenin kopyaları olduğunun tespiti (425); 415 satırı taramada kesiktir"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "*K. Merâtibu'l-‘ulûm ve tertîbü's-se‘âdât* & İbn Tâvûs'un astroloji fragmanı (16–17); Eklemeler'de *el-Kenzü'l-kebîr* Tunus yazması (398)"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "el-Câhiz'in *İstiṭâletü'l-fehm* eserinin *Câvîdân ḫired* (*el-Ḥikme el-ḫâlide*, Kahire 1952) içinde alıntılanması (161–162)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Edebiyat Maddesi (180 — girişten sonra taramada kesik): es-Se‘âlibî'nin övgüsü; *el-Hevâmil ve'ş-şevâmil* (179, 284); *el-Ḥikmetü'l-ḫâlide* (14–15, 18); Dizin (TR 235, 336, 346, 412, 437)"

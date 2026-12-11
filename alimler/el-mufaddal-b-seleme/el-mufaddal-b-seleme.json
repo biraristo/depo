@@ -204,21 +204,21 @@
       "konu": "Basra Sözlükçülüğüne (K. el-‘Ayn) Sistematik Eleştiri",
       "oncul": "el-Halîl b. Ahmed'in K. el-‘Ayn sözlüğü ve en-Nadr b. Şümeyl ile başlayan erken eleştiri-ilave geleneği",
       "katki": "K. er-Red ‘ale'l-Halîl ve islâh mâ [fî] K. el-‘Ayn mine'l-galat ve'l-muhâl ve't-tashîf ile Kûfe mektebinden kapsamlı bir yanlış ve tashîf eleştirisi yöneltmesi",
-      "sonraki": "İbn Düreyd'in K. et-Tavassut'u (arabulucu), Niftaveyh ve İbn Dürüsteveyh'in el-Mufaddal'a yönelik müstakil reddiyeleri",
+      "modern": "İbn Düreyd'in K. et-Tavassut'u (arabulucu), Niftaveyh ve İbn Dürüsteveyh'in el-Mufaddal'a yönelik müstakil reddiyeleri",
       "gas": "GAS VIII, 55, 103, 139–140, 150"
     },
     {
       "konu": "Atasözleri ve Deyim Şerhçiliğinin Sistemleştirilmemiş Erken Derlemesi",
       "oncul": "Erken dönem emsâl derlemeleri ve Muhammed b. Habîb'in şerhleri",
       "katki": "K. el-Fâhir ile geniş bir deyim, atasözü ve özdeyiş korpusunu Muhammed b. Habîb'in açıklamalarına dayanarak aktarması",
-      "sonraki": "Gâyetü'l-arab (1/5), Muhammed b. el-Hasan'ın el-Muhtasar'ı, el-Meydânî, Hizâne ve 5./11. yy. anonim K. el-Emsâl iktibasları",
+      "modern": "Gâyetü'l-arab (1/5), Muhammed b. el-Hasan'ın el-Muhtasar'ı, el-Meydânî, Hizâne ve 5./11. yy. anonim K. el-Emsâl iktibasları",
       "gas": "GAS VIII, 139–140, 261–262; XVI, 208"
     },
     {
       "konu": "Çok Disiplinli Kûfe Filolojisi (Müzik, Hat ve Envâ’ Açılımı)",
       "oncul": "İbnü's-Sikkît, İbnü'l-A‘râbî ve Sa‘leb çizgisindeki Kûfe filoloji ve nahiv birikimi",
       "katki": "Sözlükbilim ve nahiv yanında müzik kuramı (K. el-‘Ûd ve'l-melâhî), yazı sanatı (K. el-Hat ve'l-kalem, K. Mâ yahtâcü ileyhi'l-kâtib) ve meteoroloji (K. el-Envâ’ ve'l-bevârih) sahalarında eserler vermesi",
-      "sonraki": "el-Merzûkî Ezmine'de envâ’ iktibasları, K. el-Eğânî nakilleri ve Ebû Mûsâ b. Merdân üzerinden Kûfe nahiv çizgisinin devamı",
+      "modern": "el-Merzûkî Ezmine'de envâ’ iktibasları, K. el-Eğânî nakilleri ve Ebû Mûsâ b. Merdân üzerinden Kûfe nahiv çizgisinin devamı",
       "gas": "GAS VII, 350; VIII, 139–140; IX, 139–140, 145; XVI, 306, 340, 412"
     }
   ],
@@ -228,7 +228,7 @@
       "hedef": "seleme-b-asim",
       "ad": "Seleme b. ‘Âsım",
       "tur": "Babası ve Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi & Sözlükbilim",
       "ozet": "el-Mufaddal b. Seleme'nin babası ve ilk hocalarından biridir (GAS VIII, 139); GAS IX İçindekiler listesinde (TR 151) Kûfe dilbilgisi uzmanları arasında s. 125'te yer alır.",
       "gas": "GAS VIII, 139; IX, 125 [İçindekiler]"
@@ -237,7 +237,7 @@
       "hedef": "ibnul-arabi",
       "ad": "İbnü'l-A‘râbî",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Şiir",
       "ozet": "el-Mufaddal b. Seleme, Kûfe okulunun önde gelen sözlükbilimcilerinden İbnü'l-A‘râbî'den ders almıştır.",
       "gas": "GAS VIII, 139"
@@ -246,7 +246,7 @@
       "hedef": "ibnus-sikkit",
       "ad": "İbnü's-Sikkît",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Şiir",
       "ozet": "GAS VIII, 129–130'da İbnü's-Sikkît'in (ö. 243/857 veya 244, 246) öğrencileri arasında Ebû Hanîfe ed-Dîneverî ve es-Sükkerî ile birlikte el-Mufaddal b. Seleme de sayılır; GAS VIII, 139'da da hocaları arasında anılır.",
       "gas": "GAS VIII, 129–130, 139"
@@ -255,7 +255,7 @@
       "hedef": "umer-b-sebbe",
       "ad": "‘Umer b. Şebbe",
       "tur": "Hocası",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Ahbâr & Sözlükbilim",
       "ozet": "el-Mufaddal b. Seleme'nin kendisinden okuduğu hocalarından biridir.",
       "gas": "GAS VIII, 139"
@@ -264,7 +264,7 @@
       "hedef": "saleb",
       "ad": "Sa‘leb",
       "tur": "Hocası (Yaşça Büyük)",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Sözlükbilim & Dilbilgisi",
       "ozet": "el-Mufaddal b. Seleme, kendisinden birkaç yaş büyük olan Kûfe ekolünün büyük filoloğu Sa‘leb'den de okumuştur.",
       "gas": "GAS VIII, 139"
@@ -273,7 +273,7 @@
       "hedef": "ebu-bekr-es-suli",
       "ad": "Ebû Bekr es-Sûlî",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Edebiyat & Sözlükbilim",
       "ozet": "GAS VIII, 139'da el-Mufaddal b. Seleme'nin 'ismen bilinen öğrencisi' olarak kaydedilir.",
       "gas": "GAS VIII, 139"
@@ -282,7 +282,7 @@
       "hedef": "ebu-musa-b-merdan",
       "ad": "Ebû Mûsâ b. Merdân",
       "tur": "Öğrencisi",
-      "kategori": "hoca-ogrenci",
+      "kategori": "aile-ogrenci",
       "alan": "Dilbilgisi (Nahiv)",
       "ozet": "Kûfeli dilbilgisi uzmanı ve K. el-Kıyâs ‘alâ usûli'n-nahv müellifi Ebû Mûsâ b. Merdân (ö. muhtemelen 325/937), el-Mufaddal b. Seleme'nin yanında eğitim almıştır.",
       "gas": "GAS IX, 145"
@@ -291,7 +291,7 @@
       "hedef": "el-feth-b-hakan",
       "ad": "el-Feth b. Hâkân (Vezir)",
       "tur": "Hamisi ve Dostu",
-      "kategori": "saray-hami",
+      "kategori": "aile-ogrenci",
       "alan": "İdarî Çevre & Himaye",
       "ozet": "Vezir İsmâ‘îl b. Bülbül ile birlikte el-Mufaddal b. Seleme'nin hamileri ve dostları arasında yer almıştır.",
       "gas": "GAS VIII, 139"
@@ -300,7 +300,7 @@
       "hedef": "ismail-b-bulbul",
       "ad": "İsmâ‘îl b. Bülbül (Vezir)",
       "tur": "Hamisi ve Dostu",
-      "kategori": "saray-hami",
+      "kategori": "aile-ogrenci",
       "alan": "İdarî Çevre & Himaye",
       "ozet": "Vezir el-Feth b. Hâkân ile birlikte el-Mufaddal b. Seleme'nin hamileri ve dostları arasında yer almıştır.",
       "gas": "GAS VIII, 139"
@@ -309,7 +309,7 @@
       "hedef": "el-halil-b-ahmed",
       "ad": "el-Halîl b. Ahmed",
       "tur": "Eleştirdiği Öncül (K. el-‘Ayn Müellifi)",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Sözlükbilim",
       "ozet": "el-Mufaddal b. Seleme, el-Halîl b. Ahmed'in K. el-‘Ayn'ına yönelik K. er-Red ‘ale'l-Halîl ve islâh mâ [fî] K. el-‘Ayn mine'l-galat ve'l-muhâl ve't-tashîf adlı reddiyeyi yazmıştır; bu eleştirinin haklı olup olmadığı tartışılmıştır.",
       "gas": "GAS VIII, 55, 103, 139–140, 150"
@@ -318,7 +318,7 @@
       "hedef": "ibn-dureyd",
       "ad": "İbn Düreyd",
       "tur": "Arabulucu Müellif (K. et-Tavassut)",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Sözlükbilim",
       "ozet": "K. et-Tavassut adlı eserinde el-Halîl ile onu eleştiren el-Mufaddal b. Seleme arasında arabuluculuk yapmıştır; eser Ebû Alî b. Mukle ve Ebû Hafs'ın kendisinden el-Mufaddal'ın reddiyesini okudukları sıradaki açıklamalarından oluşur.",
       "gas": "GAS VIII, 55, 103"
@@ -327,7 +327,7 @@
       "hedef": "niftaveyh",
       "ad": "Niftaveyh",
       "tur": "Kendisine Reddiye Yazan",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Sözlükbilim",
       "ozet": "Ebû Abdullâh İbrâhîm b. Muhammed b. ‘Arefe Niftaveyh (ö. 323/935), el-Mufaddal'ın K. el-‘Ayn eleştirisine karşı K. er-Red ‘ale'l-Mufaddal (b. Seleme) fî nakdihî ‘ale'l-Halîl adlı reddiyeyi yazmıştır.",
       "gas": "GAS VIII, 55, 150"
@@ -336,7 +336,7 @@
       "hedef": "ibn-durusteveyh",
       "ad": "İbn Dürüsteveyh",
       "tur": "Kendisine Reddiye Yazan",
-      "kategori": "tenkit",
+      "kategori": "polemik",
       "alan": "Sözlükbilim",
       "ozet": "İbn Dürüsteveyh (ö. 347/958), el-Mufaddal b. Seleme'nin K. el-‘Ayn eleştirisine karşı er-Red ‘ale'l-Mufaddal fi'r-red ‘ale'l-Halîl adlı eseri kaleme almıştır.",
       "gas": "GAS VIII, 55"
@@ -354,7 +354,7 @@
       "hedef": "es-sukkeri",
       "ad": "es-Sükkerî",
       "tur": "Sınıf Arkadaşı & Paralel Dîvân Düzenleyicisi",
-      "kategori": "cagdas",
+      "kategori": "aile-ogrenci",
       "alan": "Şiir & Sözlükbilim",
       "ozet": "Her ikisi de İbnü's-Sikkît'in öğrencileri arasında yer almış (GAS VIII, 129) ve erken Emevî şairi eş-Şımme el-Kuşeyrî'nin şiirlerini düzenlemişlerdir (GAS II, 343).",
       "gas": "GAS II, 343; VIII, 129"
@@ -363,7 +363,7 @@
       "hedef": "es-simme-el-kuseyri",
       "ad": "eş-Şımme el-Kuşeyrî",
       "tur": "Şiirlerini Düzenlediği Şair",
-      "kategori": "etki",
+      "kategori": "oncul",
       "alan": "Şiir & Edebiyat Tarihi",
       "ozet": "Erken Emevî döneminin mukıllûn şairlerinden eş-Şımme el-Kuşeyrî'nin şiirleri es-Sükkerî ve el-Mufaddal b. Seleme tarafından düzenlenmiştir (Şi‘ru eş-Şimme el-Kuşeyrî).",
       "gas": "GAS II, 343; XVI, 306"
@@ -372,7 +372,7 @@
       "hedef": "el-merzuki",
       "ad": "el-Merzûkî",
       "tur": "Alıntılayan Müellif (Envâ’)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Ulusal Meteoroloji (Envâ’)",
       "ozet": "el-Mufaddal b. Seleme'nin K. el-Envâ’ ve'l-bevârih adlı eserinden yapılan alıntıların el-Merzûkî'nin K. el-Ezmine ve'l-emkine'sinde (I, 279) günümüze ulaştığı anlaşılmaktadır.",
       "gas": "GAS VII, 350"
@@ -381,7 +381,7 @@
       "hedef": "ibnus-sirafi",
       "ad": "İbnü's-Sîrâfî",
       "tur": "Eserine Talik Yazan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "el-Kıftî'nin sahip olduğu birkaç ciltlik nüsha üzerinde el-Mufaddal b. Seleme'nin sözlük eserlerinden birine (K. el-Bâri‘ veya sonraki eser) İbnü's-Sîrâfî'nin bazı talikler yazdığı kaydedilir.",
       "gas": "GAS VIII, 140"
@@ -390,7 +390,7 @@
       "hedef": "muhammed-b-el-hasan",
       "ad": "Muhammed b. el-Hasan b. Muhammed b. el-Hasan",
       "tur": "Muhtasar ve Şârih (K. el-Fâhir)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim & Atasözleri",
       "ozet": "el-Mufaddal'ın K. el-Fâhir'ini el-Muhtasar mine'l-Fâhir [fi]'l-emsâli's-sâ’ire adıyla özetlemiş ve şerhetmiştir (İstanbul Üniv. Ktp. A. Y. 656).",
       "gas": "GAS VIII, 140"
@@ -399,7 +399,7 @@
       "hedef": "ebu-ali-b-mukle",
       "ad": "Ebû Alî b. Mukle (ö. 328/940)",
       "tur": "Reddiyesini Okuyan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "Ebû Hafs ile birlikte İbn Düreyd'den el-Mufaddal b. Seleme'nin K. er-Red ‘ale'l-Halîl adlı eserini okumuş, İbn Düreyd'in bu okumadaki açıklamaları K. et-Tavassut'u oluşturmuştur.",
       "gas": "GAS VIII, 103"
@@ -408,7 +408,7 @@
       "hedef": "ebu-hafs-el-isfahani",
       "ad": "Ebû Hafs el-İsfahânî el-Varrâk",
       "tur": "K. et-Tavassut Derleyicisi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Sözlükbilim",
       "ozet": "İbn Düreyd'den el-Mufaddal b. Seleme'nin K. er-Red ‘ale'l-Halîl'ini okurken İbn Düreyd'in yaptığı açıklamaları toplayarak K. et-Tavassut'u meydana getirmiştir.",
       "gas": "GAS VIII, 103"
@@ -417,7 +417,7 @@
       "hedef": "el-hasan-b-muhammed-el-isfahani",
       "ad": "el-Hasan b. Muhammed el-İsfahânî",
       "tur": "Kitabından İstinsah Eden",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Ahbâr",
       "ozet": "Ebü'l-Ferec el-İsfahânî'nin amcası ve K. el-Eğânî'de en çok rivayet ettiği ikinci kişi olup, Eğânî XVI, 21'de bir haberi doğrudan el-Mufaddal b. Seleme'nin kitabından istinsah ederek ('nesahtü min Kitâbi'l-Mufaddal b. Seleme') aktarmıştır.",
       "gas": "GAS XVI, 340"
@@ -426,7 +426,7 @@
       "hedef": "ebul-ferec-el-isfahani",
       "ad": "Ebü'l-Ferec el-İsfahânî",
       "tur": "Dolaylı İktibas Eden (K. el-Eğânî)",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Ahbâr",
       "ozet": "K. el-Eğânî'de amcası el-Hasan b. Muhammed el-İsfahânî tarikiyle 'Kitâbü'l-Mufaddal b. Seleme'den (Eğânî XVI, 21) ve ayrıca GAS XVI, 342–343'teki Bağdatlı bir kaynak aracılığıyla el-Mufaddal b. Seleme'den alıntılar yapmıştır.",
       "gas": "GAS XVI, 340, 343"
@@ -435,7 +435,7 @@
       "hedef": "el-meydani",
       "ad": "el-Meydânî",
       "tur": "K. el-Fâhir'den Alıntılayan",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Atasözleri (Emsâl)",
       "ozet": "el-Mufaddal b. Seleme'nin K. el-Fâhir adlı eserinden sonraki dönemde alıntılar yapan başlıca müellifler arasındadır.",
       "gas": "GAS VIII, 139"
@@ -444,7 +444,7 @@
       "hedef": "ibnul-enbari",
       "ad": "İbnü'l-Enbârî",
       "tur": "Talebesinin Fâhir Notu",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Edebiyat & Tarih",
       "ozet": "el-Mufaddal b. Seleme'nin K. el-Fâhir'inin (Leiden 1915, s. 1) başında İbnü'l-Enbârî'nin adı verilmeyen bir talebesi, İbn Kuteybe'nin K. el-Ma‘ârif'inin İbn Habîb'in Muhabber'inden intihal olduğunu ileri sürmüştür.",
       "gas": "GAS XVI, 208"
@@ -453,7 +453,7 @@
       "hedef": "ibn-kuteybe",
       "ad": "İbn Kuteybe",
       "tur": "Fâhir'de Hakkında İntihal İddiası Aktarılan",
-      "kategori": "etki",
+      "kategori": "polemik",
       "alan": "Edebiyat & Tarih",
       "ozet": "el-Mufaddal b. Seleme'nin K. el-Fâhir'inin Leiden 1915 neşri s. 1'de aktarıldığına göre İbnü'l-Enbârî'nin adı verilmeyen bir talebesi, İbn Kuteybe'nin K. el-Ma‘ârif'ini İbn Habîb'in Muhabber'inin intihali olarak nitelemiştir.",
       "gas": "GAS XVI, 208"
@@ -462,7 +462,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü'n-Nedîm",
       "tur": "Temel Biyobibliyografik Kaynak",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Bibliyografya",
       "ozet": "el-Fihrist'te (s. 73–74, 159) el-Mufaddal b. Seleme'nin biyografisini, eser listesini, K. el-Envâ’ ve'l-bevârih'ini, el-Müdhal'ini ve eş-Şımme el-Kuşeyrî dîvânını kaydeden temel kaynaktır.",
       "gas": "GAS II, 343; VII, 350; VIII, 140; IX, 139; XVI, 306"
@@ -471,7 +471,7 @@
       "hedef": "el-kifti",
       "ad": "el-Kıftî",
       "tur": "Kaynak & Yazma Nüsha Sahibi",
-      "kategori": "etki",
+      "kategori": "islam-etki",
       "alan": "Biyobibliyografi & Sözlükbilim",
       "ozet": "İnbâhü'r-ruvât'ta (III, 305–311) el-Mufaddal'ın eser listesini ve şiir dizelerini aktarmış, ayrıca üzerinde İbnü's-Sîrâfî'nin taliklerini ihtiva eden sözlük ciltlerinden birkaçına sahip olduğunu bildirmiştir (GAS VIII, 140).",
       "gas": "GAS VIII, 140; IX, 139; XVI, 306"
@@ -1149,103 +1149,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
       "durum": "var",
       "ozet": "eş-Şımme el-Kuşeyrî dîvân düzenlemesi (343) & dizin (751)"
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Envâ' müellifleri (350): K. el-Envâ’ ve'l-bevârih & el-Merzûkî Ezmine iktibası"
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "ana",
       "ozet": "Ana Madde (139–141): K. el-Fâhir, K. el-Bâri‘, K. el-‘Ayn reddiyesi (55, 103, 150) & 15 dizin kaydı"
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Madde (139–140): 3 nahiv/morfoloji eseri, öğrencisi Ebû Mûsâ b. Merdân (145) & dizin (136, 144)"
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Maddeler: Edebiyat (306), Yazı Sanatı (412–413), Fâhir intihal kaydı (208) & Eğânî kaynakları (340, 343)"
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "İndeksler: XVII, 243–244 (Müzik), K. el-Hat ve'l-kalem, K. Âlât / Mâ yahtâcü ileyhi'l-kâtib & K. el-Fâhir"

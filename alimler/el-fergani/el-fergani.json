@@ -209,7 +209,7 @@
       "hedef": "el-harizmi",
       "ad": "Hârizmî",
       "tur": "Metinler arası ilişki",
-      "kategori": "ilmi",
+      "kategori": "oncul",
       "alan": "Astronomi",
       "ozet": "[[el-harizmi|Hârizmî]]’nin cetvelleri.",
       "gas": "GAS V, TR s. 231, PDF s. 251"
@@ -218,7 +218,7 @@
       "hedef": "el-biruni",
       "ad": "Bîrûnî",
       "tur": "Metinler arası ilişki",
-      "kategori": "ilmi",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "[[el-biruni|Bîrûnî]] İstihrâcü’l-evtâr’da alıntı yapar.",
       "gas": "GAS V, TR s. 231, PDF s. 251"
@@ -227,7 +227,7 @@
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü’n-Nedîm",
       "tur": "Metinler arası ilişki",
-      "kategori": "ilmi",
+      "kategori": "islam-etki",
       "alan": "Astronomi",
       "ozet": "[[ibnu-n-nedim|İbnü’n-Nedîm]] eserin adını kaydeder.",
       "gas": "GAS VI, TR s. 131, PDF s. 147"
@@ -481,105 +481,105 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": "I",
+      "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "II",
+      "cilt": 2,
       "konu": "Şiir",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "III",
+      "cilt": 3,
       "konu": "Tıp & Zooloji",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IV",
+      "cilt": 4,
       "konu": "Simya & Kimya",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "V",
+      "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Usturlabın geometrik temeli, Hârizmî’nin zîcinin eleştirisi"
     },
     {
-      "cilt": "VI",
+      "cilt": 6,
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Cevâmiʿu ilmi’n-nücûm ve usûlü’l-harekâti’s-semâviyye, Astronomi öğretiminin düzenlenmesi, Tan ile Güneş yüksekliği, el-Kâmil fî sınâati’l-usturlâb, Amelü’r-ruhâmât, İlelü’l-eflâk, Terkîbü’l-eflâk, Yatay güneş saatlerinin yapımı, Mübattak usturlabın tasarımı, Ta‘lîl li-Zîci’l-Hârizmî, Biyografi"
     },
     {
-      "cilt": "VII",
+      "cilt": 7,
       "konu": "Astroloji & Met.",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "VIII",
+      "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "IX",
+      "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "X",
+      "cilt": 10,
       "konu": "Mat. Coğrafya I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XI",
+      "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
       "ozet": "Meridyen derecesi bilgisinin denizcilikte kullanımı"
     },
     {
-      "cilt": "XII",
+      "cilt": 12,
       "konu": "Haritalar",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XIII",
+      "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "var",
       "ozet": "Yedi iklimin doğudan başlayarak tasviri"
     },
     {
-      "cilt": "XIV",
+      "cilt": 14,
       "konu": "Beşeri Coğ. I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XV",
+      "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVI",
+      "cilt": 16,
       "konu": "Edebiyat I",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": "XVII",
+      "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "—",
+      "durum": "yok",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

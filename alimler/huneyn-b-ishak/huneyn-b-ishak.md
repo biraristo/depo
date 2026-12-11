@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `huneyn-b-ishak`
-- **Madde Seviyesi / Şablon:** A / mutercim-hekim
+- **Madde Seviyesi / Şablon:** A / polimat
 - **Lakaplar:** GAS'ta kayıtlı bir lakap yok
 - **Batı Kaynaklarındaki Adları:** Iohannitius (Isagoge Iohannitii), Hunain ibn Ishaq
 - **Dönem:** Erken Abbasî Dönemi (GAS'ta Huneyn bağlamında anılan halifeler: el-Mu‘tasım, el-Vâsık, el-Mütevekkil, el-Mu‘temid)
