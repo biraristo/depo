@@ -224,13 +224,13 @@
       "baslik": "Simya Savunusu, Zooloji, Meteoroloji ve Siyaset/Tarih Etkisi",
       "alt_baslik": "Simyanın gerekliliğini savunan risale, hayvan organları risalesi ve kayıp Meteoroloji şerhi yazdı; el-Medînetü'l-fâdıla ile el-Mes‘ûdî'ye kaynak oldu.",
       "alan": "Simya, Zooloji, Meteoroloji & Felsefe",
-      "metin": "Simya alanında kaleme aldığı *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* risalesinde, Yunan yorumcuların Aristoteles veya Theophrastos'a izafe ettiği sözde metaller yazısına dayanarak simyanın (özellikle metal dönüşümünün) imkân ve gerekliliğini savunmuştur. Zoolojide *R. fî A‘dâ'i'l-hayevân ve ef‘âlihâ ve kuvvetihâ* adlı hayvanların organları, işlevleri ve güçleri üzerine bir risale bırakmış; meteorolojide ise Aristoteles'in *el-Âsâru'l-‘ulviyye*'sine bir şerh yazmıştır (el-Kıftî, *Hukemâ*, 279). Ayrıca Platon'un *Nomoi* (*Yasalar*) eserinin uzunca bir özet/alıntısını korumuştur. Siyaset felsefesindeki *el-Medînetü'l-fâdıla* eseri ise çağdaşı tarihçi [[el-mesudi|el-Mes‘ûdî]]'nin kaynaklarından biri olmuş; psikoloji alanındaki görüşleri (*Liber de sensu et sensato* dahil) Batı'da Albertus Magnus'u etkilemiştir.",
+      "metin": "Simya alanında kaleme aldığı *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* risalesinde, Yunan yorumcuların Aristoteles veya Theophrastos'a izafe ettiği sözde metaller yazısına dayanarak simyanın (özellikle metal dönüşümünün) imkân ve gerekliliğini savunmuştur. Zoolojide *R. fî A‘dâ'i'l-hayevân ve ef‘âlihâ ve kuvvetihâ* adlı hayvanların organları, işlevleri ve güçleri üzerine bir risale bırakmış; meteorolojide ise Aristoteles'in *el-Âsâru'l-‘ulviyye*'sine bir şerh yazmıştır (el-Kıftî, *Hukemâ*, 279). Ayrıca Platon'un *Nomoi* (*Yasalar*) eserinin uzunca bir özet/alıntısını korumuştur. Siyaset felsefesindeki *el-Medînetü'l-fâdıla* eseri ise çağdaşı tarihçi [[el-mesudi|el-Mes‘ûdî]]'nin kaynaklarından biri olmuş; psikoloji alanındaki görüşleri (*Liber de sensu et sensato* dahil) Batı'da Albertus Magnus'u etkilemiştir. Sezgin'in tespitine göre risalenin Berlin 4178 (536b-537a) ve Leiden Or. 1002/8 (69a-70b) nüshaları vardır; İbn Ebî Usaybi'a (II, 139) bu yazıyı bilmektedir ve el-Fârâbî'nin \"şınâ'atü kîmiyâ\" terimiyle özellikle metal dönüşümünü kastettiği izlenimi edinilmektedir (GAS IV, 288–289).",
       "dayanak_turu": "el-Fârâbî'nin Metni & İkincil İnceleme",
       "dayanak": "*R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* (Berlin 4178; Leiden Or. 1002/8; A. Sayılı neşir ve trc., *Belleten* 15/1951/65–79; E. Wiedemann 1907, 1922); *R. fî A‘dâ'i'l-hayevân* (Taşkent 1913); el-Kıftî (*Hukemâ*, 279); D. M. Dunlop & S. M. Stern (Aligarh 1960); A. Cortabarria (1952) & H. Gätje (1964).",
       "onculler": "Simya risalesi sözde-Aristoteles/Theophrastos metaller yazısına dayanır; ancak [[cabir-b-hayyan|Câbir b. Hayyân]]'ın kurduğu deneysel ve uygulamalı kimya geleneğinin çok gerisinde bir çerçeve çizer. Meteoroloji şerhi ise [[huneyn-b-ishak|Huneyn b. İshâk]]'ın *Cevâmi‘* derlemesinden sonra gelen erken Aristoteles şerhlerindendir.",
       "ihtiyat_kaydi": "Fuat Sezgin, yalnızca *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'*ya bakılacak olursa el-Fârâbî'nin İslam öncesi son yüzyıllardaki ve İslâmî dönemdeki simya gelişimi hakkında fazla bilgiye sahip olmadığı izleniminin edinildiğini vurgular. Haydarabad Âsafiyye'deki iki simya eseri adaş Ebû Abdullâh el-Fârâbî'ye aittir.",
       "sonraki_etki": "*R. fî Vücûbi sınâ‘ati'l-kîmiyâ'*, İbn Bâcce (Hacı Halife II, 1527–1528 aktarımı) ve Abdüllatîf el-Bağdâdî (*R. Mücâdeleti'l-hakîmeyn*, Bursa Hüs. Çelebi 823) tarafından kullanılmıştır. *el-Medînetü'l-fâdıla* [[el-mesudi|el-Mes‘ûdî]]'ye kaynaklık etmiş, psikoloji doktrinleri ise 13. yüzyılda Albertus Magnus'un eserlerine yansımıştır.",
-      "gas": "GAS I, 334; III, 378; IV, 30, 322–324; VI, 49 dn. 2; VII, 60, 215"
+      "gas": "GAS I, 334; III, 378; IV, 30, 288–289; VI, 49 dn. 2; VII, 60, 214"
     }
   ],
   "kuramsal_kopus": [
@@ -676,7 +676,7 @@
         "Leiden, Or. 1002/8 (vr. 69a–70b; Voorh. 401)"
       ],
       "nesir_tercume": "Türkçe trc. ile nşr. Aydın Sayılı, Belleten 15/1951/65–79; Alm. trc. E. Wiedemann, Journal für praktische Chemie N.F. 76/1907/115–122 ve Abh. z. Gesch. d. Nat.wiss. u. d. Med. 5/1922/27",
-      "gas": "GAS IV, 30, 322–324"
+      "gas": "GAS IV, 30, 288–289"
     },
     {
       "no": 10,
@@ -808,7 +808,7 @@
       "ozet": "Aristoteles'in el-Âsâru'l-‘ulviyye (Meteorologica) eseri üzerine yazdığı şerh; İbnü'l-Kıftî (Hukemâ, 279) tarafından zikredilir.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 215"
+      "gas": "GAS VII, 214"
     },
     {
       "no": 19,
@@ -1002,7 +1002,7 @@
         "Oxford, Bodleiana, Marsh. 215 (vr. 2b–33b)"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VII, 386"
+      "gas": "GAS VII, 385"
     }
   ],
   "nusha_dagilimi": [
