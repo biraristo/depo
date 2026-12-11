@@ -45,3 +45,14 @@ Madde Claude tarafından yazıldı; ardından dışarıdan bir hakem gözüyle y
   - GAS IV, 30 ile IV, 277 arasındaki çelişki
   - Carmody'nin yanlış atfı (VII, 176)
 - **Kaynakça:** Hamarneh, Ruska–Garbers ve Stapleton eklendi.
+
+## Bilimsel katkı taraması (2026-12-11)
+
+17 cildin tamamında âlimin adının geçtiği ve maddede atıf verilmemiş paragraflar tarandı. Katkı sayısı 33 → 36 (yeni 3), mevcut katkılara ekleme 5, atıf düzeltmesi 0.
+
+Yeni katkılar:
+- 34. Rufus, Antyllos ve Soranos'un Arap Tıbbına Aktarımı (GAS III, 61, 63–65, 67)
+- 35. Simya Yazılarının Câbir Külliyatıyla İlişkisi (GAS IV, 213–219)
+- 36. Râzî'nin Sonraki Tıp ve Eczacılık Yazarlarınca Kaynak Olarak Kullanılması (GAS III, 315–317; VII, 379, 385, 389–390)
+
+Notlar: Taranan paragrafların çoğu adaşlara (Ebû Hâtim, Fahreddin, Ahmed, Ebü'l-Heysem, Temmâm vb.), indeks satırlarına veya yalnız kaynak olarak anmaya aittir ve alınmadı. GAS V, 246'daki K. el-Vücûd eleştirisi için yazar belirsiz kaldığından alınmadı. Eser/katkı atıflarında kontrol.txt sorun bildirmediği için düzeltme yazılmadı.

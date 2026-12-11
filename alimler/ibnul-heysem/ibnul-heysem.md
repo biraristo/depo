@@ -39,6 +39,16 @@ Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir.
 
 **Ay ışığı ve tutulma görüntüsü**. Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. (GAS VI, 253–258)
 
+### 37. Hey’etü’l-âlem ve cisimsel küre tasavvurunun Latin Batı’ya aktarımı — *Kastilya ve Latin astronomisinde alım* (`Astronomi`)
+
+İbnü’l-Heysem’in gezegen kürelerini cisimsel kabuklar olarak tasarlayan Hey’etü’l-âlem’i, Sezgin’in aktardığına göre, Batlamyus’un Hypothesis’indeki küre kuramını Arap astronomisine kazandıran çalışmalardan biridir; bu sayede gök hareketlerinin matematiksel modelinin yerine cisimsel küre kabuklarının konması gerekmiştir (GAS VI, 32–33). Eser, Kastilyalı X. Alfons’un tercüme ettirdiği yirmi kadar önemli Arapça eser arasında yer alır (GAS VI, 48). Albertus Magnus’un öğrencisi Bernard von Trilia, Batlamyus ve el-Bitrûcî sistemlerini tartışırken fizikçilerle matematikçilerin öğretileri arasında arabuluculuk eden üçüncü bir öğretiyi, yani eşmerkezli küreler içinde dışmerkezli taşıyıcı çemberler düzenini göz önünde tutar; Duhem’e göre burada kastedilen İbnü’l-Heysem’in gezegen modelidir (GAS VI, 49). Roger Bacon, Hey’etü’l-âlem’deki sabit küreler tasavvurunu kullanır (GAS VI, 50). Bernardus de Virduno ise İbnü’l-Heysem’in “ymaginatio modernorum” dediği sabit küreler fikrini temel alarak Paris’te Batlamyus’un dışmerkezli kürelerinin Fransiskanlar nezdindeki üstünlüğünü sağlamıştır (GAS VI, 50). Sezgin, Campanus’a atfedilen “Demonstrationes Campani super theoricas” metninin başka bir ad altında İbnü’l-Heysem’in katı kürelerine dayandığı yönündeki Duhem değerlendirmesini de aktarır (GAS VI, 53). Peurbach’ın Theoricae novae planetarum’unun birinci kitabı, Regiomontanus, Kopernik, Erasmus ve Reinhold tarafından kullanılmış olup Sâbit b. Kurre ve İbnü’l-Heysem gibi astronomların kuramlarını anlatır (GAS VI, 54).
+
+- **Dayanak (Sezgin’in değerlendirmesi):** Hey’etü’l-âlem’in Alfons çevirileri arasında sayılması; Bernard von Trilia, Roger Bacon ve Bernardus de Virduno’nun kullanımı ile Peurbach’ın birinci kitabı (GAS VI, 48–50, 54).
+- **Öncüller:** Batlamyus’un Hypothesis’indeki küre kuramı; [[ebu-cafer-el-hazin|Ebû Ca‘fer el-Hâzin]] ile birlikte bu kuram Arap astronomisine kazandırılmıştır (GAS VI, 32–33).
+- **Sezgin'in İhtiyat Kaydı:** Bernard von Trilia’nın kastettiği modelin İbnü’l-Heysem’inki olduğu Duhem’e dayanır; Campanus metninin kaynağı da Duhem’in değerlendirmesidir. Sezgin ayrıca 14. yüzyıldan itibaren aracı eserlerin gerçek kaynağı belirtmediğini ve Arap yazarların Almagest adıyla alıntılandığını kaydeder (GAS VI, 53–54).
+- **Sonraki Etki:** Fransiskanların Batlamyus lehine kararında ve Peurbach’ın Theoricae novae planetarum’u yoluyla Regiomontanus, Kopernik, Erasmus ve Reinhold’a uzanan geleneğe katkı sağlamıştır (GAS VI, 50, 54).
+- **GAS:** GAS VI, 32–33, 48–50, 53–54
+
 ## 5. Biyografi
 
 Basra’da yaklaşık 354/965’te doğdu. Sezgin onun memleketinde yüksek bir göreve getirildiğini bildirir. Mısır’a geçişi hakkındaki en tanınmış anlatıyı ise İbnü’l-Kıftî’ye dayanarak verir. Rivayete göre Nil’in taşkınlarını düzene sokabileceği haberi Fâtımî halifesi Hâkim’e ulaşınca Mısır’a çağrıldı. Nehrin yukarı kesimlerini ve ilk çağlayanları gördüğünde tasarısını gerçekleştiremeyeceği sonucuna vardı. Bu anlatı, bir su yapısının inşa edilmiş olduğunu göstermez (GAS V, 358).
@@ -75,7 +85,7 @@ GAS V, 47–49 · GAS V, 358–359 · GAS V, 359–360
 
 *Döndürülmüş parabol cisminin hacim hesabı*
 
-Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. Kesitlerin hacme katkısını hesaplarken karelerin ve küplerin toplamını aşan bir araç, dördüncü kuvvetler toplamı gerekti.
+Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. Kesitlerin hacme katkısını hesaplarken karelerin ve küplerin toplamını aşan bir araç, dördüncü kuvvetler toplamı gerekti. Sezgin’in kaydına göre, Sâbit b. Kurre’den sonra paraboloidin hesabını ele alan Ebû Sehl el-Kûhî’nin açıklamasını “biraz hafife alınmış ve kısa tutulmuş” bulan halefi İbnü’l-Heysem, incelemesinde daha katı ve ayrıntılı kanıtlar ortaya koymuş ve bunları parabolün bir ordinat etrafında dönmesiyle oluşan paraboloidin hesabıyla tamamlamıştır (GAS V, 315–316). Parabolün kareleştirilmesi ve paraboloitlerin küpleştirilmesi, İbrâhîm b. Sinân ile Ebû Sehl el-Kûhî’nin yanında İbnü’l-Heysem’de de ayrı bir gelişme oluşturur (GAS V, 265). Sezgin, İbnü’l-Heysem’in, Sâbit’in ve el-Kûhî’nin çalışmalarında son önermenin bir parabol parçasının aynı tabanlı ve aynı yükseklikli üçgenin üçte ikisine, bir paraboloid parçasının da içe alınmış silindirin yarısına eşit olması olduğunu, bu yöntemlerin ise Cavalieri’ninkinden farklı biçimde dolaylı kanıtlama olduğunu belirtir (GAS V, 292). el-Kâşî, dördüncü dereceden dizinin toplamında selefi İbnü’l-Heysem’den farklı bir yaklaşım gösterir (GAS V, 68).
 
 **Dayanak** — Misâhatü’l-mücessemi’l-mükâ adlı risale.
 
@@ -91,7 +101,7 @@ GAS V, 43–44 · GAS V, 359–360 · GAS V, 364–366
 
 *Beşinci postulat, sabit uzaklık ve hareket kavramı*
 
-Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. Dikdörtgenin açıları ile paralellik varsayımı arasındaki bağı incelemesi, bir geometrik önermenin hangi önkabullerle kurulabildiğini açığa çıkarır.
+Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. Dikdörtgenin açıları ile paralellik varsayımı arasındaki bağı incelemesi, bir geometrik önermenin hangi önkabullerle kurulabildiğini açığa çıkarır. Sezgin ayrıca, el-Hayyâm’ın İbnü’l-Heysem’i hareketi geometride kanıt aracı olarak kullandığı için eleştirdiğini ve İbnü’l-Heysem’in Aristoteles’e izafe edilen “birbirine yaklaşan iki doğru birbirini keser ve yaklaşma yönünde birbirlerinden uzaklaşmaları mümkün değildir” ilkesini esas aldığını kaydeder (GAS V, 52). Paraleller üzerine iki araştırmadan ilkinde İbnü’l-Heysem el-Cevherî’nin devamı olarak beşinci postulaya eşdeğer bir önerme kurmuş; ikincisinde kinematik kanıt yolunu izleyerek sürekli harekete dayanan yeni bir paralel tanımı ortaya atmış ve verilmiş bir sonsuzluğu reddetmiştir (GAS V, 98). Nasîrüddîn et-Tûsî, İbnü’l-Heysem’in önemli saydığı ve Pasch aksiyomuna eşdeğer bir önermeyi kullanır (GAS V, 58–59). Levi ben Gerson doğrudan İbnü’l-Heysem’in kanıtına dayanır; Wallis ve Saccheri’nin çalışmalarında da dörtgenin açılarına ilişkin hipotezlerin ele alınışı bu Arap incelemesiyle örtüşür (GAS V, 60).
 
 **Dayanak** — Elementler’in güçlükleri ve postulatları üzerine iki ayrı metin.
 
@@ -123,7 +133,7 @@ GAS VI, 253–254 · GAS VI, 255–256 · GAS VI, 256–257 · GAS VI, 257–258
 
 *Konum hesabı ile fiziksel küreler arasındaki ayrım*
 
-Bir gezegenin konumunu hesaplamak ile aynı hareketi birbiriyle bağdaşan fiziksel kürelerle kurmak farklı taleplerdir. İbnü’l-Heysem, Batlamyus’un bazı düzeneklerinin düzgün hareket varsayımıyla uyuşup uyuşmadığını sınadı. Ay hareketindeki güçlükleri çözmek için ayrıca çalıştı.
+Bir gezegenin konumunu hesaplamak ile aynı hareketi birbiriyle bağdaşan fiziksel kürelerle kurmak farklı taleplerdir. İbnü’l-Heysem, Batlamyus’un bazı düzeneklerinin düzgün hareket varsayımıyla uyuşup uyuşmadığını sınadı. Ay hareketindeki güçlükleri çözmek için ayrıca çalıştı. Sezgin, İbnü’l-Heysem’in Hey’etü’l-âlem’ini Batlamyus’un Hypothesis’i üzerine bina ettiğini ve Hall şükûk hareketi’l-iltifâf makalesinde Batlamyus’un gezegen yörünge hareketlerine ilişkin açıklamalarını kimliği belirsiz yaşça büyük bir çağdaşının eleştirilerine karşı savunurken bazı noktalarda onun hatalarını kabul etmek zorunda kaldığını kaydeder; ayrıca K. el-İktişâş ile K. el-Menşûrât’ın aynı eser olduğunu belirtir (GAS VI, 95). Ebû ‘Ubeyd el-Cûzecânî ise İbnü’l-Heysem’den bağımsız olarak Batlamyus modelindeki ekuant yanlışını geometrik olarak delillendirmiş ve ekuantı modelden çıkarmıştır (GAS VI, 280–281); İbnü’l-Heysem’in ekuant itirazı için Goldstein ve Sawyer’in incelemesi de anılır (GAS VI, 292).
 
 **Dayanak** — Hey’etü’l-âlem, eş-Şükûk alâ Batlamyûs ve Hareketü’l-kamer.
 
@@ -155,7 +165,7 @@ GAS VII, 208–209 · GAS VII, 287–288 · GAS VII, 288–289
 
 *Kıble yönü ve yerel kutup yüksekliği problemleri*
 
-Bir şehrin kıble yönü ile yerel kutup yüksekliği ayrı problemlerdir. Kıble için hesaplamaya dayanan bir metin ve ayrıca azimutun tayini hakkında ikinci bir risale kaydedilir. Kutup yüksekliğine ilişkin çalışmada ölçümün doğruluğu öne çıkar. İlk yöntemde Mekke ile gözlem yerinin enlemleri ve boylam farkı bir küresel üçgende kullanılır. İkinci risalede kuzey yarımküre için hesap gerektirmeyen bir geometrik yöntem tarif edilir.
+Bir şehrin kıble yönü ile yerel kutup yüksekliği ayrı problemlerdir. Kıble için hesaplamaya dayanan bir metin ve ayrıca azimutun tayini hakkında ikinci bir risale kaydedilir. Kutup yüksekliğine ilişkin çalışmada ölçümün doğruluğu öne çıkar. İlk yöntemde Mekke ile gözlem yerinin enlemleri ve boylam farkı bir küresel üçgende kullanılır. İkinci risalede kuzey yarımküre için hesap gerektirmeyen bir geometrik yöntem tarif edilir. Sezgin’e göre el-Bîrûnî, Kânûn’da küresel trigonometrinin kotanjant teoremine yol açan tamamen yapıcı bir geometrik kıble çözümü getirmiş; buna benzer bir çözüme çağdaşı İbnü’l-Heysem de ulaşmıştır (GAS XIII, 285–286). Kıble yönünün tayinine dair risalenin C. Schoy tarafından ZDMG 75/1921’de neşredildiği de kaydedilir (GAS VI, 26).
 
 **Dayanak** — Fatih 3439 ve Atıf 1714 mecmualarındaki ayrı metinler.
 
@@ -187,7 +197,7 @@ GAS V, 359–360 · GAS V, 370–371 · GAS V, 248–249
 
 *Orantı öğretisindeki iki tanımın ilişkilendirilmesi*
 
-Orantı öğretisinde kullanılan iki tanımın birbiriyle nasıl ilişkilendirileceğini inceledi. Böylece mesele, tek tek oran hesaplamaktan çıkarak iki tanımın aynı ilişkiyi hangi anlamda ifade ettiği sorusuna dönüştü.
+Orantı öğretisinde kullanılan iki tanımın birbiriyle nasıl ilişkilendirileceğini inceledi. Böylece mesele, tek tek oran hesaplamaktan çıkarak iki tanımın aynı ilişkiyi hangi anlamda ifade ettiği sorusuna dönüştü. Sezgin’in aktardığına göre Öklid’in tanımını orantıların özünü yansıtmayan bulan âlimler, onun yerine Eudoksos öncesi duruma daha uygun bir tanım koymuş; el-Mâhânî, Sâbit b. Kurre’nin eleştirisinden hareketle bu tanımın içeriğini Eudoksos–Arşimet aksiyomu üzerinden önerme olarak kanıtlamış, İbnü’l-Heysem ise bu ikisi arasındaki ilişkiyi incelemiştir. Orantılar için yeni bir kuramı daha sonra Ömer el-Hayyâm kurmuştur (GAS V, 100).
 
 **Dayanak** — Sezgin’in Yuşkeviç’e dayanan değerlendirmesi
 
@@ -235,7 +245,7 @@ GAS V, 361–362 · GAS V, 367–368
 
 *Eşit çevre ve yüzey koşulunda en büyük alan ve hacim*
 
-Daire ve kürenin eşit çevre ya da eşit yüzey koşulu altındaki en büyük alan ve hacim özelliklerini inceledi. Sezgin’in Dilgan’a dayanarak özgün bulduğu ispat, bir çembere çizilen düzgün çokgenlerde kenar sayısı arttıkça alanın büyümesi üzerinedir.
+Daire ve kürenin eşit çevre ya da eşit yüzey koşulu altındaki en büyük alan ve hacim özelliklerini inceledi. Sezgin’in Dilgan’a dayanarak özgün bulduğu ispat, bir çembere çizilen düzgün çokgenlerde kenar sayısı arttıkça alanın büyümesi üzerinedir. Sezgin, çevresi eşit şekiller hakkındaki makalenin kesine yakın bir olasılıkla Arap matematikçilerince, en azından İskenderiyeli Theon’un Almagest şerhi aracılığıyla bilindiğini; bilinenlere göre İbnü’l-Heysem’in aynı problem üzerinde derinlemesine çalıştığını, makalesinde selefilerinin bu probleme ilişkin kanıtlarını mantık bakımından yetersiz bulduğunu belirttiğini aktarır (GAS V, 147–148).
 
 **Dayanak** — İzoperimetrik şekiller risalesi
 
@@ -251,7 +261,7 @@ GAS V, 361–362 · GAS V, 366–367
 
 *2Rh = ab bağıntısına dayalı kiriş hesabı*
 
-Batlamyus’un kiriş hesabını, üçgenin iki kenarı a ve b, üçüncü kenara indirilen yükseklik h, çevrel çemberin yarıçapı R olmak üzere 2Rh = ab ilişkisine dayandırdı. Hesabı sinüs ve kosinüs kullanarak düzenledi.
+Batlamyus’un kiriş hesabını, üçgenin iki kenarı a ve b, üçüncü kenara indirilen yükseklik h, çevrel çemberin yarıçapı R olmak üzere 2Rh = ab ilişkisine dayandırdı. Hesabı sinüs ve kosinüs kullanarak düzenledi. Sezgin’e göre bu hesap, İbnü’l-Heysem’in Almagest üzerine o zamana kadar bilinmeyen bir şerhinde M. Schramm tarafından tespit edilmiştir; şârih Batlamyus’un kiriş hesabını eleştirmiş ve bunu “a, b üçgenin kenarları, h üçüncü kenara göre yükseklik, r çevrel çemberin yarıçapı ise 2rh = ab’dir” biçimindeki yalın bir önermeye oturtmuştur (GAS V, 169).
 
 **Dayanak** — Mecistî şerhi ve güçlüklerin çözümüne ilişkin metin
 
@@ -347,7 +357,7 @@ GAS V, 368–369 · GAS V, 369–370
 
 *Elementler X.1'in yeniden ele alınması ve azaltmaya dayalı ispat*
 
-Öklid’in X. kitabının ilk önermesinde iki eşit olmayan büyüklüğün bölünüşünü yeniden ele aldı. Önerdiği düşünce çizgisi, azaltmaya dayalı ispatın hangi koşullarda işleyeceği konusunda yazılı bir itiraza yol açtı.
+Öklid’in X. kitabının ilk önermesinde iki eşit olmayan büyüklüğün bölünüşünü yeniden ele aldı. Önerdiği düşünce çizgisi, azaltmaya dayalı ispatın hangi koşullarda işleyeceği konusunda yazılı bir itiraza yol açtı. Sezgin, Schramm’a dayanarak İbnü’l-Heysem’in Arşimet postulasını ve önemini temelden inceleyen kişi olduğunu ve böylece ilginç bir tartışma başlattığını kaydeder; İbnü’l-Heysem, tüketme yönteminin temelindeki önermede yarıyı alma işlemine atfedilen önem için bir gerekçe bulunmadığını göstermiştir. Düşünceleri vardıkları sonuç bakımından doğrudur; İbnü’ṣ-Ṣalâh’ın ilginç şekilsel itirazları ise Araplarda mantıksal form konusunda ulaşılan inceliği gösterir (GAS V, 55).
 
 **Dayanak** — Bölme risalesi ve İbnü’s-Serî’nin eleştirisi
 
@@ -411,7 +421,7 @@ GAS VI, 256–257 · GAS VI, 255–256
 
 *Samanyolu'nun sabit yıldızlar küresine yerleştirilmesi*
 
-Samanyolu’nun gözlemciyi çevreleyen havada mı, yoksa uzakta mı bulunduğunu müstakil bir soru hâline getirdi. Onu sabit yıldızlar küresine yerleştirdi. İtirazlara ayrıca cevap yazdı.
+Samanyolu’nun gözlemciyi çevreleyen havada mı, yoksa uzakta mı bulunduğunu müstakil bir soru hâline getirdi. Onu sabit yıldızlar küresine yerleştirdi. İtirazlara ayrıca cevap yazdı. Sezgin ayrıca, Samanyolu’nun sabit yıldızlara ait olup olmadığı sorusunun ancak İbnü’l-Heysem tarafından kesin olarak cevaplanıp açıklandığının altını çizmek gerektiğini yazar (GAS VI, 29–30).
 
 **Dayanak** — Samanyolu hakkında soru-cevap ve reddiye
 
@@ -427,7 +437,7 @@ GAS VI, 254–255 · GAS VI, 256–257 · GAS VI, 261–262
 
 *Dünya'nın dönmesi ihtimali ve gök cisimlerinin düzenli hareketi*
 
-Dünya’nın dönmesi ihtimalini ele alıp hareketsiz olduğu sonucuna vardı. Gök cisimleri içinse düzenli hareketi cismin kendi yapısıyla ilişkilendirdi. Hareketin boşaltılan ve doldurulan yer üzerindeki sonuçlarını tartıştı. Bulutların ve kuşların Dünya’nın dönüşünden geri kalacağı itirazına, ayaltı cisimlerin birlikte hareket edebileceği cevabını verir (VI, 31–33).
+Dünya’nın dönmesi ihtimalini ele alıp hareketsiz olduğu sonucuna vardı. Gök cisimleri içinse düzenli hareketi cismin kendi yapısıyla ilişkilendirdi. Hareketin boşaltılan ve doldurulan yer üzerindeki sonuçlarını tartıştı. Bulutların ve kuşların Dünya’nın dönüşünden geri kalacağı itirazına, ayaltı cisimlerin birlikte hareket edebileceği cevabını verir (VI, 31–33). Sezgin’e göre İbnü’l-Heysem, Almagest yorumunda dünyanın dönüşü hakkındaki olumlu ve olumsuz fikirleri tartıştıktan sonra karşı fikirde olanlara katılır; gerekçesi el-Bîrûnî’ninkinden farklıdır. Bulutların ve kuşların doğuya doğru sapacağı şüphesine, bütün ayaltı cisimlerin bir bütün oluşturduğu, yani aynı çekim gücünden etkilendiği açıklamasıyla karşılık verir. Dünyanın hareketsizliğine götüren iki sebebi et-ta‘lîmî (matematiksel astronomiye dair) ve et-tabî‘î (fiziksel) diye adlandırır: birincisi güneş merkezli bir sistem tasavvuru bulunmamasından, ikincisi Aristoteles’in toprak, su, hava ve ateşten oluşan ayaltı katman kuramını benimsemesinden doğar; dünya dönerken bu kürelerin onunla mı döndüğüne karar vermekte güçlük çekmiştir (GAS VI, 31–32).
 
 **Dayanak** — Dünya düzeni hakkında risale ve Sezgin’in kozmoloji incelemesi
 
@@ -523,7 +533,7 @@ GAS VI, 260–261
 
 *Gözleme uygunluk ile modelin kendi ilkelerine uygunluğu*
 
-Batlamyus’un astronomi ve optik eserlerini incelerken gözleme uymakla modelin kendi ilkelerine uymayı ayrı sınamalar olarak ele aldı. Yazarın otoritesine rağmen doğrulanamayan noktaları göstermeyi, sonradan düzeltme yapacak araştırmacılara karşı bir görev saydı.
+Batlamyus’un astronomi ve optik eserlerini incelerken gözleme uymakla modelin kendi ilkelerine uymayı ayrı sınamalar olarak ele aldı. Yazarın otoritesine rağmen doğrulanamayan noktaları göstermeyi, sonradan düzeltme yapacak araştırmacılara karşı bir görev saydı. Sezgin, Makâle fi’ş-Şükûk alâ Batlamiyûs’un (nşr. A. I. Sabra – N. eş-Şihâbî, Kahire 1971) yalnız Almagest’i değil Batlamyus’un Optik’ini ve İktişâş ahvâli’l-kevâkib adlı eserini de ele aldığını, bu sonuncudan uzun bölümler alıntıladığını ve yönlerin matematiksel tanımı bağlamında bu eser ile Almagest arasında niceliksel ilişkiler bakımından dikkate değer farklar bulunduğunu belirttiğini kaydeder (GAS V, 169).
 
 **Dayanak** — Şükûk alâ Batlamyûs’un yöntem açıklaması
 
@@ -555,7 +565,7 @@ GAS VII, 411–412 · GAS VII, 412–413
 
 *Diophantos şerhi ve İshak b. Yûnis'in kaydettiği cebir makaleleri*
 
-Diophantos’un aritmetiğine açıklamalar yazdı. Cebir problemleri üzerine beş makale ise Kahire’de hekim İshak b. Yûnis’in kendisinden yazıya geçirdiği çalışma olarak kaydedilir. Kendi fihristinde sayısal problemlerin cebir ve mukabeleyle analizi ayrıca yer alır.
+Diophantos’un aritmetiğine açıklamalar yazdı. Cebir problemleri üzerine beş makale ise Kahire’de hekim İshak b. Yûnis’in kendisinden yazıya geçirdiği çalışma olarak kaydedilir. Kendi fihristinde sayısal problemlerin cebir ve mukabeleyle analizi ayrıca yer alır. Sezgin, İbn Ebî Usaybi‘a’nın İbnü’l-Heysem’in iki çalışmasını andığını belirtir: Makâle şerhi’l-Arismâtîkî alâ tarîki’t-ta‘lîk ve hekim İshâk b. Yûnis’in Mısır’da dikte yoluyla yazıya geçirdiği K. Diyûfantis fî mesâili’l-cebr (GAS V, 178).
 
 **Dayanak** — İbn Ebî Usaybia’nın aktardığı liste ve İshak b. Yûnis’in kaydı
 

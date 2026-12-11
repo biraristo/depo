@@ -51,3 +51,9 @@ Ayrıca II, 95, 162; III, 315–316, 368; IV, 133, 305–308, 329–335, 344; VI
 ## Sayılar
 - 25 eser: 3 mevcut, 14 kayıp, 2 iktibas, 3 şüpheli, 3 reddedilen
 - 25 katkı, 38 ilişki, 15 tenkit, 12 nüsha (10 şehir)
+
+## Bilimsel katkı taraması (2026-12-11)
+
+17 cildin tamamında âlimin adının geçtiği ve maddede atıf verilmemiş paragraflar tarandı. Katkı sayısı 25 → 25 (yeni 0), mevcut katkılara ekleme 1, atıf düzeltmesi 0.
+
+Notlar: yeni.txt'in büyük bölümü adaş kayıtları (İbn Kuteybe, Ebû ʿAlî Ahmed b. Caʿfer, Ahmed b. Mervân el-Mâlikî, İbn Vehb, Ebü'l-Kâsım, el-Yeşkürî, İbnü's-Sünnî) ve dizin/üstbilgi satırlarıydı; hepsi ayıklandı. kontrol.txt'teki GAS VIII, 169–170 atıfları cilt metninde doğrulandı (K. el-Feşâha, Mâ yelhanu, İslâhu'l-mantık 169; Tefsîr, K. el-Bâh, Cevâhiri'l-ʿilm 170), düzeltme gerekmedi.
