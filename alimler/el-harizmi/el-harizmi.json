@@ -1,0 +1,1635 @@
+{
+  "id": "el-harizmi",
+  "ad_kisa": "el-Hârizmî",
+  "ad_tam": "Ebû ‘Abdullâh Muhammed b. Mûsâ el-Hârizmî",
+  "arapca_ad": "أبو عبد الله محمد بن موسى الخوارزمي",
+  "lakaplar": [
+    "Sâhibü'z-Zîc",
+    "el-Havârizmî",
+    "el-Mecûsî"
+  ],
+  "bati_adlari": [
+    "Alchwarizmi",
+    "Algorismi",
+    "Algoritmi",
+    "Alchorismi",
+    "Algoarismi",
+    "Al-Khwarizmi"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "doga-mat",
+  "donem": "Erken Abbâsî Dönemi (Halife el-Me'mûn – el-Vâsık devri)",
+  "yuzyil_hicri": 3,
+  "dogum": "Bilinmiyor (3./9. yüzyılın ilk üçte birlik döneminde faaliyet gösterdiği kesindir; GAS V, 228; VI, 140)",
+  "vefat": "Bilinmiyor (Halife el-Vâsık'ın 232/847'deki ölüm tarihi civarında hayatta olduğuna işaret eden rivayet vardır; GAS VII, 119 dn. 1)",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Halife el-Me'mûn'un sarayı çevresinde astronom, matematikçi ve coğrafyacı olarak ana ilmî faaliyet merkezi; Sehl b. Hârûn ve Sa‘îd b. Hârûn idaresindeki Beytü'l-hikme kütüphanesine bağlılık; cebir, aritmetik, astronomi cetvelleri (Zîc) ve Me'mûn Coğrafyası çalışmaları. Doğum ve ölüm yerleri GAS metinlerinde belirtilmemektedir.",
+        "donem": "3./9. yüzyılın ilk yarısı (Halife el-Me'mûn [198/813–218/833] ve el-Vâsık [ö. 232/847] dönemleri)",
+        "gas": "GAS V, 228–229; VI, 140–141; VII, 119 dn. 1; X, 254; XII, VII; XVII, 82"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Abbâsî hilafet merkezi; Beytü'l-hikme ve el-Me'mûn saray çevresinde matematik, astronomi, astroloji, kronoloji ve matematiksel coğrafya faaliyetleri. Not: el-Makdisî'nin Halife el-Vâsık tarafından Hazar kralına elçi gönderildiğine dair kaydı Fuat Sezgin tarafından yanılgı olarak reddedilmiş ve bu elçinin Muhammed b. Mûsâ el-Müneccim (b. Şâkir) olduğu tespit edilmiştir (GAS XIII, 244).",
+        "gas": "GAS V, 228; XIII, 244; XVII, 82"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Matematik",
+    "Cebir",
+    "Aritmetik",
+    "Trigonometri",
+    "Astronomi",
+    "Astroloji",
+    "Gnomonik & Alet Bilimi",
+    "Matematiksel Coğrafya",
+    "Haritacılık",
+    "Kronoloji & Kültür Tarihi"
+  ],
+  "epigraf_ozet": "Halife el-Me'mûn döneminde Bağdat'ta Beytü'l-hikme çevresinde faaliyet gösteren; cebir, Hint hesabı (aritmetik), astronomi cetvelleri (Zîcü's-Sindhind), usturlab, güneş saati, Yahudi takvimi ve Me'mûn Coğrafyası koordinat cetvelleriyle hem İslam dünyasında hem de Latince tercümeler yoluyla Ortaçağ Avrupa'sında kurucu etki bırakan matematikçi, astronom ve coğrafyacı.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatına dayanır; dışarıdan hiçbir bilgi eklenmemiştir. GAS'ta doğum ve ölüm yeri ile kesin doğum/ölüm yılları belirtilmediğinden coğrafya katmanında bu alanlar bilinmiyor (null) bırakılmıştır. Ayrıca Fuat Sezgin'in ısrarla vurguladığı üzere, meşhur matematikçi ve astronom Ebû ‘Abdullâh Muhammed b. Mûsâ el-Hârizmî ile Kitâbü Sûreti'l-ard yazmasının başlık sayfasında adı geçen derleyici Ebû Ca‘fer Muhammed b. Mûsâ el-Hârizmî'nin aynı şahıs olup olmadığı kesin değildir (GAS X, 86–87, 92; XIII, 233, 238–239; XIV, 266–267, 293); bu ihtiyat kaydı ilgili bütün bölümlerde korunmuştur. Parantez içi atıflar özgün GAS cilt ve sayfa numaralarını gösterir.",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-cafer-el-harizmi",
+      "ad": "Ebû Ca‘fer Muhammed b. Mûsâ el-Hârizmî",
+      "not": "Kitâbü Sûreti'l-ard tek yazmasının başlık sayfasında adı geçen, Me'mûn coğrafyacılarının dünya haritası ve kısmi haritalarından koordinat cetvelini derleyen şahıs. Fuat Sezgin bu kişinin kimliğinin henüz kesin olarak bilinmediğini, meşhur matematikçi ve astronom Ebû ‘Abdullâh Muhammed b. Mûsâ el-Hârizmî ile şöhreti nedeniyle özdeşleştirildiğini ve özdeşliğin kesin olmadığını vurgular; GAS XI, XIII ve XV dizinlerinde ayrı madde olarak dizinlenmiştir.",
+      "gas": "GAS X, 9–10, 86–87, 92; XI, 516; XIII, 87, 233, 238–239, 323; XIV, 266–267, 293; XV, TR 254, 269"
+    },
+    {
+      "id": "muhammed-b-musa-b-sakir",
+      "ad": "Muhammed b. Mûsâ el-Müneccim (= Muhammed b. Mûsâ b. Şâkir, ö. 259/873)",
+      "not": "Benû Mûsâ kardeşlerin en büyüğü; geometri, astronomi, mekanik, müzik ve coğrafya âlimi, Bağdat rasathanesi kurucularından. İsim benzerliği sebebiyle el-Hârizmî ile sıkça karıştırılmıştır. el-Bîrûnî (İstî‘âb) ikisini ayrı şahıslar olarak zikreder; el-Makdisî'nin (Aḥsenü't-teḳâsîm, s. 362) Halife el-Vâsık'ın Hazar kralına elçi gönderdiği kişiyi el-Hârizmî diye anması Sezgin'e göre bir yanılgı olup elçi aslında Muhammed b. Mûsâ b. Şâkir'dir.",
+      "gas": "GAS V, 228 dn. 1, 246–252; VI, 147–148, 269; XIII, VIII, 239, 243–244"
+    },
+    {
+      "id": "muhammed-b-ahmed-el-harizmi",
+      "ad": "Ebû ‘Abdullâh Muhammed b. Ahmed b. Yûsuf el-Kâtib el-Hârizmî (ö. 4./10. yy. sonu)",
+      "not": "15 bilim dalını terminolojilerine göre tasnif eden Mefâtîhu'l-‘ulûm (nşr. G. van Vloten, Leiden 1895) adlı ansiklopedinin yazarı. Tıp, simya, astronomi/astroloji ve dilbilgisi (Yunan felsefesi kurallarına göre i‘râb) bölümleriyle GAS I, III, IV, VI, VIII ve IX'ta geçer.",
+      "gas": "GAS I, 384; III, 208, 230–231, 315–316, 386; IV, 190, 227, 289–290; VI, 240; VIII, 290; IX, XII, 47–48, 237"
+    },
+    {
+      "id": "ebu-bekr-el-harizmi",
+      "ad": "Ebû Bekr Muhammed b. el-‘Abbâs el-Hârizmî et-Taberhazî (ö. 383/993 veya 393/1003)",
+      "not": "4./10. yüzyılın ikinci yarısında fennî nesrin en seçkin temsilcilerinden İranlı edip ve şair. Nîşâbur'da Bedî‘üzzamân el-Hemezânî ile yaptığı meşhur edebî münazara (İstanbul Atıf 2272; Escorial 536/2; BL 6985/3) ve Dîvân'ıyla tanınır; Ebü'l-Muzaffer el-Herevî ve Ebü'l-Feth b. Eşres'in hocasıdır.",
+      "gas": "GAS II, 484, 636; VIII, 227; IX, 196; XVI, 373, 398, 459–461, 465, 469"
+    },
+    {
+      "id": "el-berkani-el-harizmi",
+      "ad": "Ebû Bekr Ahmed b. Muhammed b. Ahmed b. Gâlib el-Berkânî el-Hârizmî (336/948–425/1034)",
+      "not": "Bağdat'ta vefat eden güvenilir muhaddis; el-Müsned, et-Tahrîc li-sahîhi'l-hadîs ve ed-Dârekutnî'ye yönelttiği Sü'âlât eserlerinin yazarı.",
+      "gas": "GAS I, 208, 229–230"
+    },
+    {
+      "id": "el-muvaffak-el-harizmi",
+      "ad": "el-Muvaffak b. Ahmed b. İshâk el-Mekkî el-Hârizmî (ö. 568/1172)",
+      "not": "Menâkıbü'l-İmâm Ebî Hanîfe adlı eserin müellifi.",
+      "gas": "GAS I, 411"
+    },
+    {
+      "id": "ebul-mueyyed-el-harizmi",
+      "ad": "Ebü'l-Mü'eyyed Muhammed b. Mahmûd el-Hârizmî (ö. 645/1247)",
+      "not": "Mesânîdü Ebî Hanîfe / Câmi‘u'l-mesânîd müellifi.",
+      "gas": "GAS I, 415"
+    },
+    {
+      "id": "el-hamidi-el-harizmi",
+      "ad": "Ebû ‘Abdullâh Muhammed b. Hâmid el-Hâmidî el-Hârizmî (ö. 402/1011 sonrası)",
+      "not": "Hüsâmüddevle'nin sekreteri, es-Sâhib b. ‘Abbâd döneminde Kum sâhib-i berîdi ve Kâbûs b. Veşmegîr'in kütüphanecisi.",
+      "gas": "GAS II, 646"
+    },
+    {
+      "id": "el-herrasi-el-harizmi",
+      "ad": "Ebû ‘Abdullâh Muhammed b. ‘Alî b. İbrâhîm el-Hârizmî el-Herrâsî (ö. 425/1034)",
+      "not": "el-Mütenebbî Dîvânı şârihi (Ch. Beatty 5179).",
+      "gas": "GAS II, 493–494"
+    },
+    {
+      "id": "muhammed-b-ali-el-harizmi",
+      "ad": "Muhammed b. ‘Alî el-Hârizmî (3./9. veya 4./10. yy.)",
+      "not": "Yunancadan tercüme ve telif ettiği K. el-Bâh mimmâ vada‘ahü'l-felâsifetü'l-hukemâ' li-sâdâtihim (İÜ Ktp. A. 242) eserinin yazarı hekim/mütercim.",
+      "gas": "GAS III, 295–298"
+    },
+    {
+      "id": "es-suheyli-el-harizmi",
+      "ad": "Ebü'l-Hüseyn Ahmed b. Muhammed es-Süheylî el-Hârizmî (ö. 418/1027)",
+      "not": "Hârizm'de vezirlik yapmış, ardından Bağdat ve Sâmerrâ'ya gidip Sâmerrâ'da vefat etmiş çok yönlü âlim; Tedârükü'l-hata' fî tedbîri'l-ebdân ve K. er-Ravdati's-süheyliyye müellifi.",
+      "gas": "GAS III, 334"
+    },
+    {
+      "id": "ebul-hakim-el-harizmi",
+      "ad": "Ebü'l-Hakîm Muhammed b. ‘Abdülmelik el-Hârizmî es-Sâlihî el-Kâsî",
+      "not": "426/1034 yılında Bağdat'ta hamisi er-Re'îs Ebü'l-Hasan ‘Alî b. ‘Abdullâh'a ‘Aynü's-san‘a ve ‘avnü's-san‘a adlı simya risalesini ithaf eden müellif.",
+      "gas": "GAS IV, 291–292"
+    },
+    {
+      "id": "el-kadi-ebu-umer-el-harizmi",
+      "ad": "el-Kâdî Ebû ‘Ömer el-Hârizmî",
+      "not": "Ebü'l-Hakîm el-Hârizmî es-Sâlihî el-Kâsî'nin simya risalesinde kaynak olarak zikrettiği şahsiyet.",
+      "gas": "GAS IV, 291–292"
+    },
+    {
+      "id": "amr-b-el-hasan-el-harizmi",
+      "ad": "‘Amr b. el-Hasan el-Hârizmî",
+      "not": "Nestûlus el-Asturlâbî bahsinde akrep şeklinde usturlap yapan veya anlatan kimse olarak anılır.",
+      "gas": "GAS VI, 179"
+    },
+    {
+      "id": "el-harizmi-ebu-yusuf",
+      "ad": "el-Hârizmî Ebû Yûsuf",
+      "not": "GAS VI dizininde ayrı kayıt olarak geçen şahıs.",
+      "gas": "GAS VI, 239–240"
+    },
+    {
+      "id": "el-imrani-el-harizmi",
+      "ad": "Ebü'l-Hasen ‘Alî b. Muhammed b. ‘Alî el-‘İmrânî el-Hârizmî (ö. 560/1165)",
+      "not": "ez-Zemahşerî'nin öğrencisi Mu‘tezilî müfessir, dilbilimci ve coğrafyacı; K. el-Mevâdi‘ ve'l-büldân müellifi.",
+      "gas": "GAS XIV, 205; XV, 28–29"
+    },
+    {
+      "id": "el-mufid-el-harizmi",
+      "ad": "Şemsüddîn Muhammed b. İshâk el-Müfîd el-Hârizmî (y. 765/1365–827/1424)",
+      "not": "Mekke'ye taşınarak Hanefî imamının yardımcılığını yapan, Kâbe, Mescid-i Harâm, Medine ve Kudüs çizimleri hazırlayan İsâretü't-tergîb müellifi.",
+      "gas": "GAS XIV, 480; XV, TR 274, 311"
+    },
+    {
+      "id": "alauddin-en-numan-el-harizmi",
+      "ad": "‘Alâ'üddîn en-Nu‘mân el-Hârizmî",
+      "not": "el-‘İzz el-Hasen el-İrbilî'nin (ö. 726/1326) Rus Moğol Devleti raporlarının temel kaynaklarından olan seyahatname yazarı.",
+      "gas": "GAS XV, 159"
+    },
+    {
+      "id": "sucaeddin-abdurrahman-el-harizmi",
+      "ad": "Şücâ‘üddîn ‘Abdurrahmân el-Hârizmî et-Tercümân",
+      "not": "İbn Fadlullâh el-‘Ömerî'nin kendilerinden bilgi edindiği güvenilir hocalar kuşağından.",
+      "gas": "GAS XIV, 295"
+    },
+    {
+      "id": "reyhan-b-abdulvahid-el-harizmi",
+      "ad": "Ebü'l-Vefâ' Hibetullâh Reyhân b. ‘Abdülvâhid b. Muhammed el-Hârizmî",
+      "not": "4./10. yy. son çeyreğine ait anonim edebiyat eseri K. el-Menâkıb ve'l-mesâlib'i düzenleyen ve numaralandıran kişi.",
+      "gas": "GAS XVII, 146, 259–260"
+    },
+    {
+      "id": "el-kasim-b-el-huseyn-el-harizmi",
+      "ad": "el-Kâsım b. el-Hüseyn b. Muhammed el-Hârizmî",
+      "not": "Dirâmu's-sakt adlı eserin müellifi.",
+      "gas": "GAS XVII, 215"
+    },
+    {
+      "id": "diger-muhammed-b-musa-adaslari",
+      "ad": "Muhammed b. Mûsâ adlı diğer şahıslar ve Hârizmşâhlar",
+      "not": "Dizinlerde isim benzerliği bulunan Muhammed b. Mûsâ b. Beşîr er-Râzî (GAS XIV, 10, 355–356, 366), Ebû Bekr Zeynüddîn el-Hâzimî el-Hemezânî (GAS XIV, 50; XV, 20–31, 239), Kemâlüddîn ed-Demîrî (GAS XV, 61), Muhammed b. Mûsâ b. Hammâd el-Berberî (GAS XVII İndeks) ile ‘Alâ'üddîn Muhammed ve Muhammed b. ‘Irâk Hârizmşâh (GAS XIV, 269; XV, 102) farklı şahıslardır.",
+      "gas": "GAS XIV, 10, 50, 269, 355–356; XV, 20–31, 61, 102; XVII İndeks"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Sistematik Sözel Cebir & 6 Denklem Tipi",
+      "deger": "6 Standart Tip",
+      "ozet": "Lineer ve ikinci derece denklemleri 6 standart tipe indirgedi; x² + c = bx için iki pozitif kökü açıkça gösterdi ve kuralları kare tamamlamaya dayalı geometrik konstrüksiyonlarla ispatladı.",
+      "gas": "GAS V, 229–234, 242"
+    },
+    {
+      "baslik": "Hint Rakamları & Avrupa'ya Aritmetik Aktarımı",
+      "deger": "Algorismus",
+      "ozet": "Arap dünyası ve Avrupa'da Hint rakamlarıyla yeni hesaplama biçimini başlatan en eski mevcut metin (Latince Adelard of Bath tercümesi); adına izafeten 'algoritma/algorismus' geleneğini doğurdu.",
+      "gas": "GAS V, 20, 238–239, 241"
+    },
+    {
+      "baslik": "Zîcü's-Sindhind, Sinüs & Kutup Yüksekliği",
+      "deger": "Sinüs + 4 Kural",
+      "ozet": "Siddhânta'ya dayalı sinüs ve karşı sinüs (sinus versus) tabloları ile kutup yıldızının üst-alt tepe noktalarından enlem tayini yöntemi Toledo Cetvelleri ve Portekiz denizcilik kılavuzlarına temel oldu.",
+      "gas": "GAS V, 239–240; VI, 140–143; X, 151, 209–210; XI, 277, 283–284"
+    },
+    {
+      "baslik": "Kitâbü Sûreti'l-ard & 3000+ Koordinat",
+      "deger": "3000+ Koordinat",
+      "ozet": "Me'mûn dünya haritasından derlenen 530–539 şehir, 200 dağ (33 renk tonu ve perspektif çizim), 290 nehir ve açık okyanus koordinatlarıyla Akdeniz boylamını 10°+ kısalttı ve Aral Gölü hidrografisini ilk kez doğru gösterdi.",
+      "gas": "GAS X, 84, 99–102, 118–125, 471–472, 515; XII, VII; XIII, 85–88, 196, 216–236"
+    }
+  ],
+  "biyografi": [
+    "Tam adı Ebû ‘Abdullâh Muhammed b. Mûsâ el-Hârizmî (el-Havârizmî) olan büyük matematikçi, astronom, astrolog, kronoloji yazarı ve muhtemelen coğrafyacının hayatı hakkında klasik kaynaklarda neredeyse hiçbir biyografik ayrıntı bulunmamaktadır (GAS V, 228; XIII, 239). Doğum tarihi, doğum yeri, eğitim silsilesi (hocaları ve doğrudan öğrencileri) ile ölüm tarihi ve yeri GAS külliyatında bilinmeyen hususlar olarak kaydedilir (GAS V, 228; XIII, 239). Buna karşılık faaliyet dönemi kesin olarak tespit edilebilmektedir: Abbâsî Halifesi el-Me'mûn'un (h. 198/813–218/833) hilafeti sırasında, 3./9. yüzyılın ilk üçte birlik ve ilk yarım yüzyıllık diliminde Bağdat'ta yaşamış ve ilmî üretimde bulunmuştur (GAS V, 200, 228; VI, 140; XIII, 87, 238–239).",
+    "Halife el-Me'mûn'un emrindeki astronomlar ve coğrafyacılar arasında yer alan el-Hârizmî, [[ibnu-n-nedim|İbnü'n-Nedîm]]'in (*el-Fihrist*, s. 274) aktardığına göre, el-Me'mûn'un kurduğu ve Sehl b. Hârûn ile Sa‘îd b. Hârûn'un yönettiği Bağdat'taki **Beytü'l-hikme** bilim kütüphanesine, çağdaşı [[habes-el-hasib|Habeş el-Hâsib]], el-Ebahh, Yûhannâ b. Mâseveyh ve el-Herşemî eş-Şa‘rânî gibi diğer birçok gökbilimci, müneccim ve matematikçiyle birlikte bağlıydı (GAS V, 228; XVII, 82). Cebir hakkındaki temel eseri *el-Kitâbü'l-muhtasar fî hisâbi'l-cebr ve'l-mukâbele*'yi bizzat Halife el-Me'mûn'un talebi üzerine kaleme almış (GAS V, 229); yine [[ibnu-n-nedim|İbnü'n-Nedîm]]'in açık olmayan ifadesine göre biri el-Me'mûn'un emriyle pek çok astronomun gerçekleştirdiği gözlemlerden önce, diğeri ise bu gözlemlerden sonra olmak üzere iki *Zîc* (astronomi cetveli) hazırlamıştır (GAS VI, 141).",
+    "el-Hârizmî'nin Halife el-Me'mûn'un vefatından sonra da Bağdat saray çevresindeki ilmî ve astrolojik faaliyetini sürdürdüğü anlaşılmaktadır. et-Taberî'nin (*Târîh*, III, 1364) rivayetine göre Halife el-Vâsık'ın (ö. 232/847) ölüm tarihi hakkında yanlış yıldız falı haritası çıkaran astrologlar arasında — çağdaşları Sind b. ‘Alî, el-Hasan b. Sehl, el-Fadl b. Sehl, el-Fadl b. İshâk el-Hâşimî, İsmâ‘îl b. Nevbaht ve el-Mecûsî el-Kutrabbulî ile birlikte — el-Hârizmî'nin de adı geçmektedir; bu kayıt onun 232/847 yılı civarında hâlâ hayatta ve faal olduğuna işaret etmektedir (GAS VII, 119 dn. 1).",
+    "el-Hârizmî biyografisinin en kritik filolojik meselelerinden biri künye farklılığı ve çağdaşlarıyla yaşanan isim karışıklıklarıdır. Günümüze ulaşan cebir yazmalarının en az birinde künyesi **Ebû ‘Abdullâh** olarak geçerken, İbnü'l-Âdemî / Sâ‘id el-Endelüsî (*Tabakât*, s. 50) aktarımında ve özellikle *Kitâbü Sûreti'l-ard* tek yazmasının başlık sayfasında künyesi **Ebû Ca‘fer** (*Ebû Ca‘fer Muhammed b. Mûsâ el-Hârizmî*) şeklinde kaydedilmiştir (GAS V, 11 dn. 2; X, 9–10, 86–87, 92; XIII, 85, 238–239). Fuat Sezgin, *K. Sûreti'l-ard* derleyicisi Ebû Ca‘fer'in kimliğinin hâlâ kesin olarak bilinmediğini, meşhur matematikçi ve astronom Ebû ‘Abdullâh Muhammed b. Mûsâ el-Hârizmî'nin büyük şöhreti yüzünden onunla özdeşleştirilmeye zorlandığını, bununla birlikte Halife el-Me'mûn tarafından görevlendirilen coğrafyacı ekibinin bir üyesi olmasının muhtemel olduğunu vurgular (GAS X, 86–87, 92; XII, VII; XIII, 7, 233, 238–239; XIV, 266–267, 293).",
+    "Benzer biçimde el-Hârizmî'nin adı, çağdaşı ve Benû Mûsâ kardeşlerin en büyüğü olan **Muhammed b. Mûsâ b. Şâkir** (el-Müneccim, ö. 259/873) ile de sıkça karıştırılmıştır (M. Dunlop, *JRAS* 1943/248–250; GAS V, 228 dn. 1; XIII, 239, 243–244). Nitekim [[el-biruni|el-Bîrûnî]], *İstî‘âbü'l-vucûh* adlı eserinde el-Hârizmî ile Muhammed b. Mûsâ b. Şâkir'i iki ayrı şahıs olarak zikreder (GAS VI, 269). Bu karışıklığın en meşhur örneği el-Makdisî'nin (*Ahsenü't-tekâsîm*, s. 362) Halife el-Vâsık tarafından Hazarların kralına elçi olarak gönderilen şahsı *Muhammed b. Mûsâ el-Hârizmî* biçiminde kaydetmesidir; Fuat Sezgin bu elçinin kesinlikle Muhammed b. Mûsâ el-Müneccim (b. Şâkir) olduğunu ve *el-Hârizmî* nisbesinin bir yanılgıdan ibaret bulunduğunu ortaya koyar (GAS XIII, 244)."
+  ],
+  "ilmi_sahsiyet": [
+    "el-Hârizmî, Halife el-Me'mûn döneminin matematik (cebir, aritmetik, trigonometri), astronomi, astroloji, alet bilimi (usturlab ve güneş saati), kültür tarihi / astronomik kronoloji ve (künye ihtiyatı saklı kalmak üzere) matematiksel coğrafya alanlarında eser vermiş çok yönlü bir bilginidir (GAS V, 228; VI, 140, 142, 144; VII, 128–129; XIII, 238). Klasik kaynaklarda Yâkût el-Hamevî onu *Muhammed b. Mûsâ el-Hârizmî Sâhibü'z-Zîc* sıfatıyla anarken (GAS X, 144; XIII, 238), el-Ya‘kûbî (*Târîh*, II, mukaddime) kendisini *“astronom, Allah nazarlardan saklasın, matematikçi, farklı zaman dilimlerinin burçlarını hesaplamış olan Muhammed ibn Mûsâ el-Hârizmî”* diye niteler (GAS XIV, 175 dn. 1). [[el-mesudi|el-Mes‘ûdî]] ise *Mürûcü'z-zeheb*'in 32. bölümünde el-Hârizmî'yi en önemli Arapça kaynakları arasında sayar (GAS VI, 202).",
+    "Fuat Sezgin, el-Hârizmî'nin bilim tarihindeki yerini değerlendirirken hem abartılı mitleri hem de haksız küçümsemeleri aynı titizlikle düzeltir. Bir yandan el-Hârizmî'nin eserlerinin büyük ölçüde **derleme** karakteri taşıdığını ve müellifin orijinal olma iddiasında bulunmadığını vurgular (GAS VI, 140). Eserleri Arapça yazılı bilimsel literatürün erken dönemine denk geldiği ve özellikle cebir ile aritmetik kitapları günümüze (Arapça veya Latince olarak) ulaştığı için, modern el kitaplarında ve bilim tarihçilerince yanlışlıkla “ilk Arap matematikçi”, “cebir ve aritmetik yazan ilk isim” veya “Hint hesap sistemini ve sıfırı İslam dünyasına ilk getiren kişi” olarak takdim edilmiştir (GAS V, 10, 29, 228, 237). Sezgin, çağdaşları **‘Abdülhamîd b. Vâsi‘ İbn Türk** ile **Sind b. ‘Alî**'nin de aynı dönemde *el-Cebr ve'l-mukâbele* başlıklı eserler yazdığını, Hint hesap sisteminin ise en azından *es-Sindhind* vasıtasıyla h. 154–161 arasında zaten bilindiğini kanıtlayarak bu yaygın kabulü tashih eder (GAS V, 10, 29, 237, 241–242).",
+    "Öte yandan Sezgin, el-Hârizmî'nin eserlerinin yalnızca pasif aktarımlardan ibaret olmadığını; mevcut en eski Arapça cebir, Hint aritmetiği, astronomi cetveli (*Zîc*), usturlab ve koordinat cetveli metinleri olarak benzersiz bir tarihî değere sahip bulunduğunu gösterir (GAS V, 238; VI, 140; X, 92, 99). el-Hârizmî'nin cebri, Yunan, Babil, Hint, Süryani, İbrani, Sâbiî ve İran unsurlarını geç antik Doğu'da harmanlayan **senkretistik bir geleneği** sistemli bir ders kitabına dönüştürmüş, *el-cebr* terimi zamanla bütün disiplinin adı hâline gelmiştir (GAS V, 29, 230, 237–238). Geometri problemlerini cebirsel yolla çözen ilk Arap matematikçiler arasında yer almış (H. Suter'e göre Ebû Kâmil'den önce iki problemi bu yolla çözmüştür; GAS V, 280), astroloji ve kronolojide (*Yahudi Takvimi*) başka kaynaklarda yalnızca [[el-biruni|el-Bîrûnî]] ve İbn Meymûn'da korunan kültür tarihi malzemelerini kaydetmiştir (GAS VI, 142; VII, 128–129).",
+    "el-Hârizmî'nin kalıcı dünya tarihî etkisi, eserlerinin hem İslam dünyasında yüzyıllar boyunca şerh, ta‘lîl ve savunmalara konu olmasında hem de 12. yüzyıldan itibaren Latinceye (ve İbraniceye) çevrilerek Batı bilim tarihini biçimlendirmesinde kendini gösterir. İslam dünyasında [[el-fergani|el-Fergânî]], [[sabit-b-kurre|Sâbit b. Kurre]], Ebû Kâmil, eş-Şaydenânî, Sinân b. el-Feth, el-Hâşimî, Ebü'l-Vefâ' el-Bûzecânî, Mesleme el-Mecrîtî, [[el-biruni|el-Bîrûnî]] (üç büyük eserle), Sührâb ve İbnü'l-Müsennâ onun eserleri üzerine çalışmıştır (GAS V, 260, 268, 278–280, 301, 306, 325, 335, 382; VI, 140–143, 272–274; X, 145–146). Avrupa'da ise Adelard of Bath, Cremonalı Gerhard, Robert of Chester, Sevillalı Johannes, Hugo Sanctallensis ve Marsilyalı Raymondo üzerinden cebir, Hint aritmetiği (*Algorismus*), sinüs trigonometrisi, Toledo Cetvelleri, kutup yüksekliği tayini (Portekiz *Regimento* kılavuzları) ve koordinat tabanlı haritacılık (15. yy. Viyana–Klosterneuburg cetvelleri ve 17.–18. yy. Avrupa haritaları) doğrudan veya dolaylı olarak el-Hârizmî mirasına yaslanmıştır (GAS V, 238–241; VI, 40, 142; X, 209–211, 254–256; XI, 23–24, 277, 283–284; XII, VII; XIII, 86, 236–237)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Sistematik Sözel Cebir, Altı Standart Denklem Tipi ve Geometrik İspatlar",
+      "alt_baslik": "el-Kitâbü'l-muhtasar fî hisâbi'l-cebr ve'l-mukâbele",
+      "alan": "Matematik (Cebir & Ölçüm)",
+      "metin": "Halife el-Me'mûn'un talebi üzerine kaleme alınan *el-Kitâbü'l-muhtasar fî hisâbi'l-cebr ve'l-mukâbele*, miras, vasiyet, bölüştürme, dava kararları, ticaret, arazi ölçümü ve kanal açma gibi pratik alanlarda gerekli hesaplamaları sistemli bir bütün hâlinde sunar (GAS V, 229–230). Tamamen sözel (sözcük cebiri) üslupla yazılmış olup cebirsel sembolizm içermez (GAS V, 232). Sayı türlerini *cüzûr* (kökler, x), *emvâl* (kareler, x²), *‘aded müfred* (sabit sayı, c) ve *şey'* (bilinmeyen) olarak tanımlayan el-Hârizmî, tüm lineer ve ikinci derece denklemleri öğeleri yalnızca toplanan olarak kullanılan **altı standart tipe** indirger: (1) ax² = bx, (2) ax² = c, (3) bx = c, (4) x² + bx = c, (5) x² + c = bx, (6) x² = bx + c (GAS V, 230). İkinci derece denklemi baş katsayıya bölerek x² + bx = c normal biçimine sokar; beşinci tip olan x² + c = bx denkleminin birbirinden farklı **iki pozitif kökünden** açıkça söz eder (GAS V, 231, 233–234). Çözüm kurallarını önce klasik sayı örnekleriyle (x² + 10x = 39, x² + 21 = 10x, x² = 3x + 4) açıklar, ardından iki farklı kare konstrüksiyonuyla **geometrik olarak** kanıtlar (GAS V, 230–231, 242). İrrasyonellikler eserde nadir ve temel niteliktedir (GAS V, 279). Eserin ikinci bölümü geometrik ölçümleri (*misâha*, örn. daire alanı için π ≈ 3 1/7 ve kare kenarı formülleri), üçüncü bölümü ise miras ve vasiyet hesaplarını (*vesâyâ*) ele alır (GAS V, 153, 229–232). H. Suter'e göre el-Hârizmî, Ebû Kâmil'den önce iki geometri problemini cebirsel yoldan çözerek bu yöntemi kullanan ilk Arap matematikçiler arasında yer almıştır (GAS V, 280).",
+      "dayanak_turu": "Yazma + Neşir + Tercümeler",
+      "dayanak": "Arapça yazmalar: Oxford Bodleian Hunt. 214/1 (h. 763), Kâbil Riyâsetü'l-matbû‘ât, Medine ‘Ârif Hikmet (2 nüsha: h. 719 ve h. 1200), Berlin 5955; neşirler: Fr. Rosen (1831), Müşerrefe–Ahmed (1939, 1968); Latince tercümeler: Cremonalı Gerhard ve Robert of Chester (GAS V, 229–234, 240–241, 402).",
+      "onculler": "M. Cantor (Yunan ağırlıklı Yunan-Hint karması), S. Gandz (ikinci dönem Babil cebiri ve ölçüm için Mişnat ha-Middot) ve J. Ruska'nın tezlerini tartışan Sezgin'e göre, el-Hârizmî'nin cebri tek bir okula değil, geç antik dönemde Helenleştirilmiş Doğu'da Babil, Yunan, Süryani, Hint, Sâbiî, İbrani ve İran birikimini harmanlayan senkretistik bir geleneğe dayanır; ölçüm bölümünde ise Heron'u esas alan literatürün bilgisi görülür (GAS V, 17, 29, 153, 232–238).",
+      "ihtiyat_kaydi": "Sezgin, el-Hârizmî'nin yanlışlıkla 'ilk Arapça cebir yazarı' sayıldığını vurgular: çağdaşları ‘Abdülhamîd b. Vâsi‘ İbn Türk ve Sind b. ‘Alî de aynı dönemde el-Cebr ve'l-mukâbele başlıklı eserler yazmıştır. Ayrıca S. Gandz'ın Mişnat ha-Middot'u doğrudan kaynak saymasını ve M. Cantor'un Heron'a doğrudan bağımlılık tezini reddeder (GAS V, 17, 29, 153, 228, 234, 237, 241–242).",
+      "sonraki_etki": "el-Cebr terimi bütün disiplinin adı oldu (GAS V, 230). İslam dünyasında [[sabit-b-kurre|Sâbit b. Kurre]], Ebû Kâmil, eş-Şaydenânî, Sinân b. el-Feth, Ebü'l-Vefâ' el-Bûzecânî, Ebû Bekr (misâha), el-Huzâ‘î, İbnü'l-Hâ'im ve Kahire Dâr riyâda 260 şârihi (*bâbü'l-ka‘b*) tarafından şerh edilip geliştirildi; Cremonalı Gerhard ve Robert of Chester tercümeleriyle Avrupa cebirinin temelini oluşturdu (GAS V, 40, 240–241, 268, 278–280, 301, 325, 390–391; VII, TR 359).",
+      "gas": "GAS V, 2, 17, 29, 40, 153, 228–238, 240–242, 268, 278–280, 301, 325, 390–391, 402; VII, TR 359"
+    },
+    {
+      "no": 2,
+      "baslik": "Hint Rakamları, Onlu Konum Sistemi ve Aritmetik Geleneği (Algorismus)",
+      "alt_baslik": "Arapça Aslı Kayıp Aritmetik Kitabı (Algoritmi de numero Indorum)",
+      "alan": "Matematik (Aritmetik)",
+      "metin": "Özgün Arapça adı kesin olarak bilinmeyen (J. Ruska tarafından *K. el-Cem‘ ve't-tefrîk bi-hisâbi'l-Hind*, A. P. Juschkewitsch tarafından *K. Hisâbi'l-Hind*, B. Boncompagni tarafından ilk paragraftan hareketle *Algoritmi de numero Indorum* diye adlandırılan) aritmetik kitabı, Arap ülkelerinde ve Avrupa'da Hint rakamlarıyla yeni sayı yazma ve hesaplama biçimini başlatan en eski mevcut metindir (GAS V, 238–239). Eser belli tek bir matematik okuluna dayanmaz: Hint aritmetiğinin yanında iki katına çıkarma ve yarıya bölme gibi muhtemelen Mısır kökenli öğelerin izleri görülür; ayrıca Hintlilere altmışlık sistemi izafe etmesi dikkat çekicidir (GAS V, 239). Tıpkı Süryani âlim Sêbôht gibi, sıfırı hesaplamalarda bizzat kullanmasına rağmen dokuz rakamdan söz eder (GAS V, 20).",
+      "dayanak_turu": "Latince Tercüme & Uyarlamalar",
+      "dayanak": "Arapça orijinali kayıptır; muhtemelen 12. yüzyılda Adelard of Bath tarafından yapılmış bozulmuş ve başlıksız tek Latince yazma (Cambridge, Cod. I, i.6.5) ile iki 12. yüzyıl Latince düzenlemesi (*Liber Algoarismi de pratica arismetrice* — muhtemelen Sevillalı Johannes — ve *Liber ysagogarum Alchorismi*); neşirler: Boncompagni (1857), K. Vogel (1963), Kopelevitch–Juschkewitsch (1964) (GAS V, 238–239, 241).",
+      "onculler": "Hint hesap sistemi (en azından es-Sindhind tercümesi üzerinden h. 154–161 arasında İslam dünyasında zaten biliniyordu), Sêbôht'un dokuz rakam anlatımı ve muhtemelen Mısır kökenli aritmetik işlemler (iki katına çıkarma ve yarıya bölme) (GAS V, 10, 20, 239).",
+      "ihtiyat_kaydi": "Sezgin, Hint hesap sistemini ve sıfırı İslam dünyasına ilk kez el-Hârizmî'nin getirdiği iddiasının (J. Ruska'nın sonradan vazgeçtiği, P. Kraus'un ise [[cabir-b-hayyan|Câbir]] metinlerini geç tarihlendirmek için kullandığı tezin) hiçbir dayanağı olmadığını vurgular. Ayrıca Juschkewitsch'in eserin adını [[ibnu-n-nedim|İbnü'n-Nedîm]]'deki Sind b. ‘Alî listesiyle karıştırılmış sayma varsayımını reddeder (GAS V, 10, 239).",
+      "sonraki_etki": "İslam dünyasında eş-Şaydenânî (4./10. yy. ilk yarısı) *el-Cem‘ ve't-tefrîk* üzerine şerh yazmış; Avrupa'da ise Latince tercüme ve uyarlamalar üzerinden Hint-Arap rakamlarıyla hesaplama geleneğini (*Algorismus*) başlatmıştır (GAS V, 238–239, 241, 301).",
+      "gas": "GAS V, 10, 20, 29, 238–239, 241, 301"
+    },
+    {
+      "no": 3,
+      "baslik": "Zîcü's-Sindhind: Astronomi Cetvelleri, Sinüs Trigonometrisi ve Kutup Yüksekliği",
+      "alt_baslik": "ez-Zîc (İki Redaksiyon Rivayeti) ve Enlem Tayini Kuralları",
+      "alan": "Astronomi & Trigonometri",
+      "metin": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'e (s. 274) göre el-Hârizmî, biri el-Me'mûn'un emriyle yapılan astronomik gözlemlerden önce, diğeri sonrasında olmak üzere her ikisine de *es-Sindhind* adını verdiği iki *Zîc* kaleme almıştır (GAS VI, 141–142; XIII, 238). İbnü'l-Âdemî / Sâ‘id el-Endelüsî'nin aktardığına göre ortalama hareketlerde *es-Sindhind*'i, gezegen denklemlerinde İranlıların yöntemini (*Zîcü'ş-Şâh*), güneşin düşme açılarında ise Batlamyus'un yöntemini esas almıştır (GAS V, 11 dn. 2, 15; VI, 141). Eserin trigonometri bölümünde sinüsü (*el-cîbü'l-müstevî*) bilir ve karşı sinüsü (*el-cîbü'l-menkûs* / *sinus versus*) kullanır; dört sütunlu sinüs tablosunda çapı 60 parça kabul ederek dakika ve saniyelerle sinüs değerlerini Batlamyus'un kiriş tablosuna değil *Siddhânta*'ya göre verir (GAS V, 239–240). Gezegen enlem tabloları ve hilal görünürlüğü tablolarının yanı sıra (GAS VI, 142), kutup yıldızının (veya yıl boyunca görünen bir yıldızın) üst ve alt tepe noktası yüksekliklerinden kutup yüksekliğini (coğrafi enlemi) belirleme yöntemini (*Die astronomischen Tafeln*, s. 18, 71) ve enlem tespiti için dört kuralı içerir (GAS X, 151, 209–210; XI, 283–284; XIII, 254). Eserde doğu sıfır meridyeni olarak Arin esas alınmıştır (GAS VI, 140).",
+      "dayanak_turu": "Arapça Fragman + İktibaslar + Latince Tercüme",
+      "dayanak": "Arapça tam aslı kayıptır; Arapça parça İstanbul Nuruosmaniye 2795 (vr. 65b–66a, h. 690); İbn Hibintâ, İbn Yûnus (Leiden) ve [[el-biruni|el-Bîrûnî]] (*İfrâdü'l-makâl*, s. 129) iktibasları; İstanbul Ayasofya 4830 (vr. 199a–200a) yedi iklim tablosu (muhtemel parça); Mesleme el-Mecrîtî (ö. 398/1007) düzenlemesinin Adelard of Bath (1120–1130) Latince tercümesi (Corpus Christi College Ms. 283 vb.; nşr. H. Suter 1914; İng. trc. O. Neugebauer 1962) (GAS V, 239–240; VI, 140–143; XIII, 238–240).",
+      "onculler": "Brahmagupta'nın Siddhânta'sının Muhammed b. İbrâhîm el-Fezârî tercümesi (es-Sindhind), İran astronomi cetvelleri (Suter'e göre Zîcü'ş-Şâh), Batlamyus ve el-Hâşimî'nin (Zîc, 97a) bildirdiğine göre İskenderiyeli Theon'un el-Kânûn'u (GAS V, 11 dn. 2, 15, 200, 240; VI, 103, 141).",
+      "ihtiyat_kaydi": "İbnü'l-Âdemî / Sâ‘id el-Hârizmî'yi geometrideki bazı zayıflıkları sebebiyle eleştirmiştir (GAS V, 11 dn. 2). Sezgin, el-Hârizmî'nin sadece Siddhânta'yı mı yoksa Fars/Yunan kaynaklarını mı doğrudan kullandığı sorusunun henüz tam cevaplanamadığını, ikinci Zîc'inde başka Arapça astronomi eserlerini dikkate almış olabileceğini belirtir; ayrıca Adelard of Bath'ın el-cîbü'l-menkûs terimini yanlışlıkla sinus diminutus olarak çevirdiğini tespit eder (GAS V, 240; VI, 141).",
+      "sonraki_etki": "İslam dünyasında [[el-fergani|el-Fergânî]], Ebü'l-Fadl b. Mâşâallâh, [[el-battani|el-Battânî]] (kutup yüksekliği formülasyonu), el-Hâşimî, ‘Abdullâh b. Mesrûr, Ebü'l-Hüseyn el-Ahvâzî (sert tenkit), Hekim Ebû Talha, Mesleme el-Mecrîtî (Kurtuba ve hicri takvime uyarlama), [[el-biruni|el-Bîrûnî]] (üç büyük müdafaa/şerh kitabı) ve Ahmed b. el-Müsennâ (İbn Ezra İbranice ve Hugo Sanctallensis Latince tercümeleri) tarafından işlendi. Avrupa'da Adelard of Bath tercümesiyle Toledo Cetvelleri'nin (Tabulae Toletanae) ana kaynaklarından biri oldu ve Portekiz denizciliğindeki Regimento do norte ile Regimento do estrolabio metinlerine temel teşkil etti (GAS V, 260, 306, 335, 382; VI, 40, 140–143, 152, 204–206, 227, 234, 272–274, 293; X, 151, 209–210; XI, 277, 283–284).",
+      "gas": "GAS V, 11 dn. 2, 15, 200, 239–241, 260, 306, 335, 382; VI, 40, 62, 64, 103, 140–143, 152, 204–206, 227, 234, 272–274, 293; X, 87–88, 151, 209–210; XI, 277, 283–284; XIII, 238–240, 254"
+    },
+    {
+      "no": 4,
+      "baslik": "Usturlab, Azimutal (Stereografik) Projeksiyon ve Güneş Saatleri",
+      "alt_baslik": "K. el-‘Amel bi'l-asturlâb, Ma‘rifetü's-semt bi'l-asturlâb ve K. er-Ruhâme",
+      "alan": "Gnomonik & Alet Bilimi",
+      "metin": "el-Hârizmî, astronomik gözlem ve vakit tayini aletleri üzerine hem usturlab hem de güneş saati (gnomonik) risaleleri kaleme almıştır. *K. el-‘Amel bi'l-asturlâb* adlı eseri, usturlabın kullanımını ve özellikle dua (namaz) vakitlerinin belirlendiği ve gölgenin ölçüldüğü bir dairenin oluşturulmasını ele alır (GAS V, 241; VI, 142–143). Bunun yanında öğle vaktinin ve semtin (azimut) usturlap yardımıyla hesaplanmasına dair *Zarâ'if min ‘amel Muhammed b. Mûsâ el-Hârizmî: ma‘rifetü's-semt bi'l-asturlâb* başlıklı bir metin ile yatay mermer güneş saati (*ruhâme*) üzerinde saatlerin yapımı ve güneş saati ibresini inceleyen *K. er-Ruhâme* (muhtemelen Ayasofya 4830'daki *‘Amelü's-sâ‘ât fî basîti'r-ruhâme* ile aynı) günümüze ulaşmıştır (GAS V, 241; VI, 143). Fuat Sezgin, el-Hârizmî'nin ve çağdaşı ‘Alî b. ‘Îsâ el-Asturlâbî'nin usturlabın yapımı ve kullanımı hakkındaki yazılarının, Halife el-Me'mûn döneminde **azimutal (stereografik) projeksiyonun** ustaca bilindiğini ve uygulandığını doğrudan kanıtladığını vurgular (GAS X, 112–113 [TR 101]).",
+      "dayanak_turu": "Yazma + İktibas + Almanca Tercüme",
+      "dayanak": "K. el-‘Amel bi'l-asturlâb, [[el-fergani|el-Fergânî]]'nin el-Kâmil fi'l-asturlâb'ı içinde tam olarak korunmuştur (Alm. trc. J. Frank 1922; dua vakitleri bölümü E. Wiedemann–J. Frank 1921); İstanbul Ayasofya 4830/13 (vr. 198b–200a, h. 622) ve Ayasofya 4830 (vr. 231b–235a, h. 620) (GAS V, 241; VI, 142–143; X, TR 101).",
+      "onculler": "Antik ve erken İslam dönemi usturlab ve stereografik projeksiyon geleneği ile çağdaşı ‘Alî b. ‘Îsâ el-Asturlâbî'nin paralel çalışmaları (GAS X, TR 101).",
+      "ihtiyat_kaydi": "C. Schoy, J. Frank'ın tercümesine esas olan 41 bölümlük *el-‘Amel bi'l-asturlâb* yazmasındaki daha sonraki bölümlerin el-Hârizmî'ye ait olmadığı kaydını düşmüştür. Sezgin ayrıca Ayasofya 4830/13'teki *ma‘rifetü's-semt* metninin bağımsız bir makale olup olmadığının açık olmadığını ve *K. er-Ruhâme*'nin *‘Amelü's-sâ‘ât fî basîti'r-ruhâme* ile özdeşliğinin muhtemel olduğunu belirtir (GAS VI, 143).",
+      "sonraki_etki": "Genç çağdaşı [[el-fergani|el-Fergânî]], usturlab risalesini kendi *el-Kâmil fi'l-asturlâb* eserine tam olarak geçirerek sonraki nesillere aktarmış; bu alet yazıları Me'mûn dönemi stereografik dünya haritası projeksiyonunun bilimsel arka planına kanıt oluşturmuştur (GAS VI, 142–143; X, TR 101).",
+      "gas": "GAS V, 241; VI, 142–143; X, 112–113 [TR 101]"
+    },
+    {
+      "no": 5,
+      "baslik": "Astroloji, Kırân Hesabı ve Matrahu'ş-Şu‘â‘ Trigonometrik Tablosu",
+      "alt_baslik": "Zîc'in Astroloji Bölümleri, İbn Hibintâ İktibası ve Astrobüyü Makalesi",
+      "alan": "Astroloji",
+      "metin": "Çağdaşı diğer astronomların çoğu gibi astrolojiye karşı ilgisiz kalmayan el-Hârizmî (GAS VII, 128), *Zîcü's-Sindhind* eserinin son bölümlerinden birkaçını astrolojiye ayırmıştır: 12 astroloji evinin dağılımı, ışın atılan yerler (*matrahu'ş-şu‘â‘* / *projectio radiorum* — Suter neşri s. 99'a göre metin ve tablolarla toplam 26 sayfa tutan en geniş bölüm), doğum yıllarının dönüştürülmesi, zodyak burçlarının 12 simgesi ve dekanlar (GAS VII, 128–129). Gezegenlerin dört açısı altında ışın atma sisteminin (*metârihu'ş-şu‘â‘ât ve'l-ittisâlât*) trigonometrik hesaplamaları için hazırladığı tablo İbn Hibintâ'nın *el-Muğnî fî ahkâmi'n-nücûm* eserinin II. cildinde korunmuştur (GAS VII, 162). Ayrıca [[ebu-maser-el-belhi|Ebû Ma‘şer]]'in (Hamza el-İsfahânî, *Târîh*, s. 101 üzerinden) aktardığına göre Hz. Peygamber'in doğduğu tarihteki gezegen kavuşumunu (*kırân*) araştırmış; el-Ya‘kûbî de onun farklı zaman dilimlerinin burçlarını hesapladığını kaydetmiştir (GAS VII, 128–129; XIV, 175 dn. 1). Bunun yanında Ebû Mesleme el-Mecrîtî'nin *Gâyetü'l-hakîm* adlı eserinde (s. 35) astrobüyü içerikli bir makalesi alıntılanmıştır (GAS VI, 144).",
+      "dayanak_turu": "Tercüme + İktibas + Yazma",
+      "dayanak": "H. Suter, Die astronomischen Tafeln (1914); İbn Hibintâ, el-Muğnî II (Şam Zâhiriyye 9354, vr. 147a, h. 641; Münih 852, vr. 34b, h. 7. yy.); Ebû Ma‘şer, el-Müzâkerât (Saib yazması, vr. 3b) ve Hamza el-İsfahânî s. 101; Ebû Mesleme el-Mecrîtî, Gâyetü'l-hakîm s. 35; et-Taberî III, 1364 (GAS VI, 144; VII, 16 dn. 1, 119 dn. 1, 128–129, 162).",
+      "onculler": "Me'mûn ve el-Vâsık dönemi saray astrolojisi çevresi (Sind b. ‘Alî, Sehl b. Bişr, Muhammed b. el-Cehm, Bahlah el-Hindî) ile Hint ve Sâsânî astroloji/kırân hesaplama gelenekleri (GAS VII, 16 dn. 1, 119 dn. 1, 128).",
+      "ihtiyat_kaydi": "İbn Hibintâ'daki *matrahu'ş-şu‘â‘* tablosunun bağımsız bir risale mi yoksa *Zîc*'in 26 sayfalık ilgili bölümünden alıntı mı olduğu açık değildir (GAS VII, 129, 162). Ayrıca et-Taberî'ye göre Halife el-Vâsık'ın ölüm tarihi hakkında çıkardığı yıldız falı diğer saray astrologlarınınki gibi yanlış çıkmıştır (GAS VII, 119 dn. 1).",
+      "sonraki_etki": "[[ebu-maser-el-belhi|Ebû Ma‘şer el-Belhî]], İbn Hibintâ, [[el-hemdani|el-Hemdânî]] (*Serâ'irü'l-hikme*), Hamza el-İsfahânî ve Ebû Mesleme el-Mecrîtî (*Gâyetü'l-hakîm*) tarafından kaynak alınmış ve alıntılanmıştır (GAS VI, 144; VII, 16 dn. 1, 19, 128–129, 162, 164).",
+      "gas": "GAS VI, 144; VII, 16 dn. 1, 19, 119 dn. 1, 128–129, 162, 164; XIV, 175 dn. 1"
+    },
+    {
+      "no": 6,
+      "baslik": "Kitâbü Sûreti'l-ard ve Me'mûn Dünya Haritası: 3000+ Koordinat ve Kartografik Sistem",
+      "alt_baslik": "Yedi İklim, Perspektif Dağ Çizimi ve Küresel Projeksiyon Geleneği",
+      "alan": "Matematiksel Coğrafya & Haritacılık",
+      "metin": "Me'mûn coğrafyacılarının (~70 âlimden oluşan heyetin) oluşturduğu dünya haritası (*es-Sûretü'l-Me'mûniyye*) ve kısmi haritalar üzerindeki sayısal harflerle (*cümeliyyât*) işlenmiş verilerden derlenen *Kitâbü Sûreti'l-ard*, gelecekte haritaların kopyalanarak bozulmadan doğrudan koordinat sistemine dayalı olarak yeniden çizilebilmesi amacıyla düzenlenmiştir (GAS X, 83–84, 87–88, 92, 99; XII, VII; XIII, 85–88, 232–233). Eser **3000'den fazla coğrafi koordinat** içerir: ekvatordan kuzeye doğru gölge uzunluklarına göre belirlenmiş eşitsiz aralıklı **yedi iklim kuşağına** (63° kuzey – 15°/16° güney arası, ayrıca ekvatorun 16° güneyinde iki tahminî kuşak) göre sıralanmış **530 (veya 539) şehir**; başlangıç-bitiş koordinatları, zirve yönleri (*cihâtü ru'ûsihâ*) ve yaklaşık **33 farklı renk/tonu** ile **200 dağ**; merkez ve kıyı koordinatlarıyla adalar; orta nokta koordinatlarıyla (*vasata kitâbihâ*) ülke sınırları (*el-mevâdi‘ü'lletî tüktebü fîhâ hudûdü'l-büldân*, s. 101–105); kaynak, güzergâh ve ağız koordinatlarıyla **290 nehir** (Nil için Ay Dağı'ndan ağzına kadar 46 koordinat) ve kıyı kıvrımlarını betimleyen *taylesân*, *kavâra*, *şâbûra* gibi teknik terimler (GAS X, 84, 99–102, 119–125; XIII, 85, 88, 196, 223, 232–236; XIV, 294). Günümüze ulaşanlar arasında bu haritalar **dağların perspektif çizimini** içeren en eski örneklerdir (GAS XIII, 196, 235, 337). Dünya haritası düz kare değil **küresel/stereografik projeksiyon** temelindedir; enlem-boylam ölçeği içerir ve yeryüzü ada şeklinde olup Afrika'nın çevresi dolaşılabilir (GAS X, 111–112, 303; XIII, 222–223, 235–236).",
+      "dayanak_turu": "Tek Yazma + Haritalar + Neşir & Rekonstrüksiyon",
+      "dayanak": "Tek yazma: Strasburg BNU No. 4247 (Arap Codex Spitta 18, 48 vr., h. 428/1035–37; Nil, Yakut Adası, Azak Denizi haritaları ve Karanlık Deniz şeması ile); neşr. Hans von Mžik (Leipzig 1926/1927/1929); kısmi tercüme ve incelemeler: C. A. Nallino (1894), H. von Mžik (1916, 1936), K. Czeglédy (1950–51), H. Daunicht (1968–70), R. Wieber (1974); GAS XII Harita 1b, 1f, 1g (GAS X, 86, 99–105, 118–125; XII, VII–VIII; XIII, 85, 219, 232–237).",
+      "onculler": "Tyros'lu Marinos'un haritası (MS 2. yy. ilk yarısı; 7 iklim ve Batlamyus'ta olmayan bazı nehir/dağ/ada kayıtları), İskenderiyeli Batlamyus'un Geōgraphikē Hyphēgēsis'i (~8000 koordinat) ve bunları astronomik gözlemler, jeodetik ölçümler (meridyen derecesi 56 2/3 mil) ve seyahat notlarıyla köklü biçimde yenileyen Me'mûn Coğrafya Komisyonu (GAS X, 88, 93–94, 98–99; XIII, 86–88, 224–225, 232–236; XIV, 267, 294).",
+      "ihtiyat_kaydi": "Fuat Sezgin iki temel ihtiyat kaydı koyar: (1) Başlık sayfasındaki derleyici Ebû Ca‘fer Muhammed b. Mûsâ el-Hârizmî'nin meşhur matematikçi/astronom Ebû ‘Abdullâh Muhammed b. Mûsâ el-Hârizmî ile aynı kişi olduğu kesin değildir; (2) K. Sûreti'l-ard asıl Me'mûn Coğrafyası'nın tamamı değil, onun harita ve betimleyici metinlerinden çıkarılmış koordinat cetvelidir. Ayrıca Mısır'da E 27°–30° arasındaki çift boylamlar 4./10. yy.'da veya h. 428 yazmasına sonradan eklenmiştir (GAS X, 86–89, 92, 98–99; XIII, 232–234, 238–239; XIV, 266–267, 293).",
+      "sonraki_etki": "İslam dünyasında Sührâb, [[el-mesudi|el-Mes‘ûdî]], İshâk b. el-Hasan ez-Zeyyât, İbn Yûnus, Ebû ‘Avn, ez-Zührî, el-İdrîsî, İbn Sa‘îd el-Mağribî, Yâkût, Ebü'l-Fidâ', İbn Fadlullâh el-‘Ömerî ve İbn Haldûn'u etkiledi. Avrupa'da Batlamyus'un 15. yy. Latince tercümesinden yüzyıllar önce Marsilyalı Raymondo (1130–1140) ile dolaşıma girdi; 15. yy. Viyana–Klosterneuburg ve Münih cetvellerine (Durand), İtalyan portolanlarına ve 17.–18. yy. Avrupa haritalarına (Gastaldi, Ortelius, Mercator, Sanson, Delisle) kadar etki etti (GAS X, 132–140, 211, 254–256, 303; XI, 23–24; XII, VII; XIII, 86–88, 236–237, 249–251, 303, 318–337, 390; XIV, 266–267, 293, 301–302).",
+      "gas": "GAS X, 9–12, 83–94, 98–105, 111–114, 118–125, 128–129, 211, 254–256, 303; XI, 23–24, 34–35; XII, VII–VIII, Harita 1b, 1f, 1g; XIII, 7–8, 85–88, 196, 214–237, 249–251, 303, 318–337, 390; XIV, 266–267, 293–294, 301–302"
+    },
+    {
+      "no": 7,
+      "baslik": "Akdeniz, Hint Okyanusu ve Aral–Hazar Hidrografisinde Batlamyus Tashihleri",
+      "alt_baslik": "Bölgesel Boylam Düzeltmeleri ve Açık Okyanus Tasavvuru",
+      "alan": "Matematiksel Coğrafya",
+      "metin": "*Kitâbü Sûreti'l-ard* koordinat cetvelleri, Batlamyus'un *Coğrafya*'sındaki en büyük sistematik hataları köklü biçimde düzeltmiştir. Bütün boylam dereceleri Batlamyus'tan 2° ile 25° arasında daha küçüktür (GAS XIII, 88). **Akdeniz**'in Batlamyus'taki abartılı ~63°'lik büyük eksen uzunluğu ~53°'ye (10°'den fazla) kısaltılmıştır: Tanca B 8° (Batlamyus 6°30'), İskenderiye B 51°20' (Batlamyus 60°30'/63°; Tanca–İskenderiye farkı 54°'den 43°20'ye inmiştir) (GAS X, TR 96, 116; XIII, 7, 85, 216, 220–221). **Hint Okyanusu**'nun doğu-batı genişliği 113°'den 99°20'ye (B 64°40'–164°0') indirilmiş; Batlamyus'ta kapalı içdeniz sayılan Hint Okyanusu ile Atlantik, ökümeni çevreleyen açık okyanusun parçaları olarak tanımlanmış ve Karanlık Okyanus (*el-Bahrü'l-muzlim*) ile Çevreleyici Okyanus (*el-Bahrü'l-muhît*) arasındaki birleşme sınırları koordinatlarla verilmiştir (GAS X, 60, 100–102, 128–129; XIII, 7). Orta Asya hidrografisinde Batlamyus'ta bulunmayan **Aral Gölü** (*Batîhatü Nehr-i Belh*) B 86°30'–90°00', E 39°10'–42°00' koordinatlarıyla eklenmiş; **Amu Derya**'nın (B 88°, E 39°10') ve **Siri Derya**'nın (B 90°00', E 41°30') Hazar Denizi'ne değil Aral Gölü'ne döküldüğü ve Hazar'la hiçbir bağlantısı olmadığı tarihte ilk kez koordinatlarla gösterilmiştir (GAS X, 118, 471–472, 515, 536). Ayrıca **Hazar Denizi** (*Bahru Hârizm*) için 31 kıyı noktası koordinatı, Arabistan, Yukarı Mezopotamya ve Irak (Fırat–Dicle), Basra Körfezi (kare yerine uzun ve eğri), Belh (88°35'; Batlamyus 116°'den 27°25' düzeltme), Kandehar (110°), Çin (B 162°, E 16°30'; 15° kısaltma), Ottokorra (*Atrâkârâ*) doğusu, Malezya Yarımadası, Balkanlar/Tuna ve Yecüc–Mecüc bölgeleri yeniden düzenlenmiştir (GAS X, 118–119, 403–404, 471–472; XIII, 216–217, 224 dn. 2, 265, 267, 323).",
+      "dayanak_turu": "Yazma Koordinat Cetveli & Modern Rekonstrüksiyon",
+      "dayanak": "K. Sûreti'l-ard (Strasburg 4247; nşr. H. v. Mžik, s. 32, 60, 80–82, 101–109); GAS X, s. 472 şekil 17 (Aral Gölü rekonstrüksiyonu), Şekil 2a / Harita 1i; GAS XII Harita 1b (GAS X, 60, 100–105, 118–119, 128–129, 403–404, 471–472, 515, 536; XIII, 85–88, 216–221).",
+      "onculler": "Batlamyus'un Geographie'si, Marinos'un haritası ve Halife el-Me'mûn heyetinin astronomik/jeodetik ölçümleri ile seyahat verileri (GAS X, 93–94, 118; XIII, 86–88, 224–225).",
+      "ihtiyat_kaydi": "Sezgin, Madagaskar'ın (Cezîretü'l-Kamer / el-Kumr) cetvelde yer almadığını belirtir (GAS XI, 404). Ayrıca Nallino, Mžik ve Fischer'in okyanus birleşme çizgilerini sahil şeridi sanarak Atlantik ve Hint Okyanusu'nu 'kapalı deniz' saymasını, H. Daunicht'in Doğu Afrika kayması yorumunu ve G. Tibbetts'in Akdeniz boylamı çelişkilerini reddeder; De Goeje ve W. Barthold'un Aral Gölü tartışmasında *K. Sûreti'l-ard*'dan habersiz kaldıklarını vurgular (GAS X, 100–105, 128–129, 536, TR 93–97; XIII, 220–222).",
+      "sonraki_etki": "Sührâb (4./10. yy.) Aral Gölü'nü *Batîhatü Hârizm* adıyla anarak Amu Derya ve Siri Derya dökülme koordinatlarını aynen korudu; el-İdrîsî Yecüc–Mecüc kayıtlarını doğrudan buradan aldı; Batlamyus'un sözde B-redaksiyonu ek Yunan tabloları dahi Me'mûn–Hârizmî tablolarından yararlandı (GAS X, 515; XIII, 265, 267, 323–324).",
+      "gas": "GAS X, 60, 100–105, 118–119, 128–129, 403–404, 471–472, 515, 536, TR 93–97; XI, 404; XIII, 7, 85–88, 216–225, 265, 267, 323–324"
+    },
+    {
+      "no": 8,
+      "baslik": "Yahudi Takvimi Hesabı ve Astronomik Kronoloji",
+      "alt_baslik": "R. fî İstihrâci târîhi'l-Yehûd ve Kitâbü't-Târîh",
+      "alan": "Kronoloji & Kültür Tarihi",
+      "metin": "el-Hârizmî, matematik ve astronomiyi kültür tarihi ve kronoloji alanına da uygulamıştır. *Risâle fî İstihrâci târîhi'l-Yehûd* adlı eseri Yahudi takviminin hesaplanmasını ele alır ve bazı matematiksel hesaplama kısımlarını içerir; Fuat Sezgin bu risalenin kültür tarihi açısından olağanüstü değerli olduğunu, içinde kısmen yalnızca [[el-biruni|el-Bîrûnî]] ve İbn Meymûn'un tasvirlerinde bulunabilen eşsiz malzemelerin korunduğunu ve el-Hârizmî'nin Yahudi bilgi birikimi hakkında doğrudan bilgi sahibi olduğunu kanıtladığını vurgular (GAS V, 237 dn. 6, 241; VI, 142–143). Bunun yanında [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 274) ve [[el-mesudi|el-Mes‘ûdî]] (*Mürûc* I) tarafından zikredilen, Hamza el-İsfahânî (*Târîh sinî mülûki'l-ard*, s. 121) tarafından alıntılanan *Kitâbü't-Târîh* adlı eseri anlaşıldığı kadarıyla astronomik kronolojiye dairdir (GAS VI, 144; XIII, 238).",
+      "dayanak_turu": "Yazma + Neşir + Klasik İktibaslar",
+      "dayanak": "R. fî İstihrâci târîhi'l-Yehûd: Bankipore 2468 (vr. 115a–117b, h. 631; Kat. XXII, 76), Arapça basım Hayderabad 1948, inceleme E. S. Kennedy (Scripta Mathematica 27/1964/55–59); K. et-Târîh: İbnü'n-Nedîm s. 274, el-Mes‘ûdî Mürûc I, Hamza el-İsfahânî s. 121, el-Ya‘kûbî Târîh II mukaddime (GAS V, 241; VI, 142–144; XIV, 175 dn. 1).",
+      "onculler": "Yahudi takvim hesaplama geleneği ve erken İslam dönemi astronomik kronoloji birikimi (GAS VI, 142, 144).",
+      "ihtiyat_kaydi": "Sezgin, *R. fî İstihrâci târîhi'l-Yehûd*'un el-Hârizmî'nin Yahudi kültürüne aşinalığını kanıtlamakla birlikte, S. Gandz'ın iddia ettiği gibi cebirinin kaynakları hakkında çıkarım sağlamayacağını (çünkü *Mişnat ha-Middot*'ta cebir bulunmadığını) belirtir (GAS V, 237 dn. 6). *K. et-Târîh* ise günümüze ulaşmamış olup içeriği dolaylı iktibaslardan anlaşılmaktadır (GAS VI, 144).",
+      "sonraki_etki": "el-Ya‘kûbî (*Târîh*), Hamza el-İsfahânî ve [[el-mesudi|el-Mes‘ûdî]] tarafından kronoloji ve tarih kaynağı olarak kullanılmış; Yahudi takvimi risalesi [[el-biruni|el-Bîrûnî]] ve İbn Meymûn'daki kronolojik malzemenin en erken Arapça tanığı olarak modern bilim tarihinde (E. S. Kennedy, C. A. Nallino) incelenmiştir (GAS VI, 142–144; XIV, 175 dn. 1).",
+      "gas": "GAS V, 237 dn. 6, 241; VI, 142–144; XIII, 238; XIV, 175 dn. 1"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Cebir & İkinci Derece Denklemler",
+      "oncul": "Dağınık Babil, Yunan, Hint ve Doğu hesap problemleri; sistematik normal biçim ve genel sınıflandırma eksikliği",
+      "kindi": "Tüm lineer ve ikinci derece denklemleri 6 standart tipe indirgeme, baş katsayıya bölerek normal biçime sokma, x² + c = bx için iki pozitif kök ve kare tamamlamaya dayalı geometrik ispatlar",
+      "alim": "Tüm lineer ve ikinci derece denklemleri 6 standart tipe indirgeme, baş katsayıya bölerek normal biçime sokma, x² + c = bx için iki pozitif kök ve kare tamamlamaya dayalı geometrik ispatlar",
+      "modern": "Sâbit b. Kurre & Ebû Kâmil üzerinden İslam cebiri; Cremonalı Gerhard & Robert of Chester tercümeleriyle Avrupa cebiri (Al-jabr)",
+      "gas": "GAS V, 229–238, 242, 268, 278–280"
+    },
+    {
+      "konu": "Aritmetik & Konumsal Sayı Sistemi",
+      "oncul": "Abaküs / harf rakamları ve yerel hesaplama gelenekleri; Avrupa'da Hint rakamlarının tanınmaması",
+      "kindi": "Hint rakamları ve sıfır kullanımıyla konumsal onlu sistemde dört işlem kurallarını sistemleştiren en eski mevcut ders kitabı",
+      "alim": "Hint rakamları ve sıfır kullanımıyla konumsal onlu sistemde dört işlem kurallarını sistemleştiren en eski mevcut ders kitabı",
+      "modern": "Adelard of Bath, Sevillalı Johannes ve 12. yy. Avrupa 'Algorismus' / algoritma geleneği",
+      "gas": "GAS V, 20, 238–239, 241"
+    },
+    {
+      "konu": "Trigonometri & Kutup Yüksekliği Tayini",
+      "oncul": "Batlamyus'un kiriş (chorda) tabloları; denizcilikte sistematik kutup yüksekliği kurallarının yokluğu",
+      "kindi": "Siddhânta'ya dayalı sinüs (el-cîbü'l-müstevî) ve karşı sinüs (el-cîbü'l-menkûs) tabloları; kutup yıldızının üst-alt tepe noktalarından enlem tayini",
+      "alim": "Siddhânta'ya dayalı sinüs (el-cîbü'l-müstevî) ve karşı sinüs (el-cîbü'l-menkûs) tabloları; kutup yıldızının üst-alt tepe noktalarından enlem tayini",
+      "modern": "el-Bettânî, Toledo Cetvelleri (Tabulae Toletanae) ve Portekiz denizcilik kılavuzları (Regimento do norte / do estrolabio)",
+      "gas": "GAS V, 239–240; VI, 140–143; X, 151, 209–210; XI, 277, 283–284"
+    },
+    {
+      "konu": "Akdeniz Boylamı & Açık Okyanuslar",
+      "oncul": "Batlamyus: Akdeniz ~63° uzunluğunda; Hint Okyanusu kapalı içdeniz; Afrika güneyi terra incognita ile kapalı",
+      "kindi": "Akdeniz boylamını 10°+ kısaltarak ~53°'ye indirme (Tanca–İskenderiye 43°20'); Hint ve Atlantik okyanuslarını ökümeni çevreleyen açık okyanusun parçaları olarak koordinatlandırma",
+      "alim": "Akdeniz boylamını 10°+ kısaltarak ~53°'ye indirme (Tanca–İskenderiye 43°20'); Hint ve Atlantik okyanuslarını ökümeni çevreleyen açık okyanusun parçaları olarak koordinatlandırma",
+      "modern": "Marsilyalı Raymondo (1130–1140), 15. yy. Viyana–Klosterneuburg cetvelleri ve 17.–18. yy. Avrupa haritacılığı",
+      "gas": "GAS X, 60, 100–102, 128–129, 211, 254–256; XIII, 7, 85–88, 216, 220–223"
+    },
+    {
+      "konu": "Aral–Hazar Hidrografisi & Perspektif Dağ Çizimi",
+      "oncul": "Batlamyus: Aral Gölü yok; Amu Derya ve Siri Derya Hazar Denizi'ne dökülüyor; şematik dağ çizimi",
+      "kindi": "Aral Gölü'nü (Batîhatü Nehr-i Belh) B 86°30'–90°00', E 39°10'–42°00' koordinatlarıyla ilk kez haritalama; Amu ve Siri Derya'nın Aral'a döküldüğünü gösterme; dağların 33 renk tonuyla perspektif çizimi",
+      "alim": "Aral Gölü'nü (Batîhatü Nehr-i Belh) B 86°30'–90°00', E 39°10'–42°00' koordinatlarıyla ilk kez haritalama; Amu ve Siri Derya'nın Aral'a döküldüğünü gösterme; dağların 33 renk tonuyla perspektif çizimi",
+      "modern": "Sührâb, el-İdrîsî ve modern Orta Asya hidrografisi (De Goeje & W. Barthold'un ulaşamadığı en eski kaynak)",
+      "gas": "GAS X, 118, 471–472, 515, 536; XIII, 196, 235, 337"
+    }
+  ],
+  "harita_belge": [
+    {
+      "baslik": "Me'mûn Dünya Haritasının el-Hârizmî (K. Sûreti'l-ard) Koordinatlarına Göre Rekonstrüksiyonu",
+      "kod": "GAS XII · Harita 1b (s. VII–VIII, PDF 20)",
+      "yazma": "Strasburg, Bibliothèque Nationale et Universitaire, No. 4247 (Arap Codex Spitta 18, 48 vr., h. 428/1035–37) koordinat cetvellerine dayalı rekonstrüksiyon",
+      "aciklama": "Kitâbü Sûreti'l-ard'daki 3000'den fazla coğrafi koordinata (530–539 şehir, 200 dağ, 290 nehir, adalar ve deniz birleşme sınırları) dayanılarak yeniden çizilen dünya haritasıdır. İbn Fadlullâh el-‘Ömerî'nin Mesâlikü'l-ebṣâr'ındaki 740/1340 tarihli Me'mûn dünya haritası (Harita 1a) ile tam örtüşerek aslî haritanın azimutal/küresel projeksiyona sahip olduğunu kanıtlar.",
+      "gas": "GAS X, 111–112, 303; XII, VII–VIII, Harita 1b; XIII, 85, 233"
+    },
+    {
+      "baslik": "Nil Nehri Haritası (Üç Kısmi Harita / Nil Yatağı)",
+      "kod": "GAS XII · Harita 1f (PDF 24)",
+      "yazma": "Strasburg, BNU, No. 4247 (Spitta 18), h. 428/1037 tarihli Kitâbü Sûreti'l-ard yazması",
+      "aciklama": "Kitâbü Sûreti'l-ard'ın günümüze ulaşan tek yazmasında yer alan özgün harita parçalarındandır. Metindeki Nil nehri koordinat tablosu (s. 106–109), güneyde 'Ay Dağı'ndan nehrin ağzına kadar 46 sistematik koordinatla Nil yatağını verir ve H. von Mžik (1916) tarafından Almancaya çevrilmiştir.",
+      "gas": "GAS X, 86; XII, Harita 1f; XIII, 85, 217, 233–235"
+    },
+    {
+      "baslik": "“Yakut Adası” (Rubin Adası) ve Azak Denizi Haritaları",
+      "kod": "GAS XII · Harita 1g (PDF 25)",
+      "yazma": "Strasburg, BNU, No. 4247 (Spitta 18), h. 428/1037 tarihli Kitâbü Sûreti'l-ard yazması",
+      "aciklama": "Strasburg yazmasında korunan diğer özgün harita çizimleridir. Günümüze ulaşan haritalar arasında dağların perspektif çizimini barındıran en eski örnekler olarak kartografya tarihinde özel bir yere sahiptir.",
+      "gas": "GAS XII, Harita 1g; XIII, 85, 196, 233, 235, 337"
+    },
+    {
+      "baslik": "Karanlık Deniz (el-Bahrü'l-muzlim) Kıyı Şekilleri Şeması ve Aral Gölü (Batîhatü Nehr-i Belh) Rekonstrüksiyonu",
+      "kod": "GAS X · Şekil 2a (Harita 1i) & Şekil 17 (s. 472)",
+      "yazma": "Strasburg, BNU, No. 4247 (Spitta 18), h. 428/1037",
+      "aciklama": "Karanlık Deniz koordinatlarından önce yer alan Şekil 2a (Harita 1i), H. von Mžik tarafından yanlışlıkla 'Java Denizi haritası' sanılmış; Fuat Sezgin ise Ebü'l-Fidâ'nın (Takvîmü'l-büldân, s. 19) tanıklığıyla bunun kıyı kıvrımlarını (kavâra, şâbûra, taylesân) gösteren teknik şema olduğunu kanıtlamıştır. GAS X s. 472 Şekil 17 ise Aral Gölü ile Amu Derya ve Siri Derya'nın göle dökülme noktalarının Hârizmî koordinatlarına göre rekonstrüksiyonunu gösterir.",
+      "gas": "GAS X, 124–125, 471–472, 515, 536; XIII, 223"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "halife-el-memun",
+      "ad": "Halife el-Me'mûn (h. 198/813–218/833)",
+      "tur": "Hâmisi",
+      "kategori": "hami-kurum",
+      "alan": "Matematik, Astronomi & Coğrafya",
+      "ozet": "el-Hârizmî onun saray çevresindeki astronomlar ve coğrafyacılar arasında yer aldı, Beytü'l-hikme'ye bağlı çalıştı, Cebir kitabını bizzat onun talebiyle yazdı ve gözlemleri öncesinde/sonrasında iki Zîc hazırladı; K. Sûreti'l-ard ise Me'mûn dünya haritasından derlendi.",
+      "gas": "GAS V, 228–229; VI, 140–141; X, 86–87, 92; XII, VII; XIII, 7, 238–239; XVII, 82"
+    },
+    {
+      "hedef": "halife-el-vasik",
+      "ad": "Halife el-Vâsık (ö. 232/847)",
+      "tur": "Dönem Hükümdarı",
+      "kategori": "hami-kurum",
+      "alan": "Astroloji",
+      "ozet": "et-Taberî'ye göre el-Hârizmî, Halife el-Vâsık'ın ölüm tarihi hakkında yanlış yıldız falı çıkaran saray astrologları arasında yer aldı. Hazar elçiliği isnadı ise Sezgin tarafından reddedilmiştir.",
+      "gas": "GAS VII, 119 dn. 1; XIII, 244"
+    },
+    {
+      "hedef": "sehl-b-harun",
+      "ad": "Sehl b. Hârûn & Sa‘îd b. Hârûn",
+      "tur": "Kurum İdarecileri",
+      "kategori": "hami-kurum",
+      "alan": "Beytü'l-hikme",
+      "ozet": "el-Hârizmî'nin diğer gökbilimci, müneccim ve matematikçilerle birlikte bağlı olduğu Halife el-Me'mûn'un Beytü'l-hikme kütüphanesinin yöneticileri.",
+      "gas": "GAS XVII, 82"
+    },
+    {
+      "hedef": "ibn-turk",
+      "ad": "‘Abdülhamîd b. Vâsi‘ İbn Türk",
+      "tur": "Çağdaşı",
+      "kategori": "cagdas",
+      "alan": "Matematik (Cebir)",
+      "ozet": "el-Hârizmî'nin çağdaşı; ondan bağımsız fakat aynı senkretistik geleneğe dayanarak K. el-Cebr ve'l-mukâbele yazdı. Torunu Ebû Berze dedesinin cebirde önceliğini savunmuştur.",
+      "gas": "GAS V, 29, 237, 241–242"
+    },
+    {
+      "hedef": "sind-b-ali",
+      "ad": "Sind b. ‘Alî",
+      "tur": "Çağdaşı",
+      "kategori": "cagdas",
+      "alan": "Matematik & Astroloji",
+      "ozet": "Aynı dönemde el-Cebr ve'l-mukâbele başlıklı eser yazan çağdaşı; ayrıca Halife el-Vâsık için yıldız falı çıkaran astrolog grubunda el-Hârizmî ile birlikte anılır.",
+      "gas": "GAS V, 29, 237, 239, 241; VII, 119 dn. 1"
+    },
+    {
+      "hedef": "el-fergani",
+      "ad": "Ebü'l-‘Abbâs Ahmed b. Muhammed b. Kesîr el-Fergânî",
+      "tur": "Genç Çağdaşı / Tenkitçisi",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi & Alet Bilimi",
+      "ozet": "el-Hârizmî'nin usturlab kitabını kendi el-Kâmil fi'l-asturlâb'ına tam olarak geçirdi; öte yandan Zîc'i üzerine Ta‘lîl li-Zîci'l-Hârizmî adıyla bir eleştiri kaleme aldı.",
+      "gas": "GAS V, 260; VI, 142–143, 152; X, 144–145"
+    },
+    {
+      "hedef": "habes-el-hasib",
+      "ad": "Habeş el-Hâsib",
+      "tur": "Çağdaşı",
+      "kategori": "cagdas",
+      "alan": "Astronomi & Beytü'l-hikme",
+      "ozet": "Halife el-Me'mûn döneminde Bağdat'ta Beytü'l-hikme çevresinde birlikte anılan çağdaş astronom ve matematikçi.",
+      "gas": "GAS XVII, 82"
+    },
+    {
+      "hedef": "el-kindi",
+      "ad": "Ya‘kûb b. İshâk el-Kindî",
+      "tur": "Çağdaşı",
+      "kategori": "cagdas",
+      "alan": "Astronomi & Coğrafya",
+      "ozet": "Me'mûn döneminin astronomik gözlemler, projeksiyon ve coğrafya çalışmalarında paralel faaliyet gösteren çağdaşı.",
+      "gas": "GAS X, 144–145"
+    },
+    {
+      "hedef": "ali-b-isa-el-asturlabi",
+      "ad": "‘Alî b. ‘Îsâ el-Asturlâbî & Hâlid b. ‘Abdülmelik el-Merverrûzî",
+      "tur": "Çağdaşları",
+      "kategori": "cagdas",
+      "alan": "Astronomi & Usturlab",
+      "ozet": "Me'mûn döneminde usturlab, azimutal projeksiyon ve jeodetik gözlemlerde paralel faaliyet yürüten çağdaş bilginler.",
+      "gas": "GAS X, 112–113 [TR 101], 144–145"
+    },
+    {
+      "hedef": "muhammed-b-ibrahim-el-fezari",
+      "ad": "Brahmagupta / es-Sindhind (Muhammed b. İbrâhîm el-Fezârî tercümesi)",
+      "tur": "Kaynak Aldığı Öncül",
+      "kategori": "oncul",
+      "alan": "Astronomi & Trigonometri",
+      "ozet": "Zîcü's-Sindhind'de ortalama gezegen hareketleri ve çapı 60 parçalık sinüs tablosu için temel aldığı Hint astronomi kaynağı.",
+      "gas": "GAS V, 11 dn. 2, 15, 200, 240; VI, 141; X, 87"
+    },
+    {
+      "hedef": "batlamyus",
+      "ad": "İskenderiyeli Batlamyus (Claudius Ptolemaeus)",
+      "tur": "Kaynak Aldığı & Tashih Ettiği Öncül",
+      "kategori": "oncul",
+      "alan": "Astronomi & Matematiksel Coğrafya",
+      "ozet": "Zîc'de güneşin düşme açılarında takip edildi; K. Sûreti'l-ard'ın başlığında temel kaynak olarak anılsa da Akdeniz, Hint Okyanusu, Aral Gölü ve boylam verileri köklü biçimde tashih edildi.",
+      "gas": "GAS V, 11 dn. 2, 15; X, 9–10, 88, 93–94, 98–99; XIII, 7, 87–88, 216, 220–221, 232–233"
+    },
+    {
+      "hedef": "marinos",
+      "ad": "Tyros'lu Marinos",
+      "tur": "Kaynak Aldığı Öncül",
+      "kategori": "oncul",
+      "alan": "Haritacılık & Matematiksel Coğrafya",
+      "ozet": "Sezgin'e göre Me'mûn Coğrafyası / K. Sûreti'l-ard'a dünya haritası, 7 iklim taksimatı ve Batlamyus'ta bulunmayan bazı nehir, dağ ve ada kayıtlarında temel oluşturdu.",
+      "gas": "GAS X, 88, 93–94; XIII, 86–88, 196, 225 dn., 229 dn. 2, 232, 236"
+    },
+    {
+      "hedef": "theon-iskenderiyeli",
+      "ad": "İskenderiyeli Theon",
+      "tur": "Kaynak Aldığı Öncül",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "‘Alî b. Süleymân el-Hâşimî'nin (Zîc, 97a) bildirdiğine göre el-Hârizmî, Theon'un el-Kânûn adlı eserini kullanmıştır.",
+      "gas": "GAS VI, 103"
+    },
+    {
+      "hedef": "heron-iskenderiyeli",
+      "ad": "Heron (ve Heron'u Esas Alan Literatür)",
+      "tur": "Dolaylı Öncül",
+      "kategori": "oncul",
+      "alan": "Matematik (Ölçüm)",
+      "ozet": "Cebir kitabının ölçüm (misâha) bölümündeki kare kenarı ve daire alanı (π ≈ 3 1/7) formülleri Heron'a benzer; Sezgin ve Juschkewitsch'e göre doğrudan Heron'dan ziyade Heron'u esas alan literatürü biliyordu.",
+      "gas": "GAS V, 153"
+    },
+    {
+      "hedef": "sabit-b-kurre",
+      "ad": "Sâbit b. Kurre (ö. 288/901)",
+      "tur": "Etkilediği Âlim",
+      "kategori": "etkiledigi",
+      "alan": "Matematik (Cebir)",
+      "ozet": "İkinci derece denklemlerin geometrik ispatında el-Hârizmî'nin üç temel biçimini (usûl) aynı sırayla ele aldı ve x² + q = px için iki pozitif kök buldu; ancak sayı örnekleri yerine genel ispat verdi.",
+      "gas": "GAS V, 268"
+    },
+    {
+      "hedef": "ebu-kamil",
+      "ad": "Ebû Kâmil Şücâ‘ b. Eslem",
+      "tur": "Etkilediği Âlim",
+      "kategori": "etkiledigi",
+      "alan": "Matematik (Cebir)",
+      "ozet": "Cebiri el-Hârizmî'ninkiyle aynı yapıdadır; ancak 8. kuvvete kadar çıkar, çok bilinmeyenli ve karmaşık irrasyonellikli problemler kurar.",
+      "gas": "GAS V, 40, 278–280; VII, 405"
+    },
+    {
+      "hedef": "ebu-maser-el-belhi",
+      "ad": "Ebû Ma‘şer el-Belhî",
+      "tur": "Etkilediği Âlim",
+      "kategori": "etkiledigi",
+      "alan": "Astroloji",
+      "ozet": "el-Müzâkerât fî ‘ilmi'n-nücûm risalesinde (Saib vr. 3b) el-Hârizmî'yi anar ve Hz. Peygamber'in doğumundaki kırân (kavuşum) araştırmasını aktarır.",
+      "gas": "GAS VII, 16 dn. 1, 128–129"
+    },
+    {
+      "hedef": "el-yakubi",
+      "ad": "el-Ya‘kûbî",
+      "tur": "Kendisinden Yararlanan",
+      "kategori": "etkiledigi",
+      "alan": "Tarih & Astronomik Kronoloji",
+      "ozet": "Târîh'inin II. cilt mukaddimesinde farklı zaman dilimlerinin burçlarını hesaplamış matematikçi ve astronom olarak el-Hârizmî'yi kaynakları arasında sayar.",
+      "gas": "GAS XIV, 175 dn. 1"
+    },
+    {
+      "hedef": "suhrab",
+      "ad": "Sührâb (4./10. yy. başı)",
+      "tur": "Takipçisi & Düzenleyicisi",
+      "kategori": "etkiledigi",
+      "alan": "Matematiksel Coğrafya",
+      "ozet": "K. ‘Acâ'ibü'l-ekâlîmi's-seb‘a adlı eserinde büyük ölçüde K. Sûreti'l-ard tablolarına dayandı, onları test edip düzeltti; Aral Gölü (Batîhatü Hârizm) ve Amu/Siri Derya dökülme koordinatlarını aynen korudu.",
+      "gas": "GAS X, 104, 145–146, 254, 515; XIII, 234, 249–251"
+    },
+    {
+      "hedef": "el-battani",
+      "ad": "el-Battânî (ö. 317/929)",
+      "tur": "Etkilediği Âlim",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi & Matematiksel Coğrafya",
+      "ozet": "Kutup yıldızının üst-alt tepe yüksekliğinden kutup yüksekliğini belirleme yöntemini el-Hârizmî'den alarak yeniden formüle etti. Sezgin'e göre elinde Me'mûn dünya haritası vardı fakat K. Sûreti'l-ard tablosu yoktu.",
+      "gas": "GAS X, 151; XIII, 254, 256, 271"
+    },
+    {
+      "hedef": "es-saydenani",
+      "ad": "eş-Şaydenânî (‘Abdullâh b. el-Hasen el-Hâsib, 4./10. yy.)",
+      "tur": "Şârihi",
+      "kategori": "etkiledigi",
+      "alan": "Matematik (Cebir & Aritmetik)",
+      "ozet": "el-Hârizmî'nin hem Cebir hem de Aritmetik (el-Cem‘ ve't-tefrîk) kitaplarına birer şerh yazdı.",
+      "gas": "GAS V, 301"
+    },
+    {
+      "hedef": "sinan-b-el-feth",
+      "ad": "Sinân b. el-Feth el-Harrânî (4./10. yy. ilk yarısı)",
+      "tur": "Şârihi",
+      "kategori": "etkiledigi",
+      "alan": "Matematik (Cebir)",
+      "ozet": "K. Şerhi'l-Cebr ve'l-mukâbele li'l-Havârizmî adlı şerhi kaleme aldı.",
+      "gas": "GAS V, 301"
+    },
+    {
+      "hedef": "ibn-hibinta",
+      "ad": "İbn Hibintâ (y. 320/932)",
+      "tur": "Kendisinden Yararlanan",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi & Astroloji",
+      "ozet": "el-Muğnî fî ahkâmi'n-nücûm'un II. cildinde el-Hârizmî'nin Zîc'inden iktibaslar yaptı ve matrahu'ş-şu‘â‘ trigonometrik tablosunu korudu.",
+      "gas": "GAS VI, 142; VII, 19, 162"
+    },
+    {
+      "hedef": "el-hemdani",
+      "ad": "el-Hemdânî (ö. 334/945)",
+      "tur": "Kendisinden Yararlanan",
+      "kategori": "etkiledigi",
+      "alan": "Astroloji",
+      "ozet": "Serâ'irü'l-hikme adlı eserinde el-Hârizmî'ye göndermede bulunur.",
+      "gas": "GAS VII, 164"
+    },
+    {
+      "hedef": "el-mesudi",
+      "ad": "el-Mes‘ûdî (ö. 345/956)",
+      "tur": "Kendisinden Yararlanan",
+      "kategori": "etkiledigi",
+      "alan": "Tarih, Astronomi & Coğrafya",
+      "ozet": "Mürûcü'z-zeheb'in 32. bölümünde en önemli Arapça kaynakları arasında sayar, K. et-Târîh'i zikreder ve Me'mûn Coğrafyası'nı el-Hârizmî cetvelleriyle örtüşen verilerle (530 şehir, 200 dağ, 290 nehir) tasvir eder.",
+      "gas": "GAS VI, 144, 202; X, 84, 86, 121; XIII, 216, 219, 323–324"
+    },
+    {
+      "hedef": "hamza-el-isfahani",
+      "ad": "Hamza el-İsfahânî",
+      "tur": "Kendisinden Yararlanan",
+      "kategori": "etkiledigi",
+      "alan": "Tarih & Kronoloji",
+      "ozet": "Târîh sinî mülûki'l-ard'da hem K. et-Târîh'ten (s. 121) hem de Ebû Ma‘şer kanalıyla el-Hârizmî'nin kırân hesabından (s. 101) alıntı yaptı.",
+      "gas": "GAS VI, 144; VII, 129 dn. 1"
+    },
+    {
+      "hedef": "el-hasimi-muhammed",
+      "ad": "Muhammed b. ‘Abdül‘azîz el-Hâşimî & ‘Alî b. Süleymân el-Hâşimî",
+      "tur": "Şârih & Kaynak Alanlar",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi",
+      "ozet": "Muhammed b. ‘Abdül‘azîz el-Hâşimî Ta‘lîl Zîci'l-Hârizmî'yi yazdı; ‘Alî b. Süleymân el-Hâşimî ise K. ‘İlelü'z-zîcât'ta el-Hârizmî'yi Arap kaynakları arasında kullanıp Theon'un Kânûn'undan yararlandığını bildirdi.",
+      "gas": "GAS V, 306; VI, 62, 103, 143, 204–205"
+    },
+    {
+      "hedef": "abdullah-b-mesrur",
+      "ad": "‘Abdullâh b. Mesrûr el-Hâsib (4./10. yy.)",
+      "tur": "Tenkitçisi",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi",
+      "ozet": "K. ‘İlelü'z-zîcât'ta el-Hârizmî'ninkinden daha somut bir eser yazmak istemiş ve onun Arap takvim cetveli yöntemini tartışmıştır.",
+      "gas": "GAS VI, 205–206"
+    },
+    {
+      "hedef": "el-ahvazi-ebul-huseyn",
+      "ad": "Ebü'l-Hüseyn Ahmed b. el-Hüseyn el-Ahvâzî & Hekim Ebû Talha",
+      "tur": "Tenkitçileri",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi",
+      "ozet": "el-Ahvâzî bir Zîc kitabında el-Hârizmî'ye çok sert saldırıda bulundu; Hekim Ebû Talha da Zîc'ini eleştirdi. el-Bîrûnî her ikisine karşı ayrı büyük savunma kitapları yazdı.",
+      "gas": "GAS VI, 234, 272–274"
+    },
+    {
+      "hedef": "ebul-vefa-el-buzecani",
+      "ad": "Ebü'l-Vefâ' el-Bûzecânî (ö. 388/998)",
+      "tur": "Şârihi",
+      "kategori": "etkiledigi",
+      "alan": "Matematik (Cebir)",
+      "ozet": "K. Tefsîri K. el-Havârizmî fi'l-cebr ve'l-mukâbele adlı şerhi kaleme aldı.",
+      "gas": "GAS V, 325"
+    },
+    {
+      "hedef": "mesleme-el-mecriti",
+      "ad": "Ebü'l-Kâsım Mesleme b. Ahmed el-Mecrîtî (ö. 398/1007)",
+      "tur": "Düzenleyicisi & Batı'ya Aktaran",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi",
+      "ozet": "el-Hârizmî'nin Zîcü's-Sindhind'ini hicri tarihe ve Arin yerine Kurtuba meridyenine göre yeniden düzenledi; eser bu versiyon üzerinden Adelard of Bath tarafından Latinceye çevrildi.",
+      "gas": "GAS V, 335; VI, 140, 142, 227; X, 87–88, 209"
+    },
+    {
+      "hedef": "ibn-yunus",
+      "ad": "İbn Yûnus (ö. 399/1009)",
+      "tur": "Kendisinden Yararlanan",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi & Matematiksel Coğrafya",
+      "ozet": "ez-Zîc'inde (Leiden yazmaları) Zîcü's-Sindhind'den doğrudan alıntılar yaptı ve K. Sûreti'l-ard'dan ara değerleri saptanmış koordinatları tablosuna aldı.",
+      "gas": "GAS VI, 142; XIII, 234"
+    },
+    {
+      "hedef": "el-biruni",
+      "ad": "Ebü'r-Reyhân el-Bîrûnî (ö. 440/1048)",
+      "tur": "Şârihi & Müdafii",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi & Matematik",
+      "ozet": "Zîcü's-Sindhind'i açıklayan ve eleştirilere karşı savunan üç büyük eser (el-Mesâ'ilü'l-müfîde, İbtâlü'l-bühtân, K. el-Vesâta) yazdı; İfrâdü'l-makâl ve İstî‘âb'da onu andı. Sezgin'e göre el-Bîrûnî, el-Hârizmî'nin coğrafya koordinat tablosunu tanımıyordu.",
+      "gas": "GAS V, 191, 382; VI, 142–143, 269, 272–274; XIII, 293"
+    },
+    {
+      "hedef": "ibnul-musenna",
+      "ad": "Ahmed b. el-Müsennâ b. ‘Abdülkerîm (5./11. yy.)",
+      "tur": "Şârihi",
+      "kategori": "etkiledigi",
+      "alan": "Astronomi",
+      "ozet": "Zîcü's-Sindhind üzerine yazdığı şerhin Arapçası kayıptır; Abraham b. Ezra'nın İbranice (nşr. Goldstein 1967) ve Hugo Sanctallensis'in Latince (nşr. Millás Vendrell 1963) tercümeleriyle günümüze ulaştı.",
+      "gas": "GAS V, 192 dn. 2; VI, 143, 293"
+    },
+    {
+      "hedef": "ibnul-ademi-ve-said",
+      "ad": "İbnü'l-Âdemî & Sâ‘id el-Endelüsî (ö. 462/1070)",
+      "tur": "Değerlendiren & Tenkit Eden",
+      "kategori": "etkiledigi",
+      "alan": "Bilim Tarihi & Astronomi",
+      "ozet": "Tabakâtü'l-ümem'de (İbnü'l-Âdemî'nin Nazmü'l-‘ikd'ına dayanarak) Zîc'in Hint-İran-Batlamyus kaynaklarını tasvir etmiş ve geometrideki bazı zayıflıklarını eleştirmiştir.",
+      "gas": "GAS V, 11 dn. 2, 15; VI, 140, 142"
+    },
+    {
+      "hedef": "el-idrisi",
+      "ad": "el-İdrîsî (548/1154) & Ebû ‘Abdullâh ez-Zührî",
+      "tur": "Etkilediği Coğrafyacılar",
+      "kategori": "etkiledigi",
+      "alan": "Coğrafya & Haritacılık",
+      "ozet": "ez-Zührî Me'mûn/el-Hârizmî coğrafyasının tasvirî metnini ve haritasını gözden geçirdi; el-İdrîsî ise Nüzhetü'l-müştâk'ta el-Hârizmî tablosunu ve Me'mûn haritalarını 'Batlamyus'un Coğrafyası' adıyla kullandı.",
+      "gas": "GAS XIII, 88, 232, 235, 318, 323–324, 330–331, 337, 347; XIV, 166, 266–267, 302"
+    },
+    {
+      "hedef": "ibn-fadlullah-el-omeri",
+      "ad": "İbn Fadlullâh el-‘Ömerî (ö. 749/1349) & İbn Haldûn",
+      "tur": "Etkilediği Müellifler",
+      "kategori": "etkiledigi",
+      "alan": "Coğrafya & Haritacılık",
+      "ozet": "İbn Fadlullâh'ın Mesâlikü'l-ebṣâr'ındaki Me'mûn dünya haritası ve koordinat verileri K. Sûreti'l-ard ile tam örtüşür; İbn Haldûn'un Mukaddime'deki coğrafi verileri de aynı cetvelle uyumludur.",
+      "gas": "GAS X, 89, 91, 137 dn. 2, 303; XIII, 85, 233; XIV, 293–294, 301–302"
+    },
+    {
+      "hedef": "yakut-ve-ebul-fida",
+      "ad": "Yâkût el-Hamevî & Ebü'l-Fidâ'",
+      "tur": "Kendisinden Yararlananlar",
+      "kategori": "etkiledigi",
+      "alan": "Coğrafya",
+      "ozet": "Yâkût, Sâhibü'z-Zîc sıfatıyla yeryüzü alanı ve enlem verilerini iktibas eder; Ebü'l-Fidâ' ise Roma koordinatını ve kıyı şekil terimlerini (kavâra, şâbûra, taylesân) aktarır.",
+      "gas": "GAS X, 125, 144–145; XIII, 214, 238, 247 dn. 2–3"
+    },
+    {
+      "hedef": "ibnul-haim",
+      "ad": "İbnü'l-Hâ'im (ö. 815/1412) & el-Huzâ‘î (7.–8./13.–14. yy.)",
+      "tur": "Geç Dönem Şârih & İktibasçıları",
+      "kategori": "etkiledigi",
+      "alan": "Matematik (Cebir & Miras)",
+      "ozet": "İbnü'l-Hâ'im Cebir'i şerh etti (Şehit Ali Paşa 2706/5); el-Huzâ‘î ise miras/vasiyet bölümünden Bâb mine'l-vesâyâ bi's-sutûhi'l-hendesiyye başlıklı iktibası yaptı (Kahire Tal‘at mec. 207).",
+      "gas": "GAS V, 241"
+    },
+    {
+      "hedef": "adelard-of-bath",
+      "ad": "Adelard of Bath, Cremonalı Gerhard, Robert of Chester & Marsilyalı Raymondo",
+      "tur": "Latince Mütercimler & Aktarıcılar",
+      "kategori": "batili-etki",
+      "alan": "Matematik, Astronomi & Coğrafya",
+      "ozet": "12. yüzyılda Adelard of Bath Zîc'i (1120–1130) ve muhtemelen Aritmetik'i, Cremonalı Gerhard ve Robert of Chester Cebir'i Latinceye çevirdi; Marsilyalı Raymondo (1130–1140) ise K. Sûreti'l-ard koordinatlarını Liber cursuum planetarum'da Avrupa'ya tanıttı.",
+      "gas": "GAS V, 239–241; VI, 40, 142; X, 209–211; XI, 23–24, 283; XIII, 88, 236–237"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-Kitâbü'l-muhtasar fî hisâbi'l-cebr ve'l-mukâbele",
+      "alternatif_ad": "Kitâbü'l-Cebr ve'l-mukâbele; Lat. Liber algebrae et almucabola (restauratio et oppositio)",
+      "alan": "Matematik (Cebir, Ölçüm & Miras)",
+      "statu": "Mevcut",
+      "ozet": "Halife el-Me'mûn'un talebi üzerine yazılan, tamamen sözel cebir üslubundaki kurucu eser. Üç bölümden oluşur: (1) Cebir (sayı türleri: cüzûr, emvâl, ‘aded müfred, şey'; 6 standart denklem tipine indirgeme; x² + c = bx için iki pozitif kök; sayı örnekleri ve iki farklı kare tamamlama konstrüksiyonuyla geometrik ispatlar), (2) Geometrik ölçümler (misâha), (3) Miras ve vasiyet problemleri (vesâyâ). Günümüze ulaşan yazmaların en az birinde müellif künyesi Ebû ‘Abdullâh geçer.",
+      "nushalar": [
+        "Oxford, Bodleian Library, Hunt. 214/1 (vr. 1–34, h. 763; Uri, no. 918, s. 199)",
+        "Kâbil, Riyâsetü'l-matbû‘ât (bkz. RIMA 2/1956/19)",
+        "Medine, ‘Ârif Hikmet Kütüphanesi (2 yazma: 31 vr., h. 719 ve 70 vr., h. 1200; bkz. ‘U. Kehhâle, RAAD 48/1973/894)",
+        "Berlin, Berliner Sammlung 5955 (vr. 60a–95b; ‘Â. Enbûbe tarafından tespit edilmiştir)",
+        "Şerh nüshası (muhtemelen İbnü'l-Hâ'im, ö. 815/1412): İstanbul, Şehit Ali Paşa 2706/5 (vr. 147–217b, h. 878)",
+        "İktibas nüshası (Ebû ‘Abdullâh Muhammed b. Ahmed el-Huzâ‘î, Bâb mine'l-vesâyâ bi's-sutûhi'l-hendesiyye): Kahire, Tal‘at, mec. 207 (vr. 52a–69a, h. 743)",
+        "Şerh nüshası (Anonim, K. fîhi'l-ka‘b ve'l-mâl ve'l-e‘dâdü'l-mütenâsibe — bâbü'l-ka‘b şerhi): Kahire, Dârü'l-kütüb, riyâda 260 (vr. 95b–104a, h. 7. yy.)",
+        "Latince tercüme (Cremonalı Gerhard): Paris, BN, 7387 A ve 9335",
+        "Latince tercüme (Robertus Retinensis / Robert of Chester): Viyana, Cod. Palat. Vindob. 4470 ve belki Dresden C. 80"
+      ],
+      "nesir_tercume": "Ar. nşr. & İng. trc. Fr. Rosen (Londra 1831); Ar. nşr. ‘A. Mustafâ Müşerrefe – M. Mürsî Ahmed (Kahire 1939, 1968); Alm. bölümler J. Ruska (Heidelberg 1917); Misâha Fr. trc. A. Marre (1846, 2. bs. Roma 1866); Geometri nşr. & İng. trc. S. Gandz (1932); Rus. trc. B. Rosenfeld (Taşkent 1964); Far. trc. Hidîv Cem (Tahran 1971); Lat. Cremonalı Gerhard nşr. G. Libri (Paris 1838, I, s. 253–297); Robert of Chester inceleme L. C. Karpinski (1910–11).",
+      "gas": "GAS V, 2, 29, 228–238, 240–241, 402; VII, TR 359; XIII, 239"
+    },
+    {
+      "no": 2,
+      "ad": "Aritmetik Kitabı (Algoritmi de numero Indorum)",
+      "alternatif_ad": "Özgün Arapça adı bilinmiyor; J. Ruska tahmini: K. el-Cem‘ ve't-tefrîk bi-hisâbi'l-Hind; A. P. Juschkewitsch tahmini: K. Hisâbi'l-Hind",
+      "alan": "Matematik (Aritmetik)",
+      "statu": "Tercüme",
+      "ozet": "Arap dünyasında ve Avrupa'da Hint rakamlarıyla yeni sayı yazma ve hesaplama biçimini başlatan en eski mevcut metin. Hint aritmetiğinin yanında iki katına çıkarma ve yarıya bölme gibi muhtemelen Mısır kökenli öğeler izlenir; Hintlilere altmışlık sistemi izafe eder ve sıfırı bizzat kullanmasına rağmen dokuz rakamdan söz eder.",
+      "nushalar": [
+        "Arapça orijinal nüshası günümüze ulaşmamıştır",
+        "Latince tercüme (muhtemelen 12. yy., Adelard of Bath; bozulmuş ve başlıksız tek nüsha): Cambridge, University Library, Cod. I, i.6.5",
+        "12. yüzyıl Latince uyarlamaları: Liber Algoarismi de pratica arismetrice (muhtemelen Sevillalı Johannes) ve Liber ysagogarum Alchorismi"
+      ],
+      "nesir_tercume": "Lat. nşr. B. Boncompagni (Roma 1857); Alm. nşr. & inceleme K. Vogel (Aalen 1963, Miliaria III); tıpkıbasım nşr. Judith Kopelevitch & giriş A. P. Juschkewitsch (Leipzig 1964).",
+      "gas": "GAS V, 10, 20, 29, 238–239, 241; XIII, 239"
+    },
+    {
+      "no": 3,
+      "ad": "ez-Zîc / Zîcü's-Sindhind (İki Redaksiyon Rivayeti)",
+      "alternatif_ad": "es-Sindhind; Die astronomischen Tafeln des Muhammad ibn Mûsâ al-Khwârizmî",
+      "alan": "Astronomi, Trigonometri & Astroloji",
+      "statu": "Tercüme",
+      "ozet": "İbnü'n-Nedîm'e (s. 274) göre biri el-Me'mûn'un gözlemlerinden önce, diğeri sonrasında yazılmış iki redaksiyonu bulunan astronomi cetvelleri. Ortalama hareketlerde es-Sindhind'i, denklemlerde İran yöntemini (Zîcü'ş-Şâh), güneşin düşme açılarında Batlamyus'u (ve el-Hâşimî'ye göre Theon'un el-Kânûn'unu) esas alır. Siddhânta'ya dayalı sinüs (el-cîbü'l-müstevî) ve karşı sinüs (el-cîbü'l-menkûs) tabloları, gezegen enlemleri, hilal görünürlüğü, kutup yüksekliğinden enlem tayini (4 kural) ile son bölümlerde 12 astroloji evi, matrahu'ş-şu‘â‘ (26 sayfa), doğum yıllarının dönüştürülmesi ve dekanlar yer alır.",
+      "nushalar": [
+        "Arapça tam aslı günümüze ulaşmamıştır",
+        "Arapça parça: İstanbul, Nuruosmaniye 2795 (vr. 65b–66a, h. 690; bkz. Pingree, Ebū Ma‘sher 70)",
+        "Arapça iktibaslar: İbn Hibintâ, el-Muğnî II, 33a–37b; İbn Yûnus, ez-Zîc (Leiden yazmaları), 97a, 99a–100a, 101a, 102a, 120a, 122a; el-Bîrûnî, İfrâdü'l-makâl, s. 129",
+        "Latince tercüme (Mesleme el-Mecrîtî [ö. 398/1007] düzenlemesi üzerinden Adelard of Bath, 1120–1130): Oxford, Corpus Christi College Ms. 283 ve Suter neşri yazmaları"
+      ],
+      "nesir_tercume": "Lat. nşr. & şerh H. Suter (A. Björnbo ve R. Besthorn ön çalışmalarıyla, Kopenhag 1914; tıpkıbasım Islamic Mathematics and Astronomy VII); İng. trc. & yorum O. Neugebauer (Kopenhag 1962). İbnü'l-Müsennâ şerhi: Hugo Sanctallensis Lat. trc. nşr. E. Millás Vendrell (Madrid–Barselona 1963); Abraham b. Ezra İbr. trc. nşr. B. R. Goldstein (New Haven–Londra 1967).",
+      "gas": "GAS V, 11 dn. 2, 15, 200, 239–241, 260, 306, 335, 382; VI, 40, 62, 64, 103, 140–143, 152, 204–206, 227, 234, 272–274, 293; VII, 128–129; X, 87–88, 151, 209–210; XI, 277, 283–284; XIII, 238–239, 247"
+    },
+    {
+      "no": 4,
+      "ad": "Yedi İklim Tablosu (Muhtemelen Zîcü's-Sindhind Parçası)",
+      "alternatif_ad": "Muhammed b. Mûsâ el-Hârizmî'nin Yedi İklim Tablosu",
+      "alan": "Astronomi & Matematiksel Coğrafya",
+      "statu": "Mevcut",
+      "ozet": "Fuat Sezgin'in belki de Zîcü's-Sindhind'in bir parçasını içerdiğini belirttiği, henüz yayımlanmamış yedi iklim tablosu. Me'mûn Coğrafyası'nın sınıflandırmasına ve daha sonraki tablolara uymaz; Me'mûn tablosuyla karşılaştırıldığında 1. ve 3. iklimde dakikaların eksik olduğu görülür.",
+      "nushalar": [
+        "İstanbul, Ayasofya Kütüphanesi, No. 4830 (vr. 199a–200a)"
+      ],
+      "nesir_tercume": "Henüz yayımlanmamıştır (GAS XIII, 239).",
+      "gas": "GAS VI, 143; XIII, 239–240"
+    },
+    {
+      "no": 5,
+      "ad": "Matrahu'ş-Şu‘â‘ (Projectio Radiorum) Trigonometrik Tablosu",
+      "alternatif_ad": "Metârihu'ş-şu‘â‘ât ve'l-ittisâlât Tablosu",
+      "alan": "Astroloji & Trigonometri",
+      "statu": "İktibas",
+      "ozet": "Gezegenlerin dört açısı altında ışın atma sisteminin (projectio radiorum) trigonometrik hesaplamaları için el-Hârizmî tarafından hazırlanan tablo; bağımsız bir risale mi yoksa Zîcü's-Sindhind'in ilgili 26 sayfalık bölümünden alıntı mı olduğu açık değildir.",
+      "nushalar": [
+        "İbn Hibintâ, el-Muğnî fî ahkâmi'n-nücûm II içinde: Şam, Zâhiriyye 9354 (vr. 147a, h. 641)",
+        "İbn Hibintâ, el-Muğnî fî ahkâmi'n-nücûm II içinde: Münih, Bayerische Staatsbibliothek, Arab. 852 (vr. 34b, h. 7. yy.)"
+      ],
+      "nesir_tercume": "İbn Hibintâ yazmalarında mevcuttur; Zîc içindeki karşılığı H. Suter (1914, s. 99) tarafından neşredilmiştir.",
+      "gas": "GAS VII, 129, 162"
+    },
+    {
+      "no": 6,
+      "ad": "Kitâbü Sûreti'l-ard",
+      "alternatif_ad": "Kitâbü Sûreti'l-ard mine'l-müdün ve'l-cibâl ve'l-bihâr ve'l-cezâ'ir ve'l-enhâr; İstiḫrâcu Ebî Ca‘fer Muhammed b. Mûsâ el-Hârizmî min Kitâbi Cuğrâfiyâ; Resmü'r-rub‘i'l-ma‘mûr; Koordinatlar Kitabı",
+      "alan": "Matematiksel Coğrafya & Haritacılık",
+      "statu": "Mevcut",
+      "ozet": "Tek yazmanın başlık sayfasında Ebû Ca‘fer Muhammed b. Mûsâ el-Hârizmî'ye nispet edilen (Sezgin'e göre Ebû ‘Abdullâh el-Hârizmî ile özdeşliği kesin olmayan) koordinat cetvelleri kitabı. Me'mûn dünya haritası ve kısmi haritalarından derlenmiş 3000'den fazla koordinatı (7 iklimde 530–539 şehir, 200 dağ ve 33 renk/tonu, adalar, 290 nehir, ülke orta noktaları s. 101–105, Nil tablosu s. 106–109, Hazar Denizi 31 kıyı noktası, Aral Gölü ve Amu/Siri Derya, açık okyanus birleşme sınırları, kıyı terimleri taylesân/kavâra/şâbûra) ve harita parçalarını (Nil, Yakut Adası, Azak Denizi, Karanlık Deniz şeması) içerir. Giriş bölümü yoktur.",
+      "nushalar": [
+        "Strasburg, Bibliothèque Nationale et Universitaire, No. 4247 (eski kayıt: Arap Codex Spitta 18; 48 vr., h. 428/1035–37; eksik olduğu anlaşılan tek yazma)"
+      ],
+      "nesir_tercume": "Ar. nşr. Hans von Mžik (Leipzig 1926 / 1927 / 1929; tıpkıbasım Islamic Geography XI); Afrika ve Nil bölümü Alm. trc. H. von Mžik (Viyana 1916); kısmi inceleme ve çeviriler: C. A. Nallino (1894), H. v. Mžik (1936), K. Czeglédy (1950–51), H. Daunicht (1968–70), R. Wieber (1974); Lat. kısmi aktarım Marsilyalı Raymondo (1130–1140).",
+      "gas": "GAS X, 9–12, 60 dn. 1, 83–94, 98–105, 111–114, 118–125, 128–129, 145–146, 211, 254–256, 303, 403–404, 471–472, 515, 536; XI, 23–24, 34–35, 404, 446; XII, VII–VIII, Harita 1b, 1f, 1g; XIII, 7–8, 85–88, 196, 214–237, 249–251, 303, 318–337, 390; XIV, 166, 266–267, 293–294, 301–302"
+    },
+    {
+      "no": 7,
+      "ad": "Kitâbü'l-‘Amel bi'l-asturlâb",
+      "alternatif_ad": "Usturlap Kullanımı Hakkında Kitap / Makale",
+      "alan": "Astronomi & Alet Bilimi",
+      "statu": "İktibas",
+      "ozet": "Usturlabın yapımı ve kullanımı hakkındaki risale; dua (namaz) vakitlerinin belirlendiği ve gölgenin ölçüldüğü bir dairenin oluşturulmasına dair bölüm içerir. Tercümeye esas yazmada 41 bölümden oluşur (C. Schoy sonraki bölümlerin el-Hârizmî'ye ait olmadığına dikkat çeker). Me'mûn döneminde azimutal/stereografik projeksiyonun ustaca bilindiğini gösterir.",
+      "nushalar": [
+        "el-Fergânî'nin el-Kâmil fi'l-asturlâb adlı eserinin içinde tam olarak günümüze ulaşmıştır"
+      ],
+      "nesir_tercume": "Alm. trc. & inceleme J. Frank (Die Verwendung des Astrolabs nach al-Chwārizmī, Erlangen 1922, s. 1–32); dua vakitleri ve gölge dairesi bölümü Alm. trc. E. Wiedemann – J. Frank (SPMSE 52–53/1921/122–125).",
+      "gas": "GAS V, 241 (no. 4); VI, 142, 143 (no. 3); X, 112–113 [TR 101]"
+    },
+    {
+      "no": 8,
+      "ad": "Zarâ'if min ‘amel Muhammed b. Mûsâ el-Hârizmî: Ma‘rifetü's-semt bi'l-asturlâb",
+      "alternatif_ad": "Öğle Vaktinin / Semtin Usturlap Yardımıyla Hesaplanması Hakkında",
+      "alan": "Astronomi & Alet Bilimi",
+      "statu": "Şüpheli",
+      "ozet": "Öğle vaktinin ve semtin (azimut) usturlap yardımıyla hesaplanmasını konu alır. Başlangıcı: 'izâ eradte en ta‘rife'ş-şems bi'l-asturlâb fe-kıs eş-şemse metâ şi'te sümme unzur mâ harace leke mine'l-irtifâ‘...'. Fuat Sezgin bağımsız bir makale olup olmadığının açık olmadığını belirtir.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4830/13 (vr. 198b–200a, h. 622)"
+      ],
+      "nesir_tercume": "Yayımlanmamıştır.",
+      "gas": "GAS VI, 143 (no. 2), 485"
+    },
+    {
+      "no": 9,
+      "ad": "Risâle fî İstihrâci târîhi'l-Yehûd",
+      "alternatif_ad": "İstihrâci târîhi'l-Yehûd",
+      "alan": "Kronoloji, Matematik & Kültür Tarihi",
+      "statu": "Mevcut",
+      "ozet": "Yahudi takviminin hesaplanmasını ele alır ve bazı matematiksel hesaplama kısımlarını içerir. Kültür tarihi açısından çok değerlidir; içinde kısmen yalnızca el-Bîrûnî ve İbn Meymûn'un tasvirlerinde bulunabilen malzemeler yer alır ve el-Hârizmî'nin Yahudi bilgi birikimine aşinalığını kanıtlar.",
+      "nushalar": [
+        "Bankipore 2468 (vr. 115a–117b, h. 631; bkz. Kat. XXII, 76)"
+      ],
+      "nesir_tercume": "Ar. basım Hayderabad 1948; inceleme E. S. Kennedy (Scripta Mathematica 27/1964/55–59).",
+      "gas": "GAS V, 237 dn. 6, 241 (no. 3); VI, 142, 143 (no. 4)"
+    },
+    {
+      "no": 10,
+      "ad": "Kitâbü'r-Ruhâme",
+      "alternatif_ad": "‘Amelü's-sâ‘ât fî basîti'r-ruhâme (muhtemel günümüz başlığı); GAS VI dizininde ayrıca R. fi'r-Ruhâmeti'l-ufkiyye kaydı",
+      "alan": "Astronomi & Gnomonik",
+      "statu": "Mevcut",
+      "ozet": "Güneş saati / güneş saati ibresi ve yatay mermer güneş saati düzlemi üzerinde saatlerin yapımı hakkındadır. İbnü'n-Nedîm (s. 274) tarafından zikredilir; Sezgin'e göre Ayasofya 4830'daki ‘Amelü's-sâ‘ât fî basîti'r-ruhâme başlıklı risale muhtemelen bununla aynıdır.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4830 (vr. 231b–235a, h. 620 — ‘Amelü's-sâ‘ât fî basîti'r-ruhâme başlığı altında)"
+      ],
+      "nesir_tercume": "Belirtilmemiştir.",
+      "gas": "GAS V, 241; VI, 143 (no. 5), 465, 478"
+    },
+    {
+      "no": 11,
+      "ad": "Astrobüyü İçerikli Makale (Başlığı Belirtilmemiş)",
+      "alternatif_ad": "Gâyetü'l-hakîm İktibası",
+      "alan": "Astroloji & Astrobüyü",
+      "statu": "İktibas",
+      "ozet": "el-Hârizmî'nin astrobüyü içerikli bir makalesi Ebû Mesleme el-Mecrîtî'nin Gâyetü'l-hakîm adlı eserinde alıntılanmıştır.",
+      "nushalar": [
+        "Yalnızca Ebû Mesleme el-Mecrîtî, Gâyetü'l-hakîm, s. 35 (Alm. trc. s. 33) içindeki iktibasıyla bilinir"
+      ],
+      "nesir_tercume": "Gâyetü'l-hakîm neşri ve Almanca tercümesi (s. 33) içinde.",
+      "gas": "GAS VI, 144 (no. 6)"
+    },
+    {
+      "no": 12,
+      "ad": "Kitâbü't-Târîh",
+      "alternatif_ad": "Tarih ve Astronomik Kronoloji Kitabı",
+      "alan": "Tarih & Astronomik Kronoloji",
+      "statu": "İktibas",
+      "ozet": "Anlaşıldığı kadarıyla astronomik kronoloji hakkındaki eserdir. İbnü'n-Nedîm (s. 274) ve el-Mes‘ûdî (Mürûc I) tarafından zikredilir, Hamza el-İsfahânî (Târîh sinî mülûki'l-ard, s. 121) tarafından alıntılanır; el-Ya‘kûbî de (Târîh II mukaddime) farklı zaman dilimlerinin burçlarını hesaplayan el-Hârizmî'den yararlandığını belirtir.",
+      "nushalar": [
+        "Orijinali kayıptır; Hamza el-İsfahânî (s. 121) alıntısı ve İbnü'n-Nedîm / el-Mes‘ûdî / el-Ya‘kûbî kayıtlarıyla bilinir"
+      ],
+      "nesir_tercume": "İnceleme: C. A. Nallino, Raccolta di scritti, s. 210, 471.",
+      "gas": "GAS VI, 144 (no. 7); XIII, 238; XIV, 175 dn. 1"
+    },
+    {
+      "no": 13,
+      "ad": "Sâhibü'z-Zîc / el-Hârizmî'ye Nispet Edilen Coğrafi Koordinat ve Yeryüzü Alanı Kayıtları",
+      "alternatif_ad": "Bağdat ve Roma Koordinat Düzeltmeleri",
+      "alan": "Matematiksel Coğrafya",
+      "statu": "İktibas",
+      "ozet": "Yâkût (Mu‘cemü'l-büldân I, 16, 178) el-Hârizmî'nin Sâhibü'z-Zîc sıfatıyla dünyanın ve yeryüzünün alanı hakkındaki değerini ve Bağdat'ın 33°09' enlemini, Ebü'l-Fidâ' (Takvîmü'l-büldân s. 210) ise Roma'nın B 30°30' (Sezgin'e göre 35°30'dan yazım hatası olabilir), E 43°50' koordinatlarını aktarır. Not: Yâkût I, 678'deki 33°20' Bağdat enlemi GAS X, 144–145'te el-Hârizmî'ye nispetle anılsa da GAS XIII, 238 dn. 2, 240, 300'de Sezgin bunun Ebû ‘Avn İshâk b. ‘Alî'ye ait olduğunu tashih etmiştir.",
+      "nushalar": [
+        "Yâkût, Mu‘cemü'l-büldân I, 16, 178, 678; Ebü'l-Fidâ', Takvîmü'l-büldân s. 210"
+      ],
+      "nesir_tercume": "Yâkût (nşr. Wüstenfeld) ve Ebü'l-Fidâ' (nşr. Reinaud & de Slane, Paris 1840) baskıları içinde.",
+      "gas": "GAS X, 144–145; XIII, 214, 238 & dn. 2, 240, 247 dn. 2–3, 300"
+    },
+    {
+      "no": 14,
+      "ad": "Zarâ'if min ‘ameli Muhammed b. Mûsâ el-Hârizmî (Anonim Coğrafi Koordinat Tablosu Fragmanı)",
+      "alternatif_ad": "İki Varaklık Anonim Koordinat Tablosu",
+      "alan": "Matematiksel Coğrafya & Astronomi",
+      "statu": "Reddedilen",
+      "ozet": "Bir derleme cildinde Zarâ'if min ‘ameli Muhammed b. Mûsâ el-Hârizmî başlığı altında yer alan iki varaklık anonim tablo fragmanı. Ekvatorun güneyindeki 3 şehirle başlar; koordinatların %80'i Me'mûn koordinatlarıyla uyuşur, sapmalar Sührâb ve el-Battânî ile ortaktır. E. S. ve M. H. Kennedy bu tabloyu el-Hârizmî'ye atfetmişse de Fuat Sezgin, Bağdat ve Roma koordinatlarının el-Hârizmî'dekilerle uyuşmaması ve iklim sınıflandırmasının Ayasofya 4830'daki Hârizmî tablosu dâhil diğer tüm tablolardan sapması nedeniyle el-Hârizmî'ye aidiyetini reddetmiştir.",
+      "nushalar": [
+        "Derleme mecmuası içinde 2 varaklık anonim tablo fragmanı (bkz. GAS VI, 143; XIII, 240 dn. 1, 247)"
+      ],
+      "nesir_tercume": "E. S. & M. H. Kennedy, Geographical Coordinates, Önsöz s. 24 (el-Hârizmî'ye atıf, Sezgin tarafından reddedilmiştir).",
+      "gas": "GAS VI, 143; XIII, 240 dn. 1, 247"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 5,
+      "kutuphaneler": "Ayasofya (4830: Ma‘rifetü's-semt, Yedi İklim Tablosu, ‘Amelü's-sâ‘ât fî basîti'r-ruhâme), Nuruosmaniye (2795: Zîc Arapça fragmanı), Şehit Ali Paşa (2706/5: İbnü'l-Hâ'im Cebir şerhi)"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "Birleşik Krallık",
+      "sayi": 2,
+      "kutuphaneler": "Bodleian Library (Hunt. 214/1: Cebir), Corpus Christi College (Ms. 283: Zîc Latince tercümesi)"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "Suudi Arabistan",
+      "sayi": 2,
+      "kutuphaneler": "‘Ârif Hikmet Kütüphanesi (2 adet Cebir yazması: h. 719 ve h. 1200)"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 2,
+      "kutuphaneler": "Tal‘at (mec. 207: el-Huzâ‘î Cebir miras iktibası), Dârü'l-kütüb (riyâda 260: Anonim Cebir/bâbü'l-ka‘b şerhi)"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 2,
+      "kutuphaneler": "Bibliothèque Nationale (7387 A ve 9335: Cremonalı Gerhard Cebir Latince tercümesi)"
+    },
+    {
+      "sehir": "Strasburg",
+      "ulke": "Fransa",
+      "sayi": 1,
+      "kutuphaneler": "Bibliothèque Nationale et Universitaire (No. 4247 / Spitta 18: Kitâbü Sûreti'l-ard tek yazması, h. 428/1035–37)"
+    },
+    {
+      "sehir": "Cambridge",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "University Library (Cod. I, i.6.5: Aritmetik kitabı Latince tek yazma)"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Berliner Sammlung (5955: Cebir)"
+    },
+    {
+      "sehir": "Kâbil",
+      "ulke": "Afganistan",
+      "sayi": 1,
+      "kutuphaneler": "Riyâsetü'l-matbû‘ât (Cebir)"
+    },
+    {
+      "sehir": "Bankipore",
+      "ulke": "Hindistan",
+      "sayi": 1,
+      "kutuphaneler": "Bankipore 2468 (R. fî İstihrâci târîhi'l-Yehûd, h. 631)"
+    },
+    {
+      "sehir": "Viyana",
+      "ulke": "Avusturya",
+      "sayi": 1,
+      "kutuphaneler": "Cod. Palat. Vindob. 4470 (Robert of Chester Cebir Latince tercümesi)"
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 1,
+      "kutuphaneler": "Zâhiriyye 9354 (İbn Hibintâ el-Muğnî içinde matrahu'ş-şu‘â‘ tablosu, h. 641)"
+    },
+    {
+      "sehir": "Münih",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Bayerische Staatsbibliothek, Arab. 852 (İbn Hibintâ el-Muğnî içinde matrahu'ş-şu‘â‘ tablosu, h. 7. yy.)"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm (ö. 385/995 sonrası), el-Fihrist, s. 116, 125, 266, 268, 274–275, 284, 314",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Beytü'l-hikme bağlılığı, iki Zîc (es-Sindhind), Cebir, K. er-Ruhâme, K. et-Târîh ve şârihlerin eser kayıtları.",
+        "gas": "V, 240–241, 301, 325; VI, 141–144; XIII, 220 dn. 1, 238; XVII, 82"
+      },
+      {
+        "eser": "et-Taberî, Târîh, III, 1364",
+        "nitelik": "Tarih",
+        "bilgi": "Halife el-Vâsık'ın (ö. 232/847) ölüm tarihi için yıldız falı çıkaran saray astrologları arasında el-Hârizmî kaydı.",
+        "gas": "VII, 119 dn. 1"
+      },
+      {
+        "eser": "el-Ya‘kûbî, Târîh, II, mukaddime (De Goeje trc. s. 162–163)",
+        "nitelik": "Tarih",
+        "bilgi": "Farklı zaman dilimlerinin burçlarını hesaplamış astronom ve matematikçi olarak el-Hârizmî'nin kaynak gösterilmesi.",
+        "gas": "XIV, 175 dn. 1; XVII, 82"
+      },
+      {
+        "eser": "Ebû Ma‘şer el-Belhî, el-Müzâkerât fî ‘ilmi'n-nücûm (Saib yazması, vr. 3b)",
+        "nitelik": "Astroloji",
+        "bilgi": "el-Hârizmî'nin zikri ve Hz. Peygamber'in doğumundaki kırân (kavuşum) hesabının aktarımı.",
+        "gas": "VII, 16 dn. 1, 128–129"
+      },
+      {
+        "eser": "Sührâb, K. ‘Acâ'ibü'l-ekâlîmi's-seb‘a, s. 5–7, 11, 36, 192",
+        "nitelik": "Matematiksel Coğrafya",
+        "bilgi": "K. Sûreti'l-ard koordinatlarının doğrudan takibi, tashihi ve Aral Gölü / Amu-Siri Derya kayıtları.",
+        "gas": "X, 104, 145–146, 515; XIII, 234, 249–251"
+      },
+      {
+        "eser": "İbn Hibintâ, el-Muğnî fî ahkâmi'n-nücûm, II (Şam Zâhiriyye 9354, vr. 147a; Münih 852, vr. 34b)",
+        "nitelik": "Astroloji & Astronomi",
+        "bilgi": "Zîc iktibasları (II, 33a–37b) ve matrahu'ş-şu‘â‘ trigonometrik tablosu.",
+        "gas": "VI, 142; VII, 19, 162; X, 89"
+      },
+      {
+        "eser": "el-Hemdânî, Serâ'irü'l-hikme (San‘â' yazması / Kahire Ma‘hed foto. 65 vr., h. 1071)",
+        "nitelik": "Astroloji",
+        "bilgi": "el-Hârizmî'ye yapılan astrolojik gönderme.",
+        "gas": "VII, 164"
+      },
+      {
+        "eser": "el-Mes‘ûdî, Mürûcü'z-zeheb (I, 183–185; II, 308; 32. bölüm) & et-Tenbîh ve'l-işrâf (s. 33, 134)",
+        "nitelik": "Tarih & Coğrafya",
+        "bilgi": "En önemli Arapça kaynaklar arasında zikri, K. et-Târîh kaydı ve Me'mûn Coğrafyası'nın 530 şehir / 200 dağ / 290 nehir dökümü.",
+        "gas": "VI, 144, 202; X, 84, 86, 121; XIII, 216, 219, 324"
+      },
+      {
+        "eser": "Hamza el-İsfahânî, Târîh sinî mülûki'l-ard ve'l-enbiyâ', s. 101, 121",
+        "nitelik": "Tarih & Kronoloji",
+        "bilgi": "K. et-Târîh alıntısı (s. 121) ve Ebû Ma‘şer kanalıyla kırân hesabı aktarımı (s. 101).",
+        "gas": "VI, 144; VII, 129 dn. 1"
+      },
+      {
+        "eser": "‘Alî b. Süleymân el-Hâşimî, K. ‘İlelü'z-zîcât (vr. 97a, 99a–100b, 101b, 102a)",
+        "nitelik": "Astronomi",
+        "bilgi": "el-Hârizmî'nin Theon'un Kânûn'unu kullanması ve el-Fergânî'nin Zîc tenkidi iktibası.",
+        "gas": "VI, 62, 103, 152"
+      },
+      {
+        "eser": "İbn Yûnus, ez-Zîc (Leiden yazmaları, vr. 97a, 99a–102a, 120a, 122a)",
+        "nitelik": "Astronomi",
+        "bilgi": "Cedvelü'l-asl min Zîci's-Sindhind el-mensûb ilâ Muhammed b. Mûsâ iktibasları.",
+        "gas": "VI, 142; XIII, 234"
+      },
+      {
+        "eser": "el-Bîrûnî, İfrâdü'l-makâl (s. 129), İstihrâcü'l-evtâr (s. 21–22, 75–78, 118, 128–129, 155, 168), Temhîdü'l-müstekarr (s. 63), el-Kânûnü'l-Mes‘ûdî (s. 613), Tahdîd (s. 203), İstî‘âb (Cârullâh 1451) & Fihrist",
+        "nitelik": "Astronomi & Matematik",
+        "bilgi": "Zîcü's-Sindhind üzerine yazdığı üç büyük müdafaa/şerh kitabı, el-Fergânî ve el-Hâşimî iktibasları, İbn Şâkir ile isim ayrımı.",
+        "gas": "V, 191, 260, 382; VI, 142–143, 152, 204, 234, 269, 272–274; XIII, 293"
+      },
+      {
+        "eser": "Ebû Mesleme el-Mecrîtî, Gâyetü'l-hakîm, s. 35 (Alm. trc. s. 33)",
+        "nitelik": "Astrobüyü",
+        "bilgi": "el-Hârizmî'nin astrobüyü içerikli makalesinden alıntı.",
+        "gas": "VI, 144"
+      },
+      {
+        "eser": "Sâ‘id el-Endelüsî, Tabakâtü'l-ümem, s. 13, 14, 49–50, 69 (İbnü'l-Âdemî'nin Nazmü'l-‘ikd'ına dayanarak)",
+        "nitelik": "Bilim Tarihi",
+        "bilgi": "Ebû Ca‘fer künyesi, Zîc'in Hint-İran-Batlamyus sentezi, geometrideki zayıflık tenkidi ve el-Mecrîtî düzenlemesi.",
+        "gas": "V, 11 dn. 2, 15, 335; VI, 140, 142, 227"
+      },
+      {
+        "eser": "İbnü'l-Kıftî, İhbârü'l-‘ulemâ' bi-ahbâri'l-hukemâ', s. 270, 286",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "el-Hârizmî maddesi ve astronomi eserleri.",
+        "gas": "V, 192 dn. 2, 240; VI, 142"
+      },
+      {
+        "eser": "Yâkût el-Hamevî, Mu‘cemü'l-büldân (nşr. Wüstenfeld), I, 16, 178, 678",
+        "nitelik": "Coğrafya Sözlüğü",
+        "bilgi": "Sâhibü'z-Zîc sıfatıyla yeryüzü alanı ve Bağdat enlemi iktibasları (I, 678'in Ebû ‘Avn'a aidiyeti tashihi).",
+        "gas": "X, 144 dn. 2; XIII, 238 & dn. 2, 240, 247 dn. 2, 300"
+      },
+      {
+        "eser": "Ebü'l-Fidâ', Takvîmü'l-büldân (nşr. Reinaud & de Slane, Paris 1840), s. 19, 22, 74, 210",
+        "nitelik": "Matematiksel Coğrafya",
+        "bilgi": "Roma koordinatı (s. 210), kıyı şekil terimleri (s. 19) ve Resmü'r-rub‘i'l-ma‘mûr kayıtları.",
+        "gas": "X, 88, 125, 144 dn. 3; XIII, 214, 238, 247 dn. 3"
+      },
+      {
+        "eser": "İbn Fadlullâh el-‘Ömerî, Mesâlikü'l-ebṣâr (faksimile I, 17–19, 33–34, 301–305; II, 162; V, 22–23)",
+        "nitelik": "Ansiklopedi & Coğrafya",
+        "bilgi": "740/1340 tarihli Me'mûn dünya haritası ve K. Sûreti'l-ard ile örtüşen koordinat verileri.",
+        "gas": "X, 89, 91, 125, 303, 471; XIII, 85, 233; XIV, 293–294"
+      },
+      {
+        "eser": "İbn Haldûn, Mukaddime (nşr. Quatremère I, 82–88) & el-İdrîsî, Nüzhetü'l-müştâk (s. 939) & ez-Zührî, K. el-Cuğrâfiyâ",
+        "nitelik": "Coğrafya & Tarih",
+        "bilgi": "K. Sûreti'l-ard ve Me'mûn Coğrafyası'nın Mağrib ve Endülüs coğrafyasındaki doğrudan etkileri.",
+        "gas": "XIII, 88, 232, 318, 323–324; XIV, 266–267, 301–302"
+      },
+      {
+        "eser": "Marsilyalı Raymondo, Liber cursuum planetarum (1130–1140, Oxford yazmaları)",
+        "nitelik": "Latince Astronomi/Coğrafya",
+        "bilgi": "el-Hârizmî koordinat cetvelinin Avrupa'da 'Batlamyus Coğrafyası özeti' olarak ilk doğrudan kullanımı.",
+        "gas": "X, 210–211; XI, 23–24; XIII, 88, 236–237"
+      },
+      {
+        "eser": "Kâtib Çelebi (Hâccî Halîfe), Keşfü'z-zunûn, s. 1407–1408, 1469–1470",
+        "nitelik": "Bibliyografya",
+        "bilgi": "Cebir ve erken dönem cebir yazarları kaydı.",
+        "gas": "V, 242"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Fr. Rosen, The Algebra of Mohammed ben Musa, ed. and transl., Londra 1831",
+        "dil": "Arapça & İngilizce",
+        "konu": "el-Kitâbü'l-muhtasar fî hisâbi'l-cebr ve'l-mukâbele ilk tam neşir ve İngilizce tercümesi",
+        "gas": "V, 2, 240"
+      },
+      {
+        "eser": "G. Libri, Histoire des Sciences mathématiques en Italie, I, Paris 1838, s. 253–297",
+        "dil": "Latince",
+        "konu": "Cremonalı Gerhard'ın Cebir Latince tercümesi neşri",
+        "gas": "V, 240"
+      },
+      {
+        "eser": "A. Marre, Le Messāhat de Mohammed ben Mussa, Nouvelles Annales de Math. 5 (1846), s. 557–570; 2. bs. Roma 1866",
+        "dil": "Fransızca",
+        "konu": "Cebir kitabının ölçüm (misâha) bölümü tercümesi",
+        "gas": "V, 240"
+      },
+      {
+        "eser": "B. Boncompagni, Algoritmi de numero Indorum, Roma 1857",
+        "dil": "Latince",
+        "konu": "Aritmetik kitabının Cambridge tek yazmasından Latince neşri",
+        "gas": "V, 241"
+      },
+      {
+        "eser": "H. Suter (A. Björnbo & R. Besthorn ön çalışmalarıyla), Die astronomischen Tafeln des Muhammad ibn Mūsā al-Khwārizmī..., Kopenhag 1914",
+        "dil": "Latince & Almanca",
+        "konu": "Zîcü's-Sindhind'in el-Mecrîtî düzenlemesi ve Adelard of Bath tercümesi neşri (tıpkıbasım Islamic Mathematics and Astronomy VII)",
+        "gas": "V, 15, 239 dn. 6; VI, 140, 142, 227; VII, 129; X, 151, 209; XI, 283"
+      },
+      {
+        "eser": "H. von Mžik, Afrika nach der arabischen Bearbeitung der Γεωγραφικὴ Ὑφήγησις des Claudius Ptolemaeus von Muhammad ibn Mūsā al-Ḫwārizmī, Viyana 1916",
+        "dil": "Almanca",
+        "konu": "K. Sûreti'l-ard Afrika ve Nil tablosu (s. 106–109) tercümesi ve harita rekonstrüksiyonları (tıpkıbasım Islamic Geography XII)",
+        "gas": "X, 102; XIII, 219, 222, 234 dn. 2, 236"
+      },
+      {
+        "eser": "J. Ruska, Zur ältesten arabischen Algebra und Rechenkunst, Heidelberg 1917",
+        "dil": "Almanca",
+        "konu": "Cebir ve aritmetik bölümlerinin tercüme ve filolojik tahlili",
+        "gas": "V, 229–230, 239–240"
+      },
+      {
+        "eser": "E. Wiedemann – J. Frank, Beiträge LXII, SPMSE 52–53 (1921), s. 122–125 & J. Frank, Die Verwendung des Astrolabs nach al-Chwārizmī, Erlangen 1922, s. 1–32",
+        "dil": "Almanca",
+        "konu": "K. el-‘Amel bi'l-asturlâb ve dua vakitleri / gölge dairesi bölümü tercümesi",
+        "gas": "V, 241; VI, 143"
+      },
+      {
+        "eser": "H. von Mžik, Kitāb Ṣūrat al-arḍ, Leipzig 1926 [GAS XI & XIII'te 1927 / 1929] (tıpkıbasım Islamic Geography XI)",
+        "dil": "Arapça",
+        "konu": "Kitâbü Sûreti'l-ard tek yazmasının tenkitli neşri",
+        "gas": "X, 471 dn. 1; XI, 446; XIII, 219, 236, TR 466"
+      },
+      {
+        "eser": "S. Gandz, The Mishnat ha-Middot ... and the Geometry of Muhammad ibn Musa, Quell. u. Stud. Abt. A, 2 (1932), s. 1–96",
+        "dil": "Arapça & İngilizce",
+        "konu": "Cebir kitabının geometri bölümü neşir ve İngilizce tercümesi",
+        "gas": "V, 17, 240"
+      },
+      {
+        "eser": "‘Alî Mustafâ Müşerrefe – Muhammed Mürsî Ahmed, Kitâbü'l-Cebr ve'l-mukâbele, Kahire 1939, 1968",
+        "dil": "Arapça",
+        "konu": "Cebir kitabının modern Arapça neşri",
+        "gas": "V, 240"
+      },
+      {
+        "eser": "Risâle fî İstihrâci târîhi'l-Yehûd, Hayderabad 1948",
+        "dil": "Arapça",
+        "konu": "Yahudi takvimi risalesinin Bankipore yazmasından baskısı",
+        "gas": "VI, 143"
+      },
+      {
+        "eser": "O. Neugebauer, The Astronomical Tables of Al-Khwarizmi, Kopenhag 1962",
+        "dil": "İngilizce",
+        "konu": "Zîcü's-Sindhind Latince versiyonunun Corpus Christi College Ms. 283 eklemesiyle tercüme ve yorumu",
+        "gas": "VI, 142–143"
+      },
+      {
+        "eser": "K. Vogel, Mohammed ibn Musa Alchwarizmi's Algorismus, Aalen 1963 & J. Kopelevitch – A. P. Juschkewitsch, Leipzig 1964",
+        "dil": "Latince & Almanca",
+        "konu": "Aritmetik kitabının tıpkıbasım neşri ve incelemesi",
+        "gas": "V, 238, 241"
+      },
+      {
+        "eser": "E. Millás Vendrell (Madrid–Barselona 1963) & B. R. Goldstein (New Haven–Londra 1967)",
+        "dil": "Latince & İbranice/İngilizce",
+        "konu": "Ahmed b. el-Müsennâ'nın Zîcü's-Sindhind şerhinin Hugo Sanctallensis (Lat.) ve İbn Ezra (İbr.) tercümeleri neşri",
+        "gas": "VI, 143, 293"
+      },
+      {
+        "eser": "B. Rosenfeld (Taşkent 1964) & Hidîv Cem (Tahran 1971)",
+        "dil": "Rusça & Farsça",
+        "konu": "Cebir kitabının Rusça ve Farsça tercümeleri",
+        "gas": "V, 240–241"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "L. Rodet, L'algèbre d'Al-Khārizmī, JA sér. 7, 11 (1878), s. 5–98",
+        "konu": "el-Hârizmî cebirinin yapısal tahlili",
+        "gas": "V, 240"
+      },
+      {
+        "eser": "W. Spitta, Huwārizmī's Auszug aus der Geographie des Ptolemaios, ZDMG 33 (1879), s. 294–297 & Berlin 1882, I, s. 19–28",
+        "konu": "Strasburg yazmasının keşfi ve Batlamyus ilişkisi",
+        "gas": "XIII, 236, 239 dn. 1"
+      },
+      {
+        "eser": "C. A. Nallino, Al-Khuwārizmī e il suo rifacimento della Geografia di Tolomeo, Mem. R. Accad. Lincei (1894; Raccolta V, s. 458–532; Islamic Geography XII) & ‘İlmü'l-felek",
+        "konu": "K. Sûreti'l-ard, Me'mûn haritası, K. et-Târîh ve astronomi incelemeleri",
+        "gas": "VI, 142, 144; X, 88, 92, 102, 121; XIII, 214, 219, 232–236, 238"
+      },
+      {
+        "eser": "A. Björnbo, Al-Chwārizmīs trigonometriske Tavler, Kopenhag 1909 & L. C. Karpinski, Bibl. Math. 11 (1910–11), s. 125–131",
+        "konu": "Trigonometri tabloları ve Robert of Chester cebir tercümesi",
+        "gas": "V, 239 dn. 5, 240"
+      },
+      {
+        "eser": "C. Schoy, Die geschichtliche Entwicklung der Polhöhenbestimmungen, Aus dem Archiv der deutschen Seewarte 34 (1911), s. 1–35 & OLZ 26 (1923), s. 222–224",
+        "konu": "Kutup yüksekliği belirleme yöntemi ve usturlab risalesi tenkidi",
+        "gas": "VI, 143; X, 151 dn. 5; XI, 283 dn. 3; XIII, 254 dn. 1"
+      },
+      {
+        "eser": "H. von Mžik, Ptolemaeus und die Karten der arabischen Geographen (1915), Islamica 3 (1927–28), Osteuropa (WZKM 43/1936) & E. Honigmann, Die sieben Klimata (1929), Islamica 3 (1927–28)",
+        "konu": "K. Sûreti'l-ard kartografyası, yedi iklim sistemi ve 'Suriyeli Batlamyus' polemiği",
+        "gas": "X, 84–87, 111–112; XIII, 196, 219–228, 235–237, 256"
+      },
+      {
+        "eser": "J. Ruska, Neue Bausteine zur Geschichte der arabischen Geographie, Geogr. Zeitschr. 24 (1918), s. 77–81 & H. Wieleitner, Die Erbteilungsaufgaben bei Alchwārazmī, ZMNU 53, s. 57–67",
+        "konu": "Süryanice ara kaynak tezinin reddi ve cebirde miras problemleri",
+        "gas": "V, 240; XIII, 220 dn. 1, 228"
+      },
+      {
+        "eser": "S. Gandz, Osiris 1 (1936), s. 263–277; Osiris 3 (1938), s. 509–557; Osiris 5 (1938), s. 319–391",
+        "konu": "el-Hârizmî cebirinin kaynakları, ikinci derece denklemler ve miras cebiri",
+        "gas": "V, 234–237, 240"
+      },
+      {
+        "eser": "E. Zinner, Die Tafeln von Toledo (Tabulae Toletanae), Osiris 1 (1936), s. 747–774 & M. Dunlop, JRAS 1943, s. 248–250",
+        "konu": "Toledo Cetvelleri'ndeki Hârizmî etkisi ve İbn Şâkir isim karışıklığı",
+        "gas": "V, 228 dn. 1; VI, 142 dn. 3; XIII, 239 dn. 2"
+      },
+      {
+        "eser": "K. Czeglédy, Acta Orientalia Hungarica 1 (1950–51), s. 46–79 & D. B. Durand, The Vienna-Klosterneuburg Map Corpus, Leiden 1952",
+        "konu": "Tuna bölgesi haritası ve 15. yüzyıl Avrupa harita cetvellerinde el-Hârizmî modeli",
+        "gas": "X, 254–256; XIII, 224–225, 237"
+      },
+      {
+        "eser": "A. P. Juschkewitsch, Trudy inst. ist. estest. 1 (1954), s. 85–127 & Beiheft Leipzig 1964, s. 21 vd. & Geschichte der Mathematik im Mittelalter",
+        "konu": "el-Hârizmî'nin aritmetik, cebir ve sıfır kullanımı üzerine araştırmalar",
+        "gas": "V, 18, 20, 231, 238–240"
+      },
+      {
+        "eser": "E. S. Kennedy (Islamic Astronomical Tables; Scripta Math. 27/1964; Centaurus 11/1966 & 14/1969; Geographical Coordinates) & J. J. Burckhardt (1956, 1961, 1969)",
+        "konu": "Zîcü's-Sindhind, hilal görünürlüğü, gezegen enlemleri, Yahudi takvimi ve coğrafi koordinatlar",
+        "gas": "V, 260; VI, 142–143; X, TR 97; XIII, 240, 247"
+      },
+      {
+        "eser": "A. Sayılı, Abdülhamid İbn Türk'ün Katışık Denklemlerde Mantıki Zaruretler Adlı Yazısı ve Zamanının Cebri, Ankara 1962",
+        "konu": "İbn Türk ile el-Hârizmî cebirinin karşılaştırması ve öncelik tartışması",
+        "gas": "V, 238, 241–242"
+      },
+      {
+        "eser": "H. Daunicht, Der Osten nach der Erdkarte al-Ḫwārizmīs (Bonn 1968–70), R. Wieber, Nordwesteuropa (Walldorf-Hessen 1974), M. Maróth (Budapeşte 1984) & G. Tibbetts, History of Cartography II/1 (1992)",
+        "konu": "K. Sûreti'l-ard'ın Doğu Asya, Kuzeybatı Avrupa ve Orta Asya incelemeleri (Sezgin'in eleştirileriyle)",
+        "gas": "X, 103–105, 118–119, 129 dn. 1, TR 93–97; XI, 485; XIII, 225–229, 237"
+      },
+      {
+        "eser": "G. J. Toomer, Centaurus 10 (1964–65), s. 203–212 & DSB 7 (1973), s. 358–365; J.-M. Millás Vallicrosa, Isis 54 (1963), s. 114–119; E. M. Bruins, Janus 51 (1964) & 55 (1968)",
+        "konu": "el-Hârizmî biyografisi, İbnü'l-Müsennâ yorumunun özgünlüğü ve astronomi cetvelleri",
+        "gas": "V, 241; VI, 142–143"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "J. Uri, Bibliothecae Bodleianae Codicum Manuscriptorum Orientalium Catalogus, no. 918, s. 199",
+        "kapsam": "Oxford Bodleian Hunt. 214/1 Cebir yazması kaydı",
+        "gas": "V, 240"
+      },
+      {
+        "eser": "RIMA 2 (1956), s. 19 & ‘U. Kehhâle, RAAD 48 (1973), s. 894",
+        "kapsam": "Kâbil Riyâsetü'l-matbû‘ât ve Medine ‘Ârif Hikmet (2 nüsha) Cebir yazmaları",
+        "gas": "V, 240, 402"
+      },
+      {
+        "eser": "Bankipore Catalogue XXII, s. 76 & F. J. Carmody, Arabic Astronomical and Astrological Sciences in Latin Translation, s. 47–48",
+        "kapsam": "Yahudi takvimi risalesi (Bankipore 2468) ve Latince cebir tercümesi yazmaları",
+        "gas": "V, 240–241; VI, 143"
+      },
+      {
+        "eser": "D. Pingree, The Thousands of Abū Ma‘shar, s. 70 & Ch. Rieu, British Library Katalogu I, 603",
+        "kapsam": "Nuruosmaniye 2795 Zîc parçası ve Sührâb yazması kaydı",
+        "gas": "VI, 142; XIII, 249 dn. 2"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "J. F. Weidler (Historia astronomiae, 1741), P. Cossali (1797–99), H. Hankel (1874), M. Cantor (Vorlesungen I, s. 712–733)",
+        "konu": "Erken dönem astronomi ve matematik tarihlerinde el-Hârizmî",
+        "gas": "V, 2, 11, 229, 232–234, 240; VI, 3"
+      },
+      {
+        "eser": "H. Suter (Die Mathematiker und Astronomen der Araber, s. 10–11, 208; Nachträge 1902), C. Brockelmann (GAL I, 215–216), E. Wiedemann (EI III, 978–979), G. Sarton (Introduction I, 563–564; II, 410; III, 1157)",
+        "konu": "Temel İslam bilim tarihi başvuru eserleri",
+        "gas": "V, 240; VI, 142; VII, 129 dn. 1; X, 87 dn. 2; XIII, 244, 320, 337"
+      },
+      {
+        "eser": "J. Lelewel (Géographie du moyen âge, 1852), K. Miller (Mappae Arabicae I, V, 1926), I. J. Kračkovskij (Arabskaya geografičeskaya literatura, s. 91–97), H. Mü'nis (Madrid 1967), W. Barthold & M. J. de Goeje",
+        "konu": "Coğrafya ve haritacılık tarihleri ile Aral Gölü / Amu Derya araştırmaları",
+        "gas": "X, 87, 93, 515, 536; XIII, 214, 236–237, 318–337"
+      },
+      {
+        "eser": "Ebü'l-Kâsım Kurbânî, Riyâdîdânân-i Îrânî ez Havârizmî tâ İbn-i Sînâ, Tahran 1350/1971, s. 1–46",
+        "konu": "el-Hârizmî'nin matematiksel mirası üzerine Farsça kapsamlı inceleme",
+        "gas": "V, 240, TR 392; VII, 307"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Ebû ‘Abdullâh ile Ebû Ca‘fer Künye Ayrımı ve Kimlik İhtiyatı",
+      "tur": "Müelliflik İhtiyatı",
+      "ozet": "Cebir yazmalarının en az birinde künyesi Ebû ‘Abdullâh geçen meşhur matematikçi ve astronom el-Hârizmî ile Kitâbü Sûreti'l-ard yazmasının başlık sayfasında adı geçen derleyici Ebû Ca‘fer Muhammed b. Mûsâ el-Hârizmî'nin aynı şahıs olduğu kesin değildir. Sezgin, Ebû Ca‘fer'in meşhur el-Hârizmî'nin şöhreti yüzünden onunla özdeşleştirildiğini vurgular ve her iki kaydı dizinlerde ayırır.",
+      "gas": "GAS X, 86–87, 92; XI, 516; XIII, 233, 238–239; XIV, 266–267, 293; XV, TR 254, 269"
+    },
+    {
+      "baslik": "“İlk Arap Matematikçi / Hint Hesabını İlk Getiren” Mitinin Tashihi",
+      "tur": "Tarihî Tashih",
+      "ozet": "Sezgin, el-Hârizmî'nin Hint hesap sistemini ve sıfırı İslam dünyasına sokan ilk kişi olduğuna (J. Ruska'nın vazgeçtiği, P. Kraus'un Câbir metinlerini geç tarihlendirmek için kullandığı görüş) ve ilk Arapça cebir yazarı sayılmasına karşı çıkar: Hint hesabı es-Sindhind ile h. 154–161 arasında zaten biliniyordu; çağdaşları İbn Türk ve Sind b. ‘Alî de aynı başlıkla cebir kitapları yazmıştır.",
+      "gas": "GAS V, 10, 29, 228, 237, 241–242"
+    },
+    {
+      "baslik": "S. Gandz (Mişnat ha-Middot), M. Cantor (Heron) ve A. P. Juschkewitsch Tenkitleri",
+      "tur": "Kaynak & Filoloji Tashihi",
+      "ozet": "Gandz'ın cebiri tek bir okula (Babil) ve ölçümü Mişnat ha-Middot'a bağlamasını, Cantor'un Heron'a doğrudan bağımlılık tezini ve Juschkewitsch'in İbnü'n-Nedîm'de Sind b. ‘Alî ile eser adlarının yer değiştirdiği varsayımını reddeder; cebirin geç antik Doğu'daki senkretistik geleneğe dayandığını gösterir.",
+      "gas": "GAS V, 17, 29, 153, 234, 237–239"
+    },
+    {
+      "baslik": "el-Makdisî'nin Hazar Elçiliği Hatası ve İbn Şâkir Karışıklığı",
+      "tur": "Biyografi Tashihi",
+      "ozet": "el-Makdisî'nin (Ahsenü't-tekâsîm, s. 362) Halife el-Vâsık'ın Hazar kralına gönderdiği elçiyi Muhammed b. Mûsâ el-Hârizmî diye kaydetmesini yanılgı olarak tashih eder; bu elçi Benû Mûsâ'dan Muhammed b. Mûsâ el-Müneccim (b. Şâkir)'dir.",
+      "gas": "GAS V, 228 dn. 1; VI, 269; XIII, 239, 243–244"
+    },
+    {
+      "baslik": "E. S. & M. H. Kennedy'nin Anonim Tablo İsnadının Reddi ve Yâkût'taki “Sâhibü'z-Zîc” Öz-Tashihi",
+      "tur": "Aidiyet Reddi & Öz-Tashih",
+      "ozet": "Kennedy'lerin Zarâ'if min ‘ameli Muhammed b. Mûsâ el-Hârizmî başlığı altındaki 2 varaklık anonim tabloyu el-Hârizmî'ye atfetmesini Bağdat/Roma koordinatları ve iklim sınırları uyuşmazlığı nedeniyle reddeder. Ayrıca GAS X, 144'te el-Hârizmî'ye nispetle anılan Yâkût (I, 678) 33°20' Bağdat enlemi ve ~30 'Sâhibü'z-Zîc' alıntısının aslında Ebû ‘Avn İshâk b. ‘Alî'ye ait olduğunu GAS XIII'te tashih eder.",
+      "gas": "GAS X, 144–145 → XIII, 238 dn. 2, 240 & dn. 1, 247, 300"
+    },
+    {
+      "baslik": "H. von Mžik, C. A. Nallino, J. Fischer, R. Wieber ve G. Tibbetts'e Yönelik Kartografya Tenkitleri",
+      "tur": "Kartografya Tenkidi",
+      "ozet": "Mžik'in 'Batlamyus'a göre gerileme', 'Suriyeli Batlamyus/Süryanice ara örnek', 'düz kare projeksiyon', 'vasata kitâbihâ = yazının ortası' ve Şekil 2a'yı 'Java Denizi haritası' sanma hatalarını; Nallino–Mžik–Fischer'in Atlantik ve Hint Okyanusu'nu kapalı içdeniz saymasını; H. Daunicht'in Doğu Afrika kayması yorumunu; K. Czeglédy'nin Tuna şematizmi ve G. Tibbetts'in Akdeniz boylamı çelişkilerini kapsamlı biçimde çürütür.",
+      "gas": "GAS X, 85–88, 100–105, 111–112, 118–125, 128–129, 137 dn. 2, TR 93–97; XIII, 196, 219–229, 232–234, 251"
+    },
+    {
+      "baslik": "De Goeje ve W. Barthold'un Aral Gölü Araştırmalarında K. Sûreti'l-ard'dan Habersiz Kalmaları",
+      "tur": "Kaynak Eksikliği Tenkidi",
+      "ozet": "De Goeje ve Barthold'un Aral Gölü ve Amu Derya hakkında 9.–17. yy. kaynaklarını taramalarına rağmen, Amu Derya ve Siri Derya'nın Hazar Denizi'yle hiçbir bağlantısı olmaksızın Aral Gölü'ne döküldüğünü koordinatlarla kanıtlayan en eski eser olan el-Hârizmî'nin K. Sûreti'l-ard'ını bilmediklerini veya buna ulaşamadıklarını vurgular.",
+      "gas": "GAS X, 515, 536"
+    },
+    {
+      "baslik": "Adelard of Bath'ın Terim Hatası ve Diğer Tashihler (Miquel, Miller, Fraehn, Suter)",
+      "tur": "Metin & Terim Tashihi",
+      "ozet": "Adelard of Bath'ın el-cîbü'l-menkûs (sinus versus) terimini yanlışlıkla sinus diminutus diye çevirdiğini (Robert of Chester da sürdürdü); A. Miquel'in İbnü'l-Fakîh'teki ez-Zeycü'l-a‘zam'ı Hârizmî cetveli sanmasını; K. Miller'in el-İdrîsî'deki Yecüc–Mecüc anlatımını Batlamyus'a bağlamasını; C. Fraehn'in geçersiz Reiske notuna dayanmasını ve H. Suter'in ikinci Zîc varsayımını tashih eder.",
+      "gas": "GAS V, 240; VI, 141; XIII, 214, 324 dn. 3; XIV, 166"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "IV, 185, 189",
+      "bolum": "Simya & Kimya (Dizin)",
+      "icerik": "Muhammed b. Mûsâ el-Hârizmî dizin kaydı."
+    },
+    {
+      "gas": "V, 2, 7, 10–15, 17, 20, 29, 40, 153, 191–192, 200",
+      "bolum": "Matematik Giriş & Öncüller",
+      "icerik": "Cossali/Rosen neşri; Ruska/Kraus Hint hesabı tartışması; İbnü'l-Âdemî/Sâ‘id metni; Mişnat ha-Middot; sıfır ve dokuz rakam; İbn Türk/Sind b. ‘Alî; Ebû Kâmil; Heron; Siddhânta geleneği."
+    },
+    {
+      "gas": "V, 228–242",
+      "bolum": "Ana Matematik Maddesi",
+      "icerik": "Biyografi, Cebir kaynakları (Cantor, Gandz, Ruska, Sezgin), 6 denklem tipi, geometrik ispatlar, Aritmetik, Sinüs tablosu, Eserler 1–5 ve K. er-Ruhâme; İbn Türk ile kıyas."
+    },
+    {
+      "gas": "V, 260, 268, 279–280, 301, 306, 325, 335, 382, 391, 402",
+      "bolum": "Sonraki Matematikçiler & Ekler",
+      "icerik": "el-Fergânî, Sâbit b. Kurre, Ebû Kâmil, eş-Şaydenânî, Sinân b. el-Feth, el-Hâşimî, Ebü'l-Vefâ', el-Mecrîtî, el-Bîrûnî, Ebû Bekr (misâha); Medine ‘Ârif Hikmet 2 Cebir yazması."
+    },
+    {
+      "gas": "VI, 3, 40, 62, 64, 103",
+      "bolum": "Astronomi Giriş & Kaynaklar",
+      "icerik": "Latinceye çevrilen astronomlar (Weidler); Adelard of Bath tercümesi (1120–1130); el-Hâşimî'ye göre Theon'un Kânûn'unu kullanması; Anonim Zîc (Paris 5968)."
+    },
+    {
+      "gas": "VI, 140–144",
+      "bolum": "Ana Astronomi Maddesi",
+      "icerik": "Biyografi, derleme karakteri, Eserler 1–7: Zîcü's-Sindhind, Ma‘rifetü's-semt, K. el-‘Amel bi'l-asturlâb, R. fî İstihrâci târîhi'l-Yehûd, K. er-Ruhâme, astrobüyü makalesi, K. et-Târîh."
+    },
+    {
+      "gas": "VI, 152, 202, 204–206, 227, 234, 269, 272–274, 293",
+      "bolum": "Sonraki Astronomlar & Ekler",
+      "icerik": "el-Fergânî, el-Mes‘ûdî, el-Hâşimî, ‘Abdullâh b. Mesrûr, el-Mecrîtî, el-Ahvâzî, el-Bîrûnî (İstî‘âb ve 3 Zîc kitabı), İbnü'l-Müsennâ (Hugo Sanctallensis tercümesi)."
+    },
+    {
+      "gas": "VII, 16, 19, 119, 128–129, 162, 164, 307, TR 359, 404–406",
+      "bolum": "Ana Astroloji Maddesi & Ekler",
+      "icerik": "Ebû Ma‘şer el-Müzâkerât; İbn Hibintâ matrahu'ş-şu‘â‘ tablosu; Halife el-Vâsık falı; Ana madde (kırân, Zîc astroloji bölümleri); el-Hemdânî; Kahire Dâr riyâda 260 Cebir şerhi eki."
+    },
+    {
+      "gas": "X, 9–12, 60, 83–94, 98–105, 111–114, 118–129, 132–146, 151, 209–211, 254–256, 303, 403–404, 471–472, 515, 536",
+      "bolum": "Matematiksel Coğrafya I",
+      "icerik": "K. Sûreti'l-ard, Me'mûn Coğrafyası, 3000+ koordinat, 7 iklim, açık okyanuslar, Akdeniz/Hint Okyanusu/Aral Gölü düzeltmeleri, kutup yüksekliği, Marsilya & Viyana–Klosterneuburg cetvelleri."
+    },
+    {
+      "gas": "XI, 23–24, 34–35, 277, 283–284, 404, 446, 485, 516",
+      "bolum": "Matematiksel Coğrafya II & İndeks",
+      "icerik": "Marsilya Cetvelleri, Portekiz denizcilik kılavuzları (Regimento), Madagaskar eksikliği, X–XI İndeksi (Ebû ‘Abdullâh ve Ebû Ca‘fer ayrı girişler)."
+    },
+    {
+      "gas": "XII, VII–VIII, Harita 1b, 1f, 1g",
+      "bolum": "Haritalar Cildi",
+      "icerik": "K. Sûreti'l-ard koordinatlarına göre Me'mûn dünya haritası rekonstrüksiyonu (1b), Nil Haritası (1f), Yakut Adası Haritası (1g)."
+    },
+    {
+      "gas": "XIII, 7–8, 85–88, 196, 214–237, 238–240, 244, 247, 249–256, 265–271, 293, 300, 303, 318–337, 347, 390",
+      "bolum": "Coğrafya Müellifleri Ana Maddesi",
+      "icerik": "Ana madde (238–240); Ebû ‘Abdullâh/Ebû Ca‘fer ayrımı; Ayasofya 4830 iklim tablosu; Zarâ'if reddi; Hazar elçiliği tashihi; Sührâb, el-Battânî, ez-Zeyyât, el-İdrîsî, İbn Sa‘îd."
+    },
+    {
+      "gas": "XIV, 165–166, 175 dn. 1, 266–267, 293–294, 301–302",
+      "bolum": "Beşerî Coğrafya I",
+      "icerik": "İbnü'l-Fakîh tashihi; el-Ya‘kûbî mukaddimesi; ez-Zührî; İbn Fadlullâh el-‘Ömerî; İbn Haldûn."
+    },
+    {
+      "gas": "XV, TR 254, 269, 311, 331",
+      "bolum": "Beşerî Coğrafya II (Dizin)",
+      "icerik": "Ebû ‘Abdullâh ve Ebû Ca‘fer ayrı dizin kayıtları; İstiḫrâcu Ebî Ca‘fer ve Koordinatlar Kitabı."
+    },
+    {
+      "gas": "XVII, 82",
+      "bolum": "Edebiyat II",
+      "icerik": "Halife el-Me'mûn'un kurduğu Beytü'l-hikme kütüphanesine bağlı âlimler arasında zikri."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca adaşlar: el-Berkânî, el-Muvaffak, Ebü'l-Mü'eyyed, Mefâtîh yazarı)"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca adaşlar: Ebû Bekr et-Taberhazî, el-Herrâsî, el-Hâmidî)"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca adaşlar: Mefâtîh yazarı, Muhammed b. ‘Alî, es-Süheylî)"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "var",
+      "ozet": "Dizin kaydı (s. 185, 189); metinde ağırlıklı olarak adaşlar (Mefâtîh yazarı, Ebü'l-Hakîm)"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana Madde (228–241): Cebir, Aritmetik, Sinüs tablosu, İbn Türk/Ebû Kâmil kıyası, şârihler"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "ana",
+      "ozet": "Ana Madde (140–144): Zîcü's-Sindhind, Usturlab, Ruhâme, Yahudi Takvimi, K. et-Târîh"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "Ana Madde (128–129): el-Vâsık falı, kırân, matrahu'ş-şu‘â‘ tablosu, Kahire Cebir şerhi eki"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca adaşlar: Ebû Bekr el-Hârizmî, Mefâtîh yazarı)"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca adaşlar: Mefâtîh yazarı s. 48, 237; Ebû Bekr el-Hârizmî s. 196)"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "ana",
+      "ozet": "K. Sûreti'l-ard, Me'mûn Coğrafyası, 3000+ koordinat, Aral Gölü, kutup yüksekliği, Batı etkisi"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "var",
+      "ozet": "Marsilya Cetvelleri, Portekiz denizciliği (Regimento), Madagaskar, X–XI İndeksi"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "ana",
+      "ozet": "Harita 1b (Me'mûn–Hârizmî rekonstrüksiyonu), Harita 1f (Nil), Harita 1g (Yakut Adası)"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "ana",
+      "ozet": "Ana Madde (238–240): Ebû ‘Abdullâh/Ebû Ca‘fer ayrımı, Ayasofya 4830, Hazar & Zarâ'if tashihleri"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "el-Ya‘kûbî, ez-Zührî, İbn Fadlullâh el-‘Ömerî, İbn Haldûn, İbnü'l-Fakîh tashihi"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "var",
+      "ozet": "XIV–XV dizinlerinde Ebû ‘Abdullâh ve Ebû Ca‘fer ayrı girişleri ve K. Sûreti'l-ard kayıtları"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca adaş Ebû Bekr Muhammed b. el-‘Abbâs el-Hârizmî)"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "Beytü'l-hikme ve Halife el-Me'mûn çevresi kaydı (s. 82)"
+    }
+  ]
+}

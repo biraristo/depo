@@ -1,0 +1,1266 @@
+{
+  "id": "kusta-b-luka",
+  "ad_kisa": "Kustâ b. Lûkâ",
+  "ad_tam": "Kustâ b. Lûkâ",
+  "arapca_ad": "قسطا بن لوقا",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "3./9. yüzyıl ve 4./10. yüzyıl başı",
+  "yuzyil_hicri": 4,
+  "dogum": "Belirtilmiyor",
+  "vefat": "4./10. yüzyılın başı",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS III, TR s. 236, PDF s. 258",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "olum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS III, TR s. 236, PDF s. 258",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "rol": "Başvurulan pasaj bir faaliyet şehrini belirlemeye elvermez.",
+        "donem": "3./9. yüzyıl ve 4./10. yüzyıl başı",
+        "gas": "GAS III, TR s. 236, PDF s. 258"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
+        "gas": "GAS III, TR s. 236, PDF s. 258"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Tıp",
+    "Fizik",
+    "Geometri",
+    "Astronomi",
+    "Tercüme"
+  ],
+  "epigraf_ozet": "Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Çift yanlış hesabının iki ispatı",
+      "deger": "Tıp",
+      "ozet": "Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.",
+      "gas": "GAS V, TR s. 254, PDF s. 274"
+    },
+    {
+      "baslik": "Küresel usturlap öğretimi",
+      "deger": "Tıp",
+      "ozet": "Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.",
+      "gas": "GAS VI, TR s. 156, PDF s. 172"
+    }
+  ],
+  "biyografi": [
+    "İbn Cülcül ile İbn Ebî Usaybia’nın mahir bir hekim olarak anlattığı Kustâ, astronomi ve matematikte hem tercüman hem müellif olarak karşımıza çıkar. Günümüze gelen metinleri içinde tıp risalelerinin ağırlığı ile matematik çevirilerinin sonraki düzenlemeler içinde yaşaması, mirasının iki farklı aktarım yoludur. (GAS III, TR s. 236, PDF s. 258)"
+  ],
+  "ilmi_sahsiyet": [
+    "Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi. İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir. (GAS V, TR s. 254, PDF s. 274)",
+    "Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir. Farklı başlıklar her zaman bağımsız telifler göstermez. (GAS VI, TR s. 156, PDF s. 172)",
+    "Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, TR s. 157, PDF s. 173)",
+    "Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir. Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez. (GAS III, TR s. 237, PDF s. 259)",
+    "Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, TR s. 137, PDF s. 157)",
+    "Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir. Yazmayı istinsah eden kişi eserin müellifinden ayrılır. (GAS III, TR s. 238, PDF s. 260)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Çift yanlış hesabının iki ispatı",
+      "alt_baslik": "Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.",
+      "alan": "Matematik",
+      "metin": "Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, TR s. 254, PDF s. 274 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.",
+      "onculler": "Geometrik cebir ve hesap geleneği.",
+      "ihtiyat_kaydi": "İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir.",
+      "sonraki_etki": "Aynı risalenin ilave yazmaları VII. ciltte belirtilir.",
+      "gas": "GAS V, TR s. 254, PDF s. 274"
+    },
+    {
+      "no": 2,
+      "baslik": "Küresel usturlap öğretimi",
+      "alt_baslik": "Küresel usturlabın kullanımını ayrı bir metinde işledi.",
+      "alan": "Astronomik aletler",
+      "metin": "Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VI, TR s. 156, PDF s. 172 — Küresel usturlabın kullanımını ayrı bir metinde işledi.",
+      "onculler": "Gök küresi ve usturlap geleneği.",
+      "ihtiyat_kaydi": "Farklı başlıklar her zaman bağımsız telifler göstermez.",
+      "sonraki_etki": "Sezgin astronomi cildinde yazmaları bir araya getirir.",
+      "gas": "GAS VI, TR s. 156, PDF s. 172"
+    },
+    {
+      "no": 3,
+      "baslik": "Mecistî öncesi astronomi öğretimi",
+      "alt_baslik": "Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.",
+      "alan": "Astronomi öğretimi",
+      "metin": "Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VI, TR s. 157, PDF s. 173 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.",
+      "onculler": "Autolykos, Hypsikles, Aristarkhos ve Theodosios.",
+      "ihtiyat_kaydi": "Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır.",
+      "sonraki_etki": "Çevirilerin bir kısmı sonraki düzenlemeler içinde korunmuştur.",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 4,
+      "baslik": "Belirli koşullar için koruyucu hekimlik",
+      "alt_baslik": "Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.",
+      "alan": "Koruyucu hekimlik",
+      "metin": "Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 237, PDF s. 259 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.",
+      "onculler": "Antik tıp ve tedbîr literatürü.",
+      "ihtiyat_kaydi": "Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez.",
+      "sonraki_etki": "Meşhed ve İstanbul’daki tanıklar eserlerin bağımsız dolaşımını belgeler.",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 5,
+      "baslik": "Heron’un mekaniğinin Arapça aktarımı",
+      "alt_baslik": "Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.",
+      "alan": "Mekanik",
+      "metin": "Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, TR s. 137, PDF s. 157 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.",
+      "onculler": "Heron’un mekanik eseri, Pappos’taki Yunanca parçalar.",
+      "ihtiyat_kaydi": "Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir.",
+      "sonraki_etki": "İstanbul, Londra, Leiden ve başka koleksiyonlardaki nüshalar çevirinin dolaşımını belgeler.",
+      "gas": "GAS V, TR s. 137, PDF s. 157"
+    },
+    {
+      "no": 6,
+      "baslik": "Tıbbî ölçü ve ağırlıkların kaydı",
+      "alt_baslik": "Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.",
+      "alan": "Metroloji",
+      "metin": "Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 238, PDF s. 260 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.",
+      "onculler": "Hekimlerin kullandığı ölçü ve tartı birimleri.",
+      "ihtiyat_kaydi": "Yazmayı istinsah eden kişi eserin müellifinden ayrılır.",
+      "sonraki_etki": "Ayasofya 3711’deki nüshayı İbnü’l-Baytâr istinsah etmiştir.",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [
+    {
+      "baslik": "R. fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl",
+      "kod": "Ayasofya 3724",
+      "yazma": "Ayasofya 3724",
+      "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
+      "gas": "GAS III, TR s. 236, PDF s. 258"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "el-kindi",
+      "ad": "el-Kindî",
+      "tur": "Tercümenin düzenlenmesi",
+      "kategori": "ilmi",
+      "alan": "Astronomi",
+      "ozet": "[[el-kindi|Kindî]], Kustâ’nın Hypsikles tercümesini düzenledi. Tûsî bu metni yeniden ele aldı.",
+      "gas": "GAS V, TR s. 130, PDF s. 150"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Risâle fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Ayasofya 3724 (76ª-96ª, h. 721, bkz. Ritter-Walzer 833)",
+      "nushalar": [
+        "Ayasofya 3724"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 236, PDF s. 258"
+    },
+    {
+      "no": 2,
+      "ad": "Risâle fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Ayasofya 3724 (96ª-100ᵇ, h. 721, bkz. Ritter-Walzer 833), Tahran, Melik 4573/18 (bundan bir kısım, 1. s., h. 11. yy.)",
+      "nushalar": [
+        "Ayasofya 3724",
+        "Tahran, Melik 4573/18"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 236, PDF s. 258"
+    },
+    {
+      "no": 3,
+      "ad": "Kitâb fi'l-I'dâ'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "enfeksiyon hakkında, Ayasofya 3724 (101ª-105ᵇ, h. 721, bkz. a.e., s. 833)",
+      "nushalar": [
+        "Ayasofya 3724"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 236, PDF s. 258"
+    },
+    {
+      "no": 4,
+      "ad": "Fî illeti tûli’l-umr ve kısarihî",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Fî ʿİlleti ṭûli'l-'umr ve kṣrihi, muhtemelen neoî panooßiótntoç zai Beaxoßıótytoç adlı Aristotelesçi yazının düzenlenmiş bir hâlidir, Ayasofya, [271] 3724 (105'-111h, h. 721, bkz. Ritter-Walzer 833), Berlin 6232 (31°-43\", h. 689, bkz. yine Steinschneider, Arab. Übers., s. 63), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 481).",
+      "nushalar": [
+        "Berlin 6232"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 236, PDF s. 258"
+    },
+    {
+      "no": 5,
+      "ad": "Risâle fi'd-Dares",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "dişlerin kamaşması hakkında, Ayasofya 3724 (111ᵇ-123ª, h. 721), Bıṭrîk el-Beṭârika için kaleme alınmıştır, 20 bölüm, bkz. Ritter-Walzer 833), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 487)",
+      "nushalar": [
+        "Ayasofya 3724"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 6,
+      "ad": "Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "R. Zikri ışlahi l-edviyeti l-müshile ve nefyi durûriha ve mikdâri ş-şerbe minha ve durûbi isti'mâlihâ, müshil ilacı hakkında, Ayasofya 3724 (123ª-127ᵇ, h. 721, bkz. Ritter-Walzer 833).",
+      "nushalar": [
+        "Ayasofya 3724"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 7,
+      "ad": "Risâle fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "(bkz. İbn Ebî Uṣaybiʿa I, 245), Ayasofya 3724 (222'-236', h. 721, bkz. Ritter-Walzer 833), el-Ḥâvî de (I, 42-43, 51-53) K. fi'l-Hader başlığıyla zikredilir",
+      "nushalar": [
+        "Ayasofya 3724"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 8,
+      "ad": "Maḳāle fi'l-Vebâ",
+      "alan": "Tıp",
+      "statu": "Şüpheli",
+      "ozet": "Şehid Ali 2103/1 (22 vr., h. 749) = ? K. fi'l-Vebâ' ve es- bâbihi, ya başkasına ait bazı kısımlar içerir ya da hatalı bir şekilde Kusṭâ'ya atfedilir; yazmadaki beyana göre bu yazı, Ḫârizm-Şâh Ebü'l-ʿAbbâs Meʾmûn b. Me' mûn'a ithaf edilmiştir, Bankipore IV, 15-17, No. 6 (14 vr., h. 1053), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 486)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 9,
+      "ad": "Risâle Ji Hifzı ṣ-şıhha fis-sefer",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Meşhed 5189 =? K. fi Hıfzı'ṣ-ṣıhha ve izâleti ʿl-marad, Bankipore IV, 17-18, No. 7 (19 vr., h. 11. yy.), K. fi Hızı'ṣ-ṣıhha ve izâleti'l-emrâd başlığıyla, Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 482)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 10,
+      "ad": "Risâle fî tedbîri’l-beden",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Haydarabad, Aşaf., ṭıbb 201 (15 vr., h. 13. yy.), Heidelberg, Dr. Daiber'in şahsi malı (bir derleme içinde, 169%-175%, h. 1303), R. fi Tedbîri seferi l-hacc başlığıyla, Br. Mus., Add. 7527/2 Rich. (vr. 171-186, h. 1097, bkz. Cat. No. 424, s. 204), Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 471); Ebü'l-Ḳâsım ʿAlî b. Mûsâ b. Caʿfer İbn Ṭâvûs'un (ö. 664/1266, bkz. Brock. S I, 911) K. Emâni'l-ahtâr'ında eksiksiz olarak bulunur, bkz. Loth, Ind. Off. s. 87 (No. 2821, vr. 94-112), Tahran, Dânişgâh I, s. 12, No. 10182",
+      "nushalar": [
+        "Tahran, Dânişgâh I, s. 12"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 11,
+      "ad": "Risâle fi's-Seher",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "\"uykusuzluğun sebeplerini tetkik eder ve buna karşı ilaç verir\", Berlin 6357 (193ᵇ-194ª, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 485), Tahran, Melik 6188 (derleme içinde, 4 vr., h. 11. yy.)",
+      "nushalar": [
+        "Berlin 6357",
+        "Tahran, Melik 6188"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 12,
+      "ad": "Kitâb fi'İleli'ş-şa'r",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "(İbn Ebî Uşaybi a I, 245'te başlık şöyle geçer: K. fi Tevellüdi'ş-şa'r) Br. Mus., Add. 7527/3 (vr. 186-194, h. 1097, bkz. Cat., s. 204, No. 424), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 463), Tahran, Melik 6188 (derleme içinde, 4 vr., h. 11. yy.)",
+      "nushalar": [
+        "Tahran, Melik 6188"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 13,
+      "ad": "Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Tahran, Dânişgâh 5469 (42ª-52ª, h. 557), krş. Neşriyye IV, 448 (buna göre yazma Yezd'de bulunuyor, [272] h. 557 yılında istinsah edilmiş, büyük ihtimalle bilâhare Tahran Üniv. Kütüphanesi tarafından iktisap edilmiştir)",
+      "nushalar": [
+        "Tahran, Dânişgâh 5469"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 14,
+      "ad": "Kitâb fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Bıṭrîk el-Beṭârika'nın kâtibi Muḥammed b. Muḥammed için yazılmıştır, İst. Üniv. Ktp. A. 242/3 (vr. 40ª-62ᵇ, h. 1072, krş. Fihr: maht. III,2,31), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 459)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "no": 15,
+      "ad": "Kitâb fi'l-Bâh",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "İst. Univ. Ktp. A. 242/2 (37ª-39ᵇ, h. 1072, krş. Fihr.maht. III,2, 32)",
+      "nushalar": [
+        "İstanbul Üniversite Kütüphanesi A. 242/2"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 16,
+      "ad": "Kelâm fi'l-'aṭaş",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "(bkz. İbn Ebî Uşaybi a I, 244), Kahire, Dâr, ṭıbb 1781 (h. 859 yılına ait bir yazmanın fotoğrafi, krş. RIMA V, 321), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 484)",
+      "nushalar": [
+        "Kahire, Dâr, ṭıbb 1781"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 17,
+      "ad": "Kitâb fi'l-Balgam ve ʿilelihi ve müdâvâtihî",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "(bkz. İbn Ebî Uşaybi a I, 245), toplamda 70 bölümden oluşan 6 makālâtından ilki Ebü'l-Gıṭrîf el-Bıṭrîk için kaleme alınmıştır, München 805/1 (vr. 1-35, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 465); bundan iktibaslar, el-Hâvi I, 51, 53-54, V, 97-98, VIII, 60, 202, IX, 28, XI, 252- 253, 294, XVI, 96, 150'de",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 18,
+      "ad": "Maḳāle fi'd-Dem",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "40 bölüm halinde, Münih (vr. 35-53, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 466), ʿIlelü'd-dem başlığıyla el-Ḥâvî IV, 24, 45, 59, VI, 36, VII, 26, 76, XII, 77, 79, XV, 92, XVI, 231, XXI, 96' da zikredilir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 19,
+      "ad": "Maḳāle fi'l-Mirrati'ş-şafrâ'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "20 bölüm halinde, München 805 (vr. 53-76, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 468), el-Ḥâvî I, 213-215'te zikredilir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 20,
+      "ad": "Maḳāle fi'l-Mirrati's-sevdâ'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "24 bölüm hâlinde (daha önce zikredilen inceleme ile birlikte), Münih 805 (vr. 53-76, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 468), el-Hâvi XVI, 116' da zikredilir",
+      "nushalar": [
+        "Münih 805"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 21,
+      "ad": "Maḳāle fi'ştirâki t-ṭabâ'i'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "14 bölüm halinde, Münih 805 (vr. 76-81, h. 12. yy.)",
+      "nushalar": [
+        "Münih 805"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 22,
+      "ad": "Mürevvehât bi'l-edhân",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "merhemler hakkında, Münih 805 (vr. 81'-89, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 488)",
+      "nushalar": [
+        "Münih 805"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 23,
+      "ad": "Kitâb fi'l-Vezn ve'l-keyl",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "tıbbî nokta-i nazardan, Ayasofya 3711 (68ª-74ᵇ, h. 7. yy., İbnü'l-Bayṭâr tarafından istinsah edilmiştir, krş. Ritter-Walzer 833), Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 479)",
+      "nushalar": [
+        "Ayasofya 3711"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 24,
+      "ad": "Kitâb ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "kısmen fizyolojik meseleleri inceler, bkz. c. V",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 25,
+      "ad": "Kitâb fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 464), Tahran, Melik 6188 (derleme içinde, 7 vr., h. 11. yy.), el-Ḥâvî XI, 161'de K. fi'stihâleti ʿl-ahlâṭ başlığıyla zikredilir",
+      "nushalar": [
+        "Tahran, Melik 6188"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 26,
+      "ad": "Kitâb fi'l-Foşd",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "91 bölüm halinde, Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 472); el-Hâvi II, 77, XVI, 232 de zikredilir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 27,
+      "ad": "Kitâb fî ʿIlleti'l-mevt füc'eten",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, (bkz. Sbath, Fihris I, 58, No. 457); el-Hâvi VII, 21'de zikredilir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 28,
+      "ad": "Risâle fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 449). [273]",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 29,
+      "ad": "Kitâb fî Terkîbi'l-'ayn ve ʿilelihâ",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris 1,58, No.450)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 30,
+      "ad": "Kitâb fi'l-Ağziye",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 451), başlık İbn Ebî Uşaybi a I, 245'te şöyle geçiyor: K. fi'l-Agziye ʿalâ ṭarîḳi'l-kavânîni'l-külliyye, Bıṭrîk el-Beṭârika Ebû Gānim el-ʿAbbâs b. Sinbâṭ için yazılmıştır",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 31,
+      "ad": "Kitâb en-Nebiz ve şürbihi fil-velâ im",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 452)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 32,
+      "ad": "Kitâb el-Hammâm",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 453), İbnü'l-Muṭrân Bustânü'l-eṭıbbâ\" da bu eserden istifade etmiştir, bkz. RAAD 3/1923/7",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 33,
+      "ad": "Kitâb fi'l-Kuvve ve'd-da'f",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 454)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 34,
+      "ad": "Kitâb fi Da 'şâb",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 455). Da fi'l-kalb, Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 456)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 35,
+      "ad": "Fî da‘fi’l-kalb",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    },
+    {
+      "no": 36,
+      "ad": "Fi’n-nabz",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 37,
+      "ad": "Fi’n-nevm ve’r-rü’yâ",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 38,
+      "ad": "Fi’l-hummeyât",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 39,
+      "ad": "Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 40,
+      "ad": "Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 473)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 41,
+      "ad": "Kitâb Ji Def i darari's-sümüm",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 474)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 42,
+      "ad": "Fî evcâi’l-mi‘de",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 43,
+      "ad": "Fî evcâi’n-nikris",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 44,
+      "ad": "Fî evcâi’l-üzün",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 45,
+      "ad": "Fî evcâi’l-enf",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 46,
+      "ad": "Kitâb fî Maradi ʿl-istiskä'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 480)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 47,
+      "ad": "Kitâb fi'ş-Şudü'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 483)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 48,
+      "ad": "Risâle fi Tertîbi kırâ'eti kütübi Câlînûs",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "bkz. yk., s. 79",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 49,
+      "ad": "Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Tahran, Melik 6188 (derleme içinde, 4 vr., h. 11. yy.)",
+      "nushalar": [
+        "Tahran, Melik 6188"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 50,
+      "ad": "et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Tahran, Senâ 3190/37 (2 vr., h. 1004, krş. Neşriyye VI, 564)",
+      "nushalar": [
+        "Tahran, Senâ 3190/37"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 51,
+      "ad": "el-Müdhal ilâ ʿilmi'ṭ-ṭıbb",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "(İbn Ebî Uşaybi a I, 244: K. Câmiʿ fi'd-duhûl ilâ ʿilmi'ṭ-ṭıbb), K. İmtihâni'l-elibbâ' li-kâffeti'l-eṭıbbâ' Bursa, Haraççı 1120, 45' (bkz. Dietrich, Medicinalia, s. 198)'da zikredilir",
+      "nushalar": [
+        "Bursa, Haraççı 1120"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 52,
+      "ad": "Başlıksız tıp kitabı (Rampur)",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Bir tip kitabı, Râmpûr I, 493, ṭıbb 201 (18 vr., h. 1312)'de.",
+      "nushalar": [
+        "Râmpûr I, 493"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 53,
+      "ad": "Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "K. fi'l-Cüzʾ ellezi la yetecezze fi hareketi ş-şiryân.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 239, PDF s. 261"
+    },
+    {
+      "no": 54,
+      "ad": "Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn",
+      "alan": "Matematik",
+      "statu": "Mevcut",
+      "ozet": "iki hatayla hesap işlemi yapmaya dair ..., Meşhed, Riḍâ 5288/4 (5ᵇ-6ª, h. 7. yy.), Londra, Ind. Off. 824/12 (vr. 191-194, h. 12. yy., bkz. Loth no. 1043); tercüme eden Suter, a.g.e., s. 112-119",
+      "nushalar": [
+        "Meşhed, Riḍâ 5288/4",
+        "Londra, Ind. Off. 824/12"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 255, PDF s. 275"
+    },
+    {
+      "no": 55,
+      "ad": "el-Müdhal ile'l-hendese",
+      "alan": "Matematik",
+      "statu": "Mevcut",
+      "ozet": "geometriye giriş, Rabat, Melik 5829 (üç makale halinde, 10 vr., h. 12. yy.).'",
+      "nushalar": [
+        "Rabat, Melik 5829"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 255, PDF s. 275"
+    },
+    {
+      "no": 56,
+      "ad": "Diophantos’un Arithmetika tercümesi",
+      "alan": "Matematik",
+      "statu": "Tercüme",
+      "ozet": "Diophantus'un apıuntıyá eserinin tercümesi, bkz. yk., s. 179.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 255, PDF s. 275"
+    },
+    {
+      "no": 57,
+      "ad": "Şükûkü Kitâbi Uklîdis",
+      "alan": "Matematik",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 255, PDF s. 275"
+    },
+    {
+      "no": 58,
+      "ad": "İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis",
+      "alan": "Matematik",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 255, PDF s. 275"
+    },
+    {
+      "no": 59,
+      "ad": "Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis",
+      "alan": "Matematik",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 255, PDF s. 275"
+    },
+    {
+      "no": 60,
+      "ad": "Küresel usturlap üzerine risale",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Küre şeklindeki usturlap hakkındaki yazısı farklı başlıklar altındaki 2 ya da 3 eleştiri kapsamında günümüze ulaşmıştır: R. fi'l-Kure el-felekiyye veya K. el-ʿAmel bi'l-kure el-felekiyye veya R. fi'l-ʿAmel bi'l-kure veya K. el-ʿAmel bi'l-kure en-nücûmiyye veya R. fi'l-ʿAmel bi'l-kure ẕâti'l-kursî. Ayasofya, 2633 (77 vr., bkz. Krause, s. 458-459), Saray, III. Ahmet, 3475/1 (vr. 1-76, h. 10. yy., bkz. Krause, s. 459), Esat, 2015/1 (27 vr., h. 1181, bkz. a.g.e.), Saray, III. Ahmet, 3505/5 (22 vr., h. 661, bkz. a.g.e.), Ayasofya, 2635/1 (45 vr., h. 677, bkz. a.g.e.), 2637 (18 vr., h. 700, bkz. a.g.e.), 2638/1 (24 vr., yeni, bkz. a.g.e., s. 460), Esat, 2015/3 (26 vr., bkz. a.g.e., s. 460), Hamidiye, 1453/5 (vr. 103-123, h. 858), Ali Emiri, 4328/5 (vr. 50-76, h. 1142), Kandilli, matematik 30/1, Beyazıt, 4627/3, Manisa, 6983 (42 vr., h. 8. yy.), Edirne, Selimiye, 713/14, Konya, Yusufağa, 6394/29 (49 vr., h. 1170), Berlin, 5836 (vr. 39- 53, h. 849), Londra, Brit. Libr., Add., 9598/10 (vr. 139-158, h. 1199, bkz. kat. No. 407, s. 193-194), a.g.e., 7490/7 (vr. 170-186, h. 1058, bkz. kat. No. 415, s. 198), Leiden, Or. 591/2 (s. 26-30, h. 630, bkz. Voorh. 12), Tahran, Dânişgâh 1971 (61ᵇ-94ª, h. 1285, bkz. kat. VIII, 584), Tahran, A. Mehdevî, 503 (21 vr., derleme içerisinde, h. II. yy., bkz. Neşriyye II, 167), Tahran, Meclis, 1524 (bkz. kat. IV, 229), a.g.e., 1525 (bkz. kat. IV, 229), Tahran, Neşîrî (bkz. RIMA III, 47), Meshed, Riḍâ, 5595, 5596, Kahire, Dâr, 3824 k (vr. 107-122, h. 1170, bkz. kat. Suppl. I, 355), Kahire, Ḥalîm, mîkât 7, Şam, Ẓâhiriyye, 4494 (68 vr., h. 13. yy., bkz. kat. Hey'e s. 190-191), Bağdat, Evkâf, 12300 (22 vr., h. 8. yy., bkz. Cubûrî, s. 339), a.g.e., 12141/3 (h. 1222, bkz. a.g.e. s. 358), Medine, ʿÂ. Hikmet, mag. 49 (87b-98b, h. II. yy.), Haydarabad, Salar Jang, kalam 136/2 (vr. 84-117, bkz. kat. I, 209), Princeton, Un. Libr., 2789 (bkz. G. ʿAvvâd. Sumer 7/1951/ayrı basım, s. 15), New York, Columb. Un. Libr., Ms. Or. 285/1 (bkz. a.g.e., s. 29), Mumbai, Mullâ Fîrûz, 86 (72°-87°, h. 6. yy.). Latince, İbranice, İspanyolca ve İtalyancaya çevrilmiştir, bkz. Steinschneider, İbranice tercümesi, s. 552; bkz. Gabrieli, a.g.y., s. 348; Carmody, s. 132; W. H. Worrell bazı bölümlerini İngilizceye tercüme etmiştir; a.g.y., s. 286-293 (Michigan'daki bir yazmaya dayanarak).",
+      "nushalar": [
+        "Ayasofya, 2633",
+        "Saray, III. Ahmet, 3475/1",
+        "Saray, III. Ahmet, 3505/5",
+        "Ayasofya, 2635/1",
+        "Hamidiye, 1453/5",
+        "Manisa, 6983",
+        "Konya, Yusufağa, 6394/29",
+        "Berlin, 5836",
+        "Londra, Brit. Libr., Add., 9598/10",
+        "Leiden, Or. 591/2",
+        "Tahran, Dânişgâh 1971",
+        "Tahran, A. Mehdevî, 503",
+        "Kahire, Ḥalîm, mîkât 7",
+        "Şam, Ẓâhiriyye, 4494",
+        "Princeton, Un. Libr., 2789"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 156, PDF s. 172"
+    },
+    {
+      "no": 61,
+      "ad": "Kitâb el-Mudhal ilâ ʿilmi'n-nücûm",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "İbnü'n-Nedîm ve İbn Ebî Uṣaybiʿa bahseder; belki de bu kitap İbnü'l-Ḳıfṭî'nin bahsettiği K. el-Mudhal ile'l-hey'e ve harekâti'l-eflâk ve'l-kevâkib ile aynıdır (bkz. Gabrieli, a.g.y., s. 348, 350), [182] bu kitabın Hey'e- tü'l-efläk adı altında günümüze ulaştığı düşünülmektedir, Oxford, Bodl., Seld., 3144/2 (38ᵇ-85ª, h. 687, bkz. Uri no. 879, s. 190). Bu Batlamyus astronomisinin kısa, açık seçik, anlaşılması zor olmayan ve gerekli sayılarla donatılmış bir anlatımıdır. Bu kitap el-Ferğânî'nin ana eserine benzemektedir. Müellifin bahsettiği yegane otorite Batlamyus'tur. Almagest karşısında hesaplamalarda düzelmeler olup olmadığı sorusunu irdelemedim. Kodeks tam değildir; Kusṭâ'nın anlatımı (anlaşıldığı kadarıyla) Merkür konusunun sonuna doğru kopmaktadır. Kodeks şu bölümleri içermektedir: Gökkürenin ve zodyakların tasviri; zodyaktaki sabıt yıldızlar (kuzey ve güney bölümde); kürelerin iki hareketi hakkında; gökkürenin ekvatorda görünüşü (el-felekü'l-mustakîm); yeryüzünün 7 klima bölgesine ayrılması; dünyanın büyüklüğü ve yuvarlaklığı ve gezegenlerin büyüklükleri; Güneşin iki küresinin tasviri; ekliptiğin eğimi; Güneşin kararması; Güneşin dünyaya olan uzaklığının hesaplanması; Güneş ve Ay denklemleri; Güneşin dışmerkezli hareketi; ayın küreleri hakkında; ayın aynı olmayan hareketi; ayın kararması ve dünyaya olan uzaklığı; ayın büyüklüğü ve gölgesinin büyüklüğü; Satürn'ün kürelerinin tasviri, hareketleri; Jüpiter'in kürelerinin tasviri, hareketleri, pozisyonları ve doğuş ve batışı; Mars'ın kürelerinin tasviri, doğuşu ve batışı, hareketleri ve pozisyonları; Venüs'ün kürelerinin tasviri, doğuşu ve batışı, hareketleri ve pozisyonları; Merkür'ün kürelerinin tasviri, doğuşu ve batışı, hareketleri ve pozisyonları",
+      "nushalar": [
+        "Oxford, Bodl., Seld., 3144/2"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 62,
+      "ad": "Risâle fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "\"Ortalar\" olarak adlandırılan Almagest'ten önce üzerinde çalışılması gereken kitaplar hakkında, es-Samav'el b. Yaḥyâ tarafından Keşf ʿavâri'l-müneccimîn' de 43ª alıntılanmaktadır",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 63,
+      "ad": "Aristarkhos, Cirmü’n-neyyireyn",
+      "alan": "Astronomi",
+      "statu": "Tercüme",
+      "ozet": "K. Cirmü'n-neyyireyn li-Aristarhis (bkz. yk., s. 75).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 64,
+      "ad": "Autolykos, et-Tulû‘ ve’l-gurûb",
+      "alan": "Astronomi",
+      "statu": "Tercüme",
+      "ozet": "K.fi'ṭ-Ṭulü' ve'l-ğurûb li-Uṭûliküs (bkz. yk., s. 13).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 65,
+      "ad": "Hypsikles, el-Metâli‘",
+      "alan": "Astronomi",
+      "statu": "Tercüme",
+      "ozet": "K. el-Maṭali ' li-Ibsiklevûs (bkz. yk., s. 80).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 66,
+      "ad": "Theodosios, el-Eyyâm ve’l-leyâlî",
+      "alan": "Astronomi",
+      "statu": "Tercüme",
+      "ozet": "K. el-Eyyâm ve'l-leyâlî li-Sâûdusiyûs (bkz. yk., s. 81).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 67,
+      "ad": "Theodosios, el-Mesâkin",
+      "alan": "Astronomi",
+      "statu": "Tercüme",
+      "ozet": "K. el-Mesâkin li-Sâûdusiyûs (bkz. yk., s. 81).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "no": 68,
+      "ad": "Usûlü’l-hendese",
+      "alan": "Matematik ve mekanik",
+      "statu": "Tercüme",
+      "ozet": "İbnü’n-Nedîm tercümanı Kustâ olarak kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 71, PDF s. 91"
+    },
+    {
+      "no": 69,
+      "ad": "Elementler’e eklenen XIV. kitap",
+      "alan": "Matematik ve mekanik",
+      "statu": "Tercüme",
+      "ozet": "Kustâ’nın çevirisini Sâbit düzeltti. Arap matematikçileri kitabın Öklid’e aidiyetini kabul etmiyordu.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 86, PDF s. 106"
+    },
+    {
+      "no": 70,
+      "ad": "Elementler’e eklenen XV. kitap",
+      "alan": "Matematik ve mekanik",
+      "statu": "Tercüme",
+      "ozet": "XIV. kitapla birlikte Sâbit’in tashihinden geçti. Tûsî iki kitabı aidiyet kaydıyla düzenlemesine aldı.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 86, PDF s. 106"
+    },
+    {
+      "no": 71,
+      "ad": "Heron, Ref‘ü’l-eskāl",
+      "alan": "Matematik ve mekanik",
+      "statu": "Tercüme",
+      "ozet": "Ağır yüklerin kaldırılması üzerine eseri Ebü’l-Abbâs Ahmed için çevirdi. Arapça metin, Yunancası büyük ölçüde kaybolan kitabın aktarımında başlıca tanıktır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 137, PDF s. 157"
+    },
+    {
+      "no": 72,
+      "ad": "Theodosios, el-Üker",
+      "alan": "Matematik ve mekanik",
+      "statu": "Tercüme",
+      "ozet": "Kustâ üçüncü makalenin beşinci önermesine kadar çevirdi. Bir başka mütercim çalışmayı tamamladı, Sâbit bütün tercümeyi düzeltti.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 138, PDF s. 158"
+    },
+    {
+      "no": 73,
+      "ad": "Arşimet, el-Küre ve’l-üstuvâne",
+      "alan": "Geometri",
+      "statu": "Tercüme",
+      "ozet": "Kustâ’nın çevirisi Kalonymus b. Kalonymus’un İbranice tercümesiyle aktarılmıştır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 116, PDF s. 136"
+    },
+    {
+      "no": 74,
+      "ad": "Sözde Plutarkhos, Placita philosophorum",
+      "alan": "Felsefe",
+      "statu": "Şüpheli",
+      "ozet": "İbnü’n-Nedîm Kustâ’nın eseri çevirdiğini bildirir. Sezgin terim incelemesine dayanarak eldeki anonim tercümeyi Kustâ ile özdeşleştirmeye itiraz eder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IV, TR s. 170, PDF s. 184"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Berlin",
+      "ulke": "",
+      "sayi": 3,
+      "kutuphaneler": "Berlin 6232 · Berlin 6357 · Berlin, 5836"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Leiden, Or. 591/2"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Londra, Brit. Libr., Add., 9598/10 · Londra, Ind. Off. 824/12"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "",
+      "sayi": 7,
+      "kutuphaneler": "Tahran, A. Mehdevî, 503 · Tahran, Dânişgâh 1971 · Tahran, Dânişgâh 5469 · Tahran, Dânişgâh I, s. 12 · Tahran, Melik 4573/18 · Tahran, Melik 6188 · Tahran, Senâ 3190/37"
+    },
+    {
+      "sehir": "Meşhed",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Meşhed, Riḍâ 5288/4"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Oxford, Bodl., Seld., 3144/2"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Kahire, Dâr, ṭıbb 1781 · Kahire, Ḥalîm, mîkât 7"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "R. fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "\"Ortalar\" olarak adlandırılan Almagest'ten önce üzerinde çalışılması gereken kitaplar hakkında, es-Samav'el b. Yaḥyâ tarafından Keşf ʿavâri'l-müneccimîn' de 43ª alıntılanmaktadır",
+        "gas": "GAS VI, TR s. 157, PDF s. 173"
+      }
+    ],
+    "nesir_tercume": [],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Çift yanlış hesabının iki ispatı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir.",
+      "gas": "GAS V, TR s. 254, PDF s. 274"
+    },
+    {
+      "baslik": "Küresel usturlap öğretimi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Farklı başlıklar her zaman bağımsız telifler göstermez.",
+      "gas": "GAS VI, TR s. 156, PDF s. 172"
+    },
+    {
+      "baslik": "Mecistî öncesi astronomi öğretimi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır.",
+      "gas": "GAS VI, TR s. 157, PDF s. 173"
+    },
+    {
+      "baslik": "Belirli koşullar için koruyucu hekimlik",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez.",
+      "gas": "GAS III, TR s. 237, PDF s. 259"
+    },
+    {
+      "baslik": "Heron’un mekaniğinin Arapça aktarımı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir.",
+      "gas": "GAS V, TR s. 137, PDF s. 157"
+    },
+    {
+      "baslik": "Tıbbî ölçü ve ağırlıkların kaydı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Yazmayı istinsah eden kişi eserin müellifinden ayrılır.",
+      "gas": "GAS III, TR s. 238, PDF s. 260"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS III, TR s. 236, PDF s. 258",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "R. fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl · R. fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ' · K. fi'l-I'dâ' · Fî illeti tûli’l-umr ve kısarihî · Biyografi"
+    },
+    {
+      "gas": "GAS III, TR s. 237, PDF s. 259",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "R. fi'd-Dares · Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ · R. fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ · Maḳāle fi'l-Vebâ · R. Ji Hifzı ṣ-şıhha fis-sefer · Risâle fî tedbîri’l-beden · R. fi's-Seher · K. fi'İleli'ş-şa'r · Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben · K. fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi · Belirli koşullar için koruyucu hekimlik"
+    },
+    {
+      "gas": "GAS III, TR s. 238, PDF s. 260",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. fi'l-Bâh · Kelâm fi'l-'aṭaş · K. fi'l-Balgam ve ʿilelihi ve müdâvâtihî · Maḳāle fi'd-Dem · Maḳāle fi'l-Mirrati'ş-şafrâ' · Maḳāle fi'l-Mirrati's-sevdâ' · Maḳāle fi'ştirâki t-ṭabâ'i' · Mürevvehât bi'l-edhân · K. fi'l-Vezn ve'l-keyl · K. ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim · K. fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi · K. fi'l-Foşd · K. fî ʿIlleti'l-mevt füc'eten · R. fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha · K. fî Terkîbi'l-'ayn ve ʿilelihâ · K. fi'l-Ağziye · K. en-Nebiz ve şürbihi fil-velâ im · K. el-Hammâm · K. fi'l-Kuvve ve'd-da'f · K. fi Da 'şâb · Fî da‘fi’l-kalb · Tıbbî ölçü ve ağırlıkların kaydı"
+    },
+    {
+      "gas": "GAS III, TR s. 239, PDF s. 261",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Fi’n-nabz · Fi’n-nevm ve’r-rü’yâ · Fi’l-hummeyât · Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl · Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd · K. Ji Def i darari's-sümüm · Fî evcâi’l-mi‘de · Fî evcâi’n-nikris · Fî evcâi’l-üzün · Fî evcâi’l-enf · K. fî Maradi ʿl-istiskä' · K. fi'ş-Şudü' · R. fi Tertîbi kırâ'eti kütübi Câlînûs · Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde · et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ · el-Müdhal ilâ ʿilmi'ṭ-ṭıbb · Başlıksız tıp kitabı (Rampur) · Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân"
+    },
+    {
+      "gas": "GAS V, TR s. 255, PDF s. 275",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn · el-Müdhal ile'l-hendese · Diophantos’un Arithmetika tercümesi · Şükûkü Kitâbi Uklîdis · İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis · Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis"
+    },
+    {
+      "gas": "GAS VI, TR s. 156, PDF s. 172",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Küresel usturlap üzerine risale · Küresel usturlap öğretimi"
+    },
+    {
+      "gas": "GAS VI, TR s. 157, PDF s. 173",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. el-Mudhal ilâ ʿilmi'n-nücûm · R. fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî · Aristarkhos, Cirmü’n-neyyireyn · Autolykos, et-Tulû‘ ve’l-gurûb · Hypsikles, el-Metâli‘ · Theodosios, el-Eyyâm ve’l-leyâlî · Theodosios, el-Mesâkin · Mecistî öncesi astronomi öğretimi"
+    },
+    {
+      "gas": "GAS V, TR s. 71, PDF s. 91",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Usûlü’l-hendese"
+    },
+    {
+      "gas": "GAS V, TR s. 86, PDF s. 106",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Elementler’e eklenen XIV. kitap · Elementler’e eklenen XV. kitap"
+    },
+    {
+      "gas": "GAS V, TR s. 137, PDF s. 157",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Heron, Ref‘ü’l-eskāl · Heron’un mekaniğinin Arapça aktarımı"
+    },
+    {
+      "gas": "GAS V, TR s. 138, PDF s. 158",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Theodosios, el-Üker"
+    },
+    {
+      "gas": "GAS V, TR s. 116, PDF s. 136",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Arşimet, el-Küre ve’l-üstuvâne"
+    },
+    {
+      "gas": "GAS IV, TR s. 170, PDF s. 184",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Sözde Plutarkhos, Placita philosophorum"
+    },
+    {
+      "gas": "GAS V, TR s. 254, PDF s. 274",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Çift yanlış hesabının iki ispatı"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "var",
+      "ozet": "R. fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl, R. fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ', K. fi'l-I'dâ', Fî illeti tûli’l-umr ve kısarihî, Biyografi, R. fi'd-Dares, Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ, R. fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ, Maḳāle fi'l-Vebâ, R. Ji Hifzı ṣ-şıhha fis-sefer, Risâle fî tedbîri’l-beden, R. fi's-Seher, K. fi'İleli'ş-şa'r, Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben, K. fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi, Belirli koşullar için koruyucu hekimlik, K. fi'l-Bâh, Kelâm fi'l-'aṭaş, K. fi'l-Balgam ve ʿilelihi ve müdâvâtihî, Maḳāle fi'd-Dem, Maḳāle fi'l-Mirrati'ş-şafrâ', Maḳāle fi'l-Mirrati's-sevdâ', Maḳāle fi'ştirâki t-ṭabâ'i', Mürevvehât bi'l-edhân, K. fi'l-Vezn ve'l-keyl, K. ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim, K. fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi, K. fi'l-Foşd, K. fî ʿIlleti'l-mevt füc'eten, R. fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha, K. fî Terkîbi'l-'ayn ve ʿilelihâ, K. fi'l-Ağziye, K. en-Nebiz ve şürbihi fil-velâ im, K. el-Hammâm, K. fi'l-Kuvve ve'd-da'f, K. fi Da 'şâb, Fî da‘fi’l-kalb, Tıbbî ölçü ve ağırlıkların kaydı, Fi’n-nabz, Fi’n-nevm ve’r-rü’yâ, Fi’l-hummeyât, Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl, Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd, K. Ji Def i darari's-sümüm, Fî evcâi’l-mi‘de, Fî evcâi’n-nikris, Fî evcâi’l-üzün, Fî evcâi’l-enf, K. fî Maradi ʿl-istiskä', K. fi'ş-Şudü', R. fi Tertîbi kırâ'eti kütübi Câlînûs, Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde, et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ, el-Müdhal ilâ ʿilmi'ṭ-ṭıbb, Başlıksız tıp kitabı (Rampur), Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "var",
+      "ozet": "Sözde Plutarkhos, Placita philosophorum"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn, el-Müdhal ile'l-hendese, Diophantos’un Arithmetika tercümesi, Şükûkü Kitâbi Uklîdis, İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis, Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis, Usûlü’l-hendese, Elementler’e eklenen XIV. kitap, Elementler’e eklenen XV. kitap, Heron, Ref‘ü’l-eskāl, Heron’un mekaniğinin Arapça aktarımı, Theodosios, el-Üker, Arşimet, el-Küre ve’l-üstuvâne, Çift yanlış hesabının iki ispatı"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Küresel usturlap üzerine risale, Küresel usturlap öğretimi, K. el-Mudhal ilâ ʿilmi'n-nücûm, R. fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî, Aristarkhos, Cirmü’n-neyyireyn, Autolykos, et-Tulû‘ ve’l-gurûb, Hypsikles, el-Metâli‘, Theodosios, el-Eyyâm ve’l-leyâlî, Theodosios, el-Mesâkin, Mecistî öncesi astronomi öğretimi"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    }
+  ]
+}

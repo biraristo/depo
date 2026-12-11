@@ -1,0 +1,1002 @@
+{
+  "id": "ibnul-amid",
+  "ad_kisa": "İbnü'l-‘Amîd",
+  "ad_tam": "Ebü'l-Fadl Muhammed b. el-Hüseyn el-‘Amîd b. Muhammed",
+  "arapca_ad": "أبو الفضل محمد بن الحسين العميد بن محمد",
+  "lakaplar": [
+    "el-Kâtib",
+    "Rüknüddevle'nin Veziri",
+    "Zü'l-Kifâyeteyn (GAS XVII dizininde bu maddeye eklenmiş olup GAS II, 636'da oğlu Ebü'l-Feth Alî'ye aittir)"
+  ],
+  "bati_adlari": [
+    "İbnü'l-‘Amîd",
+    "Ebü'l-Faḍl Muḥammed b. el-Ḥüseyn b. el-ʿAmîd el-Kâtib",
+    "Muḥammed b. el-Ḥüseyn el-ʿAmîd b. Muḥammed"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "4./10. Yüzyıl Büveyhî Dönemi",
+  "yuzyil_hicri": 4,
+  "dogum": "Bilinmiyor (GAS'ta doğum yılı belirtilmemiştir)",
+  "vefat": "360/970 (GAS II, 636; VII, 278; XVI, 397); 360/971 (GAS V, 300)",
+  "sehirler": [
+    "Rey",
+    "Errecân",
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Rey",
+        "bolge": "Cibâl / İran",
+        "rol": "Ana astronomi ve himaye merkezi: el-Bîrûnî'nin (Tahdîd, 98, 119) bildirdiğine göre Rey'de astronomik gözlemler yürüttüğü ve astronomları H. 349 Şa‘bân'ın ikinci cumartesi gününde öğle güneşi yüksekliğini ölçmekle görevlendirdiği şehir; Basralı edîb en-Nemerî'yi burada himaye etmiştir (ayrıca GAS XVII dizininde XVI, 456 atfıyla '... mine'r-Rey' risale kaydı yer alır)",
+        "donem": "4./10. yüzyıl (H. 349 / 960 gözlemleri dâhil)",
+        "gas": "GAS VII, 278; XVI, 292; XVII, PDF 383"
+      },
+      {
+        "sehir": "Errecân",
+        "bolge": "Güney İran",
+        "rol": "Büveyhî veziri olarak bulunduğu merkezlerden biri: şair el-Mütenebbî 351/962–354/965 Bağdat ikametinin ardından 354/965 yazından önce Güney İran bölgesindeki Errecân'a İbnü'l-‘Amîd'in yanına gitmiştir",
+        "donem": "yak. 354/965",
+        "gas": "GAS II, 485"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Öğretim ve inşâ ilişkileri merkezi: [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın Ahmed b. Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürmek üzere gittiği şehir; ayrıca bir öğrencisinin hocası İbnü'l-‘Amîd için H. 347 yılı Bağdat gezisini konu alan *er-Rûznâmece* adlı edebî günlüğü kaleme aldığı çevre (GAS XVI, 397'deki fennî nesir değerlendirmesi de bu akımın Bağdat kaleminde başlayıp İran saraylarına yayıldığını belirtir)",
+        "donem": "H. 347 / 4./10. yüzyıl ortası",
+        "gas": "GAS VIII, 206; XVI, 397, 462 (PDF 441)"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "[[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın İbn Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürdüğü merkez (GAS VIII, 206); ayrıca H. 347 yılında öğrencisinin İbnü'l-‘Amîd için *er-Rûznâmece* günlüğünü yazdığı Bağdat gezisi bağlamı (GAS XVI, PDF 441) ve fennî nesrin Bağdat kaleminden İran'a açılış zemini (GAS XVI, 397).",
+        "gas": "GAS VIII, 206; XVI, 397, PDF 441"
+      },
+      {
+        "sira": 2,
+        "sehir": "Rey",
+        "bolge": "Cibâl / İran",
+        "aciklama": "Büveyhî hükümdarı Rüknüddevle'nin veziri olarak astronomik rasatlar gerçekleştirdiği ve H. 349 yılı Şa‘bân ayının ikinci cumartesi gününde astronomları öğle güneşi yüksekliğini ölçmekle görevlendirdiği İran merkezi (GAS VII, 278); Basralı edîb en-Nemerî'yi himaye ettiği şehir (GAS XVI, 292). GAS II, 595, II, 636 ve XVI, 448 İçindekiler'de İran muhiti altında tasnif edilir.",
+        "gas": "GAS II, 595, 636; VII, 278; XVI, 292, PDF 16, PDF 437; XVII, PDF 383"
+      },
+      {
+        "sira": 3,
+        "sehir": "Errecân",
+        "bolge": "Güney İran",
+        "aciklama": "el-Mütenebbî'nin 351/962–354/965 Bağdat ikametinin ardından ve 354/965 yazındaki Şiraz yolculuğundan hemen önce Güney İran'da ziyaret ettiği Büveyhî veziri İbnü'l-‘Amîd'in bulunduğu şehir (GAS II, 485). GAS'ta doğum ve ölüm yerleri ayrıca belirtilmemiştir.",
+        "gas": "GAS II, 485"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Meteoroloji & Fizik",
+    "Doğa Felsefesi",
+    "Astronomi",
+    "Jeoloji & Yerbilim",
+    "İnşâ & Fennî Nesir",
+    "Şiir & Edebiyat"
+  ],
+  "epigraf_ozet": "Büveyhî hükümdarı Rüknüddevle'nin veziri, [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın hocası ve selefi, [[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte Arapça fennî nesir (*et-taṣnî‘*) akımının ilk iki temsilcisinden biri (ö. 360/970); aynı zamanda Rey'de H. 349'da öğle güneşi yüksekliğini ölçtüren astronom, ‘Adudüddevle'nin fizikî ve meteorolojik sorularını yanıtladığı *el-Mesâ’ilü't-tabî‘iyye* ve atmosfer kızıllığı risalesi (*R. Fi'l-Humreti'l-hâdise fi'l-cev*) ile Aristoteles'ten yer yer ayrılarak [[el-kindi|el-Kindî]] çizgisine yaklaşan özgün bir meteorolog, fizikçi, doğa felsefecisi ve [[el-biruni|el-Bîrûnî]]'nin jeolojik eserini alıntıladığı bilgin.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `ibnul-amid` tarama dosyalarındaki (`ibnul-amid_ham_dosya.txt`, `ibnul-amid_temiz.txt`, `ibnul-amid_tarama.json`) metinlere ve dizin kayıtlarına dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. GAS metinlerinde doğum tarihi, doğum yeri ve ölüm yeri açıkça belirtilmediğinden `cografya_ve_rota.dogum_yeri` ve `cografya_ve_rota.olum_yeri` alanları `null` bırakılmıştır. Külliyat taramasındaki sınırlamalar şeffaf biçimde işlenmiştir: (1) GAS II, 636'da atıf yapılan GAS VI kaydı ile GAS VIII, 197'de zikredilen GAS VI, 207 (Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî) kaydına ilişkin Cilt VI gövde metni taramada yer almamaktadır; (2) GAS IX dizinindeki (TR 337) kaydın gövde sayfası taramada bulunmamaktadır; (3) GAS XVI İçindekiler (PDF 16) ve XVII Kişi İsimleri İndeksi'nde (TR 349) İbnü'l-‘Amîd'in ana edebiyat maddesinin yer aldığı belirtilen **GAS XVI, 455–458** sayfaları taramada `dizin_mi: true` sınıflaması sebebiyle yalnızca s. 457 üstbilgisiyle (`<!-- üstbilgi: İBNÜ'L-'AMÎD -->`) yer almış, aynı şekilde **GAS XVII, 176, 178** sayfaları taramaya girmemiştir; buna karşılık GAS XVII Eserler/Risaleler İndeksi'ndeki (PDF 383–384, 427) başlıklar mevcut biçimleriyle kaydedilmiştir. İbnü'l-‘Amîd'in oğlu Ebü'l-Feth Alî b. Muhammed b. el-‘Amîd Zü'l-Kifâyeteyn (ö. 366/977) ile GAS XVII dizinindeki lakap birleşmesi `adas_uyarisi` bölümünde ayrıştırılmıştır.",
+  "adas_uyarisi": [
+    {
+      "id": "ebul-feth-ali-ibnul-amid",
+      "ad": "Ebü'l-Feth ‘Alî b. Muhammed b. el-‘Amîd Zü'l-Kifâyeteyn (ö. 366/977)",
+      "not": "GAS II, 636'da Ebü'l-Fadl Muhammed b. el-Hüseyn el-‘Amîd'den (ö. 360/970) vezirliği devralan oğlu olarak açıkça ayrıştırılır (`Vezirliği ondan devralan oğlu Ebü'l-Fetḥ ʿAlî b. Muḥammed b. el-ʿAmîd Zü'l-kifâyeteyn`, ö. 366/977; Cl. Cahen, a.g.e., 704; Ziriklî V, 143; beyitleri: Yetîme III, 185–192; Yâkût, İrşâd V, 347–375; Safedî, Nekt 215–217; Me‘âhidü't-tensîs II, 124–128). Buna karşılık GAS XVII Kişi İsimleri İndeksi'nde (TR 349) `Zü'l-Kifâyeteyn` lakabı baba `Muḥammed b. el-Ḥüseyn el-ʿAmîd b. Muḥammed Ebü'l-Faḍl` satırının içine eklenmiştir. İki şahsiyetin biyografileri ve şiir kaynakları birbirine karıştırılmamalıdır.",
+      "gas": "GAS II, 636; XVII, TR İndeks 349"
+    },
+    {
+      "id": "amiduddevle-ibn-abdurrahim",
+      "ad": "Ebû Sa‘îd ‘Amîdüddevle Muhammed b. el-Hüseyn b. Alî İbn Abdurrahîm (el-Vezîr)",
+      "not": "GAS XVII Kişi İsimleri İndeksi'nde (TR 349) İbnü'l-‘Amîd ile aynı sayfada yer alan ve baba adı (`Muhammed b. el-Hüseyn`) ile vezirlik/‘Amîd unvanları bakımından benzerlik gösteren ayrı bir şahsiyettir (atıf: GAS XVI, 244–245).",
+      "gas": "GAS XVI, 244–245; XVII, TR İndeks 349"
+    },
+    {
+      "id": "el-huseyn-el-amid",
+      "ad": "el-Hüseyn el-‘Amîd b. Muhammed (Babası)",
+      "not": "GAS II, 636 ve XVII TR 349'daki tam silsilede (`Ebü'l-Faḍl Muḥammed b. el-Ḥüseyn el-ʿAmîd b. Muḥammed`) İbnü'l-‘Amîd'in babasıdır; oğlu Muhammed b. el-Hüseyn bu ‘Amîd nisbesiyle `İbnü'l-‘Amîd` olarak meşhur olmuştur.",
+      "gas": "GAS II, 636; XVII, TR İndeks 349"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "el-Mesâ’ilü't-tabî‘iyye (Meteoroloji & Fizik)",
+      "deger": "Bağdat Methaf 594",
+      "ozet": "‘Adudüddevle'nin sorularına yanıt olarak yakın etkin neden (*el-‘illetü'l-fâ‘iletü'l-karîbe*) ile ilâhî iradeyi (*el-‘illetü'l-kusvâ*) ayırdı; kar, dolu, şimşek, gök gürültüsü, rüzgâr, Hindistan–Mısır yağış rejimi ve yeraltı sularını açıkladı.",
+      "gas": "GAS VII, 278–283"
+    },
+    {
+      "baslik": "Fennî Nesir (*et-Taṣnî‘*) Akımının Kurucusu",
+      "deger": "‘Abdülhamîd–İbnü'l-‘Amîd Çizgisi",
+      "ozet": "[[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte Bağdat kaleminden İran saraylarına yayılan kafiyeli ve figürlü fennî nesir akımının ilk temsilcisi sayıldı; *Yetîme* III, 158'de risale sanatının onunla zirveye ulaştığı/sona erdiği kaydedildi.",
+      "gas": "GAS XVI, 397 (TR 358), 404 (TR 364)"
+    },
+    {
+      "baslik": "Rey Astronomi Rasatları ve Öklid Himayesi",
+      "deger": "H. 349 / 960",
+      "ozet": "Rey'de astronomik gözlemler yaptı, H. 349 Şa‘bân'ın ikinci cumartesi günü öğle güneşi yüksekliğini ölçtürdü; ayrıca Ebû Yûsuf er-Râzî'ye Öklid'in *Elementler* 10. kitabını şerh etme talimatı verdi.",
+      "gas": "GAS V, 300; VII, 278, 283"
+    },
+    {
+      "baslik": "Jeoloji & Atmosfer Fiziği Risaleleri",
+      "deger": "Leiden Or. 184/6 · Tahdîd 48",
+      "ozet": "Atmosferde görünen kızıllık üzerine *R. Fi'l-Humreti'l-hâdise fi'l-cev* risalesini yazdı; jeoloji içerikli *K. fî Binâ’i'l-müdun* eseri [[el-biruni|el-Bîrûnî]]'nin *Tahdîd*'inde (s. 48) alıntılandı.",
+      "gas": "GAS VII, 283"
+    }
+  ],
+  "biyografi": [
+    "Tam adı **Ebü'l-Fadl Muhammed b. el-Hüseyn el-‘Amîd b. Muhammed el-Kâtib** olan İbnü'l-‘Amîd (ö. **360/970** [GAS II, 636; VII, 278; XVI, 397] veya **360/971** [GAS V, 300]), Büveyhî hükümdarı **Rüknüddevle**'nin (d. 284/897, ö. 366/976) veziri, kâtib, edîb, şair, astronom, meteorolog, fizikçi ve felsefeci olarak 4./10. yüzyıl İslam bilim ve edebiyat tarihinde müstesna bir konum edinmiştir (GAS II, 636; VII, 278). GAS metinlerinde doğum tarihi ve doğum yeri zikredilmemekte; buna karşılık siyasî ve ilmî etkinliğinin özellikle **İran** coğrafyasında —başta **Rey** ve **Errecân** olmak üzere— ve **Bağdat** ilim-inşâ çevresiyle bağlantılı olarak yoğunlaştığı görülmektedir (GAS II, 485, 595, 636; VII, 278; VIII, 206; XVI, 292, 397).",
+    "Vezirlik görevi sırasında Büveyhî sarayları etrafında güçlü bir ilmî ve edebî himaye halkası oluşturan İbnü'l-‘Amîd, Rey'de bizzat astronomik gözlemler yapmış ve astronomları **H. 349 yılının Şa‘bân ayının ikinci cumartesi gününde** öğle güneşi yüksekliğini ölçmekle görevlendirmiştir ([[el-biruni|el-Bîrûnî]], *Tahdîd*, s. 98, 119; GAS VII, 278). Bilim himayesi matematik alanına da uzanmış; 4./10. yüzyılın ilk yarısında yaşadığı tahmin edilen matematikçi **Ebû Yûsuf Ya‘kûb b. Muhammed er-Râzî**, doğrudan İbnü'l-‘Amîd'in talimatıyla Öklid'in *Elementler* eserinin onuncu kitabını şerh etmiştir (*Tefsîrü'l-makâleti'l-‘âşire li-kitâbi Uklîdis*; GAS V, 300). Ayrıca Büveyhî emîri **‘Adudüddevle**'nin huzurunda gündeme gelen fizikî ve meteorolojik sorular üzerine *er-Resâ’ilü'l-‘Amîdiyye* / *el-Mesâ’ilü't-tabî‘iyye* derlemesinde ayrıntılı bilimsel yanıtlar kaleme almıştır (GAS VII, 278–283).",
+    "İbnü'l-‘Amîd'in edebî ve bürokratik çevresi dönemin en seçkin şair, edîb ve dilcilerini bir araya getirmiştir. Ünlü şair **el-Mütenebbî**, 350/962'de Kûfe'ye ve 351/962–354/965 arasında Bağdat'a geçtikten sonra 354/965 yazında Şiraz'daki ‘Adudüddevle'nin yanına gitmeden önce Güney İran bölgesindeki **Errecân**'a Büveyhî veziri İbnü'l-‘Amîd'in yanına gitmiştir (GAS II, 485). Şair **İbn Nübâte es-Sa‘dî** (327/939–405/1015) de zaman zaman Halep'te Seyfüddevle'nin, İran'da ise İbnü'l-‘Amîd ile [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın yanında yaşamıştır (GAS II, 595). Basralı edîb **Ebû Abdullâh en-Nemerî** (ö. 385/995) Rey'e giderek İbnü'l-‘Amîd tarafından himaye edilmiş (GAS XVI, 292); gramerci, edebiyatçı ve tarihçi **Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî** (ö. 350/961 civarı) ise İbnü'l-‘Amîd'in ailesine katılıp ona hitaben 100 varaklık şiir formunda bir risale yazmış, akrabası **Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî** de (bkz. GAS VI, 207) keza onun hizmetinde bulunmuştur (GAS VIII, 197). Edîb, mantıkçı ve geometrici **Ebû Muhammed ‘Abdürrezzâk b. el-Hüseyn (el-Hasan) el-Bağdâdî** (ö. ~400/1010) ise vezir İbnü'l-‘Amîd'in musahibi olmuş, kendisine [[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin *Mesâlib* (s. 423–427) eserinde yer alan bir risale göndermiş ve hamisi öldükten sonra Horasan'a göç ederek Buhara'ya yerleşmiştir (GAS XVI, PDF 449 / TR 425).",
+    "Eğitim ve devlet bürokrasisi bakımından İbnü'l-‘Amîd'in en önemli halefi **[[es-sahib-b-abbad|es-Sâhib b. Abbâd]]** (324/936 veya 326–385/995) olmuştur: İsmâ‘îl b. Abbâd, babasından ilk derslerini aldıktan sonra **[[ibn-faris|Ahmed b. Fâris]]** ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürdüğü Bağdat'a gitmiş, İbnü'l-‘Amîd'in yanında kâtip olarak çalışmış, ardından Mü’eyyedüddevle'nin kâtibi ve son olarak Vezir İbnü'l-‘Amîd'in halefi olmuştur (GAS VIII, 206). Ayrıca bir öğrencisi H. 347 yılında yaptığı Bağdat gezisinin edebî günlüğünü (*er-Rûznâmece* veya *Rûznâmec*) hocası İbnü'l-‘Amîd için seyahatname biçiminde kaleme almış (GAS XVI, PDF 441 / TR 417); **Kâbûs Veşmgîr**'in de kendisine 4 risale gönderdiği el-Yezdâdî'nin *Kemâlü'l-belâğa* derlemesinden bilinmektedir (GAS XVI, PDF 450 / TR 426). İbnü'l-‘Amîd 360/970'te (GAS V, 300'e göre 360/971'de) vefat ettiğinde, vezirliği oğlu **Ebü'l-Feth ‘Alî b. Muhammed b. el-‘Amîd Zü'l-Kifâyeteyn** (ö. 366/977) devralmıştır (GAS II, 636)."
+  ],
+  "ilmi_sahsiyet": [
+    "Fuat Sezgin, doğa bilimleri yazılarının günümüze ulaşan çok kısıtlı kalıntılarında dahi İbnü'l-‘Amîd'in karşımıza **meteorolog, fizikçi ve felsefeci** olarak çıktığını vurgular (GAS VII, 278). Doğa olaylarını incelerken olguların doğrudan işleyen yakın etkin nedeni (*el-‘illetü'l-fâ‘iletü'l-karîbe*) ile ilâhî irade (*meşî’et Allâh*) olan nihai nedeni (*el-‘illetü'l-kusvâ*) ayırması ve ayrıca maddeyi *el-‘illetü's-sâniye* (ikinci neden) olarak tanımlaması, onun doğa felsefesindeki kavramsal disiplinini gösterir (GAS VII, 279). Hacimlerin sıcaklığa bağlı olarak küçüldüğünü bilmesine karşın bunu bir fizik yasası olarak formüle etmemesi ise Sezgin'in gözlemlediği tarihsel sınır olarak kayda geçirilir (GAS VII, 279).",
+    "Bilimsel yöntem ve kaynak ilişkileri bakımından İbnü'l-‘Amîd, Antik Yunan otoritesi **Aristoteles**'i (*Meteoroloji*) ve **Theophrast**'ı tanımakla birlikte körü körüne takip etmez; bilakis karın oluşumunda su buharı içindeki havanın etkisini hesaba katması, dolunun hem yukarı hem aşağı bölgelerde oluşabileceğini savunması, gök gürültüsünün bulut içindeki hareketten kaynaklandığını ileri sürmesi, rüzgârın maddesinin hava olduğunu savunarak Aristoteles'in kuru *Anathymiasis* kuramını reddetmesi ve Aristoteles'in aksine yeraltı sularının varlığından emin olması bakımından bağımsız bir tutum sergiler (GAS VII, 279–282). Bu noktalarda Sezgin'in tespitine göre İbnü'l-‘Amîd, genel olarak Aristoteles'ten çok **[[el-kindi|el-Kindî]]**'ye daha yakın durmakta, en çok da Theophrast'tan uzaklaşmaktadır (GAS VII, 280–282). Astronomi ve yerbilim alanında ise Rey rasatları, Öklid'in 10. kitabının şerhi için Ebû Yûsuf er-Râzî'yi görevlendirmesi ve [[el-biruni|el-Bîrûnî]] ile Abdurrahmân es-Sûfî'nin eserlerinde referans alınması onun uygulamalı ve kuramsal bilimlerdeki saygınlığını belgeler (GAS V, 300; VII, 278, 283).",
+    "Edebiyat ve bürokrasi tarihinde ise İbnü'l-‘Amîd, 4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp hızla İran'daki emîr saraylarına yayılan, dil figürlerinin ve kafiyeli nesrin yoğun kullanımına dayalı Arapça fennî nesir (*et-taṣnî‘ fi'l-hayâti'l-‘arabiyye*) akımının [[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte ilk temsilcilerinden biridir (GAS XVI, 397). [[es-sealibi|es-Se‘âlibî]]'nin *Yetîme* III, 158'de aktardığı *\"Bu sanatın ‘Abdülhamîd ile başladığı ve İbnü'l-‘Amîd ile sona erdiği\"* yargısı (GAS XVI, 404), her ne kadar Sezgin'in Zekî Mübârek ve Şevkî Dayf'a dayanarak Araplarda risale üslubunun daha önce de bir gelişim geçirdiğini hatırlatmasıyla dengelense de, İbnü'l-‘Amîd'in inşâ sanatındaki kurucu ve doruk konumunu açıkça yansıtır (GAS XVI, 397, 404). Şairlik yönünden ise müstakil bir *Dîvân*'ı bilinmemekle birlikte, seçkin şiir fragmanları antolojilerde yaşatılmıştır (GAS II, 636)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Doğanın Düzenliliği, Çift Nedensellik Kuramı ve Sıcaklık–Hacim İlişkisi",
+      "alt_baslik": "el-‘İlletü'l-fâ‘iletü'l-karîbe, el-‘İlletü'l-kusvâ ve el-‘İlletü's-sâniye Ayrımı",
+      "alan": "Doğa Felsefesi & Fizik",
+      "metin": "‘Adudüddevle'nin huzurunda gündeme gelen fizikî sorulara (*el-mesâ’ilü't-tabî‘iyye*) yanıt verirken İbnü'l-‘Amîd, konuya doğrudan girmeden önce okuruna doğanın düzenliliği hakkında bilinmesi gereken temel ilkeleri açıklar (GAS VII, 278–279; Bağdat Methaf 594, s. 95). Burada iki tür neden bulunduğunu ortaya koyar: Olayların oluşmasına doğrudan etki eden yakın neden olan ***el-‘illetü'l-fâ‘iletü'l-karîbe*** ve Allah'ın iradesini (*meşî’et Allâh*) ifade eden nihai neden olan ***el-‘illetü'l-kusvâ***. Doğa olaylarının etken nedenlerinin **sıcaklık ve soğukluk** olduğunu, bunların ise ancak gerekli **madde ve elementler (*el-‘unsur ve'l-mâdde*)** mevcut olduğunda etki edebileceğini belirtir; yazmanın başka bir yerinde (s. 98) neden ile madde arasında ayrım yaparak maddeyi ***el-‘illetü's-sâniye*** (ikinci neden) olarak tanımlar (GAS VII, 279). Nemli ve kuru buharlaşmanın oluşumunu güneşin yörüngesine ve dünyaya olan konumuna bakarak incelerken, **hacimlerin sıcaklığa bağlı olarak küçüldüğünü** bildiğini gösterir, ancak bunu henüz genel bir fizik yasası olarak formüle etmez (GAS VII, 279).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "el-Mesâ’ilü't-tabî‘iyye (er-Resâ’ilü'l-‘Amîdiyye), Bağdat Methaf 594, s. 94–127 (özellikle s. 95, 98), H. 639; H. Daiber, Ein Kompendium der aristotelischen Meteorologie, Oxford 1975, s. 84–85 (GAS VII, 278–279, 282–283).",
+      "onculler": "Aristoteles'in *Meteoroloji*'si ve doğa felsefesi kavramsallaştırmaları; [[el-kindi|el-Kindî]]'nin astronomik–fiziksel ısı etkileri yaklaşımı (GAS VII, 279, 281).",
+      "ihtiyat_kaydi": "Sezgin, İbnü'l-‘Amîd'in hacimlerin sıcaklığa bağlı olarak küçüldüğünü bildiğini belirtmekle birlikte bunu bir fizik yasası olarak ifade etmediğini özellikle vurgular. Ayrıca güneşin yanı sıra gezegenlerin sıcaklığın oluşturulmasına belli bir katkı sağladığına inanması, modern astrometeoroloji araştırmalarında (J. Röhr, Philologus 83/1928/259–260) ay dışındaki gezegenlerin atmosfere etkisinin sıfır olduğunun tespitiyle dipnotta dengelenir (GAS VII, 279, 282 dn. 1).",
+      "sonraki_etki": "Doğa bilimleri yazılarının günümüze ulaşan az sayıdaki kalıntısından biri olan bu metin H. 639 tarihli Bağdat yazmasında korunmuş ve H. Daiber'in (1975) meteoroloji incelemesiyle modern bilim tarihine kazandırılmıştır (GAS VII, 278, 282–283).",
+      "gas": "GAS VII, 278–279, 282–283"
+    },
+    {
+      "no": 2,
+      "baslik": "Bulut, Yağmur, Çiy, Sağanak, Kar ve Dolu Oluşum Kuramı",
+      "alt_baslik": "Hava Katkılı Kar Açıklaması, Antiperistasis ve Alçak/Yüksek Bölgelerde Dolu",
+      "alan": "Meteoroloji",
+      "metin": "İlkbahar ve sonbaharda bulutların, şimşeğin ve gök gürültüsünün neden daha sık oluştuğu sorusunu yanıtlamak için İbnü'l-‘Amîd bulut, yağmur, çiy, sağanak, kar ve dolunun nedenlerini açığa kavuşturur (GAS VII, 278–280). **Kar oluşumu** hakkında yazmada (s. 96) şu dikkat çekici tarifi verir: *\"Soğuğun etkisiyle donan buharlaşma maddesinin (bulutun) neminde hâlâ hava bulunması ve bunun topaklaşmamış olması hâlinde donmuş madde kara dönüşür.\"* Böylece Aristoteles gibi (*Meteorol.* 347 b, 23) karı yalnızca bulutun donması olarak tanımlamakla yetinmez, soğumanın yanı sıra **su buharı maddesinin içinde bulunan havanın da** etkisini hesaba katar; Sezgin bunun bir ölçüde **Theophrast**'ın iki açıklamasının ikincisini (Rampur 2367, 140) hatırlattığını kaydeder (GAS VII, 279). **Dolu oluşumu**nda ise donan maddenin, nemli maddenin donmasının ardından bulutu terk edip çevredeki kuru buharlaşmadan terk etme sırasında ya da yolda kurtulması hâlinde doluya dönüştüğünü belirtir (yazma, s. 96); bu açıklama [[el-kindi|el-Kindî]]'yi ve daha az ölçüde Theophrast'ı hatırlatır. Ardından kışın niçin dolu yağmadığı sorusunu tartışarak Aristoteles'in seleflerine yaptığı kısa göndermeler ışığında savunulamaz hipotezlere bağlı kalanların görüşlerini çürütür, ***Antiperistasis*** ilkesini ayrıntılı biçimde açıklar ve hem **yukarı hem aşağı bölgelerde** dolu oluşmasının mümkün olduğunu savunarak dolunun yalnızca aşağı bölgelerde oluşabileceğini söyleyen Aristoteles'ten ayrılır (GAS VII, 279–280).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "el-Mesâ’ilü't-tabî‘iyye (Bağdat Methaf 594, s. 96); Aristoteles, Meteorol. 347 b, 23 (Strohm trc. 27); Theophrast, Rampur 2367, s. 140 ve Steinmetz, s. 191 (GAS VII, 279–280).",
+      "onculler": "Aristoteles'in *Meteoroloji*'si, Theophrast'ın kar ve dolu açıklamaları ve [[el-kindi|el-Kindî]]'nin dolu kuramı (GAS VII, 279–280).",
+      "ihtiyat_kaydi": "GAS VII, 279 dn. 1'de yazma sayfası referansı metinde OCR ile `'z Yazma, s. 96'` biçiminde dipnot içine karışmış olarak görülmektedir; dolunun oluşum mekanizması ve *Antiperistasis* açıklaması ise Bağdat Methaf 594 yazmasının bu bölümüne dayanmaktadır (GAS VII, 279–280).",
+      "sonraki_etki": "Kar oluşumuna havanın dahil edilmesi ve dolunun hem yukarı hem aşağı bölgelerde oluşabileceğinin kabul edilmesi, Arap meteorolojisinde Aristoteles şerhçiliğinin ötesine geçen erken eleştirel adımlar arasında belgelenmiştir (GAS VII, 279–280).",
+      "gas": "GAS VII, 278–280"
+    },
+    {
+      "no": 3,
+      "baslik": "Şimşek, Gök Gürültüsü, Algılanma Farkı ve Atmosfer Kızıllığı",
+      "alt_baslik": "Bulut İçi Hareket Kuramı ve Leiden Or. 184/6 Risalesi",
+      "alan": "Meteoroloji & Atmosfer Fiziği",
+      "metin": "Maddesi (*‘unsur*) kuru buharlaşmalardan (metinde parantez içinde `el-buhâru'r-raṭb` geçer) oluştuğu belirtilen beş olaydan —rüzgâr, şimşek, gök gürültüsü, yıldırım ve deprem— yalnızca şimşek ve gök gürültüsünü inceleyen İbnü'l-‘Amîd (yazma, s. 99), genel sınıflamada Aristoteles'e bağlı kalsa da açıklama mekanizmasında ondan uzaklaşır (GAS VII, 280). Ona göre: *\"Bulut soğukluk tarafından sıkıştırıldığında yoğuşur, dumana benzer buharlaşma bulutun içinde var olmaya devam ederse, bundan dolayı bir hareket, sonra da bir alevlenme ve bunun sonucu olarak bir ses oluşur. Bu ses çok şiddetli hâle gelir ve ateş bulutun nemli bölümlerini aşarsa —maddenin miktarına, bulutun yoğuşmasına, kuru ve nemli kısımların ateşe ya da suya ne ölçüde dönüştüğüne bağlı olarak— ve bu madde buluttan ayrılmaya çalıştığında yanarsa, o zaman oluşan görsel ve işitsel olaylar gök gürültüsü ve şimşektir.\"* Gök gürültüsünü buluttan serbest kalan kuru buharlaşmanın etrafını saran bulutlara çarpmasına bağlayan Aristoteles'ten (GAS VII, 251) farklı olarak İbnü'l-‘Amîd onu **bulutun içinde oluşan hareketten** türetir ve bu alanda [[el-kindi|el-Kindî]]'ye Aristoteles'ten daha yakın durup en çok Theophrast'tan uzaklaşır (GAS VII, 280). Ayrıca gök gürültüsü ile şimşeğin ilke olarak birlikte oluştuğunu, ancak **muhtemelen gök gürültüsünün önce oluştuğunu** belirterek Aristoteles'in (*Meteorol.* 369 b, 9) mutlak saydığı nedene olasılık sınırı getirir. Buna ek olarak atmosferde görünen kızıllık üzerine müstakil ***R. Fi'l-Humreti'l-hâdise fi'l-cev*** risalesini telif etmiştir (GAS VII, 283).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "el-Mesâ’ilü't-tabî‘iyye (Bağdat Methaf 594, s. 99); R. Fi'l-Humreti'l-hâdise fi'l-cev, Leiden, Or. 184/6 (vr. 37a–41b, H. 514, bkz. Voorh., 296); H. Daiber, a.g.e., s. 87–88 (GAS VII, 280, 283).",
+      "onculler": "Aristoteles (*Meteorol.* 369 b satır 9; Strohm trc. 72, şerh 201), Theophrast ve [[el-kindi|el-Kindî]]'nin gök gürültüsü–şimşek açıklamaları (GAS VII, 280).",
+      "ihtiyat_kaydi": "GAS VII, 280'de 'kuru buharlaşmalardan' ifadesinin hemen yanında parantez içinde Arapça karşılık olarak `el-buhâru'r-raṭb` (sözlük anlamıyla nemli buharlaşma) yazımı görülmektedir; bu aktarım metindeki şekliyle korunmuştur. Ayrıca Sezgin, gök gürültüsünün bulut içi hareketten türetilmesi noktasında Aristoteles'ten ayrılmanın 'çok da önemli sayılamayacak' bir fark olduğunu not eder (GAS VII, 280).",
+      "sonraki_etki": "Atmosferdeki optik ve meteorolojik olgulara dair *R. Fi'l-Humreti'l-hâdise fi'l-cev* risalesi H. 514 tarihli Leiden Or. 184/6 yazmasında müstakil bir metin olarak muhafaza edilmiştir (GAS VII, 283).",
+      "gas": "GAS VII, 280, 283"
+    },
+    {
+      "no": 4,
+      "baslik": "Rüzgâr Kuramı, Atmosfer Sirkülasyonu, Bölgesel İklim (Mısır–Hindistan) ve Yeraltı Suları",
+      "alt_baslik": "Hava Maddeli Rüzgâr Tezinin Savunulması ve Muson Yağışlarının Fizikî İzahı",
+      "alan": "Meteoroloji & Klimatoloji",
+      "metin": "Mısır'da niçin çok az, Hindistan'da ise özellikle yazın niçin çok fazla yağmur yağdığı sorularını çözerken İbnü'l-‘Amîd rüzgârların oluşumunu ele alır ve doğrudan–dolaylı biçimde [[el-kindi|el-Kindî]]'nin rüzgâr öğretisinin etkisinde kalarak Aristoteles'e karşı çıkar (GAS VII, 280–281; el-Kindî'nin *el-İbâne ‘an sebebi kılleti'l-emtâr bi-nâhiyeti Mısr ...* başlığını hatırlatır, bkz. GAS VII, 259). İbnü'l-‘Amîd'e göre **rüzgârın maddesi hava**dır; güneşin yörüngesinin dünyaya fiziki etkisi ve diğer gezegenlerin küçük ek katkısıyla (yazma, s. 111–115) atmosfer içinde genel bir sirkülasyon oluşur. Ancak el-Kindî'nin dinamik ilkesini (GAS VII, 245) açıkça uygulamak yerine, güneşin etkisiyle yükselen buharlaşma maddesinin atmosfer hacmini artırmasını dolaşımın doğrudan nedeni olarak öne çıkarır; böylece Aristoteles'in akan havanın değil kuru *Anathymiasis*'in rüzgâr maddesi olduğu görüşü onun açıklamasında geçerliliğini yitirir (GAS VII, 281). Yağış azlığını veya fazlalığını, çıkan buharların ilgili bölgeye akması ile ya ters yöndeki hava akımlarından ya da dağların bunları tutmasından kaynaklanan sıcaklık farkına bağlar. Mısır'ın yağmur koşullarının elverişsizliğinde el-Kindî'ye bağlı kalırken, ters örnek olarak **Hindistan**'ı ekler: Hindistan ekvatora yakınlığı ve etrafını saran denizler sebebiyle güneyden büyük su buharı akımlarına maruz kalır; bunlar özellikle **yazın**, güneş dünyanın kuzey kısmında bulunup havayı güneye doğru akıttığında kuzeyden esen ters rüzgârlarla sert biçimde çarpışır (yazma, s. 115; GAS VII, 281–282). Adalarda niçin bol tatlı su kaynağı bulunduğu sorusunda ise **Aristoteles'in tersine yeraltı sularının varlığından emin olması** özellikle dikkat çeker (GAS VII, 282).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "el-Mesâ’ilü't-tabî‘iyye (Bağdat Methaf 594, s. 111–115); el-Kindî'nin rüzgâr ve Mısır yağmurları öğretisi (GAS VII, 245, 259; J. Röhr, Philologus 83/1928/259–260) (GAS VII, 280–282).",
+      "onculler": "[[el-kindi|el-Kindî]]'nin rüzgâr öğretisi ve Mısır'daki yağmur azlığı risalesi (*el-İbâne ‘an sebebi kılleti'l-emtâr bi-nâhiyeti Mısr*); Aristoteles'in kuru *Anathymiasis* ve yeraltı suyu görüşleri (GAS VII, 280–282).",
+      "ihtiyat_kaydi": "Sezgin, İbnü'l-‘Amîd'in genel atmosfer sirkülasyonu ilkesini esas almakla birlikte el-Kindî'nin dinamik ilkesini açık biçimde uygulamadığını ve sirkülasyonun doğrudan nedeni olarak buharlaşmanın atmosfer hacmini artırmasının havanın hacminin genişlemesine göre daha büyük rol oynadığı izleniminin oluştuğunu kaydeder; ayrıca gezegenlerin atmosfere ısı katkısı inancı 19. yy. ölçümleri ışığında J. Röhr tarafından reddedilir (GAS VII, 281–282).",
+      "sonraki_etki": "Mısır örneğine Hindistan'ın yaz muson yağışlarını eklemesi ve yeraltı sularının varlığını kesin kabul etmesi, İslam meteoroloji ve klimatoloji literatüründe yerel coğrafi gözlemleri fiziksel sirkülasyon modeliyle birleştiren özgün bir katkı olarak yerini almıştır (GAS VII, 281–282).",
+      "gas": "GAS VII, 280–282"
+    },
+    {
+      "no": 5,
+      "baslik": "Rey Astronomi Rasatları, Öklid Himayesi ve *K. fî Binâ’i'l-müdun* (Jeoloji)",
+      "alt_baslik": "H. 349 Öğle Güneşi Yüksekliği Ölçümü, el-Bîrûnî ve Abdurrahmân es-Sûfî Göndermeleri",
+      "alan": "Astronomi, Matematik & Jeoloji",
+      "metin": "İbnü'l-‘Amîd yalnızca teorik fizik ve meteoroloji yazarlığıyla değil, uygulamalı astronomi ve jeoloji çalışmalarıyla da bilim tarihinde yer alır (GAS II, 636; V, 300; VII, 278, 283). **[[el-biruni|el-Bîrûnî]]**'nin *Tahdîd* (s. 98) adlı eserinde bildirdiğine göre İbnü'l-‘Amîd **Rey**'de astronomik gözlemler yapmış ve astronomları **H. 349 yılının Şa‘bân ayının ikinci cumartesi gününde** öğle güneşi yüksekliğini ölçmekle görevlendirmiştir (*Tahdîd*, s. 119; GAS VII, 278). Ayrıca **el-Bîrûnî** (*Tahdîd*, s. 58, 60; *Kânûn*, s. 364) ve **‘Abdurrahmân es-Sûfî** (*Suveru'l-kevâkib*, s. 8, 17) kendisine başka göndermelerde bulunmaktadır (GAS VII, 283). Yerbilim alanında kaleme aldığı jeoloji içerikli ***K. fî Binâ’i'l-müdun*** adlı kitabı da el-Bîrûnî tarafından *Tahdîd* s. 48'de alıntılanmıştır (GAS VII, 283; Dizin TR 398). Matematik tarihinde ise **Ebû Yûsuf Ya‘kûb b. Muhammed er-Râzî**, İbnü'l-‘Amîd'in (ö. 360/971) talimatıyla Öklid'in *Elementler* eserinin 10. kitabını şerh etmiştir (GAS V, 300).",
+      "dayanak_turu": "İktibas & Biyobibliyografik Kayıt",
+      "dayanak": "el-Bîrûnî, Tahdîd, s. 48, 58, 60, 98, 119; el-Bîrûnî, Kânûn, s. 364; Abdurrahmân es-Sûfî, Suveru'l-kevâkib, s. 8, 17; İbnü'n-Nedîm, s. 281; Kıftî, Hukemâ’, s. 64; A. Sayılı, Observatory, s. 103–104 (GAS V, 300; VII, 278, 282–283).",
+      "onculler": "Öklid'in *Elementler* X. kitabı geleneği ve 4./10. yüzyıl İran–Irak astronomi rasat uygulamaları (GAS V, 300; VII, 278).",
+      "ihtiyat_kaydi": "GAS II, 636'da 'astronomdu (bkz. GAS VI ve Edeb Literatürü bölümü)' denilmesine rağmen tarama dosyasında GAS VI'dan doğrudan sayfa yer almamaktadır; ayrıca GAS V, 300'de ölüm yılı diğer ciltlerdeki 360/970'ten farklı olarak 360/971 şeklinde verilir ve Ebû Yûsuf er-Râzî'nin 4./10. yy.'ın ilk yarısında yaşamış olabileceği 'muhtemelen' kaydıyla belirtilir.",
+      "sonraki_etki": "Rey'deki H. 349 güneş yüksekliği gözlemleri ve jeoloji içerikli *K. fî Binâ’i'l-müdun* eseri [[el-biruni|el-Bîrûnî]]'nin *Tahdîd* ve *Kânûn* kitaplarında, astronomi atıfları ise es-Sûfî'nin *Suveru'l-kevâkib*'inde kalıcı ilmî referanslara dönüşmüştür (GAS VII, 278, 283).",
+      "gas": "GAS II, 636; V, 300; VII, 278, 283"
+    },
+    {
+      "no": 6,
+      "baslik": "Arapça Fennî Nesir (*et-Taṣnî‘*) Akımı, *Resâ’il* ve Şiir Mirası",
+      "alt_baslik": "‘Abdülhamîd el-Kâtib'den İbnü'l-‘Amîd'e İnşâ Üslubu ve Şiir Fragmanları",
+      "alan": "İnşâ, Belâgat & Şiir",
+      "metin": "4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp İran'daki emîrlerin saraylarına hızla ulaşan, dil figürlerinin ve kafiyeli nesrin yoğun olarak kullanıldığı Arapça fennî nesir (*et-taṣnî‘ fi'l-hayâti'l-‘arabiyye*, Şevkî Dayf) akımının ilk temsilcileri **İbnü'l-‘Amîd** (ö. 360/970) ve **[[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]]**dir (ö. 384/994) (GAS XVI, 397). Klasik edebî geleneğin (*Yetîme* III, 158) nakline göre risale sanatının **‘Abdülhamîd el-Kâtib** ile başlayıp **İbnü'l-‘Amîd** ile sona erdiği/olgunlaştığı söylenir (GAS XVI, 404). Şiir sahasında ise müstakil bir *Dîvân*'ı hakkında bilgiye ulaşılamamakla birlikte, şiir fragmanları *Yetîme* (III, 158–185), *el-Müntehabü'l-Mîkâlî*, *el-Husrî*, *ed-Dürrü'l-ferîd* ve *Me‘âhidü't-tensîs* (II, 115–124) gibi kaynaklarda korunmuştur (GAS II, 636). Ayrıca GAS XVII İndekslerinde *K. el-Müzehheb fi'l-belâğât* ile *... mine'r-Rey*, *... ba‘di ashâbihî* ve *... vasfe's-sülûc ve'l-emtâr* gibi münferit risale kayıtları dizinlenmiştir (GAS XVII, PDF 383–384, 427).",
+      "dayanak_turu": "İktibas & Biyobibliyografik Kayıt",
+      "dayanak": "es-Se‘âlibî, Yetîme III, 158–185; el-Müntehabü'l-Mîkâlî vr. 96a, 137b [OCR: 137°], 199a, 207b [OCR: 207°]; Husrî, bkz. indeks; ed-Dürrü'l-ferîd I, 2, s. 169 ve II, vr. 8a, 131a, 132a, 134a, 248a; Me‘âhidü't-tensîs II, 115–124; GAS XVI, 397, 404, 455–458; XVII, PDF 383–384, 427.",
+      "onculler": "‘Abdülhamîd el-Kâtib'in kurduğu risale geleneği ve Bağdat inşâ kaleminin önceki nesir gelişimi (Z. Mübârek, *en-Nesrü'l-fennî* I, 60; Ş. Dayf, *el-Fen ve mezâhibuhû*, s. 120; GAS XVI, 397, 404).",
+      "ihtiyat_kaydi": "Fuat Sezgin, *Yetîme* III, 158'deki '‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği' görüşünü mutlaklaştırmaz; Z. Mübârek ve Ş. Dayf'a dayanarak risale üslubunun Araplarda daha önce de bir gelişme gösterdiği görüşünün doğru göründüğünü belirtir (GAS XVI, 404). Ayrıca GAS XVI, 455–458 gövde sayfaları taramada yer almadığı için *K. el-Müzehheb fi'l-belâğât* ve münferit risalelerin yazma/neşir durumu yalnız dizin kayıtlarıyla sınırlıdır.",
+      "sonraki_etki": "Bağdat kaleminden İran'daki emîr saraylarına uzanan fennî nesir akımı, öğrencisi ve halefi [[es-sahib-b-abbad|es-Sâhib b. Abbâd]] ile Ebû Bekr el-Hârizmî gibi İran ve Büveyhî çevresi münşîleri üzerinden devam etmiştir (GAS II, 636; VIII, 206; XVI, 397, 448).",
+      "gas": "GAS II, 636; VIII, 206; XVI, 397, 404, 455–458; XVII, PDF 383–384, 427"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Doğa Nedenselliği (Fizikî ve İlâhî Nedenler)",
+      "oncul": "Aristotelesçi doğa felsefesindeki genel neden-madde şeması",
+      "katki": "Doğrudan etken yakın neden (*el-‘illetü'l-fâ‘iletü'l-karîbe*), nihai neden/Allah'ın iradesi (*el-‘illetü'l-kusvâ*) ve madde (*el-‘illetü's-sâniye*) arasında açık üçlü ayrım yapması",
+      "sonraki": "Bağdat Methaf 594 yazmasında korunarak H. Daiber (1975) incelemesinde erken İslam meteorolojisi kuramının temel metinlerinden biri olarak incelenmesi",
+      "gas": "GAS VII, 279, 282–283"
+    },
+    {
+      "konu": "Kar, Dolu, Gök Gürültüsü & Rüzgâr Kuramları",
+      "oncul": "Aristoteles (*Meteoroloji*): kar = sadece bulutun donması; dolu = sadece aşağı bölgede; gök gürültüsü = kuru buharlaşmanın bulutlara çarpması; rüzgâr = kuru *Anathymiasis*",
+      "katki": "[[el-kindi|el-Kindî]] çizgisine yaklaşarak rüzgârın maddesinin hava olduğunu savunması, kar oluşumunda havanın etkisini hesaba katması, doluyu hem yukarı hem aşağı bölgede mümkün görmesi ve gök gürültüsünü bulut içi hareketten türetmesi",
+      "sonraki": "Aristoteles'e karşı [[el-kindi|el-Kindî]] yönelimli bağımsız Arap meteoroloji çizgisinin sürdürülmesi (GAS VII, 280–281)",
+      "gas": "GAS VII, 279–281"
+    },
+    {
+      "konu": "İklim Sirkülasyonu ve Yeraltı Suları",
+      "oncul": "[[el-kindi|el-Kindî]]'nin Mısır yağış azlığı açıklaması ve Aristoteles'in yeraltı sularına ilişkin sınırlayıcı yaklaşımı",
+      "katki": "Mısır'a karşı Hindistan'ın yaz musonlarını ekvator/deniz nemi ve kuzey rüzgârı çarpışmasıyla açıklaması; adalardaki tatlı su kaynakları bağlamında Aristoteles'in tersine yeraltı sularının varlığını kesin kabul etmesi",
+      "sonraki": "İklim ve hidroloji sorularının coğrafi-fiziksel nedenlerle açıklanması (GAS VII, 281–282)",
+      "gas": "GAS VII, 281–282"
+    },
+    {
+      "konu": "Arapça Fennî Nesir (*et-Taṣnî‘*)",
+      "oncul": "‘Abdülhamîd el-Kâtib'in kurduğu erken dönem risale ve kitabet üslubu",
+      "katki": "[[ebu-ishak-es-sabi|Ebû İshâk es-Sâbi’]] ile birlikte 4./10. yy. ikinci yarısında dil figürleri ve kafiyeli nesri (seci) öne çıkaran *et-taṣnî‘* akımını Bağdat'tan İran saraylarına taşıması",
+      "sonraki": "Öğrencisi ve halefi [[es-sahib-b-abbad|es-Sâhib b. Abbâd]] ve sonraki İran/Horasan inşâ kalemleri; *Yetîme* III, 158 değerlendirmesi",
+      "gas": "GAS XVI, 397 (TR 358), 404 (TR 364)"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-kindi",
+      "ad": "el-Kindî",
+      "tur": "Fikrî Öncül & Etki Kaynağı",
+      "kategori": "oncul",
+      "alan": "Meteoroloji & Doğa Felsefesi",
+      "ozet": "İbnü'l-‘Amîd; dolu oluşumu, şimşek ve gök gürültüsü, rüzgârların oluşumu (havanın rüzgâr maddesi olması), gezegenlerin sıcaklığa küçük ek katkısı ve Mısır'da yağmur azlığının sebebi konularında Aristoteles'ten uzaklaşıp doğrudan ve dolaylı olarak el-Kindî'nin görüşlerini takip etmiştir.",
+      "gas": "GAS VII, 279–282"
+    },
+    {
+      "hedef": "es-sahib-b-abbad",
+      "ad": "es-Sâhib b. Abbâd (324/936 veya 326–385/995)",
+      "tur": "Öğrenci, Kâtip & Vezirlik Halefi",
+      "kategori": "aile-ogrenci",
+      "alan": "Edebiyat, İnşâ & Devlet Yönetimi",
+      "ozet": "İlk derslerini babasından aldıktan sonra Bağdat'ta Ahmed b. Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürmüş, İbnü'l-‘Amîd'in yanında kâtip olarak çalışmış, ardından Mü’eyyedüddevle'nin kâtibi ve son olarak Vezir İbnü'l-‘Amîd'in halefi olmuştur. İbn Nübâte es-Sa‘dî İran'da her ikisinin yanında yaşamıştır.",
+      "gas": "GAS II, 595; VIII, 206"
+    },
+    {
+      "hedef": "el-biruni",
+      "ad": "el-Bîrûnî",
+      "tur": "Bilimsel Aktarıcı & İktibas Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Astronomi & Jeoloji",
+      "ozet": "*Tahdîd* (s. 48, 58, 60, 98, 119) ve *Kânûn* (s. 364) eserlerinde İbnü'l-‘Amîd'in Rey'deki astronomi gözlemlerini, H. 349 Şa‘bân'ın ikinci cumartesi günündeki öğle güneşi yüksekliği ölçümünü ve jeoloji içerikli *K. fî Binâ’i'l-müdun* kitabını alıntılayıp aktarmıştır.",
+      "gas": "GAS VII, 278, 283"
+    },
+    {
+      "hedef": "ebu-ishak-es-sabi",
+      "ad": "Ebû İshâk es-Sâbi’ (ö. 384/994)",
+      "tur": "Paralel Kurucu & Çağdaş",
+      "kategori": "cagdas",
+      "alan": "Fennî Nesir (İnşâ)",
+      "ozet": "4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp hızla İran'daki emîr saraylarına ulaşan dil figürlü ve kafiyeli Arapça fennî nesir (*et-taṣnî‘*) akımının İbnü'l-‘Amîd ile birlikte ilk iki temsilcisinden biridir.",
+      "gas": "GAS XVI, 397 (TR 358)"
+    },
+    {
+      "hedef": "es-sealibi",
+      "ad": "es-Se‘âlibî",
+      "tur": "Biyografi, Şiir & Üslup Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Şiir & İnşâ Tarihi",
+      "ozet": "*Yetîme* (III, 158–185) adlı eserinde İbnü'l-‘Amîd'in şiir fragmanlarını muhafaza etmiş ve risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği değerlendirmesini nakletmiştir (III, 158).",
+      "gas": "GAS II, 636; XVI, 404 (TR 364)"
+    },
+    {
+      "hedef": "ibn-faris",
+      "ad": "Ahmed b. Fâris",
+      "tur": "Ortak Hoca (es-Sâhib b. Abbâd Çevresi)",
+      "kategori": "cagdas",
+      "alan": "Filoloji & Edebiyat",
+      "ozet": "es-Sâhib b. Abbâd, Bağdat'ta öğrenimini Ahmed b. Fâris ile Ebü'l-Fadl İbnü'l-‘Amîd'in yanında sürdürmüştür.",
+      "gas": "GAS VIII, 206"
+    },
+    {
+      "hedef": "ebu-hayyan-et-tevhidi",
+      "ad": "Ebû Hayyân et-Tevhîdî",
+      "tur": "Mektup Aktarıcı Kaynak",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat & Tarih",
+      "ozet": "*Mesâlib* (s. 423–427) adlı eserinde, İbnü'l-‘Amîd'in musahibi Ebû Muhammed Abdürrezzâk el-Bağdâdî'nin İbnü'l-‘Amîd'e gönderdiği risaleyi aktarmıştır.",
+      "gas": "GAS XVI, PDF 449 (TR 425)"
+    },
+    {
+      "hedef": "ebul-feth-ibnul-amid",
+      "ad": "Ebü'l-Feth ‘Alî b. Muhammed b. el-‘Amîd Zü'l-Kifâyeteyn (ö. 366/977)",
+      "tur": "Oğlu & Vezirlik Halefi",
+      "kategori": "aile-ogrenci",
+      "alan": "Devlet Yönetimi & Şiir",
+      "ozet": "Ebü'l-Fadl İbnü'l-‘Amîd'in vefatı üzerine vezirliği devralan oğludur; beyitleri *Yetîme* III, 185–192, Yâkût *İrşâd* V, 347–375, Safedî *Nekt* 215–217 ve *Me‘âhidü't-tensîs* II, 124–128'de yer alır.",
+      "gas": "GAS II, 636"
+    },
+    {
+      "hedef": "ruknuddevle",
+      "ad": "Rüknüddevle (Büveyhî Hükümdarı, 284/897–366/976)",
+      "tur": "Hami & Büveyhî Hükümdarı",
+      "kategori": "cagdas",
+      "alan": "Devlet Yönetimi",
+      "ozet": "İbnü'l-‘Amîd'in vezirlik yaptığı Büveyhî hükümdarıdır.",
+      "gas": "GAS II, 636; VII, 278"
+    },
+    {
+      "hedef": "adududdevle",
+      "ad": "‘Adudüddevle (Büveyhî Emîri)",
+      "tur": "Bilimsel Soru Muhatabı & Büveyhî Emîri",
+      "kategori": "cagdas",
+      "alan": "Meteoroloji & Fizik",
+      "ozet": "Huzurunda gündeme gelen fizikî ve meteorolojik soruları (*el-mesâ’ilü't-tabî‘iyye*) yöneltmiş, İbnü'l-‘Amîd bu soruları *er-Resâ’ilü'l-‘Amîdiyye* derlemesinde ayrıntılı olarak yanıtlamıştır.",
+      "gas": "GAS II, 485; VII, 278, 282"
+    },
+    {
+      "hedef": "aristoteles",
+      "ad": "Aristoteles",
+      "tur": "Antik Öncül & Tenkit Edilen Otorite",
+      "kategori": "polemik",
+      "alan": "Meteoroloji & Doğa Felsefesi",
+      "ozet": "İbnü'l-‘Amîd kuru buharlaşmadan doğan olayların genel sınıflandırılmasında Aristoteles'e bağlı kalsa da kar, dolu (aşağı ve yukarı bölgeler), şimşek–gök gürültüsü, rüzgâr maddesi (hava vs. kuru *Anathymiasis*) ve yeraltı sularının varlığı konularında ondan ayrılıp karşı çıkmıştır.",
+      "gas": "GAS VII, 279–282"
+    },
+    {
+      "hedef": "theophrast",
+      "ad": "Theophrast",
+      "tur": "Antik Öncül & Karşılaştırma Noktası",
+      "kategori": "oncul",
+      "alan": "Meteoroloji",
+      "ozet": "İbnü'l-‘Amîd'in kar ve dolu oluşumu açıklamaları bir ölçüde Theophrast'ı hatırlatırken, şimşek ve gök gürültüsü konusunda en çok Theophrast'tan uzaklaştığı Sezgin tarafından tespit edilir.",
+      "gas": "GAS VII, 279–280"
+    },
+    {
+      "hedef": "abdulhamid-el-katib",
+      "ad": "‘Abdülhamîd el-Kâtib",
+      "tur": "İnşâ Geleneğinin Başlatıcısı",
+      "kategori": "oncul",
+      "alan": "İnşâ & Risale Üslubu",
+      "ozet": "*Yetîme* III, 158'deki geleneksel değerlendirmeye göre Arapça risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği söylenir.",
+      "gas": "GAS XVI, 404 (TR 364)"
+    },
+    {
+      "hedef": "el-mutenebbi",
+      "ad": "el-Mütenebbî (ö. 354/965)",
+      "tur": "Ziyaretçi Şair",
+      "kategori": "cagdas",
+      "alan": "Şiir",
+      "ozet": "351/962–354/965 yılları arasındaki Bağdat ikametinin ardından Güney İran bölgesindeki Errecân'a Büveyhî veziri İbnü'l-‘Amîd'in yanına, oradan da 354/965 yazında Şiraz'a ‘Adudüddevle'nin yanına gitmiştir.",
+      "gas": "GAS II, 485"
+    },
+    {
+      "hedef": "ibn-nubate-es-sadi",
+      "ad": "İbn Nübâte es-Sa‘dî (327/939–405/1015)",
+      "tur": "Himaye Edilen Şair",
+      "kategori": "cagdas",
+      "alan": "Şiir",
+      "ozet": "Bağdat doğumlu şair zaman zaman Halep'te Seyfüddevle'nin yanında, İran'da ise İbnü'l-‘Amîd ve es-Sâhib b. Abbâd'ın yanında yaşamıştır.",
+      "gas": "GAS II, 595"
+    },
+    {
+      "hedef": "ebu-yusuf-er-razi",
+      "ad": "Ebû Yûsuf Ya‘kûb b. Muhammed er-Râzî",
+      "tur": "Himaye Edilen Matematikçi",
+      "kategori": "cagdas",
+      "alan": "Matematik & Geometri",
+      "ozet": "Muhtemelen 4./10. yüzyılın ilk yarısında yaşamış matematikçi; İbnü'l-‘Amîd'in talimatıyla Öklid'in *Elementler* eserinin 10. kitabını şerh etmiştir (*Tefsîrü'l-makâleti'l-‘âşire li-kitâbi Uklîdis*).",
+      "gas": "GAS V, 300"
+    },
+    {
+      "hedef": "abdurrahman-es-sufi",
+      "ad": "‘Abdurrahmân es-Sûfî",
+      "tur": "Çağdaş Astronom & Aktarıcı",
+      "kategori": "cagdas",
+      "alan": "Astronomi",
+      "ozet": "*Suveru'l-kevâkib* (s. 8, 17) adlı eserinde İbnü'l-‘Amîd'e göndermelerde bulunmuştur.",
+      "gas": "GAS VII, 283"
+    },
+    {
+      "hedef": "ibn-semeke-el-kummi",
+      "ad": "Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî (ö. ~350/961)",
+      "tur": "Ailesine Katılan Gramerci & Muhatap",
+      "kategori": "cagdas",
+      "alan": "Dilbilgisi & Edebiyat",
+      "ozet": "Döneminin öne çıkan gramer bilimcilerinden ve edebiyatçılarından olup İbnü'l-‘Amîd'in ailesine katıldığı rivayet edilir ve ona yönelik 100 varaklık şiir formunda bir *Risâle* kaleme almıştır.",
+      "gas": "GAS VIII, 197"
+    },
+    {
+      "hedef": "muhammed-b-ali-b-semeke",
+      "ad": "Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî",
+      "tur": "Hizmetindeki Bilgin",
+      "kategori": "cagdas",
+      "alan": "Astronomi, Edebiyat & Tarih",
+      "ozet": "Ahmed b. İbrâhîm b. Semeke el-Kummî'nin akrabasıdır; o da (bkz. GAS VI, 207) İbnü'l-‘Amîd'in hizmetindedir.",
+      "gas": "GAS VIII, 197 (atıf: GAS VI, 207)"
+    },
+    {
+      "hedef": "en-nemeri",
+      "ad": "Ebû Abdullâh el-Hüseyn b. Alî en-Nemerî (ö. 385/995)",
+      "tur": "Rey'de Himaye Edilen Edîb",
+      "kategori": "cagdas",
+      "alan": "Edebiyat & Filoloji",
+      "ozet": "Basralı olup daha sonra Rey'e gitmiş ve burada İbnü'l-‘Amîd tarafından himaye edilmiştir.",
+      "gas": "GAS XVI, 292"
+    },
+    {
+      "hedef": "abdurrezzak-el-bagdadi",
+      "ad": "Ebû Muhammed ‘Abdürrezzâk b. el-Hüseyn (el-Hasan) el-Bağdâdî (ö. ~400/1010)",
+      "tur": "Musahib & Mektup Göndereni",
+      "kategori": "cagdas",
+      "alan": "Edebiyat, Mantık & Geometri",
+      "ozet": "Vezir İbnü'l-‘Amîd'in musahibi olmuş, et-Tevhîdî'nin *Mesâlib* (s. 423–427) eserinde yer alan bir risaleyi İbnü'l-‘Amîd'e göndermiş ve hamisi öldükten sonra Horasan'a göç ederek Buhara'ya yerleşmiştir.",
+      "gas": "GAS XVI, PDF 449 (TR 425)"
+    },
+    {
+      "hedef": "kabus-b-vesmgir",
+      "ad": "Kâbûs b. Veşmgîr",
+      "tur": "Risale Gönderen Hükümdar/Edîb",
+      "kategori": "cagdas",
+      "alan": "İnşâ & Edebiyat",
+      "ozet": "Abdurrahmân b. Alî el-Yezdâdî'nin (633/1236'dan önce) *Kemâlü'l-belâğa* derlemesinde yer alan yazıları arasında Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risale bulunmaktadır.",
+      "gas": "GAS XVI, PDF 450 (TR 426)"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-Mesâ’ilü't-tabî‘iyye",
+      "alternatif_ad": "er-Resâ’ilü'l-‘Amîdiyye (yazmada geçen derleme başlığı)",
+      "alan": "Meteoroloji & Fizik",
+      "statu": "Mevcut",
+      "ozet": "‘Adudüddevle'nin huzurunda gündeme gelen fizikî ve ağırlıklı olarak meteorolojik soruları ayrıntılı biçimde yanıtladığı derlemedir. Başı: *\"... min kelâm ... İbnü'l-‘Amîd ... fî sıfati'l-berk ve'r-ra‘d. Zekere'l-emîr ‘Adududdevle ... mesâ’il tabî‘iyye ceret bi-hadretihî ... se’ele ‘ani's-sebeb fî vucûdi'l-berk ve'r-ra‘d me‘a'l-gamâ’imi'r-rebî‘iyye ve'l-harîfiyye\"*. İlkbahar/sonbahar bulutları, şimşek, gök gürültüsü, kar, dolu, antiperistasis, rüzgâr, Mısır'da az ve Hindistan'da yazın çok yağmur yağması ile adalardaki yeraltı suları konularını işler.",
+      "nushalar": [
+        {
+          "sehir": "Bağdat",
+          "kutuphane": "Methaf (Irak Müzesi)",
+          "no": "594",
+          "varak": "s. 94–127",
+          "tarih": "H. 639 (bkz. G. ‘Avvâd, Sumer 14/1958/162)"
+        }
+      ],
+      "nesir_tercume": "H. Daiber, Ein Kompendium der aristotelischen Meteorologie in der Fassung des Ḥuneyn ibn İsḥâḳ, Oxford 1975, s. 84–85.",
+      "gas": "GAS VII, 278–283"
+    },
+    {
+      "no": 2,
+      "ad": "R. Fi'l-Humreti'l-hâdise fi'l-cev",
+      "alan": "Meteoroloji & Atmosfer Fiziği",
+      "statu": "Mevcut",
+      "ozet": "Atmosferde görünen kızıllık hakkında kaleme aldığı risalesidir.",
+      "nushalar": [
+        {
+          "sehir": "Leiden",
+          "kutuphane": "Universiteitsbibliotheek",
+          "no": "Or. 184/6",
+          "varak": "vr. 37a–41b",
+          "tarih": "H. 514 (bkz. Voorhoeve, s. 296)"
+        }
+      ],
+      "nesir_tercume": "H. Daiber, Ein Kompendium der aristotelischen Meteorologie in der Fassung des Ḥuneyn ibn İsḥâḳ, Oxford 1975, s. 87–88.",
+      "gas": "GAS VII, 283"
+    },
+    {
+      "no": 3,
+      "ad": "K. fî Binâ’i'l-müdun",
+      "alan": "Jeoloji & Yerbilim",
+      "statu": "İktibas",
+      "ozet": "Jeoloji içerikli eseri olup [[el-biruni|el-Bîrûnî]] tarafından *Tahdîd* s. 48'de alıntılanmıştır (GAS VII İndeksi TR 398'de s. 282 atfıyla kaydedilir; gövde metninde s. 283'te yer alır).",
+      "nushalar": [],
+      "nesir_tercume": "el-Bîrûnî, Tahdîd, s. 48 (iktibas).",
+      "gas": "GAS VII, 283 (Dizin TR 398: s. 282)"
+    },
+    {
+      "no": 4,
+      "ad": "Rey Astronomi Gözlemleri ve H. 349 Öğle Güneşi Yüksekliği Ölçümleri",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "Müstakil bir kitap adı zikredilmemekle birlikte [[el-biruni|el-Bîrûnî]]'nin *Tahdîd* (s. 98, 119) eserinde aktardığı Rey astronomik gözlemleri ve H. 349 yılının Şa‘bân ayının ikinci cumartesi gününde astronomlara ölçtürdüğü öğle güneşi yüksekliği verileri ile *Tahdîd* (s. 58, 60), *Kânûn* (s. 364) ve Abdurrahmân es-Sûfî'nin *Suveru'l-kevâkib* (s. 8, 17) eserlerindeki göndermeleridir.",
+      "nushalar": [],
+      "nesir_tercume": "el-Bîrûnî, Tahdîd, s. 58, 60, 98, 119; el-Bîrûnî, Kânûn, s. 364; Abdurrahmân es-Sûfî, Suveru'l-kevâkib, s. 8, 17.",
+      "gas": "GAS VII, 278, 283"
+    },
+    {
+      "no": 5,
+      "ad": "Şiir Fragmanları (Dîvân Hakkında Bilgi Yok)",
+      "alan": "Şiir",
+      "statu": "İktibas",
+      "ozet": "Fuat Sezgin, İbnü'l-‘Amîd'in bir *Dîvân*'ı hakkında herhangi bir bilgiye ulaşılamadığını belirtir; buna karşılık şiir fragmanları beş ayrı klasik antoloji ve edebiyat kaynağında korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "es-Se‘âlibî, Yetîme III, 158–185 birçok yer; el-Müntehabü'l-Mîkâlî, vr. 96a, 137b [OCR: 137°], 199a, 207b [OCR: 207°]; Husrî, bkz. indeks; ed-Dürrü'l-ferîd I, 2, s. 169 ve II, vr. 8a, 131a, 132a, 134a, 248a; Me‘âhidü't-tensîs II, 115–124.",
+      "gas": "GAS II, 636"
+    },
+    {
+      "no": 6,
+      "ad": "K. el-Müzehheb fi'l-belâğât",
+      "alan": "Edebiyat & Belâgat",
+      "statu": "Kayıp",
+      "ozet": "GAS XVII Kitaplar İndeksi'nde (PDF 427 / TR 413) `K. el-Müzehheb fi'l-belâğât (İbnü'l-ʿAmîd)` kaydıyla geçmektedir. Tarama dosyasında GAS XVI, 455–458 ve XVII, 176, 178 gövde sayfaları yer almadığından eserin nüsha veya neşir durumu bu taramadan doğrulanamamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, PDF 427 (TR 413)"
+    },
+    {
+      "no": 7,
+      "ad": "... mine'r-Rey (Risale)",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "GAS XVII İndeksi'nde (PDF 383) GAS XVI, 456 atfıyla ve İbnü'l-‘Amîd kaydıyla görülen münferit risale başlığı parçasıdır; satır başı taramada kesik olup GAS XVI, 456 gövde metni tarama dosyasında bulunmamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 456 (GAS XVII, PDF 383)"
+    },
+    {
+      "no": 8,
+      "ad": "... ba‘di ashâbihî (Risale)",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "GAS XVII İndeksi'nde (PDF 383) GAS XVI, 456 atfıyla ve İbnü'l-‘Amîd kaydıyla görülen münferit risale başlığı parçasıdır (dostlarından bazılarına yazdığı risale); GAS XVI, 456 gövde metni tarama dosyasında bulunmamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 456 (GAS XVII, PDF 383)"
+    },
+    {
+      "no": 9,
+      "ad": "... bi'l-vizâre bi'ş-Şâm yu‘âtibuhû ba‘d ... fî sadr ve hüve İbnü'l-Kusûrî (Risale)",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "GAS XVII İndeksi'nde (PDF 383) İbnü'l-‘Amîd kaydıyla görülen risale başlığı parçasıdır; satır başı taramada kesiktir (`bi'l-vizâre bi'ş-Şâm yu'âtibuhû baʿd el-EZ‹fi şadr ve hüve İbnü'l-Kuşûri`) ve ilgili GAS XVI/XVII gövde metni tarama dosyasında yer almamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, PDF 383"
+    },
+    {
+      "no": 10,
+      "ad": "... el-Mevsilî min Dımaşk (Risale)",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "GAS XVII İndeksi'nde (PDF 383) İbnü'l-‘Amîd kaydıyla görülen risale başlığı parçasıdır; satır başı kesik olup ilgili gövde metni tarama dosyasında yer almamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, PDF 383"
+    },
+    {
+      "no": 11,
+      "ad": "... vasfe's-sülûc ve'l-emtâr (Risale)",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Kar ve yağmurların tasvirine dair olduğu başlığından anlaşılan, GAS XVII İndeksi'nde (PDF 383) İbnü'l-‘Amîd kaydıyla görülen risale başlığı parçasıdır; satır başı kesik olup ilgili gövde metni tarama dosyasında yer almamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, PDF 383"
+    },
+    {
+      "no": 12,
+      "ad": "... (İbnü'l-‘Amîd) [GAS XVI, 457 Atıflı Risale]",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "GAS XVII İndeksi'nde (PDF 383) GAS XVI, 457 atfıyla yer alan, ancak tarama kesintisi sebebiyle başlığı okunamayan risale kaydıdır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 457 (GAS XVII, PDF 383)"
+    },
+    {
+      "no": 13,
+      "ad": "...hî ve meşekkati seferihî (Risale)",
+      "alan": "İnşâ & Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sefer meşakkatine dair olduğu görülen, GAS XVII İndeksi'nde (PDF 384 / TR 279) İbnü'l-‘Amîd kaydıyla geçen risale başlığı parçasıdır; ilgili gövde metni tarama dosyasında yer almamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, PDF 384 (TR 279)"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 1,
+      "kutuphaneler": "Methaf 594 (s. 94–127, H. 639 — *el-Mesâ’ilü't-tabî‘iyye* / *er-Resâ’ilü'l-‘Amîdiyye*)",
+      "gas": "GAS VII, 282"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 1,
+      "kutuphaneler": "Universiteitsbibliotheek Or. 184/6 (vr. 37a–41b, H. 514 — *R. Fi'l-Humreti'l-hâdise fi'l-cev*)",
+      "gas": "GAS VII, 283"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "es-Se‘âlibî (ö. 429/1038), Yetîmetü'd-dehr III, 158–185",
+        "nitelik": "Şiir İktibası & Üslup Değerlendirmesi",
+        "bilgi": "İbnü'l-‘Amîd'in şiir fragmanlarının başlıca kaynağı ve risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği (III, 158) yargısı.",
+        "gas": "GAS II, 636; XVI, 404 (TR 364)"
+      },
+      {
+        "eser": "el-Bîrûnî (ö. 440/1048), Tahdîd nihâyâti'l-emâkin, s. 48, 58, 60, 98, 119; el-Kânûnü'l-Mes‘ûdî, s. 364",
+        "nitelik": "Bilim Tarihi & İktibas",
+        "bilgi": "Rey astronomi gözlemleri (s. 98), H. 349 Şa‘bân ikinci cumartesi öğle güneşi yüksekliği ölçüm talimatı (s. 119), jeolojik *K. fî Binâ’i'l-müdun* alıntısı (s. 48) ve ek göndermeler.",
+        "gas": "GAS VII, 278, 283"
+      },
+      {
+        "eser": "‘Abdurrahmân es-Sûfî, Suveru'l-kevâkib, s. 8, 17",
+        "nitelik": "Astronomi Kaynağı",
+        "bilgi": "İbnü'l-‘Amîd'e yapılan astronomi göndermeleri.",
+        "gas": "GAS VII, 283"
+      },
+      {
+        "eser": "İbnü'n-Nedîm (ö. 380/990), el-Fihrist, s. 281",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Ebû Yûsuf er-Râzî'nin İbnü'l-‘Amîd'in talimatıyla Öklid'in *Elementler* 10. kitabını şerh etmesi bağlamındaki klasik kaynak.",
+        "gas": "GAS V, 300"
+      },
+      {
+        "eser": "İbnü'l-Kıftî (ö. 646/1248), İhbârü'l-‘ulemâ’ bi-ahbâri'l-hukemâ’, s. 64",
+        "nitelik": "Bilim Tarihi Kaynağı",
+        "bilgi": "Ebû Yûsuf er-Râzî ve İbnü'l-‘Amîd'in Öklid X. kitap şerhi talimatı.",
+        "gas": "GAS V, 300"
+      },
+      {
+        "eser": "el-Mîkâlî, el-Müntehabü'l-Mîkâlî, vr. 96a, 137b [OCR: 137°], 199a, 207b [OCR: 207°]",
+        "nitelik": "Şiir Antolojisi",
+        "bilgi": "İbnü'l-‘Amîd'in şiir fragmanlarının muhafaza edildiği seçki.",
+        "gas": "GAS II, 636"
+      },
+      {
+        "eser": "el-Husrî (ö. 413/1022), indeks",
+        "nitelik": "Edebiyat & İktibas",
+        "bilgi": "İbnü'l-‘Amîd'in şiir fragmanlarına dair atıflar.",
+        "gas": "GAS II, 636"
+      },
+      {
+        "eser": "ed-Dürrü'l-ferîd I, 2, s. 169; II, vr. 8a, 131a, 132a, 134a, 248a",
+        "nitelik": "Şiir Antolojisi",
+        "bilgi": "İbnü'l-‘Amîd'in şiir fragmanlarını koruyan antoloji.",
+        "gas": "GAS II, 636"
+      },
+      {
+        "eser": "Me‘âhidü't-tensîs II, 115–124",
+        "nitelik": "Belâgat & Şiir Şerhi",
+        "bilgi": "İbnü'l-‘Amîd'in beyitlerini ve şiir fragmanlarını aktaran kaynak (oğlu Ebü'l-Feth için II, 124–128).",
+        "gas": "GAS II, 636"
+      },
+      {
+        "eser": "Ebû Hayyân et-Tevhîdî (ö. 414/1023), Mesâlib [Ahlâku'l-vezîreyn], s. 423–427",
+        "nitelik": "Tarih & İnşâ Kaynağı",
+        "bilgi": "Musahibi Ebû Muhammed Abdürrezzâk el-Bağdâdî'nin İbnü'l-‘Amîd'e gönderdiği risale.",
+        "gas": "GAS XVI, PDF 449 (TR 425)"
+      },
+      {
+        "eser": "Abdurrahmân b. Alî el-Yezdâdî (633/1236'dan önce), Kemâlü'l-belâğa",
+        "nitelik": "İnşâ Derlemesi",
+        "bilgi": "Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risaleyi içeren derleme (Bağdat Methaf 8749/1, Kahire Tal‘at edeb 4668, Dâr edeb 4904, Tahran Dânişkede-i Edebiyât c. 5).",
+        "gas": "GAS XVI, PDF 450 (TR 426)"
+      },
+      {
+        "eser": "İbn Hallikân (ö. 681/1282), Vefeyâtü'l-a‘yân II, 74–79",
+        "nitelik": "Biyografi",
+        "bilgi": "İbnü'l-‘Amîd hakkında temel biyografi maddesi.",
+        "gas": "GAS VII, 282"
+      },
+      {
+        "eser": "es-Safedî (ö. 764/1363), el-Vâfî bi'l-vefeyât II, 381–383; et-Tezkire es-Salâhiyye",
+        "nitelik": "Biyografi & İktibas",
+        "bilgi": "İbnü'l-‘Amîd biyografisi (*Vâfî*) ve hocası İbnü'l-‘Amîd için yazılan *er-Rûznâmece*'den metinler (*Tezkire*).",
+        "gas": "GAS VII, 282; XVI, PDF 441 (TR 417)"
+      },
+      {
+        "eser": "Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî, Şiir Formunda Risâle (Tûsî, Fihrist 55; Necâşî, Ricâl 76)",
+        "nitelik": "Muhatap Eser",
+        "bilgi": "İbnü'l-‘Amîd'e yönelik 100 varaklık manzum risale.",
+        "gas": "GAS VIII, 197"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "H. Daiber, Ein Kompendium der aristotelischen Meteorologie in der Fassung des Ḥuneyn ibn İsḥâḳ, Oxford 1975, s. 84–85, 87–88",
+        "dil": "Almanca / Arapça",
+        "konu": "*el-Mesâ’ilü't-tabî‘iyye* (Bağdat Methaf 594) ve *R. Fi'l-Humreti'l-hâdise fi'l-cev* (Leiden Or. 184/6) üzerine inceleme ve metin değerlendirmesi",
+        "gas": "GAS VII, 282–283"
+      },
+      {
+        "eser": "Nu‘mân el-A‘zamî ve Muhibbeddîn el-Hatîb (nşr.), Kemâlü'l-belâğa, Kahire 1341/1922",
+        "dil": "Arapça",
+        "konu": "Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risaleyi içeren el-Yezdâdî derlemesinin neşri",
+        "gas": "GAS XVI, PDF 450 (TR 426)"
+      },
+      {
+        "eser": "M. H. Âl Yâsîn (der. ve nşr.), er-Rûznâmece, Bağdat 1958",
+        "dil": "Arapça",
+        "konu": "Öğrencisinin hocası İbnü'l-‘Amîd için H. 347 Bağdat gezisi hakkında yazdığı edebî günlüğün *Yetîme* ve Yâkût *İrşâd*'dan derlenmiş neşri",
+        "gas": "GAS XVI, PDF 441 (TR 417)"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "Cl. Cahen, EI² II, 703–704",
+        "konu": "İbnü'l-‘Amîd'in biyografisi ve Büveyhî vezirliği (oğlu Ebü'l-Feth için s. 704)",
+        "gas": "GAS II, 636"
+      },
+      {
+        "eser": "A. Sayılı, The Observatory in Islam, s. 103–104",
+        "konu": "Rey'deki astronomik gözlemleri ve gözlem organizasyonu",
+        "gas": "GAS VII, 282"
+      },
+      {
+        "eser": "Şevkî Dayf, el-Fen ve meẕâhibuhû fi'n-neṣri'l-‘arabî, Kahire 1960, s. 120 ve fennî nesir bölümü",
+        "konu": "Arapça fennî nesir (*et-taṣnî‘ fi'l-hayâti'l-‘arabiyye*) akımında İbnü'l-‘Amîd'in öncü rolü ve erken risale üslubunun gelişimi",
+        "gas": "GAS XVI, PDF 382 (TR 358), PDF 388 (TR 364)"
+      },
+      {
+        "eser": "Zekî Mübârek, en-Neṣrü'l-fennî I, 60",
+        "konu": "Risale üslubunun ‘Abdülhamîd–İbnü'l-‘Amîd çizgisinden önce de Araplarda gelişim gösterdiği görüşü",
+        "gas": "GAS XVI, PDF 388 (TR 364)"
+      },
+      {
+        "eser": "J. Röhr, Beiträge zur antiken Astrometeorologie, Philologus 83 (1928), s. 259–260",
+        "konu": "Ay ve güneş dışındaki gezegenlerin atmosfere ısı etkisinin sıfır olduğunun 19. yy. ölçümleriyle gösterilmesi (İbnü'l-‘Amîd ve el-Kindî dipnotu)",
+        "gas": "GAS VII, 282 dn. 1"
+      },
+      {
+        "eser": "F. Krenkow, Mecelletü'l-Mecma‘i'l-‘İlmiyyi'l-‘Arabî (RAAD, Şam) 9 (1929), s. 690–691",
+        "konu": "Hocası İbnü'l-‘Amîd için yazılan *er-Rûznâmece*'nin Safedî *et-Tezkire es-Salâhiyye*'deki metinleri",
+        "gas": "GAS XVI, PDF 441 (TR 417)"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "G. ‘Avvâd, Sumer 14 (1958), s. 162",
+        "kapsam": "Bağdat Methaf 594 (s. 94–127, H. 639) — *el-Mesâ’ilü't-tabî‘iyye* yazması",
+        "gas": "GAS VII, 282"
+      },
+      {
+        "eser": "P. Voorhoeve, Handlist of Arabic Manuscripts, s. 296",
+        "kapsam": "Leiden, Or. 184/6 (vr. 37a–41b, H. 514) — *R. Fi'l-Humreti'l-hâdise fi'l-cev* yazması",
+        "gas": "GAS VII, 283"
+      },
+      {
+        "eser": "U. en-Nakşebendî, el-Mevrid (Bağdat) IV, 1 (1975), s. 196; Kahire Kat. III², 306; Tahran Dânişkede-i Edebiyât Kat., s. 397–398",
+        "kapsam": "Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e 4 risalesini içeren *Kemâlü'l-belâğa* yazmaları (Bağdat Methaf 8749/1, Kahire Tal‘at edeb 4668, Dâr edeb 4904, Tahran c. 5)",
+        "gas": "GAS XVI, PDF 450 (TR 426)"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "H. Suter, Die Mathematiker und Astronomen der Araber und ihre Werke, s. 58–59 (ayrıca Ebû Yûsuf er-Râzî için s. 66)",
+        "konu": "Astronom ve doğa bilimcisi olarak kaydı",
+        "gas": "GAS V, 300; VII, 282"
+      },
+      {
+        "eser": "Hayreddîn ez-Ziriklî, el-A‘lâm VI, 328 (oğlu için V, 143; Rüknüddevle için II, 199)",
+        "konu": "Biyografik madde",
+        "gas": "GAS II, 636; VII, 278, 282"
+      },
+      {
+        "eser": "Ömer Rızâ Kehhâle, Mu‘cemü'l-mü’ellifîn IX, 257–258",
+        "konu": "Biyobibliyografik kayıt",
+        "gas": "GAS II, 636; VII, 282"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Hacim–Sıcaklık İlişkisi ve Gezegenlerin Atmosferik Isıya Katkısı",
+      "tur": "Bilim Tarihi Değerlendirmesi",
+      "ozet": "Fuat Sezgin, İbnü'l-‘Amîd'in hacimlerin sıcaklığa bağlı olarak küçüldüğünü bilmesine karşın bunu bir fizik yasası olarak formüle etmediğini belirtir (GAS VII, 279). Ayrıca güneşin yanı sıra gezegenlerin de sıcaklığın oluşturulmasına belli bir katkı sağladığına inanmasını ([[el-kindi|el-Kindî]] gibi), J. Röhr'ün 19. yy. hassas ölçümlerine dayanarak ay dışında gezegen etkisinin sıfır olduğunu ortaya koyan tespitiyle dipnotta tenkit eder (GAS VII, 282 dn. 1).",
+      "gas": "GAS VII, 279, 282 dn. 1"
+    },
+    {
+      "baslik": "Atmosfer Sirkülasyonunda el-Kindî Dinamik İlkesinin Eksik Uygulanması",
+      "tur": "Kaynak & Yöntem Tenkidi",
+      "ozet": "İbnü'l-‘Amîd, atmosfer içerisindeki genel sirkülasyon ilkesini esas almakla birlikte [[el-kindi|el-Kindî]] tarafından bunun altında yattığı söylenen dinamik ilkeyi (GAS VII, 245) açık biçimde uygulamaz; onda yükselen buharlaşma maddesinin atmosfer hacmini artırmasının, havanın hacminin genişlemesine göre daha büyük rol oynadığı izlenimi oluşur.",
+      "gas": "GAS VII, 281"
+    },
+    {
+      "baslik": "Gök Gürültüsü–Şimşek Önceliği ve ‘el-buhâru'r-raṭb’ Yazım Notu",
+      "tur": "Metin & Kuram Tenkidi",
+      "ozet": "Sezgin, İbnü'l-‘Amîd'in gök gürültüsünü bulut içi hareketten türetmekle Aristoteles'ten (kuru buharlaşmanın bulutlara çarpması) 'çok da önemli sayılamayacak' bir noktada ayrıldığını, gök gürültüsünün şimşekten muhtemelen önce oluştuğunu söyleyerek Aristoteles'teki mutlak nedeni olasılıkla kısıtladığını not eder. Ayrıca GAS VII, 280'de 'kuru buharlaşmalardan' ifadesinin parantez içinde `el-buhâru'r-raṭb` biçiminde yer alması metin/OCR dikkat notu olarak kaydedilmelidir.",
+      "gas": "GAS VII, 280"
+    },
+    {
+      "baslik": "Risale Üslubunun Başlangıcı ve Vefat Yılı Farkı (360/970 vs. 360/971)",
+      "tur": "Tarihsel & Edebî Tenkit",
+      "ozet": "*Yetîme* III, 158'de risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği söylense de Sezgin, Z. Mübârek ve Ş. Dayf'a dayanarak risale üslubunun Araplarda daha önce de gelişim gösterdiğini vurgular (GAS XVI, 404). Ölüm tarihi ise GAS II, 636; VII, 278 ve XVI, 397'de 360/970, GAS V, 300'de 360/971 olarak geçmektedir.",
+      "gas": "GAS II, 636; V, 300; VII, 278; XVI, 397, 404"
+    },
+    {
+      "baslik": "Tarama Kapsamı, GAS XVII İndeks Lakabı ve Eksik Cilt VI / XVI / XVII Sayfaları",
+      "tur": "Metodolojik İhtiyat",
+      "ozet": "GAS II, 636'da oğlu Ebü'l-Feth ‘Alî'ye verilen `Zü'l-kifâyeteyn` lakabı, GAS XVII Kişi İsimleri İndeksi'nde (TR 349) baba Muhammed b. el-Hüseyn satırına eklenmiştir. GAS II İndeksi'nde (TR 378) sayfa numarası 635 verilirken ana madde 636'dadır. Taramada GAS VI (636 ve VIII, 197'deki s. 207 atıfları), GAS IX (TR 337), GAS XVI, 455–458 (yalnızca PDF 437 üstbilgisi mevcut) ve GAS XVII, 176, 178 gövde sayfaları yer almadığından içerikleri tahminle doldurulmamıştır.",
+      "gas": "GAS II, 636, TR 378; VI, 207; VIII, 197; IX, TR 337; XVI, 455–458; XVII, 176, 178, TR 349"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "II, 485 (PDF 491, TR 475)",
+      "bolum": "Şiir — Seyfüddevle ve Çevresi (el-Mütenebbî)",
+      "icerik": "el-Mütenebbî'nin 351/962–354/965 Bağdat ikametinin ardından Güney İran'daki Errecân'a Büveyhî veziri İbnü'l-‘Amîd'in yanına, oradan 354/965 yazında Şiraz'a gitmesi."
+    },
+    {
+      "gas": "II, 595 (PDF 599, TR 583)",
+      "bolum": "Şiir — Bağdat ve Sâmerrâ (İbn Nübâte es-Sa‘dî)",
+      "icerik": "İbn Nübâte es-Sa‘dî'nin zaman zaman Halep'te Seyfüddevle'nin ve İran'da İbnü'l-‘Amîd ile es-Sâhib b. Abbâd'ın yanında yaşaması."
+    },
+    {
+      "gas": "II, 636 (PDF 639, TR 623; İndeks TR 378: 635)",
+      "bolum": "Şiir — İran (Ana Şiir Maddesi)",
+      "icerik": "Ebü'l-Fadl Muhammed b. el-Hüseyn el-‘Amîd b. Muhammed: kâtib, edîb, şair, astronom, Rüknüddevle'nin veziri, ö. 360/970; Dîvânı hakkında bilgi olmaması, Yetîme, Müntehabü'l-Mîkâlî, Husrî, Dürrü'l-ferîd ve Me‘âhidü't-tensîs şiir fragmanları ile oğlu Ebü'l-Feth ‘Alî Zü'l-kifâyeteyn (ö. 366/977) kaydı."
+    },
+    {
+      "gas": "V, 300 (PDF 287; İndeks PDF 441, TR 109)",
+      "bolum": "Matematik — Ebû Yûsuf er-Râzî",
+      "icerik": "Ebû Yûsuf Ya‘kûb b. Muhammed er-Râzî'nin İbnü'l-‘Amîd Muhammed b. el-Hüseyn'in (ö. 360/971) talimatıyla Öklid'in *Elementler* 10. kitabını şerh etmesi (*Tefsîrü'l-makâleti'l-‘âşire li-kitâbi Uklîdis*)."
+    },
+    {
+      "gas": "VI, 207 (dolaylı atıf: GAS II, 636; VIII, 197)",
+      "bolum": "Astronomi",
+      "icerik": "GAS II, 636'da astronom olarak GAS VI'ya, GAS VIII, 197'de ise hizmetindeki Muhammed b. Alî b. Sa‘îd b. Semeke el-Kummî için GAS VI, 207'ye gönderme yapılır (taramada Cilt VI sayfası yoktur)."
+    },
+    {
+      "gas": "VII, 278–283 (PDF 262–266, TR 242–246; İçindekiler PDF 11, TR XI)",
+      "bolum": "Meteoroloji & Doğa Felsefesi — Arap Meteorologları (Ana Madde)",
+      "icerik": "Rüknüddevle'nin veziri, ö. 360/970; Rey astronomik gözlemleri ve H. 349 Şa‘bân 2. cumartesi öğle güneşi ölçümü; ‘Adudüddevle sorularına yanıt (*el-Mesâ’ilü't-tabî‘iyye* / Bağdat Methaf 594): çift nedensellik, hacim-sıcaklık, kar/dolu/*Antiperistasis*, şimşek–gök gürültüsü, el-Kindî etkili rüzgâr ve Mısır–Hindistan yağışları, yeraltı suları; *R. Fi'l-Humreti'l-hâdise fi'l-cev* (Leiden Or. 184/6); *K. fî Binâ’i'l-müdun* (el-Bîrûnî, *Tahdîd* 48); el-Bîrûnî ve es-Sûfî göndermeleri."
+    },
+    {
+      "gas": "VII, TR İndeks 385, 398",
+      "bolum": "Cilt VII İndeksler",
+      "icerik": "`İbnü'l-ʿAmîd bkz. Muḥammed b. el-Ḥüseyn` (TR 385) ve `K. fî Binâ'i'l-müdun (İbnü'l-ʿAmîd) 282` (TR 398)."
+    },
+    {
+      "gas": "VIII, 197 (PDF 197, TR 179)",
+      "bolum": "Sözlükbilim — İbn Semeke el-Kummî",
+      "icerik": "Ahmed b. İbrâhîm (veya İsmâ‘îl) b. Semeke el-Kummî'nin (ö. ~350/961) İbnü'l-‘Amîd'in ailesine katılması ve ona 100 varaklık şiir formunda *Risâle* yazması; akrabası Muhammed b. Alî b. Sa‘îd b. Semeke'nin (GAS VI, 207) İbnü'l-‘Amîd'in hizmetinde olması."
+    },
+    {
+      "gas": "VIII, 206 (PDF 205; İndeks PDF 320, TR 302)",
+      "bolum": "Sözlükbilim — es-Sâhib b. Abbâd",
+      "icerik": "es-Sâhib b. Abbâd'ın Bağdat'ta Ahmed b. Fâris ve Ebü'l-Fadl İbnü'l-‘Amîd'in yanında öğrenimini sürdürmesi, İbnü'l-‘Amîd'in yanında kâtip olarak çalışması ve Vezir İbnü'l-‘Amîd'in halefi olması."
+    },
+    {
+      "gas": "IX, TR İndeks 337 (PDF 353)",
+      "bolum": "Cilt IX İndeksler",
+      "icerik": "`İbnü'l-ʿAmîd bkz. Muḥammed b. el-Ḥüseyn ...` (taramada Cilt IX gövde metni bulunmamaktadır)."
+    },
+    {
+      "gas": "XVI, 292 (PDF 288, TR 264)",
+      "bolum": "Edebiyat I — en-Nemerî",
+      "icerik": "Basralı edîb Ebû Abdullâh en-Nemerî'nin (ö. 385/995) Rey'e giderek İbnü'l-‘Amîd tarafından himaye edilmesi."
+    },
+    {
+      "gas": "XVI, 397–398, 404 (PDF 382, 388; TR 358, 364)",
+      "bolum": "Edebiyat I — Fennî Nesir Tarihi & ‘Abdülhamîd el-Kâtib",
+      "icerik": "Bağdat kaleminde başlayıp İran saraylarına yayılan *et-taṣnî‘* fennî nesir akımının Ebû İshâk es-Sâbi’ ile ilk temsilcisi olması (s. 397); risale sanatının ‘Abdülhamîd ile başlayıp İbnü'l-‘Amîd ile sona erdiği sözü ve Z. Mübârek / Ş. Dayf değerlendirmesi (s. 404)."
+    },
+    {
+      "gas": "XVI, 455–458, 462, 470–472 (PDF 16, 437, 441, 449, 450)",
+      "bolum": "Edebiyat I — İran Bölümü (Ana İnşâ Maddesi ve Çevre Kayıtları)",
+      "icerik": "İçindekiler `5. İran` altında İbnü'l-‘Amîd (PDF 16); s. 457 üstbilgisi `<!-- üstbilgi: İBNÜ'L-'AMÎD -->` (PDF 437); hocası İbnü'l-‘Amîd için yazılan *er-Rûznâmece* (H. 347 Bağdat gezisi, PDF 441 / TR 417); musahibi Ebû Muhammed Abdürrezzâk el-Bağdâdî'nin ona gönderdiği risale (*Mesâlib* 423–427, PDF 449 / TR 425); Kâbûs Veşmgîr'in İbnü'l-‘Amîd'e gönderdiği 4 risale (*Kemâlü'l-belâğa*, PDF 450 / TR 426)."
+    },
+    {
+      "gas": "XVII, 176, 178 & İndeksler (PDF 351, 363, 383–384, 427)",
+      "bolum": "Edebiyat II — İndeksler",
+      "icerik": "Kişi İndeksi (TR 337, 349): `Muḥammed b. el-Ḥüseyn el-ʿAmîd b. Muḥammed Ebü'l-Faḍl Zü'l-Kifâyeteyn (=İbnü'l-ʿAmîd) XVI, 397, 403, 455-458, 470, 471; XVII, 176, 178`; Risale başlık parçaları (PDF 383–384 / TR 279); Kitaplar İndeksi (TR 413): `K. el-Müzehheb fi'l-belâğât (İbnü'l-ʿAmîd)`."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "ana",
+      "ozet": "Ana Şiir Maddesi (636): Vezirliği, 360/970 ölümü, şiir fragmanları ve oğlu Ebü'l-Feth; ayrıca el-Mütenebbî (485) ve İbn Nübâte es-Sa‘dî (595)"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Ebû Yûsuf er-Râzî'nin İbnü'l-‘Amîd'in (ö. 360/971) talimatıyla Öklid X. kitabı şerh etmesi (300); Dizin (TR 109)"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Tarama eşleşmesi yok; ancak GAS II, 636 ve GAS VIII, 197'de (s. 207) astronomi cildine çapraz atıf mevcuttur"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "Ana Doğa Bilimleri Maddesi (278–283): Rey H. 349 rasadı, el-Mesâ’ilü't-tabî‘iyye (Methaf 594), R. Fi'l-Humre (Leiden Or. 184/6), K. fî Binâ’i'l-müdun (Tahdîd 48)"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "var",
+      "ozet": "İbn Semeke el-Kummî ve akrabası (197); es-Sâhib b. Abbâd'ın hocalığı, kâtipliği ve halefliği (206); Dizin (TR 302)"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "Dizinde kayıt mevcut (TR 337); taramada gövde metni bulunmamaktadır"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "İran İnşâ Ana Maddesi (455–458, taramada s. 457 üstbilgisi); fennî nesir (397, 404); en-Nemerî (292); Rûznâmece (TR 417); Abdürrezzâk (TR 425); Kâbûs (TR 426)"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "Kişi İndeksi (TR 337, 349: XVI, 397, 403, 455–458, 470–471; XVII, 176, 178), risale indeks parçaları (PDF 383–384) & K. el-Müzehheb fi'l-belâğât (TR 413)"
+    }
+  ]
+}

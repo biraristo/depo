@@ -1,0 +1,1206 @@
+{
+  "id": "ibnu-n-nedim",
+  "ad_kisa": "İbnü'n-Nedîm",
+  "ad_tam": "Ebü'l-Ferec Muhammed b. Ebû Ya‘kûb b. İshâk en-Nedîm el-Varrâk el-Bağdâdî",
+  "arapca_ad": "ابن النديم",
+  "lakaplar": [
+    "Ebü'l-Ferec (künye)",
+    "el-Varrâk",
+    "el-Bağdâdî"
+  ],
+  "bati_adlari": [
+    "Ibn an-Nadim (GAS I, 676; XVII, 272)",
+    "İbn an-Nadım (GAS VI, 303 dizin yazımı)"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "biyobibliyograf-kitapçı",
+  "donem": "Abbasî Dönemi, 4./10. yüzyıl (Fihrist'in telifi H. 377)",
+  "yuzyil_hicri": 4,
+  "dogum": "GAS'ta belirtilmiyor (Fihrist s. 237'deki kayıttan 320/932'den önce doğduğu anlaşılır; GAS I, 385)",
+  "vefat": "Kesin değil: 385/995 (İbnü'n-Neccâr; GAS VIII, 17; IX, 18'de 385/995 civarı), 380/990 (eş-Şafedî; GAS VI, 61), erken 5./11. yy. (ez-Zehebî); XIV, 248'de yaklaşık 400/1009 (GAS I, 385; VI, 61; VIII, 17; IX, 18; XIV, 248)",
+  "sehirler": [
+    "Bağdat",
+    "Musul"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Nisbesi el-Bağdâdî'dir. H. 377'de Bağdat'ta Rumlar mahallesinde bir Necrânlı rahiple görüşmüş, Çin hakkında ondan bilgi almıştır.",
+        "donem": "H. 377 (987)",
+        "gas": "GAS I, 385; XIV, 249"
+      },
+      {
+        "sehir": "Musul",
+        "bolge": "Irak",
+        "rol": "Fihrist'e göre Öklid Elemanlar'ının onuncu makalesini Musul'da kendisi görmüştür; Musul'da bir eserin otuz cüzünden yaklaşık yirmisini gördüğü de bildirilir.",
+        "donem": "Yıl belirtilmez",
+        "gas": "GAS V, 104; II, 535"
+      }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Biyobibliyografya (Fihrist)",
+    "Kültür ve Edebiyat Tarihi",
+    "Bilimler Tarihi",
+    "Filoloji ve Sözlükbilim Kaynakları",
+    "Tıp ve Felsefe Eserleri Fihristi",
+    "Astronomi-Astroloji-Matematik Fihristi",
+    "Simya (Câbir Listeleri)",
+    "Halk Edebiyatı (Binbir Gece Kaynağı)",
+    "Din ve Mezhepler Tarihi",
+    "Coğrafya (Hindistan ve Çin Haberleri)"
+  ],
+  "epigraf_ozet": "Bağdatlı bir kitapçı (sahaf) olarak çok sayıda kitabı ve müellif nüshasını bizzat gören, H. 377'de Fihrist'i yazan ve Sezgin'in tanımıyla Arap-İslam edebiyatının bilinen en eski ve belki tek genel tarihini ortaya koyan biyobibliyograf; bu eser ona kadar yazılmış öncül biyobibliyografik çalışmaların hepsi kaybolduğundan, bazı eserlerin ve haberlerin yalnızca onda anıldığı örnekler vardır (GAS I, 369, 384–386; XVII, 122, 242).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in Arap-İslam Bilimler Tarihi (GAS) Türkçe baskısındaki verilere dayanır; dışarıdan bilgi, tarih veya eser eklenmemiştir. Parantez içi ve 'gas' alanlarındaki atıflar özgün (Almanca) baskının cilt ve sayfa numaralarıdır (köşeli sayfa işaretlerinden okunmuştur); Türkçe baskının pdf sayfa numaraları atıf olarak kullanılmamıştır. ÖZEL DURUM: İbnü'n-Nedîm GAS'ta binlerce yerde yalnızca 'İbnü'n-Nedîm, s. NNN' biçiminde kaynak olarak anılır. Bu atıfların hiçbiri kendi başına bir bilgi taşımaz; hepsini madde içine almak anlamsız olduğundan, yalnızca (a) kendi biyografisi ve Fihrist hakkındaki ana madde (GAS I, 385–388), (b) Sezgin'in Fihrist'i ve yazarını değerlendirdiği, düzelttiği veya savunduğu yerler ve (c) Fihrist'in bilim tarihi açısından tek kaynak olduğu somut örnekler alınmıştır. Her cilt için tam sayfa dökümü ve her sayfanın sınıflandırması kapsam.tsv dosyasındadır. BİLİNEN BELİRSİZLİKLER: Ölüm tarihi GAS'ta ciltlere göre farklıdır (380/990, 385/995, yaklaşık 400/1009); bu fark tenkitler bölümünde gösterilmiştir. GAS Fihrist'i yer yer 'Flügel s.' yer yer 'Tahran s.' sayfalarıyla andığından, eser listelerindeki 'Fihrist s. NNN' numaraları aksi belirtilmedikçe Flügel baskısının numaralarıdır. Fihrist kitabı tek bir eser kaydı (sıfır birleştirme) olarak eserler listesinde verilmiş; Fihrist'in içinden GAS'ın andığı tek tek kitaplar bu maddenin eseri değildir ve eklenmemiştir.",
+  "adas_uyarisi": [
+    {
+      "id": "ibnul-kufi",
+      "ad": "Ebü'l-Hasan İbnü'l-Kûfî (254/868–348/960)",
+      "not": "Adaş değil, Fihrist'in başlıca kaynaklarından biri. Sezgin, İbnü'n-Nedîm'in onun yazılarına, hâşiyelerine, defterine veya bir kataloguna çeşitli yerlerde dayandığını belirtir; ama J. Lippert'in aksine İbnü'l-Kûfî'nin kapsamlı bir edebiyat tarihi yazdığı sonucunu çıkarmaz.",
+      "gas": "GAS I, 384–385"
+    },
+    {
+      "id": "er-rakik-en-nedim",
+      "ad": "İbrâhîm b. el-Kâsım er-Rakîk en-Nedîm (Kayrevânlı tarihçi, K. Kutbü's-sürûr müellifi)",
+      "not": "'en-Nedîm' lakabı nedeniyle karışabilir; İbnü'n-Nedîm ile ilgisi yoktur. GAS onu tıp ve diğer kaynak tartışmalarında Kutbü's-sürûr müellifi olarak anar.",
+      "gas": "GAS II, 660, 705; III, 50, 67, 235, 253"
+    },
+    {
+      "id": "nedim-sozcugu",
+      "ad": "'nedîm' (musahip, meclis arkadaşı) sözcüğü ve başlıklar",
+      "not": "GAS'ta K. Medhu'n-nedîm gibi eser başlıklarında ve Abbasî saray çevresinde 'nedîm' sıfatında geçer; İbnü'n-Nedîm'in lakabıyla ilgisi yoktur.",
+      "gas": "GAS XVII, 85"
+    },
+    {
+      "id": "baska-fihristler",
+      "ad": "Başka 'Fihrist' türü eserler (en-Necâşî'nin K. er-Ricâl'i, İbn Hayr el-İşbîlî'nin Fihrist'i, Huneyn'in Fihrist'i, ‘Abdân'ın kendi fihristi, Fihrist mahtûtât kataloğu)",
+      "not": "'el-Fihrist' adı GAS'ta birçok yazarın eserini belirtir; İbnü'n-Nedîm'in Fihrist'i bu eserlerden ayrılmalıdır. Sezgin, sonraki yüzyıllarda bu tür eserlerin rivayet hakkı fihristlerine dönüştüğünü, İbnü'n-Nedîm'inkinin ise genişletilmediğini belirtir.",
+      "gas": "GAS I, 384, 387; III, 79, 138"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Fihrist: Arap-İslam Edebiyatının Bilinen En Eski Genel Tarihi",
+      "deger": "En az 10 makale (GAS'ın atıflarına göre 10. makale simya)",
+      "ozet": "Sezgin'e göre İbnü'n-Nedîm'in en büyük hizmeti, Arap-İslam edebiyatının bilinen en eski ve belki tek genel tarihini yazmış olmasıdır; kendisinden önceki edebiyat ve kültür tarihi çalışmalarının tamamı kaybolmuştur.",
+      "gas": "GAS I, 369, 384–386"
+    },
+    {
+      "baslik": "Bizzat Görülen Kitaplar ve Müellif Nüshaları",
+      "deger": "Onlarca örnek",
+      "ozet": "Kitapçı olarak kaynak gösterdiği kitapların büyük bölümünü bizzat okumuş; Sezgin, belli bir kitabı veya müellif nüshasını gördüğüne dair beyanlarına güvenilebileceğini söyler.",
+      "gas": "GAS I, 386; II, 43, 87; VIII, 31, 76; XV, 17–18"
+    },
+    {
+      "baslik": "Yalnızca Fihrist'te Korunan Bilgiler",
+      "deger": "Hint ve Çin haberleri, Binbir Gece'nin kökeni, Câbir listeleri, simya tercümeleri, tercüme çevirmenleri",
+      "ozet": "Fihrist, Hint ve Çin hakkında tarihi önem taşıyan haberleri, Binbir Gece'nin kökenine dair raporu, [[cabir-b-hayyan|Câbir]] yazılarının listesini ve birçok çevirmen adını korumuştur.",
+      "gas": "GAS III, 73; IV, 122, 134–136, 187; XIV, 249; XVII, 242"
+    },
+    {
+      "baslik": "Astronomi ve Astroloji Alanının En Önemli Biyobibliyografik Kaynağı",
+      "deger": "Fihrist, yedinci makalenin ikinci bölümü",
+      "ozet": "Sezgin, Fihrist'i astronomi ve astroloji için bilinen en önemli Arapça biyografik ve bibliyografik kaynak olarak niteler.",
+      "gas": "GAS VI, 61"
+    },
+    {
+      "baslik": "Edebî Türlerin Sistematikleştirilmesi",
+      "deger": "—",
+      "ozet": "Sezgin, Fihrist'e yalnızca olağandışı zenginlikte edebiyat tarihi malzemesini değil, edebî türlerin sistematikleştirilmesine dair yaklaşımları da borçlu olduğumuzu belirtir.",
+      "gas": "GAS II, 34"
+    }
+  ],
+  "biyografi": [
+    "Ebü'l-Ferec Muhammed b. Ebû Ya‘kûb b. İshâk en-Nedîm el-Varrâk el-Bağdâdî'nin hayatı hakkında çok az şey bilinir; Sezgin maddeyi bu tespitle açar (GAS I, 385). Nisbeleri el-Varrâk ve el-Bağdâdî'dir (GAS I, 385). Sezgin onu 'bir sahaf' olarak niteler (GAS I, 386). GAS'ın diğer ciltlerinde adı Muhammed b. Ebî Ya‘kûb b. İshâk İbnü'n-Nedîm el-Verrâk el-Bağdâdî (XV, 242), Muhammed b. İshâk b. en-Nedîm (VI, 61), Ebü'l-Ferec Muhammed b. İshâk b. en-Nedîm el-Bağdâdî (VIII, 17; IX, 18) gibi farklı sıralamalarla verilir.",
+    "Doğum yılı GAS'ta bilinmediği için verilmez. Fihrist'in 237. sayfasındaki bir kayıttan 320/932'den önce doğduğu anlaşılır; orada Mu‘tezilî Ebû Bekr el-Berde‘î Muhammed b. ‘Abdullâh ile H. 340'ta tanıştığını, onunla dost olduğunu ve el-Berde‘î'nin ona kendi eserlerinin bazı başlıklarını bildirdiğini söyler (GAS I, 385).",
+    "Ölüm yılı da bilinmez. İbnü'n-Neccâr (ö. 643/1245) 385/995, eş-Şafedî (Vâfî II, 197) 380/990 verir; ez-Zehebî tarih vermeden 5./11. yüzyılın başında öldüğünü bildirir (İbn Hacer, Lisân V, 72). Fihrist'te H. 392 (s. 87) ve H. 400'den sonrasına (s. 169) ait olaylar anıldığı için daha geç bir tarih akla gelir; ancak Sezgin bu kayıtların başka bir elden gelmiş olabileceğini belirtir. Kesin tek tarih, Fihrist'in H. 377'de telif edilmiş olmasıdır (GAS I, 385). Sezgin diğer ciltlerde ölümü 380/990 (VI, 61), yaklaşık 385/995 (VIII, 17; IX, 18) ve yaklaşık 400/1009 (XIV, 248) olarak verir; bu farklar tenkitler bölümünde ayrıca ele alınmıştır.",
+    "Fihrist dışında, Yâkût'a göre (İrşâd VI, 408) K. et-Teşbîhât adlı bir eser de yazmıştır; Sezgin bu eser hakkında başka bir bilgi vermez (GAS I, 385).",
+    "H. 377'de Bağdat'ta Rumlar mahallesinde tanıştığı bir Necrânlı rahibin Çin hakkındaki bilgilerini Fihrist'e almıştır (GAS XIV, 249). Fihrist'te anlatılan Ebû Sa‘îd Vehb b. İbrâhîm b. Tâzâd en-Nasrânî'nin, İbnü'n-Nedîm'in bizzat tanıdığı son kişilerden biri olduğu ve yaklaşık 350/961'de öldüğü belirtilir (GAS XVI, 443). Sezgin ayrıca onun, güvenilir saydığı bir simyacıdan, Kûfe'de [[cabir-b-hayyan|Câbir]]'in evinin bulunduğu yerde (356/967 ile 367/977 arasında) içinde yaklaşık 200 ratl altın olan bir dibek bulunduğunu aktardığını bildirir (GAS IV, 134).",
+    "Sezgin, İbnü'n-Nedîm'in ailesi, öğretmenleri (el-Berde‘î dışında), dönem içindeki diğer kişisel ilişkileri ve ölüm yeri hakkında GAS'ta ayrı bir bilgi vermez; GAS'ta belirtilmiyor."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin'e göre İbnü'n-Nedîm'in en büyük hizmeti, Arap-İslam edebiyatının bilinen en eski ve belki de tek genel tarihini yazmış olmasıdır. Kaynaklarına işaret etmesi bu başarıyı azaltmaz; öncüller de vardır (eğânî edebiyatı Emevî döneminde başlar, el-Ya‘kûbî Yunanca tercüme edilen eserleri bir asır önce tasvir etmiştir). Bir sahaf olarak kaynak gösterdiği kitapların büyük bölümünü bizzat okumuş ve bilimsel ve maddi değerini belirlemeye çalışmıştır (GAS I, 386).",
+    "Sezgin, onun belli bir kitabı veya müellif nüshasını gördüğüne dair beyanlarına güvenilebileceğini söyler; çünkü bilgili, güvenilir ve mesleği gereği çok sayıda malzemeyi bir araya getirebilecek bir kişiydi. Yine de daha eski kaynaklardan ve korunmuş kitaplardan anlaşıldığı kadarıyla birçok eseri kaçırmıştır; bazı bilgilerde (belki farklı kaynakların kullanımından) çelişkiler vardır ve bazı iddiaların kuşkusuz reddedilmesi gerekir (GAS I, 386; dipnotlarda I, 310 ve I, 367).",
+    "Sezgin, Fihrist'in 4./10. yüzyılda bilimlerin sınıflandırılmasını bilim adamlarının biyografileriyle ilişkilendirme eğiliminin ürünü olduğunu, kökeninin 3./9. ve 4./10. yüzyıl kitap koleksiyoncuları ve katalogcularına gittiğini belirtir. Fihrist yalnızca bilimlerin ve biyografilerin sistematiği değil, çeşitli kütüphanelerden olağanüstü miktarda malzemedir. Bu hizmet sonraki yüzyıllarda gereği gibi genişletilmemiş, yerine rivayet hakkı sahiplerinin fihristleri (en-Necâşî'nin K. er-Ricâl'i, İbn Hayr'ın Fihrist'i) hazırlanmıştır (GAS I, 384).",
+    "İbnü'n-Nedîm'in öncüllerinden en önemlisi Sezgin'e göre Ebü'l-Hasan İbnü'l-Kûfî'dir (254/868–348/960). İbnü'n-Nedîm ona Fihrist'in çeşitli bölümlerinde dayanır; Sezgin, bunun İbnü'l-Kûfî'nin kitabından mı, hâşiyelerinden mi, defterinden mi yoksa bir katalogdan mı yapıldığının anlaşılamadığını belirtir. J. Lippert'in aksine alıntılardan İbnü'l-Kûfî'nin kapsamlı bir edebiyat tarihi yazdığı sonucu çıkmaz (GAS I, 384–385).",
+    "Sezgin, erken kaynakların bibliyografik bilgilerine duyulan kuşkuyu 'çifte ölçüt' eleştirisiyle yorumlar: bu bilgilere inanan araştırmacı eleştirisizlikle suçlanır, oysa suçlayanlar daha az önce hor gördükleri bir kaynağı kendi görüşlerini desteklediği anda doğru kabul edebilir. Bu çifte ölçüt eleştirisinin en çok karşılaşıldığı yer Fihrist'tir (GAS II, 34).",
+    "Sezgin, İbnü'n-Nedîm'in bilgilerini başka kanıtlarla doğrulanabildiği yerde savunur ([[cabir-b-hayyan|Câbir]] listeleri: IV, 136, 178, 181; Theon'un dört yazısı: V, 181–182; ‘Abîd b. Şeriyye: I, 259); yanlış veya bozuk olduğu yerde de açıkça belirtir (bkz. tenkitler). Fihrist bu açıdan ne tümüyle reddedilir ne de eleştirisiz kabul edilir (GAS I, 386; II, 34)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Arap-İslam Edebiyatının Genel Tarihi",
+      "alt_baslik": "Sezgin'e göre bilinen en eski ve belki tek genel Arap-İslam edebiyat tarihi",
+      "alan": "Edebiyat ve Kültür Tarihi",
+      "metin": "Sezgin, İbnü'n-Nedîm'in en büyük hizmetinin Arap-İslam edebiyatının bilinen en eski ve belki de tek tarihini yazmak olduğunu söyler. Bu iddia öncülleri yok saymaz: eğânî edebiyatı Emevî döneminde başlamış, el-Ya‘kûbî Yunanca tercüme edilen eserlerin edebiyatını yaklaşık bir asır önce tasvir etmiştir. İbnü'n-Nedîm'in kaynaklarına işaret etmesi, Sezgin'e göre, başarısını azaltmaz. Kültür ve edebiyat tarihinin ilk ürünlerinden yalnızca küçük bir bölümü günümüze ulaşmıştır; Fihrist'ten önce yazılan çalışmalar tamamen kayıptır.",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS I, 386",
+      "onculler": "İbnü'l-Kûfî; el-Ya‘kûbî (Yunanca tercüme edebiyatının tasviri); eğânî edebiyatı (Emevî dönemi); Klamroth (ZDMG XL, XLI) ve Lippert (WZKM XI, 147) literatürü",
+      "ihtiyat_kaydi": "Sezgin, birçok eserin Fihrist'in elinden kaçtığını, bazı bilgilerin çeliştiğini ve bazı iddiaların reddedilmesi gerektiğini belirtir (GAS I, 386).",
+      "sonraki_etki": "Sezgin'e göre sonraki yüzyıllar bu hizmeti gereği gibi genişletmemiş, yerine rivayet hakkına sahip kişilerin fihristleri (en-Necâşî'nin K. er-Ricâl'i, İbn Hayr'ın Fihrist'i) hazırlanmıştır (GAS I, 384).",
+      "gas": "GAS I, 369, 384, 386"
+    },
+    {
+      "no": 2,
+      "baslik": "Bilimlerin Sınıflandırması, Biyografi ve Kütüphane Malzemesinin Birleştirilmesi",
+      "alt_baslik": "Fihrist, sistematik sınıflandırma ile biyografileri ve çeşitli kütüphanelerden toplanmış malzemeyi bir arada sunar",
+      "alan": "Bilim Tarihi ve Bibliyografya",
+      "metin": "Sezgin, 4./10. yüzyılda bilimlerin sınıflandırmasını temsilcilerin biyografileriyle ilişkilendirme eğiliminin kökünü 3./9. ve 4./10. yüzyıl kitap koleksiyoncuları ve katalogcularında görür. Bilinen en büyük örnek İbnü'n-Nedîm'in Fihrist'idir: yalnızca bilimlerin ve biyografilerin sistematiğini değil, çeşitli kütüphanelerden olağanüstü miktarda malzemeyi de içerir. Sezgin ayrıca (coğrafya bağlamında) Fihrist'i 'dünyanın ilk genel bilim tarihi sayılabilecek' bir eser olarak niteler; ancak coğrafya bu eserde ayrı bir bilim dalı olarak ele alınmaz, coğrafya eserleri genel olarak tarih bilimi altında kaydedilir. Yedinci makalenin ikinci bölümü matematik, astronomi, astroloji ve tekniğe ayrılmıştır; Yunanlılar ve Hintlilerden sonra Arapça yazan âlimler ele alınır.",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS I, 384; VI, 61; XIV, 98",
+      "onculler": "İbnü'l-Kûfî ve 3./9.–4./10. yy. kitap koleksiyoncuları ve katalogcular",
+      "ihtiyat_kaydi": "Sezgin, bu eserdeki coğrafya eserlerinin ayrı bir dal olarak ele alınmadığını belirtir; coğrafya ve coğrafyacılar belirli bir bölümde ele alınmamış, coğrafi eserler yazarlarının diğer kitaplarıyla birlikte başka bölümlerde tanıtılmıştır (GAS XIV, 98, 248).",
+      "sonraki_etki": "Bu hizmetin sonraki yüzyıllarda genişletilmediğini Sezgin belirtir (GAS I, 384). Astronomi ve astroloji için Fihrist'i bilinen en önemli Arapça biyografik ve bibliyografik kaynak sayar (GAS VI, 61).",
+      "gas": "GAS I, 384; VI, 61; XIV, 98, 248"
+    },
+    {
+      "no": 3,
+      "baslik": "Bizzat Görülen Kitaplar, Müellif Nüshaları ve Yazmalar",
+      "alt_baslik": "Kaynak gösterdiği kitapları ve nüshaları kendisi gören kitapçının tanıklığı",
+      "alan": "Bibliyografya ve Yazma Tanıklığı",
+      "metin": "Sezgin, İbnü'n-Nedîm'in kaynak gösterdiği kitapların büyük bölümünü bizzat okuduğunu ve belli bir kitabı veya belli bir müellif nüshasını gördüğüne dair beyanlarına güvenilebileceğini belirtir. GAS'ın çeşitli ciltlerinde bu tanıklığın somut örnekleri geçer: Ebû Hiffân'ın K. el-Kabâ'ili'l-kebîr ve'l-eyyâm'ının eksik müellif nüshasını biliyordu ve yaklaşık 40 cüz (200'er yapraktan) olarak tahmin etti (II, 43); Dehmec b. Muhriz'in K. en-Nevâdir'ini [[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]]'in el yazısıyla ve düzeltmeleriyle 150 yaprak olarak gördü (II, 87; VIII, 31); Ebû Sa‘îd el-Hasan b. el-Hasan b. ‘Abdullâh'ın K. el-Menâhil ve'l-kurâ'sını müellif nüshasından tanıdı (XV, 17–18); Öklid'in Elemanlar'ının bazı makalelerinin Ebû ‘Usmân ed-Dımaşkî tarafından çevrildiğini bildirir ve bunlardan onuncusunu Musul'da bizzat gördü (V, 104); Ebû ‘Alî ‘Abdullâh b. ‘Alî'nin K. Şınâ‘ati't-tencîm'ini eski bir yazmada gördü (VII, 110); es-Sükkerî'nin el yazısıyla yaklaşık 200 varaklık Garîbü'l-hadîs nüshasını biliyordu (VIII, 76); Musul'da bir derlemenin 30 cüzünden yaklaşık yirmisini gördü (II, 535). Ebû Hiffân'ın geniş kapsamlı K. Şınâ‘ati'ş-şi‘r'inin bir bölümünü gördüğünü bildirir (II, 105); Süheym b. Hafs'ın K. en-Nevâdir'inin bir nüshasını ve Kureybe Ümmü'l-Behlûl'ün K. en-Nevâdir ve'l-meşâdir'ini es-Sükkerî'nin kopyasından bildiğini söyler (II, 86); K. Binâ'i'l-kelâm'ı parşömen üzerine yazılı bir yazmada gördü (VIII, 119); bazı Bedevîlerin kitaplarını gördüğü (VIII, 32), bazılarını ise yalnızca filologların eserlerinden tanıdığı (VIII, 29) belirtilir; [[yahya-b-adi|Yahyâ b. ‘Adî]]'nin el yazısıyla bir şerhi tanıdı (VII, 230); Galen'in bir kitabını Hubeyş'in çevirisinde gördüğünü ve Huneyn'in listesinde bu kitap ile çevirmeninden söz edilmediğini belirtir (III, 99); K. eş-Şufâr ve'l-hayyât ve'd-dîdân'ın eski bir tercümesini gördü (III, 164); Bişr b. el-Mu‘temir'in manzum eserini tamamlanmamış ve başka birince iki bölüm eklenmiş bir yazma olarak gördü (XVII, 7); ‘Abdân'ın bir intihalci olduğunu, haklarında bizzat bilgi sahibi olduğu başlıkları ayrıca verdiğini belirtir (XVII, 162); er-Reffâ'yı bizzat tanıdığı da kaydedilir (II, 626). Ebû ‘Amr'ın çevresindeki kitap koleksiyoncusu İbn Ebî Ba‘se'nin elindeki müellif nüshalarını anar (VIII, 51; Fihrist 40–41); K. en-Nevâdir'in üç farklı redaksiyonda bulunduğunu (VIII, 117) ve K. el-Müşkil'in tamamlanmadan kaldığını (VIII, 153) bildirir. [[cabir-b-hayyan|Câbir]]'in listelerinden de yalnızca bizzat gördüğü veya güvenilir âlimlerce belgelenen eserleri verdiği belirtilir (IV, 135). Hâlid b. Yezîd'in 500 sayfalık didaktik şiirlerini, K. el-Harârât'ı, K. es-Sahîfeti'l-kebîr ve es-Sahîfeti's-sağîr'i ve oğluna yönelik simya vasiyetini görmüş olması da Sezgin'in anlattığı örneklerdendir (IV, 122). Karmatî edip ‘Abdân'ın eserlerinden bizzat bilgi sahibi olduğu sekiz başlığı da sayar (GAS XVII, 163).",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971) (ilgili sayfalar GAS'ın yukarıdaki atıflarında)",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Sezgin, bu güvenin 'belli bir kitabı veya müellif nüshasını gördüğüne dair' beyanlarla sınırlı olduğunu vurgular; her bilgi için aynı güveni genişletmez (GAS I, 386).",
+      "sonraki_etki": "Müellif nüshası ve kopya ayrımı Sezgin'in birçok eser kaydında İbnü'n-Nedîm'in tanıklığına dayanır (GAS II, 43, 87; VIII, 31, 53, 76; XV, 17–18).",
+      "gas": "GAS I, 386; II, 43, 86, 87, 105, 535, 626; III, 99, 164; IV, 122, 135; V, 104; VII, 110, 230; VIII, 29, 31, 32, 51, 53, 76, 117, 119, 153; XV, 17–18; XVII, 7, 162; XVII, 163"
+    },
+    {
+      "no": 4,
+      "baslik": "Kayıp Öncül Kaynakların ve Müellif Nüshalarının Fihrist'e Aktarılması",
+      "alt_baslik": "İbnü'l-Kûfî dışında bilinen kaynaklar",
+      "alan": "Kaynak Tarihi",
+      "metin": "Sezgin, İbnü'n-Nedîm'in İbnü'l-Kûfî dışında başka kayıp kaynaklardan da yararlandığını gösterir: Ebû Sa‘îd es-Sîrâfî (Ahbâru'n-nahviyyîn; Fihrist 50, 53, 58); [[ebul-ferec-el-isfahani|Ebü'l-Ferec el-İsfahânî]] (Fihrist 141); [[saleb|Sa‘leb]]'in İbn Mukle (ö. 328/940) tarafından istinsah edilmiş bir kitabı (Fihrist 39, 42, 53, 55, 66, 69, 74, 91); çağdaşı Ebü'l-Feth en-Nahvî (Fihrist 42, 145, 209); Ebü'l-Hasan ‘Abdullâh b. Muhammed b. Süfyân el-Hazzâz'ın (ö. 325/937) müellif nüshası (Fihrist 56, 59); Ebü't-Tayyib Ahu'ş-Şâfi‘î'nin Ahbâru ‘ulemâ'i'l-Küfe'sinin müellif nüshası (Fihrist 64, 65, 92); kitap fihristleri (‘Abdân'ın kendi fihristi, 189; İbn Ebû Yûsuf'un bir Şâfi‘î fihristi, 210; [[ebubekir-er-razi|Ebû Bekr er-Râzî]]'nin fihristi, 302; [[yahya-b-adi|Yahyâ b. ‘Adî]]'nin el yazısıyla Aristo kitapları fihristi, 252); tarih kitapları (Sâbit b. Sinân hikâyesi, 191; Ebü'l-Kâsım el-Hicâzî'nin müellif nüshası K. el-Ahbâr ed-dâhile fi't-târîh, 205, 206, 209–210; eski anonim Ahbâru Hurâsân, 345). Doğa bilimciler hakkında ise Ca‘fer b. el-Müktefî'nin (ö. 320/932 olarak verilir) müellif nüshası (275, 279, belki 16), [[ishak-b-huneyn|İshâk b. Huneyn]]'in Târîhu'l-etibbâ'sı (286, 287, 292), Cahiliye âlimlerine dair anonim bir kitap (287), [[sabit-b-kurre|Sâbit b. Kurre]]'nin 'Hippokrat' adlı hekimlerin sayısı üzerine müellif nüshası (293–294) ve Âl Şevâbe'den birinden alınan bir Hermes kitabı (352–353) kullanılmıştır.",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS I, 386–388",
+      "onculler": "Ebû Sa‘îd es-Sîrâfî; [[ebul-ferec-el-isfahani|Ebü'l-Ferec el-İsfahânî]]; [[saleb|Sa‘leb]]–İbn Mukle; Ebü'l-Feth en-Nahvî; İbn Süfyân el-Hazzâz; Ahu'ş-Şâfi‘î; Ca‘fer b. el-Müktefî; [[ishak-b-huneyn|İshâk b. Huneyn]]; [[sabit-b-kurre|Sâbit b. Kurre]]; [[yahya-b-adi|Yahyâ b. ‘Adî]]",
+      "ihtiyat_kaydi": "Ca‘fer b. el-Müktefî'nin ölüm yılı için Sezgin I, 387'de 'düzeltilmesi gerekir' der (GAS VII, 275); GAS VI, 61'de Ca‘fer b. el-Müktefî 294/906–377/987 olarak verilir. Burada GAS I, 388'deki 320/932 kaydı, bu düzeltme nedeniyle güvenilir bir tarih olarak kullanılmamıştır; bkz. tenkitler.",
+      "sonraki_etki": "Bu kaynakların birçoğu günümüze ulaşmadığından, Sezgin'e göre bilgiler yalnızca Fihrist'te korunmuştur (GAS I, 384, 386–388).",
+      "gas": "GAS I, 386, 387, 388; VI, 61; VII, 275"
+    },
+    {
+      "no": 5,
+      "baslik": "Dinler, Mezhepler ve Yabancı Kültürler Hakkında Malzeme",
+      "alt_baslik": "Sabiîler, Harrânîler, Hint dinleri, İsmâ‘îlîler ve Bâbek haberleri",
+      "alan": "Din ve Mezhepler Tarihi",
+      "metin": "Sezgin, İbnü'n-Nedîm'in din ve mezhepler üzerine kullandığı kaynakları sayar: İsmâ‘îlîlere yönelik reddiye (Ebû ‘Abdullâh b. Rezzâm, 186), Vâkid b. ‘Amr et-Temîmî'nin Bâbek haberleri kitabı (343–344), el-Kahtabî'nin Hıristiyanlara reddiyesi (342), Hârûn zamanında tercüme edilen anonim bir Sâbiî eseri (22), Ahmed b. et-Tayyib [[es-serahsi|es-Serahsî]]'nin [[el-kindi|el-Kindî]]'nin Sâbiîler ve Keldânîler kitabından elyazması kopyası (318–320), Ebû Yûsuf ‘Îsâ en-Nasrânî'nin Harrânîler hakkındaki kitabı (320–321), Ebû Sa‘îd Vehb b. İbrâhîm b. Tâzâd en-Nasrânî'nin müellif nüshası (321–325; ayrıca 130). H. 249'a ait Hint dinleri hakkındaki anonim eseri el-Kindî'nin bir müellif nüshasında bulmuştur (345–347); Najrân'dan bir rahibin H. 377'de Çin hakkında anlattıklarını da aktarır (349).",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS I, 387–388; XIV, 249",
+      "onculler": "[[el-kindi|el-Kindî]]; Ahmed b. et-Tayyib [[es-serahsi|es-Serahsî]]; Vâkid b. ‘Amr et-Temîmî; Ebû Yûsuf ‘Îsâ en-Nasrânî; Ebû Sa‘îd Vehb b. İbrâhîm b. Tâzâd",
+      "ihtiyat_kaydi": "Fihrist'teki sayfa numaraları Sezgin'in verdiği bibliyografik atıflardır; her bir kaynağın Fihrist'te nasıl işlendiği GAS'ta ayrıntılandırılmaz.",
+      "sonraki_etki": "—",
+      "gas": "GAS I, 387, 388; XIV, 249; XVI, 443"
+    },
+    {
+      "no": 6,
+      "baslik": "Hindistan ve Çin Hakkında Haberler",
+      "alt_baslik": "Fihrist'in 9. makalesinin ikinci yarısı",
+      "alan": "Coğrafya ve Tarih",
+      "metin": "Sezgin'e göre İbnü'n-Nedîm, 9. makalenin ikinci yarısında (Flügel 345–347) Hindistan ve Çin hakkında tarihi açıdan önemli haberler verir; bunlar öncelikle 249/863'te Ya‘kûb b. İshâk [[el-kindi|el-Kindî]]'den kopyalanan bir Hint dinleri kitabına dayanır. Yahyâ b. Hâlid el-Bermekî'nin Hindistan'a ilaçlar ve dinler hakkında bilgi toplamak için bir adam gönderdiği, ayrıca el-Kindî ve Ebû Dulef el-Yenbû‘î'den aktarmalar da vardır. Fihrist 349–350'de Bağdat'taki Rumlar mahallesinde 377/987'de tanıştığı Najrânlı rahibin Çin hakkındaki bilgilerini (356/966 tarihli Çinli Cîkî ile ilgili) verir. Sezgin ayrıca Fihrist'in Dâr er-Rûm ifadesinin Flügel tarafından 'Konstantinopel' diye yanlış çevrildiğini ve bunun yıllarca kabul edildiğini belirtir.",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS XIV, 249–250",
+      "onculler": "[[el-kindi|el-Kindî]]; Ebû Dulef el-Yenbû‘î (GAS XV, 105)",
+      "ihtiyat_kaydi": "Dâr er-Rûm çevirisindeki yanlışlık için bkz. tenkitler.",
+      "sonraki_etki": "Kračkovskij, Fihrist'in aktardığı durumların Ebû Dülef'in Çin seyahatinin gerçekleştiğine dair varsayıma gerekçe sağladığını belirtir (GAS XV, 108). Fihrist'in bu bölümü GAS'ın coğrafya cildinde Hindistan, Çin, Bağdat, İstanbul, Kanton gibi başlıklarda dizinlenmiştir (GAS XV, 255).",
+      "gas": "GAS XIV, 248–250; XV, 108, 255"
+    },
+    {
+      "no": 7,
+      "baslik": "Çeviri Edebiyatı ve Çevirmenler Tarihi",
+      "alt_baslik": "Yunanca, Süryanice ve Hintçeden yapılan çevirilerin listesi",
+      "alan": "Çeviri Tarihi",
+      "metin": "Sezgin, GAS'ın tıp, felsefe, simya, matematik ve coğrafya ciltlerinde çevirmen adları, tercüme edilen eserler ve tercüme edilen eserlerin eski çevirilerinin varlığı konusunda sık sık İbnü'n-Nedîm'e dayanır. Örnekler: Galen'in kitaplarının ilk çevirmenleri için bilinen bazı isimlerin, büyük bölümü Huneyn'inkinden çok daha eski olan İbnü'n-Nedîm'in geniş listesinden (s. 244) geldiği (III, 73); Placita Philosophorum'un çevirmeni [[kusta-b-luka|Kustâ b. Lûkâ]]'nın yalnızca Fihrist'ten bilinmesi (IV, 187); Hâlid b. Yezîd'in Mısır'da yaşayan Yunan âlimlere Yunanca ve Kıptîceden simya kitapları çevirttiği ve bu çevirmenlerden birinin İştafan el-kadîm olarak adlandırıldığı bilgisi (IV, 122); Hint tıbbı bölümünün G. Flügel tarafından tercüme edildiği ve Fihrist'in telif tarihinin Hint tıbbı tartışmasında sınır tarih olarak kullanıldığı (III, 187–188); Hint tıbbı eserlerinin Yahyâ b. Hâlid el-Bermekî'nin isteğiyle Hintli çevirmenler (Menke, İbn Dehn(?), ‘Abdullâh b. ‘Alî) tarafından çevrildiği haberi (III, 191); Batlamyus'un Geographie'sinin Süryaniceye çevrildiğini bildirmesi (X, 57); Elemanlar'ın bazı makalelerinin Ebû ‘Usmân ed-Dımaşkî tarafından çevrildiği haberi (V, 104).",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971) (ilgili sayfalar GAS'ın atıflarında)",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Sezgin bu bilgilerin bir kısmının yanlış veya bozuk olduğunu da gösterir (örn. III, 36; IV, 58; V, 128; bkz. tenkitler).",
+      "sonraki_etki": "—",
+      "gas": "GAS III, 36, 73, 187, 188, 191; IV, 122, 187; V, 104, 128; X, 57"
+    },
+    {
+      "no": 8,
+      "baslik": "Câbir ve Simya Yazılarının Listesi",
+      "alt_baslik": "Câbir'in iki listesi ve kronolojik sıralama",
+      "alan": "Simya",
+      "metin": "Sezgin'e göre İbnü'n-Nedîm [[cabir-b-hayyan|Câbir]]'in eserleri hakkındaki bilgileri Câbir'in kendisinin oluşturduğu iki listeye dayandırmıştır: büyük liste tüm eserleri, küçük liste ise simya konulu yazıları kapsar; İbnü'n-Nedîm yalnızca kendi gördüğü veya güvenilir âlimlerce belgelenen eserleri vermiştir. Sezgin, Câbir yazılarının listesinin güvenilir olduğunu; İbnü'n-Nedîm'in belirttiği başlıkların büyük çoğunluğunun günümüze ulaşan yazılarla belgelendiğini, kitapların birbirine atıf yaptığını ve İbnü'n-Nedîm'in Câbir'in kendi listelerine dayanarak verdiği kronolojik sıranın doğrulandığını belirtir. Zehirler Kitabı ve büyük toksikoloji eseri ışığında Fihrist'in Câbir'in kimya yazılarına ilişkin listesinin beyanlarının onaylandığı da söylenir. Sezgin, yalnızca İbnü'n-Nedîm'in beyanına dayanarak külliyatın sonradan yazıldığına karşı kanıt gösterilemeyeceğini de belirtir (IV, 188). Ruska 1928'de, beş yıl öncesine kadar Fihrist'in verdiği bilgilerin masal dünyasına ait olması gerektiğine inandığını itiraf etmiştir.",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS IV, 134–136, 178, 181",
+      "onculler": "[[cabir-b-hayyan|Câbir]]'in kendi listeleri; Ruska'nın daha önceki şüpheci tutumu",
+      "ihtiyat_kaydi": "Sezgin, Fihrist'in yanlışlık taşıdığı yerleri de not eder: basılı Fihrist'te Ebû Hassân okuyuşunun büyük ihtimalle yanlış okuma olduğunu ve Câbir'in Almagest yorumunu İbnü'n-Nedîm'in 357'de bildiğini belirtir (IV, 270 dipnot).",
+      "sonraki_etki": "Fihrist'in [[cabir-b-hayyan|Câbir]] listeleri Sezgin'in Câbir'in tarihselliği savunmasının dayanaklarından biridir (GAS IV, 136, 178).",
+      "gas": "GAS IV, 134–136, 178, 181, 188, 270"
+    },
+    {
+      "no": 9,
+      "baslik": "Astronomi, Astroloji ve Matematik Biyobibliyografyası",
+      "alt_baslik": "Yunan, Hint ve Arap astronomlarının listesi",
+      "alan": "Astronomi ve Matematik",
+      "metin": "Sezgin, Muhammed b. İshâk b. en-Nedîm'in Fihrist'ini astronomi ve astroloji alanı için bilinen en önemli Arapça biyografik ve bibliyografik kaynak sayar; yedinci makalenin ikinci bölümü matematik, astronomi, astroloji ve tekniğe ayrılmış, Yunanlılar ve Hintlilerin ardından Arapça yazan âlimler ele alınmıştır. Ca‘fer b. el-Müktefî'nin (294/906–377/987) bir biyografik/bibliyografik eserinin Fihrist'in astronomi–astroloji bölümü (275–279) için kullanıldığı anlaşılır (VI, 61). Fihrist'in [[ibnul-bazyar|İbnü'l-Bâzyâr]]'ı mükemmel bir astronom olarak övdüğü (276; GAS VI, 193) ve yatay usturlabın ilk Müslüman yapımcısını öne çıkardığı (VI, 123) belirtilir. Archimedes hakkında ek uzun haberlerinin bulunduğu (V, 121) ve Theon'un dört kitabını zikrettiği bildirilir; Sezgin Theon'un halkalı küre yazısının Aleksandriyalı Theon'a ait olduğu bilgisinden kuşku duymaz (V, 181–182).",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS VI, 61",
+      "onculler": "Ca‘fer b. el-Müktefî; el-Ya‘kûbî (astronomi için bilinen en eski Arapça biyobibliyografik kaynak); İbnü'd-Dâye'nin Ahbâru'l-müneccimîn'i (GAS VI, 61)",
+      "ihtiyat_kaydi": "İbnü'n-Nedîm'in bu bölümlerinde Sezgin'in saptadığı hatalar için bkz. tenkitler (VI, 223; VII, 123, 140).",
+      "sonraki_etki": "—",
+      "gas": "GAS V, 121, 181–182; VI, 61, 123, 193"
+    },
+    {
+      "no": 10,
+      "baslik": "Dil Bilimi, Şiir ve Edebiyat Eserlerinin Fihristi",
+      "alt_baslik": "Filologların ve şairlerin eser listeleri",
+      "alan": "Dil Bilimi ve Edebiyat",
+      "metin": "GAS'ın dil bilimi ve edebiyat ciltlerinde İbnü'n-Nedîm'in ikinci makalesi (dilbilimciler ve sözlükçüler; Flügel 39–88; Tahran 45–97) eser listelerinin başlıca kaynağıdır. Sezgin birçok başlığı yalnızca Fihrist'e dayandırır ve bunu açıkça belirtir: K. el-Esvât (VIII, 76), K. el-Cerâd (VIII, 95), İ‘râbü'l-Kur'ân (IX, 66), K. el-Hikâye ve'l-mahkî ile K. Ferâ'idü'd-dür (XVII, 96), Haber ‘Abdülkays (XVI, 149). Ayrıca Binbir Gece'nin Fihrist'te anlatılan öyküsü (K. el-Efsâne/K. Elf leyle), Hammer'in Fihrist yazmasını kullanarak edebiyat tarihindeki bu sorunun en önemli kanıtını bulması (XVII, 242), ve Ebü't-Tayyib Ahu'ş-Şâfi‘î'nin kopyasından görülen K. Elf semer'in (XVII, 122) kaybolduğu bilgisi de burada yer alır; Ebân b. ‘Abdülhamîd el-Lâhikî'nin K. es-Sindbâd'ı çevirdiği (XVII, 261) ve Küçük ve Büyük Sindbâd (XVII, 261) de Fihrist'ten bilinir. Beşşâr b. Bürd'ün şiir üretimini o kadar büyük görür ki kimsenin onun eksiksiz bir divanını derleyemeyeceğini, yalnızca seçkiler bulunabileceğini savunur (GAS II, 456).",
+      "dayanak_turu": "Eser Metni ve Sezgin Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist (ed. G. Flügel, Leipzig 1871–72; Tahran 1350/1971); GAS XVII, 242, 261; VIII, 76, 95; IX, 66",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Başka başlıklar da yalnızca Fihrist'e dayanır: K. et-Tesniye ve'l-cem‘ (IX, 73), Esrârü'n-nahv ve Münâzaratü Sîbeveyh li'l-Müberred (IX, 96), K. el-Kâfî (IX, 145), K. el-Kavârîr (VIII, 71), K. Âdâbü'l-‘işre (XVII, 95). Bu tür 'yalnızca İbnü'n-Nedîm'de geçen' başlıkların bir kısmı için Sezgin 'belki bir karışıklık' ve 'belki bir istinsah hatası' gibi çekinceler koyar (VIII, 107; IX, 66; XVI, 287); bkz. tenkitler.",
+      "sonraki_etki": "Binbir Gece'nin kökeni sorunu Hammer'in Fihrist'i kullanmasıyla edebiyat tarihinde yeni bir kanıt kazanmıştır (GAS XVII, 242).",
+      "gas": "GAS II, 34; VIII, 17, 71, 76, 95, 107; IX, 18, 66, 73, 96, 145; XVI, 149, 287; XVII, 95, 96, 122, 242, 261; II, 456"
+    },
+    {
+      "no": 11,
+      "baslik": "Binbir Gece'nin Erken Tarihine Tanıklık",
+      "alt_baslik": "Hintçe ve Farsçadan çevrilmiş Efsâne kitabını ve el-Cahşiyârî'nin bin hikâyelik derleme girişimini anlatan raporu, Binbir Gece'nin oluşum tarihinin temel tanıklarındandır.",
+      "alan": "Edebiyat Tarihi",
+      "metin": "Sezgin'e göre [[el-mesudi|el-Mes‘ûdî]] ile İbnü'n-Nedîm'in (Flügel baskısı s. 304 vd.; Tahran baskısı s. 363 vd.) söz ettiği, Hintçeden ve Farsçadan çevrilmiş kitabın özgün başlığı K. el-Efsâne ya da K. el-Efsân'dır ve Arapça versiyonunda K. Elf leyle olarak görülür. İbnü'n-Nedîm raporunda ayrıca tarihçi ve edip Muhammed b. ‘Abdûs el-Cahşiyârî'nin (ö. 331/943) bin hikâyelik bir kitabın redaksiyonuna başladığını, ölümünden önce ancak dört yüz seksen gecelik kısmını toplayabildiğini ve her anlatının elli sayfa tuttuğunu bildirir. İbnü'n-Nedîm'in de kitaptan birkaç kısım gördüğü söylenir (GAS XVII, 242–243).",
+      "dayanak_turu": "Eserin Kendi Beyanı (Sezgin aktarımıyla)",
+      "dayanak": "el-Fihrist, Flügel nşr. 304 vd.; Tahran nşr. 363 vd.",
+      "onculler": "[[el-mesudi|el-Mes‘ûdî]]'nin aynı kitap hakkındaki bilgisi",
+      "ihtiyat_kaydi": "İbnü'n-Nedîm'in kitabın bazı kısımlarını gördüğü bilgisi Sezgin'de 'söylenmektedir' kaydıyla verilir.",
+      "sonraki_etki": "Binbir Gece'nin kökeni tartışmalarında temel kaynaklardan biri (GAS XVII, 242–243).",
+      "gas": "GAS XVII, 242–243"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Fihrist'in güvenilirliği (Câbir listeleri)",
+      "oncul": "Ruska (1928'e kadar): Fihrist'in verdiği bilgilerin masal dünyasına ait olması gerektiği kanaati",
+      "nedim": "Listelerin güvenilir olduğu, başlıkların çoğunun günümüze ulaşan yazılarla belgelendiği ve kronolojik sıranın doğrulandığı",
+      "modern": "Sezgin, GAS IV, 136, 178, 181",
+      "gas": "GAS IV, 136, 178, 181"
+    },
+    {
+      "konu": "Erken bibliyografik bilgiye yaklaşım",
+      "oncul": "Bu bilgilere kuşkuyla yaklaşan ve 'çifte ölçüt' uygulayan araştırmacılar",
+      "nedim": "Fihrist, edebiyat tarihi malzemesi ve edebî türlerin sistematikleştirilmesi için zengin bir kaynaktır",
+      "modern": "Sezgin, GAS II, 34",
+      "gas": "GAS II, 34"
+    },
+    {
+      "konu": "‘Abîd b. Şeriyye'nin tarihselliği",
+      "oncul": "Krenkow: İbnü'n-Nedîm'in uydurması",
+      "nedim": "Ebû Hâtim es-Sicistânî onu İbnü'n-Nedîm'den 150 yıl önce biliyordu; İbnü'n-Nedîm ilk emsâl kitabını ona nispet eder",
+      "modern": "Sezgin, GAS I, 259",
+      "gas": "GAS I, 259"
+    },
+    {
+      "konu": "Hammâd er-Râviye'nin yazılı kitabı",
+      "oncul": "İbnü'n-Nedîm (s. 92): kimsenin Hammâd'ın bir kitabını görmediği",
+      "nedim": "Sezgin: bu yalnızca 4./10. yy. ikinci yarısına ait bir varsayımdır; eski ve önemli kanıtlar (Ebû ‘Amr eş-Şeybânî; İbnü'l-Kelbî'nin Kitâb Hammâd'ı kullanması) aksini gösterir",
+      "modern": "Sezgin, GAS I, 367; XVI, 259",
+      "gas": "GAS I, 367; XVI, 259"
+    },
+    {
+      "konu": "İbnü'l-Kûfî'nin edebiyat tarihi yazıp yazmadığı",
+      "oncul": "Lippert: kapsamlı bir edebiyat tarihi yazmış olabileceği",
+      "nedim": "İbnü'n-Nedîm'in alıntıları (101–104, 108 vd., 358) böyle bir sonuca götürmez",
+      "modern": "Sezgin, GAS I, 385",
+      "gas": "GAS I, 385"
+    },
+    {
+      "konu": "Kustâ b. Lûkâ'nın Placita Philosophorum çevirisi",
+      "oncul": "Kraus: daha geç tarihli olduğu iddiası",
+      "nedim": "İbnü'n-Nedîm'in Kustâ'yı çevirmen olarak göstermesinin hata sayılması için iyi bir neden yok; ilk veya tek çeviri olduğunu söylemez",
+      "modern": "Sezgin, GAS IV, 187",
+      "gas": "GAS IV, 187"
+    },
+    {
+      "konu": "İbn Vahşiyye yazması",
+      "oncul": "Nöldeke ve Kraus: İbnü'n-Nedîm'in İbn Vahşiyye hakkındaki bilgilerini reddetmek",
+      "nedim": "İbnü'n-Nedîm İbn Vahşiyye'nin el yazısıyla bir nüsha görmüştür; Sezgin reddetme hakkını sorgular",
+      "modern": "Sezgin, GAS IV, 213, 326",
+      "gas": "GAS IV, 213, 326"
+    },
+    {
+      "konu": "Dâr er-Rûm",
+      "oncul": "Flügel çevirisi: Konstantinopel",
+      "nedim": "Najrânlı rahibin görüldüğü yer Bağdat'taki Rumlar mahallesi",
+      "modern": "Sezgin, GAS XIV, 249–250; Fück ZDMG 84/1930/117; Kračkovskij",
+      "gas": "GAS XIV, 249–250"
+    },
+    {
+      "konu": "Fihrist'teki Ebû Hayyân (Almagest yorumu)",
+      "oncul": "Dodge: Ebû Hassân ez-Ziyâdî el-Hasan b. ‘Usmân",
+      "nedim": "Sezgin: bozuk yazılış, Câbir b. Hayyân'a işaret eder; ez-Ziyâdî yalnızca muhaddis ve tarihçi olarak bilinir",
+      "modern": "Sezgin, GAS VI, 89 dipnot; IV, 270 dipnot",
+      "gas": "GAS VI, 89; IV, 270"
+    },
+    {
+      "konu": "Theon'un dört kitabı",
+      "oncul": "Klamroth'un çıkış noktası",
+      "nedim": "Sezgin kafa karıştırıcı bulur; Fihrist'teki nispeti reddetmez",
+      "modern": "Sezgin, GAS V, 181–182",
+      "gas": "GAS V, 181–182"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "ibnul-kufi",
+      "ad": "Ebü'l-Hasan İbnü'l-Kûfî",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "Fihrist'in çeşitli bölümlerinde (4, 52, 58, 66, 68–72, 74, 78, 89, 95, 96, 100, 101–104, 107, 108 vd., 111, 112, 141, 158) ona dayanır; el-Medâ'inî'nin geniş fihristini onun nüshasından almıştır; Sezgin kaynağın yazı, hâşiye, defter veya katalog olduğunu belirleyemez.",
+      "gas": "GAS I, 384–385"
+    },
+    {
+      "hedef": "el-kindi",
+      "ad": "el-Kindî",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Din Tarihi ve Coğrafya",
+      "ozet": "Hint dinleri hakkındaki anonim eseri el-Kindî'nin müellif nüshasında bulmuş; el-Kindî'nin coğrafya yazılarının başlıklarını (s. 260) vermiş; Hindistan haberlerinde onu anmıştır.",
+      "gas": "GAS I, 387; XIII, 243; XIV, 249"
+    },
+    {
+      "hedef": "es-serahsi",
+      "ad": "Ahmed b. et-Tayyib es-Serahsî",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Din Tarihi",
+      "ozet": "el-Kindî'nin Sâbiîler ve Keldânîler kitabının Serahsî'nin el yazısıyla kopyasını kullanmıştır (Fihrist 318–320).",
+      "gas": "GAS I, 387–388"
+    },
+    {
+      "hedef": "ebu-said-es-sirafi",
+      "ad": "Ebû Sa‘îd es-Sîrâfî",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Dil Bilimi",
+      "ozet": "Ahbâru'n-nahviyyîn'inden Fihrist'in 50, 53 ve 58. sayfalarında yararlanılmıştır.",
+      "gas": "GAS I, 386"
+    },
+    {
+      "hedef": "ebul-ferec-el-isfahani",
+      "ad": "Ebü'l-Ferec el-İsfahânî",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "Fihrist'te s. 141'de ve Eğânî I³, 5–6'da aynı malzemeye dayanıldığı belirtilir.",
+      "gas": "GAS I, 386"
+    },
+    {
+      "hedef": "saleb",
+      "ad": "Sa‘leb",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Dil Bilimi",
+      "ozet": "Sa‘leb'in bir kitabı İbn Mukle (ö. 328/940) tarafından istinsah edilmiş nüshadan Fihrist'in 39, 42, 53, 55, 66, 69, 74, 91. sayfalarında kullanılmıştır.",
+      "gas": "GAS I, 386"
+    },
+    {
+      "hedef": "ibn-mukle",
+      "ad": "Ebû ‘Abdullâh el-Hasan b. ‘Alî b. Mukle",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Dil Bilimi",
+      "ozet": "Sa‘leb'in kitabını istinsah eden kişi (ö. 328/940).",
+      "gas": "GAS I, 386"
+    },
+    {
+      "hedef": "ebu-umer-ez-zahid",
+      "ad": "Ebû ‘Umer ez-Zâhid",
+      "tur": "Müellif Nüshası Sahibi",
+      "kategori": "islam-etki",
+      "alan": "Dil Bilimi",
+      "ozet": "İbnü'n-Nedîm, K. en-Nevâdir'i 150 yapraklık, Ebû ‘Umer ez-Zâhid'in düzeltmelerini içeren nüshada gördü.",
+      "gas": "GAS II, 87; VIII, 31"
+    },
+    {
+      "hedef": "es-sukkeri",
+      "ad": "es-Sükkerî",
+      "tur": "Nüsha Sahibi",
+      "kategori": "islam-etki",
+      "alan": "Dil Bilimi",
+      "ozet": "K. en-Nevâdir ve K. el-Meşâdir'i es-Sükkerî'nin kopyasından, K. ez-Zübâb'ı onun el yazısından, Garîbü'l-hadîs'i yaklaşık 200 yapraklık nüshasından biliyordu.",
+      "gas": "GAS VIII, 45, 76, 128"
+    },
+    {
+      "hedef": "ibn-vahsiyye",
+      "ad": "İbn Vahşiyye",
+      "tur": "Kaynağı ve Tartışma Konusu",
+      "kategori": "polemik",
+      "alan": "Simya ve Botanik",
+      "ozet": "İbnü'n-Nedîm İbn Vahşiyye'nin el yazısıyla bir nüsha görmüştür; Nöldeke ve Kraus'un onun beyanlarını reddetmesini Sezgin sorgular; Nöldeke sahtecinin İbnü'n-Nedîm'in çağdaşı Ebû Tâlib ez-Zeyyât olabileceğini düşünmüştür.",
+      "gas": "GAS IV, 213, 326"
+    },
+    {
+      "hedef": "cabir-b-hayyan",
+      "ad": "Câbir b. Hayyân",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Simya",
+      "ozet": "Câbir'in büyük ve küçük listelerini ve kronolojik sırayı aktarır; Sezgin'e göre listeler güvenilirdir.",
+      "gas": "GAS IV, 134–136, 178, 181"
+    },
+    {
+      "hedef": "halid-b-yezid",
+      "ad": "Hâlid b. Yezîd",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Simya",
+      "ozet": "İbnü'n-Nedîm onun didaktik şiirlerini ve simya vasiyetini görmüş, simya kitaplarının Yunanca ve Kıptîceden çevrilmesi emri hakkında bilgi aktarmıştır.",
+      "gas": "GAS IV, 122"
+    },
+    {
+      "hedef": "kusta-b-luka",
+      "ad": "Kustâ b. Lûkâ",
+      "tur": "Çevirmen (Kaynakta)",
+      "kategori": "islam-etki",
+      "alan": "Felsefe",
+      "ozet": "Placita Philosophorum'un çevirmeni olarak yalnızca Fihrist'ten bilinir; Sezgin Kraus'un geç tarih iddiasına katılmaz.",
+      "gas": "GAS IV, 187"
+    },
+    {
+      "hedef": "huneyn-b-ishak",
+      "ad": "Huneyn b. İshâk",
+      "tur": "Çevirmen (Kaynakta)",
+      "kategori": "islam-etki",
+      "alan": "Tıp",
+      "ozet": "Galen yorumunun çevirisi konusunda Fihrist (s. 288) ve İbnü'l-Kıftî'nin beyanı Huneyn'in kendi beyanıyla çelişir; Sezgin bunu hata sayar.",
+      "gas": "GAS III, 36"
+    },
+    {
+      "hedef": "ebu-maser-el-belhi",
+      "ad": "Ebû Ma‘şer el-Belhî",
+      "tur": "Biyografisi",
+      "kategori": "islam-etki",
+      "alan": "Astroloji",
+      "ozet": "İbnü'n-Nedîm 272 yılında Vâsıt'ta öldüğü bilgisini ve Bağdat'taki oturduğu yeri verir; Sezgin, Ebû Ma‘şer'in 279 yılındaki bir gözlemi için İbnü'n-Nedîm'in verdiği dayanaksız tarihi not eder.",
+      "gas": "GAS VII, 139–140"
+    },
+    {
+      "hedef": "el-ceyhani",
+      "ad": "el-Ceyhânî",
+      "tur": "Biyobibliyografi Kaydı",
+      "kategori": "islam-etki",
+      "alan": "Coğrafya",
+      "ozet": "el-Fakîh'in kitabını el-Ceyhânî'den kopyaladığını bildirir; bu, el-Fakîh'in kitabının 290/903'ten sonraya tarihlenmesini gerektirir. Ahmed b. Muhammed / Muhammed b. Ahmed adı karışıklığı Sezgin'e göre İbnü'n-Nedîm ve Mes‘ûdî'nin haberleriyle pekişir.",
+      "gas": "GAS XIV, 164, 185"
+    },
+    {
+      "hedef": "ibnul-bazyar",
+      "ad": "İbnü'l-Bâzyâr",
+      "tur": "Biyografisi",
+      "kategori": "islam-etki",
+      "alan": "Astronomi",
+      "ozet": "Fihrist onu mükemmel bir astronom olarak över; zîci kayıptır.",
+      "gas": "GAS VI, 193"
+    },
+    {
+      "hedef": "ez-ziyadi",
+      "ad": "Ebû Hassân ez-Ziyâdî",
+      "tur": "Tartışma Konusu",
+      "kategori": "polemik",
+      "alan": "Astronomi",
+      "ozet": "Dodge, Fihrist'teki Ebû Hayyân'ı ez-Ziyâdî ile özdeşleştirir; Sezgin ez-Ziyâdî'nin yalnızca muhaddis ve tarihçi olarak bilinmesini gerekçe göstererek reddeder.",
+      "gas": "GAS VI, 89"
+    },
+    {
+      "hedef": "ebu-hatim-es-sicistani",
+      "ad": "Ebû Hâtim es-Sicistânî",
+      "tur": "Doğrulayıcı Kaynak",
+      "kategori": "polemik",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "‘Abîd b. Şeriyye'yi İbnü'n-Nedîm'den 150 yıl önce bilmesi, Krenkow'un 'uydurma' iddiasını çürütür.",
+      "gas": "GAS I, 259"
+    },
+    {
+      "hedef": "hammad-er-raviye",
+      "ad": "Hammâd er-Râviye",
+      "tur": "Tartışma Konusu",
+      "kategori": "polemik",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "İbnü'n-Nedîm (s. 92) Hammâd'ın kitabını kimsenin görmediğini söyler; Sezgin bunu 4./10. yy. ikinci yarısına ait bir varsayım sayar.",
+      "gas": "GAS I, 367; XVI, 259"
+    },
+    {
+      "hedef": "ebu-hanife-ed-dineveri",
+      "ad": "Ebû Hanîfe ed-Dîneverî",
+      "tur": "Tartışma Konusu (Baskı Hatası)",
+      "kategori": "polemik",
+      "alan": "Sözlükbilim",
+      "ozet": "Flügel metnindeki K. er-Radd ‘alâ raṣad el-İsfahânî, K. er-Red ‘alâ Luğde el-İsfahânî için bir istinsah hatasıdır (Tahran 86).",
+      "gas": "GAS VI, 159"
+    },
+    {
+      "hedef": "yahya-b-adi",
+      "ad": "Yahyâ b. ‘Adî",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Felsefe",
+      "ozet": "Yahyâ b. ‘Adî'nin el yazısıyla Aristo kitapları fihristi kullanılmıştır (Fihrist 252).",
+      "gas": "GAS I, 387"
+    },
+    {
+      "hedef": "sabit-b-kurre",
+      "ad": "Sâbit b. Kurre",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Tıp",
+      "ozet": "'Hippokrat' adlı hekimlerin sayısı üzerine müellif nüshası kullanılmıştır (Fihrist 293–294).",
+      "gas": "GAS I, 388"
+    },
+    {
+      "hedef": "ishak-b-huneyn",
+      "ad": "İshâk b. Huneyn",
+      "tur": "Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Tıp",
+      "ozet": "Târîhu'l-etibbâ'sı Fihrist'in 286, 287, 292. sayfalarında kullanılmıştır.",
+      "gas": "GAS I, 388"
+    },
+    {
+      "hedef": "gustav-flugel",
+      "ad": "G. Flügel",
+      "tur": "Neşreden",
+      "kategori": "modern-arastirma",
+      "alan": "Neşir",
+      "ozet": "Fihrist'in 1871–72'de ilk neşrini hazırladı; Dâr er-Rûm'u 'Konstantinopel' diye çevirmesi ve bazı bozuk okumalar Sezgin tarafından işaret edilir.",
+      "gas": "GAS I, 388; XIV, 249–250; XVII, 15, 119"
+    },
+    {
+      "hedef": "johann-fuck",
+      "ad": "J. Fück",
+      "tur": "İnceleyen ve Neşreden",
+      "kategori": "modern-arastirma",
+      "alan": "Neşir ve İnceleme",
+      "ozet": "Chester Beatty yazmasından bir bölümü yayımladı (1955), Tonk yazmasını ve onuncu makaledeki simya bölümünü (Ambix 1951) inceledi; ZDMG 84/1930/111–124.",
+      "gas": "GAS I, 387–388; XIV, 249–250"
+    },
+    {
+      "hedef": "bayard-dodge",
+      "ad": "B. Dodge",
+      "tur": "Tercüme Eden",
+      "kategori": "modern-arastirma",
+      "alan": "Tercüme",
+      "ozet": "İngilizce tercümenin (New York–London 1970) yazarı; Sezgin Ebû Hayyân yorumunu kabul etmez.",
+      "gas": "GAS VI, 89, 303; V, 429"
+    },
+    {
+      "hedef": "riza-teceddud",
+      "ad": "Rıdâ Teceddüd",
+      "tur": "Neşreden",
+      "kategori": "modern-arastirma",
+      "alan": "Neşir",
+      "ozet": "Tahran 1350 (1971) neşrini hazırladı; Tahran baskısı ile Flügel arasındaki okuma farkları GAS'ta işaretlenir.",
+      "gas": "GAS VI, 303; XVI, 443; XVII, 119"
+    },
+    {
+      "hedef": "julius-ruska",
+      "ad": "J. Ruska",
+      "tur": "Eleştirmen",
+      "kategori": "polemik",
+      "alan": "Simya",
+      "ozet": "Fihrist'in verdiği bilgilere önce şüpheyle yaklaşmış, sonra görüşünü değiştirmiş; Sezgin ‘ilmü'ş-şan‘a çevirisi ve Stephanos kimliklendirmelerine katılmaz.",
+      "gas": "GAS IV, 6, 108, 122, 178, 181"
+    },
+    {
+      "hedef": "paul-kraus",
+      "ad": "P. Kraus",
+      "tur": "Eleştirmen",
+      "kategori": "polemik",
+      "alan": "Felsefe ve Simya",
+      "ozet": "Kustâ b. Lûkâ'nın Placita çevirisinin geç tarihli olduğunu ve İbn Vahşiyye hakkındaki beyanları reddeden görüşler Sezgin tarafından sorgulanır.",
+      "gas": "GAS IV, 187, 213"
+    },
+    {
+      "hedef": "theodor-noldeke",
+      "ad": "Th. Nöldeke",
+      "tur": "Eleştirmen",
+      "kategori": "polemik",
+      "alan": "Simya ve Botanik",
+      "ozet": "İbn Vahşiyye'nin yazılarının sahteciliği tartışmasında Fihrist'in beyanlarını reddetmeye eğilimlidir.",
+      "gas": "GAS IV, 213, 326"
+    },
+    {
+      "hedef": "krenkow",
+      "ad": "F. Krenkow",
+      "tur": "Eleştirmen",
+      "kategori": "polemik",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "‘Abîd b. Şeriyye'nin İbnü'n-Nedîm'in uydurması olduğunu iddia etmiştir; Sezgin yanlış bulur.",
+      "gas": "GAS I, 259"
+    },
+    {
+      "hedef": "johann-lippert",
+      "ad": "J. Lippert",
+      "tur": "Eleştirmen",
+      "kategori": "polemik",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "İbnü'l-Kûfî'nin kapsamlı bir edebiyat tarihi yazdığı fikri Sezgin'in alıntılara dayalı yorumuyla uyuşmaz.",
+      "gas": "GAS I, 385"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-Fihrist",
+      "alan": "Biyobibliyografya, Kültür ve Edebiyat Tarihi",
+      "statu": "Mevcut",
+      "ozet": "Sezgin'e göre Arap-İslam edebiyatının bilinen en eski (ve belki tek) genel tarihi; bilimlerin sınıflandırmasını biyografilerle birleştirir ve çeşitli kütüphanelerden olağanüstü miktarda malzeme içerir. H. 377'de yazılmıştır; sonraki tarihli notlar (H. 392, s. 87; H. 400 sonrası, s. 169) başka bir elden olabilir. GAS'ın atıflarından kapsamı şöyle çıkar: ikinci makale dilbilimciler ve sözlükçüler (Flügel 39–88; Tahran 45–97; GAS VIII, 17; IX, 18); sekizinci makale masal ve hikâye malzemesi (Flügel 304 vd.; Tahran 363 vd.; GAS XVII, 242, 261); dokuzuncu makalenin ikinci yarısı Hindistan ve Çin haberleri (Flügel 345–347; GAS XIV, 249); onuncu makale simya (GAS I, 387–388); yedinci makalenin ikinci bölümü matematik, astronomi, astroloji ve teknik (GAS VI, 61). Yöntem: kaynak gösterdiği kitapların büyük bölümünü bizzat görmüş bir sahaf olarak yazar; İbnü'l-Kûfî, es-Sîrâfî, Ebü'l-Ferec el-İsfahânî, İbn Mukle'nin aktardığı Sa‘leb kitabı, Ebü'l-Feth en-Nahvî, İbn Süfyân el-Hazzâz'ın müellif nüshası, Ebü't-Tayyib Ahu'ş-Şâfi‘î, Ca‘fer b. el-Müktefî ve başkalarının yazılı malzemesini kullanır (GAS I, 386–388). Eserin GAS'taki farklı kısımlarında Flügel baskısı hataları, Tahran baskısı ve Chester Beatty yazması ile farklar tespit edilmiştir (bkz. tenkitler).",
+      "nushalar": [
+        "Paris 4457 (237 vr. vd., H. 627; Vajda 342) — Flügel baskısının dayandığı yazma",
+        "Paris 4458 (246 vr. vd.; Köprülü 1134'teki külliyatın bir bölümünün yeni bir kopyası; Massignon, Bibliographie Hallagienne 172; Ritter, Islam 17/1928/16) — Flügel'in dayandığı yazma",
+        "Leiden 20 (247–254 vr.; yedinci makaleden sonrasını içerir; Houtsma, WZKM 4/1890/217–35) — Flügel'in dayandığı yazma",
+        "Leiden 21 (315–321 ve 398–469 sayfa arası kısımlar; Voorhoeve 83) — Flügel'in dayandığı yazma",
+        "Viyana 33 (166 vr. vd., 1840 tarihli; Köprülü 1134'ün aslının kopyası, karşılaştırılmamış) — Flügel'in dayandığı yazma",
+        "Viyana 34 (167 vr. vd.; Köprülü 1135'in kopyası) — Flügel'in dayandığı yazma",
+        "İstanbul, Köprülü 1134 (179 vr. vd.; çok eski değil; Ritter, Islam 17, 17–20) — Flügel'in kısmen dolaylı kullandığı veya hiç kullanmadığı yazma",
+        "İstanbul, Köprülü 1135 (118 vr. vd., H. 600; Ritter, Islam 17, 16–17) — aynı grup",
+        "İstanbul, Şehid Ali 1934 (181 vr. vd., oldukça eski; Ritter, Islam 17, 20–22) — aynı grup",
+        "Chester Beatty 3315 (119 vr. vd., H. 5. yy.; müellif nüshasının kopyası) — aynı grup",
+        "Medine, ‘Ârif Hikmet, târîh 488 (kopya: Teymûr) — aynı grup",
+        "Bağdat, Evkâf 784 (‘Avvâd, Sumer 13/68) — aynı grup",
+        "Tonk (Rajputana), Sa‘îdiyye (44 vr. vd., H. 11. yy.; Fück, ZDMG 90/1936/298–321) — aynı grup",
+        "Tatvan: bir kopyanın korunduğu belirtilir (kayıt numarası GAS'ta verilmiyor)"
+      ],
+      "nesir_tercume": "G. Flügel (notlarıyla), ölümünden sonra J. Rüdiger ve A. Müller, I–II, Leipzig 1871–72; tıpkıbasım Hayyât, Beyrut 1964 (GAS I, 388); Kahire 1348; Chester Beatty yazmasından bir bölüm: J. Fück, Some hitherto unpublished Texts on the Mu‘tazilite Movement from Ibn an-Nadim's K. al-Fihrist, Mél. Muh. Şafî, Lahore II, 1955, 51–74; Kitâbü'l-Fihrist li'n-Nedîm, nşr. Rıdâ Teceddüd, Tahran 1350 (1971); B. Dodge, The Fihrist of al-Nadim, I–II, New York–London 1970 (İngilizce tercüme); Historiography and Classification of Science in Islam, 1–2, Frankfurt 2005 (tıpkıbasım)",
+      "gas": "GAS I, 385–388; II, 34; VI, 61, 303; VIII, 17, 288; IX, 18; XIV, 98, 248–250; XV, 242–243; XVII, 242, 272",
+      "alternatif_ad": "Kitâbü'l-Fihrist"
+    },
+    {
+      "no": 2,
+      "ad": "K. et-Teşbîhât",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Yâkût'a göre (İrşâd VI, 408) İbnü'n-Nedîm'e ait bir eser olarak anılır; GAS bu eser hakkında başka bir bilgi vermez, eserin varlığı veya içeriği teyit edilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS I, 385"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 2,
+      "kutuphaneler": "Paris 4457 (H. 627), 4458"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 2,
+      "kutuphaneler": "Leiden 20, 21 (kısmî)"
+    },
+    {
+      "sehir": "Viyana",
+      "ulke": "Avusturya",
+      "sayi": 2,
+      "kutuphaneler": "Viyana 33, 34"
+    },
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 3,
+      "kutuphaneler": "Köprülü 1134, 1135 (H. 600), Şehid Ali 1934"
+    },
+    {
+      "sehir": "Chester Beatty (şehir GAS'ta belirtilmiyor)",
+      "ulke": "GAS'ta belirtilmiyor",
+      "sayi": 1,
+      "kutuphaneler": "Chester Beatty 3315 (H. 5. yy.)"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "Suudi Arabistan",
+      "sayi": 1,
+      "kutuphaneler": "‘Ârif Hikmet, târîh 488"
+    },
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 1,
+      "kutuphaneler": "Evkâf 784"
+    },
+    {
+      "sehir": "Tonk (Rajputana)",
+      "ulke": "Hindistan",
+      "sayi": 1,
+      "kutuphaneler": "Sa‘îdiyye (H. 11. yy.)"
+    },
+    {
+      "sehir": "Tatvan",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Kopya (numara belirtilmiyor)"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Neccâr (ö. 643/1245); Fihrist neşri XII, n. 2 (Flügel)",
+        "nitelik": "Ölüm tarihi haberi",
+        "bilgi": "İbnü'n-Nedîm'in ölümünü 385/995 olarak verir.",
+        "gas": "I, 385"
+      },
+      {
+        "eser": "eş-Şafedî, el-Vâfî bi'l-vefeyât II, 197",
+        "nitelik": "Ölüm tarihi haberi",
+        "bilgi": "Ölümünü 380/990 olarak verir.",
+        "gas": "I, 385"
+      },
+      {
+        "eser": "ez-Zehebî (İbn Hacer, Lisânü'l-Mîzân V, 72 üzerinden)",
+        "nitelik": "Ölüm tarihi haberi",
+        "bilgi": "Tarih vermez; 5./11. yüzyılın başında öldüğünü bildirir.",
+        "gas": "I, 385"
+      },
+      {
+        "eser": "Yâkût, İrşâdü'l-erîb VI, 408",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "İbnü'n-Nedîm'e K. et-Teşbîhât adlı eseri nispet eder; başka yerde bilinmeyen bir eserdir.",
+        "gas": "I, 385"
+      },
+      {
+        "eser": "el-Fihrist (kendi beyanları: s. 237 ve diğer sayfalar)",
+        "nitelik": "Otobiyografik kayıt",
+        "bilgi": "Ebû Bekr el-Berde'î ile H. 340'taki tanışma ve el-Berde'î'nin kendisine eser başlıkları bildirmesi; H. 377'de Bağdat'ta Necrânlı rahip ile görüşme; telif tarihi H. 377.",
+        "gas": "I, 385; XIV, 249"
+      },
+      {
+        "eser": "Ziriklî VI, 253; Kehhâle IX, 41–42; Yâkût İrşâd XVIII², 17; Hacı Halife 1303",
+        "nitelik": "Kaynak gösterimi",
+        "bilgi": "GAS I, 387–388'de İbnü'n-Nedîm literatürü olarak sıralanır.",
+        "gas": "I, 388"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "el-Fihrist, nşr. G. Flügel (notlarıyla), J. Rüdiger ve A. Müller, I–II, Leipzig 1871–72",
+        "dil": "Arapça",
+        "konu": "İlk bilimsel neşir; Sezgin bu baskının dayandığı ve dayanmadığı yazmaları ayrı ayrı sayar.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "el-Fihrist, tıpkıbasım Hayyât, Beyrut 1964 (tarihsiz basım: XV, 242)",
+        "dil": "Arapça",
+        "konu": "Flügel neşrinin tıpkıbasımı.",
+        "gas": "I, 388; XV, 242"
+      },
+      {
+        "eser": "el-Fihrist, Kahire 1348",
+        "dil": "Arapça",
+        "konu": "Kahire baskısı.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "Kitâbü'l-Fihrist li'n-Nedîm, nşr. Rıdâ Teceddüd, Tahran 1350 (1971)",
+        "dil": "Arapça",
+        "konu": "Chester Beatty yazmasını da gözeten baskı; GAS Flügel'den sapmalar için sık sık Tahran sayfalarını verir.",
+        "gas": "II, 705; V, 429; VI, 303; VIII, 288; XVII, 272"
+      },
+      {
+        "eser": "B. Dodge, The Fihrist of al-Nadim. A Tenth-Century Survey of Muslim Culture, ed. ve trc., I–II, New York–London 1970",
+        "dil": "İngilizce",
+        "konu": "Tam İngilizce tercüme; Sezgin Dodge'ın Ebû Hayyân'ı Ebû Hassân ez-Ziyâdî ile özdeşleştirmesini reddeder (VI, 89).",
+        "gas": "V, 429; VI, 89, 303; VIII, 288; XV, 243; XVII, 272"
+      },
+      {
+        "eser": "Historiography and Classification of Science in Islam, 1–2, Frankfurt 2005",
+        "dil": "Arapça (tıpkıbasım)",
+        "konu": "Fihrist'in tıpkıbasımı olarak anılır.",
+        "gas": "XV, 242–243; XVII, 272"
+      },
+      {
+        "eser": "J. Fück, Some hitherto unpublished Texts on the Mu‘tazilite Movement from Ibn an-Nadim's K. al-Fihrist, Mél. Muh. Şafî, Lahore II, 1955, 51–74",
+        "dil": "Arapça/İngilizce",
+        "konu": "Chester Beatty yazmasından bir bölümün neşri.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "J. Fück, 10. makalenin (simya) çevirisi, Ambix 4/1951",
+        "dil": "Almanca/İngilizce",
+        "konu": "Fihrist'in simya bölümünün tercümesi.",
+        "gas": "I, 387–388"
+      },
+      {
+        "eser": "G. Flügel, Hint tıp eserleri bölümünün tercümesi",
+        "dil": "Almanca",
+        "konu": "Hint tıbbı tartışmasında kullanılmıştır.",
+        "gas": "III, 187"
+      },
+      {
+        "eser": "Hammer-Purgstall: Fihrist'in Binbir Gece bölümünün ilk neşri ve Fransızca tercümesi",
+        "dil": "Arapça/Fransızca",
+        "konu": "Binbir Gece'nin kökeni sorunu.",
+        "gas": "XVII, 242"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "J. Fück, Eine arabische Literaturgeschichte aus dem 10. Jahrhundert n. Chr. (Der Fihrist des Ibn an-Nadîm), ZDMG 84/1930/111–124",
+        "konu": "Fihrist'in genel tanıtımı; Dâr er-Rûm tartışması (s. 117).",
+        "gas": "XIV, 249–250; I, 676"
+      },
+      {
+        "eser": "J. Fück, Tonk yazması hakkında, ZDMG 90/1936/298–321",
+        "konu": "Tonk (Rajputana) Sa‘îdiyye yazması.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "M. Ritter, Islam 17/1928, s. 16–22",
+        "konu": "Köprülü 1134, 1135 ve Şehid Ali 1934 yazmaları.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "M. Houtsma, WZKM 4/1890/217–35",
+        "konu": "Leiden 20 yazması.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "B. Dodge, Hayât İbn an-Nadîm, RAAD 45/1970/545–555",
+        "konu": "İbnü'n-Nedîm'in hayatı.",
+        "gas": "VI, 61"
+      },
+      {
+        "eser": "R. Sellheim, Das Todesdatum des Ibn an-Nadîm, Isr. Or. St. 2/1972/428–432",
+        "konu": "Ölüm tarihi.",
+        "gas": "VI, 61"
+      },
+      {
+        "eser": "Klamroth, ZDMG 40, 41; Lippert, WZKM 11, 147; Gray (Museon 1915); Rosen; Arberry (IRA Miscellany 1949); Ali (MMʿİʿİ 8/1961, 10/1962)",
+        "konu": "GAS I, 386–388'de İbnü'n-Nedîm ve kaynakları literatürü olarak anılır.",
+        "gas": "I, 386–388"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Vajda, Paris yazma kataloğu",
+        "kapsam": "Paris 4457 (no. 342).",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "Voorhoeve, Leiden katalog",
+        "kapsam": "Leiden 21 (no. 83).",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "‘Avvâd, Sumer 13/68",
+        "kapsam": "Bağdat Evkâf 784.",
+        "gas": "I, 388"
+      },
+      {
+        "eser": "Massignon, Bibliographie Hallagienne 172",
+        "kapsam": "Paris 4458 hakkında.",
+        "gas": "I, 388"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Brockelmann, GAL I, 147, 3",
+        "konu": "GAS I, 385'te karşılığı olarak gösterilir.",
+        "gas": "I, 385"
+      },
+      {
+        "eser": "el-Ya‘kûbî, Târîh",
+        "konu": "Yunanca tercüme edebiyatını yaklaşık bir asır önce tasvir eden öncül.",
+        "gas": "I, 386; VI, 61"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Ölüm Tarihi: Ciltler Arası Çelişki",
+      "tur": "Çelişki",
+      "ozet": "Sezgin I, 385'te ölüm yılının bilinmediğini belirtir ve üç haberi sıralar: İbnü'n-Neccâr 385/995, eş-Şafedî 380/990, ez-Zehebî tarihsiz erken 5./11. yy. Fihrist'teki H. 392 (s. 87) ve H. 400 sonrası (s. 169) kayıtları daha geç bir tarihe işaret eder, ama başka bir elden olabilir. Diğer ciltlerde ise farklı değerler kullanılır: VI, 61'de 'ö. 380/990'; VIII, 17 ve IX, 18'de 385/995 civarı; XIV, 248'de yaklaşık 400/1009. VI, 61'deki dipnot R. Sellheim'in ölüm tarihi makalesine ve B. Dodge'ın biyografi makalesine gönderir. Madde bu farkı çözmez; tek kesin tarih Fihrist'in H. 377'de yazılmasıdır.",
+      "gas": "GAS I, 385; VI, 61; VIII, 17; IX, 18; XIV, 248"
+    },
+    {
+      "baslik": "Ad Biçimlerinin Cilt Cilt Değişmesi",
+      "tur": "Tutarsızlık",
+      "ozet": "Ad GAS'ta farklı sıralarla verilir: Ebü'l-Ferec Muhammed b. Ebû Ya‘kûb b. İshâk en-Nedîm el-Varrâk el-Bağdâdî (I, 385); Muhammed b. Ebî Ya‘kûb b. İshâk İbnü'n-Nedîm el-Verrâk el-Bağdâdî (XV, 242); Muhammed b. İshâk b. Ebî Ya‘kûb İbnü'n-Nedîm el-Varrâk el-Bağdâdî (XVII, 272); Ebü'l-Ferec Muhammed b. İshâk b. en-Nedîm el-Bağdâdî (VIII, 17; IX, 18); Muhammed b. İshâk b. en-Nedîm (VI, 61); Ebü'l-Ferec Muhammed b. Ebî Ya‘kûb b. İshâk en-Nedîm el-Bağdâdî (XIV, 248). Dizinler de farklı biçimlerde çapraz gönderme yapar (III, VI, VII, XIII dizinleri). Batı yazımları: Ibn an-Nadim (I, 676; XVII, 272), İbn an-Nadım (VI, 303).",
+      "gas": "GAS I, 385; VI, 61; VIII, 17; IX, 18; XIV, 248; XV, 242; XVII, 272"
+    },
+    {
+      "baslik": "Ca‘fer b. el-Müktefî'nin Ölüm Yılı: GAS I'in Kendi Düzeltmesi",
+      "tur": "Sezgin'in Kendi Kaydında Düzeltme",
+      "ozet": "GAS I, 388'in 1. dipnotunda Fihrist'in kullandığı müellif nüshasının sahibi Ca‘fer b. el-Müktefî için 320/932 verilir. GAS VII, 275 ise onun 377/987'de öldüğünü bildirir ve 'GAS I, 387'de ölüm yılının düzeltilmesi gerektiğini' ekler; GAS VI, 61 de 294/906–377/987 verir. Bu madde GAS I'deki yıl yerine sonraki cildin düzeltmesini esas alır.",
+      "gas": "GAS I, 388; VI, 61; VII, 275"
+    },
+    {
+      "baslik": "Fihrist'in Kaçırdığı Eserler ve Bilmediği Kişiler",
+      "tur": "Eksiklik",
+      "ozet": "Sezgin genel olarak İbnü'n-Nedîm'in daha eski kaynaklardan ve korunmuş kitaplardan anlaşıldığı kadarıyla birçok eseri kaçırdığını belirtir (I, 386). Somut örnekler: Antyllos'u ne İbnü'n-Nedîm ne İbnü'l-Kıftî bilir (III, 63); Oreibasios'un Galen'den önce mi sonra mı yaşadığını bilmez (s. 292; III, 152); Aëtios'un büyük derlemesini bilmez (III, 165); Mu‘âz'ın kitap yazıp yazmadığına dair (s. 65) bilgisi yoktur ve sonraki çağdaş haber daha güvenilirdir (IX, 115); et-Tuvâl'in hiçbir kitabını bilmez (IX, 137); Dağfel'in bir musannefi olmadığını söylerken ya hiçbir kitabını bilmiyordu ya da musannef terimini yalnızca sistematik tertipli kitap olarak anlamıştır (I, 264); Arşimed'in Arapçaya çevrilmesinde mütercim adını vermez (V, 128). Sezgin, İbnü'n-Nedîm'in erken filologlar listesinin eksiksiz olmadığını Ca‘fer b. Beşşâr el-Esedî'nin Kasîdetü'l-garîb'ini içermemesinden çıkarır (VIII, 9); es-Suyûtî'nin tabakât eseri ise İbnü'n-Nedîm, Yâkût ve el-Kıftî'de eksik olan erken dönem bilgilerini içerir (VIII, 19).",
+      "gas": "GAS I, 264, 386; III, 63, 152, 165; V, 128; IX, 115, 137; VIII, 9, 19"
+    },
+    {
+      "baslik": "Çelişkili ve Tutarsız Bilgiler",
+      "tur": "Çelişki",
+      "ozet": "Sezgin, Fihrist'te farklı kaynakların kullanımından kaynaklanabilecek çelişkiler bulunduğunu belirtir (I, 386); dipnotlarda iki örnek verir: erken 'devle' kitapları hakkındaki çelişkili bilgiler (I, 310) ve Hammâd er-Râviye hakkındaki çelişki (I, 367). İbnü'n-Nedîm (s. 92) Hammâd'ın bir kitabını kimsenin görmediğini söyler; Sezgin bunun yalnızca 4./10. yy. ikinci yarısına ait bir varsayım olduğunu, [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]] ve [[ibnul-kelbi|İbnü'l-Kelbî]]'nin Kitâb Hammâd'ı kullanması gibi eski ve önemli kanıtlarla çeliştiğini bildirir (I, 367; XVI, 259).",
+      "gas": "GAS I, 310, 367, 386; XVI, 259"
+    },
+    {
+      "baslik": "Yanlış Bilgi ve Hatalı Kronoloji",
+      "tur": "Hatalı Bilgi",
+      "ozet": "Sezgin'in açıkça hata dediği veya hata saydığı yerler: Galen şerhinin Huneyn tarafından Muhammed b. Mûsâ için çevrildiği bilgisi (Fihrist 288) Huneyn'in kendi beyanıyla çeliştiği için 'İbnü'n-Nedîm ve İbnü'l-Kıftî'nin beyanında bir hata vardır' (III, 36); bir kitabın babasına ithaf edildiği bilgisi hatalıdır (III, 154); Emessalı Magnus'un Galen'den önce yaşadığı ve Hipokrat'ın öğrencisi olduğu düşüncesi (s. 293) sonraki araştırmalarla uyuşmaz, 6. yüzyıl ileri sürülmüştür (III, 165); bir hekimin kimliği Aphrodisiaslı Alexander veya aynı adlı başka bir hekimle karıştırılır (III, 162–163); Zîc-i Vâdık hakkındaki bilgi büyük ihtimalle hatalı kaydedilmiştir ve İbnü'l-Kıftî bu noktada onu izlememiştir (VI, 223); [[ebu-maser-el-belhi|Ebû Ma‘şer]]'in 279 yılındaki bir gözlemi için dayanaksız bir tarih (VII, 140 dipnot; Sezgin Chronologie baskısında yazım hatası olabileceğini de ekler); iki âlim hakkında Fihrist'teki bilgilerin kopyalanması sırasında oluşan bir karışıklık (VII, 123 dipnot). Sezgin, Halepli şair en-Nâmî hakkındaki Fihrist kaydını (s. 169) 'hatalı' olarak işaretler (II, 503).",
+      "gas": "GAS III, 36, 154, 162, 165; VI, 223; VII, 123, 140; II, 503"
+    },
+    {
+      "baslik": "Yanlış Nispetler",
+      "tur": "Hatalı Nispet",
+      "ozet": "VIII, 122 dipnotu: Fihrist'te sehven ona, kendisinden çok sonra gelen [[saleb|Sa‘leb]]'in kitabına ait K. Şerh K. el-Fasîh atfolunur. IX, 103 dipnot 2: yalnızca Fihrist'te (s. 64) Ebû ‘Alî el-Fârisî'nin kendisi K. Şerhi ebyâti'l-İzâh'ın yazarı gösterilir; Sezgin bunun 'kesinlikle yanılgıya dayandığını' belirtir. IX, 113: Şerhu K. el-Hicâ' için Kıftî'ye göre yazar İbnü's-Serrâc'dır; İbnü'n-Nedîm ve Yâkût'ta yanlışlıkla el-‘Ummânî'nin kendi K. el-Hicâ'sı olarak geçer. II, 562: Fihrist s. 146'da (Tahran 163; İngilizce trc. 321) bir eser, el-Buhtürî yerine yanlışlıkla nahivcilere nispet edilir. VII, 325: Fihrist s. 275'te el-Hasan b. Sehl b. Nevbaht adına anılan K. el-Envâ'nın, astrolog el-Hasan b. Sehl [[es-serahsi|es-Serahsî]] ile karıştırılıp karıştırılmadığı kesin değildir. XVI, 273: K. el-Ahlâm başlığı belki yanlışlıkla el-İhtilâm olabilir (İbnü'n-Nedîm ve diğerlerine göre). I, 434: Fihrist 208'de Yahyâ b. (Ebû) Bekr (Bükeyr) el-Hanefî Hanefîler bölümünde anılır, oysa kaynaklarda 'el-Hanefî' nisbesi kullanılmaz; Fihrist'e göre Iraklıdır ve kimliği belirsizdir.",
+      "gas": "GAS I, 434; II, 562; VII, 325; VIII, 122; IX, 103, 113; XVI, 273"
+    },
+    {
+      "baslik": "Çift Kayıt, Hatalı Başlık ve Yazım",
+      "tur": "Hatalı Başlık",
+      "ozet": "XVI, 271: K. en-Nevâdir el-kebîr ile eş-şağîr İbnü'n-Nedîm tarafından iki ayrı eser gösterilir, Sezgin 'yanlıştır' der. XVI, 287: K. el-Muktenâ yalnızca Fihrist'te ve ondan alan İbnü'l-Enbârî'de geçer; 'belki de bir istinsah hatası'. VIII, 73: K. el-Ebvâb Fihrist'te sehven el-Esvâb diye geçer. VIII, 107: 'Tefsîru'ş-şey'' belki 'Tefsîru's-seb‘a'nın yanlış yazılmış biçimidir; kritik eserlerden bazılarını yalnızca Fihrist anar, belki bir karışıklık vardır. VIII, 108: Flügel'de 'Nakdu K. el-‘Ayn', Tahran'da 'Tebaşşur K. el-‘Ayn'; belki 'Tanassur (li) K. el-‘Ayn'. VIII, 157: K. el-Buyû‘ beş listede varken Fihrist'te K. et-Tenvî olarak geçer. VIII, 140 dipnot: Fihrist ve diğer kaynaklardaki yanıltıcı altbaşlık 'fî mâ yelhanu fîhi'l-‘âmme', kitabın ilk cümlesinden doğan bir hatadır. IX, 66: İ‘râbü'l-Kur'ân yalnızca Fihrist'te (s. 54; Tahran 60) anılır, belki bir karıştırma söz konusudur.",
+      "gas": "GAS VIII, 73, 107, 108, 140, 157; IX, 66; XVI, 271, 287"
+    },
+    {
+      "baslik": "Bozuk Adlar ve Okuma Sorunları",
+      "tur": "Metin Bozukluğu",
+      "ozet": "IV, 58: İbnü'n-Nedîm'in kullandığı metnin aktarımında Asklepios 'Safîdus' biçiminde bozulmuştur; s. 353'teki Arminus adı İbn Ümeyl'in korduğu Ariyânûs ile özdeş görünür, Fück ise Ammon'un tahrifi olduğunu düşünür. IV, 91: Fihrist'in basılı metninde (s. 263, sat. 21) 'K. Rûfus fî tedbîri'l-menzil li-Balînûs' diye (okunaksız) geçen başlık, ikinci bir yerde (s. 315, sat. 23) Bryson'un eseri olarak verildiğinden Rûfus'un bir tahrif veya yanlış okuma olduğuna Sezgin'e göre kuşku yoktur. IV, 270 dipnot 3: basılı Fihrist metninde (267–268) Ebû Hassân okuyuşu büyük ihtimalle yanlış okumadır. V, 22 dipnot: 'bîsteveyh' hem el-Belâzürî'de hem İbnü'n-Nedîm'de 'şeşeveyh' diye, Venend de bozulmuş olarak geçer. V, 147: Hipparkhos'un 'ez-Zeferî' nisbesi Fihrist'te Bithynia'nın bozulmuş şeklidir. VII, 95: bir Hintlinin adı mevcut Fihrist yazmalarında bozulmuş ve okunamaz haldedir. VIII, 45: Flügel s. 47'de 'burada bir bozukluk vardır'. XVI, 177 dipnot: Fihrist'in (Tahran 109, Flügel 96) bozuk aktarımı [[ibn-dureyd|İbn Düreyd]]'in İştikâk'ı 78'e göre düzeltilir. XVI, 401: Aristo'nun İskender'e mektuplarının çevrilmesine ilişkin cümle işaretsiz/bozuk aktarıldığından Ebü'l-‘Alâ' Sâlim'in mektupları kendisi mi çevirdiği, onun için mi çevrildiği belirsizdir. XVI, 428 dipnot: Fihrist 123'teki Sa‘îd b. Humeyd'in büyükbabası el-Bahtikân Sezgin'e göre Bahr el-Kâtib için bir yazı hatasıdır.",
+      "gas": "GAS IV, 58, 91, 270; V, 22, 147; VII, 95; VIII, 45; XVI, 177, 401, 428"
+    },
+    {
+      "baslik": "Flügel Neşrinin Hataları",
+      "tur": "Neşir Hatası",
+      "ozet": "VI, 159 dipnot: Flügel metnindeki K. er-Radd ‘alâ raṣad el-İsfahânî, K. er-Red ‘alâ [[lugde-el-isfahani|Luğde el-İsfahânî]] için bir istinsah hatasıdır (Tahran 86; Yâkût İrşâd I, 127). XIV, 249–250 dipnot: Flügel Dâr er-Rûm'u 'Konstantinopel' diye çevirmiştir; bu yanlış yıllarca kabul edilmiştir (Fück ZDMG 84/1930/117; Kračkovskij). XVII, 15: Flügel s. 118'de K. el-Yetîme fi'r-resâ'il yanlış anlaşılmıştır; Fihrist'te K. Resâ'ilihî olarak geçer (Tahran 132). XVII, 119: Flügel'de K. el-Buyûtât ve'l-münâdeme, Tahran 150'de K. eş-Şerâb ve'l-münâdeme. XVI, 443: Tahran K. Ahbâr el-cevâri, Flügel K. el-Havâric. V, 246 dipnot: Flügel'de K. el-Cebr ve'l-mukâbele geçer, Chester Beatty yazmasında (dolayısıyla Tahran 333 ve Dodge 652) yalnızca bir kenar notudur; Sezgin yanlışlıkla yapılmış bir ekleme olup olmadığından emin değildir. VII, 351 dipnot 2: Flügel s. 114'te müellifin adı yanlışlıkla Ebû Muhammed Bekr b. Muhammed b. Halef olarak verilmiştir (Nallino'daki hata da buradan kaynaklanır).",
+      "gas": "GAS V, 246; VI, 159; VII, 351; XIV, 249–250; XVI, 443; XVII, 15, 119"
+    },
+    {
+      "baslik": "Tahran Baskısı ve Chester Beatty Yazması: Okuma Farkları",
+      "tur": "Neşirler Arası Fark",
+      "ozet": "Sezgin Fihrist'e atıf yaparken çoğu kez Flügel ve Tahran sayfalarını birlikte verir (II, 43: s. 107, Tahran 119; II, 87 ve VIII, 31: Tahran 51, Flügel 46; VIII, 45: Tahran 53, Flügel 47; VII, 351: Tahran 97, 127; XVI, 443: Flügel 131, Tahran 145). Okuma farkları: V, 246 (Cebr kitabı yalnızca CB kenar notu), VIII, 108 (Tebaşşur/Nakdu), XVI, 443 (Aḫbâr el-cevâri/el-Havâric), XVII, 119 (Şerâb/Buyûtât), XVII, 15 (Resâ'ilihî). GAS I, 388'e göre Chester Beatty 3315 H. 5. yy.'a tarihli ve müellif nüshasının kopyasıdır; Fück bir bölümünü 1955'te yayımlamıştır. Bu nedenle Flügel'in dayandığı yazmalardan (Paris, Leiden, Viyana) farklı okumalar Tahran baskısında ve Dodge tercümesinde görülür.",
+      "gas": "GAS I, 388; II, 43, 87; V, 246; VII, 351; VIII, 31, 45, 108; XVI, 443; XVII, 15, 119"
+    },
+    {
+      "baslik": "Fihrist'in Yanlış Anlaşılması: Modern Okuma Hataları",
+      "tur": "Yorum Hatası",
+      "ozet": "Sezgin sorunun Fihrist'te değil, modern okumada olduğu örnekler gösterir: Brockelmann'ın Fihrist 107'ye dayanarak Muhammed b. Sâlih'in ilk Abbâsî tarihini yazdığı iddiası yanlıştır; kitap büyük ihtimalle hocası el-Hasan b. Meymûn en-Nasrî'nin K. ed-Devle'sinin düzenlemesidir (I, 310). Fihrist'in el-Asma‘î'nin derlemesi hakkındaki hükmü Flügel (çöl Arapları şiirinin büyük kalıntısı) ve Brockelmann (Asma‘iyyât) tarafından yanlış anlaşılmıştır; hüküm el-Asma‘î'nin dîvân düzenlemelerine yöneliktir (II, 55). Fihrist 42'deki 48 bölümlük nüsha, Tâhirîlerin kütüphanesinden Basra'ya ancak 248/862'de geldiği şeklinde yanlış anlaşılmıştır; kastedilen muhtemelen bir müellif nüshasıdır (VIII, 53). Heffening ve Brockelmann, Fihrist 212'de belirtilen dolaşımdaki küçük nüsha yerine büyük nüshanın korunduğunu söylemiştir; bu doğru değildir (I, 492).",
+      "gas": "GAS I, 310, 492; II, 55; VIII, 53"
+    },
+    {
+      "baslik": "Fihrist'ten Kuşku Duyanlara Sezgin'in Cevapları",
+      "tur": "Yorum Farkı",
+      "ozet": "Krenkow, ‘Abîd b. Şeriyye'nin İbnü'n-Nedîm'in uydurması olduğunu söylemiştir; Sezgin bunu yanlış bulur, çünkü [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]] onu 150 yıl önce bilir (I, 259). Ruska 1928'de, beş yıl öncesine kadar Fihrist'in verdiği bilgilerin masal dünyasına ait olması gerektiğine inandığını itiraf etmiştir; Zehirler Kitabı ve [[cabir-b-hayyan|Câbir]] yazıları listeyi doğrulamıştır (IV, 178, 181); Sezgin ayrıca Ruska'nın ‘ilmü'ş-şan‘a ve ‘kîmiyâ'iyyûn ve'ş-şan‘aviyyûn' çevirisine (IV, 6) ve İştafan/Stephanos kimliklendirmelerine (IV, 108, 122, 67) katılmaz. Kraus'un [[kusta-b-luka|Kustâ b. Lûkâ]]'nın Placita çevirisi için geç tarih iddiasını kabul etmez (IV, 187); Nöldeke ve Kraus'un [[ibn-vahsiyye|İbn Vahşiyye]] hakkındaki beyanları reddetme hakkını sorgular (IV, 213); Nöldeke'nin sahteci olarak Ebû Tâlib ez-Zeyyât'a yönelen şüphesini aktarır (IV, 326). Klamroth'un Theon'un dört kitabına yaklaşımını yanıltıcı bulur (V, 182). Dodge'ın Ebû Hayyân'ı [[ez-ziyadi|ez-Ziyâdî]] ile özdeşleştirmesini reddeder (VI, 89). Genel olarak erken kaynaklara yönelik bibliyografik kuşkunun 'çifte ölçüt' içerdiğini ve en çok Fihrist'te görüldüğünü söyler (II, 34).",
+      "gas": "GAS I, 259; II, 34; IV, 6, 67, 108, 122, 178, 181, 187, 213, 326; V, 182; VI, 89"
+    },
+    {
+      "baslik": "Müellif ile Râvi Arasındaki Belirsizlik",
+      "tur": "Belirsizlik",
+      "ozet": "I, 264: Fihrist'te ‘Abîd'e nispet edilen 50 sayfalık emsâl kitabının müellifi mi, râvîsi mi olduğu Fihrist'in mevcut metninden anlaşılamaz; Yâkût metni el-Kilâbî'ye ait gibi okur. VIII, 122: kitabı oğluna değil, oğlunun râvî olarak gözüyle bakılması daha doğrudur.",
+      "gas": "GAS I, 264; VIII, 122"
+    },
+    {
+      "baslik": "Taranmış Sayfa Kontrolü (GAS I, 385–388)",
+      "tur": "Kaynak Sorunu",
+      "ozet": "Ana madde sayfalarında (özgün I, 385–388; Türkçe pdf 389–392) boş veya okunamaz sayfa bulunmamıştır; pdf 391–392 görselleri kontrol edilmiştir. Sayfa metni çıkarılırken bazı metin blokları sırasız gelmiş (387. sayfadaki dipnotun 388'e taşması, 388'in üstündeki 'doğa bilimciler... ve Cahiliye dönemi âlimleri' ifadesinin 387'den sürmesi) ve bu sırayla tekrar kurulmuştur. Türkçe baskının editör önsözünde (pdf 11) İbn Nedîm'in adı geçer; bu özgün GAS metni değildir.",
+      "gas": "GAS I, 385–388"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "I, 385–388",
+      "bolum": "Tarih / Kültür ve Edebiyat Tarihi – ana madde",
+      "icerik": "Biyografi, ad, ölüm tarihi tartışması, Fihrist'in kaynakları ve yazmaları, neşirleri."
+    },
+    {
+      "gas": "I, 384",
+      "bolum": "Bilimlerin sınıflandırması ve biyografi",
+      "icerik": "Fihrist'in İbnü'l-Kûfî'ye dayanması, öncüller ve sonraki dönem."
+    },
+    {
+      "gas": "I, 369",
+      "bolum": "Abbâsîler dönemi, kültür ve edebiyat tarihi",
+      "icerik": "Fihrist öncesi eserlerin tamamen kaybı."
+    },
+    {
+      "gas": "I, 259, 264, 310, 367",
+      "bolum": "Edebiyat – erken dönem",
+      "icerik": "‘Abîd b. Şeriyye, Dağfel, devle kitapları, Hammâd er-Râviye: Fihrist'in savunusu ve eleştirisi."
+    },
+    {
+      "gas": "II, 34, 43, 55, 87, 535",
+      "bolum": "Şiir ve Edebiyat",
+      "icerik": "Çifte ölçüt eleştirisi, Ebû Hiffân, el-Asma‘î derlemesi hükmü, K. en-Nevâdir, Musul'da görülen derleme."
+    },
+    {
+      "gas": "III, 36, 63, 73, 152, 154, 162, 165, 187, 188, 191",
+      "bolum": "Tıp",
+      "icerik": "Çevirmenler, Galen yorumları, Hint tıbbı, hatalı bilgiler."
+    },
+    {
+      "gas": "IV, 6, 58, 67, 108, 122, 134–136, 178, 181, 187, 213, 270, 326, 331",
+      "bolum": "Simya, Botanik, Zooloji",
+      "icerik": "Câbir listeleri, Hâlid b. Yezîd, İbn Vahşiyye, Ruska ve Kraus tartışmaları, bozuk adlar."
+    },
+    {
+      "gas": "V, 22, 104, 121, 128, 147, 181–182, 246, 256",
+      "bolum": "Matematik",
+      "icerik": "Elemanlar'ın çevirisi, Theon'un dört kitabı, Cebr kitabı Flügel/CB farkı."
+    },
+    {
+      "gas": "VI, 61, 89, 123, 159, 193, 223",
+      "bolum": "Astronomi",
+      "icerik": "Fihrist'in astronomi kaynağı olarak niteliği, Dodge'ın Ebû Hayyân yorumu, Flügel hatası."
+    },
+    {
+      "gas": "VII, 95, 110, 123, 139–140, 275, 351",
+      "bolum": "Astroloji ve Meteoroloji",
+      "icerik": "Bozuk Hintli adı, el yazması gördüğü eser, hatalı tarih, İbnü'l-Müktefî'nin ölüm yılı düzeltmesi."
+    },
+    {
+      "gas": "VIII, 17, 31, 45, 53, 73, 76, 107, 108, 122, 140, 157",
+      "bolum": "Sözlükbilim ve Dilbilimi",
+      "icerik": "İkinci makale, müellif nüshaları, başlık hataları, yanlış nispetler."
+    },
+    {
+      "gas": "IX, 18, 66, 103, 113, 115, 137",
+      "bolum": "Dilbilgisi",
+      "icerik": "Nahivciler bölümü, yanlış nispetler, Fihrist'in bilmedikleri."
+    },
+    {
+      "gas": "X, 57",
+      "bolum": "Coğrafya – Süryani",
+      "icerik": "Batlamyus'un Geographie'sinin Süryaniceye çevrildiği bilgisi."
+    },
+    {
+      "gas": "XIII, 243",
+      "bolum": "Coğrafya",
+      "icerik": "el-Kindî'nin coğrafya yazılarının başlıkları (Fihrist 260)."
+    },
+    {
+      "gas": "XIV, 98, 248–250",
+      "bolum": "Coğrafya – Giriş ve Tarih",
+      "icerik": "Fihrist'in bilim tarihi sayılması, coğrafyanın ayrı dal olmaması, Hindistan ve Çin haberleri, Dâr er-Rûm."
+    },
+    {
+      "gas": "XV, 17–18, 242–243, 255",
+      "bolum": "Coğrafya",
+      "icerik": "K. el-Menâhil ve'l-kurâ müellif nüshası, baskı bibliyografisi, dizin."
+    },
+    {
+      "gas": "XVI, 149, 177, 259, 271, 287, 401, 428, 443",
+      "bolum": "Edebiyat – Kâtipler ve Filologlar",
+      "icerik": "Bozuk adlar, çift başlıklar, Flügel/Tahran farkı, Ebû Sa‘îd Vehb b. İbrâhîm b. Tâzâd."
+    },
+    {
+      "gas": "XVII, 15, 96, 119, 122, 242, 261, 272",
+      "bolum": "Edebiyat – Hikâye ve Tercüme Edebiyatı",
+      "icerik": "Binbir Gece'nin kökeni, Sindbâd kitapları, Flügel/Tahran farkları, baskı bibliyografyası."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "Tarih ve Edebiyat",
+      "durum": "ana",
+      "ozet": "Biyografi ve Fihrist ana maddesi (385–388); kaynaklar ve yazmalar; ‘Abîd, Dağfel, Hammâd tartışmaları."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Çifte ölçüt eleştirisi (34); müellif nüshaları (43, 87, 535); el-Asma‘î hükmü (55)."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp",
+      "durum": "var",
+      "ozet": "Çevirmenler, Galen, Hint tıbbı; hatalı bilgiler (36, 154, 165)."
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya-Kimya-Botanik",
+      "durum": "var",
+      "ozet": "Câbir listeleri ve Ruska/Kraus/Nöldeke tartışmaları; bozuk adlar."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Elemanlar'ın çevirisi, Theon, Cebr kitabı farkı (246)."
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Fihrist'in astronomi için önemi (61); Dodge yorumu (89); Zîc-i Vâdık hatası (223)."
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji-Meteoroloji",
+      "durum": "var",
+      "ozet": "Ebû Ma‘şer biyografisi (139–140), İbnü'l-Müktefî düzeltmesi (275), yazma gördüğü eser (110)."
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "var",
+      "ozet": "İkinci makale; müellif nüshaları; başlık ve nispet hataları."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "Nahivciler; yanlış nispetler; Fihrist'in bilmedikleri."
+    },
+    {
+      "cilt": "X",
+      "konu": "Coğrafya (Yunan ve Süryani)",
+      "durum": "var",
+      "ozet": "Geographie'nin Süryaniceye çevirisi (57)."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Coğrafya",
+      "durum": "yok",
+      "ozet": "Yalnızca dizin ve kısa atıf (s. 2); ayrıntılı bilgi yok."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Coğrafya",
+      "durum": "yok",
+      "ozet": "Tek atıf; ayrıntılı bilgi yok."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya (Matematik)",
+      "durum": "var",
+      "ozet": "el-Kindî'nin coğrafya yazıları, dizin; bibliyografik atıflar."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Coğrafya (Tasvirî)",
+      "durum": "var",
+      "ozet": "Fihrist'in bilim tarihi olarak niteliği (98); Hindistan ve Çin haberleri; Dâr er-Rûm hatası (248–250)."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Coğrafya",
+      "durum": "var",
+      "ozet": "K. el-Menâhil müellif nüshası; baskı bibliyografyası; dizin."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat – Kâtipler ve Filologlar",
+      "durum": "var",
+      "ozet": "Çok sayıda eser atfı; bozuk adlar; Flügel/Tahran farkları."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat – Hikâye ve Tercüme",
+      "durum": "var",
+      "ozet": "Binbir Gece kökeni; Sindbâd; Flügel/Tahran farkları; baskı bibliyografyası."
+    }
+  ]
+}

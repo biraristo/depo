@@ -1,0 +1,1663 @@
+{
+  "id": "el-merzubani",
+  "ad_kisa": "el-Merzübânî",
+  "ad_tam": "Ebû ‘Ubeydullâh (veya ‘Abdullâh) Muhammed b. ‘İmrân b. Mûsâ el-Merzübânî",
+  "arapca_ad": "GAS'ta belirtilmiyor (Türkçe baskıda Arapça yazım verilmez)",
+  "lakaplar": [],
+  "bati_adlari": [
+    "al-Marzubânî (GAS'ta bu biçimde verilmez; Batı kaynakları olarak Brockelmann S I, 190-191; Rescher II, 254; R. Sellheim, EI² VI, 634-635 anılır, GAS XVI, 242)"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "edebiyat-tarihcisi-ve-kuramcisi",
+  "donem": "Abbasî Dönemi, 4./10. yüzyıl",
+  "yuzyil_hicri": 4,
+  "dogum": "296/909 veya 297 (GAS XVI, 125; XVI, 242; XVI, 351; XVII, 142; VII, 357)",
+  "vefat": "384/993 (GAS XVI, 21; XVI, 71; XVI, 125; XVI, 351) veya 384/994 (GAS XVI, 242; XVII, 142; VII, 357; VI, 124); bazı kaynaklara göre 378 (GAS XVI, 242; XVI, 351; XVII, 142)",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "not": "Horasan valisi vekilinin oğlu olarak doğmuştur",
+      "gas": "GAS XVI, 242"
+    },
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Doğum yeri; Horasan valisi vekilinin oğlu olarak doğmuştur. İbn Düreyd ve Ebû Bekr b. el-Enbârî'nin öğrencisidir. Bağdat dışındaki bir faaliyet yeri GAS'ta belirtilmiyor.",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS XVI, 242"
+      }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Edebiyat Eleştirisi ve Kuramı",
+    "Edebiyat Tarihi (Şairlerin ve Dilcilerin Biyografileri)",
+    "Şiir Antolojileri",
+    "Eğlendirici Edebiyat",
+    "Envâ (Meteoroloji ve Takvim Edebiyatı)",
+    "Aruz",
+    "Kelâm (Mu‘tezile)"
+  ],
+  "epigraf_ozet": "Sezgin'in 'keskin zekâlı bir filolog ve olağanüstü bir edip' dediği, el-Muvaşşah ile Arap-İslâm edebiyat eleştirisinde 'eşsiz bir yer' tutan, el-Mu‘cem, el-Mu'nik, el-Müstenîr ve el-Müfîd gibi çok hacimli şair kitapları ile el-Muktebes adlı dilci biyografileri kitabını yazan, antoloji türünde özgün olan Bağdatlı edebiyat tarihçisi ve kuramcısı.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in GAS külliyatındaki verilere dayanır; dışarıdan bilgi eklenmemiştir. Atıflar özgün (Almanca baskı) cilt ve sayfa numaralarını gösterir; bunlar Türkçe baskıdaki köşeli parantezli sayfa işaretlerinden okunmuştur. Ana maddeler: GAS XVI, 71-73 (edebiyat kuramı; el-Muvaşşah ve K. eş-Şi‘r), XVI, 242-244 (edebiyat tarihi), XVI, 351-352 (antolojiler), XVII, 142-143 (eğlendirici edebiyat), VII, 357-358 (K. el-Ezmine), IX, 17-18, 20 (K. el-Muktebes). Ayrıca XVI, 125 (aruz), II, 64-66, 96, 101, 106, 440 eser listelerinde; VIII, 17 ve XIV, 440'ta anılır. UYARI: Mu‘cemü'ş-şu‘arâ', el-Muvaşşah ve el-Muktebes GAS II, VIII, IX ve XVI'da yüzlerce kez yalnızca kaynak olarak (örn. 'Merzübânî, Mu‘cem 380') gösterilir; bu atıflar kişi hakkında yeni bilgi içermediğinden katkı sayılmamış, yalnızca Sezgin'in değerlendirmeleri, onda korunmuş bilgilerin niteliği ve açık biyografik/değerlendirme cümleleri alınmıştır. ADAŞ UYARISI: 'Merzübân' içeren çok sayıda ad vardır (aşağıdaki adaş listesine bakınız). Ölüm yılı kaynaklarda 384/993, 384/994 ve 378 olarak farklıdır (bkz. tenkitler). GAS II, 440'ta Türkçe metinde sayfa işareti [440] eksiktir; atıf GAS'ın kendi göndermelerine (XVI, 243; XIV, 440) uygun olarak 'II, 440' biçiminde verilmiştir.",
+  "adas_uyarisi": [
+    {
+      "id": "ibnul-merzuban",
+      "ad": "İbnü'l-Merzübân (Ebü'l-‘Abbâs/Ebû Bekr Muhammed b. Halef b. el-Merzübân, ö. 309/921)",
+      "not": "Ayrı kişidir; GAS II, 73, 96, 100, 102; XVI, 227-229; XVII, 119-121'deki kayıtlar el-Merzübânî'ye ait değildir. GAS XVII, 129'daki dizin kaydı (el-Merzübânî için gösterilen sayfa) bu adaşın maddesine denk gelir.",
+      "gas": "GAS XVII, 119-121, 129"
+    },
+    {
+      "id": "sehl-b-el-merzuban",
+      "ad": "Sehl b. el-Merzübân ve Muhammed b. Sehl İbnü'l-Merzübân el-Kerhî",
+      "not": "Ayrı kişilerdir; GAS II, 76; XVI, 248; XVII, 56-57. (XVI, 248'de madde başlığı Türkçe metinde okunmaz; kayıt XVII, 57'deki ‘bkz. GAS XVI, 248’ göndermesiyle eşleştirilmiştir; ölüm yılı XVI, 248'de 430/1039, XVII, 57'de 420/1030 verilir.)",
+      "gas": "GAS II, 76; XVI, 248; XVII, 56-57"
+    },
+    {
+      "id": "es-sirafi",
+      "ad": "Ebû Sa‘îd el-Hasan b. ‘Abdullâh b. el-Merzübân es-Sîrâfî (ö. 368/979)",
+      "not": "Ayrı kişidir (gramerci). GAS VIII, IX, XIV, 28; XV, 20-21; XVI, 125, 289'daki kayıtlar ona aittir.",
+      "gas": "GAS XIV, 28; XV, 20-21; XVI, 125"
+    },
+    {
+      "id": "ibn-durusteveyh",
+      "ad": "‘Abdullâh b. Ca‘fer b. Dürüsteveyh b. el-Merzübân (ö. 347/958)",
+      "not": "Ayrı kişidir. Ahbâru'n-nahviyyîn'i el-Merzübânî'nin Muktebes'inde birçok kez alıntılanmıştır (GAS IX, 15); VIII, 106'daki Dürüsteveyh b. el-Merzübân kaydı da ona aittir.",
+      "gas": "GAS VIII, 106; IX, 15"
+    },
+    {
+      "id": "el-merzuki",
+      "ad": "el-Merzûkî (Ahmed b. Muhammed b. el-Hasan)",
+      "not": "Ayrı kişidir; GAS VII, 357'de Ebû ‘Alî el-Fârisî maddesinde, hocası olarak anılan Fârisî'ye K. el-Ezmine adlı eserini sunan kişidir (dizinde K. el-Ezmine ve'l-emkine); iki eser karıştırılmamalıdır.",
+      "gas": "GAS VII, 357"
+    },
+    {
+      "id": "merzuban-adaslar",
+      "ad": "Diğer 'Merzübân' adlı veya soyadlı kişiler",
+      "not": "‘Alî b. ‘Abdülazîz b. el-Merzübân el-Beğavî (GAS I, 161); el-Hüseyn b. Ahmed b. el-Merzübân ve kardeşi Ebü'l-Hasan ‘Alî b. el-Merzübân el-Bağdâdî (GAS I, 199); Ebû Halef ‘Abdülazîz eş-Şaydalânî el-Merzübânî (GAS I, 47); Ebû ‘Abdullâh b. el-Merzübân (GAS XVII, 119); Ebû Bekr Muhammed b. el-Merzübân (GAS XIV, 440); Merzübân b. Rustem el-Işfehbed (GAS VI, 266-267); Ebû Şücâ‘ Rüstem b. el-Merzübân (GAS VII, 45); Mâhânkerd b. Merzubân (GAS VII, 83); Muhammed b. Sa‘îd b. Merzubân (GAS VII, 174). Bunların bilgileri el-Merzübânî'ye atfedilmemiştir.",
+      "gas": "GAS I, 47, 161, 199; VI, 266-267; VII, 45, 83, 174; XIV, 440; XVII, 119"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Arap-İslâm edebiyat eleştirisinde el-Muvaşşah",
+      "deger": "Sezgin: 'eşsiz bir yer'",
+      "ozet": "K. el-Muvaşşah, selefleri tarafından şiire yöneltilen eleştirileri ve hükümlerin doğruluğunu inceler; yaklaşık 107 şair ele alınır.",
+      "gas": "GAS XVI, 21, 71-72"
+    },
+    {
+      "baslik": "Şiir kusurlarını terimleştirme",
+      "deger": "Kafiye kusurları ağırlıklı terim açıklamaları",
+      "ozet": "el-lahn, es-sinâd, el-îtâ', el-ikvâ', el-ikfâ', et-tadmîn gibi selefler tarafından ortaya atılan terimleri açıklar.",
+      "gas": "GAS XVI, 71-72"
+    },
+    {
+      "baslik": "Çok hacimli şair biyografi ve antoloji kitapları",
+      "deger": "Antoloji türünde özgünlük",
+      "ozet": "el-Mu‘cem (yaklaşık 5 bin şair), el-Mu'nik, el-Müstenîr, el-Müfîd ve tematik antolojiler; Sezgin antoloji türünde özgün olduğunu belirtir.",
+      "gas": "GAS XVI, 242-244, 351-352"
+    },
+    {
+      "baslik": "K. el-Muktebes: Basra, Kûfe ve Bağdat dilcilerinin biyografileri",
+      "deger": "Yâkût'un İrşâd'ının ana kaynağı; yalnızca özetlerle korunmuş",
+      "ozet": "Yaklaşık 3000 varaklık 18 ciltlik eser, Muhtâr min K. el-Muktebes, eş-Şihâbü'l-kabes ve Nûru'l-kabes özetleri ile günümüze ulaşmıştır.",
+      "gas": "GAS IX, 17-18, 20; VIII, 17"
+    },
+    {
+      "baslik": "Eğlendirici edebiyat ve ‘özgün’ eser başlıkları",
+      "deger": "Sezgin: eser başlıkları özgünlüğünü ele verir",
+      "ozet": "K. el-Hedâyâ, el-‘Iyâde, et-Teslîm ve'z-ziyâre, el-Ferec ve el-Medîh gibi eserlerle eğlendirici edebiyat türünü sürdürmüştür.",
+      "gas": "GAS XVII, 142-143"
+    },
+    {
+      "baslik": "K. el-Ezmine (mevsimler ve hava olayları)",
+      "deger": "2000 varaklık, kayıp",
+      "ozet": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'e göre dört mevsimin hava olaylarını, Arapların gün-ay-yıllarını ve ilgili hikâye ve şiirleri ele alır; İbn Tâvûs'un eserlerinde kullandığı belirtilir.",
+      "gas": "GAS VII, 357-358"
+    }
+  ],
+  "biyografi": [
+    "Ebû ‘Ubeydullâh (veya ‘Abdullâh) Muhammed b. ‘İmrân b. Mûsâ el-Merzübânî, 296/909 veya 297 yılında Horasan valisi vekilinin oğlu olarak Bağdat'ta doğmuştur; İbn Düreyd ve Ebû Bekr b. el-Enbârî'nin öğrencilerindendir (GAS XVI, 242; ayrıca VII, 357-358). XVI, 21'de ad ‘b. Sâ‘îd el-Merzübânî el-Horasânî el-Bağdâdî’ biçiminde de verilir (GAS XVI, 21).",
+    "Sezgin onu ‘en verimli filolog, edip ve edebiyat tarihçilerinden ve kuramcılarından biri’ olarak niteler; güvenilirliği ve konuları sunuşundaki yeteneği övülür. Kelâmda Mu‘tezilî'dir (GAS XVI, 242). XVII, 142'de eğlendirici edebiyat türünü ‘kendisinden alışılmış olan üretkenlikle’ sürdürdüğü söylenir (GAS XVII, 142).",
+    "Ölüm yılı 384/993 (GAS XVI, 21; XVI, 71; XVI, 125; XVI, 351) veya 384/994 (GAS XVI, 242; XVII, 142; VII, 357) olarak verilir; bazı kaynaklara göre 378'dir (GAS XVI, 242). VII, 357'de bu yıl, basılı kısaltmayla ‘h. 378 kbl. edlmz.’ biçiminde anılır (kısaltma muhtemelen ‘kabul edilmez’ anlamındadır; bkz. tenkitler). GAS ölüm yerini belirtmez.",
+    "Biyografik kaynak olarak GAS şunları gösterir: [[ibnu-n-nedim|İbnü'n-Nedîm]] 132-134; Târîḫu Bağdâd III, 135-136; Yâkût, İrşâd VII, 50-52 ve XVII, 268-272; Kıftî III, 180-184; Safedî IV, 235-237; İbn Hacer, Lisân V, 326-327; Rescher II, 254; Brockelmann S I, 190-191; Ziriklî VII, 210; Kehhâle XI, 97-98; Münîr Sultân, el-Merzübânî ve'l-Muvaşşah (İskenderiye 1978); R. Sellheim, EI² VI, 634-635 (GAS XVI, 242).",
+    "GAS, öğrencisi olduğu hocalar olarak XVI, 242'de yalnızca İbn Düreyd ve Ebû Bekr b. el-Enbârî'yi sayar. Ayrıca el-Ahfeş el-Asğar'ın öğrencisi olarak anılır (VIII, 174) ve VIII, 150'de Nıftaveyh'in (ö. 323/935) öğrencileri arasında sayılır. I, 187-188'de (madde 198) ed-Dârekutnî ile birlikte, Ebû Sehl Ahmed b. Muhammed b. ‘Abdullâh b. Ziyâd el-Kattân'dan rivayet edenler arasında ‘el-Merzübânî’ adı geçer."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin, el-Merzübânî'yi ‘keskin zekâlı bir filolog ve olağanüstü bir edip’ olarak niteler ve el-Muvaşşah'ın ona Arap-İslâm edebiyat eleştirisinde ‘eşsiz bir yer’ kazandırdığını söyler (GAS XVI, 71). XVI, 21'de ‘zamanının en verimli ediplerinden biri’ olduğunu, el-Muvaşşah ile ‘kendi dönemine kadar edebiyat eleştirisi konusunda belki de en önemli eseri’ yazdığını belirtir (GAS XVI, 21).",
+    "Yöntem bakımından el-Muvaşşah'ta çoğunlukla 3. ve 4. yüzyıl eleştiri kitaplarına dayanır, bunu gizlemez; sık sık kendi görüşünü belirtir ve gerekli gördüğünde eski eleştirileri reddeder (GAS XVI, 72). Sezgin'in kendi sözleriyle bu, ilk kitap olmayan, ancak sonraki nesillerce üzerine fazla bir şey konulamayan bir kaynaktır (GAS XVI, 72).",
+    "Antoloji türünde özgün olduğu ve önemli bir edebiyat kuramcısı sayıldığı da Sezgin'in değerlendirmesidir (GAS XVI, 351). Eğlendirici edebiyatta birçok eser başlığının orijinalliğini ele verdiği belirtilir (GAS XVII, 142)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "el-Muvaşşah: selefin şiir eleştirilerinin eleştirisi",
+      "alt_baslik": "Şairlere yöneltilen eleştirilerin doğruluğunu inceleyen, Sezgin'e göre eşsiz bir edebiyat eleştirisi kitabı.",
+      "alan": "Edebiyat Eleştirisi",
+      "metin": "Sezgin, el-Merzübânî'yi keskin zekâlı bir filolog ve olağanüstü bir edip olarak niteler; el-Muvaşşah'ın ona Arap-İslâm edebiyat eleştirisinde eşsiz bir yer kazandırdığını söyler. Yazar, selefleri tarafından yapılan şiir eleştirilerini ve bu eleştirilerdeki hükümlerin doğruluğunu inceler. Sezgin başka bir yerde eseri, kendi dönemine kadar edebiyat eleştirisi konusunda belki de yazılmış en önemli eser olarak anar (GAS XVI, 21, 71). Eserde Cahiliye, Muhadramûn, İslâmiyyûn ve Muhdesûn tabakalarından 107 şair ele alınır (GAS XVI, 72).",
+      "dayanak_turu": "Sezgin'in Değerlendirmesi",
+      "dayanak": "GAS XVI, 21, 71-72",
+      "onculler": "3. ve 4. yüzyıl eleştiri kitapları (bkz. sonraki kayıt)",
+      "ihtiyat_kaydi": "‘Belki de’ ifadesi (XVI, 21) Sezgin'in temkinli yargısıdır.",
+      "sonraki_etki": "Modern oryantalist araştırmalar eseri genellikle över ve Arap-İslâm şiiri kaynağı olarak kullanır (GAS XVI, 72).",
+      "gas": "GAS XVI, 21, 71-72"
+    },
+    {
+      "no": 2,
+      "baslik": "el-Muvaşşah'ın yöntemi ve kaynak değeri",
+      "alt_baslik": "Malzemenin çoğunu bilinen eleştiri kitaplarından alır, kendi görüşünü belirtir, eski eleştirileri reddedebilir.",
+      "alan": "Edebiyat Eleştirisi",
+      "metin": "Sezgin'e göre yazar, malzemesinin çoğunun bilinen 3. ve 4. yüzyıl eleştiri kitaplarından geldiğini gizlemez; sık sık kendi görüşünü belirtir ve gerekli gördüğünde eski eleştirileri reddeder. Sezgin, eserin ilk kitap olmadığını, ancak sonraki nesillerce üzerine daha fazla bir şey konulamayan bir kaynak olduğunu söyler. İlk mütevazı değerlendirme olarak Münîr Sultân'ın çalışmasını gösterir; XVI, 72'deki ek kaynakçada ayrıca Brockelmann S I, 190 ve Z. Mübârek, en-Nesru'l-fenni II, 120-130 anılır (GAS XVI, 72).",
+      "dayanak_turu": "Sezgin'in Değerlendirmesi",
+      "dayanak": "Münîr Sultân, el-Merzübânî ve'l-Muvaşşah, İskenderiye/Kahire 1978",
+      "onculler": "3. ve 4. yüzyıl şiir eleştirisi kitapları; XVI, 57'ye göre İbn Tabâtabâ'nın ‘İyâru'ş-şi‘r'i Muvaşşah'ta sık kullanılan kaynaklardan biridir (M. Sultân 142-144, 352-364)",
+      "ihtiyat_kaydi": "Brockelmann ve Mübârek'in görüşlerinin içeriği GAS'ta verilmez; yalnızca kaynak olarak gösterilir.",
+      "sonraki_etki": "—",
+      "gas": "GAS XVI, 57, 72"
+    },
+    {
+      "no": 3,
+      "baslik": "Şiirde kusurlar ve eleştiri terimleri",
+      "alt_baslik": "Kusurları çoğunlukla kafiye kusurları olarak ele alan; selefin terimlerini açıklayan eleştirmen.",
+      "alan": "Edebiyat Kuramı (Şiir Kusurları)",
+      "metin": "Sezgin'e göre el-Merzübânî'nin şiirde ele aldığı kusurlar genellikle anlam hatalarından (‘uyûb el-me‘ânî) çok kafiye hatalarıdır; yapı (bina) kusurlarına ise ancak ender değinilir. Yazar selefleri tarafından ortaya atılan şu terimleri açıklar: el-lahn, es-sinâd, el-îtâ', el-ikvâ', el-ikfâ', et-tadmîn, el-kaşr, el-ihâle, et-tenâkud, ihtilâfü'l-lafz, helheletü'n-nesc (GAS XVI, 71-72).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "el-Muvaşşah s. 12 (GAS XVI, 71-72'deki dipnot)",
+      "onculler": "Terimlerin kendisini selefler ortaya atmıştır; el-Merzübânî açıklayıcıdır.",
+      "ihtiyat_kaydi": "GAS terim tanımlarını vermez; yalnızca adlarını sayar.",
+      "sonraki_etki": "—",
+      "gas": "GAS XVI, 71-72"
+    },
+    {
+      "no": 4,
+      "baslik": "İntihâl (sirkat) ve K. eş-Şi‘r",
+      "alt_baslik": "Sözcük intihâlini kapsam dışı bırakıp anlam intihâlini edebî eleştiriye dahil eden yaklaşım.",
+      "alan": "Edebiyat Kuramı (İntihâl)",
+      "metin": "Sezgin'e göre el-Merzübânî el-Muvaşşah'ta intihâli kapsam dışı bırakmış; ancak anlam intihâlinin, özellikle intihâl yapan şair yetersizse, edebî eleştiriye ait olduğunu düşünmüştür. İntihâlin ayrıntılarını K. eş-Şi‘r'de işlemiştir; bu eser şiir sanatının güçlü ve zayıf yanlarını ve intihâlleri konu alır ve yazar tarafından el-Muvaşşah'ın başında anılır (GAS XVI, 72-73). Şairlerin yaşamlarındaki eksiklikler ise (K. el-Müfîd'de ele alındığı için) el-Muvaşşah'ın konusu dışında kalır (GAS XVI, 72).",
+      "dayanak_turu": "Sezgin'in Aktarımı",
+      "dayanak": "İbnü'n-Nedîm 133; Yâkût, İrşâd VII, 51 (GAS XVI, 73)",
+      "onculler": "—",
+      "ihtiyat_kaydi": "K. eş-Şi‘r'in günümüze ulaşıp ulaşmadığı GAS'ta belirtilmez; GAS II, 106'da 2000 varaktan fazla olduğu bildirilir.",
+      "sonraki_etki": "—",
+      "gas": "GAS XVI, 72-73; II, 106"
+    },
+    {
+      "no": 5,
+      "baslik": "el-Muvaşşah'ta korunmuş selef eserleri",
+      "alt_baslik": "Başka kitapların parçalarını ve alıntılarını koruyan kaynak olarak el-Muvaşşah.",
+      "alan": "Kaynak Değeri",
+      "metin": "GAS'ın çeşitli maddelerinde Sezgin, kaybolmuş veya parça halinde kalmış eserlerin el-Muvaşşah'ta korunduğunu belirtir: İbnü'l-Mu‘tez'in Ebû Temmâm'ın güzel ve kusurlu yanları hakkındaki risâlesinden bölümler (XVI, 49; Muvaşşah 307-319); iki şairin şiir yeteneğini karşılaştıran bir eleştiri kitabından küçük parçalar (XVI, 51; Muvaşşah 293-295); ‘Avn el‑Kindî'nin Abbâsî sarayı hakkındaki eserinin parçaları (Eğânî ile birlikte; XVI, 196); İbn Ebî Sa‘d'ın kitabından çok sayıda dolaylı alıntı (XVI, 204); Ahmed b. Ebû Hays̱eme'nin Ahbâr eş-şu‘arâ'sı (XVI, 211); Ahmed b. ‘Abdülazîz el-Cevherî'nin şiir kitabından 35 yerde rivayet (XVI, 246); el-Ahfeş'in el-Emâlî'sine dayanan alıntılar (XVI, 337); eş-Şûlî'nin kullandığı başka bir kitap (XVI, 286). XVI, 225'te anılan bir kitabın Muvaşşah'ta sıkça kullanıldığı (bkz. I, 375); XVI, 234'te İbn Ebi'l-Ezher'in el-Müberred'in bir edebî kitabının râvisi olarak Muvaşşah'ta 14 kez anıldığı; XVI, 240'ta Abbâsî şairleri hakkında bir kitabın muhtemelen el-Merzübânî tarafından kullanıldığı belirtilir. XVI, 27'de el-Asma‘î'nin Fuhûlet eş-şu‘arâ'sının Muvaşşah'ta ‘zarif’ biçimde kullanıldığı belirtilir. I. ciltte de Sezgin, Ahmed b. Ebû Hays̱eme'nin K. Aḫbâr eş-şu‘arâ'sının muhtemelen Muvaşşah'ın çok önemli bir kaynağı olduğunu (I, 320); K. Ṭabaḳât eş-şu‘arâ' parçalarının anlaşıldığı kadarıyla Muvaşşah'ta korunduğunu (I, 346); K. eş-Şu‘arâ' parçalarının Eğânî ve Muvaşşah'ta korunmuş göründüğünü (I, 349); I, 374'te madde 9 olarak anılan ‘Ebû ‘Alî el-Hasan b. ‘Uleyl el-‘Anezî'nin K. en-Nevâdir'inin büyük ihtimalle Muvaşşah'ın başlıca kaynaklarından biri olduğunu; Yahyâ el-Müneccim'in iki kitabının Muvaşşah'ta kullanıldığını (I, 375); el-Hakîmî'nin bazı kitaplarının kısmen Muvaşşah'ta korunmuş göründüğünü (I, 377); ‘Alî b. Hârûn el-Müneccim'in Abbâsî şairleri hakkındaki kitabının Muvaşşah'ta kullanıldığını (I, 378) belirtir. XVI, 161'de el-Câhiz'in K. eş-Şi‘r ve'ş-şu‘arâ'sına, XVI, 189'da el-Medâ'inî'nin K. Aḫbâr eş-şu‘arâ'sına, XVI, 201'de Yezîd b. Muhammed el-Mühellebî'nin kitabına, XVI, 334'te Ebü'l-Hasan el-Esedî'nin rivayetlerine ve XVII, 129'da İbnü'l-Merzübân'ın (Muhammed b. Halef) Hilyetü'l-üdebâ'sına Muvaşşah'taki bazı alıntıların dayandığı Sezgin tarafından (çoğunlukla ‘belki de/muhtemelen’ diyerek) belirtilir; XVII, 129'da İbnü'l-Merzübân'ın eseri Muvaşşah'ın en önemli kaynaklarından biri gibi görünür.",
+      "dayanak_turu": "Sezgin'in Kaynak Tespiti",
+      "dayanak": "el-Muvaşşah (sayfa numaraları GAS'ta madde madde verilir)",
+      "onculler": "Muvaşşah'ın kaynakları (İbn Tabâtabâ vb.) için bkz. önceki kayıt",
+      "ihtiyat_kaydi": "XVI, 286'daki ifade (‘Belki de …’) varsayımdır; XVI, 226'da Vekî‘ eserine dayanma ihtimali de aynı biçimde ‘belki de’ ile verilir. Bu atıflar tek tek yazarların maddelerinde yapılır ve burada yalnızca el-Merzübânî'nin kaynak değeri için toplanmıştır.",
+      "sonraki_etki": "—",
+      "gas": "GAS XVI, 27, 49, 51, 161, 189, 196, 201, 204, 211, 225-226, 234, 240, 246, 286, 334, 337; XVII, 129; I, 320, 346, 349, 374, 375, 377, 378"
+    },
+    {
+      "no": 6,
+      "baslik": "el-Mu‘cem: yaklaşık 5000 şairin alfabetik fihristi",
+      "alt_baslik": "Alfabetik şair sözlüğü; sonraki biyografi kitaplarının kaynağı.",
+      "alan": "Şair Biyografisi",
+      "metin": "K. el-Mu‘cem, 1000'den fazla sayfalık, yaklaşık 5 bin şairin alfabetik fihristidir; tüm kaynaklarda anılır. Sa‘ânî'nin Tekmile'sinin ve Hizâne'nin kaynaklarındandır (GAS XVI, 242-243). Neşirlerde eksik kalan tercüme-i hâller başka eserlerden tamamlanmış, İ. ‘Abbâs 83 ek tercüme-i hâl derlemiştir (GAS XVI, 243).",
+      "dayanak_turu": "Sezgin'in Bilgilendirmesi ve Neşir Kaydı",
+      "dayanak": "Krenkow neşri, Kahire H. 1354; ‘A. A. Ferrâc, Kahire 1960; es-Sâmerrâ'î, Beyrut 1984; İ. ‘Abbâs, el-Ebhâs 34/1986",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Eserin yalnız ikinci kısmı eksik olarak Berlin yazmasıyla korunmuştur (GAS XVI, 243); II, 96'da eserin korunduğu ve neşredildiği belirtilir.",
+      "sonraki_etki": "Sa‘ânî'nin Tekmile'si ve Hizâne (GAS XVI, 242-243)",
+      "gas": "GAS XVI, 242-243; II, 96"
+    },
+    {
+      "no": 7,
+      "baslik": "Şairler hakkında el-Merzübânî'nin aktardığı hükümler (Mu‘cem ve Muvaşşah)",
+      "alt_baslik": "GAS'ın şair maddelerinde ‘el-Merzübânî'ye göre’ biçiminde anılan değerlendirme ve bilgiler.",
+      "alan": "Şair Biyografisi ve Eleştirisi",
+      "metin": "GAS'ın II. cildindeki şair maddelerinde el-Merzübânî'nin şu tespitleri aktarılır: Ma‘kıl b. Dırâr'ın Hz. ‘Osman döneminde öldüğü (II, 239); Kays b. Rifâ‘a'nın Müslüman olduğu (II, 297; Mu‘cem 322); Yezîd b. el-Muharrim'in ‘seyyid’ olarak anıldığı ve el-Merzübânî'ye göre verimli bir şair olduğu (II, 304; Mu‘cem 494, Muvaşşah 98); Mâlik b. Harîm'in ‘fahl’ sayıldığı (II, 305); ‘Amr b. Ma‘dîkerib hakkında el-Merzübânî'nin (Mu‘cem 208) el-Asma‘î'den farklı düşündüğü, el-Asma‘î'nin onu büyük şairler arasında saymadığı (II, 306); Mâlik b. Esmâ' b. Hârice'nin ve ‘Alî b. el-Gadîr el-Ganevî'nin çok şiir bıraktığı (II, 331; II, 355); ‘Amr b. el-Ferezdak'ın şairler arasında sayıldığı (II, 335); el-‘Accâc'ın Cahiliye'de doğduğu (II, 366; el-Asma‘î ve Ebû ‘Ubeyde ile birlikte); es-Seyyid el-Himyerî'nin hep aynı konuları işleyen şairlerden sayıldığı (II, 458; [[ibnu-n-nedim|İbnü'n-Nedîm]] 132); ‘Atâ' b. Ahmer'in zayıf şair olduğu (II, 648; Mu‘cem 298-299). Ayrıca Nehşel'in şiirlerine el-Cumahî, el-Merzübânî, el-Husrî ve İbn Hacer'in çok değer verdiği (II, 197); Huveylid b. Mürre'nin ileri yaşta Müslüman olduğu (II, 257); Eş-Şaletân el-‘Abdî'ye ait ve el-Merzübânî tarafından övülen bir vasiyet kasidesinin ona ait olup olmadığının tartışmalı olduğu (II, 365); Muhammed b. Vüheyb'in el-Merzübânî ve Ebü'l-Ferec'e göre verimli bir şair olduğu (II, 517); Dîkü'l-Cinn el-Himsî ile birlikte İbn Ebî Zür'a ed-Dımaşkî'nin döneminin en çok nam salan şairlerinden sayıldığı (II, 475) ve Muhammed b. Selâme b. Ebî Zür'a'nın Dîkü'l-Cinn'in yanı sıra Suriye'nin en önemli şairi olduğu (II, 476); Murakkış el-Asğar'ın adı için Harmele b. Sa‘d biçimini eklediği (II, 157); Yûsuf b. eş-Şaykal ile Yûsuf b. Lakve'yi ayrı kişiler saydığı (II, 616, dipnot); el-Hüseyn b. Mutayr'ın K. el-Mu'nik'te temsil edildiği (II, 448) aktarılır. II, 277'ye göre Mu‘cem'de ‘Alî b. Ebî Tâlib'i çekinceyle ele almış ve adına çok şiir nakledildiğini belirtmiştir (Mu‘cem 279-280).",
+      "dayanak_turu": "Sezgin'in Aktarımı (şair maddeleri)",
+      "dayanak": "Mu‘cem; Muvaşşah (sayfalar madde içinde)",
+      "onculler": "el-Asma‘î ve Ebû ‘Ubeyde ile aynı veya farklı yargılar (II, 306, 366)",
+      "ihtiyat_kaydi": "Bu hükümler ilgili şair maddelerinde bağlamlarıyla verilmiştir; burada yalnız kimlerin hakkında hüküm aktarıldığına dair özet vardır. ",
+      "sonraki_etki": "—",
+      "gas": "GAS II, 157, 197, 239, 257, 277, 297, 304-306, 331, 335, 355, 365, 366, 448, 458, 475, 476, 517, 616, 648"
+    },
+    {
+      "no": 8,
+      "baslik": "el-Mu'nik, el-Müstenîr ve el-Müfîd: hacimli şair kitapları",
+      "alt_baslik": "Tabakalar, muhdes şairler ve konu başlıkları etrafında kurulmuş çok ciltli şair kitapları.",
+      "alan": "Edebiyat Tarihi (Şiir)",
+      "metin": "K. el-Mu'nik, Cahiliye, Muhadramûn ve İslâmiyyûn şairlerini tabakalarına göre İmru'ülkays'tan İbn Herme ile el-Hüseyn b. Mutayr'ın nesline kadar sunan, [[ibnu-n-nedim|İbnü'n-Nedîm]] ve Yâkût'a göre yaklaşık 5000 sayfalık kronolojik bir kitaptı (GAS XVI, 243; II, 96). K. el-Müstenîr, muhdes şairlerden meşhur ve çok yazanların ahbârını ve seçme şiirlerini içerir; yazarın nüshası 60 cilt ve 10.000 sayfa olup eser günümüze ulaşmamıştır (GAS XVI, 243; II, 440: Beşşâr b. Bürd'den ‘Abdullâh b. el-Mu‘tez'e kadar). K. el-Müfîd, 5000 sayfalık çok parçalı bir şiir kitabıdır; II, 101'e göre bölümleri şairlerin lakaplarını, bedensel özelliklerini ve kusurlarını, mezhep ve dinlerini ele alır, son bölüm şiiri bırakan ve tek konuda yazan şairlere ayrılmıştır; bir parçası Şam'da vardır (GAS XVI, 243; II, 101).",
+      "dayanak_turu": "Sezgin'in Eser Tasviri",
+      "dayanak": "İbnü'n-Nedîm (Tahran 146); Yâkût",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Müstenîr'in Buğyetü't-taleb'de ‘K. el-Muntesir’ adıyla alıntılandığı belirtilir (XIV, 440); bu ad farkı tenkitlerde ele alınmıştır.",
+      "sonraki_etki": "İbn Ebi'l-Hadîd (Mu'nik'ten iktibas, VII, 236); İbnü'l-‘Adîm, Buğye (XIV, 440)",
+      "gas": "GAS XVI, 243; II, 96, 101, 440; XIV, 440"
+    },
+    {
+      "no": 9,
+      "baslik": "Tematik ve tek şairli antolojiler",
+      "alt_baslik": "Antoloji türünde özgünlük.",
+      "alan": "Şiir Antolojisi",
+      "metin": "Sezgin'e göre el-Merzübânî en verimli edebiyat tarihçilerinden biridir, antoloji türünde yazmıştır ve bu konuda özgünlük sergilemiştir (GAS XVI, 351). Antolojiler: Hâtim et-Tâ'î (İbnü'l-Kelbî'nin eleştirisinin düzenlenmesi), Yezîd b. Mu‘âviye, halifelerin şiirleri (Eş‘âr el-hulefâ'), kadın şairler (Eş‘âr en-nisâ') ve medih, hiciv ve fahr şiiri seçkisi (A‘yân eş-şi‘r; [[ibnu-n-nedim|İbnü'n-Nedîm]]'e göre tamamlanmamıştır). Konulara göre ayrılmış antolojiler: taziye (et-Te‘âzî), mersiye (el-Merâsî), tebrik (et-Tehânî), doğa şiiri ve nesri (el-Envâr ve's-simâr), şiirle örneklenenler (Ahbâr men temessele bi'l-eş‘âr), cin şiirleri (Eş‘âr el-cin) ve müzisyenler (el-Muğannîn ve'l-muğanniyât / er-Râ'ik) (GAS XVI, 351-352).",
+      "dayanak_turu": "Sezgin'in Tespiti ve Eser Dökümü",
+      "dayanak": "İbnü'n-Nedîm; Kıftî; Sbath",
+      "onculler": "İbnü'l-Kelbî (Hâtim eleştirisi; GAS I, 270)",
+      "ihtiyat_kaydi": "K. er-Râ'ik'in kaybolduğu belirtilir; diğerlerinin çoğunun günümüze ulaşıp ulaşmadığı GAS'ta belirtilmez (bkz. eser kayıtları).",
+      "sonraki_etki": "Eş‘âr en-nisâ' ‘Abdülkâdir el-Bağdâdî'nin Hizânetü'l-edeb'inin kaynaklarındandır (XVI, 352)",
+      "gas": "GAS XVI, 351-352; II, 64-66, 209"
+    },
+    {
+      "no": 10,
+      "baslik": "Eş‘âr en-nisâ': kadın şairler antolojisi",
+      "alt_baslik": "Neşredilmiş ve el yazması bulunan kadın şairler kitabı.",
+      "alan": "Şiir Antolojisi",
+      "metin": "500'den fazla sayfalık eser tüm listelerde geçer; ‘Abdülkâdir el-Bağdâdî'nin Hizânetü'l-edeb'inin kaynaklarından biridir. Kahire Dâr el-Kütüb'te üçüncü cüz (59 varak) bulunur; Bağdat 1976 ve Beyrut 1995'te neşredilmiştir (GAS XVI, 352; II, 65).",
+      "dayanak_turu": "Sezgin'in Bibliyografik Kaydı",
+      "dayanak": "Dâr el-Kütüb, edeb 8 ş",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Dördüncü yüzyıl tarihi ‘muhtemelen’ ile verilir.",
+      "sonraki_etki": "Hizânetü'l-edeb (XVI, 352)",
+      "gas": "GAS XVI, 352; II, 65"
+    },
+    {
+      "no": 11,
+      "baslik": "K. er-Riyâd: aşk şiiri ve âşıklar",
+      "alt_baslik": "Yaklaşık 3000 sayfalık aşk edebiyatı kitabı.",
+      "alan": "Edebiyat (Aşk Şiiri)",
+      "metin": "Eser İslâm öncesinden muhdes şairlere kadar aşk şiiri ve âşıkların ahbârını konu alır; yaklaşık 3000 sayfadır, tüm listelerde geçer ve yaklaşık 15 iktibasla bilinir. Sezgin eserin es-Serrâc'ın Meşâri‘u'l-‘uşşâk'ının kaynaklarından biri olabileceğini belirtir (M. Sultân 61-63'e dayanarak) (GAS XVI, 243-244).",
+      "dayanak_turu": "Sezgin'in Bibliyografik Kaydı",
+      "dayanak": "Yâkût V, 328 (iktibas); Sbath 27 no. 481",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Serrâc ile ilişki ‘muhtemelen’ ile verilir.",
+      "sonraki_etki": "es-Serrâc, Meşâri‘u'l-‘uşşâk (muhtemelen)",
+      "gas": "GAS XVI, 243-244"
+    },
+    {
+      "no": 12,
+      "baslik": "Şiî ve Mu‘tezilî ahbâr yazarlığı",
+      "alt_baslik": "Şiî şairlerin ve Mu‘tezilî âlimlerin ahbârı.",
+      "alan": "Edebiyat ve Kelâm Tarihi",
+      "metin": "Aḫbâru şu‘arâ'i'ş-şî‘a, aslen K. el-Müfîd'in bir parçası olabilir; neşri Necef 1968'dedir; K. el-Mürşid mütekellimlerin ve adl ve tevhid ehlinin ahbârını ve meclislerini konu alır; K. Aḫbâr el-mu‘tezile günümüze ulaşmamıştır. Sezgin, el-Merzübânî'nin kelâmda Mu‘tezilî olduğunu belirtir (GAS XVI, 242-244; II, 96).",
+      "dayanak_turu": "Sezgin'in Bibliyografik Kaydı",
+      "dayanak": "Safedî (Şî‘a kitabı); İbn Hallikân I, 27 (Mürşid)",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Şî‘a kitabının bağımsız başlık oluşu yalnız Safedî'de geçer.",
+      "sonraki_etki": "—",
+      "gas": "GAS XVI, 242, 243-244; II, 96"
+    },
+    {
+      "no": 13,
+      "baslik": "Tek şair ahbârları",
+      "alt_baslik": "Seyyid el-Himyerî, ‘Abdüşşamed b. el-Mu‘azzel, Ebû Temmâm, Şu‘be b. el-Haccâc ve Ebû Nuvâs hakkında kitaplar.",
+      "alan": "Şair Biyografisi",
+      "metin": "K. Aḫbâr es-Seyyid el-Himyerî Necef 1965'te neşredilmiştir; ‘Abdüşşamed b. el-Mu‘azzel (yaklaşık 200 sayfa), Ebû Temmâm (yaklaşık 100 sayfa) ve Şu‘be b. el-Haccâc hakkındaki ahbâr kitapları günümüze ulaşmamıştır (GAS XVI, 244). Ebû Nuvâs ahbârından Buğyetü't-taleb'de alıntı yapılır (GAS XIV, 440).",
+      "dayanak_turu": "Sezgin'in Bibliyografik Kaydı",
+      "dayanak": "İbnü'n-Nedîm; eser listeleri",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Şu‘be b. el-Haccâc hakkındaki kitap için GAS I, 92'ye gönderme yapılır.",
+      "sonraki_etki": "İbnü'l-‘Adîm, Buğye (Ebû Nuvâs ahbârı; XIV, 440)",
+      "gas": "GAS XVI, 244; XIV, 440"
+    },
+    {
+      "no": 14,
+      "baslik": "K. el-Muktebes: dilci biyografileri",
+      "alt_baslik": "Basra, Kûfe ve Bağdat dilcilerinin hayat ve eserleri.",
+      "alan": "Edebiyat Tarihi (Dilci Biyografisi)",
+      "metin": "K. el-Muktebes, yaklaşık 3000 varaklık 18 ciltte Basra, Kûfe ve Bağdat'ta yaşamış dilcilerin yaşamlarını ve eserlerini ele alır; [[ibnu-n-nedim|İbnü'n-Nedîm]] tarafından tasvir edilmiş, Yâkût'un İrşâd'ının ana kaynağı olmuştur (Bergsträsser'e dayanarak) ve Sa‘ânî'nin Tekmile'sinin kaynaklarındandır; Târîhu Bağdâd, Kıftî ve İbn Kâdî Şuhbe'de iktibaslar vardır (GAS IX, 17-18).",
+      "dayanak_turu": "Sezgin'in Eser Tasviri",
+      "dayanak": "İbnü'n-Nedîm; Bergsträsser, ZS 2/1924/187-188",
+      "onculler": "Dürüsteveyh b. el-Merzübân'ın Ahbârü'n-nahviyyîn'i Muktebes'te birçok kez alıntılanır (IX, 15)",
+      "ihtiyat_kaydi": "Eser asıl biçimiyle korunmamıştır.",
+      "sonraki_etki": "Yâkût, Sa‘ânî, Kıftî, İbn Kâdî Şuhbe",
+      "gas": "GAS IX, 15, 17-18; XVI, 244"
+    },
+    {
+      "no": 15,
+      "baslik": "Muktebes özetleri ve metin aktarımı",
+      "alt_baslik": "Eser yalnızca özetler hâlinde günümüze ulaşmıştır.",
+      "alan": "Kaynak Aktarımı",
+      "metin": "Sezgin'e göre Muktebes şu özetlerle günümüze gelmiştir: Muhtâr min K. el-Muktebes (muhtemelen ‘Alî b. Hasan b. Mu‘âviye'nin seçmesi; Şehit Ali 2515); eş-Şihâbü'l-kabes (Beşîr b. Hâmid el-Ca‘ferî, ö. 646/1248; Ebû Hayyân el-Endelüsî bundan 15 dilci meclisini Teẕkiretü'n-nuhât'a almıştır); Nûru'l-kabes (el-Yağmûrî, ö. 673/1274; Nuruosmaniye 3391/2). Nûru'l-kabes'in ilk cildi R. Sellheim tarafından 1964'te neşredilmiştir; Sezgin Muhtâr min K. el-Muktebes'in tıpkıbasımını 1990'da yayımlamıştır (GAS IX, 18, 20; VIII, 17, 290; XVI, 244).",
+      "dayanak_turu": "Sezgin'in Yazma ve Neşir Dökümü",
+      "dayanak": "Şehit Ali 2515; Nuruosmaniye 3391/2",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Muhtâr'ın ‘Alî b. Hasan b. Mu‘âviye'ye ait olduğu ‘muhtemelen’ ile verilir.",
+      "sonraki_etki": "R. Sellheim neşri (1964); F. Sezgin tıpkıbasım (1990)",
+      "gas": "GAS IX, 18, 20; VIII, 17, 290; XVI, 244"
+    },
+    {
+      "no": 16,
+      "baslik": "Başkalarından alıntılarda dolaylı kaynak rolü",
+      "alt_baslik": "Yâkût'un bazı alıntıları el-Merzübânî üzerinden gelir.",
+      "alan": "Kaynak Eleştirisi",
+      "metin": "Sezgin, Yâkût'un dilci ve edipler hakkındaki bazı alıntılarını dolaylı olarak el-Merzübânî'den aldığını belirtir (İrşâd I, 142; V, 395; VI, 119, 141, 218) (GAS IX, 15). Dürüsteveyh b. el-Merzübân'ın Ahbârü'n-nahviyyîn'i Muktebes'te sık alıntılanır; Kıftî III, 148 ve İbnü'l-Enbârî'nin Nüzhe'sindeki (34) bazı alıntıların muhtemelen el-Merzübânî üzerinden geldiği belirtilir (GAS IX, 15).",
+      "dayanak_turu": "Sezgin'in Kaynak Tespiti",
+      "dayanak": "Yâkût, İrşâd; Kıftî III, 148; İbnü'l-Enbârî, Nüzhe 34",
+      "onculler": "Dürüsteveyh b. el-Merzübân",
+      "ihtiyat_kaydi": "‘Muhtemelen’ ifadesi Kıftî ve Nüzhe alıntıları için kullanılmıştır.",
+      "sonraki_etki": "Yâkût, Kıftî",
+      "gas": "GAS IX, 15"
+    },
+    {
+      "no": 17,
+      "baslik": "İbnü's-Serrâc'ın K. el-Usûl'üne dair hüküm",
+      "alt_baslik": "Terim değişikliği dışında Sîbeveyh'e dayandığını belirten değerlendirme.",
+      "alan": "Dilbilgisi Tarihi",
+      "metin": "Sezgin, el-Merzübânî'nin İbnü's-Serrâc'ın K. el-Usûl'ü hakkında şunu söylediğini aktarır: İbnü's-Serrâc, Sîbeveyh'in Kitâb'ının bölümlerini K. el-Usûl'e nakletmiş, ancak ‘sınıflar’ halindeki bölümlemeyi mantıkçıların usulüne göre ‘taksîm’ olarak değiştirmiş ve bu terimle felsefe taraftarlarının beğenisini kazanmıştır; taksîm terimi dışında bilgilerin tümü Sîbeveyh'in Kitâb'ından gelmiştir, ancak bunun yanında İbnü's-Serrâc el-Ahfeş'in Mesâ'il'ine ve Kûfeli dilcilerin görüşlerine dayanmıştır (GAS IX, 83).",
+      "dayanak_turu": "Sezgin'in Aktarımı (el-Merzübânî'nin sözü)",
+      "dayanak": "Muktebes (a.g.e. olarak gösterilen)",
+      "onculler": "Sîbeveyh, el-Ahfeş",
+      "ihtiyat_kaydi": "Alıntının Muktebes'ten olduğu ‘a.g.e.’ kısaltmasından çıkarılmıştır.",
+      "sonraki_etki": "—",
+      "gas": "GAS IX, 83"
+    },
+    {
+      "no": 18,
+      "baslik": "Çağdaşlar ve öncüller hakkında tanıklıkları",
+      "alt_baslik": "el-Ahfeş el-Asğar, Ebû Fak‘as, en-Nevbahtî ve başkaları hakkında verdiği bilgiler.",
+      "alan": "Edebiyat Tarihi (Tanıklık)",
+      "metin": "VIII, 174'te el-Merzübânî el-Ahfeş el-Asğar'ın öğrencisi olarak anılır ve onun ahbâr rivayetinde iyi, ancak ilimde çok birikim sahibi olmadığını söylediği aktarılır (Muktebes 341). VIII, 35'e göre bir şair olarak Ebû Fak‘as el-Esedî'yi bilmekteydi. XVI, 235'te ‘Alî b. el-‘Abbâs en-Nevbahtî'nin kendi döneminde olağanüstü bir kâtip ve edip olduğunu, el-Buhtürî ve İbnü'r-Rûmî'nin ahbârını doğrudan şairlerden rivayet ettiğini söyler. VIII, 67'ye göre Kutrub'un 80 beytini Muktebes'te korumuştur (Muktebes 174-178). I, 377'ye göre el-Merzübânî, el-Hakîmî'den (Ebû ‘Abdullâh Muhammed b. Ahmed b. İbrâhîm el-Kâtib, ö. 336/947) rivayet edenler arasındadır; I, 378'e göre ‘Alî b. Hârûn el-Müneccim'in râvisidir; I, 187-188'de (madde 198) Ebû Sehl Ahmed b. Muhammed b. ‘Abdullâh b. Ziyâd el-Kattân'dan rivayet edenler arasında ed-Dârekutnî ile birlikte ‘el-Merzübânî’ anılır (kimliği Sezgin ayrıca belirtmez); VIII, 150'de el-Merzübânî ve Ebü'l-Ferec el-İsfahânî, Nıftaveyh'in (ö. 323/935) öğrencileri arasında sayılır. VIII, 138'de (dipnot) Kıftî'nin K. ‘Ulûm el-evâ'il'i el-Ahvel'e atfetmesinin, el-Merzübânî'nin Yâkût'ta aktarılan bir ifadesi ([[huneyn-b-ishak|Huneyn b. İshâk]] için varrak olarak çalıştığı) nedeniyle belki yanlış olduğu belirtilir. II, 98'de ‘belirsiz bir ifadesine’ göre Ebû Damdam el-Bekrî'nin adları ‘Amr olan şairlerin listesini derlediği belirtilir.",
+      "dayanak_turu": "Sezgin'in Aktarımı",
+      "dayanak": "Muktebes (341, 174-178, 348); Mu‘cem 295-296",
+      "onculler": "—",
+      "ihtiyat_kaydi": "II, 98'de ifade Sezgin tarafından ‘açık olmayan’ diye nitelendirilir. VIII, 174'teki öğrencilik kaydının yönü Sezgin'in ifadesine göre alınmıştır.",
+      "sonraki_etki": "—",
+      "gas": "GAS VIII, 35, 67, 138, 150, 174; XVI, 235; II, 98; I, 187-188, 377, 378"
+    },
+    {
+      "no": 19,
+      "baslik": "Şiir rivayeti: Hâtim dîvânı ve başka şairler",
+      "alt_baslik": "Bazı dîvânların ve şiir parçalarının el-Merzübânî rivayetiyle günümüze ulaşması.",
+      "alan": "Şiir Rivayeti",
+      "metin": "GAS II, 209'a göre [[ibnu-n-nedim|İbnü'n-Nedîm]] el-Merzübânî'ye Hâtim et-Tâ'î dîvânının İbnü'l-Kelbî'nin incelemesine dayalı bir düzenlemesini atfeder (200 varak); parçaları Londra, Tahran ve Meşhed'dedir. II, 265'e göre bir şairin parçaları günümüze çoğunlukla Muhammed b. ‘İmrân el-Merzübânî'nin rivayetinde ulaşmıştır. II, 316'da Yezîd b. Mu‘âviye'nin şiirlerinin küçük bir derlemesinin (3 varak) Muhammed b. ‘İmrân el-Merzübânî'ye dayandığı, sonraki geniş derlemelerin ise Hâcî Halîfe 820'ye göre artık güvenilir olmadığı belirtilir (bkz. GAS XVI, 351-352).",
+      "dayanak_turu": "Sezgin'in Aktarımı",
+      "dayanak": "İbnü'n-Nedîm 132; Hâcî Halîfe 820",
+      "onculler": "İbnü'l-Kelbî",
+      "ihtiyat_kaydi": "I, 270'te (İbnü'l-Kelbî maddesinde) ‘el-Merzübânî'nin kendi düzenlemesinde esas aldığı Dîvânu Hâtim et-Tâ'î'nin rivayeti’ kısmen korunmuş olarak anılır. IX, 271'de bilinen en eski Hâtim dîvânı nüshasının isnadında ‘Ebî ‘Ubeyd el-Merzübânî’ geçer; ad ‘Ebî ‘Ubeyd’ biçiminde basıldığından kimlik belirsizdir (bkz. tenkitler).",
+      "sonraki_etki": "—",
+      "gas": "GAS I, 270; II, 209, 265, 316; IX, 271"
+    },
+    {
+      "no": 20,
+      "baslik": "K. el-Ezmine: mevsim ve gök olayları edebiyatı",
+      "alt_baslik": "2000 varaklık, takvim ve hava konularını şiir ve hikâyeyle ele alan eser.",
+      "alan": "Envâ / Meteoroloji (Edebî)",
+      "metin": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'e göre K. el-Ezmine 2000 varaktır; dört mevsimin hava koşullarını, bulutları, şimşekleri, rüzgârları, yağmuru, sulamayı, mevsimlerin özelliklerini, gök kubbenin sorunlarını, güneşi, ayı ve ay evrelerini, bunların Araplardaki betimlemelerini, Arapların ve başka halkların günlerini, aylarını ve yıllarını ve bunlarla ilgili hikâye ve şiirleri konu alır. İbn Tâvûs'un, özellikle Muhâsebetü'n-nefs'te, el-Merzübânî'nin eserlerini kullandığı belirtilir (GAS VII, 357-358).",
+      "dayanak_turu": "Sezgin'in Aktarımı (İbnü'n-Nedîm; ez-Zerî‘a)",
+      "dayanak": "İbnü'n-Nedîm 132; ez-Zerî‘a I, 531",
+      "onculler": "—",
+      "ihtiyat_kaydi": "İbn Tâvûs'un kullandığı eserlerin K. el-Ezmine olup olmadığı GAS'ta belirtilmez.",
+      "sonraki_etki": "İbn Tâvûs (ez-Zerî‘a'ya göre)",
+      "gas": "GAS VII, 357-358"
+    },
+    {
+      "no": 21,
+      "baslik": "Eğlendirici edebiyat",
+      "alt_baslik": "Sezgin'e göre başlıklarıyla özgünlüğünü gösteren eserler.",
+      "alan": "Eğlendirici Edebiyat (Edebiyat Tarihi)",
+      "metin": "Sezgin, el-Merzübânî'nin eğlendirici edebiyat türünü alışılmış üretkenliğiyle sürdürdüğünü ve birçok eser başlığının özgünlüğünü ele verdiğini yazar. GAS'ın saydığı eserler: K. el-Hedâyâ (yaklaşık 300 sayfa), K. el-‘Iyâde (yaklaşık 400 sayfa), K. et-Teslîm ve'z-ziyâre, K. el-Ferec (yaklaşık 100 sayfa) ve K. el-Müdebbec (muhtemelen yanlış; asıl başlık el-Medîh) (GAS XVII, 142-143).",
+      "dayanak_turu": "Sezgin'in Değerlendirmesi",
+      "dayanak": "İbnü'n-Nedîm 132-133; Kıftî III, 183; Yâkût VII, 51; Safedî IV, 236; Sbath",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Dizin ek olarak dört başlık gösterir (ed-Du‘â', el-Münîr, Zem ed-dünyâ, Zem el-hüccâb); bunlar basılı metinde yoktur (bkz. tenkitler).",
+      "sonraki_etki": "—",
+      "gas": "GAS XVII, 142-143"
+    },
+    {
+      "no": 22,
+      "baslik": "Başka bir yazara yönelik intihâl suçlaması",
+      "alt_baslik": "Bir şair kitabının başkasından alınmış olduğuna dair tanıklık.",
+      "alan": "Edebiyat Eleştirisi (Tanıklık)",
+      "metin": "Yâkût'un aktardığına göre (İrşâd VI, 474) el-Merzübânî, İbn Habîb'in şairler hakkındaki (muhtemelen daha geniş kapsamlı) eserlerinden birini bir intihâl olarak nitelemiş; İbn Habîb'in az bilinen İsmâ‘îl b. Ebû ‘Ubeydullâh'ın eserini harfiyen kendi eseri olarak tanıttığını söylemiştir. İsmâ‘îl b. Ebû ‘Ubeydullâh hakkındaki dipnotta (GAS XVI, 155) bilgi kaynağı olarak Muvaşşah 73, 176, 192 gösterilir; Sezgin eserin Muvaşşah'ta bilindiğini ayrıca söylemez.",
+      "dayanak_turu": "Sezgin'in Aktarımı",
+      "dayanak": "Yâkût, İrşâd VI, 474; Muvaşşah 73, 176, 192",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Metinde ‘İbn Habîb’ olarak geçer; hangi İbn Habîb olduğu bu pasajdan başka bir yerde doğrulanmamıştır, ancak madde başlığı bağlamı Muhammed b. Habîb'dir (bu sayfada kendi maddesi vardır).",
+      "sonraki_etki": "—",
+      "gas": "GAS XVI, 155"
+    },
+    {
+      "no": 23,
+      "baslik": "Zîc-Kasîde bilgisi",
+      "alt_baslik": "Bir zîcin hacmi hakkında verdiği bilgi.",
+      "alan": "Astronomi (Aktarım)",
+      "metin": "VI, 124'te el-Fezârî'nin maddesinde, el-Merzübânî'nin (Muhammed b. ‘İmrân, ö. 384/994) bildirdiğine göre bir Zîc-Kasîde çok uzundur ve şerhleriyle 10 cilttir; Sezgin bu konudaki bilginin tam anlaşılamadığını belirtir (GAS VI, 124).",
+      "dayanak_turu": "Sezgin'in Aktarımı",
+      "dayanak": "Safedî I, 336-337; Yâkût XVII, 118-119; Pingree 104",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Bilgi tam anlaşılamamaktadır (Sezgin).",
+      "sonraki_etki": "—",
+      "gas": "GAS VI, 124"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Edebiyat eleştirisinin yazılı geleneği",
+      "oncul": "3. ve 4. yüzyıl eleştiri kitapları (İbn Tabâtabâ'nın ‘İyâru'ş-şi‘r'i, el-Asma‘î'nin Fuhûlet eş-şu‘arâ'sı vb.)",
+      "merzubani": "Selefin hükümlerinin doğruluğunu sınayan, kaynaklarını açıkça belirten, kendi görüşünü ve ret kararlarını ekleyen eleştiri",
+      "modern": "Münîr Sultân; Z. Mübârek; Brockelmann (GAS yalnız kaynak olarak gösterir)",
+      "gas": "GAS XVI, 27, 57, 71-72"
+    },
+    {
+      "konu": "Şiirdeki kusurlar",
+      "oncul": "Selefin ortaya attığı terimler (lahn, sinâd, îtâ', ikvâ' vb.)",
+      "merzubani": "Terimleri açıklar; ele aldığı kusurlar çoğunlukla kafiye kusurlarıdır, bina kusurları ender",
+      "modern": "—",
+      "gas": "GAS XVI, 71-72"
+    },
+    {
+      "konu": "İntihâl (sirkat)",
+      "oncul": "—",
+      "merzubani": "Sözcük intihâlini Muvaşşah dışında bırakır; anlam intihâlini edebî eleştiriye dahil eder; ayrıntılar K. eş-Şi‘r'de",
+      "modern": "—",
+      "gas": "GAS XVI, 72-73"
+    },
+    {
+      "konu": "Antoloji türü",
+      "oncul": "İbnü'l-Kelbî'nin Hâtim hakkındaki eleştirisi (düzenleme)",
+      "merzubani": "Tek şair, konu ve halife/kadın şair antolojileri; Sezgin'e göre özgün",
+      "modern": "—",
+      "gas": "GAS XVI, 351-352"
+    },
+    {
+      "konu": "Şair biyografisinin düzeni",
+      "oncul": "—",
+      "merzubani": "el-Mu‘cem'de alfabetik (yaklaşık 5000 şair); el-Mu'nik'te tabakât/kronolojik; el-Müstenîr'de muhdes şairler",
+      "modern": "—",
+      "gas": "GAS XVI, 242-243"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "ibn-dureyd",
+      "ad": "İbn Düreyd",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "el-Merzübânî'nin öğrencisi olduğu hocalardan biri olarak GAS'ta sayılır.",
+      "gas": "GAS XVI, 242"
+    },
+    {
+      "hedef": "ibnul-enbari",
+      "ad": "Ebû Bekr b. el-Enbârî",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "GAS XVI, 242'de ‘Ebû Bekr b. el-Enbârî’ olarak anılan hocasıdır.",
+      "gas": "GAS XVI, 242"
+    },
+    {
+      "hedef": "el-ahfes-el-asgar",
+      "ad": "el-Ahfeş el-Asğar",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "VIII, 174'te el-Merzübânî öğrencisi olarak anılır; el-Ahfeş'in ahbâr rivayetinde iyi, ancak ilimde çok birikimli olmadığını söyler. XVI, 337'de el-Ahfeş'in el-Emâlî'sinin Muvaşşah'taki alıntılara dayandığı belirtilir.",
+      "gas": "GAS VIII, 174; XVI, 337"
+    },
+    {
+      "hedef": "ibnus-serrac",
+      "ad": "İbnü's-Serrâc",
+      "tur": "Değerlendirdiği Âlim",
+      "kategori": "oncul",
+      "alan": "Dilbilgisi",
+      "ozet": "K. el-Usûl'ün Sîbeveyh'e dayandığı ve ‘taksîm’ terimiyle felsefecilerin beğenisini kazandığı yönünde el-Merzübânî'nin hükmü aktarılır.",
+      "gas": "GAS IX, 83"
+    },
+    {
+      "hedef": "el-asmai",
+      "ad": "el-Asma‘î",
+      "tur": "Kaynağı & Karşılaştırıldığı Âlim",
+      "kategori": "oncul",
+      "alan": "Şiir Eleştirisi",
+      "ozet": "Muvaşşah el-Asma‘î'nin Fuhûlet eş-şu‘arâ'sını kullanır; el-Merzübânî bazı hükümlerde el-Asma‘î'den ayrılır (II, 306) veya onunla aynı görüştedir (II, 366).",
+      "gas": "GAS XVI, 27; II, 306, 366"
+    },
+    {
+      "hedef": "ebu-ubeyde",
+      "ad": "Ebû ‘Ubeyde",
+      "tur": "Aynı Görüşte",
+      "kategori": "oncul",
+      "alan": "Şiir Tarihi",
+      "ozet": "Bir şairin Cahiliye'de doğduğu konusunda el-Asma‘î ve Ebû ‘Ubeyde ile birlikte anılır.",
+      "gas": "GAS II, 366"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "Biyobibliyografik Kaynağı",
+      "kategori": "oncul",
+      "alan": "Biyobibliyografya",
+      "ozet": "el-Merzübânî'nin biyografisi ve eser listesi (K. eş-Şi‘r, Ezmine, Müstenîr vb.) başlıca İbnü'n-Nedîm 132-134 üzerinden bilinir.",
+      "gas": "GAS XVI, 242-244; VII, 357-358; II, 440"
+    },
+    {
+      "hedef": "ibnul-kelbi",
+      "ad": "İbnü'l-Kelbî",
+      "tur": "Kullandığı Kaynak",
+      "kategori": "oncul",
+      "alan": "Şiir Rivayeti",
+      "ozet": "Hâtim et-Tâ'î şiir derlemesi İbnü'l-Kelbî'nin eleştirisinin düzenlenmesidir.",
+      "gas": "GAS XVI, 351; II, 209"
+    },
+    {
+      "hedef": "ibn-durusteveyh",
+      "ad": "İbn Dürüsteveyh",
+      "tur": "Muktebes'te Alıntılanan",
+      "kategori": "oncul",
+      "alan": "Dilci Biyografisi",
+      "ozet": "Dürüsteveyh b. el-Merzübân'ın Ahbârü'n-nahviyyîn'i Muktebes'te birçok kez alıntılanmıştır; el-Merzübânî ile aynı kişi değildir.",
+      "gas": "GAS IX, 15"
+    },
+    {
+      "hedef": "kutrub",
+      "ad": "Kutrub",
+      "tur": "Hakkında Bilgi Verdiği",
+      "kategori": "oncul",
+      "alan": "Dilbilgisi",
+      "ozet": "Kutrub'a ait 80 beyti Muktebes'te (174-178) muhafaza etmiştir.",
+      "gas": "GAS VIII, 67"
+    },
+    {
+      "hedef": "muhammed-b-habib",
+      "ad": "Muhammed b. Habîb (İbn Habîb)",
+      "tur": "İntihâl İsnat Ettiği",
+      "kategori": "polemik",
+      "alan": "Şair Kitapları",
+      "ozet": "Yâkût'a göre el-Merzübânî, İbn Habîb'in şairler hakkındaki bir eserini intihâl olarak nitelemiştir (hangi İbn Habîb olduğu için tenkide bakınız).",
+      "gas": "GAS XVI, 155"
+    },
+    {
+      "hedef": "el-hakimi-el-katib",
+      "ad": "el-Hakîmî (Muhammed b. Ahmed b. İbrâhîm el-Kâtib)",
+      "tur": "Kendisinden Rivayet Ettiği",
+      "kategori": "aile-ogrenci",
+      "alan": "Tarih/Edebiyat",
+      "ozet": "el-Hakîmî'den rivayet edenler arasında el-Merzübânî anılır (ö. 336/947); el-Merzübânî ondan ‘Ebû ‘Abdullâh el-Hakîmî’ veya ‘Muhammed b. İbrâhîm el-Kâtib’ diye bahseder.",
+      "gas": "GAS I, 377"
+    },
+    {
+      "hedef": "ali-b-harun-el-muneccim",
+      "ad": "‘Alî b. Hârûn el-Müneccim",
+      "tur": "Râvisi Olduğu",
+      "kategori": "aile-ogrenci",
+      "alan": "Şiir Tarihi",
+      "ozet": "el-Merzübânî ‘Alî b. Hârûn'un râvisidir; Muvaşşah'ta onun Abbâsî şairlerine dair kitabını kullanmıştır.",
+      "gas": "GAS I, 378"
+    },
+    {
+      "hedef": "ibn-tavus",
+      "ad": "İbn Tâvûs",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat/Meteoroloji",
+      "ozet": "ez-Zerî‘a'ya göre eserlerinde, özellikle Muhâsebetü'n-nefs'te, el-Merzübânî'nin eserlerini kullanmıştır.",
+      "gas": "GAS VII, 358"
+    },
+    {
+      "hedef": "yakut-el-hamevi",
+      "ad": "Yâkût el-Hamevî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Biyografi",
+      "ozet": "Muktebes, Yâkût'un İrşâd'ının ana kaynağıdır; bazı alıntıları dolaylı olarak el-Merzübânî'den almıştır.",
+      "gas": "GAS IX, 15, 17-18"
+    },
+    {
+      "hedef": "es-saani",
+      "ad": "Sa‘ânî (Tekmile yazarı)",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Biyografi",
+      "ozet": "Mu‘cem ve Muktebes, Sa‘ânî'nin Tekmile'sinin kaynaklarındandır.",
+      "gas": "GAS XVI, 242; IX, 18"
+    },
+    {
+      "hedef": "abdulkadir-el-bagdadi",
+      "ad": "‘Abdülkâdir el-Bağdâdî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Eş‘âr en-nisâ' ve Mu‘cem, Hizânetü'l-edeb'in kaynaklarındandır; Mu‘cem'in neşrinde Hizâne'den tercüme-i hâller eklenmiştir.",
+      "gas": "GAS XVI, 243, 352"
+    },
+    {
+      "hedef": "el-yagmuri",
+      "ad": "el-Yağmûrî",
+      "tur": "Özetleyen",
+      "kategori": "islam-etki",
+      "alan": "Dilci Biyografisi",
+      "ozet": "Muktebes'in Nûru'l-kabes adlı özetini hazırlamıştır (ö. 673/1274).",
+      "gas": "GAS IX, 18; VIII, 17"
+    },
+    {
+      "hedef": "ali-b-hasan-b-muaviye",
+      "ad": "‘Alî b. Hasan b. Mu‘âviye",
+      "tur": "Özetleyen (muhtemelen)",
+      "kategori": "islam-etki",
+      "alan": "Dilci Biyografisi",
+      "ozet": "Muhtâr min K. el-Muktebes'in derleyicisi olduğu ‘muhtemelen’ ile belirtilir.",
+      "gas": "GAS IX, 18; XVI, 244"
+    },
+    {
+      "hedef": "besir-b-hamid",
+      "ad": "Beşîr b. Hâmid b. Süleymân el-Ca‘ferî",
+      "tur": "Özetleyen",
+      "kategori": "islam-etki",
+      "alan": "Dilci Biyografisi",
+      "ozet": "eş-Şihâbü'l-kabes'i derlemiştir (ö. 646/1248).",
+      "gas": "GAS IX, 18"
+    },
+    {
+      "hedef": "ibnul-adim",
+      "ad": "İbnü'l-‘Adîm (Buğyetü't-taleb)",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Biyografi",
+      "ozet": "Buğyetü't-taleb el-Müstenîr (Muntesir adıyla) ve Ahbâru Ebî Nuvâs'tan alıntı yapar.",
+      "gas": "GAS XIV, 440"
+    },
+    {
+      "hedef": "es-sealibi",
+      "ad": "es-Se‘âlibî",
+      "tur": "Anan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Simâru'l-kulûb'da Müstenîr'e atıf yapar (XVI, 243); el-Kinâye ve't-ta‘rîd'de de K. el-Müstenîr'e gönderme yapar (VIII, 235); Yetîme'de el-Envâr ve's-simâr'dan bir alıntı bildirilir (XVI, 352).",
+      "gas": "GAS XVI, 243, 352; VIII, 235"
+    },
+    {
+      "hedef": "es-serrac",
+      "ad": "es-Serrâc (Meşâri‘u'l-‘uşşâk)",
+      "tur": "Muhtemelen Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Aşk Edebiyatı",
+      "ozet": "K. er-Riyâd muhtemelen Meşâri‘u'l-‘uşşâk'ın kaynaklarındandır.",
+      "gas": "GAS XVI, 244"
+    },
+    {
+      "hedef": "ibn-ebi-l-hadid",
+      "ad": "İbn Ebi'l-Hadîd",
+      "tur": "Alıntılayan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Şerhu Nehci'l-belâğa'da (VII, 236) K. el-Mu'nik'ten alıntı yapar.",
+      "gas": "GAS XVI, 243"
+    },
+    {
+      "hedef": "rudolf-sellheim",
+      "ad": "R. Sellheim",
+      "tur": "Neşreden/İnceleyen",
+      "kategori": "bati",
+      "alan": "Filoloji",
+      "ozet": "Nûru'l-kabes'in neşri (1964) ve EI² maddesi.",
+      "gas": "GAS IX, 18; XVI, 242"
+    },
+    {
+      "hedef": "friedrich-krenkow",
+      "ad": "F. Krenkow",
+      "tur": "Neşreden",
+      "kategori": "bati",
+      "alan": "Filoloji",
+      "ozet": "Mu‘cem'in neşri (Kahire H. 1354) ve Berlin yazması üzerine makale.",
+      "gas": "GAS XVI, 243"
+    },
+    {
+      "hedef": "el-amidi",
+      "ad": "el-Âmidî",
+      "tur": "Birlikte Neşredilen",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Mu‘cem, Krenkow tarafından Âmidî'nin el-Mu'telif'i ile birlikte neşredilmiştir.",
+      "gas": "GAS XVI, 243"
+    },
+    {
+      "hedef": "abdullah-b-malik-en-nahvi",
+      "ad": "‘Abdullâh b. Mâlik en-Nahvî",
+      "tur": "Kendisinden Rivayet Ettiği",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "XVI, 232'de ez-Zeccâc ve el-Merzübânî'nin ondan rivayet edenler arasında olduğu belirtilir.",
+      "gas": "GAS XVI, 232"
+    },
+    {
+      "hedef": "ebul-hasan-el-arudi",
+      "ad": "Ebü'l-Hasan el-‘Arûdî",
+      "tur": "Kendisinden Rivayet Ettiği",
+      "kategori": "aile-ogrenci",
+      "alan": "Aruz",
+      "ozet": "el-‘Arûdî, Sa‘leb'in öğrencisi ve Muhammed b. ‘İmrân el-Merzübânî'nin kendisinden rivayet ettiği âlimlerden biridir.",
+      "gas": "GAS XVI, 125"
+    },
+    {
+      "hedef": "niftaveyh",
+      "ad": "Nıftaveyh (İbrâhîm b. Muhammed b. ‘Arafe)",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "VIII, 150'de el-Merzübânî ve Ebü'l-Ferec el-İsfahânî, Nıftaveyh'in (ö. 323/935) öğrencileri arasında sayılır.",
+      "gas": "GAS VIII, 150"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "K. el-Muvaşşah fî me‘âhizi'l-‘ulemâ' ‘ale'ş-şu‘arâ'",
+      "alan": "Edebiyat Eleştirisi",
+      "statu": "Mevcut",
+      "ozet": "Şairlere yönelik âlimlerin eleştirilerini (me‘âhiz) toplayıp değerlendiren eser; Sezgin'e göre Arap-İslâm edebiyat eleştirisinde el-Merzübânî'ye eşsiz bir yer kazandırmıştır. Cahiliye, Muhadramûn, İslâmiyyûn ve Muhdesûn tabakalarından 107 şair ele alınır; malzemenin çoğu bilinen 3. ve 4. yüzyıl eleştiri kitaplarından gelir, yazar sık sık kendi görüşünü belirtir ve gerekli gördüğünde eski eleştirileri reddeder. Şiirde ele alınan kusurlar çoğunlukla kafiye kusurlarıdır. Yâkût, İrşâd VII, 52'de adı 'el-Muvaşşah fî mâ enkerahu'l-‘ulemâ' ‘alâ ba‘di'ş-şu‘arâ'' biçimindedir. Modern oryantalist araştırmalar eseri genellikle över ve Arap-İslâm şiiri kaynağı olarak kullanır; ilk değerlendirme Münîr Sultân'ındır.",
+      "nushalar": [
+        "İstanbul, Yeni Cami 1012 (200 yp., H. 637; Rescher, MSOS 15/1912/4-5; Beiträge I, 143-144)",
+        "Kahire, Dâr el-Kütüb, edeb (dört modern nüsha, muhtemelen Yeni Cami nüshasından kopya; bkz. Kat. III, 401)"
+      ],
+      "nesir_tercume": "Cem‘iyyetü neşri'l-kütübi'l-‘Arabiyye, Kahire 1343/1926; Muhibbüddîn el-Hatîb, Kahire 1965/1385; ‘Alî Muhammed el-Bicâvî, Kahire 1965; ayrıntılı inceleme: Münîr Sultân, el-Merzübânî ve'l-Muvaşşah, Kahire/İskenderiye 1978.",
+      "gas": "GAS XVI, 21, 71-73; II, 106",
+      "alternatif_ad": "el-Muvaşşah fî mâ enkerahu'l-‘ulemâ' ‘alâ ba‘di'ş-şu‘arâ' (Yâkût)"
+    },
+    {
+      "no": 2,
+      "ad": "K. eş-Şi‘r",
+      "alan": "Edebiyat Kuramı",
+      "statu": "Belirsiz",
+      "ozet": "Şiir sanatının güçlü ve zayıf yanları, şiirde intihâller vb. konularda; yazar el-Muvaşşah'ın başında bu esere atıf yapar. İçeriği İbnü'n-Nedîm 133 ve Yâkût VII, 51'de ayrıntılı biçimde aktarılır. Sezgin'e göre el-Merzübânî sözcük intihâlini kapsam dışı bırakmış, anlam intihâlinin edebî eleştiriye girdiğini düşünmüş ve intihâlin ayrıntılarını K. eş-Şi‘r'de işlemiştir. GAS II, 106'ya göre İbnü'n-Nedîm (Tahran 147) eserin 2000 varaktan fazla olduğunu bildirir. Askerî'nin K. Şınâ‘a eş-şi‘r'i ile karıştırılmamalıdır. Günümüze ulaştığına dair kayıt GAS'ta yoktur.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 72-73; II, 106"
+    },
+    {
+      "no": 3,
+      "ad": "K. Şınâ‘a eş-şi‘r (el-Askerî'ye ait)",
+      "alan": "Edebiyat Kuramı",
+      "statu": "Reddedilen",
+      "ozet": "XVI, 71'de Ebû Ahmed el-Askerî'nin eserleri arasında, yazarın kendi verdiği bilgiye göre (râeytuhû) Yâkût, İrşâd III, 127'de anılan bir kitap olarak gösterilir. el-Merzübânî'nin K. eş-Şi‘r'i ile aynı kitap değildir; bu kayıt el-Merzübânî'ye atfedilmemelidir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 71"
+    },
+    {
+      "no": 4,
+      "ad": "K. el-Mu‘cem (fî esmâ'i'ş-şu‘arâ') = Mu‘cemü'ş-şu‘arâ'",
+      "alan": "Şair Biyografisi",
+      "statu": "Mevcut",
+      "ozet": "1000'den fazla sayfalık, yaklaşık 5 bin şairin alfabetik fihristi; tüm kaynaklarda anılır. Sa‘ânî'nin Tekmile'sinin (I, Giriş 8) ve Hizâne'nin kaynaklarındandır. Nüsha olarak yalnız Berlin'deki ikinci (eksik) kısım bildirilir. Neşirlerde İbn Hacer'in İsâbe'si, Yâkût'un İrşâd'ı, Kütübî'nin Tehzîbü Târîhi İbn ‘Asâkir ve Fevâtü'l-vefeyât'ı ile ‘Abdülkâdir el-Bağdâdî'nin Hizânetü'l-edeb'inden tercüme-i hâller eklenmiştir. II, 96'da (madde 40) eserin korunduğu ve neşredildiği belirtilir.",
+      "nushalar": [
+        "Berlin, acc. mss. or. 1927, 535 (ikinci kısım, eksik, 185 yp., H. 738; Krenkow, Islamica 4/1931/272-282)"
+      ],
+      "nesir_tercume": "F. Krenkow, Âmidî'nin el-Mu'telif'i ile birlikte, Kahire H. 1354 (Beyrut 1991 tıpkıbasım); ‘A. A. Ferrâc, ek tercüme-i hâllerle, Kahire 1960; İbrâhîm es-Sâmerrâ'î, 'Mine'd-dâ'i‘ min Mu‘cemi'ş-şu‘arâ'', Beyrut, Mü'essesetü'r-Risâle 1984 (tercüme-i hâl sayısı 258'e çıkar); İ. ‘Abbâs, 83 tercüme-i hâl ekledi: Multekât mine'l-kısmi'l-mefkûd, el-Ebhâs 34/1986/3-36.",
+      "gas": "GAS XVI, 242-243; II, 96; VIII, 290"
+    },
+    {
+      "no": 5,
+      "ad": "K. el-Mu'nik (fî aḫbâri'ş-şu‘arâ'i'l-meşhûrîn el-câhiliyyîn ... ve'l-muhadramîn ve men teba‘ahum mine'l-islâmiyyîn ‘alâ tabakâtihim ilâ evveli'd-devleti'l-‘abbâsiyye)",
+      "alan": "Şiir Antolojisi",
+      "statu": "Kayıp",
+      "ozet": "Tabakalar halinde düzenlenmiş kronolojik şiir kitabı; İmru'ülkays'tan İbn Herme ve el-Hüseyn b. Mutayr ile onların nesline kadar uzanır. İbnü'n-Nedîm ve Yâkût'a göre aslen yaklaşık 5000 sayfadır. GAS II, 96'da 5000 varaktan fazla ve kayıp olduğu belirtilir. İktibas: İbn Ebi'l-Hadîd, Şerhu Nehci'l-belâğa VII, 236; krş. II, 96.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 243; II, 96"
+    },
+    {
+      "no": 6,
+      "ad": "K. el-Müstenîr (fî aḫbâri'ş-şu‘arâ'i'l-meşhûrîn ve'l-müksirîn mine'ş-şu‘arâ'i'l-muhdesîn ve muhtâri şi‘rihim ‘alâ esnânihim [veya ensâbihim] ve ezmânihim)",
+      "alan": "Şiir Antolojisi",
+      "statu": "Kayıp",
+      "ozet": "Meşhur ve çok yazan muhdes şairlerin ahbârı ve seçme şiirleri; GAS II, 440'a göre Beşşâr b. Bürd'den ‘Abdullâh b. el-Mu‘tez'e kadar. Yazarın kendi nüshası 60 cilt, toplam 10.000 sayfa (II, 440: ciltler 100 varak) olduğu bildirilir; günümüze ulaşmamıştır. Yazar eserden Muktebes 316'da söz eder; Se‘âlibî, Simâru'l-kulûb 47 de anar. Buğyetü't-taleb'de 'K. el-Muntesir' adıyla alıntılanır (XIV, 440). II, 570'e göre el-Merzübânî bu eserde bir bölümü İbnü'l-Mu‘tez'e ithaf etmiştir (İbnü'n-Nedîm, Tahran 146'ya dayanılarak); Se‘âlibî el-Kinâye'de eseri anar (VIII, 235).",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 243; II, 440, 570; XIV, 440; VIII, 235",
+      "alternatif_ad": "K. el-Muntesir (Buğyetü't-taleb'deki yazım, GAS XIV, 440)"
+    },
+    {
+      "no": 7,
+      "ad": "K. el-Müfîd",
+      "alan": "Şiir Antolojisi",
+      "statu": "Mevcut",
+      "ozet": "5000 sayfalık çok parçalı bir şiir kitabı. II, 101'e göre bölümler şairlerin lakapları, bedensel özellikleri ve kusurları, mezhep ve dinleri gibi konuları ele alır; son bölüm dinî veya başka nedenlerle şiiri bırakan şairlere ve genellikle tek konuda yazan şairlere ayrılmıştır. Bir parçası günümüze ulaşmıştır; üçüncü bölümün başı Şiî şairleri ile ilgilidir.",
+      "nushalar": [
+        "Şam, Zâhiriyye ‘âmm 4871/27 (123a)"
+      ],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 243; II, 101"
+    },
+    {
+      "no": 8,
+      "ad": "Aḫbâru şu‘arâ'i'ş-şî‘a",
+      "alan": "Şair Biyografisi",
+      "statu": "Mevcut",
+      "ozet": "Bağımsız başlık olarak yalnızca Safedî'de geçer; aslen K. el-Müfîd'in bir parçası olabilir. II, 96'da korunmuş ve neşredilmiş olduğu belirtilir. GAS 'Merzübânî, Şu‘arâ'ü'ş-şî‘a' biçiminde, örneğin II, 208, 275, 307, 458'de kaynak olarak gösterir (bunlar katkı sayılmamıştır; kaynak atfı olarak başka sayfalarda da geçer).",
+      "nushalar": [
+        "Necef, es-Semâvî mirası (M. es-Semâvî nüshası: H. ‘A. Mahfûz, MMAA Kahire 4/1958/227 no. 252)"
+      ],
+      "nesir_tercume": "M. el-Emîn el-‘Âmilî, Necef 1968.",
+      "gas": "GAS XVI, 243; II, 96"
+    },
+    {
+      "no": 9,
+      "ad": "K. er-Riyâd (fî aḫbâri'l-müteyyemîn ve'l-‘âşikîn mine'ş-şu‘arâ')",
+      "alan": "Şiir Antolojisi (Aşk Şiiri)",
+      "statu": "İktibas",
+      "ozet": "Yaklaşık 3000 sayfa; İslâm öncesinden muhdes şairlere kadar aşk şiiri ve âşıkların ahbârı. Tüm eser listelerinde (ayrıca Sbath, a.g.e. 27 no. 481) geçer; yaklaşık 15 iktibas bilinir (Yâkût V, 328). Muhtemelen es-Serrâc'ın Meşâri‘u'l-‘uşşâk'ının kaynaklarından biridir (M. Sultân 61-63).",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 243-244"
+    },
+    {
+      "no": 10,
+      "ad": "K. Aḫbâr es-Seyyid el-Himyerî",
+      "alan": "Şair Biyografisi",
+      "statu": "Mevcut",
+      "ozet": "Eser listelerinde adı geçmez; neşri vardır. II, 459'da eserin günümüze ulaştığı ve neşredildiği belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "M. Hâdî el-Emînî, Necef 1965.",
+      "gas": "GAS XVI, 244; II, 459"
+    },
+    {
+      "no": 11,
+      "ad": "K. Aḫbâr ‘Abdüşşamed b. el-Mu‘azzel",
+      "alan": "Şair Biyografisi",
+      "statu": "Kayıp",
+      "ozet": "Yaklaşık 200 sayfa; üç eser listesinde anılır; muhafaza edilememiştir. Bkz. GAS II, 508.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 244"
+    },
+    {
+      "no": 12,
+      "ad": "K. Aḫbâr Ebî Temmâm",
+      "alan": "Şair Biyografisi",
+      "statu": "Kayıp",
+      "ozet": "Yaklaşık 100 sayfa; üç eser listesinde anılır; muhafaza edilememiştir. Bkz. GAS II, 553.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 244"
+    },
+    {
+      "no": 13,
+      "ad": "K. Aḫbâr Şu‘be b. el-Haccâc",
+      "alan": "Hadis Râvisi Biyografisi",
+      "statu": "Kayıp",
+      "ozet": "Muhafaza edilememiştir. Bkz. GAS I, 92.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 244"
+    },
+    {
+      "no": 14,
+      "ad": "K. el-Mürşid (fî aḫbâri'l-mütekellimîn ve ehli'l-‘adl ve't-tevhîd ve şey'in min mücâlesâtihim ve nazarihim)",
+      "alan": "Kelâm Tarihi (Mu‘tezile)",
+      "statu": "İktibas",
+      "ozet": "Tüm eser listelerinde geçer; İbn Hallikân I, 27'de bir alıntı vardır. GAS'ta nüsha bildirilmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 244"
+    },
+    {
+      "no": 15,
+      "ad": "K. Aḫbâr el-mu‘tezile",
+      "alan": "Kelâm Tarihi (Mu‘tezile)",
+      "statu": "Kayıp",
+      "ozet": "Muhafaza edilememiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 244"
+    },
+    {
+      "no": 16,
+      "ad": "K. el-Muktebes (fî aḫbâri'n-nuhât ve'l-kurrâ' ve'r-ruvât / fî aḫbâri'n-nahviyyîn ve'l-luğaviyyîn ve'n-nâsibîn)",
+      "alan": "Dilci Biyografisi (Edebiyat Tarihi)",
+      "statu": "İktibas",
+      "ozet": "Asıl eser 18 ciltlik (yaklaşık 3000 varak) olup Basra, Kûfe ve Bağdat dilcilerinin yaşamlarını ve eserlerini ele alır; İbnü'n-Nedîm tasvir eder, başka eser listeleri de anar. Yâkût'un İrşâd'ının ana kaynağıdır (Bergsträsser); Sa‘ânî'nin Tekmile'sinin (I, Giriş 8) de kaynağıdır; Târîhu Bağdâd, Kıftî III, 246 ve İbn Kâdî Şuhbe'de iktibaslar vardır. Eser kendi biçimiyle değil, özetlerle korunmuştur: (a) Muhtâr min K. el-Muktebes (muhtemelen ‘Alî b. Hasan b. Mu‘âviye'nin seçmesi); (b) eş-Şihâbü'l-kabes min K. el-Muktebes (Beşîr b. Hâmid b. Süleymân el-Ca‘ferî, ö. 646/1248; Ebû Hayyân el-Endelüsî bundan Teẕkiretü'n-nuhât'ta 15 dilci meclisini almıştır); (c) Nûru'l-kabes (el-muhtasar mine'l-Muktebes), el-Yağmûrî (ö. 673/1274). VIII, 17'ye göre eser Muhtâru'l-Muktebes ve Nûru'l-kabes'teki özetlerle korunmuştur.",
+      "nushalar": [
+        "a) Muhtâr min K. el-Muktebes: İstanbul, Şehit Ali 2515 (1. kısım, 1-219, H. 6. yy.; Fihrist maht. II no. 731; Rescher MFO 5/1912/521)",
+        "c) Nûru'l-kabes: İstanbul, Nuruosmaniye 3391/2 (111-290, yaklaşık H. 660; Ritter, Oriens 2/1949/296)",
+        "Şehit Ali 2515/2 (220a-268b, H. 7. yy.): ‘Alî b. Hasan b. Mu‘âviye'ye dayanan anonim derlemenin Muhtâr min K. el-Muktebes'in ilk bölümünü izleyen kısmı (GAS IX, 20)"
+      ],
+      "nesir_tercume": "R. Sellheim, Nûru'l-kabes I, Wiesbaden 1964 (Bibl. Isl. 23a; eleştiri: ‘İ. Hasan RAAD 46/1971/807-814); F. Sezgin, Muhtâr min K. el-Muktebes tıpkıbasım, Frankfurt 1990.",
+      "gas": "GAS IX, 17-18, 20; XVI, 244; VIII, 17, 290"
+    },
+    {
+      "no": 17,
+      "ad": "K. el-Ezmine",
+      "alan": "Envâ / Meteoroloji",
+      "statu": "Belirsiz",
+      "ozet": "İbnü'n-Nedîm (132)'e göre 2000 varaklık; dört mevsimin hava koşulları, bulutlar, şimşek, rüzgârlar, yağmur, sulama, mevsimlerin özellikleri, gök kubbenin sorunları, güneş, ay, ay evreleri ve bunların Araplardaki betimlemeleri, Arapların ve başka halkların günleri, ayları, yılları ile ilgili hikâye ve şiirler. ez-Zerî‘a I, 531'in yazarına göre İbn Tâvûs bu eserleri kullanmıştır. GAS'ta nüsha bildirilmez. Aynı sayfadaki el-Merzûkî'nin K. el-Ezmine ve'l-emkine'si ayrı bir yazarın eseridir.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS VII, 357-358"
+    },
+    {
+      "no": 18,
+      "ad": "K. el-‘Arûd (basılı metinde ‘K. el ʿArûdi’)",
+      "alan": "Aruz",
+      "statu": "Mevcut",
+      "ozet": "Aruz bölümünde Ebü'l-Hasan el-‘Arûdî maddesinin hemen ardından ‘EL-MERZÜBÂNÎ’ başlığı altında yer alır; yalnızca ad ve nüsha kaydı verilir (başlık basılı metinde ‘K. el ʿArûdi’ biçimindedir). Bu kayıtta ölüm yılı 384/993 olarak verilir.",
+      "nushalar": [
+        "İstanbul, Bağdatlı Vehbi 1983 (20a-39a)"
+      ],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 125"
+    },
+    {
+      "no": 19,
+      "ad": "K. Şi‘r Hâtim et-Tâ'î ve ahbârihi",
+      "alan": "Şiir Antolojisi (Tek Şair)",
+      "statu": "Mevcut",
+      "ozet": "İbnü'l-Kelbî'nin eleştirisinin düzenlenmesi (GAS I, 270); üç listede, İbnü'n-Nedîm'e göre yaklaşık 200 sayfa; kısmen korunmuştur. Bkz. GAS II, 209.",
+      "nushalar": [
+        "Parçalar Londra, Tahran ve Meşhed'de (GAS II, 209'a göre)"
+      ],
+      "nesir_tercume": "GAS'ta bildirilmiyor.",
+      "gas": "GAS XVI, 351; II, 209"
+    },
+    {
+      "no": 20,
+      "ad": "Şi‘r Yezîd b. Mu‘âviye",
+      "alan": "Şiir Antolojisi (Tek Şair)",
+      "statu": "İktibas",
+      "ozet": "Yezîd'in üç kurrâsede toplanmış sözde ilk şiir antolojisi (İbn Hallikân I, 642); muhtemelen sonraki, korunmuş antolojilere girmiştir. II, 316'ya göre Yezîd b. Mu‘âviye'nin şiirlerinin küçük bir derlemesi (3 varak) Muhammed b. ‘İmrân el-Merzübânî'ye dayanır; sonraki büyük derlemeler Hâcî Halîfe 820'ye göre artık güvenilir değildir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 351-352; II, 316"
+    },
+    {
+      "no": 21,
+      "ad": "K. Eş‘âr el-hulefâ'",
+      "alan": "Şiir Antolojisi",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm ve Kıftî'ye göre yaklaşık 200 sayfa; muhafaza edilememiştir. Krş. GAS II, 440; II, 64'te Emevî halifelerinin şiirlerini de içermiş olması muhtemel görülür.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352; II, 64, 440"
+    },
+    {
+      "no": 22,
+      "ad": "K. Eş‘âr en-nisâ'",
+      "alan": "Şiir Antolojisi (Kadın Şairler)",
+      "statu": "Mevcut",
+      "ozet": "500'den fazla sayfa; tüm listelerde geçer (Sbath no. 109). ‘Abdülkâdir el-Bağdâdî'nin Hizânetü'l-edeb'inin (I, 10) kaynaklarından biridir.",
+      "nushalar": [
+        "Kahire, Dâr el-Kütüb, edeb 8 ş (3. kısım, 59 yp., muhtemelen H. 4. yy.; Kat.² III, 13; Fihr. maht. I, 423)",
+        "Kahire, Dâr el-Kütüb 21850 z (fotoğraf; bkz. Ek I, 51)"
+      ],
+      "nesir_tercume": "Sâmî Mekkî el-‘Ânî ve Hilâl Nâcî, Bağdat 1396/1976, Beyrut 1415/1995.",
+      "gas": "GAS XVI, 352; II, 65"
+    },
+    {
+      "no": 23,
+      "ad": "K. A‘yân eş-şi‘r li'l-medîh ve'l-hicâ' ve'l-fahr",
+      "alan": "Şiir Antolojisi",
+      "statu": "Belirsiz",
+      "ozet": "İbnü'n-Nedîm'e göre (Tahran 149) tamamlanmamıştır; krş. Safedî IV, 237.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352"
+    },
+    {
+      "no": 24,
+      "ad": "K. et-Te‘âzî",
+      "alan": "Tematik Antoloji (Taziye)",
+      "statu": "Belirsiz",
+      "ozet": "Taziye şiirleri; üç listede, yaklaşık 300 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352; II, 66"
+    },
+    {
+      "no": 25,
+      "ad": "K. el-Merâsî",
+      "alan": "Tematik Antoloji (Mersiye)",
+      "statu": "Belirsiz",
+      "ozet": "Yas şiirleri; dört listede, yaklaşık 500 sayfa. Krş. GAS II, 66. GAS'ta nüsha bildirilmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352; II, 66"
+    },
+    {
+      "no": 26,
+      "ad": "K. et-Tehânî",
+      "alan": "Tematik Antoloji (Tebrik)",
+      "statu": "Belirsiz",
+      "ozet": "Tebrik şiirleri; üç listede, yaklaşık 500 sayfa. GAS'ta nüsha bildirilmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352"
+    },
+    {
+      "no": 27,
+      "ad": "K. el-Envâr ve's-simâr",
+      "alan": "Tematik Antoloji (Doğa)",
+      "statu": "İktibas",
+      "ozet": "Doğa şiiri ve nesri antolojisi; yaklaşık 500 sayfa; tüm listelerde geçer, içeriği İbnü'n-Nedîm'de verilir. Se‘âlibî'nin Yetîme'sinde bir alıntının korunduğu bildirilir (M. Sultân 84).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352"
+    },
+    {
+      "no": 28,
+      "ad": "K. Aḫbâr men temessele (minhum) bi'l-eş‘âr",
+      "alan": "Tematik Antoloji",
+      "statu": "Belirsiz",
+      "ozet": "100 sayfadan fazla; tüm listelerde geçer. GAS'ta nüsha bildirilmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352"
+    },
+    {
+      "no": 29,
+      "ad": "K. Eş‘âr (tünsebü ilâ)'l-cin / Eş‘âru'l-cin el-mutemessilîn",
+      "alan": "Tematik Antoloji (Cin Şiirleri)",
+      "statu": "Belirsiz",
+      "ozet": "Yaklaşık 100 sayfa; tüm listelerde geçer. II, 64'te İbnü'n-Nedîm'e göre 100 varaktan fazla olarak anılır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352; II, 64"
+    },
+    {
+      "no": 30,
+      "ad": "K. Aḫbâr el-muğannîn ve'l-muğanniyât / K. er-Râ'ik",
+      "alan": "Müzik/Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Yanlışlıkla K. el-Vâsik de denmiştir; muhafaza edilememiştir. GAS ‘Müzik’ bölümüne gönderir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 352"
+    },
+    {
+      "no": 31,
+      "ad": "Aḫbâru Ebî Nuvâs",
+      "alan": "Şair Biyografisi",
+      "statu": "İktibas",
+      "ozet": "Buğyetü't-taleb'de (X, 374-375) alıntılanır; XV dizininde de ‘Aḫbâru Ebî Nüvâs (el-Merzübânî) XIV 440’ olarak yer alır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, 440"
+    },
+    {
+      "no": 32,
+      "ad": "K. el-Hedâyâ",
+      "alan": "Eğlendirici Edebiyat",
+      "statu": "Belirsiz",
+      "ozet": "Yaklaşık 300 sayfa; dört listede geçer; İbnü'n-Nedîm (132-133; Tahran 148) kopyalarından birini bilmekteydi. GAS'ta günümüze ulaştığına dair kayıt yoktur.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 142"
+    },
+    {
+      "no": 33,
+      "ad": "K. el-‘Iyâde",
+      "alan": "Eğlendirici Edebiyat",
+      "statu": "Belirsiz",
+      "ozet": "Yaklaşık 400 sayfa; İbnü'n-Nedîm, Kıftî III, 183 ve Yâkût VII, 51'de geçer (Yâkût'ta yanlışlıkla el-‘İbâde).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143"
+    },
+    {
+      "no": 34,
+      "ad": "K. et-Teslîm ve'z-ziyâre",
+      "alan": "Eğlendirici Edebiyat",
+      "statu": "Belirsiz",
+      "ozet": "İbnü'n-Nedîm, Kıftî ve Safedî IV, 236'ya göre anılır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143"
+    },
+    {
+      "no": 35,
+      "ad": "K. el-Ferec",
+      "alan": "Eğlendirici Edebiyat",
+      "statu": "Belirsiz",
+      "ozet": "Yaklaşık 100 sayfa; dört listede geçer; 7./13. yüzyılda Halep kütüphanesinde bulunduğu bildirilir (Sbath, MIE 49/1946/38 no. 687).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143"
+    },
+    {
+      "no": 36,
+      "ad": "K. el-Müdebbec (muhtemelen yanlışlıkla; K. el-Medîh fî'd-da‘avât ve mecâlisi'ş-şurb ve'ş-şerâb)",
+      "alan": "Eğlendirici Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Dört listede geçer; Sezgin başlığın muhtemelen yanlış olduğunu, eserin el-Medîh olduğunu belirtir; Halep'te bilindiği bildirilir (Sbath s. 44 no. 784).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143",
+      "alternatif_ad": "K. el-Medîh"
+    },
+    {
+      "no": 37,
+      "ad": "K. ed-Du‘â'",
+      "alan": "Eğlendirici Edebiyat (yalnız dizinde)",
+      "statu": "Şüpheli",
+      "ozet": "XVII dizininde 'XVII, 143' sayfasına gönderilen başlıktır; ancak basılı metinde 143. sayfada bu başlık yoktur (sayfa görüntüsünden doğrulandı). GAS'ta başka bilgi verilmez. Bkz. tenkitler.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143 (yalnız dizin)"
+    },
+    {
+      "no": 38,
+      "ad": "K. el-Münîr (fi't-tevbe ve'l-‘ameli'ş-şâlih ve't-takvâ ve'l-vera' ve mâ câ ‘ane zâlike)",
+      "alan": "Eğlendirici Edebiyat (yalnız dizinde)",
+      "statu": "Şüpheli",
+      "ozet": "XVII dizininde 'XVII, 143' sayfasına gönderilen başlıktır; ancak basılı metinde 143. sayfada bu başlık yoktur (sayfa görüntüsünden doğrulandı). GAS'ta başka bilgi verilmez. Bkz. tenkitler.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143 (yalnız dizin)"
+    },
+    {
+      "no": 39,
+      "ad": "K. Zem ed-dünyâ",
+      "alan": "Eğlendirici Edebiyat (yalnız dizinde)",
+      "statu": "Şüpheli",
+      "ozet": "XVII dizininde 'XVII, 143' sayfasına gönderilen başlıktır; ancak basılı metinde 143. sayfada bu başlık yoktur (sayfa görüntüsünden doğrulandı). GAS'ta başka bilgi verilmez. Bkz. tenkitler.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143 (yalnız dizin)"
+    },
+    {
+      "no": 40,
+      "ad": "K. Zem el-hüccâb",
+      "alan": "Eğlendirici Edebiyat (yalnız dizinde)",
+      "statu": "Şüpheli",
+      "ozet": "XVII dizininde 'XVII, 143' sayfasına gönderilen başlıktır; ancak basılı metinde 143. sayfada bu başlık yoktur (sayfa görüntüsünden doğrulandı). GAS'ta başka bilgi verilmez. Bkz. tenkitler.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 143 (yalnız dizin)"
+    },
+    {
+      "no": 41,
+      "ad": "Zîc-Kasîde (el-Fezârî'ye atfedilen eser hakkındaki bilgi)",
+      "alan": "Astronomi",
+      "statu": "Reddedilen",
+      "ozet": "el-Merzübânî'nin (Muhammed b. ‘İmrân, ö. 384/994) verdiği bilgiye göre bir Zîc-Kasîde çok uzundur ve şerhleriyle 10 cilttir; Sezgin bu konudaki bilginin tam anlaşılamadığını belirtir. Bu el-Merzübânî'nin eseri değil, onun aktardığı bir bilgidir; eser el-Fezârî'nin maddesinde yer alır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 124"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 5,
+      "kutuphaneler": [
+        "Yeni Cami 1012 (el-Muvaşşah)",
+        "Bağdatlı Vehbi 1983 (K. el-‘Arûd)",
+        "Şehit Ali 2515 (Muhtâr min el-Muktebes)",
+        "Nuruosmaniye 3391/2 (Nûru'l-kabes)"
+      ]
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 6,
+      "kutuphaneler": [
+        "Dâr el-Kütüb, edeb (el-Muvaşşah; dört modern nüsha)",
+        "Dâr el-Kütüb edeb 8 ş (Eş‘âr en-nisâ')",
+        "Dâr el-Kütüb 21850 z (Eş‘âr en-nisâ', fotoğraf)"
+      ]
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": [
+        "acc. mss. or. 1927, 535 (el-Mu‘cem)"
+      ]
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 1,
+      "kutuphaneler": [
+        "Zâhiriyye ‘âmm 4871/27 (el-Müfîd)"
+      ]
+    },
+    {
+      "sehir": "Necef",
+      "ulke": "Irak",
+      "sayi": 1,
+      "kutuphaneler": [
+        "es-Semâvî mirası (Aḫbâru şu‘arâ'i'ş-şî‘a)"
+      ]
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm, el-Fihrist 132-134",
+        "nitelik": "Biyobibliyografya",
+        "bilgi": "Eser listesinin ana kaynağı (Ezmine, Müstenîr, Müfîd, Mu'nik, K. eş-Şi‘r vb.).",
+        "gas": "XVI, 242-244; VII, 357-358; II, 96, 101, 106, 440"
+      },
+      {
+        "eser": "Târîḫu Bağdâd III, 135-136",
+        "nitelik": "Biyografi",
+        "bilgi": "Biyografi kaynakları arasında sayılır.",
+        "gas": "XVI, 242"
+      },
+      {
+        "eser": "Yâkût, İrşâd VII, 50-52; XVII, 268-272",
+        "nitelik": "Biyografi/Eser listesi",
+        "bilgi": "Muvaşşah'ın adı (VII, 52), K. eş-Şi‘r (VII, 51), el-‘Iyâde (VII, 51); XVII, 268-272'de biyografi.",
+        "gas": "XVI, 72-73, 242; XVII, 143"
+      },
+      {
+        "eser": "Kıftî, İnbâh III, 180-184",
+        "nitelik": "Biyografi",
+        "bilgi": "Biyografi kaynağı; el-‘Iyâde (III, 183).",
+        "gas": "XVI, 242; XVII, 143"
+      },
+      {
+        "eser": "Safedî, Vâfî IV, 235-237",
+        "nitelik": "Biyografi",
+        "bilgi": "Biyografi kaynağı; et-Teslîm ve'z-ziyâre (IV, 236); Aḫbâru şu‘arâ'i'ş-şî‘a başlığı; A‘yân eş-şi‘r (IV, 237).",
+        "gas": "XVI, 242-244, 352; XVII, 143"
+      },
+      {
+        "eser": "İbn Hacer, Lisân V, 326-327; Rescher, Abriß II, 254; Brockelmann S I, 190-191; Ziriklî VII, 210; Kehhâle XI, 97-98",
+        "nitelik": "Biyografi",
+        "bilgi": "Biyografi kaynakları olarak sıralanır.",
+        "gas": "XVI, 242"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "el-Muvaşşah (Kahire 1343/1926; 1965 iki neşir)",
+        "dil": "Arapça",
+        "konu": "Cem‘iyyetü neşri'l-kütübi'l-‘Arabiyye; Muhibbüddîn el-Hatîb; ‘Alî Muhammed el-Bicâvî.",
+        "gas": "XVI, 73"
+      },
+      {
+        "eser": "el-Mu‘cem (Krenkow, Kahire H. 1354; Ferrâc 1960; Sâmerrâ'î 1984)",
+        "dil": "Arapça",
+        "konu": "Krenkow neşri Âmidî'nin el-Mu'telif'i ile birliktedir; sonraki neşirlerde tercüme-i hâller eklenmiştir.",
+        "gas": "XVI, 243"
+      },
+      {
+        "eser": "Nûru'l-kabes (R. Sellheim, Wiesbaden 1964)",
+        "dil": "Arapça/Almanca giriş",
+        "konu": "Muktebes'in el-Yağmûrî özeti, I. cilt.",
+        "gas": "IX, 18; VIII, 290"
+      },
+      {
+        "eser": "Eş‘âr en-nisâ' (Bağdat 1976, Beyrut 1995)",
+        "dil": "Arapça",
+        "konu": "Sâmî Mekkî el-‘Ânî ve Hilâl Nâcî neşri.",
+        "gas": "XVI, 352"
+      },
+      {
+        "eser": "Aḫbâru şu‘arâ'i'ş-şî‘a (Necef 1968); Aḫbâr es-Seyyid el-Himyerî (Necef 1965)",
+        "dil": "Arapça",
+        "konu": "M. el-Emîn el-‘Âmilî; M. Hâdî el-Emînî.",
+        "gas": "XVI, 243-244"
+      },
+      {
+        "eser": "F. Sezgin, Muhtâr min K. el-Muktebes tıpkıbasımı (Frankfurt 1990)",
+        "dil": "Arapça",
+        "konu": "Şehit Ali 2515 tıpkıbasımı.",
+        "gas": "XVI, 244; IX, 18"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "Münîr Sultân, el-Merzübânî ve'l-Muvaşşah, İskenderiye/Kahire 1978",
+        "konu": "Sezgin'in ‘ilk mütevazı değerlendirme’ dediği çalışma.",
+        "gas": "XVI, 72, 242"
+      },
+      {
+        "eser": "F. Krenkow, Islamica 4/1931/272-282",
+        "konu": "Berlin yazması üzerine.",
+        "gas": "XVI, 243"
+      },
+      {
+        "eser": "Z. Mübârek, en-Nesru'l-fenni II, 120-130; Brockelmann S I, 190",
+        "konu": "Muvaşşah'ın değerlendirmesi için anılır.",
+        "gas": "XVI, 72"
+      },
+      {
+        "eser": "R. Sellheim, EI² VI, 634-635",
+        "konu": "Ansiklopedi maddesi.",
+        "gas": "XVI, 242"
+      },
+      {
+        "eser": "Bergsträsser, ZS 2/1924/187-188",
+        "konu": "Muktebes'in İrşâd'ın ana kaynağı olması.",
+        "gas": "IX, 17-18"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Rescher, MSOS 15/1912/4-5; Beiträge I, 143-144; Fihrist maht. II no. 731; Kat. III, 401; Kat.² III, 13; Fihr. maht. I, 423",
+        "kapsam": "Yeni Cami, Şehit Ali ve Dâr el-Kütüb nüshaları.",
+        "gas": "XVI, 73, 352; IX, 18"
+      },
+      {
+        "eser": "P. Sbath, Mémoires de l'Institut d'Egypte 49/1946",
+        "kapsam": "Eser kayıtları (no. 109, 481, 687, 784, 817).",
+        "gas": "XVI, 243, 352; XVII, 143"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Hâcî Halîfe 820",
+        "konu": "Yezîd b. Mu‘âviye şiirlerinin sonraki geniş derlemelerinin güvenilmezliği.",
+        "gas": "II, 316"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Ölüm yılı farklılığı",
+      "tur": "Kronoloji Sorunu",
+      "ozet": "Ölüm yılı XVI, 71, 125 ve 351'de 384/993; XVI, 242, XVII, 142, VII, 357 ve VI, 124'te 384/994 olarak verilir; XVI, 242, 351 ve XVII, 142'de bazı kaynaklara göre 378 de anılır. VII, 357'de 378 yılı için basılı ‘h. 378 kbl. edlmz.’ kısaltması vardır (muhtemelen ‘kabul edilmez’; GAS'ta açılımı yazılı değildir).",
+      "gas": "GAS XVI, 71, 125, 242, 351; XVII, 142; VII, 357; VI, 124"
+    },
+    {
+      "baslik": "XVI, 125'te yanlış çapraz gönderme",
+      "tur": "Atıf Hatası",
+      "ozet": "XVI, 125'teki el-Merzübânî kaydı ‘bkz. yukarıda s. 75’ der; ancak ana madde 71-73 ve 242-244'tedir (75 numaralı sayfa başka bir maddeye aittir).",
+      "gas": "GAS XVI, 125"
+    },
+    {
+      "baslik": "XVI, 125'te eser başlığı",
+      "tur": "Metin Sorunu",
+      "ozet": "K. el-‘Arûd başlığı basılı metinde ‘K. el ʿArûdi’ biçimindedir; yazım/OCR kusuru veya el-‘Arûdî ile karışma olasılığı GAS'ta tartışılmaz. Kayıt Ebü'l-Hasan el-‘Arûdî maddesinin hemen ardından gelir.",
+      "gas": "GAS XVI, 125"
+    },
+    {
+      "baslik": "el-Müstenîr ve ‘el-Muntesir’",
+      "tur": "Atıf Belirsizliği",
+      "ozet": "XIV, 440'ta Buğyetü't-taleb'in alıntıladığı eser ‘K. el-Muntesir’ olarak yazılır ve ‘bkz. GAS II, 440’ gönderilir; II, 440'ta ise K. el-Müstenîr yer alır. Aynı eser olup olmadığını GAS açıkça belirtmez; XV dizini ‘K. el-Müstenir XIV 440’ der.",
+      "gas": "GAS XIV, 440; II, 440; XV (dizin)"
+    },
+    {
+      "baslik": "II. ciltte eksik sayfa işareti [440]",
+      "tur": "Metin Sorunu",
+      "ozet": "Türkçe II. cilt metninde [440] işareti yoktur; K. el-Müstenîr kaydı [439] ile [441] arasındadır. Sayfa görüntüsünde (Türkçe baskı s. 431) kayıt vardır; XVI, 243 ve XIV, 440 da ‘II, 440’ diye gönderir. Bu nedenle atıf II, 440 olarak verilmiştir.",
+      "gas": "GAS II, 440"
+    },
+    {
+      "baslik": "K. el-Mürşid sayfa farkı",
+      "tur": "Dizin Hatası",
+      "ozet": "XVII dizini K. el-Mürşid'i XVI, 243 olarak gösterir; metinde madde XVI, 244'tedir ([243] işareti 1. maddenin, [244] işareti 6. maddenin içinde yer alır; Mürşid 11. maddedir).",
+      "gas": "GAS XVI, 244; XVII (dizin)"
+    },
+    {
+      "baslik": "XVII dizininde basılı metinde olmayan dört başlık",
+      "tur": "Dizin-Metin Uyuşmazlığı",
+      "ozet": "XVII dizini K. ed-Du‘â', K. el-Münîr, K. Zem ed-dünyâ ve K. Zem el-hüccâb'ı (dizinde ‘Lem el-hüccâb’ basılmıştır) XVII, 143'e gönderir; sayfa görüntüsünde 143. sayfada yalnızca beş eser (Hedâyâ, ‘Iyâde, Teslîm, Ferec, Müdebbec) vardır. Bu başlıklar bu nedenle ‘Şüpheli/yalnız dizinde’ olarak kaydedilmiştir.",
+      "gas": "GAS XVII, 143 (dizin)"
+    },
+    {
+      "baslik": "Dizinde ‘XVII, 290’ ve ‘XVII, 129’",
+      "tur": "Dizin Hatası",
+      "ozet": "Dizin, Muktebes kaydını ‘XVI 244; XVII 290’ ve ayrıca ‘Muhammed b. ‘İmrân el-Merzübânî XVII 290’ olarak gösterir; Türkçe XVII metninde 290 numaralı sayfa yoktur (işaretler 289'dan sonra bulunmaz). ‘XVII 129’ da el-Merzübânî değil İbnü'l-Merzübân maddesine denk gelir.",
+      "gas": "GAS XVII (dizin), 129, 290"
+    },
+    {
+      "baslik": "K. Şınâ‘a eş-şi‘r karışıklığı",
+      "tur": "Kimlik Sorunu",
+      "ozet": "XVI, 71'de el-Askerî'nin üçüncü eseri olarak K. Şınâ‘a eş-şi‘r anılır; bu başlık el-Merzübânî'nin K. eş-Şi‘r'i ile karıştırılmamalıdır.",
+      "gas": "GAS XVI, 71, 73"
+    },
+    {
+      "baslik": "K. el-Müdebbec başlığı",
+      "tur": "Metin Sorunu",
+      "ozet": "XVII, 143'te Sezgin başlığın muhtemelen yanlış yazıldığını, asıl başlığın el-Medîh olduğunu belirtir.",
+      "gas": "GAS XVII, 143"
+    },
+    {
+      "baslik": "K. el-‘Iyâde başlığı",
+      "tur": "Metin Sorunu",
+      "ozet": "Yâkût VII, 51'de el-‘İbâde olarak yanlış yazılmıştır (Sezgin'in notu).",
+      "gas": "GAS XVII, 143"
+    },
+    {
+      "baslik": "K. er-Râ'ik / K. el-Vâsik",
+      "tur": "Metin Sorunu",
+      "ozet": "Başlığın ‘yanlışlıkla K. el-Vâsik’ olarak yazıldığı belirtilir.",
+      "gas": "GAS XVI, 352"
+    },
+    {
+      "baslik": "Müstenîr hacmi için iki ifade",
+      "tur": "Veri Farkı",
+      "ozet": "XVI, 243'te yazarın nüshası 60 cilt ve 10.000 sayfa; II, 440'ta 60 cilt ve her biri yaklaşık 100 varak olarak verilir.",
+      "gas": "GAS XVI, 243; II, 440"
+    },
+    {
+      "baslik": "Mu'nik hacmi",
+      "tur": "Veri Farkı",
+      "ozet": "XVI, 243'te yaklaşık 5000 sayfa; II, 96'da 5000 varaktan fazla.",
+      "gas": "GAS XVI, 243; II, 96"
+    },
+    {
+      "baslik": "K. eş-Şi‘r hacmi",
+      "tur": "Veri Farkı",
+      "ozet": "XVI, 73'te hacim verilmez; II, 106'da 2000 varaktan fazla olduğu bildirilir.",
+      "gas": "GAS XVI, 73; II, 106"
+    },
+    {
+      "baslik": "IX, 271 isnadındaki ‘Ebî ‘Ubeyd el-Merzübânî’",
+      "tur": "Kimlik Sorunu",
+      "ozet": "Hâtim dîvânının en eski nüshasının isnadında ‘Ebî ‘Ubeyd el-Merzübânî’ yazar; künye el-Merzübânî'nin ‘Ebû ‘Ubeydullâh’ künyesinden farklı basılmıştır; kimlik GAS'ta belirtilmez.",
+      "gas": "GAS IX, 271; II, 209"
+    },
+    {
+      "baslik": "VIII, 19'da İbnü'l-Merzübân",
+      "tur": "Kimlik Sorunu",
+      "ozet": "el-‘Umerî'nin 21 dilcisi arasındaki İbnü'l-Merzübân başka bir kişidir; el-Merzübânî'ye atfedilmemiştir.",
+      "gas": "GAS VIII, 19"
+    },
+    {
+      "baslik": "VII, 357'de el-Merzûkî ile komşu kayıt",
+      "tur": "Kimlik Sorunu",
+      "ozet": "VII, 357'de Ebû ‘Alî el-Fârisî maddesinde, Fârisî'nin öğrencisi olduğu belirtilen el-Merzûkî'nin K. el-Ezmine adlı eseri anılır (dizinde K. el-Ezmine ve'l-emkine); el-Merzübânî'nin K. el-Ezmine'si ayrı eserdir.",
+      "gas": "GAS VII, 357"
+    },
+    {
+      "baslik": "IX, 262'de belirsiz atıf",
+      "tur": "Atıf Belirsizliği",
+      "ozet": "IX, 262'de el-Merzübânî'den ‘İkd V, 308'deki koşut bir nakil’ ve ‘adları ‘Amr ile başlayan 100 şair’ anılır; ifade belirsizdir ve ayrı bir katkı olarak alınmamıştır. II, 98'de de ifade Sezgin tarafından ‘açık olmayan’ diye nitelenmiştir.",
+      "gas": "GAS IX, 262; II, 98"
+    },
+    {
+      "baslik": "XVI, 155'te ‘İbn Habîb’",
+      "tur": "Kimlik Belirsizliği",
+      "ozet": "İntihâl suçlamasının muhatabı metinde ‘İbn Habîb’ diye geçer; kaynak olarak [[ibnu-n-nedim|İbnü'n-Nedîm]] 106-107 gösterilir. İlişki 'muhammed-b-habib' olarak bağlanmıştır, ancak GAS ‘Muhammed’ adını bu pasajda yazmaz.",
+      "gas": "GAS XVI, 155"
+    },
+    {
+      "baslik": "Taranmış sayfa kontrolü",
+      "tur": "Kaynak Sorunu",
+      "ozet": "XVII, 143 ve II, 440 sayfaları görüntüden doğrulanmıştır; boş taranmış sayfa saptanmamıştır (bkz. rapor).",
+      "gas": "GAS XVII, 143; II, 440"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "I, 270, 320, 346, 349, 374-378",
+      "bolum": "Kaynak Eserler",
+      "icerik": "Muvaşşah'ın kaynakları ve el-Merzübânî'nin râvi olduğu âlimler."
+    },
+    {
+      "gas": "XVI, 71-73",
+      "bolum": "Edebiyat Kuramı",
+      "icerik": "el-Merzübânî maddesi: Muvaşşah'ın değerlendirmesi, kusurlar, intihâl; K. el-Muvaşşah ve K. eş-Şi‘r."
+    },
+    {
+      "gas": "XVI, 125",
+      "bolum": "Aruz",
+      "icerik": "el-Merzübânî kaydı: ad, tarihler, K. el-‘Arûd (Bağdatlı Vehbi 1983)."
+    },
+    {
+      "gas": "XVI, 242-244",
+      "bolum": "Edebiyat Tarihi",
+      "icerik": "Biyografi ve 12 eser (Mu‘cem, Mu'nik, Müstenîr, Müfîd, Riyâd, Mürşid vb.) ile Muktebes özeti."
+    },
+    {
+      "gas": "XVI, 351-352",
+      "bolum": "Antolojiler",
+      "icerik": "Tek şair ve tematik antolojiler."
+    },
+    {
+      "gas": "XVII, 142-143",
+      "bolum": "Eğlendirici Edebiyat",
+      "icerik": "Hedâyâ, ‘Iyâde, Teslîm, Ferec, Müdebbec."
+    },
+    {
+      "gas": "VII, 357-358",
+      "bolum": "Envâ",
+      "icerik": "K. el-Ezmine ve İbn Tâvûs'un kullanımı."
+    },
+    {
+      "gas": "IX, 17-18, 20",
+      "bolum": "Gramer Kaynakları",
+      "icerik": "K. el-Muktebes ve özetleri; IX, 83'te İbnü's-Serrâc hakkındaki hüküm; IX, 14-15'te kaynak kullanımı."
+    },
+    {
+      "gas": "VIII, 17",
+      "bolum": "Sözlükbilim Kaynakları",
+      "icerik": "Muktebes'in özetlerle korunması; VIII, 290 kısaltma çözümü; VIII, 174 el-Ahfeş el-Asğar; VIII, 150 Nıftaveyh; VIII, 235 Se‘âlibî'nin el-Kinâye'si; VIII, 67 Kutrub; VIII, 35."
+    },
+    {
+      "gas": "II, 64-66, 96, 101, 106, 440, 459, 570",
+      "bolum": "Şiir",
+      "icerik": "Eser listeleri (cin şiirleri, mersiye, taziye, Mu‘cem, Şî‘a, Müfîd, Muvaşşah, Müstenîr)."
+    },
+    {
+      "gas": "II, 209, 265, 277, 316",
+      "bolum": "Şiir",
+      "icerik": "Hâtim dîvânı düzenlemesi, rivayet, ‘Alî'nin Mu‘cem'de ele alınışı, Yezîd b. Mu‘âviye'nin küçük şiir derlemesi."
+    },
+    {
+      "gas": "VI, 124",
+      "bolum": "Astronomi",
+      "icerik": "Zîc-Kasîde bilgisi."
+    },
+    {
+      "gas": "XIV, 440",
+      "bolum": "Coğrafya (Kaynaklar)",
+      "icerik": "Buğyetü't-taleb'de Muntesir ve Ebû Nuvâs ahbârı alıntıları."
+    },
+    {
+      "gas": "XV (dizin)",
+      "bolum": "Dizin",
+      "icerik": "el-Merzübânî bkz. Muhammed b. ‘İmrân; Müstenîr XIV, 440."
+    },
+    {
+      "gas": "XVII (dizin)",
+      "bolum": "Dizin",
+      "icerik": "Muhammed b. ‘İmrân el-Merzübânî: XVI, 21, 27, 49, 57, 71, 73, 125, 155 vd.; XVII, 142-143 (dizin hatalarına bkz. tenkitler)."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "Kuran Bilimleri, Hadis, Tarih",
+      "durum": "var",
+      "ozet": "I, 270, 320, 346, 349, 374-378: Muvaşşah'ta korunan kaynaklar ve rivayet ilişkileri; adaşlar (I, 47, 161, 199); diğer kayıtlar yalnız kaynak atfıdır."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Eser listeleri ve şair maddelerinde ‘el-Merzübânî'ye göre’ kayıtları (64-66, 96, 101, 106, 209, 265, 277, 440 vb.); yüzlerce kaynak atfı katkı sayılmamıştır."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya, Kimya, Botanik",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "VI, 124 Zîc-Kasîde bilgisi; VI, 266-267 adaş."
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji, Meteoroloji",
+      "durum": "ana",
+      "ozet": "VII, 357-358 K. el-Ezmine."
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "var",
+      "ozet": "VIII, 17, 35, 67, 174, 290; çoğu Muktebes atfıdır."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Gramer",
+      "durum": "var",
+      "ozet": "IX, 14-20, 83, 271; çoğu Muktebes atfıdır."
+    },
+    {
+      "cilt": "X",
+      "konu": "Matematik Coğrafya",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Coğrafya",
+      "durum": "var",
+      "ozet": "XIV, 440 Buğyetü't-taleb alıntıları; XIV, 28 adaş."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Coğrafya",
+      "durum": "var",
+      "ozet": "Dizin kayıtları; XV, 20-21 adaş."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat",
+      "durum": "ana",
+      "ozet": "XVI, 71-73, 125, 242-244, 351-352 ana maddeler; çok sayıda Muvaşşah atfı."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat ve Dizin",
+      "durum": "ana",
+      "ozet": "XVII, 142-143 eğlendirici edebiyat; dizin."
+    }
+  ]
+}

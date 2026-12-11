@@ -1,0 +1,760 @@
+{
+  "id": "ishak-b-huneyn",
+  "ad_kisa": "İshâk b. Huneyn",
+  "ad_tam": "İshâk b. Huneyn",
+  "arapca_ad": "إسحاق بن حنين",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "3./9. yüzyıl ve 4./10. yüzyıl başı",
+  "yuzyil_hicri": 3,
+  "dogum": "215/830",
+  "vefat": "298/910",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS III, TR s. 234, PDF s. 256",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "olum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS III, TR s. 234, PDF s. 256",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "rol": "Başvurulan pasaj bir faaliyet şehrini belirlemeye elvermez.",
+        "donem": "3./9. yüzyıl ve 4./10. yüzyıl başı",
+        "gas": "GAS III, TR s. 234, PDF s. 256"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
+        "gas": "GAS III, TR s. 234, PDF s. 256"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Tıp",
+    "Tıp tarihi",
+    "Matematik",
+    "Astronomi",
+    "Tercüme"
+  ],
+  "epigraf_ozet": "Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Hekimlerin tarihini müstakil eser hâlinde yazmak",
+      "deger": "Tıp",
+      "ozet": "Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "baslik": "Geometri ve optiğin Arapçaya aktarılması",
+      "deger": "Tıp",
+      "ozet": "Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir. Menelaos ve Autolykos tercümeleri küresel geometri alanını tamamlar.",
+      "gas": "GAS V, PDF s. 263"
+    }
+  ],
+  "biyografi": [
+    "Yunanca ve Süryanice eserleri Arapçaya çeviren İshâk’ın tıp yazılarının bir bölümü günümüze ulaşmıştır. Sezgin, babası Huneyn’in çalışmalarına göre onun tercümelerinde tıbbın daha az yer tuttuğunu belirtir. Hekimlerin tarihi üzerine kitabı ve matematik tercümeleri bu iki âlimin çalışmalarını ayırt etmek için özellikle önemlidir. (GAS III, TR s. 234, PDF s. 256)"
+  ],
+  "ilmi_sahsiyet": [
+    "Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar. Sezgin, tıp eserlerinin ilmî değerinin ayrıca incelenmesi gerektiğini vurgular. (GAS III, TR s. 234, PDF s. 256)",
+    "Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir. Menelaos ve Autolykos tercümeleri küresel geometri alanını tamamlar. Her çeviri için sonraki tashih ve düzenlemeler ayrıca izlenmelidir. (GAS V, PDF s. 263)",
+    "Batlamyus’un büyük astronomi kitabını çevirdi. Bunlardan ayrı olarak bir zîc İshâk’ın adına aktarılır. Zîcin tanığı sonraki bir iktibastır. (GAS VI, TR s. 148, PDF s. 164)",
+    "Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b. Yahyâ için Arapçaya çevirdi. Galen’in aidiyet hükümleri ile mütercimin çalışması ayrı değerlendirilir. (GAS III, TR s. 118, PDF s. 140)",
+    "Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi. İshâk’ın müdahalesi kaynakta ıslah olarak tanımlanır. (GAS VII, TR s. 200, PDF s. 220)",
+    "Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi. Ana metin ile şerhin kapsadığı kısımlar ve bunların tercümanları ayrı izlenmelidir. (GAS V, TR s. 115, PDF s. 135)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Hekimlerin tarihini müstakil eser hâlinde yazmak",
+      "alt_baslik": "Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.",
+      "alan": "Tıp tarihi",
+      "metin": "Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 234, PDF s. 256 — Târîhu’l-etıbbâ, tıp çalışmalarının yanında hekimleri ve tıbbın geçmişini tarihsel araştırmanın konusu yapar.",
+      "onculler": "Hekim biyografileri ve kronoloji geleneği.",
+      "ihtiyat_kaydi": "Sezgin, tıp eserlerinin ilmî değerinin ayrıca incelenmesi gerektiğini vurgular.",
+      "sonraki_etki": "Hekimoğlu ve Ayasofya nüshaları metnin dolaşımına tanıktır.",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 2,
+      "baslik": "Geometri ve optiğin Arapçaya aktarılması",
+      "alt_baslik": "Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir.",
+      "alan": "Matematik tercümeleri",
+      "metin": "Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir. Menelaos ve Autolykos tercümeleri küresel geometri alanını tamamlar.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, PDF s. 263 — Öklid’in Usûl, Mu‘tayât ve Menâzır kitaplarının çevirileri ayrı eserlerdir.",
+      "onculler": "Yunanca matematik metinleri.",
+      "ihtiyat_kaydi": "Her çeviri için sonraki tashih ve düzenlemeler ayrıca izlenmelidir.",
+      "sonraki_etki": "GAS’ın matematik cildi bu aktarımları Yunan müelliflerin maddelerine bağlar.",
+      "gas": "GAS V, PDF s. 263"
+    },
+    {
+      "no": 3,
+      "baslik": "Mecistî tercümesi ve zîc kaydı",
+      "alt_baslik": "Batlamyus’un büyük astronomi kitabını çevirdi.",
+      "alan": "Astronomi",
+      "metin": "Batlamyus’un büyük astronomi kitabını çevirdi. Bunlardan ayrı olarak bir zîc İshâk’ın adına aktarılır.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VI, TR s. 148, PDF s. 164 — Batlamyus’un büyük astronomi kitabını çevirdi.",
+      "onculler": "Mecistî ve astronomi cetvelleri geleneği.",
+      "ihtiyat_kaydi": "Zîcin tanığı sonraki bir iktibastır.",
+      "sonraki_etki": "İbn Ebî Bekir el-Fârisî, zîci kendi eserinde anar.",
+      "gas": "GAS VI, TR s. 148, PDF s. 164"
+    },
+    {
+      "no": 4,
+      "baslik": "Hipokrat külliyatının aidiyet tartışmalarını aktarması",
+      "alt_baslik": "Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b.",
+      "alan": "Tıp tarihi",
+      "metin": "Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b. Yahyâ için Arapçaya çevirdi.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 118, PDF s. 140 — Galen’in Hipokrat’a nispet edilen sahih ve sahih olmayan kitaplar üzerine incelemesini Ali b.",
+      "onculler": "Huneyn aynı kitabı Îsâ b. Yahyâ için Süryaniceye çevirmiş ve özetler çıkarmıştı.",
+      "ihtiyat_kaydi": "Galen’in aidiyet hükümleri ile mütercimin çalışması ayrı değerlendirilir.",
+      "sonraki_etki": "Huneyn’in tercüme fihristine yapılan ek, Arapça çevirinin kimin için hazırlandığını korur.",
+      "gas": "GAS III, TR s. 118, PDF s. 140"
+    },
+    {
+      "no": 5,
+      "baslik": "Meteoroloji şerhinin Arapça düzenlemesi",
+      "alt_baslik": "Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi.",
+      "alan": "Meteoroloji",
+      "metin": "Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VII, TR s. 200, PDF s. 220 — Olympiodoros’un Aristoteles’in Meteoroloji’sine şerhini, babası Huneyn’in tercümesini temel alarak yeniden düzenledi.",
+      "onculler": "Huneyn’in tercümesi ve İskenderiye şerh geleneği.",
+      "ihtiyat_kaydi": "İshâk’ın müdahalesi kaynakta ıslah olarak tanımlanır.",
+      "sonraki_etki": "Şerhin bilinen Arapça biçimi İshâk’ın düzenlemesiyle korunmuştur.",
+      "gas": "GAS VII, TR s. 200, PDF s. 220"
+    },
+    {
+      "no": 6,
+      "baslik": "Arşimet şerhinin aktarımı",
+      "alt_baslik": "Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi.",
+      "alan": "Geometri",
+      "metin": "Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, TR s. 115, PDF s. 135 — Eutokios’un şerhiyle Arşimet’in metninin bir bölümünü çevirerek küre ve silindir hakkındaki önermelerin Arapça karşılaştırılabilmesine imkân verdi.",
+      "onculler": "Arşimet’in metni ve Askalonlu Eutokios’un açıklamaları.",
+      "ihtiyat_kaydi": "Ana metin ile şerhin kapsadığı kısımlar ve bunların tercümanları ayrı izlenmelidir.",
+      "sonraki_etki": "Tûsî düzenlemesinin önsözünde başvurduğu eski nüshayı tanıtır.",
+      "gas": "GAS V, TR s. 115, PDF s. 135"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [
+    {
+      "baslik": "Ma rifetü'l-bevl",
+      "kod": "Tahran, Dânişgâh VIII, 595",
+      "yazma": "Tahran, Dânişgâh VIII, 595",
+      "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "huneyn-b-ishak",
+      "ad": "Huneyn b. İshâk",
+      "tur": "Babası ve öncül mütercim",
+      "kategori": "aile-ogrenci",
+      "alan": "Tercüme",
+      "ozet": "Olympiodoros’un şerhinde [[huneyn-b-ishak|Huneyn b. İshâk]]’ın tercümesini düzenledi.",
+      "gas": "GAS VII, TR s. 200, PDF s. 220"
+    },
+    {
+      "hedef": "sabit-b-kurre",
+      "ad": "Sâbit b. Kurre",
+      "tur": "Tercümenin tashihi",
+      "kategori": "ilmi",
+      "alan": "Geometri",
+      "ozet": "[[sabit-b-kurre|Sâbit b. Kurre]], İshâk’ın Öklid tercümesini düzeltti.",
+      "gas": "GAS V, TR s. 81, PDF s. 101"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Ma rifetü'l-bevl",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Tahran, Dânişgâh VIII, 595, No. 1987 (85'-89ª, h. 1075), krş. RIMA III, 50",
+      "nushalar": [
+        "Tahran, Dânişgâh VIII, 595"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 2,
+      "ad": "Risâle fî sirri’l-belâzur",
+      "alan": "Tıp",
+      "statu": "Tercüme",
+      "ozet": "Galen’e nispet edilen metnin İshâk tarafından çevrildiğini III. cilt bildirir. Ankara Saib 2819, vr. 57a–60b. GAS III, TR s. 112, PDF s. 134",
+      "nushalar": [
+        "Saray, Ahmet III, 1941/3",
+        "Ankara, Saib 2819/7"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 3,
+      "ad": "el-Muhtasar fi’t-tıb",
+      "alan": "Tıp",
+      "statu": "Şüpheli",
+      "ozet": "el-Muḫtaṣar fi't-tibb (İsḥâḳ'a atfedilir), Cambridge, Or. 1023/7 (vr. 2-28, h. 964, bkz. Arberry, No. 31a).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 4,
+      "ad": "er-Risâletü’ş-şâfiye",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Army Med. Libr. (h. 913, Mayer, Bull. Med. Hist. 11/1942/211; Mayer'e göre, Emînüddevle Ibnü't-Tilmîẕ K el-Akrâbâzîn'inde bu kitaba atıfta bulunur), Maḳāle fi'l-Eşyâ' elleti tüfidü 'ş-şıhha ve'lhıfz ve temne'u mine'n-nisyân, Halep Şevketli (bkz. Sbath, Fihris I, 28, No. 193)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 5,
+      "ad": "Târîḫu'l-eṭıbbâ'",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Hekimoğlu 691/4 (125ª-126ᵇ, h. 811), Ayasofya 4850 (86'-88\", h. 631, bkz. F. Rosenthal, JAOS 81/1961/10-11), Halep, Bâsil (bkz. Sbath, Fihris I, 28, No. 188), Tahran, Dânişgâh 5469 (tek kısım, h. 557), hsg. von F. Rosenthal, Oriens 7/1954/55-80; bkz. yk., s. 159",
+      "nushalar": [
+        "Hekimoğlu 691/4",
+        "Ayasofya 4850",
+        "Tahran, Dânişgâh 5469"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 6,
+      "ad": "Kitâb el-Edviyeti'l-mevcûde bi-külli mekân",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Mânûk (bkz. Sbath, Fihris I, 28, No. 192)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 7,
+      "ad": "Kitâb el-Edviyeti'l-müfrede",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Halep, Mânûk (bkz. Sbath, Fihris I, 28, No. 191)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâbü’t-Tiryâk",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "K. et-Tiryak, bundan yapılmış olan iktibaslar, el-Hâvi I, 38, VII, 180-181, XVII, 15.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 9,
+      "ad": "Islâhu’l-edviyeti’l-müshile",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 10,
+      "ad": "Islâhu Cevâmii’l-İskenderâniyyîn bi-şerhi Câlînûs li-Kitâbi’l-Fusûl",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 11,
+      "ad": "Fi’n-nabz alâ ciheti’t-taksîm",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 12,
+      "ad": "Sınâatü’l-ilâc bi’l-hadîd",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "no": 13,
+      "ad": "Öklid, el-Usûl",
+      "alan": "Matematik",
+      "statu": "Tercüme",
+      "ozet": "1. - Öklid'in K. el-Uṣûl'ü (otoyîa bkz. yk., s. 104).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, PDF s. 263"
+    },
+    {
+      "no": 14,
+      "ad": "Öklid, el-Mu‘tayât",
+      "alan": "Matematik",
+      "statu": "Tercüme",
+      "ozet": "2. - Öklid'in K. el-Mu ṭayât'1 (Sebóueva bkz. yk., s. 116).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, PDF s. 263"
+    },
+    {
+      "no": 15,
+      "ad": "Öklid, el-Menâzır",
+      "alan": "Matematik",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin ikinci bir Arapça tercümenin İshâk tarafından yapılmış olabileceğini kaydeder. İlk tercümenin mütercimi bilinmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 105, PDF s. 125"
+    },
+    {
+      "no": 16,
+      "ad": "Menelaos, el-Üker",
+      "alan": "Matematik",
+      "statu": "Tercüme",
+      "ozet": "4. - Menelaos'un K. el-Üker'i, Küre Üstüne, bkz. yk., s. 161.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, PDF s. 263"
+    },
+    {
+      "no": 17,
+      "ad": "Autolykos, el-Küretü’l-müteharrike",
+      "alan": "Matematik",
+      "statu": "Tercüme",
+      "ozet": "5. - Autolykos'un K. el-Küreti'l-müteharrike' si (лері xıvovuśvnç офаіра bkz. yk., s. 82).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, PDF s. 263"
+    },
+    {
+      "no": 18,
+      "ad": "ez-Zîc",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "1. ez-Zîc İbn Ebî Bekr el-Fârisî tarafından ez-Zîcü'l-mumtehan'da alıntılanmıştır, bkz. Kennedy, İsl. Astron. Tables No. 94.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 148, PDF s. 164"
+    },
+    {
+      "no": 19,
+      "ad": "Batlamyus, el-Mecistî",
+      "alan": "Astronomi",
+      "statu": "Tercüme",
+      "ozet": "2. - Almagest' in tercümesi (bkz. yk., s. 89).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 148, PDF s. 164"
+    },
+    {
+      "no": 20,
+      "ad": "Galen, el-Hâce ile’n-nabz",
+      "alan": "Tıp",
+      "statu": "Tercüme",
+      "ozet": "Huneyn’in ölümünden sonra İshâk’ın da bu eseri çevirdiği bildirilir. Aynı pasajda Hubeyş’in çevirisi ayrıca anılır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 91, PDF s. 113"
+    },
+    {
+      "no": 21,
+      "ad": "Galen, Âletü’ş-şemm",
+      "alan": "Tıp",
+      "statu": "Tercüme",
+      "ozet": "Huneyn’in Süryaniceye çevirdiği risalenin Arapça tercümesi İshâk’a nispet edilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 93, PDF s. 115"
+    },
+    {
+      "no": 22,
+      "ad": "Galen, Fî kütübi Bukrât es-sahîha ve gayri’s-sahîha",
+      "alan": "Tıp tarihi",
+      "statu": "Tercüme",
+      "ozet": "Hipokrat’a nispet edilen kitapların sıhhatini inceleyen eseri İshâk, Ali b. Yahyâ için Arapçaya çevirdi.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 118, PDF s. 140"
+    },
+    {
+      "no": 23,
+      "ad": "Unsurü’l-mûsikî",
+      "alan": "Müzik",
+      "statu": "Tercüme",
+      "ozet": "Manisa Genel 1705/9 nüshasında müellif Bûlus adıyla geçer. Sezgin Pappos’a nispeti ihtiyatla karşılar.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 157, PDF s. 177"
+    },
+    {
+      "no": 24,
+      "ad": "Themistios, Cevâmi‘u Kitâbi Aristâtâlîs fî ma‘rifeti tabâii’l-hayevân",
+      "alan": "Zooloji",
+      "statu": "Tercüme",
+      "ozet": "Taşkent 3866 yazmasındaki tercümedir. Sezgin’in ihtiyatla karşıladığı husus, bunun İbnü’n-Nedîm’in müellifini vermediği cevâmi‘ ile özdeşliğidir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 309, PDF s. 331"
+    },
+    {
+      "no": 25,
+      "ad": "Askalonlu Eutokios’un Küre ve Silindir şerhi",
+      "alan": "Geometri",
+      "statu": "Tercüme",
+      "ozet": "Tûsî önsözünde İshâk’ın tercümesini içeren eski bir yazmayı incelediğini anlatır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 115, PDF s. 135"
+    },
+    {
+      "no": 26,
+      "ad": "Arşimet, Küre ve Silindir (kısmî tercüme)",
+      "alan": "Geometri",
+      "statu": "Tercüme",
+      "ozet": "Tûsî’nin tanıklığında İshâk’ın çevirisi birinci makalenin başından on dördüncü önermenin sonuna kadar izlenir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 115, PDF s. 135"
+    },
+    {
+      "no": 27,
+      "ad": "Aristoteles, es-Semâ‘ü’t-tabîî",
+      "alan": "Fizik",
+      "statu": "Tercüme",
+      "ozet": "Aristoteles’in Fizik’inin sekizinci kitabına yazılan şerh, İshâk’ın çevirisini esas alır. Leiden 1433 şerhin tanığıdır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS I, TR s. 599, PDF s. 617"
+    },
+    {
+      "no": 28,
+      "ad": "Proklos’a nispet edilen Mesâil fi’l-eşyâi’t-tabîiyye",
+      "alan": "Tabiat felsefesi",
+      "statu": "Tercüme",
+      "ozet": "Zâhiriyye 4871 yazmasında yer alan Arapça çeviri İshâk’a, Yunanca eserin nispeti ise Proklos’a aittir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 189, PDF s. 209"
+    },
+    {
+      "no": 29,
+      "ad": "Olympiodoros’un Meteoroloji şerhinin ıslahı",
+      "alan": "Meteoroloji",
+      "statu": "Tercüme",
+      "ozet": "İshâk babası Huneyn’in Arapça tercümesini düzenledi.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 200, PDF s. 220"
+    },
+    {
+      "no": 30,
+      "ad": "Aristoteles, el-Hitâbe",
+      "alan": "Retorik",
+      "statu": "Tercüme",
+      "ozet": "Sezgin İshâk ve İbrâhim b. Abdullah adına aktarılan iki tercümeden en az birinin korunduğunu bildirir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, PDF s. 23"
+    },
+    {
+      "no": 31,
+      "ad": "Takımyıldızları üzerine de bilgi içeren tercüme",
+      "alan": "Astroloji",
+      "statu": "Tercüme",
+      "ozet": "Gâyetü’l-hakîm bu tercümeyi bütünüyle nakleder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 56, PDF s. 76"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Tahran",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Tahran, Dânişgâh 5469 · Tahran, Dânişgâh VIII, 595"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "Kitâbü’t-Tiryâk",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "K. et-Tiryak, bundan yapılmış olan iktibaslar, el-Hâvi I, 38, VII, 180-181, XVII, 15.",
+        "gas": "GAS III, TR s. 234, PDF s. 256"
+      },
+      {
+        "eser": "ez-Zîc",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "1. ez-Zîc İbn Ebî Bekr el-Fârisî tarafından ez-Zîcü'l-mumtehan'da alıntılanmıştır, bkz. Kennedy, İsl. Astron. Tables No. 94.",
+        "gas": "GAS VI, TR s. 148, PDF s. 164"
+      }
+    ],
+    "nesir_tercume": [],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Hekimlerin tarihini müstakil eser hâlinde yazmak",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Sezgin, tıp eserlerinin ilmî değerinin ayrıca incelenmesi gerektiğini vurgular.",
+      "gas": "GAS III, TR s. 234, PDF s. 256"
+    },
+    {
+      "baslik": "Geometri ve optiğin Arapçaya aktarılması",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Her çeviri için sonraki tashih ve düzenlemeler ayrıca izlenmelidir.",
+      "gas": "GAS V, PDF s. 263"
+    },
+    {
+      "baslik": "Mecistî tercümesi ve zîc kaydı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Zîcin tanığı sonraki bir iktibastır.",
+      "gas": "GAS VI, TR s. 148, PDF s. 164"
+    },
+    {
+      "baslik": "Hipokrat külliyatının aidiyet tartışmalarını aktarması",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Galen’in aidiyet hükümleri ile mütercimin çalışması ayrı değerlendirilir.",
+      "gas": "GAS III, TR s. 118, PDF s. 140"
+    },
+    {
+      "baslik": "Meteoroloji şerhinin Arapça düzenlemesi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "İshâk’ın müdahalesi kaynakta ıslah olarak tanımlanır.",
+      "gas": "GAS VII, TR s. 200, PDF s. 220"
+    },
+    {
+      "baslik": "Arşimet şerhinin aktarımı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Ana metin ile şerhin kapsadığı kısımlar ve bunların tercümanları ayrı izlenmelidir.",
+      "gas": "GAS V, TR s. 115, PDF s. 135"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS III, TR s. 234, PDF s. 256",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Ma rifetü'l-bevl · Risâle fî sirri’l-belâzur · el-Muhtasar fi’t-tıb · er-Risâletü’ş-şâfiye · Târîḫu'l-eṭıbbâ' · K. el-Edviyeti'l-mevcûde bi-külli mekân · K. el-Edviyeti'l-müfrede · Kitâbü’t-Tiryâk · Islâhu’l-edviyeti’l-müshile · Islâhu Cevâmii’l-İskenderâniyyîn bi-şerhi Câlînûs li-Kitâbi’l-Fusûl · Fi’n-nabz alâ ciheti’t-taksîm · Sınâatü’l-ilâc bi’l-hadîd · Hekimlerin tarihini müstakil eser hâlinde yazmak · Biyografi"
+    },
+    {
+      "gas": "GAS V, PDF s. 263",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Öklid, el-Usûl · Öklid, el-Mu‘tayât · Menelaos, el-Üker · Autolykos, el-Küretü’l-müteharrike · Geometri ve optiğin Arapçaya aktarılması"
+    },
+    {
+      "gas": "GAS V, TR s. 105, PDF s. 125",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Öklid, el-Menâzır"
+    },
+    {
+      "gas": "GAS VI, TR s. 148, PDF s. 164",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "ez-Zîc · Batlamyus, el-Mecistî · Mecistî tercümesi ve zîc kaydı"
+    },
+    {
+      "gas": "GAS III, TR s. 91, PDF s. 113",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Galen, el-Hâce ile’n-nabz"
+    },
+    {
+      "gas": "GAS III, TR s. 93, PDF s. 115",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Galen, Âletü’ş-şemm"
+    },
+    {
+      "gas": "GAS III, TR s. 118, PDF s. 140",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Galen, Fî kütübi Bukrât es-sahîha ve gayri’s-sahîha · Hipokrat külliyatının aidiyet tartışmalarını aktarması"
+    },
+    {
+      "gas": "GAS V, TR s. 157, PDF s. 177",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Unsurü’l-mûsikî"
+    },
+    {
+      "gas": "GAS III, TR s. 309, PDF s. 331",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Themistios, Cevâmi‘u Kitâbi Aristâtâlîs fî ma‘rifeti tabâii’l-hayevân"
+    },
+    {
+      "gas": "GAS V, TR s. 115, PDF s. 135",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Askalonlu Eutokios’un Küre ve Silindir şerhi · Arşimet, Küre ve Silindir (kısmî tercüme) · Arşimet şerhinin aktarımı"
+    },
+    {
+      "gas": "GAS I, TR s. 599, PDF s. 617",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Aristoteles, es-Semâ‘ü’t-tabîî"
+    },
+    {
+      "gas": "GAS VII, TR s. 189, PDF s. 209",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Proklos’a nispet edilen Mesâil fi’l-eşyâi’t-tabîiyye"
+    },
+    {
+      "gas": "GAS VII, TR s. 200, PDF s. 220",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Olympiodoros’un Meteoroloji şerhinin ıslahı · Meteoroloji şerhinin Arapça düzenlemesi"
+    },
+    {
+      "gas": "GAS XVI, PDF s. 23",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Aristoteles, el-Hitâbe"
+    },
+    {
+      "gas": "GAS VII, TR s. 56, PDF s. 76",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Takımyıldızları üzerine de bilgi içeren tercüme"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Aristoteles, es-Semâ‘ü’t-tabîî"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "var",
+      "ozet": "Ma rifetü'l-bevl, Risâle fî sirri’l-belâzur, el-Muhtasar fi’t-tıb, er-Risâletü’ş-şâfiye, Târîḫu'l-eṭıbbâ', K. el-Edviyeti'l-mevcûde bi-külli mekân, K. el-Edviyeti'l-müfrede, Kitâbü’t-Tiryâk, Islâhu’l-edviyeti’l-müshile, Islâhu Cevâmii’l-İskenderâniyyîn bi-şerhi Câlînûs li-Kitâbi’l-Fusûl, Fi’n-nabz alâ ciheti’t-taksîm, Sınâatü’l-ilâc bi’l-hadîd, Hekimlerin tarihini müstakil eser hâlinde yazmak, Biyografi, Galen, el-Hâce ile’n-nabz, Galen, Âletü’ş-şemm, Galen, Fî kütübi Bukrât es-sahîha ve gayri’s-sahîha, Hipokrat külliyatının aidiyet tartışmalarını aktarması, Themistios, Cevâmi‘u Kitâbi Aristâtâlîs fî ma‘rifeti tabâii’l-hayevân"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Öklid, el-Usûl, Öklid, el-Mu‘tayât, Menelaos, el-Üker, Autolykos, el-Küretü’l-müteharrike, Geometri ve optiğin Arapçaya aktarılması, Öklid, el-Menâzır, Unsurü’l-mûsikî, Askalonlu Eutokios’un Küre ve Silindir şerhi, Arşimet, Küre ve Silindir (kısmî tercüme), Arşimet şerhinin aktarımı"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "ez-Zîc, Batlamyus, el-Mecistî, Mecistî tercümesi ve zîc kaydı"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Proklos’a nispet edilen Mesâil fi’l-eşyâi’t-tabîiyye, Olympiodoros’un Meteoroloji şerhinin ıslahı, Meteoroloji şerhinin Arapça düzenlemesi, Takımyıldızları üzerine de bilgi içeren tercüme"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "var",
+      "ozet": "Aristoteles, el-Hitâbe"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    }
+  ]
+}

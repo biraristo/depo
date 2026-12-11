@@ -1,0 +1,916 @@
+{
+  "id": "ebu-ziyad-el-kilabi",
+  "ad_kisa": "Ebû Ziyâd el-Kilâbî",
+  "ad_tam": "Ebû Ziyâd el-Kilâbî (Yezîd b. Abdullâh b. el-Hurr)",
+  "arapca_ad": "أبو زياد الكلابي (يزيد بن عبد الله بن الحر)",
+  "lakaplar": [
+    "Ebû Ziyâd",
+    "el-Kilâbî",
+    "İbnü'l-Hurr (Yezîd b. Abdullâh b. el-Hurr)"
+  ],
+  "bati_adlari": [
+    "Abû Ziyâd al-Kilâbî",
+    "Yazîd b. ‘Abdallâh b. al-Hurr"
+  ],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "2./8. Yüzyıl Abbâsî Dönemi (el-Mehdî Hilafeti ve Sonrası)",
+  "yuzyil_hicri": 2,
+  "dogum": "GAS'ta belirtilmemiştir",
+  "vefat": "Yaklaşık 200/815 (GAS XV, 2) — el-Mehdî'nin hilafeti sırasında (158/775–169/785) Bağdat'a göç etmiş ve 40 yıl sonra burada ölmüştür (GAS VIII, 39)",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "gas": "GAS VIII, 39; XV, 2",
+      "not": "el-Mehdî'nin hilafeti sırasında (158/775–169/785) Bağdat'a göç etmiş ve 40 yıl sonra burada ölmüştür (GAS VIII, 39); GAS XV, 2'de vefat tarihi yaklaşık 200/815 olarak kaydedilir."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "el-Mehdî'nin hilafeti sırasında (158/775–169/785) göç ettiği ve 40 yıl yaşadıktan sonra vefat ettiği ilmî faaliyet merkezi; lisana hakkıyla vâkıf bir Bedevî olarak filologlara ve sözlükbilimcilere kaynaklık ettiği şehir",
+        "donem": "158–169/775–785'ten yaklaşık 200/815'teki vefatına kadar",
+        "gas": "GAS VIII, 39; XV, 2"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "GAS'ta Ebû Ziyâd el-Kilâbî'nin doğum yeri ve Bedevîlik dönemindeki belirli bir yerleşim merkezi adlandırılmadığından doğum yeri null bırakılmıştır; külliyatta kaydedilen tek şehirleşmiş göç ve ikamet durağı, el-Mehdî'nin hilafeti sırasında (158/775–169/785) göç edip 40 yıl sonra vefat ettiği Bağdat'tır (GAS VIII, 39). Öte yandan coğrafi aktarımlarındaki temel ilgi alanı Arabistan'ın su kaynakları ve dağlarına yöneliktir (GAS XV, 2).",
+        "gas": "GAS VIII, 39; XV, 2"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Sözlükbilim (Luğat)",
+    "Ulusal Meteoroloji & Yıldız Bilgisi (Envâ’)",
+    "Arabistan Topografyası (Su Kaynakları & Dağlar)",
+    "Botanik & Nebâtat Terminolojisi",
+    "Atasözleri & Deyimler (Emsâl)",
+    "Şiir & Eski Arapça Rivayeti"
+  ],
+  "epigraf_ozet": "2./8. yüzyılda lisana hakkıyla vâkıf Bedevî âlimlerden biri olan Yezîd b. Abdullâh b. el-Hurr (ö. yaklaşık 200/815), Halife el-Mehdî döneminde (158/775–169/785) Bağdat'a göç ederek 40 yıl sonra burada vefat etmiştir. Başta *K. en-Nevâdir* olmak üzere *K. el-Fark*, *K. el-Emsâl*, *K. Halk el-insân* ve *K. el-İbil* gibi eserlerin müellifi olarak [[ibnul-arabi|İbnü'l-A‘râbî]]'ye hocalık/kaynaklık etmiş; [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]], [[el-ferra|el-Ferrâ’]], [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd el-Kâsım b. Sellâm]], [[ibn-kuteybe|İbn Kuteybe]], [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] (*K. en-Nebât*'ta 200'den fazla iktibas), [[el-merzuki|el-Merzûkî]], el-Bekrî ve Yâkût el-Hamevî (*Mu‘cemü'l-büldân*'da ~200 açık ve ~200 muhtemel isimsiz iktibas) tarafından temel bir sözlükbilim, meteoroloji, botanik ve Arabistan topografyası otoritesi olarak alıntılanmıştır.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatında verilen tarama metinleri ve dizin kayıtlarına dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. GAS'ta Ebû Ziyâd el-Kilâbî'nin doğum tarihi ve doğum yeri belirtilmediğinden `dogum_yeri` alanı null bırakılmış, Bağdat'a göçü (el-Mehdî dönemi, 158/775–169/785) ve 40 yıl sonra orada ölümü (ö. yaklaşık 200/815) coğrafya şemasına işlenmiştir. Tarama dosyası `ebu ziyad.{0,15}kilabi` sorgusuyla hazırlandığından, külliyatta `Yezîd b. Abdullâh` adıyla dizinlenen veya çapraz atıf yapılan bazı gövde sayfaları taramada yer almamaktadır: GAS II, 86 (dizin TR 749, 768); GAS IV, 331 vd. (GAS VII, 340'ta atıf yapılır); GAS VIII, 39'un devamındaki *K. el-Emsâl*, *K. Halk el-insân* ve *K. el-İbil* açıklamaları (GAS VIII dizini PDF 335, 343'te s. 39 olarak kayıtlıdır); GAS VIII, 45 (GAS VIII dizini PDF 331); GAS VIII, 46 dn. 6'da geçen adı belirsiz çağdaşının gövde metni; ve GAS VI, 211'de (PDF 198) *envâ’* kitaplarını kullanan müellifin gövde başlığı. Bu kesintiler için dışarıdan tamamlama yapılmamış, yalnızca tarama dosyasında fiilen yer alan metin ve dizin verileri ihtiyat kayıtlarıyla aktarılmıştır.",
+  "adas_uyarisi": [
+    {
+      "id": "ebul-velid-el-kilabi",
+      "ad": "Ebü'l-Velîd el-Kilâbî",
+      "not": "GAS VIII eser dizininde (PDF 354, TR 336) 'K. en-Nevâdir (Ebû Ziyâd el-Kilâbî) 39' kaydının hemen üst satırında 'K. en-Nevâdir (?, Ebü'l-Velîd el-Kilâbî) 43' biçiminde aynı nisbe ve aynı kitap adıyla yer alan farklı şahsiyettir; Ebû Ziyâd el-Kilâbî ile karıştırılmamalıdır.",
+      "gas": "GAS VIII, 367 [PDF 354, TR 336]"
+    },
+    {
+      "id": "ebu-zeyd-el-ensari",
+      "ad": "Ebû Zeyd el-Ensârî (Sa‘îd b. Evs b. Sâbit, ö. 214/829 veya 215/830)",
+      "not": "GAS II (PDF 784, TR 768) ve GAS VIII (PDF 354, TR 336) eser dizinlerinde *K. en-Nevâdir* başlığı altında Ebû Ziyâd el-Kilâbî'nin hemen yanında yer alan ve künyesinin ses benzerliği ('Ebû Zeyd' / 'Ebû Ziyâd') nedeniyle dikkat gerektiren Basralı filologdur.",
+      "gas": "GAS II, 768 [PDF 784]; VII, 344; VIII, 367 [PDF 354]"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "K. en-Nevâdir ve Sözlükbilim İktibasları",
+      "deger": "60+ Şeybânî & 200+ Yâkût",
+      "ozet": "Ebû ‘Amr eş-Şeybânî'nin K. el-Cîm'inde 60'tan fazla, Ebû ‘Ubeyd'in el-Garîbü'l-musannef'inde ~20 kez ve el-Ezherî, el-Cevherî, İbn Fâris, es-Sağânî, el-Kâlî ile Tâcü'l-‘arûs'ta sıkça alıntılandı.",
+      "gas": "GAS VIII, 39, 265"
+    },
+    {
+      "baslik": "K. en-Nebât'ta Botanik Otoritesi",
+      "deger": "200+ Alıntı",
+      "ozet": "Ebû Hanîfe ed-Dîneverî'nin K. en-Nebât'ının günümüze ulaşan kısımlarında 200'den fazla yerde alıntılandı; ayrıca İbn Sîde şimşek bahsinde ondan Ebû Hanîfe aracılığıyla 2 alıntı aktardı.",
+      "gas": "GAS IV, 331 vd.; VII, 340, 369; VIII, 265"
+    },
+    {
+      "baslik": "Arabistan Su Kaynakları ve Dağları",
+      "deger": "~200 Açık + ~200 İsimsiz",
+      "ozet": "Yâkût el-Hamevî Büldân I, 7 mukaddimesinde onu kaynak sayıp ~200 açık (III, 476–478'de 3 sayfa), ~200 muhtemel isimsiz ve Müşterik'te 28 alıntı yaptı; temel ilgisi su kaynakları ve dağlardır.",
+      "gas": "GAS VIII, 39, 265; XV, 2–3"
+    },
+    {
+      "baslik": "Ulusal Meteoroloji ve Yıldız Bilgisi",
+      "deger": "Envâ’ & Delâ’il Kaynağı",
+      "ozet": "el-Ferrâ’, İbn Kuteybe, el-Hasan b. el-Behlûl, el-Merzûkî, İbn ‘Âsım ve GAS VI, 211'deki envâ’ kullanıcısı tarafından meteoroloji ve yıldız bilgisi alanında temel kaynak alındı.",
+      "gas": "GAS VI, 211; VII, 334, 340–341, 344, 360"
+    }
+  ],
+  "biyografi": [
+    "Tam adı **Yezîd b. ‘Abdullâh b. el-Hurr Ebû Ziyâd el-Kilâbî** olup (GAS VII, 340; VIII, 39, 340–341 [PDF 331]; XV, 2, 248), Fuat Sezgin tarafından 2./8. yüzyılda yaşamış, *'dil konusunda bilgili Araplardan'* (GAS VII, 340), *'lisana hakkıyla vâkıf Bedevilerden'* (GAS VIII, 39) ve *'dil yeteneği olan bir bedevi'* (GAS XV, 2) olarak tanıtılmaktadır. GAS külliyatında doğum tarihi ve doğum yeri hakkında bilgi verilmemiştir.",
+    "Külliyattaki en açık kronolojik biyografik kayıt GAS VIII, 39'da yer alır; buna göre Ebû Ziyâd el-Kilâbî, Abbâsî Halifesi el-Mehdî'nin hilafeti sırasında (158/775–169/785) Bağdat'a göç etmiş ve 40 yıl sonra burada ölmüştür (GAS VIII, 39). Ölüm tarihi GAS XV, 2'de yaklaşık 200/815 olarak kaydedilir (GAS XV, 2). Klasik biyografi ve bibliyografya kaynaklarından [[ibnu-n-nedim|İbnü'n-Nedîm]] (*el-Fihrist*, s. 44), Ebü't-Tayyib el-Lugavî (*Merâtib*, s. 87, 91), el-Hatîb el-Bağdâdî (*Târîhu Bağdâd*, XIV, 398) ve el-Kıftî (*İnbâh*, IV, 121) kendisi hakkında kayıt düşen başlıca müelliflerdir (GAS VIII, 39).",
+    "Bağdat'taki uzun ikameti ve Bedevî dil birikimi sayesinde erken dönem Arap filolojisinin en önemli bilgi aktarıcılarından biri hâline gelmiş; ünlü Kûfeli dilbilimci [[ibnul-arabi|İbnü'l-A‘râbî]] (d. 150/767), diğer hocalarının yanı sıra üvey babası el-Mufaddal ed-Dabbî, el-Kisâ’î ve el-Kâsım b. Ma‘n ile birlikte Ebû Ziyâd el-Kilâbî'den de istifade etmiştir (GAS VIII, 127). Ayrıca [[el-cahiz|el-Câhiz]]'in *el-Beyân* (II, 156) adlı eserine atıfla GAS VIII, 46 dn. 6'da adı kesitte görülmeyen bir şahsiyetin *'Ebû Ziyâd el-Kilâbî'nin çağdaşı'* olduğu kaydedilir.",
+    "Fuat Sezgin, Ebû Ziyâd el-Kilâbî'nin eserlerinin günümüze müstakil nüshalar hâlinde ulaşmadığını ve *'eserlerinin yalnızca başlıklarını bildiğimizi'* belirtir (GAS VII, 340). Bununla birlikte GAS VIII, 39 ve GAS VIII dizinleri (*PDF* 335, 338, 339, 343, 354) onun *K. en-Nevâdir*, *K. el-Fark* (*K. el-Furûk*), *K. el-Emsâl*, *K. Halk el-insân* ve *K. el-İbil* başlıklı beş ayrı eserini belgeler. Başta *K. en-Nevâdir* olmak üzere eserleri, Yâkût el-Hamevî'nin *Mu‘cemü'l-büldân*'ında (I, 7 mukaddimesi ve ~200 açık iktibas; III, 476–478'de üç sayfalık uzun aktarım; ayrıca tahminen 200 isimsiz iktibas), [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]]'nin *K. en-Nebât*'ında (200'den fazla yerde), [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]]'nin *K. el-Cîm*'inde (60'tan fazla iktibas), [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd]]'in *el-Garîbü'l-musannef*'inde (yaklaşık 20 iktibas) ve daha pek çok sözlük, *envâ’* ve coğrafya eserinde yoğun biçimde yaşamıştır (GAS VII, 340–341; VIII, 39, 265; XV, 2–3)."
+  ],
+  "ilmi_sahsiyet": [
+    "Ebû Ziyâd el-Kilâbî'nin ilmî şahsiyeti, 2./8. yüzyılda Arapçanın saf Bedevî kullanımını (*fusahâ’*) Bağdat filoloji çevrelerine taşıyan kurucu bir sözlükbilim, meteoroloji, botanik ve topografya otoritesi olması üzerinde yükselir (GAS VII, 340–341; VIII, 39; XV, 2). Dil konusundaki üstün yeteneği sayesinde yalnızca kelimelerin ve nadir kullanımların (*nevâdir*, *furûk*, *emsâl*, *halk el-insân*, *ibil*) değil, aynı zamanda gök olayları, rüzgârlar, yağmurlar, yıldızlar (*envâ’*), bitkiler (*nebât*) ve Arabistan'ın su kaynakları ile dağlarının güvenilir bir nakil kaynağı kabul edilmiştir (GAS VI, 211; VII, 340–341; VIII, 39, 265; XV, 2).",
+    "Bilgi üretiminin niteliği açısından Sezgin'in GAS XV, 2'deki tespiti dikkat çekicidir: Ebû Ziyâd'ın coğrafi aktarımlarındaki temel ilgisi doğrudan Arabistan'ın su kaynaklarına ve dağlarına yöneliktir; buna karşılık eserinde beldeler arasındaki mesafeler ve iklim şartlarına dair en ufak bir bilgi bulunmaz (GAS XV, 2). Bu özellik, onun coğrafî katkısının matematiksel veya mesafe-ölçümlü bir yol rehberi (*mesâlik*) değil, Bedevî Arabistan topografyasına ve yer adlarına dayanan filolojik-yerel coğrafya geleneği içinde yer aldığını gösterir (GAS XV, 2, 12).",
+    "Sonraki dönem İslam bilim ve filoloji literatüründeki itibarı, farklı disiplinlerin zirve isimlerinin onu doğrudan kaynak edinmesinde görülür: [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]]'den el-Ezherî ve ez-Zebîdî'ye uzanan sözlükbilimciler; [[el-ferra|el-Ferrâ’]], [[ibn-kuteybe|İbn Kuteybe]], el-Hasan b. el-Behlûl, [[el-merzuki|el-Merzûkî]] ve İbn ‘Âsım gibi meteoroloji ve *envâ’* müellifleri; [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] gibi botanik/nebâtat âlimi (200+ alıntı); el-Bekrî ve Yâkût el-Hamevî gibi coğrafya sözlükçüleri onu esas almışlardır (GAS VII, 334, 341, 344, 360; VIII, 39, 265; XV, 2–3). Buna karşılık Sicilya'da vefat eden eleştirmen filolog ‘Alî b. Hamza el-Basrî (ö. 375/985), *K. et-Tenbîhât* adlı eserinde 1. sırada Ebû Ziyâd'ın *K. en-Nevâdir*'indeki hataları tenkit ve tashih etmiştir (GAS VIII, 110)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Arap Sözlükbilimi (Luğat), K. en-Nevâdir ve Emsâl–Fark–Halk el-İnsân–İbil Literatürü",
+      "alt_baslik": "Bağdat Filoloji Çevresine Bedevî Dil Birikiminin Aktarılması",
+      "alan": "Sözlükbilim (Luğat)",
+      "metin": "2./8. yüzyılda el-Mehdî döneminde Bağdat'a yerleşen Ebû Ziyâd el-Kilâbî, Arap sözlükbilim tarihinin en erken ve en çok başvurulan Bedevî kaynaklarından biridir (GAS VIII, 39). Eserlerinin başında gelen *K. en-Nevâdir*, [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]]'nin *K. el-Cîm*'inde 60'tan fazla yerde ve [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd el-Kâsım b. Sellâm]]'ın *el-Garîbü'l-musannef*'inde yaklaşık 20 yerde alıntılanmıştır (GAS VIII, 39). İbnü'n-Nedîm'in *Hizâne* (III, 118–119) aracılığıyla *K. el-Furûk* adıyla zikrettiği *K. el-Fark* eserinden alıntıların ise tahminen Sâbit b. Ebû Sâbit'in *K. el-Fark*'ında (s. 26, 97) korunduğu belirtilir (GAS VIII, 39). Ayrıca GAS VIII dizinleri (PDF 335, 343; TR 317, 325) onun s. 39'da ele alınan *K. el-Emsâl*, *K. Halk el-insân* ve *K. el-İbil* başlıklı üç eserini daha kaydeder. Öğrencisi/takipçisi [[ibnul-arabi|İbnü'l-A‘râbî]] üzerindeki etkisi ve el-Ezherî (*Tehzîb* IV, 438; VII, 666; VIII, 5, 58; XI, 296, 453; XII, 201, 398; XIII, 367), el-Cevherî (*es-Sıhâh* I, 273, 314; II, 676, 788), [[ibn-faris|İbn Fâris]] (*Mekâyîs* İndeks VI, 418), es-Sağânî (*Tekmile* III, 384, 460; IV, 248, 418, 443; *‘Ubâb* I, 29; tâ’ 150, 207), [[ebu-ali-el-kali|Ebû Alî el-Kâlî]] (*Bâri‘* 219, 689), *Hizâne* (Meymenî, *İklîd* 125) ve *Tâcü'l-‘arûs* (10 madde) gibi büyük sözlüklerdeki sürekli iktibasları, onun lügat birikiminin kalıcılığını gösterir (GAS VIII, 39, 127, 265).",
+      "dayanak_turu": "İktibas & Biyobibliyografik Kayıt",
+      "dayanak": "GAS VIII, 39, 110, 127, 265 ve Dizin PDF 331, 335, 338, 339, 343, 354; GAS II Dizin PDF 734, 765, 784 (s. 86); İbnü'n-Nedîm 44; Ebü't-Tayyib, Merâtib 87, 91; Târîhu Bağdâd XIV, 398; Kıftî, İnbâh IV, 121; Flügel, Gramm. Schulen 46–47; W. Diem, s. 45; R. Abdel-Tawab, s. 122; H. İ. el-‘Atıyye, Mevrid 9,3/1980/35–43.",
+      "onculler": "2./8. yüzyıl Bedevî Arapça geleneği ve fasih Arapça rivayeti (GAS VII, 340; VIII, 39; XV, 2).",
+      "ihtiyat_kaydi": "GAS VIII, 39'daki ana maddenin alt kısmında yer alan *K. el-Emsâl*, *K. Halk el-insân* ve *K. el-İbil* açıklamaları ile dizinde anılan GAS II, 86 ve VIII, 45 gövde metinleri mevcut tarama kesitinde yer almamaktadır. *K. el-Fark* alıntılarının Sâbit b. Ebû Sâbit'in *K. el-Fark*'ındaki (s. 26, 97) varlığı ise Sezgin tarafından 'tahminen' kaydıyla verilmiştir (GAS VIII, 39). Ayrıca ‘Alî b. Hamza el-Basrî (ö. 375/985), *K. et-Tenbîhât* adlı eserinde 1. sırada Ebû Ziyâd'ın *K. en-Nevâdir*'ini eleştirmiş ve düzeltmiştir (GAS VIII, 110).",
+      "sonraki_etki": "[[ibnul-arabi|İbnü'l-A‘râbî]]'nin yararlandığı hocalar/otoriteler arasında yer almış; [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]] (*K. el-Cîm*), [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd]] (*el-Garîbü'l-musannef*), [[ebu-ali-el-kali|Ebû Alî el-Kâlî]], el-Ezherî, el-Cevherî, [[ibn-faris|İbn Fâris]], es-Sağânî, Abdülkâdir el-Bağdâdî (*Hizâne*) ve ez-Zebîdî (*Tâcü'l-‘arûs*) üzerinden klasik Arap sözlükbiliminin ana damarlarından birine dönüşmüştür (GAS VIII, 39, 127, 265).",
+      "gas": "GAS II, 86; VIII, 39, 110, 127, 265"
+    },
+    {
+      "no": 2,
+      "baslik": "Arapların Ulusal Meteorolojisi ve Yıldız Bilgisi (Envâ’ Geleneği)",
+      "alt_baslik": "İbn Kuteybe, el-Ferrâ’, el-Merzûkî, el-Hasan b. el-Behlûl ve İbn ‘Âsım İktibasları",
+      "alan": "Ulusal Meteoroloji & Astronomi (Envâ’)",
+      "metin": "Fuat Sezgin, GAS VII'deki 'Arapların Ulusal Meteorolojisi ve Astronomisi' bölümünde Ebû Ziyâd el-Kilâbî'nin eserlerinin yalnızca başlıklarını bildiğimizi kaydetmekle birlikte, sonraki eserlerde yer alan alıntılara dayanarak onun Arapların ulusal meteorolojisi ve yıldız bilgisiyle ilgilendiğini ve bu konuları bir monografide, belki ayrıca *K. en-Nevâdir*'inde de ele almış olması gerektiğini ortaya koyar (GAS VII, 340–341). Bu alandaki başlıca alıntı zinciri oldukça geniştir: [[el-ferra|el-Ferrâ’]] (ö. 207/822), *K. el-Eyyâm ve'l-leyâlî ve'ş-şuhûr* adlı eserinde (s. 58) İbn Künâse ile birlikte Ebû Ziyâd el-Kilâbî'yi kaynak olarak kullanmıştır (GAS VII, 341, 344). [[ibn-kuteybe|İbn Kuteybe]] *Envâ’*'ında (s. 39, 86, 148), el-Hasan b. (el-)Behlûl ise astrometeorolojiye dair *K. ed-Delâ’il* adlı eserinde (Hekimoğlu 572/1; Fatih 5411/4) (sözde) Demokrit, Hipokrat, Galen, Aristoteles, [[el-kindi|el-Kindî]], [[huneyn-b-ishak|Huneyn b. İshâk]] ve İbn Kuteybe ile birlikte Ebû Ziyâd el-Kilâbî'yi alıntılamıştır (GAS VII, 334, 341). Ayrıca [[el-merzuki|el-Merzûkî]] *K. el-Ezmine*'de (I, 276; II, 18, 78–79, 92, 109, 130, 138, 176, 180–181, 185, 374–378 [?]), Endülüslü ‘Abdullâh b. ‘Âsım es-Sekafî (ö. 403/1013) *K. el-Envâ’*'ında (Saray, III. Ahmet 3508, altı ayrı varak), İbn Sîde ise *el-Muhassas*'ın *el-Berk* ('şimşek', s. 107–110) bölümünde [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] üzerinden 2 alıntıyla Ebû Ziyâd'ı aktarmıştır (GAS VII, 341, 360, 369). GAS VI, 211'de de gezegenlerin, Zodyak işaretlerinin ve Ay evrelerinin isimlerinin etimolojisiyle ilgilenen bir müellifin Ebû Ziyâd el-Kilâbî ve diğerlerinin *envâ’* kitaplarını kullandığı kaydedilir (GAS VI, 211 [PDF 198]).",
+      "dayanak_turu": "İktibas & Çapraz Atıf",
+      "dayanak": "GAS VI, 211 (PDF 198, TR 182; Dizin PDF 478); GAS VII, 334, 340–341, 344, 360, 369; İbn Kuteybe, Envâ’ 39, 86, 148; el-Ferrâ’, K. el-Eyyâm ve'l-leyâlî 58; el-Merzûkî, Ezmine I, 276, II, 18, 78–79, 92, 109, 130, 138, 176, 180–181, 185, 374–378 (?); İbn ‘Âsım, Envâ’ (6 varak); el-Hasan b. el-Behlûl, K. ed-Delâ’il; İbn Sîde, el-Muhassas (el-Berk, s. 107–110).",
+      "onculler": "2./8. yüzyılda Arapların geleneksel gök, yıldız ve hava olayları gözlemine dayalı Bedevî dil ve yıldız bilgisi birikimi (GAS VII, 340–341).",
+      "ihtiyat_kaydi": "Sezgin, Ebû Ziyâd'ın meteoroloji ve yıldız bilgisini ayrı bir monografide mi yoksa *K. en-Nevâdir* içinde mi işlediğini açık bırakarak 'bir monografide, belki ayrıca K. en-Nevâdir'inde de ele almıştır' ifadesini kullanır; GAS VII dizini ise (PDF 430) yalnızca *K. en-Nevâdir*'i s. 341'e bağlar. Ayrıca el-Merzûkî *Ezmine* II, 374–378 atfı soru işaretiyle (`?`) verilmiş, İbn ‘Âsım yazmasının varak numaralarındaki `a/b` göstergeleri tarama OCR'ında bozuk çıkmıştır (`20%, 27', 33h, 40', 53°, 55ª`), ve GAS VI, 211'deki müellifin adı tarama kesitinde görülmemektedir.",
+      "sonraki_etki": "[[el-ferra|el-Ferrâ’]], [[ibn-kuteybe|İbn Kuteybe]], el-Hasan b. (el-)Behlûl, [[el-merzuki|el-Merzûkî]], ‘Abdullâh b. ‘Âsım es-Sekafî ve [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]] üzerinden İbn Sîde'ye (*el-Muhassas*) kadar ulaşan Arap ulusal meteoroloji ve *envâ’* literatürünün başlıca kaynaklarından biri olmuştur (GAS VI, 211; VII, 334, 340–341, 344, 360, 369).",
+      "gas": "GAS VI, 211; VII, 334, 340–341, 344, 360, 369"
+    },
+    {
+      "no": 3,
+      "baslik": "Arabistan Topografyası: Su Kaynakları ve Dağlar (K. en-Nevâdir'in Coğrafi Katmanı)",
+      "alt_baslik": "Yâkût el-Hamevî ve el-Bekrî Sözlüklerindeki Kapsamlı Coğrafi İktibaslar",
+      "alan": "Beşeri Coğrafya & Topografya",
+      "metin": "GAS XV'in 'Topografya – Coğrafi Sözlükler' bölümünün başında (s. 2–3) müstakil bir madde olarak ele alınan Ebû Ziyâd el-Kilâbî, Arabistan yerel coğrafyasının en erken ve en yoğun alıntılanan kaynaklarından biridir. Yâkût el-Hamevî, *Mu‘cemü'l-büldân*'ın giriş bölümünde (I, 7) Arabistan coğrafyasına dair kullandığı kaynaklar arasında Ebû Ziyâd el-Kilâbî'nin *K. en-Nevâdir*'ini özellikle sayar ve elindeki nüshayı *Büldân*'da yaklaşık 200 kez açıkça iktibas eder (GAS VIII, 39; XV, 2–3). Bu alıntılar genellikle kısa olmakla beraber *Büldân* III, 476–478'de tek bir yerde üç tam sayfayı kapsar; ayrıca GAS VIII, 265'te *Büldân* içinde tahminen 200 yerde daha isim zikredilmeksizin alıntılandığı belirtilir (bkz. Yâkût, *Büldân* Başı VI, 439–440). Yâkût bunun yanında *el-Müşterik*'te 27 farklı sayfada, el-Bekrî ise *Mu‘cem*'de 4 yerde (s. 308, 820–821, 913–914, 1238) Ebû Ziyâd'ı alıntılamıştır (GAS XV, 2–3). Sezgin, Ebû Ziyâd'ın coğrafi aktarımlarındaki temel ilginin Arabistan'ın su kaynakları (miyâh) ve dağlarına yönelik olduğunu; eserinde beldeler arasındaki mesafeler ve iklim şartlarına dair en ufak bir bilgi bulunmadığını tespit eder (GAS XV, 2). Öte yandan [[ibnul-arabi|İbnü'l-A‘râbî]]'nin çağdaşı Ebû Ziyâd el-Kilâbî gibi *K. en-Nevâdir*'inde coğrafya meselelerine kayda değer yer ayırmış olması muhtemeldir ve el-Hafsî (ö. muht. 250/864) de Arabistan suları ve Yemâme coğrafyasına dair eserlerinde Ebû Ziyâd'ı biliyor görünmektedir (GAS XV, 12, 15).",
+      "dayanak_turu": "İktibas & İstatistiksel Döküm",
+      "dayanak": "GAS VIII, 39, 265; GAS XV, 2–3, 12, 15 ve Dizin PDF 333, 350, 407; Yâkût, Büldân I, 7, I–IV (~200 yer, özel. III, 476–478), İndeks VI, 439–440; Yâkût, Müşterik (27 sayfa); el-Bekrî, Mu‘cem, s. 308, 820–821, 913–914, 1238; Fr. J. Heer, Die historischen und geographischen Quellen in Jāqūt's Geographischem Wörterbuch, Strazburg 1898, özel. s. 30 (Tekrar basım: Islamic Geography 224, s. 30).",
+      "onculler": "Arabistan'ın kabile yurtları, su yerleri ve dağlarına ilişkin sözlü Bedevî yer bilgisi geleneği (GAS XV, 2).",
+      "ihtiyat_kaydi": "GAS VIII, 265'te Yâkût'un *Büldân*'ında isim belirtmeksizin yer alan yaklaşık 200 ek alıntı 'tahminen' kaydıyla sunulur. Eserinde mesafe ve iklim verilerinin hiç bulunmaması (GAS XV, 2), onun coğrafya katkısının topografik su yerleri ve dağ adlarıyla sınırlı olduğunu ortaya koyar; el-Hafsî'nin Ebû Ziyâd'ı bildiği ise 'görünmektedir' kaydıyla belirtilir (GAS XV, 15).",
+      "sonraki_etki": "Çağdaşı/öğrencisi [[ibnul-arabi|İbnü'l-A‘râbî]] ve Yemâme coğrafyacısı el-Hafsî ile aynı erken Arap milli coğrafyası hattında yer almış; el-Bekrî'nin *Mu‘cem*'i ile Yâkût el-Hamevî'nin *Mu‘cemü'l-büldân* ve *el-Müşterik* eserleri aracılığıyla Arabistan su kaynakları ve dağları hakkındaki en zengin erken kaynaklardan biri olarak modern *Islamic Geography* araştırmalarına (Fr. J. Heer, 1898) konu olmuştur (GAS XV, 2–3, 12, 15).",
+      "gas": "GAS VIII, 39, 265; XV, 2–3, 12, 15"
+    },
+    {
+      "no": 4,
+      "baslik": "Botanik ve Nebâtat Literatürüne Katkısı (Ebû Hanîfe ed-Dîneverî'deki 200+ İktibas)",
+      "alt_baslik": "K. en-Nebât'ın Ana Kaynaklarından Biri Olarak Ebû Ziyâd el-Kilâbî",
+      "alan": "Botanik & Nebâtat Terminolojisi",
+      "metin": "Ebû Ziyâd el-Kilâbî'nin bitki adları ve botanik bilgisi alanındaki etkisi, GAS VII, 340'taki `(bkz. GAS IV, 331 vd. ve cilt VIII)` yönlendirmesi ile GAS VIII, 265'teki (Ekler, S. 39) doğrudan veriler üzerinden belgelenmektedir. GAS VIII, 265'e göre Ebû Ziyâd el-Kilâbî, [[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]]'nin ünlü botanik eseri *K. en-Nebât*'ın günümüze ulaşan kısımlarında **200'den fazla yerde** alıntılanmaktadır (GAS VIII, 265). Ayrıca GAS VII, 369'da İbn Sîde'nin *el-Muhassas*'ının *el-Berk* ('şimşek') bölümünde (s. 107–110) Ebû Ziyâd el-Kilâbî'den aktarılan 2 alıntının da yine Ebû Hanîfe ed-Dîneverî aracılığıyla yapıldığı gösterilmektedir (GAS VII, 369). Bu kayıtlar, Bedevî dil ve doğa bilgisine vâkıf olan Ebû Ziyâd'ın yalnızca sözlük ve meteoroloji değil, Arap botanik literatürünün kurucu metni *K. en-Nebât* için de birincil derecede kaynak olduğunu kanıtlar.",
+      "dayanak_turu": "İktibas & Çapraz Atıf",
+      "dayanak": "GAS VII, 340 ('bkz. GAS IV, 331 vd.'), 369; GAS VIII, 265 (Ekler, S. 39: Ebû Hanîfe ed-Dîneverî, K. en-Nebât, 'Baş taraflar' atfıyla 200'den fazla alıntı).",
+      "onculler": "2./8. yüzyıl Bedevî Arapça çevrelerinin bitki ve tabiat adlandırma geleneği (GAS VII, 340; VIII, 39).",
+      "ihtiyat_kaydi": "GAS VII, 340'ta gönderme yapılan GAS IV, 331 vd. sayfaları mevcut tarama metninde bulunmadığından Cilt IV'teki ayrıntılı botanik/kaynak analizi doğrudan aktarılamamıştır; GAS VIII, 265'teki '200'den fazla yerde alıntılanır' bilgisi ise *K. en-Nebât*'ın günümüze ulaşan kısımları için kesin olarak kayıtlıdır.",
+      "sonraki_etki": "[[ebu-hanife-ed-dineveri|Ebû Hanîfe ed-Dîneverî]]'nin *K. en-Nebât*'ında 200'den fazla iktibasla botanik literatürüne ve İbn Sîde'nin *el-Muhassas*'ına dolaylı aktarımıyla sonraki sözlüksel doğa bilgisi eserlerine temel kaynak sağlamıştır (GAS VII, 369; VIII, 265).",
+      "gas": "GAS IV, 331 vd.; VII, 340, 369; VIII, 265"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Bedevî Dil Rivayetinin Bağdat Sözlükbilim Geleneğine Aktarımı",
+      "oncul": "2./8. yüzyıl çöl/Bedevî Arapçasının sözlü dil, nadir kelime ve fark birikimi",
+      "katki": "Halife el-Mehdî döneminde Bağdat'a göç edip K. en-Nevâdir, K. el-Fark, K. el-Emsâl, K. Halk el-insân ve K. el-İbil ile İbnü'l-A‘râbî, Ebû ‘Amr eş-Şeybânî (60+ iktibas) ve Ebû ‘Ubeyd'e (~20 iktibas) doğrudan kaynaklık etmesi",
+      "sonraki": "el-Ezherî, el-Cevherî, İbn Fâris, es-Sağânî, el-Kâlî, Hizâne ve Tâcü'l-‘arûs üzerinden klasik Arap sözlüklerinin temel dayanaklarından biri hâline gelmesi",
+      "gas": "GAS VIII, 39, 127, 265"
+    },
+    {
+      "konu": "Ulusal Meteoroloji (Envâ’) ve Botanik (Nebât) Gözlemlerinin Sistematikleştirilmesi",
+      "oncul": "Arapların yıldız doğuş-batışları, yağmur, rüzgâr ve çöl bitkilerine dair dağınık Bedevî rivayetleri",
+      "katki": "Meteoroloji ve yıldız bilgisini monografisinde/K. en-Nevâdir'inde derlemesi ve Ebû Hanîfe ed-Dîneverî'nin K. en-Nebât'ına 200'den fazla yerde kaynak olması",
+      "sonraki": "el-Ferrâ’, İbn Kuteybe, el-Hasan b. el-Behlûl, el-Merzûkî, ‘Abdullâh b. ‘Âsım, İbn Sîde ve GAS VI, 211'deki envâ’ araştırmalarına kaynaklık etmesi",
+      "gas": "GAS VI, 211; VII, 334, 340–341, 344, 360, 369; VIII, 265"
+    },
+    {
+      "konu": "Arabistan Su Kaynakları ve Dağları Odaklı Yerel Topografya",
+      "oncul": "Matematiksel coğrafya ve yol-mesafe cetvellerinden önce gelen sözlü Bedevî yer adı bilgisi",
+      "katki": "Mesafe ve iklim bilgilerine hiç yer vermeksizin Arabistan'ın su yerlerini (miyâh) ve dağlarını K. en-Nevâdir içinde kayda geçirmesi",
+      "sonraki": "Çağdaşı İbnü'l-A‘râbî, el-Hafsî, el-Bekrî (Mu‘cem) ve Yâkût el-Hamevî'nin Mu‘cemü'l-büldân (~200 açık + ~200 isimsiz iktibas) ve Müşterik'inde temel coğrafya kaynağı olması",
+      "gas": "GAS VIII, 39, 265; XV, 2–3, 12, 15"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-mehdi",
+      "ad": "el-Mehdî (Abbâsî Halifesi, hilafeti 158/775–169/785)",
+      "tur": "Dönem Halifesi",
+      "kategori": "saray-hami",
+      "alan": "Tarihsel Bağlam",
+      "ozet": "Ebû Ziyâd el-Kilâbî, Halife el-Mehdî'nin hilafeti sırasında (158/775–169/785) Bağdat'a göç etmiş ve 40 yıl sonra burada vefat etmiştir.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "ibnul-arabi",
+      "ad": "İbnü'l-A‘râbî (d. 150/767, ö. 231/846 muhtemel)",
+      "tur": "Öğrencisi & Çağdaşı",
+      "kategori": "hoca-ogrenci",
+      "alan": "Sözlükbilim & Coğrafya & Envâ’",
+      "ozet": "GAS VIII, 127'de İbnü'l-A‘râbî'nin diğerlerinin yanı sıra Ebû Ziyâd el-Kilâbî'den aldığı/rivayet ettiği kaydedilir; GAS XV, 12'de onun 'çağdaşı Ebû Ziyâd el-Kilâbî gibi' K. en-Nevâdir'inde coğrafya meselelerine yer verdiği belirtilir ve GAS VI, 211'de her ikisinin envâ’ kitapları birlikte anılır.",
+      "gas": "GAS VI, 211; VIII, 127; XV, 12"
+    },
+    {
+      "hedef": "ebu-amr-es-seybani",
+      "ad": "Ebû ‘Amr eş-Şeybânî",
+      "tur": "Eserinden Yoğun Yararlanan (60+ İktibas)",
+      "kategori": "etki",
+      "alan": "Sözlükbilim & Envâ’",
+      "ozet": "K. el-Cîm adlı eserinde Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'inden 60'tan fazla alıntı yapmıştır (W. Diem, s. 45); ayrıca GAS VI, 211'de her ikisinin envâ’ kitapları birlikte kullanılan kaynaklar arasında zikredilir.",
+      "gas": "GAS VI, 211; VIII, 39"
+    },
+    {
+      "hedef": "el-ferra",
+      "ad": "el-Ferrâ’ (ö. 207/822)",
+      "tur": "Eserinden Yararlanan (İktibas Eden)",
+      "kategori": "etki",
+      "alan": "Ulusal Meteoroloji",
+      "ozet": "K. el-Eyyâm ve'l-leyâlî ve'ş-şuhûr (s. 58) adlı eserinde İbn Künâse ile birlikte Ebû Ziyâd el-Kilâbî'yi kaynakları arasında kullanmıştır.",
+      "gas": "GAS VII, 341, 344"
+    },
+    {
+      "hedef": "ebu-ubeyd-el-kasim",
+      "ad": "Ebû ‘Ubeyd el-Kâsım b. Sellâm",
+      "tur": "Eserinden Yararlanan (~20 İktibas)",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "el-Garîbü'l-musannef adlı eserinde Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'inden yaklaşık 20 alıntı yapmıştır (R. Abdel-Tawab, s. 122).",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "el-cahiz",
+      "ad": "el-Câhiz",
+      "tur": "Klasik Kaynak (Çağdaşlık Tanığı)",
+      "kategori": "etki",
+      "alan": "Sözlükbilim & Edebiyat",
+      "ozet": "el-Beyân ve't-tebyîn (II, 156) adlı eserine atıfla GAS VIII, 46 dn. 6'da bir şahsiyetin Ebû Ziyâd el-Kilâbî'nin çağdaşı olduğu bilgisi aktarılır.",
+      "gas": "GAS VIII, 46 dn. 6"
+    },
+    {
+      "hedef": "sabit-b-ebu-sabit",
+      "ad": "Sâbit b. Ebû Sâbit",
+      "tur": "Muhtemel İktibasçı (K. el-Fark)",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "GAS VIII, 39'da Ebû Ziyâd el-Kilâbî'nin K. el-Fark (K. el-Furûk) eserinden alıntıların tahminen Sâbit b. Ebû Sâbit'in K. el-Fark (s. 26, 97) adlı eserinde bulunduğu belirtilir.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "el-hafsi",
+      "ad": "el-Hafsî (Ebû Ca‘fer Muhammed b. İdrîs b. Ebî Hafsa, ö. muht. 250/864)",
+      "tur": "Eserlerini Bilen Coğrafyacı",
+      "kategori": "etki",
+      "alan": "Arabistan Topografyası",
+      "ozet": "Arabistan yerel coğrafyası (Yemâme ve sular) üzerine eserler veren el-Hafsî'nin Ebû Ziyâd el-Kilâbî ve el-Asma‘î'yi biliyor göründüğü belirtilir.",
+      "gas": "GAS XV, 15"
+    },
+    {
+      "hedef": "ibn-kuteybe",
+      "ad": "İbn Kuteybe",
+      "tur": "Eserinden Yararlanan (İktibas Eden)",
+      "kategori": "etki",
+      "alan": "Ulusal Meteoroloji & Yıldız Bilgisi",
+      "ozet": "K. el-Envâ’ adlı eserinin 39, 86 ve 148. sayfalarında Ebû Ziyâd el-Kilâbî'den alıntılar yapmıştır.",
+      "gas": "GAS VII, 341"
+    },
+    {
+      "hedef": "ebu-hanife-ed-dineveri",
+      "ad": "Ebû Hanîfe ed-Dîneverî",
+      "tur": "Eserinden Yoğun Yararlanan (200+ İktibas)",
+      "kategori": "etki",
+      "alan": "Botanik & Meteoroloji",
+      "ozet": "K. en-Nebât'ın günümüze ulaşan kısımlarında 200'den fazla yerde Ebû Ziyâd el-Kilâbî'yi alıntılar; ayrıca İbn Sîde'nin el-Muhassas'ındaki şimşek (el-Berk) bölümünde Ebû Ziyâd'dan yapılan 2 alıntı Ebû Hanîfe aracılığıyladır.",
+      "gas": "GAS VII, 369; VIII, 265"
+    },
+    {
+      "hedef": "el-hasan-b-el-behlul",
+      "ad": "el-Hasan b. (el-)Behlûl",
+      "tur": "Eserinden Yararlanan (İktibas Eden)",
+      "kategori": "etki",
+      "alan": "Astrometeoroloji",
+      "ozet": "K. ed-Delâ’il (Hekimoğlu 572/1, Fatih 5411/4) adlı astrometeoroloji eserinde alıntıladığı otoriteler arasında Ebû Ziyâd el-Kilâbî de yer alır.",
+      "gas": "GAS VII, 334"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "Klasik Bibliyografik Kaynak",
+      "kategori": "etki",
+      "alan": "Biyobibliyografi",
+      "ozet": "el-Fihrist (s. 44) adlı eserinde Ebû Ziyâd el-Kilâbî'yi kaydeder ve Hizâne III, 118–119'daki aktarıma göre K. el-Fark'ı 'K. el-Furûk' olarak zikreder.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "ali-b-hamza-el-basri",
+      "ad": "‘Alî b. Hamza el-Basrî (ö. 375/985)",
+      "tur": "Eleştirmeni (K. en-Nevâdir Tenkidi)",
+      "kategori": "tenkit",
+      "alan": "Sözlükbilim Tenkidi",
+      "ozet": "Sicilya'da vefat eden filolog ‘Alî b. Hamza el-Basrî, filologların hataları hakkındaki K. et-Tenbîhât ‘alâ ağâlît (ağlât) er-ruvât eserinde eleştirdiği ve düzelttiği sekiz eserin 1. sırasında Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'ine yer vermiştir.",
+      "gas": "GAS VIII, 110"
+    },
+    {
+      "hedef": "ebu-ali-el-kali",
+      "ad": "Ebû Alî el-Kâlî",
+      "tur": "Sözlükçü İktibasçı",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "el-Bâri‘ adlı sözlüğünün 219 ve 689. sayfalarında Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'inden alıntılar yapmıştır.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "el-ezheri",
+      "ad": "el-Ezherî",
+      "tur": "Sözlükçü İktibasçı",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "Sözlüğünde (IV, 438; VII, 666; VIII, 5, 58; XI, 296, 453; XII, 201, 398; XIII, 367) Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'inden çok sayıda alıntı yapmıştır.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "el-cevheri",
+      "ad": "el-Cevherî",
+      "tur": "Sözlükçü İktibasçı",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "Sözlüğünde ((I), 273, 314; (II), 676, 788) Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'ini iktibas etmiştir.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "ibn-faris",
+      "ad": "İbn Fâris",
+      "tur": "Sözlükçü İktibasçı",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "Mekâyîsü'l-luğa (İndeks VI, 418) adlı eserinde Ebû Ziyâd el-Kilâbî'den alıntılar yapmıştır.",
+      "gas": "GAS VIII, 39"
+    },
+    {
+      "hedef": "abdullah-b-asim",
+      "ad": "‘Abdullâh b. ‘Âsım es-Sekafî (ö. 403/1013)",
+      "tur": "Eserinden Yararlanan (Envâ’ İktibası)",
+      "kategori": "etki",
+      "alan": "Ulusal Meteoroloji & Astronomi",
+      "ozet": "Saray III. Ahmet 3508 nüshasıyla günümüze ulaşan ve ulusal meteoroloji ile astronomiyi öne çıkaran K. el-Envâ’ adlı eserinde altı varakta Ebû Ziyâd el-Kilâbî'ye göndermede bulunmuştur.",
+      "gas": "GAS VII, 341, 360"
+    },
+    {
+      "hedef": "el-merzuki",
+      "ad": "el-Merzûkî",
+      "tur": "Eserinden Yararlanan (İktibas Eden)",
+      "kategori": "etki",
+      "alan": "Meteoroloji & Sözlükbilim",
+      "ozet": "K. el-Ezmine adlı eserinde (I, 276; II, 18, 78–79, 92, 109, 130, 138, 176, 180–181, 185, 374–378 [?]) Ebû Ziyâd el-Kilâbî'yi ve K. en-Nevâdir'ini sıkça alıntılamıştır.",
+      "gas": "GAS VII, 341; VIII, 39"
+    },
+    {
+      "hedef": "ibn-side",
+      "ad": "İbn Sîde",
+      "tur": "Dolaylı İktibasçı (Ebû Hanîfe Üzerinden)",
+      "kategori": "etki",
+      "alan": "Meteoroloji & Sözlükbilim",
+      "ozet": "el-Muhassas'ın 'el-Berk' (şimşek, s. 107–110) bölümünde Ebû Ziyâd el-Kilâbî'den Ebû Hanîfe ed-Dîneverî aracılığıyla 2 alıntı aktarmıştır.",
+      "gas": "GAS VII, 369"
+    },
+    {
+      "hedef": "el-bekri",
+      "ad": "el-Bekrî",
+      "tur": "Coğrafi Sözlükçü İktibasçı",
+      "kategori": "etki",
+      "alan": "Arabistan Topografyası",
+      "ozet": "Mu‘cem (s. 308, 820–821, 913–914, 1238) adlı coğrafya sözlüğünde Ebû Ziyâd el-Kilâbî'den alıntılar yapmıştır.",
+      "gas": "GAS XV, 2"
+    },
+    {
+      "hedef": "yakut-el-hamevi",
+      "ad": "Yâkût el-Hamevî",
+      "tur": "Coğrafi Sözlükçü (200+ İktibas)",
+      "kategori": "etki",
+      "alan": "Arabistan Topografyası & Sözlükbilim",
+      "ozet": "Mu‘cemü'l-büldân'ın girişinde (I, 7) K. en-Nevâdir'i Arabistan coğrafyası kaynakları arasında sayar, elindeki nüshayı ~200 kez (III, 476–478'de üç sayfa) açıkça iktibas eder; ayrıca tahminen 200 yerde isimsiz alıntı ve Müşterik'te 27 atıf yapar.",
+      "gas": "GAS VIII, 39, 265; XV, 2–3"
+    },
+    {
+      "hedef": "es-sagani",
+      "ad": "es-Sağânî",
+      "tur": "Sözlükçü İktibasçı",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "et-Tekmile (III, 384, 460; IV, 248, 418, 443) ve el-‘Ubâb (I, 29; tâ’ 150, 207) adlı eserlerinde Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'inden alıntılar yapmıştır.",
+      "gas": "GAS VIII, 39, 265"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "K. en-Nevâdir",
+      "alan": "Sözlükbilim, Topografya & Ulusal Meteoroloji",
+      "statu": "İktibas",
+      "ozet": "Ebû Ziyâd el-Kilâbî'nin en meşhur ve çok yönlü eseridir; günümüze müstakil bir yazması ulaşmamakla birlikte Yâkût el-Hamevî'nin elinde bir nüshası bulunuyordu (GAS XV, 2). Yâkût, Büldân I, 7 mukaddimesinde onu Arabistan coğrafyasına dair kaynakları arasında sayarak ~200 kez (III, 476–478'de üç sayfa) açıkça ve tahminen 200 yerde daha isimsiz olarak iktibas etmiştir (ayrıca Müşterik'te 27 atıf; el-Bekrî, Mu‘cem'de 4 atıf). Eserdeki coğrafi ilgi Arabistan'ın su kaynakları ve dağlarına yönelik olup beldeler arası mesafeler ve iklim şartlarına dair hiçbir bilgi içermez (GAS XV, 2–3). Sözlükbilim ve meteoroloji sahalarında Ebû ‘Amr eş-Şeybânî (K. el-Cîm'de 60+ alıntı), Ebû ‘Ubeyd (el-Garîbü'l-musannef'te ~20 alıntı), el-Ezherî (9 yerde), el-Cevherî (4 yerde), İbn Fâris, es-Sağânî, el-Kâlî, el-Merzûkî (Ezmine), Hizâne ve Tâcü'l-‘arûs (10 madde) tarafından alıntılanmış; GAS VII, 340–341'de Arapların ulusal meteorolojisi ve yıldız bilgisini bu eserde de ele almış olabileceği belirtilmiştir. ‘Alî b. Hamza el-Basrî (ö. 375/985) K. et-Tenbîhât'ında 1. sırada bu eseri eleştirip düzeltmiştir (GAS VIII, 110). GAS II, 86'da da dizinlenmektedir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 86; VII, 340–341; VIII, 39, 110, 265; XV, 2–3"
+    },
+    {
+      "no": 2,
+      "ad": "K. el-Fark",
+      "alternatif_ad": "K. el-Furûk",
+      "alan": "Sözlükbilim (Luğat)",
+      "statu": "İktibas",
+      "ozet": "GAS VIII, 39'da 2. sırada kaydedilen bu eser, İbnü'n-Nedîm tarafından Hizâne III, 118–119'da 'K. el-Furûk' adıyla zikredilmektedir. Sezgin, esere ait alıntıların tahminen Sâbit b. Ebû Sâbit'in K. el-Fark adlı kitabında (s. 26, 97) yer aldığını belirtir. GAS VIII dizininde (PDF 338, 339) her iki başlıkla da dizinlenmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 39, 348–350 [PDF 338–339]"
+    },
+    {
+      "no": 3,
+      "ad": "K. el-Emsâl",
+      "alan": "Atasözleri & Deyimler (Emsâl)",
+      "statu": "Kayıp",
+      "ozet": "GAS VIII kitap dizininde (PDF 335, TR 317) 'K. el-Emsâl (Ebû Ziyâd el-Kilâbî) 39' biçiminde kesin olarak kayıtlı eseridir. GAS VII, 340'ta eserlerinin yalnızca başlıklarının bilindiği belirtilir; GAS VIII, 39'un devamındaki ilgili satır tarama kesitinde yer almadığından ek ayrıntı aktarılamamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 39, 345 [PDF 335]"
+    },
+    {
+      "no": 4,
+      "ad": "K. Halk el-insân",
+      "alan": "Sözlükbilim (Luğat)",
+      "statu": "Kayıp",
+      "ozet": "GAS VIII kitap dizininde (PDF 343, TR 325) 'K. Halk el-insân (Ebû Ziyâd el-Kilâbî) 39' biçiminde kesin olarak kayıtlı eseridir. GAS VIII, 39'un devamındaki açıklaması tarama kesitinde bulunmadığından içerik ayrıntıları eklenmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 39, 354 [PDF 343]"
+    },
+    {
+      "no": 5,
+      "ad": "K. el-İbil",
+      "alan": "Sözlükbilim (Luğat)",
+      "statu": "Kayıp",
+      "ozet": "GAS VIII kitap dizininde (PDF 343, TR 325) 'K. el-İbil (Ebû Ziyâd el-Kilâbî) 39' biçiminde kesin olarak kayıtlı eseridir. GAS VIII, 39'un devamındaki açıklaması tarama kesitinde bulunmadığından içerik ayrıntıları eklenmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 39, 354 [PDF 343]"
+    },
+    {
+      "no": 6,
+      "ad": "Arapların Ulusal Meteorolojisi ve Yıldız Bilgisi Monografisi / Envâ’ Kitabı (?)",
+      "alan": "Ulusal Meteoroloji & Astronomi (Envâ’)",
+      "statu": "Şüpheli",
+      "ozet": "GAS VII, 340–341'de Fuat Sezgin, Ebû Ziyâd el-Kilâbî'nin eserlerinin yalnızca başlıklarını bildiğimizi belirtmekle birlikte, İbn Kuteybe (Envâ’ 39, 86, 148), el-Ferrâ’ (K. el-Eyyâm ve'l-leyâlî 58), el-Merzûkî (Ezmine I, 276; II, 18, 78–79, 92, 109, 130, 138, 176, 180–181, 185, 374–378 [?]) ve İbn ‘Âsım (Envâ’) gibi eserlerdeki alıntılara dayanarak onun Arapların ulusal meteorolojisi ve yıldız bilgisiyle ilgilendiğini ve bu konuları 'bir monografide, belki ayrıca K. en-Nevâdir'inde de' ele almış olması gerektiğini ifade eder. GAS VI, 211'de (PDF 198) ise adını bilmediğimiz bir müellifin Ebû Ziyâd el-Kilâbî ve diğerlerinin 'envâ’ kitaplarını' kullandığı zikredilir. Müstakil bir K. el-Envâ’ başlığı GAS VII dizininde bulunmadığından aidiyet/başlık statüsü ihtiyatla 'Şüpheli' olarak işaretlenmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 211; VII, 340–341"
+    }
+  ],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm, el-Fihrist, s. 44 (ayrıca Hizâne III, 118–119'da K. el-Furûk zikri)",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Ebû Ziyâd el-Kilâbî'nin hal tercemesi ve eser kayıtları; K. el-Fark'ın K. el-Furûk adıyla anılması.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "Ebü't-Tayyib el-Lugavî, Merâtibü'n-nahviyyîn, s. 87, 91",
+        "nitelik": "Tabakat",
+        "bilgi": "Ebû Ziyâd el-Kilâbî hakkında temel biyografik kayıt.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "el-Hatîb el-Bağdâdî, Târîhu Bağdâd, XIV, 398",
+        "nitelik": "Şehir Tarihi & Biyografi",
+        "bilgi": "Bağdat'a göçü ve buradaki yaşamı hakkında biyografik kayıt.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "el-Kıftî, İnbâhü'r-ruvât, IV, 121",
+        "nitelik": "Biyografi",
+        "bilgi": "Ebû Ziyâd el-Kilâbî maddesi.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "Ebû ‘Amr eş-Şeybânî, K. el-Cîm",
+        "nitelik": "Sözlük & İktibas (60+)",
+        "bilgi": "Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'inden 60'tan fazla alıntı içerir.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "el-Ferrâ’, K. el-Eyyâm ve'l-leyâlî ve'ş-şuhûr (nşr. İ. el-Ebyârî, Kahire 1956), s. 58",
+        "nitelik": "Ulusal Meteoroloji & İktibas",
+        "bilgi": "Kaynakları arasında İbn Künâse ve Ebû Ziyâd el-Kilâbî yer alır (s. 58'de gönderme).",
+        "gas": "GAS VII, 341, 343–344"
+      },
+      {
+        "eser": "Ebû ‘Ubeyd el-Kâsım b. Sellâm, el-Garîbü'l-musannef",
+        "nitelik": "Sözlük & İktibas (~20)",
+        "bilgi": "K. en-Nevâdir'den yaklaşık 20 alıntı içerir.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "el-Câhiz, el-Beyân ve't-tebyîn, II, 156",
+        "nitelik": "Klasik Edebiyat & Çağdaşlık Tanığı",
+        "bilgi": "Bir şahsiyetin Ebû Ziyâd el-Kilâbî'nin çağdaşı olduğu bilgisini aktarır.",
+        "gas": "GAS VIII, 46 dn. 6"
+      },
+      {
+        "eser": "Sâbit b. Ebû Sâbit, K. el-Fark, s. 26, 97",
+        "nitelik": "Sözlükbilim & Muhtemel İktibas",
+        "bilgi": "Ebû Ziyâd el-Kilâbî'nin K. el-Fark (K. el-Furûk) eserinden alıntıların tahminen bulunduğu metin.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "İbn Kuteybe, K. el-Envâ’, s. 39, 86, 148",
+        "nitelik": "Ulusal Meteoroloji & İktibas",
+        "bilgi": "Ebû Ziyâd el-Kilâbî'den üç yerde doğrudan alıntı yapar.",
+        "gas": "GAS VII, 341"
+      },
+      {
+        "eser": "Ebû Hanîfe ed-Dîneverî, K. en-Nebât",
+        "nitelik": "Botanik & İktibas (200+)",
+        "bilgi": "Günümüze ulaşan kısımlarında Ebû Ziyâd el-Kilâbî'yi 200'den fazla yerde alıntılar (bkz. Baş taraflar); ayrıca İbn Sîde'nin el-Berk bölümündeki 2 alıntısının aracı kaynağıdır.",
+        "gas": "GAS VII, 369; VIII, 265"
+      },
+      {
+        "eser": "el-Hasan b. (el-)Behlûl, K. ed-Delâ’il (Hekimoğlu 572/1, vr. 1–300, H. 556; Fatih 5411/4, 113a–136b, H. 688)",
+        "nitelik": "Astrometeoroloji & İktibas",
+        "bilgi": "Alıntıladığı otoriteler arasında Ebû Ziyâd el-Kilâbî'yi de sayar.",
+        "gas": "GAS VII, 334"
+      },
+      {
+        "eser": "‘Alî b. Hamza el-Basrî, K. et-Tenbîhât ‘alâ ağâlît (ağlât) er-ruvât",
+        "nitelik": "Filolojik Eleştiri & Tashih",
+        "bilgi": "Eleştirdiği ve düzelttiği sekiz eserin 1. sırasında Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'i yer alır.",
+        "gas": "GAS VIII, 110"
+      },
+      {
+        "eser": "Ebû Alî el-Kâlî, el-Bâri‘, s. 219, 689",
+        "nitelik": "Sözlük & İktibas",
+        "bilgi": "K. en-Nevâdir'den alıntılar içerir.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "el-Ezherî, Tehzîbü'l-luğa, IV, 438; VII, 666; VIII, 5, 58; XI, 296, 453; XII, 201, 398; XIII, 367",
+        "nitelik": "Sözlük & İktibas",
+        "bilgi": "K. en-Nevâdir'den dokuz cilt/sayfa noktasında alıntı aktarır.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "el-Cevherî, es-Sıhâh, (I), 273, 314; (II), 676, 788",
+        "nitelik": "Sözlük & İktibas",
+        "bilgi": "K. en-Nevâdir'den alıntılar içerir.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "İbn Fâris, Mekâyîsü'l-luğa, İndeks VI, 418",
+        "nitelik": "Sözlük & İktibas",
+        "bilgi": "K. en-Nevâdir alıntıları dizini.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "‘Abdullâh b. ‘Âsım es-Sekafî (İbnü'l-Ğurbâlî), K. el-Envâ’ (Saray, III. Ahmet 3508, 67 vr., H. 497)",
+        "nitelik": "Ulusal Meteoroloji & Astronomi",
+        "bilgi": "Altı varakta (OCR'da 20, 27, 33, 40, 53, 55; a/b işaretleri bozuk) Ebû Ziyâd el-Kilâbî'ye göndermede bulunur.",
+        "gas": "GAS VII, 341, 360"
+      },
+      {
+        "eser": "el-Merzûkî, K. el-Ezmine, I, 276; II, 18, 78–79, 92, 109, 130, 138, 176, 180–181, 185, 374–378 (?)",
+        "nitelik": "Zamanlar, Meteoroloji & İktibas",
+        "bilgi": "Ebû Ziyâd el-Kilâbî ve K. en-Nevâdir'inden yoğun alıntılar içerir.",
+        "gas": "GAS VII, 341; VIII, 39"
+      },
+      {
+        "eser": "İbn Sîde, el-Muhassas, s. 107–110 (el-Berk bölümü)",
+        "nitelik": "Ansiklopedik Sözlük & Dolaylı İktibas",
+        "bilgi": "Şimşek (el-Berk) bahsinde Ebû Hanîfe ed-Dîneverî aracılığıyla Ebû Ziyâd el-Kilâbî'den 2 alıntı aktarır.",
+        "gas": "GAS VII, 369"
+      },
+      {
+        "eser": "el-Bekrî, Mu‘cem, s. 308, 820–821, 913–914, 1238",
+        "nitelik": "Coğrafi Sözlük & İktibas",
+        "bilgi": "Arabistan coğrafyasına dair dört yerde Ebû Ziyâd el-Kilâbî'den alıntı yapar.",
+        "gas": "GAS XV, 2"
+      },
+      {
+        "eser": "Yâkût el-Hamevî, Mu‘cemü'l-büldân, I, 7 (mukaddime); VI, 439–440 (indeks ve ~200 isimsiz iktibas); tam açık iktibas listesi: I, 132, 142, 178, 181, 229, 312, 313, 362, 380, 404, 485, 488, 491, 498, 540, 552, 580, 581, 622, 663, 701, 711, 754, 791, 820, 833–834, 851, 852, 904, 925, 926, 941; II, 14, 24, 34, 43, 61, 92, 108, 117, 134, 135, 161–162, 167, 177–178, 188, 191, 240, 246, 266, 273, 290, 324, 345, 352, 363–364, 431, 433, 453, 468, 477–478, 548, 559, 578, 611, 719, 721, 723, 727, 735, 745, 775, 798, 853, 876, 883, 912, 928; III, 38, 39, 47–48, 61–62, 91, 117, 129, 130, 156, 172–173, 198, 207, 223–224, 255, 258, 267–268, 285, 289, 293–294, 301, 324–325, 334, 344, 393, 404, 414, 417, 464, 476–478, 487, 562, 575–576, 581, 585, 586, 645, 647, 662, 663, 688, 692, 699, 704, 721–722, 730, 734, 749, 754, 777, 783, 796, 830, 877, 908–909, 909; IV, 67, 80, 145, 179, 205, 209, 212, 221–222, 231, 232–233, 236, 237–238, 245, 260, 293, 310–311, 315, 328, 347, 350, 356, 359, 397, 427, 442, 443, 448, 450, 471, 493, 498, 516, 544, 556, 559, 560, 566, 569, 574, 628–629, 666–667, 701–702, 711, 730, 738, 739, 745, 751, 770, 784, 793, 804, 814–815, 852–853, 924, 929, 930, 931, 957, 960, 977, 980, 1006, 1012, 1014",
+        "nitelik": "Coğrafi Sözlük & Ana İktibas Kaynağı",
+        "bilgi": "K. en-Nevâdir nüshasını kaynakları arasında sayar ve Arabistan su kaynakları ile dağları bağlamında ~200 açık (III, 476–478'de 3 sayfa; ayrıca tahminen 200 isimsiz) alıntı yapar.",
+        "gas": "GAS VIII, 39, 265; XV, 2–3"
+      },
+      {
+        "eser": "Yâkût el-Hamevî, el-Müşterik, s. 14, 18, 49, 51, 69, 98, 101, 124, 139, 177, 246, 263, 269, 285, 306, 311, 318, 323, 334, 358, 367, 370, 381, 388, 399, 418, 429",
+        "nitelik": "Ortak Yer Adları Sözlüğü & İktibas",
+        "bilgi": "27 farklı sayfada Ebû Ziyâd el-Kilâbî'den yer adı alıntıları aktarır.",
+        "gas": "GAS XV, 3"
+      },
+      {
+        "eser": "es-Sağânî, et-Tekmile, III, 384, 460; IV, 248, 418, 443 & el-‘Ubâb, I, 29; (tâ’) 150, 207",
+        "nitelik": "Sözlük & İktibas",
+        "bilgi": "K. en-Nevâdir'den çok sayıda sözlüksel alıntı içerir.",
+        "gas": "GAS VIII, 39, 265"
+      },
+      {
+        "eser": "Abdülkâdir el-Bağdâdî, Hizânetü'l-edeb (III, 118–119; ayrıca bkz. Meymenî, İklîd, s. 125)",
+        "nitelik": "Şiir Şerhi & İktibas",
+        "bilgi": "İbnü'n-Nedîm'in K. el-Furûk zikri ile K. en-Nevâdir alıntılarını barındırır.",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "ez-Zebîdî, Tâcü'l-‘arûs, V, 312 (ğlş); VII, 209 (vşh), 211 (vdh), 318 (frsh), 340 (mrh); IX, 5 (ktd), 341 (hdd); X, 126 (bhr); XIX, 402 (sht), 541 (frt)",
+        "nitelik": "Büyük Sözlük & İktibas",
+        "bilgi": "On ayrı madde altında Ebû Ziyâd el-Kilâbî alıntıları aktarır.",
+        "gas": "GAS VIII, 265"
+      }
+    ],
+    "nesir_tercume": [],
+    "incelemeler": [
+      {
+        "eser": "G. Flügel, Die grammatischen Schulen der Araber, s. 46–47",
+        "konu": "Ebû Ziyâd el-Kilâbî'nin Arap dilbilim ekolleri içindeki biyobibliyografik yeri",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "W. Diem, (a.g.e., s. 45)",
+        "konu": "Ebû ‘Amr eş-Şeybânî'nin K. el-Cîm'indeki 60'tan fazla Ebû Ziyâd alıntısının tespiti",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "R. Abdel-Tawab (Abdüt-tevvâb), (s. 122)",
+        "konu": "Ebû ‘Ubeyd'in el-Garîbü'l-musannef'indeki yaklaşık 20 Ebû Ziyâd alıntısının tespiti",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "Meymenî, İklîd, s. 125",
+        "konu": "Hizânetü'l-edeb'deki Ebû Ziyâd el-Kilâbî alıntıları dizini",
+        "gas": "GAS VIII, 39"
+      },
+      {
+        "eser": "H. İ. el-‘Atıyye, Ebû Ziyâd el-Kilâbî ve kitâbuhû ‘en-Nevâdir’, Mevrid 9,3 (1980), s. 35–43",
+        "konu": "Ebû Ziyâd el-Kilâbî ve K. en-Nevâdir eseri hakkında monografik makale",
+        "gas": "GAS VIII, 265"
+      },
+      {
+        "eser": "Fr. J. Heer, Die historischen und geographischen Quellen in Jāqūt's Geographischem Wörterbuch, Strazburg 1898, 112 s., özel. s. 30 (Tekrar basım: Islamic Geography Cilt 224, s. 1–116, özel. s. 30)",
+        "konu": "Yâkût'un Mu‘cemü'l-büldân'ındaki coğrafi kaynaklar arasında Ebû Ziyâd el-Kilâbî",
+        "gas": "GAS XV, 2"
+      },
+      {
+        "eser": "FAO 59 (1960), s. 185–202",
+        "konu": "GAS VI, 211'de gezegen, Zodyak ve Ay evresi etimolojileri bağlamında Ebû Ziyâd ve diğerlerinin envâ’ kitaplarını kullanan müellif incelemesi",
+        "gas": "GAS VI, 211 [PDF 198]"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Fihr. maht. I, 342 (alıntılayan eser el-Ferrâ’ yazmaları: Laleli 1903, Selimağa 893/4)",
+        "kapsam": "Ebû Ziyâd'ın müstakil yazma nüshası bulunmadığından doğrudan katalog kaydı yoktur; yalnızca onu kaynak olarak kullanan el-Ferrâ’'nın K. el-Eyyâm ve'l-leyâlî yazmaları için katalog atfı verilir",
+        "gas": "GAS VII, 343"
+      }
+    ],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "‘Alî b. Hamza el-Basrî'nin K. en-Nevâdir Eleştirisi",
+      "tur": "Klasik Filolojik Tenkit",
+      "ozet": "Ebü'l-Kâsım ‘Alî b. Hamza el-Basrî (ö. 375/985, Sicilya), önceki filologların hatalarını ele aldığı K. et-Tenbîhât ‘alâ ağâlît (ağlât) er-ruvât adlı eserinde incelediği ve düzelttiği sekiz eserin en başında (1. sırada) Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'ine yer vermiştir.",
+      "gas": "GAS VIII, 110"
+    },
+    {
+      "baslik": "Eser Başlıkları ve Ulusal Meteoroloji Monografisi İhtiyatı",
+      "tur": "Kaynak & Aidiyet İhtiyatı",
+      "ozet": "Fuat Sezgin, Ebû Ziyâd el-Kilâbî'nin eserlerinin yalnızca başlıklarını bildiğimizi ifade eder ve sonraki müelliflerdeki alıntılara bakarak Arapların ulusal meteorolojisi ile yıldız bilgisini 'bir monografide, belki ayrıca K. en-Nevâdir'inde de' ele almış olması gerektiğini belirtir. GAS VI, 211'de ise müellifi tarama kesitinde görülmeyen bir yazarın Ebû Ziyâd ve diğerlerinin envâ’ kitaplarını kullandığı kaydedilir; ancak GAS VII dizininde müstakil bir K. el-Envâ’ başlığı yer almaz.",
+      "gas": "GAS VI, 211; VII, 340–341"
+    },
+    {
+      "baslik": "İktibasların Kesinliği ve Coğrafi Kapsam Sınırı",
+      "tur": "İhtiyat Kaydı",
+      "ozet": "Sezgin; el-Merzûkî Ezmine II, 374–378 atfını soru işaretiyle (`?`), K. el-Fark alıntılarının Sâbit b. Ebû Sâbit'in K. el-Fark s. 26, 97'sinde bulunduğunu ve Yâkût'un Büldân'ındaki yaklaşık 200 isimsiz ek alıntıyı ise 'tahminen' kaydıyla aktarır. Ayrıca GAS XV, 2'de Ebû Ziyâd'ın coğrafi ilgisinin Arabistan'ın su kaynakları ve dağlarıyla sınırlı olduğu, beldeler arası mesafeler ve iklim şartlarına dair en ufak bir bilgi vermediği vurgulanır.",
+      "gas": "GAS VII, 341; VIII, 39, 265; XV, 2"
+    },
+    {
+      "baslik": "Tarama Metninde Bulunmayan Çapraz Atıf ve Dizin Sayfaları",
+      "tur": "Tarama Kesiti Sınırı",
+      "ozet": "Tarama sorgusu gereği GAS II, 86; GAS IV, 331 vd. (GAS VII, 340 çapraz atfı); GAS VIII, 39'un devamındaki K. el-Emsâl, K. Halk el-insân ve K. el-İbil açıklamaları; GAS VIII, 45; GAS VIII, 46 dn. 6'daki çağdaşının kimliği; ve GAS VI, 211'de envâ’ kitaplarını kullanan müellifin adı tarama metninde yer almamaktadır. Ayrıca GAS VII, 341'deki İbn ‘Âsım Envâ’ varak numaralarındaki `a/b` göstergeleri OCR'da bozuk çıkmıştır.",
+      "gas": "GAS II, 86; IV, 331 vd.; VI, 211; VII, 340–341; VIII, 39, 45, 46 dn. 6"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "II, 86, TR 718, 749, 768 [PDF 734, 765, 784]",
+      "bolum": "Şiir — Şahıs ve Eser Dizinleri",
+      "icerik": "Dizin kayıtları: 'Ebû Ziyâd el-Kilâbî bkz. Yezîd b. ʿAbdullâh' (TR 718), 'Yezîd b. ʿAbdullâh Ebû Ziyâd el-Kilâbî 86' (TR 749) ve 'K. en-Nevâdir (Ebû Ziyâd el-Kilâbî) 86' (TR 768)."
+    },
+    {
+      "gas": "IV, 331 vd.",
+      "bolum": "Botanik & Ziraat (Çapraz Atıf)",
+      "icerik": "GAS VII, 340'ta Ebû Ziyâd el-Kilâbî ana maddesi içinde 'bkz. GAS IV, 331 vd.' yönlendirmesiyle atıf yapılan botanik/filoloji bölümü (gövde metni taramada yok)."
+    },
+    {
+      "gas": "VI, 211 [PDF 198, TR 182]",
+      "bolum": "Astronomi — Arap Astronomlar",
+      "icerik": "Gezegenlerin, Zodyak işaretlerinin ve Ay evrelerinin etimolojisiyle ilgilenen (FAO 59/1960/185–202) müellifin İbn Künâse, eş-Şarkî b. el-Kutâmî, Ebû Ziyâd el-Kilâbî, İbnü'l-A‘râbî, İbnü'l-Kelbî ve Ebû ‘Amr eş-Şeybânî'nin envâ’ kitaplarını kullandığı kaydı."
+    },
+    {
+      "gas": "VI, 471, 482 [PDF 465, 478; TR 449, 462]",
+      "bolum": "Astronomi — Şahıs Dizinleri",
+      "icerik": "Dizin kayıtları: 'Ebû Ziyâd el-Kilâbî bkz. Yezîd' (GAS 471) ve 'Yezîd b. ʿAbdullâh Ebû Ziyâd el-Kilâbî 211' (GAS 482)."
+    },
+    {
+      "gas": "VII, XII [PDF 12, TR XII]",
+      "bolum": "Astroloji & Meteoroloji — İçindekiler",
+      "icerik": "Arapların Ulusal Meteorolojisi ve Astronomisi bölümü içinde 'Ebû Ziyâd el-Kilâbî ... 298 [TR]'"
+    },
+    {
+      "gas": "VII, 334 [PDF 311, TR 291]",
+      "bolum": "Astroloji & Meteoroloji — el-Hasan b. (el-)Behlûl",
+      "icerik": "el-Hasan b. el-Behlûl'ün K. ed-Delâ’il adlı eserinde alıntıladığı otoriteler arasında Ebû Ziyâd el-Kilâbî'nin yer alması."
+    },
+    {
+      "gas": "VII, 340–341 [PDF 318, TR 298]",
+      "bolum": "Arapların Ulusal Meteorolojisi ve Astronomisi (Ana Madde)",
+      "icerik": "Yezîd b. ‘Abdullâh b. el-Hurr'ün 2./8. yy.'da dil konusunda bilgili Araplardan olması (GAS IV, 331 vd. ve VIII atfı); meteoroloji ve yıldız bilgisini monografide veya K. en-Nevâdir'de ele alması; İbn Kuteybe, el-Ferrâ’, el-Merzûkî ve İbn ‘Âsım göndermeleri."
+    },
+    {
+      "gas": "VII, 344 [PDF 321, TR 301]",
+      "bolum": "Arapların Ulusal Meteorolojisi — el-Ferrâ’",
+      "icerik": "el-Ferrâ’'nın K. el-Eyyâm ve'l-leyâlî ve'ş-şuhûr (s. 58) eserindeki kaynakları arasında İbn Künâse ve Ebû Ziyâd el-Kilâbî'nin bulunması."
+    },
+    {
+      "gas": "VII, 360 [PDF 334, TR 314]",
+      "bolum": "Arapların Ulusal Meteorolojisi — ‘Abdullâh b. ‘Âsım",
+      "icerik": "‘Abdullâh b. ‘Âsım es-Sekafî'nin (ö. 403/1013) K. el-Envâ’ (Saray III. Ahmet 3508) eserinde gönderme yaptığı otoriteler arasında Ebû Ziyâd el-Kilâbî."
+    },
+    {
+      "gas": "VII, 369 [PDF 342, TR 322]",
+      "bolum": "Arapların Ulusal Meteorolojisi — İbn Sîde",
+      "icerik": "İbn Sîde'nin el-Muhassas'ının 'el-Berk' (şimşek, s. 107–110) bölümünde Ebû Hanîfe aracılığıyla Ebû Ziyâd el-Kilâbî'den 2 alıntı."
+    },
+    {
+      "gas": "VII, TR 379, 410 [PDF 399, 430]",
+      "bolum": "Astroloji & Meteoroloji — Şahıs ve Eser Dizinleri",
+      "icerik": "Dizin kayıtları: 'Ebû Ziyâd el-Kilâbî bkz. Yezîd b. ʿAbdullâh' (TR 379) ve 'K. en-Nevâdir (Ebû Ziyâd el-Kilâbî) 341' (TR 410)."
+    },
+    {
+      "gas": "VIII, VIII [PDF 8, TR VIII]",
+      "bolum": "Sözlükbilim — İçindekiler",
+      "icerik": "Bedevî/dil ehli âlimler listesinde Ebû Ziyâd el-Kilâbî başlığı."
+    },
+    {
+      "gas": "VIII, 39 [PDF 54, TR 36]",
+      "bolum": "Sözlükbilim — Ana Madde",
+      "icerik": "Yezîd b. ‘Abdullâh b. el-Hurr'ün el-Mehdî hilafetinde (158–169/775–785) Bağdat'a göçü ve 40 yıl sonra ölümü; İbnü'n-Nedîm, Ebü't-Tayyib, Târîhu Bağdâd, Kıftî ve Flügel atıfları; 1. K. en-Nevâdir (60+ Şeybânî, ~20 Ebû ‘Ubeyd, Yâkût, Ezherî, Cevherî, İbn Fâris, Sağânî, Kâlî, Merzûkî, Hizâne) ve 2. K. el-Fark / K. el-Furûk (Sâbit b. Ebû Sâbit)."
+    },
+    {
+      "gas": "VIII, 46 dn. 6 [PDF 60, TR 42]",
+      "bolum": "Sözlükbilim — Dipnot",
+      "icerik": "el-Câhiz'in Beyân II, 156'sına atıfla adı kesitte yer almayan bir şahsiyet için 'Ebû Ziyâd el-Kilâbî'nin çağdaşı' kaydı."
+    },
+    {
+      "gas": "VIII, 110 [PDF 118, TR 100]",
+      "bolum": "Sözlükbilim — ‘Alî b. Hamza el-Basrî",
+      "icerik": "‘Alî b. Hamza el-Basrî'nin K. et-Tenbîhât ‘alâ ağâlît (ağlât) er-ruvât eserinde eleştirdiği ve düzelttiği eserlerin 1. sırasında Ebû Ziyâd el-Kilâbî'nin K. en-Nevâdir'i."
+    },
+    {
+      "gas": "VIII, 127 [PDF 133, TR 115]",
+      "bolum": "Sözlükbilim — İbnü'l-A‘râbî",
+      "icerik": "İbnü'l-A‘râbî'nin yararlandığı/ders aldığı hocalar arasında Ebû Ziyâd el-Kilâbî."
+    },
+    {
+      "gas": "VIII, 265 [PDF 259, TR 241]",
+      "bolum": "Sözlükbilim — Ekler (S. 39)",
+      "icerik": "Ebû Hanîfe'nin K. en-Nebât'ında 200+ yerde alıntı; es-Sağânî ‘Ubâb (tâ’) 150, 207; Yâkût Büldân I, 701, II, 363, III, 324–325, 908, IV, 931 ve tahminen 200 isimsiz alıntı (Başı VI, 439–440); Tâc 10 madde; H. İ. el-‘Atıyye (Mevrid 9,3/1980/35–43)."
+    },
+    {
+      "gas": "VIII, 322, 340–341, 345, 348, 349–350, 354, 367 [PDF 315, 331, 335, 338, 339, 343, 354]",
+      "bolum": "Sözlükbilim — Şahıs ve Kitap Dizinleri",
+      "icerik": "7 dizin satırı: Ebû Ziyâd el-Kilâbî bkz. Yezîd b. ʿAbdullâh (322); Yezîd b. ʿAbdîllâh b. el-Hur Ebû Ziyâd el-Kilâbî 39, 45, 127, 265 (340–341); K. el-Emsâl 39 (345); K. el-Fark (348); K. el-Furûk bkz. K. [el-Fark] (349–350); K. Halk el-insân 39 ve K. el-İbil 39 (354); K. en-Nevâdir 39 (367; yanında Ebü'l-Velîd el-Kilâbî 43)."
+    },
+    {
+      "gas": "XV, İçindekiler [PDF 7]",
+      "bolum": "Beşeri Coğrafya II — İçindekiler",
+      "icerik": "Topografya – Coğrafi Sözlükler bölümü başında 'Ebû Ziyâd el-Kilâbî ... 2'."
+    },
+    {
+      "gas": "XV, 2–3 [PDF 16]",
+      "bolum": "Topografya – Coğrafi Sözlükler (Ana Madde)",
+      "icerik": "Yezîd b. ‘Abdullâh b. el-Hurr (ö. ykl. 200/815); Yâkût Büldân I, 7 mukaddimesinde kaynak, ~200 iktibas (III, 476–478'de 3 sayfa); temel ilgisi Arabistan su kaynakları ve dağları, mesafe ve iklim bilgisi yok; Fr. J. Heer; el-Bekrî Mu‘cem (4 yer), Yâkût Büldân (tam sayfa listesi) ve Müşterik (27 yer)."
+    },
+    {
+      "gas": "XV, 12 [PDF 24, TR 10]",
+      "bolum": "Topografya — İbnü'l-A‘râbî",
+      "icerik": "İbnü'l-A‘râbî'nin, çağdaşı Ebû Ziyâd el-Kilâbî gibi K. en-Nevâdir'inde coğrafya meselelerine kayda değer bir yer ayırmış olması."
+    },
+    {
+      "gas": "XV, 15 [PDF 27, TR 13]",
+      "bolum": "Topografya — el-Hafsî",
+      "icerik": "el-Hafsî'nin (ö. muht. 250/864) Ebû Ziyâd el-Kilâbî ve el-Asma‘î'yi biliyor görünmesi."
+    },
+    {
+      "gas": "XV, TR 248, 319, 336, 393 [PDF 262, 333, 350, 407]",
+      "bolum": "Beşeri Coğrafya II — Şahıs, Eser ve Konu Dizinleri",
+      "icerik": "4 dizin satırı: 'Ebû Ziyâd el-Kilâbî bkz. Yezîd b. ʿAbdullâh b. el-Hurr' (TR 248); 'K. en-Nevâdir (Ebû Ziyâd el-Kilâbî) XV, 2' (TR 319); 'Arabistan, Ebû Ziyâd el-Kilâbî XV, 2' (TR 336); 'Su yerleri, Ebû Ziyâd el-Kilâbî XV, 2' (TR 393)."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Dizin kayıtları (TR 718, 749, 768): Yezîd b. ‘Abdullâh Ebû Ziyâd el-Kilâbî ve K. en-Nevâdir için s. 86 atfı"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Botanik",
+      "durum": "var",
+      "ozet": "GAS VII, 340'ta 'bkz. GAS IV, 331 vd.' çapraz atfı (ve VIII, 265'te K. en-Nebât'ta 200+ alıntı)"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Envâ’ kitapları kullanılan otoriteler arasında zikri (211) & dizinler (471, 482)"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "Ana Madde (340–341): Ulusal meteoroloji; Behlûl (334), Ferrâ’ (344), İbn ‘Âsım (360), İbn Sîde (369) & dizin"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "ana",
+      "ozet": "Ana Madde (39): Bağdat göçü/ölümü, 5 eser; ‘Alî b. Hamza (110), İbnü'l-A‘râbî (127), Ekler (265) & 7 dizin"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "ana",
+      "ozet": "Ana Madde (2–3): Arabistan su kaynakları ve dağları, ~200 Yâkût & 4 Bekrî iktibası; İbnü'l-A‘râbî (12), Hafsî (15)"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "id": "el-vezir-el-magribi",
+  "ad_kisa": "el-Vezîr el-Mağribî",
+  "ad_tam": "Ebü'l-Kâsım el-Hüseyn b. ‘Alî (b. el-Hüseyn b. ‘Alî) b. Muhammed b. Yûsuf el-Vezîr el-Mağribî",
+  "arapca_ad": "أبو القاسم الحسين بن علي (بن الحسين بن علي) بن محمد بن يوسف الوزير المغربي",
+  "lakaplar": [
+    "el-Vezîr el-Mağribî",
+    "Ebü'l-Kâsım",
+    "el-Mağribî (Keşfü'z-zunûn 814'teki 'Mu‘izzî' kaydının tashihi)"
+  ],
+  "bati_adlari": [
+    "el-Vezîr el-Maġribî",
+    "Ebü'l-Ḳāsım el-Ḥüseyn b. ʿAlî (b. el-Ḥüseyn b. ʿAlî) b. Muḥammed b. Yûsuf",
+    "el-Ḥüseyn b. ʿAlî el-Vezîr el-Maġribî"
+  ],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "4./10. Yüzyıl Sonu – 5./11. Yüzyıl Başı (Fâtımî Mısır ve Irak / el-Cezîre Vezirlikleri Dönemi)",
+  "yuzyil_hicri": 5,
+  "dogum": "370/981 (GAS II, 629; XVI, 376)",
+  "vefat": "418/1027 (GAS II, 489, 555, 562, 629–630; VIII, 84, 132; XVI, 376; XVII, 85; GAS II, 629–630'a göre '428/1037 makul değil')",
+  "sehirler": [
+    "Mısır",
+    "Musul",
+    "Bağdat",
+    "Meyyâfârikîn"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Mısır",
+      "bolge": "Mısır",
+      "gas": "GAS II, 629–630",
+      "not": "GAS II, 629'da doğum yeri şehir düzeyinde değil bölge/ülke düzeyinde '370/981'de Mısır'da doğdu' şeklinde kaydedilmiştir; ayrıca GAS VIII, 245'te 'Mısırlı bir sözlükbilimci, edebiyatçı ve tarihçidir' diye tanıtılır ve GAS XVI İçindekiler [PDF 13 / TR 350] listesinde '6. Mısır' başlığı altında tasnif edilir."
+    },
+    "olum_yeri": {
+      "sehir": "Meyyâfârikîn",
+      "bolge": "Diyarbekir",
+      "gas": "GAS II, 629–630",
+      "not": "GAS II, 629–630'da Musul'da, Bağdat'ta ve Meyyâfârikîn'de düzensiz bir yaşam sürdüğü ve 'orada [Meyyâfârikîn'de] 418/1027'de (428/1037 makul değil) öldü'ğü belirtilir."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Mısır",
+        "bolge": "Mısır",
+        "rol": "Doğum yeri, yetişme ve ilk faaliyet bölgesi: 370/981'de burada doğmuş, Fâtımî el-Hâkim ile arasının açılması üzerine 400/1010'dan sonra Mısır'ı terk etmiştir; GAS VIII, 245'te 'Mısırlı' olarak nitelenir ve GAS XVI'da '6. Mısır' faslında yer alır.",
+        "donem": "370/981 – 400/1010 sonrası",
+        "gas": "GAS II, 629–630; VIII, 245; XVI, 350 [PDF 13], 376"
+      },
+      {
+        "sehir": "Musul",
+        "bolge": "Irak",
+        "rol": "Mısır'dan ayrıldıktan sonra sekreter ve defalarca vezir olarak faaliyet gösterdiği merkezlerden biri.",
+        "donem": "400/1010 sonrası – 418/1027 öncesi",
+        "gas": "GAS II, 629–630"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Mısır'dan ayrıldıktan sonra sekreter ve defalarca vezir olarak görev yaptığı başlıca siyasî ve ilmî merkezlerden biri.",
+        "donem": "400/1010 sonrası – 418/1027 öncesi",
+        "gas": "GAS II, 629–630"
+      },
+      {
+        "sehir": "Meyyâfârikîn",
+        "bolge": "Diyarbekir",
+        "rol": "Sekreter ve vezir olarak bulunduğu son faaliyet merkezi ve 418/1027'deki vefat yeri.",
+        "donem": "418/1027'ye kadar",
+        "gas": "GAS II, 629–630"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Mısır",
+        "bolge": "Mısır",
+        "aciklama": "370/981'de Mısır'da doğumu; Fâtımî el-Hâkim ile arasının açılması ve 400/1010'dan sonra Mısır'ı terk edişi.",
+        "gas": "GAS II, 629–630; XVI, 376"
+      },
+      {
+        "sira": 2,
+        "sehir": "Musul",
+        "bolge": "Irak",
+        "aciklama": "Mısır'dan ayrılışının ardından sekreter ve defalarca vezir olarak Musul'da düzensiz bir yaşam sürmesi.",
+        "gas": "GAS II, 629–630"
+      },
+      {
+        "sira": 3,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Sekreter ve defalarca vezir olarak Bağdat'ta bulunması.",
+        "gas": "GAS II, 629–630"
+      },
+      {
+        "sira": 4,
+        "sehir": "Meyyâfârikîn",
+        "bolge": "Diyarbekir",
+        "aciklama": "Musul ve Bağdat'ın ardından Meyyâfârikîn'de yaşaması ve 418/1027'de burada vefat etmesi.",
+        "gas": "GAS II, 629–630"
+      }
+    ],
+    "not": "GAS II, 629'da doğum yeri şehir belirtilmeksizin 'Mısır' olarak verildiğinden `dogum_yeri.sehir` alanı 'Mısır' biçiminde kaydedilmiştir (Kahire/Fustât vb. özgün şehir adı eklenmemiştir). Seyahat rotasında Musul, Bağdat ve Meyyâfârikîn, GAS II, 629–630'daki sayım sırasına göre sıralanmıştır."
+  },
+  "disiplinler": [
+    "Şiir & Şiir Eleştirisi",
+    "Sözlükbilim",
+    "Edebiyat & Edeb",
+    "Neseb & Dilbilgisi",
+    "Tarih & Biyobibliyografi",
+    "Kur'an Tefsiri, Siyaset & İlâhiyat"
+  ],
+  "epigraf_ozet": "Mısır doğumlu şair, sözlükbilimci, edip, tarihçi, Kur'an müfessiri, siyaset ve ilâhiyat müellifi ile devlet adamı (370/981–418/1027). Fâtımî [[el-hakim-biemrillah|el-Hâkim]] ile arasının açılması üzerine 400/1010'dan sonra Mısır'ı terk ederek Musul, Bağdat ve Meyyâfârikîn'de sekreter ve defalarca vezir olarak görev yapmış; 25 yaşında kaleme aldığı *Edebü'l-havâss*, [[ibnus-sikkit|İbnü's-Sikkît]] ve [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd]] muhtasarları (*K. el-Munahhal*, *K. İhtisâr el-Garîb el-musannef*), [[ebul-ferec-el-isfahani|Ebü'l-Ferec el-İsfahânî]]'nin *el-Eğânî* seçkisi, [[ebu-temmam|Ebû Temmâm]], [[el-buhturi|el-Buhtürî]] ve [[el-mutenebbi|el-Mütenebbî]] şiir antolojileri, [[ibnu-n-nedim|İbnü'n-Nedîm]]'in *Fihrist*'ine yaptığı *Ziyâdât* ve [[ebul-ala-el-maarri|Ebü'l-‘Alâ’ el-Ma‘arrî]] ile edebî yazışmalarıyla GAS'ın beş ayrı cildinde yer almıştır (GAS II, 489, 555, 562–563, 629–630; VIII, 84, 132, 245–246; IX, 262–263; XVI, 376–377; XVII, 85, 210–211, 221, 231).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (GAS) külliyatının `el-vezir-el-magribi_tarama.json` ve `el-vezir-el-magribi_temiz.txt` dosyalarındaki metin ve dizin kayıtlarına dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında saptanan başlıca teknik ve metodolojik hususlar şunlardır: (1) GAS II, 440 [PDF 447 / TR 431] ve GAS II Dizin [PDF 753 / TR 737]'de geçen `ʿAmîdüddevle Ebû Saʿîd Muḥammed b. el-Ḥüseyn İbn ʿAbdürrahîm el-Vezîr el-Maġribî (ö. 388/998)` farklı bir şahıstır (adaş/homonim) ve *Ahbârü'ş-şu‘arâ’i'l-muhdesîn* adlı eseriyle `adas_uyarisi` bölümüne ayrılmıştır. (2) Tarama sorgusu (`vezir el-magribi`) yalnızca bu ibarenin geçtiği sayfaları getirdiğinden, GAS II, 630 ve XVI, 376'da atıf yapılan **GAS I, 382** ile ana maddelerin devam sayfaları olan **GAS VIII, 246**, **GAS XVI, 377 sonu** ve **GAS XVII, 230–231 [TR 218]** gövde metinleri tarama dosyasında kesik veya eksiktir; bu sayfalardaki eserler (*K. el-İlhâk bi'l-İştikâk*, *el-Me’sûr fî mülahi'l-hudûr*, *Hutbetü K. el-Munahhal*, `? el-Vezîr el-Mağribî tarafından) 246, 276`) yalnızca Ekler ve Dizin kayıtları üzerinden belgelenmiştir. (3) GAS II, 630'da *ed-Dürrü'l-ferîd* II yazma varak numaralarındaki `49%` ve `359%` karakterleri OCR kaynaklıdır; GAS XVII Dizinindeki [PDF 398, 420] satırlarda ise çift sütunlu OCR birleşmesi bulunmaktadır.",
+  "adas_uyarisi": [
+    {
+      "id": "amiduddevle-ebu-said-el-vezir-el-magribi",
+      "ad": "‘Amîdüddevle Ebû Sa‘îd Muhammed b. el-Hüseyn İbn ‘Abdürrahîm el-Vezîr el-Mağribî (ö. 388/998)",
+      "not": "GAS II, 440 [PDF 447 / TR 431] maddesinin `GİRİŞ` bölümünde (#11) geçen ve `Aḫbârü'ş-şuʿarâ'i'l-muḥdes̱în` kitabının müellifi olarak kaydedilen kişidir. Künyesi (`Ebû Sa‘îd`), lakabı (`‘Amîdüddevle`), adı (`Muhammed b. el-Hüseyn İbn ‘Abdürrahîm`) ve vefat tarihi (`ö. 388/998`, bkz. Kehhâle IX, 242; Keşfü'z-zunûn 27; belki Kıftî, Muhammedûn 55'teki Tabakātü'ş-şu‘arâ’ ile aynıdır; İbn Hallikân I, 448) bakımından 370/981–418/1027 tarihli Ebü'l-Kâsım el-Hüseyn b. ‘Alî el-Vezîr el-Mağribî'den tamamen farklı bir şahıstır. GAS II Şahıs Dizininde de `el-Vezir el-Maġribî 440` [PDF 753 / TR 737] ayrı bir kayıt olarak verilmiş, buna karşılık bizim âlimimiz `el-Vezîr el-Maġribî bkz. el-Ḥüseyn b. ʿAlî` [PDF 764 / TR 748] maddesine yönlendirilmiştir.",
+      "gas": "GAS II, 440–441 [PDF 447 / TR 431], Dizin TR 737 [PDF 753]"
+    },
+    {
+      "id": "cift-sutun-ocr-komsu-kayitlari",
+      "ad": "Dizin ve Özet Bağlamlarında OCR ile Birleşen Komşu Kayıtlar",
+      "not": "Tarama metninin dizin satırlarında çift sütunlu sayfa yapısının OCR ile tek satırda birleşmesi sonucunda şu ilgisiz eser ve şahıs adları el-Vezîr el-Mağribî satırlarıyla yan yana düşmüştür: (a) GAS VIII Dizin [PDF 344 / TR 326]: `? el-Vezîr el-Maġribî tarafından) 246, 276` kaydının devamında yer alan `K. el-Ille (Ebû ʿUbeyde), bkz. K. el-Bülh 71` ve `İlmâ'u'l-İtbâ' (İbn Fâris'in eserine, Celâleddin`; (b) GAS XVII Dizin [PDF 398 / TR 384]: `el-Muḥîṭ (fi'l-luğa) (eṣ-Ṣâḥib b. ʿAbbâd)` ile `...fî el-Münahhal (el-Vezîr el-Maġribî) XVI,` kaydı; (c) GAS XVII Dizin [PDF 420 / TR 288]: `K. el-İmtâ' ve'l-mü'ânese (Ebû Ḥayyân et-Tevhîdi) XVI, 95 n.; XVII, 177, 297` ile `K. el-İnâs bi ʿilmi'l-ensâb (el-Vezîr el-Maġribî) XVI, 377` kaydı. Bu komşu eserler kendi müelliflerine (Ebû ‘Ubeyde, İbn Fâris, es-Sâhib b. ‘Abbâd, Ebû Hayyân et-Tevhîdî) ait olup el-Vezîr el-Mağribî'ye karıştırılmamıştır.",
+      "gas": "GAS VIII, TR 326 [PDF 344]; XVII, TR 288, 384 [PDF 398, 420]"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Arap Kabileleri, Belâgat ve Neseb: *Edebü'l-havâss*",
+      "deger": "25 Yaşında Telif · Bursa Yazması",
+      "ozet": "Arap kabilelerinin şiir, nesir, ahbâr, eyyâm ve nesebinden seçmeler olarak planlanıp İmru'ülkays, Nâbiğa ez-Zübyânî, Züheyr ve el-A‘şâ ile sınırlandırılan; H. 542 tarihli Bursa Hüseyin Çelebi 856/1 yazmasıyla günümüze ulaşan ve H. el-Câsir (1980) tarafından neşredilen eseri.",
+      "gas": "GAS IX, 262–263; XVI, 376"
+    },
+    {
+      "baslik": "Sözlükbilim Muhtasarları ve İştikak",
+      "deger": "3 Sözlükbilim Eseri",
+      "ozet": "[[ibnus-sikkit|İbnü's-Sikkît]]'in *Islâhu'l-mantık*'ının günümüze ulaşan muhtasarı *K. el-Munahhal*, [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd]]'in *el-Garîbü'l-musannef*'inin muhtasarı ve *Tâcü'l-‘arûs*'ta alıntılanan *K. el-İlhâk bi'l-İştikâk*.",
+      "gas": "GAS VIII, 84, 132, 245–246, Ekler TR 252"
+    },
+    {
+      "baslik": "Şiir Antolojileri, *Dîvân* ve Tenkit",
+      "deger": "5 Şiir & Antoloji Eseri",
+      "ozet": "Fragmanları günümüze ulaşan geniş *Dîvân*'ı, Paris'te iki yazmalı *Müntahab el-Eğânî*, ve en-Necâşî (*Ricâl* 55) tarafından anılan [[ebu-temmam|Ebû Temmâm]], [[el-buhturi|el-Buhtürî]] ve [[el-mutenebbi|el-Mütenebbî]] şiir seçki/tenkitleri.",
+      "gas": "GAS II, 489, 555, 562–563, 630; XVI, 376–377"
+    },
+    {
+      "baslik": "*Fihrist* Ziyâdâtı ve el-Ma‘arrî Yazışmaları",
+      "deger": "Bibliyografi & Resâ’il",
+      "ozet": "Yâkût'un *İrşâd*'da iktibas ettiği [[ibnu-n-nedim|İbnü'n-Nedîm]]'in *Fihrist*'ine *Ziyâdât*, [[ebu-ubeyde|Ebû ‘Ubeyde]] yazılarından *İhtiyâr* (Şehit Ali 1345/5) ve [[ebul-ala-el-maarri|el-Ma‘arrî]] (*er-Risâle el-İğrîdiyye*) ile yazışmaları.",
+      "gas": "GAS XVI, 377; XVII, 85, 210–211, 221"
+    }
+  ],
+  "biyografi": [
+    "Tam adı GAS külliyatında **Ebü'l-Kâsım el-Hüseyn b. ‘Alî (b. el-Hüseyn b. ‘Alî) b. Muhammed b. Yûsuf el-Vezîr el-Mağribî** (GAS II, 629; kısaca *Ebü'l-Kâsım el-Hüseyn b. ‘Alî (b. el-Hüseyn b. ‘Alî) b. Muhammed*, GAS VIII, 245; XVI, 376; XVII Dizin TR 191) olarak kaydedilen âlim ve devlet adamı, **370/981** yılında **Mısır'da** dünyaya geldi (GAS II, 629; XVI, 376). Fuat Sezgin onu GAS VIII, 245'te *'Mısırlı bir sözlükbilimci, edebiyatçı ve tarihçidir'* sözleriyle tanıtır ve GAS XVI İçindekiler [PDF 13 / TR 350] düzeninde [[el-musebbihi|el-Müsebbihî]]'nin hemen önünde *'6. Mısır'* bölümünün ilk maddesi olarak konumlandırır.",
+    "Kendi verdiği bilgiye göre önemli eseri *Edebü'l-havâss*'ı **25 yaşında** iken kaleme almıştır (GAS XVI, 376). Mısır'daki döneminde Fâtımî halifesi [[el-hakim-biemrillah|el-Hâkim]] ile arası açıldı ve bu anlaşmazlık sonucunda **400/1010** yılından sonra Mısır'ı terk etmek zorunda kaldı (GAS II, 629).",
+    "Mısır'dan ayrılmasının ardından **Musul'da**, **Bağdat'ta** ve **Meyyâfârikîn'de** sekreter ve **defalarca vezir** olarak düzensiz bir yaşam sürdürdü (GAS II, 629–630; vezirlik görevi GAS VIII, 245'te *'vezir olarak el-Hâ-'* satırında da zikredilmeye başlanır). Bu hareketli siyasî kariyerinin yanı sıra çağının önde gelen edebiyatçılarından [[ebul-ala-el-maarri|Ebü'l-‘Alâ’ el-Ma‘arrî]] ile ilmî ve edebî yazışmalar yürüttü (GAS XVII, 210–211, 221).",
+    "el-Vezîr el-Mağribî, **418/1027** yılında **Meyyâfârikîn'de** vefat etti (GAS II, 629–630; aynı ölüm yılı II, 489, 555, 562; VIII, 84, 132; XVI, 376; XVII, 85'te de tekrarlanır). Fuat Sezgin, bazı kaynaklarda rastlanan **428/1037** vefat tarihini açıkça reddederek *'428/1037 makul değil'* kaydını düşer (GAS II, 629–630).",
+    "Biyografisi ve eserleri klasik kaynaklarda en-Necâşî (*Ricâl*, 55), es-Se‘âlibî (*Tetimme*, I, 24–25), el-Bâharzî (*Dümye*, 176–178), İbn Bessâm (*Zahîre*, II,3–4, 475–515), Yâkût (*İrşâd*, I, IV, V, VI), İbnü'l-Ebbâr (*İ‘tâbü'l-küttâb*, 206–207), İbn Hallikân (*Vefeyât*, I, 195), ez-Zehebî (*Tebsîru'l-müntebih*), İbn Hacer (*İsâbe*, I, 731), İbn Tağrîberdî (*Nücûm*, IV, 266) ve Kâtib Çelebi (*Keşfü'z-zunûn*, 814) tarafından aktarılmıştır; modern dönemde ise O. Rescher, H. Ritter, C. Brockelmann (S I, 601), H. el-Câsir ve İ. ‘Abbâs'ın neşir ve katalog incelemelerinde ele alınmıştır (GAS II, 630; IX, 262–263; XVI, 376–377; XVII, 210–211)."
+  ],
+  "ilmi_sahsiyet": [
+    "Fuat Sezgin, el-Vezîr el-Mağribî'nin çok yönlü entelektüel kimliğini GAS II, 630'da **'Çok yönlü eğitimi ve ilgi alanları olan biri olarak çok sayıda teoloji, tarih ve edeb eseri yazdı'**, GAS VIII, 245'te **'Mısırlı bir sözlükbilimci, edebiyatçı ve tarihçidir'** ve GAS XVI, 376'da **'bir şair, sözlükbilimci, tarihçi ve Kur'an müfessiri idi. Ayrıca siyaset ve ilâhiyat üzerine kitaplar da yazmıştır. Bunun dışında edip olarak kabul ediliyordu'** sözleriyle tanımlar. Bu nitelemeler, onun yüksek devlet görevleri (sekreterlik ve mükerrer vezirlikler) ile yoğun ilmî-edebî üretimi bir arada yürüten nadir devlet adamı-âlim tipini temsil ettiğini ortaya koyar.",
+    "Şiir ve edebiyat sahasında hem kendi geniş kapsamlı *Dîvân*'ıyla şairlik yönünü göstermiş hem de selefi büyük şairlerin külliyatları üzerinde seçki (*ihtiyâr*) ve eleştiri çalışmaları yapmıştır: [[ebu-temmam|Ebû Temmâm]] ve [[el-buhturi|el-Buhtürî]]'nin şiirlerinden seçkiler derlerken, [[el-mutenebbi|el-Mütenebbî]] için hazırladığı *İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi* adlı eserinde antoloji oluşturmayı doğrudan şiir tenkidiyle birleştirmiştir (GAS II, 489, 555, 562–563, 630; XVI, 377). Ayrıca [[ebul-ferec-el-isfahani|Ebü'l-Ferec el-İsfahânî]]'nin devasa *el-Eğânî* eserini *Müntahab / İhtiyâr / Muhtasar* hâline getirerek klasik edebiyat birikimini özlü kullanıma sunmuştur (GAS XVI, 376).",
+    "Sözlükbilim, dil ve neseb araştırmalarında ise iki temel yöntemi öne çıkar: ilki [[ibnus-sikkit|İbnü's-Sikkît]] (*Islâhu'l-mantık* -> *K. el-Munahhal*) ve [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd]] (*el-Garîbü'l-musannef* -> *K. İhtisâr el-Garîb el-musannef*) gibi temel klasik sözlükleri muhtasar hâline getirmesi (GAS VIII, 84, 132, 245–246), ikincisi ise *Edebü'l-havâss* ve *el-Înâs bi ‘ilmi'l-ensâb* gibi eserlerinde Arap kabilelerinin belâgat, ahbâr, eyyâm ve nesebini nadir kelimeler ve sözlükbilimsel açıklamalarla bütünleştirmesidir (GAS IX, 262–263; XVI, 376–377). Öte yandan [[ibnu-n-nedim|İbnü'n-Nedîm]]'in *Fihrist*'ine *Ziyâdât* ilave etmesi onun bibliyografik ve edebiyat tarihi hassasiyetini belgeler (GAS XVI, 377)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Kendi *Dîvân*'ı ve Klasik Şairler Üzerine Seçki ve Tenkit Çalışmaları",
+      "alt_baslik": "Şiir Üretimi, *el-Eğânî* Muhtasarı ve Ebû Temmâm, el-Buhtürî, el-Mütenebbî Seçkileri",
+      "alan": "Şiir & Edebiyat Eleştirisi",
+      "metin": "GAS II, 629–630'da müstakil bir şair maddesi olarak işlenen el-Vezîr el-Mağribî'nin **geniş kapsamlı bir Dîvân**ı bulunmaktaydı (İbn Hallikân I, 195; Kâtib Çelebi, *Keşfü'z-zunûn* 814). Bu dîvândan günümüze birkaç fragman es-Se‘âlibî'nin *Tetimme*'si (I, 24–25), el-Bâharzî'nin *Dümye*'si (176–178), Yâkût'un *İrşâd*'ı (IV, 60–64, 39 beyit), İbn Tağrîberdî'nin *Nücûm*'u (IV, 266) ve *ed-Dürrü'l-ferîd* (II, vr. 33a, 49b [taramada: 49%], 67a, 137a, 147a, 250a, 359b [taramada: 359%]) aracılığıyla ulaşmıştır (GAS II, 630). Bunun yanında GAS XVI, 376'da Yâkût (*İrşâd* V, 150) ve Paris'teki iki yazma (bkz. GAS I, 382) üzerinden belgelenen **Müntahab (veya İhtiyâr ya da Muhtasar) el-Eğânî li Ebi'l-Ferec el-İsfahânî** eserini telif etmiştir. Ayrıca en-Necâşî'nin (*Ricâl* 55) aktardığı üç dîvân özeti — **İhtiyâru şi‘ri Ebî Temmâm**, **İhtiyâru şi‘ri'l-Buhtürî** ve **İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi** — onun sadece derleyici değil, özellikle [[el-mutenebbi|el-Mütenebbî]] söz konusu olduğunda eleştirel (*ve't-ta‘n ‘aleyhi*) bir şiir tenkitçisi olduğunu gösterir (GAS II, 489, 555, 562–563, 630; XVI, 377).",
+      "dayanak_turu": "Yazma Fragmanları & Klasik Biyobibliyografi",
+      "dayanak": "es-Se‘âlibî, Tetimme I, 24–25; el-Bâharzî, Dümye 176–178; Yâkût, İrşâd IV, 60–64 (39 beyit), V, 150; İbn Tağrîberdî, Nücûm IV, 266; ed-Dürrü'l-ferîd II (vr. 33a, 49b [49%], 67a, 137a, 147a, 250a, 359b [359%]); İbn Hallikân I, 195; Keşfü'z-zunûn 814; en-Necâşî, Ricâl 55; Paris'te 2 yazma (bkz. GAS I, 382) — (GAS II, 489, 555, 562–563, 630; XVI, 376–377).",
+      "onculler": "[[ebul-ferec-el-isfahani|Ebü'l-Ferec el-İsfahânî]] (*el-Eğânî*), [[ebu-temmam|Ebû Temmâm]], [[el-buhturi|el-Buhtürî]] ve [[el-mutenebbi|el-Mütenebbî]] dîvânları; GAS II, 489'da Seyfüddevle çevresindeki el-Mütenebbî tartışmaları (el-Kâdî el-Cürcânî'nin *el-Vesâta*'sı ve İbn Vekî‘'in *el-Münsıf*'ı hemen öncesinde).",
+      "ihtiyat_kaydi": "*Dîvân*'ı tam hâliyle değil yalnızca antoloji ve tarih kaynaklarındaki fragmanlar hâlinde ulaşmıştır; *Keşfü'z-zunûn* 814'teki 'Mu‘izzî' ismi Fuat Sezgin tarafından 'el-Mağribî' olarak tashih edilmiştir. Üç şair seçkisi (*İhtiyâru şi‘ri Ebî Temmâm*, *el-Buhtürî*, *el-Mütenebbî*) muhafaza edilmemiştir. *Müntahab el-Eğânî*'nin Paris yazma numaraları GAS I, 382'ye atfedilmiş olup I, 382 taramada yer almamaktadır. Ayrıca GAS II, 440'taki *Ahbârü'ş-şu‘arâ’i'l-muhdesîn* eseri adaş müellif ‘Amîdüddevle Ebû Sa‘îd el-Vezîr el-Mağribî'ye (ö. 388/998) aittir.",
+      "sonraki_etki": "Şiirleri [[es-sealibi|es-Se‘âlibî]], el-Bâharzî, Yâkût, İbn Tağrîberdî ve *ed-Dürrü'l-ferîd* müellifi tarafından iktibas edilerek korunmuş; el-Mütenebbî eleştirisi GAS II, 489'daki Seyfüddevle çevresi tenkit literatürünün #10 halkası olarak tarihe geçmiştir.",
+      "gas": "GAS II, 489, 555, 562–563, 629–630, TR 748, 760; XVI, 376–377; XVII, TR 426"
+    },
+    {
+      "no": 2,
+      "baslik": "Sözlükbilim Muhtasarları ve İştikak Çalışmaları",
+      "alt_baslik": "*K. el-Munahhal*, *K. İhtisâr el-Garîb el-musannef* ve *K. el-İlhâk bi'l-İştikâk*",
+      "alan": "Sözlükbilim",
+      "metin": "GAS VIII'de (s. XI, 83–84, 132, 245–246, Ekler TR 252) müstakil bir sözlükbilimci olarak ele alınan el-Vezîr el-Mağribî, Arap sözlükbiliminin iki büyük klasik metnini muhtasar hâline getirmiştir: (1) [[ibnus-sikkit|İbnü's-Sikkît]]'in *Islâhu'l-mantık* adlı eseri üzerine kaleme aldığı ve **günümüze ulaştığı** bildirilen **K. el-Munahhal** (GAS VIII, 132 #8, 245); (2) [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd el-Kâsım b. Sellâm]]'ın *el-Garîbü'l-musannef*'i üzerine hazırladığı, ancak günümüze ulaşmayan **K. İhtisâr el-Garîb el-musannef** (GAS VIII, 83–84 #7, 246). Buna ek olarak GAS VIII Ekler [PDF 270 / TR 252]'de, s. 246 maddesinin 3. eseri olarak **K. el-İlhâk bi'l-İştikâk** kaydedilir ve bu kitabın *Tâcü'l-‘arûs* (VII, 382, *‘rd* maddesinde) tarafından alıntılandığı belgelenir.",
+      "dayanak_turu": "GAS Ana Madde, Ekler & Klasik Alıntı",
+      "dayanak": "GAS VIII, XI [PDF 11], 83–84 [PDF 95], 132 [PDF 138], 245 [PDF 239], Ekler TR 252 [PDF 270], Dizin TR 313, 325, 326 [PDF 331, 343, 344]; Tâcü'l-‘arûs VII, 382 (‘rd); GAS XVI, 376; XVII Dizin TR 384 [PDF 398].",
+      "onculler": "[[ibnus-sikkit|İbnü's-Sikkît]] (*Islâhu'l-mantık*, Irak/Kûfe sözlükbilim geleneği) ve [[ebu-ubeyd-el-kasim|Ebû ‘Ubeyd el-Kâsım b. Sellâm]] (*el-Garîbü'l-musannef*).",
+      "ihtiyat_kaydi": "Tarama dosyasında GAS VIII, 245 [PDF 239] metni biyografik girişin ilk cümlesinde ('vezir olarak el-Hâ-') kesilmekte ve devam sayfası olan s. 246 taramada yer almamaktadır. Bu nedenle *K. el-Munahhal*'in günümüze ulaşan yazma nüshaları taramada görünmemekte; yalnızca s. 132'deki 'günümüze ulaşmıştır' kaydı ve Dizin TR 325'teki s. 246 atfı mevcuttur. Aynı şekilde GAS VIII Dizin TR 326'daki `? el-Vezîr el-Maġribî tarafından) 246, 276` kaydının baş tarafı OCR/taramada eksiktir ve GAS XVII Dizin TR 384'teki `...fî el-Münahhal (el-Vezîr el-Maġribî) XVI,` satırı es-Sâhib b. ‘Abbâd'ın *el-Muhît*'iyle OCR birleşmesi içerir.",
+      "sonraki_etki": "*K. el-Munahhal* üzerine [[el-kelai|el-Kelâ‘î]] tarafından *Hutbetü K. el-Munahhal* kaleme alınmıştır (GAS VIII, 246, Dizin TR 325); *K. el-İlhâk bi'l-İştikâk* ise 12./18. yüzyılda *Tâcü'l-‘arûs* (VII, 382) gibi temel sözlüklerde kaynak olarak alıntılanmaya devam etmiştir.",
+      "gas": "GAS VIII, XI, 83–84, 132, 245–246, TR 252, 313, 325, 326; XVI, 376; XVII, TR 384"
+    },
+    {
+      "no": 3,
+      "baslik": "Arap Kabile Belâgati, Nesebi ve Eyyâmı (*Edebü'l-havâss*, *el-Înâs*, *Eş‘âru'n-nisâ’*)",
+      "alt_baslik": "İmru'ülkays Merkezli Monografi, Neseb İlmi ve Şiir Antolojileri",
+      "alan": "Edebiyat, Dilbilgisi & Neseb",
+      "metin": "el-Vezîr el-Mağribî'nin günümüze ulaşan ve neşredilen en önemli edebî-dilbilimsel eserlerinden **Edebü'l-havâss fi'l-muhtâr min belâğati kabâ’ili'l-‘arab ve ahbârihâ ve ensâbihâ ve eyyâmihâ**, kendi ifadesine göre **25 yaşında** yazılmıştır (GAS XVI, 376). Müellif önce dört bölüm hâlinde Arap kabilelerinin şiir ve nesirlerinden, *ahbâr* ve *eyyâm* rivayetlerinden, ünlü şairler ve nadir kelimelerle birlikte Arapların nesebinden seçmeler sunmayı planlamış; ancak düzenleme sırasında bu plandan vazgeçerek eserini dört şairle — **İmru'ülkays**, **Nâbiğa ez-Zübyânî**, **Züheyr** ve **el-A‘şâ (el-Ekber)** — sınırlandırmıştır (GAS XVI, 376). Muhafaza edilen ilk bölümü (Bursa, Hüseyin Çelebi 856/1, vr. 1a–102b, H. 542; nşr. H. el-Câsir, Riyad 1980), İmru'ülkays hakkındaki açıklamaları, **İmru'ülkays ismi altındaki şairlerin** ayrıntılı dökümünü (GAS IX, 262–263, ed. el-Câsir s. 127 vd.) ve sözlükbilimsel bilgileri içerir (GAS XVI, 376). Aynı neseb ve antoloji ilgisi doğrultusunda **el-Înâs bi ‘ilmi'l-ensâb** (Kahire 1980 neşri), bu eserde bizzat andığı **Eş‘âru'n-nisâ’** (s. 61) ve İbn Hacer'in *İsâbe*'sinde (I, 731) alıntılanan muhtemel şiir antolojisi **el-Mensûr**'u telif etmiştir (GAS XVI, 377).",
+      "dayanak_turu": "Yazma, Edisyon Kritik & Klasik Alıntılar",
+      "dayanak": "Bursa, Hüseyin Çelebi 856/1 (vr. 1a–102b, H. 542; O. Rescher ZDMG 68/1914/51; H. Ritter Oriens 2/1949/265–266); H. el-Câsir neşri (Riyad 1980, s. 30–33, 33 No. 9, 36 No. 24, 127 vd.); Brockelmann S I, 601; İbn Hallikân ve ez-Zehebî (Tebsîru'l-müntebih); el-Înâs bi ‘ilmi'l-ensâb (Kahire 1980, s. 61); İbn Hacer, İsâbe I, 731 (GAS IX, 262–263; XVI, 376–377).",
+      "onculler": "GAS IX, 97–101, 262–263 bağlamında şairleri isim veya özelliklerine göre sınıflandıran biyografi geleneği (Ebû Damdam ve el-Câhiz'in *Risâle ilâ Ebi'l-Ferec b. Necâh*'ı ile aynı fasılda ele alınır); ayrıca klasik Arap *eyyâm*, *ensâb* ve *ahbâr* literatürü.",
+      "ihtiyat_kaydi": "*Edebü'l-havâss*'ın özgün dört bölümlük geniş planı yazar tarafından daraltılarak dört şairle sınırlandırılmış ve günümüze yalnızca ilk bölümü (İmru'ülkays faslı) ulaşmıştır. *Eş‘âru'n-nisâ’* yalnızca *el-Înâs bi ‘ilmi'l-ensâb* içindeki kendi atfından bilinmekte olup nüshası kaydedilmemektedir; *el-Mensûr*'un şiir antolojisi olduğu ise Sezgin tarafından 'muhtemelen' kaydıyla belirtilir.",
+      "sonraki_etki": "*Edebü'l-havâss*, İbn Hallikân ve ez-Zehebî (*Tebsîru'l-müntebih bi tahrîri'l-müştebih*) tarafından alıntılanmış; *el-Mensûr* İbn Hacer'in *İsâbe*'sine (I, 731) kaynaklık etmiştir (GAS XVI, 376–377). Modern dönemde H. el-Câsir neşri (Riyad 1980) ve *el-Înâs bi ‘ilmi'l-ensâb* baskısı (Kahire 1980) ile ilim dünyasına kazandırılmıştır.",
+      "gas": "GAS IX, 262–263, TR 334, 349; XVI, 376–377; XVII, TR 288, 308, 387"
+    },
+    {
+      "no": 4,
+      "baslik": "*Fihrist* Ziyâdâtı, Ebû ‘Ubeyde Seçkisi ve el-Ma‘arrî ile Edebî Yazışmalar",
+      "alt_baslik": "*Ziyâdâtü'l-Vezîr el-Mağribî*, *İhtiyâr* (Şehit Ali 1345/5), *Resâ’il* ve *el-Me’sûr*",
+      "alan": "Edeb & Bibliyografi",
+      "metin": "GAS XVI, 377 (#8) el-Vezîr el-Mağribî'nin [[ibnu-n-nedim|İbnü'n-Nedîm]]'in *el-Fihrist*'ine yaptığı ilaveyi (**Ziyâdâtü'l-Vezîr el-Mağribî**) edebî/bibliyografik üretimi içinde değerlendirir; Yâkût bu ilaveyi *İrşâd*'da (I, 235, 313–314, 381–382, VI, 197, 467) alıntılamış olup [[ali-b-ubeyde-er-reyhani|‘Alî b. ‘Ubeyde er-Reyhânî]]'nin (bkz. GAS XVII, 83) eserlerinin kaydedildiği parça da buna dayanmaktadır. Buna paralel olarak GAS XVII, 85'te el-Vezîr el-Mağribî'nin **[[ebu-ubeyde|Ebû ‘Ubeyde]]'nin yazılarından yaptığı bir seçme (*ihtiyâr*)** İstanbul, Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.) yazmasında muhafaza edilmiştir. Edebî nesir alanında ise [[ebul-ala-el-maarri|Ebü'l-‘Alâ’ el-Ma‘arrî]] kendisine kelime açıklamalarıyla birlikte *er-Risâle el-İğrîdiyye* (*Risâletü'l-Hurûf*, GAS XVI, 376–377 ve XVII, 231 atfıyla) eserini yazmış; el-Vezîr el-Mağribî'nin ona cevaben yazdığı **Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî** eseri Kahire, Dâru'l-Kütüb 127 m'de (el-Haydarî'nin *en-Nevâdir el-hikmiyye ve'l-edebiyye* şerhiyle birlikte) korunmuş ve İ. ‘Abbâs (*Resâ’ilü Ebi'l-‘Alâ’ el-Ma‘arrî* I, Kahire 1982, s. 251–255) tarafından yayımlanmıştır; ayrıca el-Ma‘arrî ile yazışmaları İstanbul, Köprülü 1396 (79+ vr., H. 6. yy., H. 544 yılından bir örneğin kopyası) mecmuasında yer almaktadır (GAS XVII, 210–211, 221). Son olarak GAS XVII Kitap Dizini (PDF 397 / TR 300), s. 231'de yer alan **el-Me’sûr fî mülahi'l-hudûr** eserini kaydetmektedir.",
+      "dayanak_turu": "Yazma, Neşir, Klasik Alıntı & Dizin Kaydı",
+      "dayanak": "Yâkût, İrşâd I, 235, 313–314, 381–382, VI, 197, 467; İstanbul, Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.); İstanbul, Köprülü 1396 (79+ vr., H. 6. yy., H. 544'ten kopya; Kat. Köprülü II, 114–115); Kahire, Dâru'l-Kütüb 127 m (Kat. II, 424); İ. ‘Abbâs, Resâ’ilü Ebi'l-‘Alâ’ el-Ma‘arrî I, Kahire 1982, s. 189–255; GAS XVI, 377; XVII, 85, 210–211, 221, 231 [TR 300].",
+      "onculler": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'in *el-Fihrist*'i; [[ali-b-ubeyde-er-reyhani|‘Alî b. ‘Ubeyde er-Reyhânî]] (GAS XVII, 83) ve [[ebu-ubeyde|Ebû ‘Ubeyde]]'nin eserleri; Abbâsî ve Suriye-Mısır inşâ/resâ’il geleneği.",
+      "ihtiyat_kaydi": "GAS XVI, 377 #8 metni PDF 365 sonunda `min muşannęfâti ʿAlî b. ʿUbeyde er-` ibaresinde kesilmektedir. GAS XVII, 85'te Şehit Ali 1345/5 seçmesinin sahibi olarak `Ebû ‘Ubeyde` adı geçmekle birlikte aynı sayfa bağlamında er-Reyhânî'nin eserleri tasnif edildiğinden GAS XVI, 377 #8'deki `‘Alî b. ‘Ubeyde er-Reyhânî` kaydıyla ilişkisi ihtiyatla not edilmelidir. Ayrıca GAS XVII, 230–231 [TR 218] gövde metni tarama dosyasında yer almadığından *el-Me’sûr fî mülahi'l-hudûr* eseri yalnızca Cilt XVII Kitap Dizininden tespit edilmektedir.",
+      "sonraki_etki": "*Fihrist* ilaveleri Yâkût'un *İrşâdü'l-erîb*'ine doğrudan malzeme sağlamış; el-Ma‘arrî ile yazışmaları ise 6./12. yüzyılda Köprülü 1396'da derlenmiş ve 13./19. yüzyılda [[ibrahim-fasih-el-haydari|İbrâhîm Fasîh el-Haydarî]] tarafından şerh edilen *er-Risâle el-İğrîdiyye* geleneğinin ayrılmaz parçası olarak aktarılmıştır (GAS XVII, 210–211, 221).",
+      "gas": "GAS XVI, 377; XVII, 85, 210–211, 221, 231, TR 300, 325"
+    },
+    {
+      "no": 5,
+      "baslik": "Tarih, Kur'an Tefsiri, Siyaset ve İlâhiyat Alanlarındaki Çok Yönlü Üretimi",
+      "alt_baslik": "GAS II, 630, VIII, 245 ve XVI, 376'daki Çok Disiplinli Tanıklıklar",
+      "alan": "Tarih, Tefsir, Siyaset & İlâhiyat",
+      "metin": "Fuat Sezgin, el-Vezîr el-Mağribî'yi yalnızca şair, sözlükbilimci ve edip olarak değil, aynı zamanda **tarihçi**, **Kur'an müfessiri**, **teoloji/ilâhiyat** ve **siyaset** müellifi olarak konumlandırır. GAS II, 630'da onun *'çok yönlü eğitimi ve ilgi alanları olan biri olarak çok sayıda teoloji, tarih ve edeb eseri yazdı'*ğı belirtilerek **GAS I, 382**'ye ve Filoloji bölümüne gönderme yapılır. GAS VIII, 245'te *'sözlükbilimci, edebiyatçı ve tarihçidir'* kaydı yinelenir. GAS XVI, 376'da ise **'bir şair, sözlükbilimci, tarihçi ve Kur'an müfessiri idi. Ayrıca siyaset ve ilâhiyat üzerine kitaplar da yazmıştır'** ifadesiyle tefsir, siyaset ve ilâhiyat sahalarındaki telifatı açıkça belgelenir.",
+      "dayanak_turu": "GAS Çapraz Atıfları ve Müellif Tanıtımları",
+      "dayanak": "GAS II, 630 [PDF 633 / TR 617] (GAS I, 382 ve Filoloji bölümü atfı); GAS VIII, 245 [PDF 239 / TR 221]; GAS XVI, 376 [PDF 365 / TR 341].",
+      "onculler": "4./10. ve 5./11. yüzyıl Fâtımî ve Büveyhî/Abbâsî kültür muhitlerinde devlet idaresiyle tefsir, tarih, ilâhiyat ve siyaset yazarlığını birleştiren vezir-âlim geleneği.",
+      "ihtiyat_kaydi": "Tarama dosyası yalnızca `vezir el-magribi` sorgusuna dayandığı için GAS II, 630'un işaret ettiği **GAS I, 382** sayfası ile **GAS XVII, 230–231** [TR 218] sayfaları tarama dosyasında mevcut değildir; bu nedenle tarih, tefsir, siyaset ve ilâhiyat alanlarındaki müstakil kitap adları (varsa GAS I, 382 ve XVII, 230–231'dekiler) tarama metninden ayrıca çıkarılamamakta, yalnızca II, 630, VIII, 245 ve XVI, 376'daki açık Sezgin tanıklıkları aktarılmaktadır.",
+      "sonraki_etki": "Sezgin'in tarih (GAS I), şiir (GAS II), sözlükbilim (GAS VIII), dilbilgisi (GAS IX) ve edebiyat (GAS XVI–XVII) ciltleri arasında kurduğu çapraz atıf ağı, el-Vezîr el-Mağribî'nin tek bir disipline sığmayan çok yönlü külliyatını bütüncül olarak görünür kılar.",
+      "gas": "GAS I, 382 (atfı); II, 630; VIII, 245; XVI, 376"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Şair Seçkisi ile Şiir Eleştirisinin Birleştirilmesi (*İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi*)",
+      "oncul": "GAS II, 489'da el-Mütenebbî lehinde ve aleyhinde gelişen 4./10. yüzyıl tenkit literatürü (el-Kâdî el-Cürcânî, İbn Vekî‘)",
+      "katki": "Dîvân seçkisi (*ihtiyâr*) hazırlama geleneğini doğrudan eleştirel/tenkitçi (*ve't-ta‘n ‘aleyhi*) bir yaklaşımla birleştirmesi",
+      "sonraki": "en-Necâşî (*Ricâl* 55) ve GAS II, 489, 630, XVI, 377 tarafından Seyfüddevle çevresi Mütenebbî eleştirisinin ana halkalarından biri olarak kaydedilmesi",
+      "gas": "GAS II, 489, 630; XVI, 377"
+    },
+    {
+      "konu": "Kabile Belâgati, Eyyâm, Neseb ve Sözlükbilimin Tek Çatıda Sentezi (*Edebü'l-havâss*)",
+      "oncul": "Ayrı kollarda ilerleyen *eyyâm*, *ensâb*, şiir antolojisi ve nadir kelimeler (*garîb*) geleneği",
+      "katki": "Henüz 25 yaşındayken Arap kabilelerinin şiir/nesrini, ahbâr/eyyâmını, nesebini ve sözlükbilimsel açıklamalarını İmru'ülkays merkezli ilk bölümde birleştiren monografik yaklaşım",
+      "sonraki": "İbn Hallikân ve ez-Zehebî (*Tebsîru'l-müntebih*) tarafından kaynak gösterilmesi ve GAS IX, 262–263 ile XVI, 376'da iki ayrı disiplin cildinde işlenmesi",
+      "gas": "GAS IX, 262–263; XVI, 376"
+    },
+    {
+      "konu": "Klasik Sözlüklerin Özlü Muhtasarları ve *Fihrist* Ziyâdâtı",
+      "oncul": "İbnü's-Sikkît (*Islâhu'l-mantık*), Ebû ‘Ubeyd (*el-Garîbü'l-musannef*), Ebü'l-Ferec (*el-Eğânî*) ve İbnü'n-Nedîm (*el-Fihrist*)",
+      "katki": "Kapsamlı dil, müzik-şiir ve bibliyografya külliyatlarını muhtasar (*K. el-Munahhal*, *İhtisâr el-Garîb el-musannef*, *Müntahab el-Eğânî*) ve *Ziyâdât* yöntemiyle işlevsel hâle getirmesi",
+      "sonraki": "el-Kelâ‘î'nin *Hutbetü K. el-Munahhal* çalışması, Yâkût'un *İrşâd*'da *Ziyâdât*'ı alıntılaması ve *Tâcü'l-‘arûs*'ta *K. el-İlhâk bi'l-İştikâk* iktibası",
+      "gas": "GAS VIII, 84, 132, 245–246, TR 252, 325; XVI, 376–377"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-hakim-biemrillah",
+      "ad": "el-Hâkim (Fâtımî Halifesi el-Hâkim Biemrillâh)",
+      "tur": "Siyasî İhtilaf Yaşanan Hükümdar",
+      "kategori": "polemik",
+      "alan": "Siyaset & Biyografi",
+      "ozet": "GAS II, 629'da Mısır doğumlu el-Vezîr el-Mağribî'nin Fâtımî el-Hâkim ile arasının açıldığı ve bunun üzerine 400/1010'dan sonra Mısır'ı terk ettiği belirtilir.",
+      "gas": "GAS II, 629"
+    },
+    {
+      "hedef": "ebul-ala-el-maarri",
+      "ad": "Ebü'l-‘Alâ’ el-Ma‘arrî",
+      "tur": "Çağdaş & Karşılıklı Mektuplaşma Muhatabı",
+      "kategori": "cagdas",
+      "alan": "Edebiyat & Resâ’il",
+      "ozet": "el-Ma‘arrî, *er-Risâle el-İğrîdiyye* (*Risâletü'l-Hurûf*) adlı eserini kelime açıklamalarıyla birlikte el-Vezîr el-Mağribî'ye yazmıştır (GAS XVII, 210); el-Vezîr el-Mağribî'nin cevabı (*Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî*) Kahire 127 m'de korunmuş ve İ. ‘Abbâs (I, 251–255) tarafından neşredilmiştir (GAS XVII, 211). Aralarındaki yazışmalar ayrıca Köprülü 1396 yazmasında yer alır (GAS XVII, 221).",
+      "gas": "GAS XVII, 210–211, 221"
+    },
+    {
+      "hedef": "ibnus-sikkit",
+      "ad": "İbnü's-Sikkît",
+      "tur": "Muhtasarını Yazdığı Öncül (*Islâhu'l-mantık*)",
+      "kategori": "oncul",
+      "alan": "Sözlükbilim",
+      "ozet": "el-Vezîr el-Mağribî, İbnü's-Sikkît'in *Islâhu'l-mantık* adlı eseri üzerine günümüze ulaşan *K. el-Munahhal* adlı muhtasarı kaleme almıştır.",
+      "gas": "GAS VIII, 132, 245"
+    },
+    {
+      "hedef": "ebu-ubeyd-el-kasim",
+      "ad": "Ebû ‘Ubeyd el-Kâsım b. Sellâm",
+      "tur": "Muhtasarını Yazdığı Öncül (*el-Garîbü'l-musannef*)",
+      "kategori": "oncul",
+      "alan": "Sözlükbilim",
+      "ozet": "el-Vezîr el-Mağribî, Ebû ‘Ubeyd'in *el-Garîbü'l-musannef*'i üzerine günümüze ulaşmayan *K. İhtisâr el-Garîb el-musannef* adlı muhtasarı yazmıştır.",
+      "gas": "GAS VIII, 83–84, 246"
+    },
+    {
+      "hedef": "ebul-ferec-el-isfahani",
+      "ad": "Ebü'l-Ferec el-İsfahânî",
+      "tur": "Muhtasarını Yazdığı Öncül (*el-Eğânî*)",
+      "kategori": "oncul",
+      "alan": "Edebiyat & Şiir",
+      "ozet": "el-Vezîr el-Mağribî, Ebü'l-Ferec el-İsfahânî'nin *el-Eğânî* eserinden Paris'te iki yazması muhafaza edilen *Müntahab (veya İhtiyâr ya da Muhtasar) el-Eğânî*'yi hazırlamıştır (bkz. Yâkût, *İrşâd* V, 150; GAS I, 382).",
+      "gas": "GAS XVI, 376"
+    },
+    {
+      "hedef": "ebu-temmam",
+      "ad": "Ebû Temmâm",
+      "tur": "Şiirlerinden Seçki Derlediği Şair",
+      "kategori": "oncul",
+      "alan": "Şiir",
+      "ozet": "el-Vezîr el-Mağribî, en-Necâşî'nin (*Ricâl* 55) zikrettiği üzere *İhtiyâru şi‘ri Ebî Temmâm* adlı dîvân özetini hazırlamıştır (günümüze ulaşmamıştır).",
+      "gas": "GAS II, 555, 630; XVI, 377"
+    },
+    {
+      "hedef": "el-buhturi",
+      "ad": "el-Buhtürî",
+      "tur": "Şiirlerinden Seçki Derlediği Şair",
+      "kategori": "oncul",
+      "alan": "Şiir",
+      "ozet": "el-Vezîr el-Mağribî, en-Necâşî'nin (*Ricâl* 55) bildirdiğine göre *İhtiyâru şi‘ri'l-Buhtürî* adlı dîvân özetini bir araya getirmiştir (günümüze ulaşmamıştır).",
+      "gas": "GAS II, 562–563, 630; XVI, 377; XVII, TR 426"
+    },
+    {
+      "hedef": "el-mutenebbi",
+      "ad": "el-Mütenebbî",
+      "tur": "Şiir Seçkisi & Eleştiri Muhatabı",
+      "kategori": "polemik",
+      "alan": "Şiir & Eleştiri",
+      "ozet": "el-Vezîr el-Mağribî, en-Necâşî (*Ricâl* 55) tarafından kaydedilen *İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi* eseriyle el-Mütenebbî'nin şiirlerinden seçki yapmış ve ona yönelik eleştirilerde bulunmuştur.",
+      "gas": "GAS II, 489, 630; II, TR 760; XVI, 377"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "*el-Fihrist* Eserine *Ziyâdât* Yazdığı Müellif",
+      "kategori": "oncul",
+      "alan": "Bibliyografi & Edebiyat",
+      "ozet": "el-Vezîr el-Mağribî, İbnü'n-Nedîm'in *Fihrist* adlı eserine Yâkût (*İrşâd* I, 235, 313–314, 381–382, VI, 197, 467) tarafından *Ziyâdâtü'l-Vezîr el-Mağribî* başlığıyla alıntılanan ilaveyi kaleme almıştır.",
+      "gas": "GAS XVI, 377"
+    },
+    {
+      "hedef": "ali-b-ubeyde-er-reyhani",
+      "ad": "‘Alî b. ‘Ubeyde er-Reyhânî",
+      "tur": "*Ziyâdât* İçinde Eserlerini Kaydettiği Müellif",
+      "kategori": "oncul",
+      "alan": "Bibliyografi & Edeb",
+      "ozet": "GAS XVI, 377'ye göre ‘Alî b. ‘Ubeyde er-Reyhânî'nin (bkz. GAS XVII, 83) eserlerinin kaydedildiği *el-kütüb elletî zikruhâ min musannefâti ‘Alî b. ‘Ubeyde er-...* parçası *Ziyâdâtü'l-Vezîr el-Mağribî*'ye dayanmaktadır.",
+      "gas": "GAS XVI, 377"
+    },
+    {
+      "hedef": "ebu-ubeyde",
+      "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
+      "tur": "Yazılarından Seçme (*İhtiyâr*) Yaptığı Müellif",
+      "kategori": "oncul",
+      "alan": "Edebiyat & Edeb",
+      "ozet": "GAS XVII, 85'te el-Vezîr el-Mağribî'nin Ebû ‘Ubeyde'nin yazılarından yaptığı bir seçmenin (*ihtiyâr*) İstanbul, Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.) yazmasında muhafaza edildiği belirtilir (sayfa bağlamındaki er-Reyhânî ilişkisi ihtiyatla kaydedilir).",
+      "gas": "GAS XVII, 85"
+    },
+    {
+      "hedef": "el-kelai",
+      "ad": "el-Kelâ‘î",
+      "tur": "*K. el-Munahhal* Üzerine *Hutbe* Yazan Âlim",
+      "kategori": "etki",
+      "alan": "Sözlükbilim",
+      "ozet": "GAS VIII Dizininde (s. 246 atfıyla; PDF 343 / TR 325) el-Vezîr el-Mağribî'nin *K. el-Munahhal* adlı eserine el-Kelâ‘î tarafından *Hutbetü K. el-Munahhal* başlığıyla bir çalışma yapıldığı kaydedilir.",
+      "gas": "GAS VIII, 246, Dizin TR 325"
+    },
+    {
+      "hedef": "ibrahim-fasih-el-haydari",
+      "ad": "İbrâhîm Fasîh b. Sıbğatullâh el-Haydarî el-Bağdâdî",
+      "tur": "Yazışmasını Şerh Mecmuasında Aktaran Âlim",
+      "kategori": "etki",
+      "alan": "Edebiyat & Şerh",
+      "ozet": "el-Haydarî (H. 13. yy.), el-Ma‘arrî'nin el-Vezîr el-Mağribî'ye yazdığı *er-Risâle el-İğrîdiyye* üzerine *en-Nevâdir el-hikmiyye ve'l-edebiyye fî şerhi'r-Risâle el-İğrîdiyye* (Kahire, Dâru'l-Kütüb 127 m) adlı şerhini *Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî* ile birlikte sunmuştur.",
+      "gas": "GAS XVII, 211"
+    },
+    {
+      "hedef": "es-sealibi",
+      "ad": "es-Se‘âlibî",
+      "tur": "Şiirlerinden Fragmanlar Aktaran Çağdaş",
+      "kategori": "cagdas",
+      "alan": "Şiir & Edebiyat",
+      "ozet": "*Tetimmetü'l-Yetîme* (I, 24–25) adlı eserinde el-Vezîr el-Mağribî'nin geniş kapsamlı *Dîvân*'ından fragmanlar muhafaza etmiştir.",
+      "gas": "GAS II, 630"
+    },
+    {
+      "hedef": "el-musebbihi",
+      "ad": "el-Müsebbihî",
+      "tur": "Aynı Dönem ve Bölge Tasnifi (6. Mısır)",
+      "kategori": "cagdas",
+      "alan": "Edebiyat",
+      "ozet": "GAS XVI İçindekiler [PDF 13 / TR 350] listesinde '6. Mısır' başlığı altında el-Vezîr el-Mağribî (s. 341 [TR]) ve el-Müsebbihî (s. 342 [TR]) art arda tasnif edilen Fâtımî dönemi Mısır âlimleridir.",
+      "gas": "GAS XVI, PDF 13 [TR 350]"
+    },
+    {
+      "hedef": "en-necasi",
+      "ad": "en-Necâşî",
+      "tur": "Biyobibliyografik Kaynak (*Ricâl*)",
+      "kategori": "etki",
+      "alan": "Şiir & Bibliyografi",
+      "ozet": "*Ricâl* (s. 55) adlı eserinde el-Vezîr el-Mağribî'nin Ebû Temmâm, el-Buhtürî ve el-Mütenebbî üzerine yazdığı üç dîvân özetini zikreder.",
+      "gas": "GAS II, 489, 555, 562–563, 630"
+    },
+    {
+      "hedef": "yakut",
+      "ad": "Yâkût el-Hamevî",
+      "tur": "Şiir, Seçki ve *Ziyâdât* İktibas Eden Kaynak",
+      "kategori": "etki",
+      "alan": "Şiir, Edebiyat & Bibliyografi",
+      "ozet": "*İrşâdü'l-erîb*'de (IV, 60–64) *Dîvân*'ından 39 beyit aktarır; *Müntahab el-Eğânî*'yi (V, 150) zikreder ve *Ziyâdâtü'l-Vezîr el-Mağribî*'yi (I, 235, 313–314, 381–382; VI, 197, 467) alıntılar.",
+      "gas": "GAS II, 630; XVI, 376–377"
+    },
+    {
+      "hedef": "ibn-hallikan",
+      "ad": "İbn Hallikân",
+      "tur": "Biyobibliyografik Kaynak & İktibas Eden",
+      "kategori": "etki",
+      "alan": "Şiir & Edebiyat",
+      "ozet": "*Vefeyâtü'l-a‘yân*'da (I, 195) geniş kapsamlı *Dîvân*'ını anar ve *Edebü'l-havâss* adlı eserinden alıntılar yapar.",
+      "gas": "GAS II, 630; XVI, 376"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Dîvân",
+      "alan": "Şiir",
+      "statu": "İktibas",
+      "ozet": "GAS II, 630'da 'Geniş kapsamlı dîvânı' olarak nitelenir (İbn Hallikân I, 195; Keşfü'z-zunûn 814 — Sezgin'in tashihine göre burada 'Mu‘izzî' yerine 'el-Mağribî' okunmalıdır). Eserin kendisi tam olarak değil ancak birkaç fragman hâlinde şu kaynaklarda günümüze ulaşmıştır: es-Se‘âlibî (*Tetimme* I, 24–25), el-Bâharzî (*Dümye* 176–178), Yâkût (*İrşâd* IV, 60–64; 39 beyit), İbn Tağrîberdî (*Nücûm* IV, 266) ve *ed-Dürrü'l-ferîd* (II, vr. 33a, 49b [taramada: 49%], 67a, 137a, 147a, 250a, 359b [taramada: 359%]).",
+      "nushalar": [
+        "ed-Dürrü'l-ferîd II, vr. 33a, 49b [taramada: 49%], 67a, 137a, 147a, 250a, 359b [taramada: 359%] (Dîvân fragmanlarını koruyan yazma kaynağı; GAS II, 630)"
+      ],
+      "nesir_tercume": "Klasik kaynak neşirleri içinde fragmanlar: Se‘âlibî, *Tetimme* I, 24–25; Bâharzî, *Dümye* 176–178; Yâkût, *İrşâd* IV, 60–64 (39 beyit); İbn Tağrîberdî, *Nücûm* IV, 266 (GAS II, 630).",
+      "gas": "GAS II, 630"
+    },
+    {
+      "no": 2,
+      "ad": "Edebü'l-havâss fi'l-muhtâr min belâğati kabâ’ili'l-‘arab ve ahbârihâ ve ensâbihâ ve eyyâmihâ",
+      "alternatif_ad": "Edebü'l-havâş",
+      "alan": "Edebiyat, Dilbilgisi, Sözlükbilim & Neseb",
+      "statu": "Mevcut",
+      "ozet": "Müellifin kendi verdiği bilgiye göre 25 yaşında yazdığı eserdir (GAS XVI, 376). Önce dört bölüm hâlinde Arap kabilelerinin şiir ve nesirlerinden, ahbâr ve eyyâm eserlerinden, ünlü şairler ve nadir kelimelerle Arapların nesebinden seçmeler sunmayı planlamış; düzenlerken bundan vazgeçerek eserini İmru'ülkays, Nâbiğa ez-Zübyânî, Züheyr ve el-A‘şâ (el-Ekber) ile sınırlandırmıştır. Muhafaza edilen 1. bölümü, İmru'ülkays hakkındaki açıklamaları, İmru'ülkays ismi altındaki şairlerin ayrıntılı incelemesini (GAS IX, 262–263) ve sözlükbilimsel bilgileri içerir. İbn Hallikân ve ez-Zehebî'nin *Tebsîru'l-müntebih bi tahrîri'l-müştebih* adlı eserinde alıntılanmaktadır (bkz. H. el-Câsir, baskısı hakkında, s. 30–33; Brockelmann S I, 601).",
+      "nushalar": [
+        "Bursa, Hüseyin Çelebi 856/1 (vr. 1a–102b, H. 542; bkz. O. Rescher, ZDMG 68/1914/51; H. Ritter, Oriens, Leiden 2/1949/265–266; GAS XVI, 376)"
+      ],
+      "nesir_tercume": "Neşir: Hamed el-Câsir, Riyad 1980 (GAS IX, 262–263 [s. 127 vd.]; XVI, 376).",
+      "gas": "GAS IX, 262–263; XVI, 376; XVII, Dizin TR 308 [PDF 393]"
+    },
+    {
+      "no": 3,
+      "ad": "K. el-Munahhal",
+      "alternatif_ad": "el-Münahhal (GAS XVII Dizin); Islâhu'l-mantık Muhtasarı",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "İbnü's-Sikkît'in *Islâhu'l-mantık* adlı eserinin el-Vezîr el-Mağribî tarafından yapılmış bir muhtasarı olup GAS VIII, 132'de (#8) 'günümüze ulaşmıştır, bkz. aş., s. 245' kaydıyla belgelenir. GAS VIII Dizininde [PDF 343 / TR 325] el-Kelâ‘î tarafından esere yazılan *Hutbetü K. el-Munahhal* (s. 246) anılır; GAS XVII Kitap Dizininde [PDF 398 / TR 384] ise `...fî el-Münahhal (el-Vezîr el-Maġribî) XVI,` kaydı yer alır. Not: GAS VIII, 245 metni kesik ve s. 246 taramada eksik olduğundan yazma nüsha bilgisi taramadan görülememektedir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 132, 245–246, Dizin TR 325; XVII, TR 384"
+    },
+    {
+      "no": 4,
+      "ad": "K. İhtisâr el-Garîb el-musannef",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Ebû ‘Ubeyd el-Kâsım b. Sellâm'ın *el-Garîbü'l-musannef* adlı eserinin el-Vezîr el-Mağribî tarafından kaleme alınmış muhtasarıdır; GAS VIII, 84 (#7) ve Dizin [PDF 344 / TR 326]'da 'günümüze ulaşmamıştır, bkz. aş., s. 246' kaydıyla zikredilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 83–84, 246, Dizin TR 326"
+    },
+    {
+      "no": 5,
+      "ad": "K. el-İlhâk bi'l-İştikâk",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "GAS VIII Ekler [PDF 270 / TR 252] bölümünde s. 246'ya ek olarak `3. - K. el-İlhâk bi'l-İştiḳâḳ` başlığıyla kaydedilir ve *Tâcü'l-‘arûs*'ta (`Tâc' VII, 382, ʿrd` maddesi) alıntılandığı bildirilir.",
+      "nushalar": [],
+      "nesir_tercume": "Klasik iktibas: *Tâcü'l-‘arûs*, VII, 382 (`ʿrd` maddesi; GAS VIII Ekler, TR 252).",
+      "gas": "GAS VIII, 246 (Ekler TR 252 [PDF 270])"
+    },
+    {
+      "no": 6,
+      "ad": "Müntahab (veya İhtiyâr ya da Muhtasar) el-Eğânî li Ebi'l-Ferec el-İsfahânî",
+      "alternatif_ad": "İhtiyâr el-Eğânî; Muhtasar el-Eğânî",
+      "alan": "Edebiyat & Şiir Antolojisi",
+      "statu": "Mevcut",
+      "ozet": "Ebü'l-Ferec el-İsfahânî'nin *Kitâbü'l-Eğânî* eserinden seçki/muhtasardır (GAS XVI, 376 #2). Yâkût (*İrşâd* V, 150) tarafından anılır ve 'Paris'te iki yazma halinde muhafaza edilmiştir, bkz. GAS I, 382' kaydıyla belirtilir.",
+      "nushalar": [
+        "Paris — İki yazma nüsha (ayrıntılı katalog numaraları GAS I, 382'ye atfedilmiş olup I, 382 tarama dosyasında mevcut olmadığından yalnızca GAS XVI, 376'daki 'Paris'te iki yazma' kaydı aktarılır)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 376 (GAS I, 382 atfıyla)"
+    },
+    {
+      "no": 7,
+      "ad": "İhtiyâru şi‘ri Ebî Temmâm",
+      "alan": "Şiir & Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Ebû Temmâm'ın şiirlerinden yaptığı seçki/dîvân özetidir; en-Necâşî (*Ricâl*, s. 55) tarafından zikredilir ve GAS XVI, 377 (#3)'te 'muhafaza edilememiştir' kaydıyla verilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 555, 630; XVI, 377"
+    },
+    {
+      "no": 8,
+      "ad": "İhtiyâru şi‘ri'l-Buhtürî",
+      "alternatif_ad": "K. İhtiyâr şi‘ri'l-Buhtürî",
+      "alan": "Şiir & Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "el-Buhtürî'nin şiirlerinden bir araya getirdiği seçki/dîvân özetidir; en-Necâşî (*Ricâl*, s. 55) tarafından kaydedilir ve GAS XVI, 377 (#4)'te 'muhafaza edilememiştir' kaydıyla belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 562–563, 630; XVI, 377; XVII, Dizin TR 426 [PDF 440]"
+    },
+    {
+      "no": 9,
+      "ad": "İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi",
+      "alan": "Şiir & Edebiyat Eleştirisi",
+      "statu": "Kayıp",
+      "ozet": "GAS II, 489'da Seyfüddevle ve çevresi bölümünde el-Mütenebbî üzerine yazılan 10. eser olarak sıralanır. en-Necâşî (*Ricâl*, s. 55) tarafından eserleri arasında zikredilir ve GAS XVI, 377 (#5)'te 'muhafaza edilememiştir' olarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 489, 630, Dizin TR 760 [PDF 776]; XVI, 377"
+    },
+    {
+      "no": 10,
+      "ad": "Eş‘âru'n-nisâ’",
+      "alan": "Şiir & Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS XVI, 377 (#6)'da müellifin kendi eseri olan *el-Înâs bi ‘ilmi'l-ensâb*'da (Kahire 1980, s. 61) belirtildiği kaydedilir (bkz. H. el-Câsir, *Edebü'l-havâss* önsözü, s. 33, No. 9). GAS XVII Kitap Dizininde [PDF 401 / TR 387] yer alır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 377; XVII, Dizin TR 387 [PDF 401]"
+    },
+    {
+      "no": 11,
+      "ad": "el-Înâs bi ‘ilmi'l-ensâb",
+      "alternatif_ad": "K. el-Înâs bi ‘ilmi'l-ensâb",
+      "alan": "Neseb & Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "el-Vezîr el-Mağribî'nin *Eş‘âru'n-nisâ’* adlı kitabını içinde zikrettiği neseb ilmine dair eseridir; GAS XVI, 377 (#6)'da Kahire 1980 neşrinin 61. sayfasına atıf yapılır ve GAS XVII Kitap Dizininde [PDF 420 / TR 288] `K. el-İnâs bi ‘ilmi'l-ensâb (el-Vezîr el-Mağribî) XVI, 377` olarak kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "Neşir: Kahire 1980 (GAS XVI, 377 #6'da s. 61'e atıfla zikredilmektedir).",
+      "gas": "GAS XVI, 377; XVII, Dizin TR 288 [PDF 420]"
+    },
+    {
+      "no": 12,
+      "ad": "el-Mensûr",
+      "alternatif_ad": "K. el-Mensûr",
+      "alan": "Edebiyat & Şiir Antolojisi",
+      "statu": "İktibas",
+      "ozet": "GAS XVI, 377 (#7)'de 'muhtemelen bir şiir antolojisi' olarak nitelenir; İbn Hacer'in *el-İsâbe* (I, 731) adlı eserinde alıntılanmaktadır (bkz. H. el-Câsir, *Edebü'l-havâss* önsözü, s. 36, No. 24).",
+      "nushalar": [],
+      "nesir_tercume": "Klasik iktibas: İbn Hacer, *İsâbe* I, 731 (GAS XVI, 377).",
+      "gas": "GAS XVI, 377; XVII, Dizin PDF 383"
+    },
+    {
+      "no": 13,
+      "ad": "Ziyâdâtü'l-Vezîr el-Mağribî (İbnü'n-Nedîm'in *Fihrist*'ine İlave)",
+      "alan": "Bibliyografi & Edebiyat Tarihi",
+      "statu": "İktibas",
+      "ozet": "İbnü'n-Nedîm'in *el-Fihrist* adlı eserine yaptığı ve Yâkût tarafından *İrşâd*'da (I, 235, 313–314, 381–382; VI, 197, 467) *Ziyâdâtü'l-Vezîr el-Mağribî* olarak alıntılanan ilavedir (GAS XVI, 377 #8). ‘Alî b. ‘Ubeyde er-Reyhânî'nin (bkz. GAS XVII, 83) eserlerinin kaydedildiği *el-kütüb elletî zikruhâ min musannefâti ‘Alî b. ‘Ubeyde er-...* parçası da bu esere dayanmaktadır (taramada sayfa burada kesilir).",
+      "nushalar": [],
+      "nesir_tercume": "Klasik iktibaslar: Yâkût, *İrşâd* I, 235, 313–314, 381–382; VI, 197, 467 (GAS XVI, 377).",
+      "gas": "GAS XVI, 377"
+    },
+    {
+      "no": 14,
+      "ad": "Ebû ‘Ubeyde'nin Yazılarından Seçme (İhtiyâr)",
+      "alan": "Edebiyat & Edeb",
+      "statu": "Mevcut",
+      "ozet": "GAS XVII, 85'te (`EĞİTİCİ VE EĞLENDİRİCİ EDEBİYAT - BAĞDAT` bölümünde) 'el-Hüseyn b. ‘Alî el-Vezîr el-Mağribî'nin (ö. 418/1027), İstanbul, Şehit Ali 1345/5 (vr. 15a–22a'da H. 8. yy.) Ebû ‘Ubeyde'nin yazılarından yaptığı bir seçme (*ihtiyâr*) muhafaza edilmiştir' şeklinde kaydedilir. Sayfanın devamında er-Reyhânî'nin eserleri sıralandığından GAS XVI, 377 #8'deki *‘Alî b. ‘Ubeyde er-Reyhânî* kaydıyla ilişkisi ihtiyatla göz önünde bulundurulmalıdır.",
+      "nushalar": [
+        "İstanbul, Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.; GAS XVII, 85)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 85 [PDF 94 / TR 80]"
+    },
+    {
+      "no": 15,
+      "ad": "Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî (ve el-Ma‘arrî ile Yazışmaları)",
+      "alternatif_ad": "er-Risâle el-İğrîdiyye Yazışmaları",
+      "alan": "Edebiyat & Resâ’il",
+      "statu": "Mevcut",
+      "ozet": "Ebü'l-‘Alâ’ el-Ma‘arrî'nin kelime açıklamalarıyla el-Vezîr el-Mağribî'ye yazdığı *er-Risâle el-İğrîdiyye* (*Risâletü'l-Hurûf*; GAS XVI, 376–377 ve XVII, 231 atfı) çerçevesindeki cevabî risalesi ve yazışmalarıdır (GAS XVII, 210–211, 221). *Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî*, İbrâhîm Fasîh b. Sıbğatullâh el-Haydarî el-Bağdâdî'nin (H. 13. yy.) *en-Nevâdir el-hikmiyye ve'l-edebiyye fî şerhi'r-Risâle el-İğrîdiyye* şerhiyle birlikte Kahire'de muhafaza edilmiş ve İ. ‘Abbâs tarafından neşredilmiştir; ayrıca el-Ma‘arrî ile yazışmaları İstanbul Köprülü 1396 mecmuasında yer almaktadır.",
+      "nushalar": [
+        "Kahire, Dâru'l-Kütüb, 127 m (bkz. Kat. II, 424 — İbrâhîm Fasîh el-Haydarî el-Bağdâdî'nin şerhiyle birlikte Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî; GAS XVII, 211)",
+        "İstanbul, Köprülü 1396 (79+ vr., H. 6. yy., H. 544 yılından kalma bir örneğin kopyası; Kat. Köprülü, İstanbul 1986, II, 114–115 — el-Ma‘arrî'nin el-Mü’eyyed fî'd-dîn eş-Şîrâzî ve el-Vezîr el-Mağribî ile yazışmaları; GAS XVII, 221)"
+      ],
+      "nesir_tercume": "Neşir: İhsân ‘Abbâs, *Resâ’ilü Ebi'l-‘Alâ’ el-Ma‘arrî*, I, Kahire 1982, s. 251–255 (GAS XVII, 211).",
+      "gas": "GAS XVII, 210–211, 221 [PDF 212–213, 223]"
+    },
+    {
+      "no": 16,
+      "ad": "el-Me’sûr fî mülahi'l-hudûr",
+      "alan": "Edebiyat & Edeb",
+      "statu": "Kayıp",
+      "ozet": "GAS XVII Kitap Dizininde [PDF 397 / TR 300] `el-Me'sûr fî mülahi'l-hudûr (el-Vezîr el-Maġribî) XVII, 231` şeklinde kayıtlıdır. GAS XVII İçindekiler [PDF 10]'da s. 218 [TR] (= GAS 230–231) olarak işaretlenen ana madde gövdesi tarama dosyasında yer almadığından eserin yazma ve muhteva ayrıntıları taramadan doğrulanamamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 231 [Dizin PDF 397 / TR 300]"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Bursa",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Hüseyin Çelebi 856/1 (vr. 1a–102b, H. 542; O. Rescher ZDMG 68/1914/51; H. Ritter Oriens 2/1949/265–266): *Edebü'l-havâss* (1. bölümü)",
+      "gas": "GAS XVI, 376"
+    },
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 2,
+      "kutuphaneler": "Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.): Ebû ‘Ubeyde'nin yazılarından seçme (*ihtiyâr*); Köprülü 1396 (79+ vr., H. 6. yy., H. 544'ten kopya; Kat. II, 114–115): el-Ma‘arrî ile yazışmaları (Ayrıca el-Ma‘arrî'nin kendisine yazdığı *er-Risâle el-İğrîdiyye* nüshaları: Köprülü 1272 ve Atıf Efendi 2777/5)",
+      "gas": "GAS XVII, 85, 210–211, 221"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 2,
+      "kutuphaneler": "Paris'te iki yazma nüsha (katalog numaraları GAS I, 382'de verilmiştir): *Müntahab (İhtiyâr / Muhtasar) el-Eğânî li Ebi'l-Ferec el-İsfahânî*",
+      "gas": "GAS XVI, 376 (GAS I, 382 atfıyla)"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 1,
+      "kutuphaneler": "Dâru'l-Kütüb, 127 m (Kat. II, 424): *Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî* (el-Haydarî şerhiyle birlikte; ayrıca *er-Risâle el-İğrîdiyye* nüshası: Dâru'l-Kütüb, edeb 28 š)",
+      "gas": "GAS XVII, 210–211"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "en-Necâşî, er-Ricâl, s. 55",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "el-Vezîr el-Mağribî'nin *İhtiyâru şi‘ri Ebî Temmâm*, *İhtiyâru şi‘ri'l-Buhtürî* ve *İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi* adlı üç dîvân özetini zikreder.",
+        "gas": "GAS II, 489, 555, 562–563, 630"
+      },
+      {
+        "eser": "es-Se‘âlibî, Tetimmetü'l-Yetîme, I, 24–25",
+        "nitelik": "Şiir Antolojisi & Fragman Kaynağı",
+        "bilgi": "Geniş kapsamlı *Dîvân*'ından fragmanlar muhafaza etmiştir.",
+        "gas": "GAS II, 630"
+      },
+      {
+        "eser": "el-Bâharzî, Dümyetü'l-kasr, s. 176–178",
+        "nitelik": "Şiir Antolojisi & Fragman Kaynağı",
+        "bilgi": "*Dîvân*'ından şiir fragmanları aktarmıştır.",
+        "gas": "GAS II, 630"
+      },
+      {
+        "eser": "İbn Bessâm, ez-Zahîre fî mehâsini ehli'l-Cezîre, II, 3–4 [taramada: II,¾], 475–515",
+        "nitelik": "Edebî Biyografi & Literatür",
+        "bilgi": "GAS XVI, 376'da el-Vezîr el-Mağribî için ek literatür arasında anılır.",
+        "gas": "GAS XVI, 376"
+      },
+      {
+        "eser": "Yâkût el-Hamevî, İrşâdü'l-erîb, I, 235, 313–314, 381–382; IV, 60–64; V, 150; VI, 197, 467",
+        "nitelik": "Şiir İktibası & Bibliyografik Alıntı",
+        "bilgi": "*Dîvân*'ından 39 beyit (IV, 60–64), *Müntahab el-Eğânî* (V, 150) ve İbnü'n-Nedîm'in *Fihrist*'ine yapılan *Ziyâdâtü'l-Vezîr el-Mağribî* (I, 235, 313–314, 381–382; VI, 197, 467) kayıtlarını içerir.",
+        "gas": "GAS II, 630; XVI, 376–377"
+      },
+      {
+        "eser": "İbnü'l-Ebbâr, İ‘tâbü'l-küttâb, s. 206–207",
+        "nitelik": "Biyografi & Literatür",
+        "bilgi": "GAS XVI, 376'da el-Vezîr el-Mağribî hakkında temel klasik kaynaklardan biri olarak gösterilir.",
+        "gas": "GAS XVI, 376"
+      },
+      {
+        "eser": "İbn Hallikân, Vefeyâtü'l-a‘yân, I, 195",
+        "nitelik": "Biyobibliyografi & Eser İktibası",
+        "bilgi": "Geniş kapsamlı *Dîvân*'ını zikreder ve *Edebü'l-havâss*'tan alıntılar yapar.",
+        "gas": "GAS II, 630; XVI, 376"
+      },
+      {
+        "eser": "ez-Zehebî, Tebsîru'l-müntebih bi tahrîri'l-müştebih",
+        "nitelik": "Neseb & Eser Alıntısı",
+        "bilgi": "H. el-Câsir'in *Edebü'l-havâss* neşri s. 30–33'te gösterildiği üzere *Edebü'l-havâss*'ı alıntılar.",
+        "gas": "GAS XVI, 376"
+      },
+      {
+        "eser": "İbn Hacer el-‘Askalânî, el-İsâbe, I, 731",
+        "nitelik": "Eser İktibası",
+        "bilgi": "el-Vezîr el-Mağribî'nin *el-Mensûr* adlı eserini alıntılar.",
+        "gas": "GAS XVI, 377"
+      },
+      {
+        "eser": "İbn Tağrîberdî, en-Nücûmü'z-zâhire, IV, 266",
+        "nitelik": "Tarih & Şiir Fragmanı",
+        "bilgi": "*Dîvân*'ından fragman korumuştur.",
+        "gas": "GAS II, 630"
+      },
+      {
+        "eser": "ed-Dürrü'l-ferîd, II, vr. 33a, 49b [taramada: 49%], 67a, 137a, 147a, 250a, 359b [taramada: 359%]",
+        "nitelik": "Şiir Antolojisi Yazması",
+        "bilgi": "Yedi ayrı varakta el-Vezîr el-Mağribî'nin *Dîvân*'ından fragmanlar barındırır.",
+        "gas": "GAS II, 630"
+      },
+      {
+        "eser": "Kâtib Çelebi (Hâcî Halîfe), Keşfü'z-zunûn, s. 814",
+        "nitelik": "Bibliyografya",
+        "bilgi": "*Dîvân*'ını kaydeder (Sezgin'in tashihi: burada *Mu‘izzî* yerine *el-Mağribî* okunmalıdır).",
+        "gas": "GAS II, 630"
+      },
+      {
+        "eser": "ez-Zebîdî, Tâcü'l-‘arûs (Tâc'), VII, 382 (‘rd)",
+        "nitelik": "Sözlük Alıntısı",
+        "bilgi": "*K. el-İlhâk bi'l-İştikâk* eserini *‘rd* maddesinde alıntılar.",
+        "gas": "GAS VIII, 246 (Ekler TR 252 [PDF 270])"
+      },
+      {
+        "eser": "Ebü'l-‘Alâ’ el-Ma‘arrî, er-Risâle el-İğrîdiyye (Risâletü'l-Hurûf) & Resâ’il",
+        "nitelik": "Çağdaş Edebî Yazışma",
+        "bilgi": "el-Vezîr el-Mağribî'ye hitaben yazılmış *er-Risâle el-İğrîdiyye* ve Köprülü 1396'daki yazışmalar.",
+        "gas": "GAS XVII, 210–211, 221"
+      },
+      {
+        "eser": "İbrâhîm Fasîh b. Sıbğatullâh el-Haydarî el-Bağdâdî, en-Nevâdir el-hikmiyye ve'l-edebiyye (Dâru'l-Kütüb 127 m)",
+        "nitelik": "Şerh & Yazışma Tanıklığı",
+        "bilgi": "H. 13. yüzyılda kaleme aldığı *er-Risâle el-İğrîdiyye* şerhini *Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî* ile birlikte sunar.",
+        "gas": "GAS XVII, 211"
+      },
+      {
+        "eser": "el-Kelâ‘î, Hutbetü K. el-Munahhal",
+        "nitelik": "Sözlükbilim İlgili Çalışması",
+        "bilgi": "GAS VIII Dizininde [PDF 343 / TR 325] el-Vezîr el-Mağribî'nin *K. el-Munahhal* eseri üzerine yazıldığı bildirilir.",
+        "gas": "GAS VIII, 246, Dizin TR 325"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Hamed el-Câsir (nşr.), el-Vezîr el-Mağribî, Edebü'l-havâss fi'l-muhtâr min belâğati kabâ’ili'l-‘arab ve ahbârihâ ve ensâbihâ ve eyyâmihâ, Riyad 1980",
+        "dil": "Arapça Edisyon Kritik",
+        "konu": "1. bölümün (İmru'ülkays faslı ve s. 127 vd. İmru'ülkays adlı şairler) neşri",
+        "gas": "GAS IX, 262–263; XVI, 376"
+      },
+      {
+        "eser": "el-Vezîr el-Mağribî, el-Înâs bi ‘ilmi'l-ensâb, Kahire 1980 (s. 61)",
+        "dil": "Arapça Neşir",
+        "konu": "Neseb ilmine dair eserin Kahire baskısı (s. 61'de *Eş‘âru'n-nisâ’* anılır)",
+        "gas": "GAS XVI, 377"
+      },
+      {
+        "eser": "İhsân ‘Abbâs (nşr.), Resâ’ilü Ebi'l-‘Alâ’ el-Ma‘arrî, I, Kahire 1982 (s. 189–250, 251–255)",
+        "dil": "Arapça Neşir",
+        "konu": "*er-Risâle el-İğrîdiyye* (el-Bekrâbâzî şerhiyle, s. 189–250) ve *Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî* (s. 251–255)",
+        "gas": "GAS XVII, 210–211"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "Hamed el-Câsir, Edebü'l-havâss Neşri Önsözü ve İncelemesi (s. 30–33, 33 No. 9, 36 No. 24), Riyad 1980",
+        "konu": "el-Vezîr el-Mağribî'nin hayatı, *Edebü'l-havâss*'ın İbn Hallikân/ez-Zehebî alıntıları ile *Eş‘âru'n-nisâ’* ve *el-Mensûr* eserleri üzerine inceleme",
+        "gas": "GAS XVI, 376–377"
+      },
+      {
+        "eser": "O. Rescher, Bursa Hüseyin Çelebi 856/1 Yazması İncelemesi, ZDMG 68/1914/51",
+        "konu": "*Edebü'l-havâss* yazmasının tanıtımı",
+        "gas": "GAS XVI, 376"
+      },
+      {
+        "eser": "H. Ritter, Oriens (Leiden) 2/1949/265–266",
+        "konu": "Bursa Hüseyin Çelebi 856/1 yazması kaydı",
+        "gas": "GAS XVI, 376"
+      },
+      {
+        "eser": "O. Rescher, Mitteilungen aus Stambuler Bibliotheken, Mélanges de la Faculté Orientale de l'Université St. Joseph de Beyrouth 5/1912/489–540 (özellikle s. 496; tıpkıbasım: Frankfurt 1986, I, 221)",
+        "konu": "Atıf Efendi 2777/5'teki el-Bekrâbâzî *er-Risâle el-İğrîdiyye* şerhi incelemesi",
+        "gas": "GAS XVII, 210–211"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "C. Brockelmann (Br.), Geschichte der arabischen Litteratur (GAL), S I, 601",
+        "kapsam": "*Edebü'l-havâss* bibliyografik kaydı",
+        "gas": "GAS IX, 262"
+      },
+      {
+        "eser": "Bursa Hüseyin Çelebi Yazması Katalog Kaydı: Hüseyin Çelebi 856/1 (1a–102b, H. 542)",
+        "kapsam": "*Edebü'l-havâss*'ın 1. bölümü",
+        "gas": "GAS XVI, 376"
+      },
+      {
+        "eser": "İstanbul Köprülü Kütüphanesi Katalogu (Kat. Köprülü, İstanbul 1986), II, 36–37 (Köprülü 1272); II, 114–115 (Köprülü 1396)",
+        "kapsam": "*er-Risâle el-İğrîdiyye* ve el-Ma‘arrî ile yazışmalar",
+        "gas": "GAS XVII, 210, 221"
+      },
+      {
+        "eser": "İstanbul Şehit Ali Paşa Yazması: Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.)",
+        "kapsam": "Ebû ‘Ubeyde'nin yazılarından yapılan *İhtiyâr*",
+        "gas": "GAS XVII, 85"
+      },
+      {
+        "eser": "İstanbul Atıf Efendi Yazması: Atıf Efendi 2777/5 (vr. 164b–179a)",
+        "kapsam": "el-Ma‘arrî'nin *er-Risâle el-İğrîdiyye*'si ve el-Bekrâbâzî şerhi",
+        "gas": "GAS XVII, 210"
+      },
+      {
+        "eser": "Kahire Dâru'l-Kütüb Katalogları: Kat. II, 424 (127 m); Kat. III², 159 (edeb 28 š)",
+        "kapsam": "*Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî* (el-Haydarî şerhiyle) ve *er-Risâle el-İğrîdiyye*",
+        "gas": "GAS XVII, 210–211"
+      },
+      {
+        "eser": "Princeton Garrett Katalogu: Kat. 659, No. 2191 (Garrett 464 H, vr. 77b–80b, H. 13. yy.)",
+        "kapsam": "el-Vezîr el-Mağribî'ye yazılan *er-Risâle el-İğrîdiyye*",
+        "gas": "GAS XVII, 210"
+      },
+      {
+        "eser": "Paris Yazma Kaydı (GAS I, 382 atfıyla iki yazma)",
+        "kapsam": "*Müntahab (İhtiyâr / Muhtasar) el-Eğânî li Ebi'l-Ferec el-İsfahânî*",
+        "gas": "GAS XVI, 376"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Fuat Sezgin, Geschichte des arabischen Schrifttums (GAS), Cilt II (s. 489, 555, 562–563, 629–630), Cilt VIII (s. XI, 83–84, 132, 245–246, Ekler TR 252), Cilt IX (s. 262–263), Cilt XVI (s. 350 [PDF 13], 376–377) ve Cilt XVII (s. 85, 210–211, 221, 230–231)",
+        "konu": "el-Vezîr el-Mağribî'nin Şiir, Sözlükbilim, Dilbilgisi ve Edebiyat I–II ciltlerindeki tüm maddeleri, çapraz atıfları (GAS I, 382; XVII, 83) ve dizinleri",
+        "gas": "GAS II, 489, 555, 562–563, 629–630; VIII, XI, 83–84, 132, 245–246, TR 252; IX, 262–263; XVI, 350, 376–377; XVII, 85, 210–211, 221, 230–231"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Vefat Tarihi Tashihi (418/1027 vs. '428/1037 makul değil')",
+      "tur": "Kronoloji Tenkidi (Fuat Sezgin)",
+      "ozet": "Fuat Sezgin GAS II, 629–630'da el-Vezîr el-Mağribî'nin Meyyâfârikîn'de **418/1027**'de öldüğünü belirttikten sonra, bazı kaynaklarda yer alan **428/1037** tarihini parantez içinde `'428/1037 makul değil'` diyerek açıkça reddeder; külliyatın diğer bütün ciltlerinde (II, 489, 555, 562; VIII, 84, 132; XVI, 376; XVII, 85) yalnızca 418/1027 tarihi esas alınır.",
+      "gas": "GAS II, 629–630"
+    },
+    {
+      "baslik": "*Keşfü'z-zunûn* 814'teki 'Mu‘izzî' Okuma Hatasının Tashihi",
+      "tur": "Metin & Bibliyografya Tashihi (Fuat Sezgin)",
+      "ozet": "GAS II, 630'da geniş kapsamlı *Dîvân*'ı belgelenirken Kâtib Çelebi'nin *Keşfü'z-zunûn* s. 814 kaydında geçen *Mu‘izzî* ismi Fuat Sezgin tarafından **`orada Mu‘izzî için okuyunuz: el-Mağribî`** uyarısıyla düzeltilmektedir.",
+      "gas": "GAS II, 630"
+    },
+    {
+      "baslik": "Adaş Müellif Ayrımı: ‘Amîdüddevle Ebû Sa‘îd el-Vezîr el-Mağribî (ö. 388/998)",
+      "tur": "Adaş (Homonim) Ayıklaması",
+      "ozet": "GAS II, 440 [PDF 447 / TR 431] ve II Dizin [PDF 753 / TR 737]'de *Ahbârü'ş-şu‘arâ’i'l-muhdesîn* yazarı olarak geçen **`‘Amîdüddevle Ebû Sa‘îd Muhammed b. el-Hüseyn İbn ‘Abdürrahîm el-Vezîr el-Mağribî (ö. 388/998)`** (Kehhâle IX, 242; Keşfü'z-zunûn 27; Kıftî, *Muhammedûn* 55; İbn Hallikân I, 448), aynı lakabı taşıyan farklı bir şahıstır ve 370/981–418/1027 tarihli Ebü'l-Kâsım el-Hüseyn b. ‘Alî el-Vezîr el-Mağribî'ye karıştırılmamıştır.",
+      "gas": "GAS II, 440–441, Dizin TR 737"
+    },
+    {
+      "baslik": "GAS XVII, 85'te `Ebû ‘Ubeyde` vs. `‘Alî b. ‘Ubeyde er-Reyhânî` İlişkisi İhtiyatı",
+      "tur": "Kaynak & İsim İhtiyatı",
+      "ozet": "GAS XVII, 85 [PDF 94 / TR 80] sayfasında er-Reyhânî'ye atfedilen ifadeler ve onun eserlerinin tasnifi yer almakla birlikte, hemen öncesindeki satırda Şehit Ali 1345/5 (vr. 15a–22a, H. 8. yy.) yazmasındaki eser **`Ebû ‘Ubeyde'nin yazılarından yaptığı bir seçme (ihtiyâr)`** olarak adlandırılmaktadır. Öte yandan GAS XVI, 377 (#8)'de Yâkût'un alıntıladığı parça `‘Alî b. ‘Ubeyde er-Reyhânî (bkz. GAS XVII, 83)` olarak verilmektedir. Tarama metnine sadakat gereği XVII, 85 kaydı `Ebû ‘Ubeyde` adıyla aktarılmış, er-Reyhânî bağlamıyla olası ilişkisi ise ihtiyatla işaretlenmiştir.",
+      "gas": "GAS XVI, 377; XVII, 85"
+    },
+    {
+      "baslik": "Tarama Kesintileri ve Çift Sütunlu OCR Birleşmeleri",
+      "tur": "Tarama & OCR İhtiyatı",
+      "ozet": "Tarama dosyası yalnızca `vezir el-magribi` ibaresinin geçtiği sayfaları içerdiğinden: (1) GAS II, 630 ve XVI, 376'nın atıf yaptığı **GAS I, 382**; (2) GAS VIII, 245'in ('vezir olarak el-Hâ-') devamı olan **GAS VIII, 246**; (3) GAS XVI, 377 #8'in devamı ve (4) GAS XVII İçindekiler [PDF 10]'da `218 [TR]` (= GAS 230–231) olarak görünen ana madde sayfaları taramada eksiktir. Bu eksik sayfalardaki *K. el-İlhâk bi'l-İştikâk*, *Hutbetü K. el-Munahhal* ve *el-Me’sûr fî mülahi'l-hudûr* eserleri Ekler ve Dizinlerden belgelenmiştir. Ayrıca GAS II, 630'daki `49%` / `359%` varak ibareleri ile GAS VIII Dizin TR 326 (`? el-Vezîr el-Mağribî tarafından) 246, 276`) ve GAS XVII Dizin PDF 398, 420 satırlarındaki çift sütun birleşmeleri OCR kaynaklıdır.",
+      "gas": "GAS II, 630; VIII, 245–246, TR 252, 325, 326; XVI, 377; XVII, 231, TR 288, 300, 384"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "II, 440–441 [PDF 447 / TR 431] & Dizin TR 737 [PDF 753] (Adaş — İlgisiz)",
+      "bolum": "Şiir — Giriş (#11) & Şahıs Dizini",
+      "icerik": "DİKKAT (ADAŞ): `11. - Ahbârü'ş-şu‘arâ’i'l-muhdesîn`: `‘Amîdüddevle Ebû Sa‘îd Muhammed b. el-Hüseyn İbn ‘Abdürrahîm el-Vezîr el-Mağribî (ö. 388/998, bkz. Kehhâle IX, 242)` — Dizin TR 737: `el-Vezir el-Maġribî 440`. Bu madde 370–418 tarihli el-Vezîr el-Mağribî'ye ait değildir."
+    },
+    {
+      "gas": "II, 489, 555, 562–563, 629–630 [PDF 495, 560, 568, 633]",
+      "bolum": "Şiir — Seyfüddevle Çevresi (#10), Abbasî Dönemi & Ana Madde (EL-VEZİR EL-MAĞRİBÎ)",
+      "icerik": "s. 489: *İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi*; s. 555: *İhtiyâru şi‘ri Ebî Temmâm*; s. 562–563: *İhtiyâru şi‘ri'l-Buhtürî*; s. 629–630: Ana biyografi (370/981 Mısır doğumu, el-Hâkim ile ihtilaf, 400/1010 sonrası terk, Musul/Bağdat/Meyyâfârikîn vezirlikleri, 418/1027 ölümü, 428/1037 reddi, GAS I, 382 atfı, *Dîvân* fragmanları ve en-Necâşî listesi)."
+    },
+    {
+      "gas": "II, Dizin [PDF 764, 776 / TR 748, 760]",
+      "bolum": "Şiir — Şahıs ve Kitap Dizinleri",
+      "icerik": "Şahıs dizini (TR 748): `el-Vezîr el-Maġribî bkz. el-Ḥüseyn b. ʿAlî`; Kitap dizini (TR 760): `(el-Vezir el-Maġribî) 630, 489` (*İhtiyâru şi‘ri'l-Mütenebbî ve't-ta‘n ‘aleyhi*)."
+    },
+    {
+      "gas": "VIII, XI, 83–84, 132, 245, Ekler TR 252 [PDF 11, 95, 138, 239, 270]",
+      "bolum": "Sözlükbilim — İçindekiler, Şerh/Muhtasar Listeleri, Ana Madde & Ekler",
+      "icerik": "İçindekiler (XI): `el-Vezîr el-Maġribî . 221 [TR]`; s. 83–84 (#7): *K. İhtisâr el-Garîb el-musannef* (kayıp, s. 246 atfı); s. 132 (#8): *K. el-Munahhal* (günümüze ulaşmıştır, s. 245 atfı); s. 245: Ana madde başlangıcı (`vezir olarak el-Hâ-`da kesilir); Ekler (TR 252 / PDF 270): S. 246 için `3. - K. el-İlhâk bi'l-İştikâk` (*Tâc'* VII, 382 `ʿrd`)."
+    },
+    {
+      "gas": "VIII, Dizin [PDF 331, 343, 344 / TR 313, 325, 326 / GAS 340–341, 354–355]",
+      "bolum": "Sözlükbilim — Şahıs ve Kitap Dizinleri",
+      "icerik": "TR 313: `el-Vezîr el-Maġribî bkz. el-Ḥüseyn b. ʿAlî`; TR 325: `Huṭbetü K. el-Munahhal (el-Vezîr el-Maġribî'nin eserine, el-Kelâ'î tarafından) 246`; TR 326 (1. satır): `(el-Vezîr el-Maġribî) 246, 83`; TR 326 (2. satır): `? el-Vezîr el-Maġribî tarafından) 246, 276` [yan sütun OCR'si: *K. el-‘İlle* (Ebû ‘Ubeyde) ve *İlmâ‘u'l-İtbâ‘* (İbn Fâris)]."
+    },
+    {
+      "gas": "IX, 262–263 & Dizin [PDF 264, 350, 365 / TR 248, 334, 349]",
+      "bolum": "Dilbilgisi — Şair Biyografileri Eki & Dizinler",
+      "icerik": "s. 262–263: *Edebü'l-havâss* 1. bölümde İmru'ülkays isimli şairlerin incelenmesi (Br. S I, 601; ed. H. el-Câsir, Riyad 1980, s. 127 vd.); Şahıs dizini TR 334: `el-Ḥüseyn b. ʿAlî b. Muḥammed el-Vezîr el-Maġribî 262`; TR 349: `el-Vezîr el-Maġribî bkz. el-Ḥüseyn b. ʿAlî`."
+    },
+    {
+      "gas": "XVI, 350, 376–377 [PDF 13, 365 / TR 350, 341]",
+      "bolum": "Edebiyat I — İçindekiler ('6. Mısır') & Ana Madde",
+      "icerik": "İçindekiler (PDF 13): `6. Mısır: el-Vezîr el-Maġribî . 341 [TR]`; Ana madde (s. 376–377): Biyografi özeti, İbn Bessâm/İbnü'l-Ebbâr/H. el-Câsir literatürü ve #1–8 eserleri (*Edebü'l-havâss*, *Müntahab el-Eğânî*, üç şair seçkisi, *Eş‘âru'n-nisâ’* / *el-Înâs*, *el-Mensûr*, *Fihrist Ziyâdât*'ı — PDF 365 `min muşannęfâti ʿAlî b. ʿUbeyde er-` ibaresinde kesilir)."
+    },
+    {
+      "gas": "XVII, 85, 210–211, 221 & İçindekiler [PDF 10, 94, 212, 213, 223]",
+      "bolum": "Edebiyat II — Eğitici ve Eğlendirici Edebiyat & İçindekiler",
+      "icerik": "İçindekiler (PDF 10): `el-Vezîr el-Mağribi . 218 [TR]` (= GAS 230–231, gövdesi taramada yok); s. 85: Ebû ‘Ubeyde'nin yazılarından *İhtiyâr* (Şehit Ali 1345/5, vr. 15a–22a); s. 210–211: el-Ma‘arrî'nin kendisine yazdığı *er-Risâle el-İğrîdiyye* ve cevabı *Risâletü'l-Vezîr el-Mağribî ilâ Ebi'l-‘Alâ’ el-Ma‘arrî* (Kahire 127 m; ed. İ. ‘Abbâs 251–255); s. 221: Köprülü 1396'da el-Ma‘arrî ile yazışmaları."
+    },
+    {
+      "gas": "XVII, Şahıs Dizini [PDF 335, 339 / TR 191, 325]",
+      "bolum": "Edebiyat II — XVI & XVII Şahıs Dizini",
+      "icerik": "TR 191 [PDF 335]: `el-Ḥüseyn b. ʿAlî (b. el-Ḥüseyn b. ʿAlî) b. Muḥammed el-Vezîr el-Maġribî`; TR 325 [PDF 339]: `el-Vezîr el-Maġribî bkz. el-Ḥüseyn b. ʿAlî`."
+    },
+    {
+      "gas": "XVII, Kitap Dizini [PDF 383, 393, 397, 398, 401, 405, 420, 440 / TR 308, 300, 384, 387, 391, 288, 426]",
+      "bolum": "Edebiyat II — XVI & XVII Kitap Dizini",
+      "icerik": "PDF 383: `[K.] el-Menşûr (el-Vezîr el-Maġribî) XVI,`; TR 308 [PDF 393]: `ve eyyâmihâ (el-Vezîr el-Maġribî) XVI,`; TR 300 [PDF 397]: `el-Me'sûr fî mülahi'l-hudûr (el-Vezîr el-Maġribî) XVII, 231`; TR 384 [PDF 398]: `[el-Muhît (es-Sâhib b. ‘Abbâd) ile OCR birleşmesi] ...fî el-Münahhal (el-Vezîr el-Maġribî) XVI,`; TR 387 [PDF 401]: `Eş'âr en-nisâʾ (el-Vezîr el-Maġribî) XVI,`; TR 391 [PDF 405]: `(el-Vezîr el-Maġribî) XVI, 377`; TR 288 [PDF 420]: `[el-İmtâ‘ ve'l-mü’ânese ile OCR birleşmesi] K. el-İnâs bi ʿilmi'l-ensâb (el-Vezîr el-Maġribî) XVI, 377`; TR 426 [PDF 440]: `K. İḫtiyâr şi‘ri'l-Buhturî (el-Vezîr el-Maġribî) XVI, 377`."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Tarama sorgusunda doğrudan eşleşme yok; ancak GAS II, 630 ve XVI, 377'de tarihçiliği ve *Müntahab el-Eğânî*'nin Paris'teki iki yazması için GAS I, 382'ye çapraz atıf yapılır"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "ana",
+      "ozet": "Ana Madde (629–630), el-Mütenebbî (#10, s. 489), Ebû Temmâm (s. 555) ve el-Buhtürî (s. 562–563) seçkileri, *Dîvân* fragmanları, adaş kaydı (s. 440–441) ve Dizinler (TR 737, 748, 760)"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "ana",
+      "ozet": "İçindekiler (XI / TR 221), *K. İhtisâr el-Garîb el-musannef* (83–84), *K. el-Munahhal* (132), Ana Madde (245; s. 246 taramada eksik), Ekler *K. el-İlhâk bi'l-İştikâk* (TR 252) ve Dizinler (TR 313, 325, 326)"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "*Edebü'l-havâss* 1. bölümde İmru'ülkays isimli şairler incelemesi (262–263; ed. H. el-Câsir, Riyad 1980, s. 127 vd.) ve Dizinler (TR 334, 349)"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "İçindekiler ('6. Mısır', TR 350) ve Ana Madde (376–377): Şair, sözlükbilimci, tarihçi, Kur'an müfessiri, siyaset/ilâhiyat ve edip profili; #1–8 eserleri (*Edebü'l-havâss*, *Müntahab el-Eğânî*, üç şair seçkisi, *Eş‘âru'n-nisâ’* / *el-Înâs*, *el-Mensûr*, *Fihrist Ziyâdât*'ı)"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "ana",
+      "ozet": "İçindekiler (PDF 10: s. 218 [TR] = GAS 230–231, gövdesi taramada eksik), Ebû ‘Ubeyde'den *İhtiyâr* (85, Şehit Ali 1345/5), el-Ma‘arrî yazışmaları (210–211, 221), *el-Me’sûr fî mülahi'l-hudûr* (231, Dizin TR 300) ve XVI–XVII Şahıs/Kitap Dizinleri"
+    }
+  ]
+}

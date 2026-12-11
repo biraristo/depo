@@ -1,0 +1,481 @@
+{
+  "id": "ibn-hurdazbih",
+  "ad_kisa": "İbn Hurdâzbih",
+  "ad_tam": "Ebü’l-Kāsım Ubeydullah b. Ahmed b. Hurdâzbih",
+  "arapca_ad": "أبو القاسم عبيد الله بن أحمد بن خرداذبه",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "cografya",
+  "donem": "3./9. yüzyıl",
+  "yuzyil_hicri": 3,
+  "dogum": "Muhtemelen 3./9. yüzyılın başı",
+  "vefat": "VII: 275/888 sonrası. XIV: Mu‘temid’in saltanatı sonrasına yerleştirilir.",
+  "sehirler": [
+    "Bağdat (?)"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Bağdat (?)",
+      "bolge": "Irak",
+      "gas": "GAS XIV, TR s. 142, PDF s. 158",
+      "not": "Sezgin bu yeri ihtimal olarak verir."
+    },
+    "olum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS XIV, TR s. 142, PDF s. 158",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "rol": "Abbâsî sarayı ve posta teşkilatı. Şehir biyografik pasajda açıkça belirtilmez.",
+        "donem": "3./9. yüzyıl",
+        "gas": "GAS XIV, TR s. 142, PDF s. 158"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
+        "gas": "GAS XIV, TR s. 142, PDF s. 158"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Coğrafya",
+    "Müzik tarihi",
+    "Edebiyat",
+    "Filoloji"
+  ],
+  "epigraf_ozet": "Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Posta yollarının ve vergi bilgilerinin bir arada tasviri",
+      "deger": "Coğrafya",
+      "ozet": "Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.",
+      "gas": "GAS XIV, TR s. 143, PDF s. 159"
+    },
+    {
+      "baslik": "Hint Okyanusu’nda güzergâh ve mal dolaşımı",
+      "deger": "Coğrafya",
+      "ozet": "Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.",
+      "gas": "GAS XIV, TR s. 144, PDF s. 160"
+    }
+  ],
+  "biyografi": [
+    "Saray hayatına edebiyat ve müzik ilgisiyle katılan İbn Hurdâzbih, Mu‘temid zamanında üst düzey posta görevinde bulundu. Saray kütüphanesinden yararlanabilmesi, ülkeler ve yollar kitabındaki idarî kayıtların niteliğini açıklar. Tüccarlarla kaptanların haberleri ise aynı kitapta deniz yollarının farklı bir kaynaktan anlatılmasını sağlar. (GAS XIV, TR s. 142, PDF s. 158)"
+  ],
+  "ilmi_sahsiyet": [
+    "Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir. Günümüze gelen nüshalar asıl eserin kısaltmaları olarak değerlendirilir. (GAS XIV, TR s. 143, PDF s. 159)",
+    "Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır. Haber kaynağının seyahati müellifin şahsî güzergâhı sayılamaz. (GAS XIV, TR s. 144, PDF s. 160)",
+    "Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur. Tabakātü’l-mugannîn başlığıyla özdeşlik ihtimallidir. (GAS XVII, TR s. 110, PDF s. 124)",
+    "Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir. İçeriğin ne ölçüde filologların yöntemine benzediği bilinmez. (GAS VII, PDF s. 325)",
+    "Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti. Otuz sekiz şarkıcıyı içeren eski bir kaynağın izlenebilmesi bu tanıklığa dayanır. İlk derleyicinin topladığı malzeme ile İbn Hurdâzbih’in nakli ayrı katmanlardır. (GAS II, TR s. 93, PDF s. 109)",
+    "İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder. Coğrafî koordinatları düzenli biçimde vermeyen kitabının veri yapısı menzil menzil yol takibine uygundur. Batlamyus’un şehir sayısı hakkında verdiği rakam, kendi eserinin içerdiği şehir sayısı olarak okunamaz. (GAS XIV, TR s. 148, PDF s. 164)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Posta yollarının ve vergi bilgilerinin bir arada tasviri",
+      "alt_baslik": "Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.",
+      "alan": "İdarî coğrafya",
+      "metin": "Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 143, PDF s. 159 — Sevâd’ın idarî birimlerinden İran platosunun yollarına geçen eser, menzil ve şehirleri vergi istatistikleriyle ilişkilendirir.",
+      "onculler": "Abbâsî posta ve maliye kayıtları.",
+      "ihtiyat_kaydi": "Günümüze gelen nüshalar asıl eserin kısaltmaları olarak değerlendirilir.",
+      "sonraki_etki": "Oxford ve Viyana nüshaları üzerinden neşirler yapılmıştır.",
+      "gas": "GAS XIV, TR s. 143, PDF s. 159"
+    },
+    {
+      "no": 2,
+      "baslik": "Hint Okyanusu’nda güzergâh ve mal dolaşımı",
+      "alt_baslik": "Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.",
+      "alan": "Deniz coğrafyası",
+      "metin": "Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 144, PDF s. 160 — Deniz yolları, demirleme yerleri ve bölgelerin ürünleri tüccarlarla kaptanlardan alınan sözlü haberlerle anlatılır.",
+      "onculler": "Limanlar arası seyrüsefer bilgisi.",
+      "ihtiyat_kaydi": "Haber kaynağının seyahati müellifin şahsî güzergâhı sayılamaz.",
+      "sonraki_etki": "Sezgin bu metni erken Arap deniz coğrafyasının tanıkları arasında inceler.",
+      "gas": "GAS XIV, TR s. 144, PDF s. 160"
+    },
+    {
+      "no": 3,
+      "baslik": "Müzik tarihinin kaynakları",
+      "alt_baslik": "Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur.",
+      "alan": "Müzik tarihi",
+      "metin": "Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XVII, TR s. 110, PDF s. 124 — Lehv ve melâhî kitabından seçmeler ve alıntılar, müzik ve icra çevreleri hakkındaki malzemeyi korur.",
+      "onculler": "Şarkıcı tabakaları ve saray meclisleri geleneği.",
+      "ihtiyat_kaydi": "Tabakātü’l-mugannîn başlığıyla özdeşlik ihtimallidir.",
+      "sonraki_etki": "Maarrî’nin eserinde aynı müellife atfedilen başlık karşılaştırma sağlar.",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 4,
+      "baslik": "Envâ literatürüne katkı",
+      "alt_baslik": "Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir.",
+      "alan": "Envâ",
+      "metin": "Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VII, PDF s. 325 — Yıldızların doğuş ve batışlarıyla ilişkilendirilen mevsim bilgisini konu alan bir kitap kaydedilir.",
+      "onculler": "Envâ konusundaki filolojik çalışmalar.",
+      "ihtiyat_kaydi": "İçeriğin ne ölçüde filologların yöntemine benzediği bilinmez.",
+      "sonraki_etki": "Fihrist, eserin adını korur.",
+      "gas": "GAS VII, PDF s. 325"
+    },
+    {
+      "no": 5,
+      "baslik": "Erken şarkıcı biyografilerinin aktarılması",
+      "alt_baslik": "Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti.",
+      "alan": "Müzik tarihi",
+      "metin": "Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti. Otuz sekiz şarkıcıyı içeren eski bir kaynağın izlenebilmesi bu tanıklığa dayanır.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS II, TR s. 93, PDF s. 109 — Yûnus el-Kâtib’in şarkıcılar ve şarkıları hakkındaki derlemesinin kapsamına tanıklık etti.",
+      "onculler": "Yûnus el-Kâtib’in kayıp şarkı mecmuası.",
+      "ihtiyat_kaydi": "İlk derleyicinin topladığı malzeme ile İbn Hurdâzbih’in nakli ayrı katmanlardır.",
+      "sonraki_etki": "Sezgin, Lehv ve melâhî’den seçmelerin 41. sayfasına dayanır.",
+      "gas": "GAS II, TR s. 93, PDF s. 109"
+    },
+    {
+      "no": 6,
+      "baslik": "Mesafelerin posta güzergâhları üzerinden verilmesi",
+      "alt_baslik": "İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder.",
+      "alan": "Ulaşım coğrafyası",
+      "metin": "İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder. Coğrafî koordinatları düzenli biçimde vermeyen kitabının veri yapısı menzil menzil yol takibine uygundur.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 148, PDF s. 164 — İbn Hurdâzbih şehirler arası uzaklıkları mil ve fersahla kaydeder.",
+      "onculler": "Kendi beyanına göre çevirdiği Batlamyus ile Abbâsî yol ve posta kayıtları.",
+      "ihtiyat_kaydi": "Batlamyus’un şehir sayısı hakkında verdiği rakam, kendi eserinin içerdiği şehir sayısı olarak okunamaz.",
+      "sonraki_etki": "Sezgin bu tercihi yollar ve ülkeler literatürünün amaçlarıyla ilişkilendirir.",
+      "gas": "GAS XIV, TR s. 148, PDF s. 164"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [
+    {
+      "baslik": "el-Mesâlik ve’l-memâlik",
+      "kod": "Oxford, Bodl., Hunt. 433",
+      "yazma": "Oxford, Bodl., Hunt. 433",
+      "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
+      "gas": "GAS XIV, TR s. 150, PDF s. 166"
+    }
+  ],
+  "iliskiler": [],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Kitâb en-Nüdemâ' ve'l-cülesâ'",
+      "alan": "Edebiyat ve müzik",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm tarafından zikredilmiştir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 2,
+      "ad": "Kitâb eş-Şerâb",
+      "alan": "Edebiyat ve müzik",
+      "statu": "Kayıp",
+      "ozet": "a.g.e",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 3,
+      "ad": "el-Lehv ve’l-melâhî",
+      "alan": "Edebiyat ve müzik",
+      "statu": "İktibas",
+      "ozet": "K. el-Lehv ve'l-melâhi, İbnü'n-Nedîm tarafından zikredilmiştir; muhtemelen el-Maʿarrî'nin R. el-Ġufrân adlı eserde bahsettiği Ṭabakâtü'lmuğannin'i ile aynıdır. Aralarından bir seçme ve sayısız alıntılar kaynaklardan bilinmektedir. Anlaşıldığı kadarıyla Ebü'l-Ferec bunu doğrudan iki yerde belirtmektedir (Eğânî I, 36, V, 156), ancak İbn Hurdâzbih hakkındaki hükmü olumlu değildir. Diğer dolaylı alıntılar muhtemelen ʿAlî b. ʿAbdülazîz [116] el-Kâtib'in bir monografisi aracılığıyla K. el-Eğâni adlı esere girmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 4,
+      "ad": "Edebü's-semâʾ",
+      "alan": "Edebiyat ve müzik",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm tarafından zikredilmiştir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 5,
+      "ad": "Kitâb eṭ-Ṭabîh",
+      "alan": "Edebiyat ve müzik",
+      "statu": "Kayıp",
+      "ozet": "a.g.e",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 6,
+      "ad": "Cemheretü’l-Fürs ve’n-nevâfir",
+      "alan": "Filoloji",
+      "statu": "Kayıp",
+      "ozet": "K. Cemheratü ʿl-fürs ve'n-nevâfir, İbnü'n-Nedîm tarafından s. 149'da belirtilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "no": 7,
+      "ad": "el-Mesâlik ve’l-memâlik",
+      "alan": "Coğrafya",
+      "statu": "Mevcut",
+      "ozet": "K. el-Mesälik ve'l-memalik, Yollar ve ülkeler kitabi; Yazmalar: Oxford, Bodl., Hunt. 433 (özet, 82 vd., Hicri 631, bkz. Uri No. 993, s. 216), a.g.e., Bodl. 306 (parça, s. 125-129, Hicri 977, bkz. Nicoll, s. 232), Viyana, Mixt. 783 (77 vd., Hicri 7. yy.'den önce, bkz. Kat. Neuerwerbungen I, 197, No. 2403). ilk iki yazmaya dayanarak yayıncı C. Barbier de Meynard Fransizca tercü.: Le Livre des Routes et des Provinces, par Ibn-Khordadbeh, Journal Asiatique (Paris) 6e série, 5/1865/5-127, 227-296, 446-532 (Tekrar basım, İslamic Geography, Cilt 29, s. 1-280); ilk üç yazmaya dayanarak Fransızca tercü. ve yayın. M. J. de Goeje, Leiden 1889 (Tekrar basım İslamic Geography, Cilt 39); Arapça metinden özet yayınci: M. J. de Goeje, Selections from Arabic Geographical Literature, Leiden 1907, s. 16-22.",
+      "nushalar": [
+        "Oxford, Bodl., Hunt. 433",
+        "Viyana, Mixt. 783"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 150, PDF s. 166"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâbü’l-Envâ",
+      "alan": "Envâ",
+      "statu": "Kayıp",
+      "ozet": "Coğrafyacı Ebü'l-Ḳâsim ʿUbeydullâh b. ʿAbdullâh b. Hurdâzbih (ö. 275/888'den sonra) İbnü'n-Nedîm'in (s. 149) verdiği bilgiye göre bir K. el-Enva yı kaleme aldı. Müellifin bu eserde konuyu filologların tarzında ele aldığını tahmin etmek mümkün, çünkü diğer eserlerinde (bkz. GAS VIII) onların geleneğine bağlı kaldığı anlaşılıyor. Ayrıca betimleyici coğrafya kitabında, yani K. el-Mesâlik ve'l-memâlik'te belli ülkelerdeki yağmur durumları hakkında ara ara bilgi veriyor (bununla ilişkili açıklamalara el-Bîrînî Chronologie s. 245'te işaret ediyor).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, PDF s. 325"
+    },
+    {
+      "no": 9,
+      "ad": "Batlamyus’un coğrafyasının Arapça tercümesi",
+      "alan": "Coğrafya",
+      "statu": "Tercüme",
+      "ozet": "İbn Hurdâzbih'in kendi ifadesiyle' Batlamyus'u Arapça'ya tercüme etmiş olmasına, ayrıca halife Meʾmûn coğrafyasını da şüphesiz iyi tanımasına rağmen matematiksel coğratyayı hiç dikkate almaması koordinatları gözardı etmesi ve mesafeleri fersah ve mille vermesi gerçeği ancak seyahat rotaları ve ülkeler kitapları geleneğine? bağlı kalmasıyla açıklanabilir. Görünüşe göre sorumlu olduğu posta teşkilatının ona sağladığı malumatı ve dönemin artan bilgisini bir kitapta toplamak için vazifelendirilmiştir. Eserinin bir yerinde? Batlamyus'un ʿdöneminde ismen bilinen şehir sayısını 4200' olarak vermiştir iddiasında bulunması bu tahminimizi izale etmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 148, PDF s. 164"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Oxford",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Oxford, Bodl., Hunt. 433"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "el-Lehv ve’l-melâhî",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "K. el-Lehv ve'l-melâhi, İbnü'n-Nedîm tarafından zikredilmiştir; muhtemelen el-Maʿarrî'nin R. el-Ġufrân adlı eserde bahsettiği Ṭabakâtü'lmuğannin'i ile aynıdır. Aralarından bir seçme ve sayısız alıntılar kaynaklardan bilinmektedir. Anlaşıldığı kadarıyla Ebü'l-Ferec bunu doğrudan iki yerde belirtmektedir (Eğânî I, 36, V, 156), ancak İbn Hurdâzbih hakkındaki hükmü olumlu değildir. Diğer dolaylı alıntılar muhtemelen ʿAlî b. ʿAbdülazîz [116] el-Kâtib'in bir monografisi aracılığıyla K. el-Eğâni adlı esere girmiştir.",
+        "gas": "GAS XVII, TR s. 110, PDF s. 124"
+      }
+    ],
+    "nesir_tercume": [],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Posta yollarının ve vergi bilgilerinin bir arada tasviri",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Günümüze gelen nüshalar asıl eserin kısaltmaları olarak değerlendirilir.",
+      "gas": "GAS XIV, TR s. 143, PDF s. 159"
+    },
+    {
+      "baslik": "Hint Okyanusu’nda güzergâh ve mal dolaşımı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Haber kaynağının seyahati müellifin şahsî güzergâhı sayılamaz.",
+      "gas": "GAS XIV, TR s. 144, PDF s. 160"
+    },
+    {
+      "baslik": "Müzik tarihinin kaynakları",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Tabakātü’l-mugannîn başlığıyla özdeşlik ihtimallidir.",
+      "gas": "GAS XVII, TR s. 110, PDF s. 124"
+    },
+    {
+      "baslik": "Envâ literatürüne katkı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "İçeriğin ne ölçüde filologların yöntemine benzediği bilinmez.",
+      "gas": "GAS VII, PDF s. 325"
+    },
+    {
+      "baslik": "Erken şarkıcı biyografilerinin aktarılması",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "İlk derleyicinin topladığı malzeme ile İbn Hurdâzbih’in nakli ayrı katmanlardır.",
+      "gas": "GAS II, TR s. 93, PDF s. 109"
+    },
+    {
+      "baslik": "Mesafelerin posta güzergâhları üzerinden verilmesi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Batlamyus’un şehir sayısı hakkında verdiği rakam, kendi eserinin içerdiği şehir sayısı olarak okunamaz.",
+      "gas": "GAS XIV, TR s. 148, PDF s. 164"
+    },
+    {
+      "baslik": "Baba adının tashihi",
+      "tur": "Ciltler arası düzeltme",
+      "ozet": "XIV. ciltte Sezgin, VII. ciltteki Abdullah kaydını Ahmed olarak düzeltir.",
+      "gas": "GAS XIV, TR s. 142, PDF s. 158"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS XVII, TR s. 110, PDF s. 124",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. en-Nüdemâ' ve'l-cülesâ' · K. eş-Şerâb · el-Lehv ve’l-melâhî · Edebü's-semâʾ · K. eṭ-Ṭabîh · Cemheretü’l-Fürs ve’n-nevâfir · Müzik tarihinin kaynakları"
+    },
+    {
+      "gas": "GAS XIV, TR s. 150, PDF s. 166",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "el-Mesâlik ve’l-memâlik"
+    },
+    {
+      "gas": "GAS VII, PDF s. 325",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Kitâbü’l-Envâ · Envâ literatürüne katkı"
+    },
+    {
+      "gas": "GAS XIV, TR s. 148, PDF s. 164",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Batlamyus’un coğrafyasının Arapça tercümesi · Mesafelerin posta güzergâhları üzerinden verilmesi"
+    },
+    {
+      "gas": "GAS XIV, TR s. 143, PDF s. 159",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Posta yollarının ve vergi bilgilerinin bir arada tasviri"
+    },
+    {
+      "gas": "GAS XIV, TR s. 144, PDF s. 160",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Hint Okyanusu’nda güzergâh ve mal dolaşımı"
+    },
+    {
+      "gas": "GAS II, TR s. 93, PDF s. 109",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Erken şarkıcı biyografilerinin aktarılması"
+    },
+    {
+      "gas": "GAS XIV, TR s. 142, PDF s. 158",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Biyografi"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Erken şarkıcı biyografilerinin aktarılması"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Kitâbü’l-Envâ, Envâ literatürüne katkı"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "el-Mesâlik ve’l-memâlik, Batlamyus’un coğrafyasının Arapça tercümesi, Mesafelerin posta güzergâhları üzerinden verilmesi, Posta yollarının ve vergi bilgilerinin bir arada tasviri, Hint Okyanusu’nda güzergâh ve mal dolaşımı, Biyografi"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "K. en-Nüdemâ' ve'l-cülesâ', K. eş-Şerâb, el-Lehv ve’l-melâhî, Edebü's-semâʾ, K. eṭ-Ṭabîh, Cemheretü’l-Fürs ve’n-nevâfir, Müzik tarihinin kaynakları"
+    }
+  ]
+}

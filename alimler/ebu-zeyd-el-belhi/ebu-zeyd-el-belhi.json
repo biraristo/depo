@@ -1,0 +1,749 @@
+{
+  "id": "ebu-zeyd-el-belhi",
+  "ad_kisa": "Ebû Zeyd el-Belhî",
+  "ad_tam": "Ebû Zeyd Ahmed b. Sehl el-Belhî",
+  "arapca_ad": "أبو زيد أحمد بن سهل البلخي",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı",
+  "yuzyil_hicri": 4,
+  "dogum": "236/850",
+  "vefat": "322/934",
+  "sehirler": [
+    "Belh",
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Belh",
+      "bolge": "Horasan",
+      "gas": "GAS XIV, TR s. 173, PDF s. 189",
+      "not": "Biyografik kayıtta belirtilir."
+    },
+    "olum_yeri": {
+      "sehir": "Belh",
+      "bolge": "Horasan",
+      "gas": "GAS XIV, TR s. 173, PDF s. 189",
+      "not": "Biyografik kayıtta belirtilir."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Belh",
+        "bolge": "Horasan",
+        "rol": "Biyografide belirtilen faaliyet merkezi.",
+        "donem": "3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı",
+        "gas": "GAS XIV, TR s. 173, PDF s. 189"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Biyografide belirtilen faaliyet merkezi.",
+        "donem": "3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı",
+        "gas": "GAS XIV, TR s. 173, PDF s. 189"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Belh",
+        "bolge": "Horasan",
+        "aciklama": "Biyografide bildirilen güzergâh.",
+        "gas": "GAS XIV, TR s. 173, PDF s. 189"
+      },
+      {
+        "sira": 2,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Biyografide bildirilen güzergâh.",
+        "gas": "GAS XIV, TR s. 173, PDF s. 189"
+      },
+      {
+        "sira": 3,
+        "sehir": "Belh",
+        "bolge": "Horasan",
+        "aciklama": "Biyografide bildirilen güzergâh.",
+        "gas": "GAS XIV, TR s. 173, PDF s. 189"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Coğrafya",
+    "Tıp",
+    "Tabiat felsefesi",
+    "Filoloji",
+    "Edebiyat"
+  ],
+  "epigraf_ozet": "Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Beden sağlığı ile ruh sağlığını birlikte incelemek",
+      "deger": "Coğrafya",
+      "ozet": "Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir.",
+      "gas": "GAS III, TR s. 240, PDF s. 262"
+    },
+    {
+      "baslik": "Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek",
+      "deger": "Coğrafya",
+      "ozet": "Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir. Harita ile açıklayıcı metnin ilişkisi bu geleneğin tarihini anlamada belirleyicidir.",
+      "gas": "GAS XIV, TR s. 174, PDF s. 190"
+    }
+  ],
+  "biyografi": [
+    "Belh’te doğdu, Bağdat’ta Kindî’nin yanında öğrenim gördü. Horasan’a dönerek Belh’te yaşadı. Sezgin çeşitli bilimlerde yetmişe yakın kitap kaleme aldığını bildirir. Bu sayının karşılığı bugün elde bulunan yetmiş yazma değildir. Coğrafya kitabı uyarlamalar aracılığıyla, beden ve ruh sağlığı kitabı ise doğrudan yazmalarla izlenir. (GAS XIV, TR s. 173, PDF s. 189)",
+    "Sezgin, kendi döneminin hemen her bilim dalına yayılan yetmişe yakın kitabından söz eder. Toplam tahmin, adı tespit edilen eserlerin tekil sayımından farklıdır. GAS XIV, TR s. 173, PDF s. 189"
+  ],
+  "ilmi_sahsiyet": [
+    "Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir. Metne güncel klinik tanılar eklenemez. (GAS III, TR s. 240, PDF s. 262)",
+    "Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir. Harita ile açıklayıcı metnin ilişkisi bu geleneğin tarihini anlamada belirleyicidir. Asıl metin elde değildir. Sonraki uyarlamaların her ayrıntısı Belhî’ye ait sayılamaz. (GAS XIV, TR s. 174, PDF s. 190)",
+    "Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı. Kur’an’ın nazmı ile anlaşılması güç kelimeler için de birbirinden farklı eserler yazdı. Başlıkların çoğu bibliyografik tanıklıktan bilinir. (GAS IX, TR s. 173, PDF s. 189)",
+    "Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir. Adları kaydedilen metinler için bağımsız nüsha bulunduğu varsayılamaz. (GAS XVI, TR s. 410, PDF s. 434)",
+    "Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir. Bir arada ele alındıklarında bu haritalar bir dünya tasviri oluşturur. Belhî’nin özgün harita nüshası elde değildir. (GAS XIV, TR s. 174, PDF s. 190)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Beden sağlığı ile ruh sağlığını birlikte incelemek",
+      "alt_baslik": "Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır.",
+      "alan": "Tıp ve ahlâk",
+      "metin": "Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır. Eserin iki makalesinin bilinmesi ve birden fazla yazması, bu ilişkinin yalnız başlıktan çıkarılmadığını gösterir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 240, PDF s. 262 — Mesâlihu’l-ebdân ve’l-enfüs, sağlığı koruma ile ahlâk konularını birlikte tartışır.",
+      "onculler": "Tedbîrü’l-beden ve ahlâk literatürleri.",
+      "ihtiyat_kaydi": "Metne güncel klinik tanılar eklenemez.",
+      "sonraki_etki": "Yâkūt iki makaleyi bildirir. Ayasofya’da iki yazma kaydedilir.",
+      "gas": "GAS III, TR s. 240, PDF s. 262"
+    },
+    {
+      "no": 2,
+      "baslik": "Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek",
+      "alt_baslik": "Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir.",
+      "alan": "Ekonomik coğrafya",
+      "metin": "Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir. Harita ile açıklayıcı metnin ilişkisi bu geleneğin tarihini anlamada belirleyicidir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 174, PDF s. 190 — Horasan arşivlerine erişim, İran’ın ekonomik coğrafyasına ilişkin verilerin temelidir.",
+      "onculler": "Harita açıklamaları ve bölge kayıtları.",
+      "ihtiyat_kaydi": "Asıl metin elde değildir. Sonraki uyarlamaların her ayrıntısı Belhî’ye ait sayılamaz.",
+      "sonraki_etki": "İstahrî ve İbn Havkal’ın düzenlemeleri bu çizgiyi sürdürür.",
+      "gas": "GAS XIV, TR s. 174, PDF s. 190"
+    },
+    {
+      "no": 3,
+      "baslik": "Kur’an nazmı, garîb lafızlar ve dil tasnifi",
+      "alt_baslik": "Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı.",
+      "alan": "Filoloji",
+      "metin": "Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı. Kur’an’ın nazmı ile anlaşılması güç kelimeler için de birbirinden farklı eserler yazdı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS IX, TR s. 173, PDF s. 189 — Nahiv, masdarlar, adlar ve künyelere ayrı çalışmalar ayırdı.",
+      "onculler": "Dil ve tefsir literatürleri.",
+      "ihtiyat_kaydi": "Başlıkların çoğu bibliyografik tanıklıktan bilinir.",
+      "sonraki_etki": "Ebû Hayyân’ın değerlendirmeleri ve alıntıları belirli eserleri belgelendirir.",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 4,
+      "baslik": "Yazı ve şiir sanatını konu alan nesir külliyatı",
+      "alt_baslik": "Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir.",
+      "alan": "Edebiyat",
+      "metin": "Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XVI, TR s. 410, PDF s. 434 — Kâtiplik, şiir ve sorulara cevaplar için kaleme alınan kitaplar, resmî yazı ile edebî üslubu birlikte inceleme imkânı verir.",
+      "onculler": "Kâtiplik ve edebî risale geleneği.",
+      "ihtiyat_kaydi": "Adları kaydedilen metinler için bağımsız nüsha bulunduğu varsayılamaz.",
+      "sonraki_etki": "İbnü’n-Nedîm ile Yâkūt eser listelerini aktarır.",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 5,
+      "baslik": "Yirmi bölge haritasının bir bütün olarak tasarlanması",
+      "alt_baslik": "Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir.",
+      "alan": "Haritacılık",
+      "metin": "Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir. Bir arada ele alındıklarında bu haritalar bir dünya tasviri oluşturur.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 174, PDF s. 190 — Sezgin, on üç İran bölgesiyle Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak’ı kapsayan yirmi haritanın Belhî’nin atlasına dayandığını belirtir.",
+      "onculler": "Bölgesel haritalar ve bunlara eşlik eden coğrafya açıklamaları.",
+      "ihtiyat_kaydi": "Belhî’nin özgün harita nüshası elde değildir.",
+      "sonraki_etki": "İstahrî ve İbn Havkal uyarlamaları geleneği sonraki yüzyıllara aktarmıştır.",
+      "gas": "GAS XIV, TR s. 174, PDF s. 190"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [
+    {
+      "baslik": "Mesâlihu’l-ebdân ve’l-enfüs",
+      "kod": "Ayasofya 3740",
+      "yazma": "Ayasofya 3740",
+      "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
+      "gas": "GAS III, TR s. 240, PDF s. 262"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "el-kindi",
+      "ad": "el-Kindî",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Öğrenim",
+      "ozet": "Bağdat’ta [[el-kindi|el-Kindî]]’nin yanında öğrenim gördü.",
+      "gas": "GAS XIV, TR s. 173, PDF s. 189"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Mesâlihu’l-ebdân ve’l-enfüs",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Meşâlihu'l-ebdân ve'l-enfüs, Ayasofya 3740 (140 vr., h. 9. yy.), a.y. 3741 (181 vr., h. 884).'",
+      "nushalar": [
+        "Ayasofya 3740"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 240, PDF s. 262"
+    },
+    {
+      "no": 2,
+      "ad": "Suverü’l-ekālîm (Sûretü’l-arz)",
+      "alan": "Coğrafya",
+      "statu": "İktibas",
+      "ozet": "Müstakil metni elde değildir. Makdisî ve Yâkūt’un iktibasları ile İstahrî ve İbn Havkal’ın uyarlamaları tanıklık eder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 174, PDF s. 190"
+    },
+    {
+      "no": 3,
+      "ad": "Kitâb Tefsîr şuvar kitâbi's-Semâ' ve'l-âlem li-Ebî Caʿfer el-Ḫâzin",
+      "alan": "Astronomi ve matematik",
+      "statu": "Kayıp",
+      "ozet": "gökyüzünün kitabı ve Ebû Caʿfer el-Ḫâzin'in dünyası hakkında yorum, İbnü'n-Nedîm tarafından belirtilmiştir 138, ve Yâḳût, İrşâd I, 143",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 164, PDF s. 180"
+    },
+    {
+      "no": 4,
+      "ad": "Kitâb Fadîlet ʿulûmi'r-riyâdiyât",
+      "alan": "Astronomi ve matematik",
+      "statu": "Kayıp",
+      "ozet": "matematik bilimlerinin (astronomi dahil) mükemmeliği hakkında, İbnü'n-Nedîm ve Yâḳût tarafından bahsedilmiştir",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 164, PDF s. 180"
+    },
+    {
+      "no": 5,
+      "ad": "Kitâb en-Nahv ve't-taṣrîf",
+      "alan": "Dil",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 6,
+      "ad": "Kitâb el-Meṣâdir",
+      "alan": "Dil",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 7,
+      "ad": "Kitâb el-Esmâʾ ve'l-künâ ve'lelkāb",
+      "alan": "Dil",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâb Esâmi'l-eşyâ",
+      "alan": "Dil",
+      "statu": "Kayıp",
+      "ozet": "'",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 9,
+      "ad": "Kitâb el-Muḫtaṣar fi'l-luga",
+      "alan": "Dil",
+      "statu": "İktibas",
+      "ozet": "K. Muḫtaṣar fi'ilmi'l-ʿarabiyye başlığıyla Ebû Ḥayyân el-Endelüsî tarafından alıntılanmıştır: Teẕkiretü'n-nühât, 2. bölüm (bkz. yk., s. 26), s. 34, 461",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 10,
+      "ad": "Kitâb Nazmi'l-Ḳurʾân",
+      "alan": "Kur’an filolojisi",
+      "statu": "Kayıp",
+      "ozet": "Ebû Ḥayyân tarafından alanında yazılmış en iyi kitap olarak belirtilmiştir (bkz. Beşâ'ir II, 378-379; Yâküt, a.g.y., 148)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 11,
+      "ad": "Kitâb Mâ uğlika min garîbi'l-Ḳurʾân",
+      "alan": "Kur’an filolojisi",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 12,
+      "ad": "Kitâb fienne sûreti'l-Hamd tenûbü ʿan cemî i'l-Ḳurʾân",
+      "alan": "Kur’an filolojisi",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 13,
+      "ad": "Kitâb Tefsiri'l-Fâtiha ve'l-hurûfi'l-mukaṭṭa' afi evâ'ili's-süver",
+      "alan": "Kur’an filolojisi",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 14,
+      "ad": "Kitâb el-Bahs ʿanit-te'vîlât",
+      "alan": "Kur’an filolojisi",
+      "statu": "Kayıp",
+      "ozet": "eşsiz bir eser olarak tanımlanmıştır (bkz. Yâküt, a.g.y., 149)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 15,
+      "ad": "Kitâb Kavâri i'l-Ḳurʾân",
+      "alan": "Kur’an filolojisi",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "no": 16,
+      "ad": "Kitâb Faḍl ṣınâ at el-kitâbe",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 17,
+      "ad": "Şınâ ʿatü'ş-şiʿr",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 18,
+      "ad": "Kitâb el-Füttâk ve'n-nüssâk",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 19,
+      "ad": "Kitâb en-Nevâdir (fi fünûn şettâ)",
+      "alan": "Edebiyat",
+      "statu": "Şüpheli",
+      "ozet": "Sezgin, eser adını Belhî’ye bağlayan fihristleri, Taşkent’teki on bölümlük yazmayla karşılaştırır. Yazma Ahmed b. Sehl el-Kâtib adını verir. İki metnin özdeşliği ihtimallidir.",
+      "nushalar": [
+        "Taşkent 2213/17 (muhtemel tanık)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 20,
+      "ad": "Kitâb Ecvibet ehl Fâris",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 21,
+      "ad": "Kitâb Ecvibet Ebî ʿAlî b. Muḥtâc (?)",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 22,
+      "ad": "Kitâb Ecvibet Ebî İsḥâḳ el-Müʾeddib",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 23,
+      "ad": "Kitâb Ecvibet mesâʾil Ebi'l-Faḍl es-Sükkerî",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 24,
+      "ad": "Kitâb Cevâb risâlet Ebî ʿAlî b. el-Münîr ez-Ziyâdî",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 25,
+      "ad": "Kitâb Münyetü'l-kuütâb",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "no": 26,
+      "ad": "Kitâb er-Risâle es-sâlife ile'l-'âtib",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 27,
+      "ad": "Risâle fî Medhi'l-varaka",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 28,
+      "ad": "Kitâb Şavlecân el-ketebe",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 29,
+      "ad": "Kitâb el-Kurûd",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 30,
+      "ad": "Kitâb Nisârât kelâmihî",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 31,
+      "ad": "Kitâb Rusûm el-kütüb",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 32,
+      "ad": "Kitâb ilâ Ebî Bekr b. el-Müstenîr fî zemmihi'lmu allimîn ve'l-Verrâkîn",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 33,
+      "ad": "Kitâb İḫtiyârât es-siyer",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 34,
+      "ad": "Kitâb Fadîlet ʿilmi'l-aḫbâr",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, TR s. 411, PDF s. 435"
+    },
+    {
+      "no": 35,
+      "ad": "Mâ yesıhhu min ahkâmi’n-nücûm",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "VII. cildin eser dizininde Belhî adına kaydedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 405, PDF s. 425"
+    }
+  ],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "Suverü’l-ekālîm (Sûretü’l-arz)",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "Müstakil metni elde değildir. Makdisî ve Yâkūt’un iktibasları ile İstahrî ve İbn Havkal’ın uyarlamaları tanıklık eder.",
+        "gas": "GAS XIV, TR s. 174, PDF s. 190"
+      },
+      {
+        "eser": "K. el-Muḫtaṣar fi'l-luga",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "K. Muḫtaṣar fi'ilmi'l-ʿarabiyye başlığıyla Ebû Ḥayyân el-Endelüsî tarafından alıntılanmıştır: Teẕkiretü'n-nühât, 2. bölüm (bkz. yk., s. 26), s. 34, 461",
+        "gas": "GAS IX, TR s. 173, PDF s. 189"
+      }
+    ],
+    "nesir_tercume": [],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Beden sağlığı ile ruh sağlığını birlikte incelemek",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Metne güncel klinik tanılar eklenemez.",
+      "gas": "GAS III, TR s. 240, PDF s. 262"
+    },
+    {
+      "baslik": "Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Asıl metin elde değildir. Sonraki uyarlamaların her ayrıntısı Belhî’ye ait sayılamaz.",
+      "gas": "GAS XIV, TR s. 174, PDF s. 190"
+    },
+    {
+      "baslik": "Kur’an nazmı, garîb lafızlar ve dil tasnifi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Başlıkların çoğu bibliyografik tanıklıktan bilinir.",
+      "gas": "GAS IX, TR s. 173, PDF s. 189"
+    },
+    {
+      "baslik": "Yazı ve şiir sanatını konu alan nesir külliyatı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Adları kaydedilen metinler için bağımsız nüsha bulunduğu varsayılamaz.",
+      "gas": "GAS XVI, TR s. 410, PDF s. 434"
+    },
+    {
+      "baslik": "Yirmi bölge haritasının bir bütün olarak tasarlanması",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Belhî’nin özgün harita nüshası elde değildir.",
+      "gas": "GAS XIV, TR s. 174, PDF s. 190"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS III, TR s. 240, PDF s. 262",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Mesâlihu’l-ebdân ve’l-enfüs · Beden sağlığı ile ruh sağlığını birlikte incelemek"
+    },
+    {
+      "gas": "GAS XIV, TR s. 174, PDF s. 190",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Suverü’l-ekālîm (Sûretü’l-arz) · Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek · Yirmi bölge haritasının bir bütün olarak tasarlanması"
+    },
+    {
+      "gas": "GAS VI, TR s. 164, PDF s. 180",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. Tefsîr şuvar kitâbi's-Semâ' ve'l-âlem li-Ebî Caʿfer el-Ḫâzin · K. Fadîlet ʿulûmi'r-riyâdiyât"
+    },
+    {
+      "gas": "GAS IX, TR s. 173, PDF s. 189",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. en-Nahv ve't-taṣrîf · K. el-Meṣâdir · K. el-Esmâʾ ve'l-künâ ve'lelkāb · K. Esâmi'l-eşyâ · K. el-Muḫtaṣar fi'l-luga · K. Nazmi'l-Ḳurʾân · K. Mâ uğlika min garîbi'l-Ḳurʾân · K. fienne sûreti'l-Hamd tenûbü ʿan cemî i'l-Ḳurʾân · K. Tefsiri'l-Fâtiha ve'l-hurûfi'l-mukaṭṭa' afi evâ'ili's-süver · K. el-Bahs ʿanit-te'vîlât · K. Kavâri i'l-Ḳurʾân · Kur’an nazmı, garîb lafızlar ve dil tasnifi"
+    },
+    {
+      "gas": "GAS XVI, TR s. 410, PDF s. 434",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. Faḍl ṣınâ at el-kitâbe · Şınâ ʿatü'ş-şiʿr · K. el-Füttâk ve'n-nüssâk · K. en-Nevâdir (fi fünûn şettâ) · K. Ecvibet ehl Fâris · K. Ecvibet Ebî ʿAlî b. Muḥtâc (?) · K. Ecvibet Ebî İsḥâḳ el-Müʾeddib · K. Ecvibet mesâʾil Ebi'l-Faḍl es-Sükkerî · K. Cevâb risâlet Ebî ʿAlî b. el-Münîr ez-Ziyâdî · K. Münyetü'l-kuütâb · Yazı ve şiir sanatını konu alan nesir külliyatı"
+    },
+    {
+      "gas": "GAS XVI, TR s. 411, PDF s. 435",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. er-Risâle es-sâlife ile'l-'âtib · R. fî Medhi'l-varaka · K. Şavlecân el-ketebe · K. el-Kurûd · K. Nisârât kelâmihî · K. Rusûm el-kütüb · K. ilâ Ebî Bekr b. el-Müstenîr fî zemmihi'lmu allimîn ve'l-Verrâkîn · K. İḫtiyârât es-siyer · K. Fadîlet ʿilmi'l-aḫbâr"
+    },
+    {
+      "gas": "GAS VII, TR s. 405, PDF s. 425",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Mâ yesıhhu min ahkâmi’n-nücûm"
+    },
+    {
+      "gas": "GAS XIV, TR s. 173, PDF s. 189",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Biyografi"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "var",
+      "ozet": "Mesâlihu’l-ebdân ve’l-enfüs, Beden sağlığı ile ruh sağlığını birlikte incelemek"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "K. Tefsîr şuvar kitâbi's-Semâ' ve'l-âlem li-Ebî Caʿfer el-Ḫâzin, K. Fadîlet ʿulûmi'r-riyâdiyât"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Mâ yesıhhu min ahkâmi’n-nücûm"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "K. en-Nahv ve't-taṣrîf, K. el-Meṣâdir, K. el-Esmâʾ ve'l-künâ ve'lelkāb, K. Esâmi'l-eşyâ, K. el-Muḫtaṣar fi'l-luga, K. Nazmi'l-Ḳurʾân, K. Mâ uğlika min garîbi'l-Ḳurʾân, K. fienne sûreti'l-Hamd tenûbü ʿan cemî i'l-Ḳurʾân, K. Tefsiri'l-Fâtiha ve'l-hurûfi'l-mukaṭṭa' afi evâ'ili's-süver, K. el-Bahs ʿanit-te'vîlât, K. Kavâri i'l-Ḳurʾân, Kur’an nazmı, garîb lafızlar ve dil tasnifi"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "Suverü’l-ekālîm (Sûretü’l-arz), Bölge haritalarıyla ekonomik coğrafyayı ilişkilendirmek, Yirmi bölge haritasının bir bütün olarak tasarlanması, Biyografi"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "var",
+      "ozet": "K. Faḍl ṣınâ at el-kitâbe, Şınâ ʿatü'ş-şiʿr, K. el-Füttâk ve'n-nüssâk, K. en-Nevâdir (fi fünûn şettâ), K. Ecvibet ehl Fâris, K. Ecvibet Ebî ʿAlî b. Muḥtâc (?), K. Ecvibet Ebî İsḥâḳ el-Müʾeddib, K. Ecvibet mesâʾil Ebi'l-Faḍl es-Sükkerî, K. Cevâb risâlet Ebî ʿAlî b. el-Münîr ez-Ziyâdî, K. Münyetü'l-kuütâb, Yazı ve şiir sanatını konu alan nesir külliyatı, K. er-Risâle es-sâlife ile'l-'âtib, R. fî Medhi'l-varaka, K. Şavlecân el-ketebe, K. el-Kurûd, K. Nisârât kelâmihî, K. Rusûm el-kütüb, K. ilâ Ebî Bekr b. el-Müstenîr fî zemmihi'lmu allimîn ve'l-Verrâkîn, K. İḫtiyârât es-siyer, K. Fadîlet ʿilmi'l-aḫbâr"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    }
+  ]
+}

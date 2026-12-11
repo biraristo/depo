@@ -1,0 +1,2503 @@
+{
+  "id": "ibnul-heysem",
+  "ad_kisa": "İbnü’l-Heysem",
+  "ad_tam": "Ebû Alî el-Hasan b. el-Hasan İbnü’l-Heysem",
+  "arapca_ad": "أبو علي الحسن بن الحسن بن الهيثم",
+  "lakaplar": [],
+  "bati_adlari": [
+    "Alhazen"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "4./10. yüzyılın ikinci yarısı – 5./11. yüzyılın ilk yarısı",
+  "yuzyil_hicri": "4–5",
+  "dogum": "Yaklaşık 354/965, Basra (GAS V, 358).",
+  "vefat": "Kahire, yaklaşık 432/1041. Astronomi cildinde bu tarihten kısa süre sonra denir (V, TR s. 319 ve VI, TR s. 216).",
+  "sehirler": [
+    "Basra",
+    "Kahire"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Basra",
+      "bolge": "Irak",
+      "gas": "GAS V, 358",
+      "not": "Yaklaşık 354/965."
+    },
+    "olum_yeri": {
+      "sehir": "Kahire",
+      "bolge": "Mısır",
+      "gas": "GAS V, 358",
+      "not": "Yaklaşık 432/1041."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Basra",
+        "bolge": "Irak",
+        "rol": "Doğum ve ilk faaliyet merkezi.",
+        "gas": "GAS V, 358"
+      },
+      {
+        "sehir": "Kahire",
+        "bolge": "Mısır",
+        "rol": "Nil hakkındaki rivayet, istinsah faaliyeti ve ölüm yeri.",
+        "gas": "GAS V, 358 ve VI, TR s. 216"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Basra",
+        "bolge": "Irak",
+        "aciklama": "Doğum ve ilk faaliyet merkezi.",
+        "gas": "GAS V, 358"
+      },
+      {
+        "sira": 2,
+        "sehir": "Kahire",
+        "bolge": "Mısır",
+        "aciklama": "Nil hakkındaki rivayet, istinsah faaliyeti ve ölüm yeri.",
+        "gas": "GAS V, 358 ve VI, TR s. 216"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Geometri",
+    "Optik",
+    "Astronomi",
+    "Aritmetik",
+    "Matematiksel coğrafya",
+    "Meteoroloji",
+    "Doğa felsefesi"
+  ],
+  "epigraf_ozet": "Bir aynada görüntünün nerede görüneceği, karanlık bir yere düşen tutulma görüntüsünün biçimi ve bir gezegen modelinin fiziksel olarak mümkün olup olmadığı, İbnü’l-Heysem’in geometri ile doğa araştırmasını buluşturduğu üç problemdir.",
+  "metodoloji_notu": "Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir. “TR” Türkçe baskının basılı sayfasını, “PDF” görüntü sırasını belirtir. Ansiklopedi bölümleri, rivayetle bilinen başlıklar ve tartışmalı nispetler katalogda statüleriyle gösterilmiştir. Yazma dağılımı, bu maddede yer numarasıyla verilen tanıkları kapsar. Katkı başlıkları, GAS’ta izlenebilen araştırma konularını ve sonuçları gruplar. Yalnız başlığı bilinen veya nispeti tartışmalı eserlerin statüsü eser kataloğunda belirtilir.",
+  "adas_uyarisi": [
+    {
+      "id": "",
+      "ad": "Abdurrahman b. İshak İbnü’l-Heysem",
+      "not": "Tıp dizinindeki Havâssü’l-eşyâ kaydı bu isim altında yer alır.",
+      "gas": "GAS III, TR s. 411, PDF s. 433"
+    },
+    {
+      "id": "",
+      "ad": "Ebû Alî Muhammed b. el-Hasan İbnü’l-Heysem",
+      "not": "Zooloji cildinde Aristoteles’in Kitâbü’l-Hayevân’ının telhisi bu adla kaydedilir. Ad biçimi matematik ana maddesindeki Hasan b. Hasan’dan farklıdır. Kişilerin özdeşliği burada açık bırakılmıştır.",
+      "gas": "GAS III, TR s. 309, PDF s. 331"
+    },
+    {
+      "id": "",
+      "ad": "İbn Ebî Hayseme ve İbnü’l-Heysem el-Mervezî",
+      "not": "Hadis ve tarih dizinlerindeki ayrı kayıtlardır. İsim benzerliği optikçiye eser atfetmeye yetmez.",
+      "gas": "GAS I, PDF s. 216, 792, 838"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Küresel aynada yansıma noktası",
+      "deger": "Optik ve geometri",
+      "ozet": "Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar.",
+      "gas": "GAS V, 358–360, TR s. 319–320"
+    },
+    {
+      "baslik": "Paraboloidin hacmi ve dördüncü kuvvetler",
+      "deger": "Geometri",
+      "ozet": "Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi.",
+      "gas": "GAS V, TR s. 39, 281, 319–320, 325"
+    },
+    {
+      "baslik": "Paralellik postulası ve dikdörtgen",
+      "deger": "Geometri",
+      "ozet": "Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı.",
+      "gas": "GAS V, TR s. 44, 47, 321, 329–330"
+    },
+    {
+      "baslik": "Ay ışığı ve tutulma görüntüsü",
+      "deger": "Astronomik optik",
+      "ozet": "Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı.",
+      "gas": "GAS VI, TR s. 218, 220–222"
+    }
+  ],
+  "biyografi": [
+    "Basra’da yaklaşık 354/965’te doğdu. Sezgin onun memleketinde yüksek bir göreve getirildiğini bildirir. Mısır’a geçişi hakkındaki en tanınmış anlatıyı ise İbnü’l-Kıftî’ye dayanarak verir. Rivayete göre Nil’in taşkınlarını düzene sokabileceği haberi Fâtımî halifesi Hâkim’e ulaşınca Mısır’a çağrıldı. Nehrin yukarı kesimlerini ve ilk çağlayanları gördüğünde tasarısını gerçekleştiremeyeceği sonucuna vardı. Bu anlatı, bir su yapısının inşa edilmiş olduğunu göstermez (GAS V, 358, TR s. 318–319).",
+    "Kahire’de geçimini matematik kitapları ve başka metinler istinsah ederek sağladı. Buna maddi bir tanık da vardır. Apollonios’un Konika’sının Ayasofya 2762 numaralı nüshasını 415’te kendi eliyle kopyaladı. Aynı gelenekte Benû Mûsâ’nın bir önermesini incelediği risale ise kendi eseridir. Bir metinle müstensih, yorumcu veya müellif olarak kurduğu ilişkiler katalogda ayrı ayrı izlenebilir (GAS V, TR s. 122–125, 319, 331).",
+    "Eserlerinin bir bölümü bizzat düzenlediği listelerden bilinir. Sezgin astronomi cildinde 417/1026–27 ve 429/1038 tarihli fihristlerin İbn Ebî Usaybia aracılığıyla aktarıldığını belirtir. Bu iki tarih, sonraki biyografi derleyicilerinin geriye doğru yaptıkları bir tahminden daha yakın tanıklardır. Matematik cildi ölümünü Kahire’de 432/1041 civarına, astronomi cildi ise aynı tarihten kısa süre sonrasına yerleştirir (GAS V, TR s. 319, 331 ve VI, TR s. 216, 224)."
+  ],
+  "ilmi_sahsiyet": [
+    "Optik, onun için hangi niceliğin aranacağını belirleyen fiziksel problemler sunar. Küresel aynada yansıma noktası arandığında ışık kaynağı, göz ve ayna verilidir. Bilinmeyen, bu üç öğe arasındaki ilişkiyi sağlayan noktadır. Böylece aynayla ilgili bir soru koni kesitleri ve dördüncü dereceden bir denklemle ilişkilendirilebilir. Buna karşılık Ay ışığı ve tutulma üzerine çalışmalarında ışığın açıklıktan geçtikten sonra bir yüzeyde oluşturduğu görüntüyü sınar. İki araştırmada da geometrinin rolü farklıdır (GAS V, TR s. 319–320 ve VI, TR s. 218, 220–222).",
+    "Batlamyus ile ilişkisi tek bir şerhe sığmaz. Mecistî’yi anlamak isteyenler için açıklamalar yazdı, bazı görünür çelişkileri çözdü ve başka bir eserinde modelin dayandığı varsayımlara itiraz etti. Sezgin’in katalogda ayırdığı Şerhu’l-Mecistî, Hallü şükûk ve eş-Şükûk alâ Batlamyûs bu üç ayrı amaca karşılık gelir. Bir başlığın yalnızca “Batlamyus eleştirisi” diye çevrilmesi, okurun üç ayrı metni aynı eser sanmasına yol açabilir (GAS VI, TR s. 218–219, 222–223)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Küresel aynada yansıma noktası",
+      "alt_baslik": "",
+      "alan": "Optik ve geometri",
+      "metin": "Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar. Sezgin’in anlattığı çözüm geometriktir. Küresel ayna için kurulan problem konik ve silindirik aynalara da uygulanır. Geometrik çözümde aranan nokta bir çember ile bir hiperbolün kesişiminden elde edilir.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Kitâbü’l-Menâzır ve matematik cildindeki problem çözümlemesi.",
+      "onculler": "Koni kesitleriyle inşa geleneği.",
+      "ihtiyat_kaydi": "Dördüncü dereceden denklem, çözümün modern matematik dilindeki karşılığıdır.",
+      "sonraki_etki": "Problema Alhazeni adıyla Barrow ve Huygens dâhil Avrupalı matematikçilerin ilgisini çekti.",
+      "gas": "GAS V, TR s. 43, PDF s. 63 · GAS V, TR s. 319, PDF s. 339 · GAS V, TR s. 320, PDF s. 340"
+    },
+    {
+      "no": 2,
+      "baslik": "Paraboloidin hacmi ve dördüncü kuvvetler",
+      "alt_baslik": "",
+      "alan": "Geometri",
+      "metin": "Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. Kesitlerin hacme katkısını hesaplarken karelerin ve küplerin toplamını aşan bir araç, dördüncü kuvvetler toplamı gerekti.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Misâhatü’l-mücessemi’l-mükâ adlı risale.",
+      "onculler": "Sâbit b. Kurre ve Ebû Sehl el-Kûhî’nin ölçme yöntemleri.",
+      "ihtiyat_kaydi": "Sonraki integral hesabının kavramları ile tarihsel ispatın kendi dili ayrı tutulmalıdır.",
+      "sonraki_etki": "Suter risaleyi tercüme ederek önceki paraboloit hesaplarıyla karşılaştırdı.",
+      "gas": "GAS V, TR s. 39, PDF s. 59 · GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 325, PDF s. 345"
+    },
+    {
+      "no": 3,
+      "baslik": "Paralellik postulası ve dikdörtgen",
+      "alt_baslik": "",
+      "alan": "Geometri",
+      "metin": "Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. Dikdörtgenin açıları ile paralellik varsayımı arasındaki bağı incelemesi, bir geometrik önermenin hangi önkabullerle kurulabildiğini açığa çıkarır.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Elementler’in güçlükleri ve postulatları üzerine iki ayrı metin.",
+      "onculler": "Öklid’in Elementler’i ve önceki paralellik yorumları.",
+      "ihtiyat_kaydi": "Hareketin ispat aracı olarak kabul edilmesi sonraki matematikçilerce tartışıldı.",
+      "sonraki_etki": "Ömer Hayyâm bu yöntemi özellikle hareketin geometriye sokulması bakımından eleştirdi.",
+      "gas": "GAS V, TR s. 44, PDF s. 64 · GAS V, TR s. 321, PDF s. 341"
+    },
+    {
+      "no": 4,
+      "baslik": "Ay ışığı ve tutulma görüntüsü",
+      "alt_baslik": "",
+      "alan": "Astronomik optik",
+      "metin": "Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. Bir karanlık hacme açılan delik ve karşıdaki yüzey, ışığın yayılışını geometrik olarak sınanabilir kılar. Güneş tutulmasının görüntüsünü ayrı bir risalede ele aldı. Ay yüzeyindeki aydınlanmış her noktanın birçok yöne ışık yayması, düzgün bir aynadaki yönlü yansımadan ayrılır. Tutulmada ise açıklıktan geçen Güneş ışığı karşı yüzeye hilal biçiminde düşer. Bu ikinci deney ışığın doğrusal yolunu sınar.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Davʾü’l-kamer ve Sûretü’l-küsûf risaleleri.",
+      "onculler": "Işığın doğası hakkındaki felsefî açıklamalar ile matematiksel optik geleneği.",
+      "ihtiyat_kaydi": "Çalışmayı kapsamlı bir astrofizik denemesi olarak niteleyen araştırmacı Karl Kohl’dür.",
+      "sonraki_etki": "Kemâleddin el-Fârisî tutulma üzerine metni yeniden ele aldı.",
+      "gas": "GAS VI, TR s. 218, PDF s. 234 · GAS VI, TR s. 220, PDF s. 236 · GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 222, PDF s. 238"
+    },
+    {
+      "no": 5,
+      "baslik": "Gezegen modellerinin fiziksel yorumu",
+      "alt_baslik": "",
+      "alan": "Astronomi",
+      "metin": "Bir gezegenin konumunu hesaplamak ile aynı hareketi birbiriyle bağdaşan fiziksel kürelerle kurmak farklı taleplerdir. İbnü’l-Heysem, Batlamyus’un bazı düzeneklerinin düzgün hareket varsayımıyla uyuşup uyuşmadığını sınadı. Ay hareketindeki güçlükleri çözmek için ayrıca çalıştı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Hey’etü’l-âlem, eş-Şükûk alâ Batlamyûs ve Hareketü’l-kamer.",
+      "onculler": "Almagest ile Batlamyus’un gezegen hipotezleri.",
+      "ihtiyat_kaydi": "Bir risalesindeki eleştirinin bütün eserlerinde aynı biçimde tekrarlandığı varsayılamaz.",
+      "sonraki_etki": "Sezgin daha sonraki astronomlardan Harakî’nin bu araştırma doğrultusunu sürdürdüğünü bildirir. Hey’etü’l-âlem’in Kastilyaca ve Latinceye aktarılması ile Peurbach’ın gezegen teorisindeki karşılık için bkz. GAS VI, PDF s. 57–62, 232.",
+      "gas": "GAS VI, TR s. 216, PDF s. 232 · GAS VI, TR s. 217, PDF s. 233 · GAS VI, TR s. 218, PDF s. 234 · GAS VI, TR s. 219, PDF s. 235 · GAS VI, TR s. 224, PDF s. 240"
+    },
+    {
+      "no": 6,
+      "baslik": "Gökkuşağı, hale ve ışığın yayılma süresi",
+      "alt_baslik": "",
+      "alan": "Meteoroloji ve optik",
+      "metin": "Gökkuşağı ile hale üzerine çalışırken [[ibn-sina|İbn Sînâ]]’nın açıklamasını tanır ve kendi deneyine başvurur. Sezgin, ışığın bir mesafeyi sonlu sürede geçtiği yönündeki görüşünü de meteoroloji tarihindeki şimşek tartışmasıyla ilişkilendirir.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Kavsü kuzah ve’l-hâle ile Sezgin’in ışık hızı tartışması.",
+      "onculler": "Aristoteles geleneği ve İbn Sînâ’nın gökkuşağı açıklaması.",
+      "ihtiyat_kaydi": "Metin belirli bir sayısal ışık hızı ölçümü bildirmez.",
+      "sonraki_etki": "Kemâleddin el-Fârisî kimi noktaları doğrulayıp kimilerini eleştirmiştir.",
+      "gas": "GAS VII, TR s. 182, PDF s. 202 · GAS VII, TR s. 250, PDF s. 270 · GAS VII, TR s. 251, PDF s. 271"
+    },
+    {
+      "no": 7,
+      "baslik": "Kıble ve kutup yüksekliğinin tayini",
+      "alt_baslik": "",
+      "alan": "Matematiksel coğrafya",
+      "metin": "Bir şehrin kıble yönü ile yerel kutup yüksekliği ayrı problemlerdir. Kıble için hesaplamaya dayanan bir metin ve ayrıca azimutun tayini hakkında ikinci bir risale kaydedilir. Kutup yüksekliğine ilişkin çalışmada ölçümün doğruluğu öne çıkar. İlk yöntemde Mekke ile gözlem yerinin enlemleri ve boylam farkı bir küresel üçgende kullanılır. İkinci risalede kuzey yarımküre için hesap gerektirmeyen bir geometrik yöntem tarif edilir.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Fatih 3439 ve Atıf 1714 mecmualarındaki ayrı metinler.",
+      "onculler": "Küresel geometri ve yerel astronomik gözlem.",
+      "ihtiyat_kaydi": "Astronomi cildindeki tekrarlar eser sayısına ikinci kez eklenmedi.",
+      "sonraki_etki": "XI. ciltte kutup yüksekliğini belirleme yöntemi daha sonraki ölçüm yöntemleriyle birlikte anılır.",
+      "gas": "GAS V, TR s. 322, PDF s. 342 · GAS V, TR s. 326, PDF s. 346 · GAS V, TR s. 327, PDF s. 347 · GAS XI, TR s. 176, PDF s. 190 · GAS XIII, TR s. 274, PDF s. 288"
+    },
+    {
+      "no": 8,
+      "baslik": "Küreyi bölme probleminin koni kesitleriyle çözümü",
+      "alt_baslik": "",
+      "alan": "Geometrik cebir",
+      "metin": "Arşimet’in küre ve silindirler kitabından gelen ve üçüncü dereceden bir denkleme karşılık gelen problemi bir parabol ile bir hiperbolü birlikte kullanarak çözdü. İlgili doğru parçasının bölünmesine bir risale ayırdı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Sezgin’in matematik maddesi ve doğru parçasını bölme risalesi",
+      "onculler": "Arşimet ve Mâhânî.",
+      "ihtiyat_kaydi": "Çözüm belirli bir kübik problem içindir.",
+      "sonraki_etki": "Sezgin, Jordanus’un küreyi bölme çalışmasında Menâzır’dan yararlandığını da kaydeder.",
+      "gas": "GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 330, PDF s. 350 · GAS V, TR s. 221, PDF s. 241"
+    },
+    {
+      "no": 9,
+      "baslik": "Orantının iki tanımı arasındaki bağı incelemek",
+      "alt_baslik": "",
+      "alan": "Oranlar teorisi",
+      "metin": "Orantı öğretisinde kullanılan iki tanımın birbiriyle nasıl ilişkilendirileceğini inceledi. Böylece mesele, tek tek oran hesaplamaktan çıkarak iki tanımın aynı ilişkiyi hangi anlamda ifade ettiği sorusuna dönüştü.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Sezgin’in Yuşkeviç’e dayanan değerlendirmesi",
+      "onculler": "Eudoksos, Öklid ve Mâhânî’nin eleştirel incelemesi.",
+      "ihtiyat_kaydi": "Öncelik değerlendirmesi Sezgin’in başvurduğu tarih yazımına aittir.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 320, PDF s. 340 · GAS V, TR s. 330, PDF s. 350"
+    },
+    {
+      "no": 10,
+      "baslik": "Belirli kalanlar veren sayıların genel çözümü",
+      "alt_baslik": "",
+      "alan": "Sayılar teorisi",
+      "metin": "Yediye tam bölünen ve ikiden altıya kadarki bölenlerin her birine bölündüğünde bir kalanını veren sayıları aradı. Bir örnekle yetinmeyip çözüm dizisi bulmanın iki yolunu verdi ve problemi başka asal sayılara genişletti.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Sayı problemi risalesi ve Wiedemann’ın incelemesi",
+      "onculler": "Aritmetikte bölme ve kalan problemleri.",
+      "ihtiyat_kaydi": "Modern bir sayı kuramı teoremiyle özdeşlik için ayrıca ispat gerekir.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 321, PDF s. 341 · GAS V, TR s. 326, PDF s. 346 · GAS V, TR s. 327, PDF s. 347"
+    },
+    {
+      "no": 11,
+      "baslik": "Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek",
+      "alt_baslik": "",
+      "alan": "Geometrik inşalar",
+      "metin": "Bir noktadan geçen doğrunun iki kesişim noktası arasında verilen uzunluğu bırakması problemini koni kesitleriyle kurdu. Aynı yaklaşımı, düzgün yedigen için aktarılan mekanik yerleştirme işleminin yerine kullandı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Yedigen risaleleri ve Schramm’ın inşa karşılaştırması",
+      "onculler": "Arşimet geleneğindeki yerleştirme yöntemi ve Apollonios’un konikleri.",
+      "ihtiyat_kaydi": "İki problem ortak bir inşa aracına dayanır. Yedigenin yalnız cetvel ve pergelle çizildiği ileri sürülmez.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 322, PDF s. 342 · GAS V, TR s. 327, PDF s. 347"
+    },
+    {
+      "no": 12,
+      "baslik": "İzoperimetrik şekiller ve düzgün çokgenlerin alanı",
+      "alt_baslik": "",
+      "alan": "Geometri",
+      "metin": "Daire ve kürenin eşit çevre ya da eşit yüzey koşulu altındaki en büyük alan ve hacim özelliklerini inceledi. Sezgin’in Dilgan’a dayanarak özgün bulduğu ispat, bir çembere çizilen düzgün çokgenlerde kenar sayısı arttıkça alanın büyümesi üzerinedir.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "İzoperimetrik şekiller risalesi",
+      "onculler": "Daire, küre ve düzgün çokgenler üzerine klasik geometri.",
+      "ihtiyat_kaydi": "Risalenin geniş konusu ile özgünlüğü özellikle saptanan ispatın kapsamı farklıdır.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 322, PDF s. 342 · GAS V, TR s. 326, PDF s. 346"
+    },
+    {
+      "no": 13,
+      "baslik": "Kiriş hesabını üçgenin yüksekliği ve çevrel çemberi üzerinden kurmak",
+      "alt_baslik": "",
+      "alan": "Trigonometri",
+      "metin": "Batlamyus’un kiriş hesabını, üçgenin iki kenarı a ve b, üçüncü kenara indirilen yükseklik h, çevrel çemberin yarıçapı R olmak üzere 2Rh = ab ilişkisine dayandırdı. Hesabı sinüs ve kosinüs kullanarak düzenledi.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Mecistî şerhi ve güçlüklerin çözümüne ilişkin metin",
+      "onculler": "Batlamyus’un kiriş tabloları ve geometrik hesabı.",
+      "ihtiyat_kaydi": "Sezgin burada önermenin hesap düzenindeki işlevini Schramm üzerinden açıklar.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 323, PDF s. 343"
+    },
+    {
+      "no": 14,
+      "baslik": "Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı",
+      "alt_baslik": "",
+      "alan": "Düzlem geometrisi",
+      "metin": "Eşkenar üçgende herhangi bir iç noktadan kenarlara indirilen üç dikmenin toplamının üçgenin yüksekliğine eşit olduğu önermesine yeni ispat verdi. Dikmeler ile kenarlar arasındaki orantıları inceleyerek sonucu başka üçgenlere taşımayı denedi.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Havâssü’l-müselles ve Hermelink’in incelemesi",
+      "onculler": "Eşkenar üçgen için daha önce bilinen ispat.",
+      "ihtiyat_kaydi": "Hermelink, eşkenar olmayan üçgenlere geçişte son iki önermenin hatalı olduğunu gösterir.",
+      "sonraki_etki": "Çalışma bu önermenin erken modern dönemde Van Schooten’e mal edilmesini düzeltir.",
+      "gas": "GAS V, TR s. 323, PDF s. 343 · GAS V, TR s. 324, PDF s. 344 · GAS V, TR s. 326, PDF s. 346"
+    },
+    {
+      "no": 15,
+      "baslik": "Hipokrat hilalleri ve dairenin kareleştirilebilirliği",
+      "alt_baslik": "",
+      "alan": "Geometri",
+      "metin": "Hilal biçimli alanların kareleştirilmesini ayrı bir araştırmada işledi. Daire üzerine risalesinde ise kareleştirmenin mümkün olduğu görüşüne matematiksel ve felsefî gerekçeler getirdi.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Hilaller ve daire üzerine iki ayrı risale",
+      "onculler": "Khioslu Hipokrat ve klasik kareleştirme problemleri.",
+      "ihtiyat_kaydi": "Suter’e göre dairenin kareleştirilmesini gerçekleştiren bir inşa sunmaz.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 325, PDF s. 345 · GAS V, TR s. 69, PDF s. 89"
+    },
+    {
+      "no": 16,
+      "baslik": "Verilen büyüklükler, analiz ve sentez",
+      "alt_baslik": "",
+      "alan": "Geometrik yöntem",
+      "metin": "Bir problemin verilerini ve bunlardan çıkarılabilecek sonuçları iki kitapta topladı. Analiz ve senteze ayrıca bir risale ayırdı. Verilmiş bir bağıntıdan aranan büyüklüğe nasıl geçileceği, burada başlı başına araştırma konusudur.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Fi’l-ma‘lûmât ve Fi’t-tahlîl ve’t-terkîb",
+      "onculler": "Öklid’in Data geleneği ve Yunan geometrisindeki yer problemleri.",
+      "ihtiyat_kaydi": "Birinci kitaptaki önermelerin tümünün yeni olduğu yolundaki müellif değerlendirmesine Sezgin çekince aktarır.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 327, PDF s. 347 · GAS V, TR s. 328, PDF s. 348"
+    },
+    {
+      "no": 17,
+      "baslik": "Ortak alım problemlerinde işlem sırasının ispatı",
+      "alt_baslik": "",
+      "alan": "Ticarî aritmetik",
+      "metin": "Tek başına parası yetmeyen alıcıların birbirinden belli miktarlar ödünç almasıyla kurulan problemleri ortak bir örneğe indirdi. İşlemlerin hangi sırada yapılması gerektiğini ve aynı yöntemin örnekler boyunca niçin geçerli kaldığını kanıtlamayı amaçladı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Mesâilü’t-telâkî’nin girişinden aktarılan açıklama",
+      "onculler": "Hesapçıların deneme ve sonucu yerine koyma yoluyla denetimi.",
+      "ihtiyat_kaydi": "Örneklerdeki parasal ilişkiler tarihsel bir ticaret istatistiği olarak okunamaz.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 328, PDF s. 348 · GAS V, TR s. 329, PDF s. 349"
+    },
+    {
+      "no": 18,
+      "baslik": "Verilen alan ve kenar koşullarından üçgeni belirlemek",
+      "alt_baslik": "",
+      "alan": "Ölçme ve geometri",
+      "metin": "İki kenarın toplamı, üçüncü kenar ve alan verilince üçgenin nasıl belirleneceğini bir probleme dönüştürdü. Benzer alan ve hacim problemlerinde ölçüm ilkelerinin burhanlarını ayrı bir metinde topladı (V, PDF s. 346).",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Mes’ele hendesiyye ve ölçme ilkeleri risalesi",
+      "onculler": "Klasik üçgen inşaları ve mesâha geleneği.",
+      "ihtiyat_kaydi": "Katalog, her veri kümesi için çözümün varlığını bildirmez.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 328, PDF s. 348 · GAS V, TR s. 329, PDF s. 349"
+    },
+    {
+      "no": 19,
+      "baslik": "Eşit olmayan büyüklükleri bölme ve tüketme ispatı",
+      "alt_baslik": "",
+      "alan": "Geometrik ispat",
+      "metin": "Öklid’in X. kitabının ilk önermesinde iki eşit olmayan büyüklüğün bölünüşünü yeniden ele aldı. Önerdiği düşünce çizgisi, azaltmaya dayalı ispatın hangi koşullarda işleyeceği konusunda yazılı bir itiraza yol açtı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Bölme risalesi ve İbnü’s-Serî’nin eleştirisi",
+      "onculler": "Öklid’in Elementler’i, X.1.",
+      "ihtiyat_kaydi": "Sonraki eleştirinin varlığı, önerilen yolun kabul edilmiş bir düzeltme sayılmasını engeller.",
+      "sonraki_etki": "İbnü’s-Serî bu noktaya müstakil bir cevap yazdı.",
+      "gas": "GAS V, TR s. 330, PDF s. 350"
+    },
+    {
+      "no": 20,
+      "baslik": "Apollonios’un Konika’sının aktarımı ve tamamlanması",
+      "alt_baslik": "",
+      "alan": "Koni kesitleri",
+      "metin": "Koni kesitleri üzerine metni istinsah etti. Kitapların özetini ve Konika’yı tamamlama amacı taşıyan bir çalışma hazırladı. Benû Mûsâ’nın Konika için kullandığı önermeyi de ayrıca inceledi.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Konika nüshası ve Temâm, Telhîs, Şekl-i Benî Mûsâ kayıtları",
+      "onculler": "Apollonios ve Benû Mûsâ’nın aktarımı.",
+      "ihtiyat_kaydi": "Tamamlama eserinin kayıp sekizinci kitapla özdeşliği Sezgin’de açık bir sorudur.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 124, PDF s. 144 · GAS V, TR s. 125, PDF s. 145 · GAS V, TR s. 331, PDF s. 351"
+    },
+    {
+      "no": 21,
+      "baslik": "Deneyi düzenli bir araştırma aracı olarak kullanmak",
+      "alt_baslik": "",
+      "alan": "Araştırma yöntemi",
+      "metin": "Belirli bir fizik sorusunu önce geometrik olarak tanımlayıp ardından düzenlenmiş gözlemle sınaması, optik çalışmalarının ortak özelliğidir. Tutulma görüntüsünde ışının yolunu, Ay ışığında ise yansıtıcı bir yüzey varsayımını araştırır (VI, PDF s. 234–238).",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Schramm’ın değerlendirmesi ve iki optik inceleme",
+      "onculler": "Matematiksel optik ve daha eski deney örnekleri.",
+      "ihtiyat_kaydi": "Deneyin sistematik kullanımı hakkındaki tarihsel öncelik yargısı Schramm’a aittir.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS V, TR s. 324, PDF s. 344"
+    },
+    {
+      "no": 22,
+      "baslik": "Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek",
+      "alt_baslik": "",
+      "alan": "Astrofizik",
+      "metin": "Ay dışında yıldızların kendi ışıklarını yaydıkları görüşünü savundu. Ay’ın farklı aydınlanmasını ayrı bir fizik problemi olarak tanımladı ve yüzeyinde görülen lekelerin niteliğine ayrıca bir risale ayırdı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Edvâü’l-kevâkib ve Ay yüzündeki lekeler üzerine risale",
+      "onculler": "Ay ile diğer gökcisimlerinin ışık kaynağı üzerine astronomi tartışması.",
+      "ihtiyat_kaydi": "Dönemin sınıflandırmasında gezegenler de bu yıldızlar arasındadır.",
+      "sonraki_etki": "Sezgin, sonraki astronomların gezegenlerin Güneş’ten ışık aldığını belirterek görüşü düzelttiğini kaydeder.",
+      "gas": "GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 220, PDF s. 236"
+    },
+    {
+      "no": 23,
+      "baslik": "Samanyolu’nun yerini yıldızlar küresinde belirlemek",
+      "alt_baslik": "",
+      "alan": "Astronomi",
+      "metin": "Samanyolu’nun gözlemciyi çevreleyen havada mı, yoksa uzakta mı bulunduğunu müstakil bir soru hâline getirdi. Onu sabit yıldızlar küresine yerleştirdi. İtirazlara ayrıca cevap yazdı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Samanyolu hakkında soru-cevap ve reddiye",
+      "onculler": "Aristoteles’in atmosferde oluşum görüşü.",
+      "ihtiyat_kaydi": "Sezgin önceliği ihtiyatla dile getirir. Tarihsel yıldızlar küresi ile modern galaksi modeli ayrıdır.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 219, PDF s. 235 · GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 225, PDF s. 241"
+    },
+    {
+      "no": 24,
+      "baslik": "Dünya’nın hareketi ve gök cisimlerinde doğal hareket",
+      "alt_baslik": "",
+      "alan": "Kozmoloji",
+      "metin": "Dünya’nın dönmesi ihtimalini ele alıp hareketsiz olduğu sonucuna vardı. Gök cisimleri içinse düzenli hareketi cismin kendi yapısıyla ilişkilendirdi. Hareketin boşaltılan ve doldurulan yer üzerindeki sonuçlarını tartıştı. Bulutların ve kuşların Dünya’nın dönüşünden geri kalacağı itirazına, ayaltı cisimlerin birlikte hareket edebileceği cevabını verir (VI, PDF s. 44).",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Dünya düzeni hakkında risale ve Sezgin’in kozmoloji incelemesi",
+      "onculler": "Aristoteles’in küreleri ve Batlamyus’un fiziksel modelleri.",
+      "ihtiyat_kaydi": "Eylemsizlikle yapılan karşılaştırma Schramm’ın tarihsel yorumudur.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 219, PDF s. 235 · GAS VI, TR s. 217, PDF s. 233"
+    },
+    {
+      "no": 25,
+      "baslik": "Eğim açıları, Ay’ın ortalama hareketi ve paralaks",
+      "alt_baslik": "",
+      "alan": "Gezegen ve Ay teorisi",
+      "metin": "Dışmerkezli yörüngenin eğimine yöneltilen itirazları değerlendirirken Batlamyus’un bazı ifadelerini savundu. Ay’ın ortalama hareketi konusunda çelişkili görünen açıklamaları uzlaştırdı. Ay paralaksına ayrıca bir metin ayırdı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "İltifâf risaleleri, Hareketü’l-kamer ve Ay paralaksı risalesi",
+      "onculler": "Mecistî’nin gezegen eğimleri ve Ay modeli.",
+      "ihtiyat_kaydi": "Bu örneklerde yorumla çözülen güçlükleri, taşıyıcı yörüngeye ilişkin model eleştirisinden ayırmak gerekir.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 221, PDF s. 237 · GAS VI, TR s. 222, PDF s. 238 · GAS VI, TR s. 224, PDF s. 240"
+    },
+    {
+      "no": 26,
+      "baslik": "Astronomik ölçümde hata kaynaklarını belirlemek",
+      "alt_baslik": "",
+      "alan": "Rasat yöntemi",
+      "metin": "Zîcler arasındaki farkları ve tahminlerin gökte gözlenen değerlerden sapmasını ele aldı. Astronomik ölçümün yaklaşık oluşunu tartıştı. Önceki ölçümleri küçük bir aletle iyileştirme girişiminde bulundu.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Tenbîh ve Tashîhu’l-a‘mâli’n-nücûmiyye",
+      "onculler": "Zîclerin dayandığı gözlem ve hesap usulleri.",
+      "ihtiyat_kaydi": "Tashîh’in yalnız ikinci makalesi korunur. Sezgin, aletin ne kadar başarılı olduğunu açık bırakır.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 222, PDF s. 238 · GAS VI, TR s. 224, PDF s. 240"
+    },
+    {
+      "no": 27,
+      "baslik": "Meridyenin ve yerel öğlenin hassas tayini",
+      "alt_baslik": "",
+      "alan": "Matematiksel astronomi",
+      "metin": "Zeval vaktini bulmakta kullanılan yöntemlerdeki hata kaynaklarını inceledi. Bunları azaltmak için gözlem borusunu kullanan yöntemler geliştirdi. Bir başka risalede tek bir gölge aracılığıyla öğle çizgisini bulmayı ele aldı (V, PDF s. 348).",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Meridyenin hassas tayini risalesi ve tek gölge risalesi",
+      "onculler": "Gölge ile yön ve zaman tayini.",
+      "ihtiyat_kaydi": "Kaynakta geçen gözlem borusuna mercekli teleskop özellikleri atfedilemez.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240"
+    },
+    {
+      "no": 28,
+      "baslik": "Güneş saatinde eğri saat çizgileri",
+      "alt_baslik": "",
+      "alan": "Gnomonik",
+      "metin": "İbrâhim b. Sinân’ın saat çizgilerinin eğriliğine ilişkin görüşünü yeniden ele aldı ve geliştirdi. Yatay güneş saatlerinin düzenlenişine ayrıca bir risale ayırdı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Saat çizgileri ve yatay güneş saatleri risaleleri",
+      "onculler": "İbrâhim b. Sinân’ın kendinden önceki yöntemler hakkındaki eleştirileri.",
+      "ihtiyat_kaydi": "Saat çizgisinin eğriliği fikri öncülünde de vardır.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 218, PDF s. 234 · GAS VI, TR s. 223, PDF s. 239"
+    },
+    {
+      "no": 29,
+      "baslik": "Görünür gökyüzünün yarım küreyi aşması",
+      "alt_baslik": "",
+      "alan": "Gözlemsel geometri",
+      "metin": "Gökyüzünün gözle görülen bölümünün yarısından fazla olduğunu ileri süren bir risale kaleme aldı. Sezgin aynı soruyu ele alan iki telif biçimini ayırt eder.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "İki telif ve es-Semav’el’in iktibası",
+      "onculler": "Ufuk ve görünür göğün geometrisi.",
+      "ihtiyat_kaydi": "Katalog nicel bir ölçüm sonucu vermez.",
+      "sonraki_etki": "İki metinden birini es-Semav’el eserine aldı.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240"
+    },
+    {
+      "no": 30,
+      "baslik": "Bir astronomi modelinin nasıl sınanacağını tanımlamak",
+      "alt_baslik": "",
+      "alan": "Bilimsel eleştiri",
+      "metin": "Batlamyus’un astronomi ve optik eserlerini incelerken gözleme uymakla modelin kendi ilkelerine uymayı ayrı sınamalar olarak ele aldı. Yazarın otoritesine rağmen doğrulanamayan noktaları göstermeyi, sonradan düzeltme yapacak araştırmacılara karşı bir görev saydı.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Şükûk alâ Batlamyûs’un yöntem açıklaması",
+      "onculler": "Mecistî, Gezegen Varsayımları ve Optik.",
+      "ihtiyat_kaydi": "Bir itirazın ortaya konması, yerine geçecek modelin tamamlandığını göstermez.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VI, TR s. 73, PDF s. 89 · GAS VI, TR s. 74, PDF s. 90 · GAS VI, TR s. 75, PDF s. 91"
+    },
+    {
+      "no": 31,
+      "baslik": "Kıptî hesap işlemlerini açıklamak",
+      "alt_baslik": "",
+      "alan": "Hesap tarihi",
+      "metin": "Ticarî hesap alanındaki iki eserin farklı kapsamları vardır. Muâmelât kitabı Kıptî hesap sistemini açıklama girişimini belgeler. Garîb adlı metin ayrı bir eserdir. İbnü’l-Heysem’in Hint hesabı üzerine yazıları da kendi fihristinde yer alır (V, PDF s. 352–353).",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Sezgin’in matematik kataloğuna eklediği düzeltme",
+      "onculler": "Kıptî ve Hint hesap gelenekleri.",
+      "ihtiyat_kaydi": "Bir sistemi açıklamak, o sayı sistemini icat etmekten farklı bir tarihsel katkıdır.",
+      "sonraki_etki": "Bu kaynak pasajında sonraki bir araştırmacıya doğrudan aktarım belirtilmez.",
+      "gas": "GAS VII, TR s. 364, PDF s. 384 · GAS VII, TR s. 365, PDF s. 385"
+    },
+    {
+      "no": 32,
+      "baslik": "Diophantos’un problemlerini cebir öğretimine aktarmak",
+      "alt_baslik": "",
+      "alan": "Cebir ve matematik öğretimi",
+      "metin": "Diophantos’un aritmetiğine açıklamalar yazdı. Cebir problemleri üzerine beş makale ise Kahire’de hekim İshak b. Yûnis’in kendisinden yazıya geçirdiği çalışma olarak kaydedilir. Kendi fihristinde sayısal problemlerin cebir ve mukabeleyle analizi ayrıca yer alır.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "İbn Ebî Usaybia’nın aktardığı liste ve İshak b. Yûnis’in kaydı",
+      "onculler": "Diophantos’un Arithmetika’sı ve Arapça cebir.",
+      "ihtiyat_kaydi": "Bu kayıtlar her problemin yeni çözümünü yeniden kurmaya yetmez.",
+      "sonraki_etki": "İshak b. Yûnis aracılığıyla sözlü öğretimin yazıya geçtiği belgelenir.",
+      "gas": "GAS V, TR s. 333, PDF s. 353 · GAS V, TR s. 331, PDF s. 351"
+    },
+    {
+      "no": 33,
+      "baslik": "Çemberde simetrik iki noktadan kurulan kareler bağıntısı",
+      "alt_baslik": "",
+      "alan": "Düzlem geometrisi",
+      "metin": "Çap üzerinde merkeze eşit uzaklıkta iki nokta alınır. Bu noktalardan çember üzerindeki ortak bir noktaya uzanan iki parçanın kareleri toplamı, kaynakta tarif edilen çap parçalarının kareleri toplamına eşittir. Sezgin bu önermenin bir Kahire derlemesinde İbnü’l-Heysem adına ispatıyla aktarıldığını bildirir.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Schoy’un Kahire’deki anonim Mesâil hendesiyye müteferrika’dan aktardığı önerme.",
+      "onculler": "Çap üzerindeki simetri ile doğru parçalarının kareleri arasındaki bağıntılar.",
+      "ihtiyat_kaydi": "Tanık, müellifin kendi yazması yerine onun adını veren bir derlemedir.",
+      "sonraki_etki": "Önerme ve ispatın adı belirtilmeyen bir derleyiciye ulaştığı belgelenir.",
+      "gas": "GAS V, TR s. 329, PDF s. 349"
+    },
+    {
+      "no": 34,
+      "baslik": "Dağların, bulutların ve dik cisimlerin yüksekliğini tayin etmek",
+      "alt_baslik": "",
+      "alan": "Uygulamalı geometri",
+      "metin": "Ulaşılamayan bir yüksekliğin belirlenmesini, yerdeki dik cisimlerden dağlara ve bulutlara uzanan bir ölçme problemi olarak ele aldı. Sezgin risalenin Leiden, Oxford ve Tahran nüshalarını, Suter’in incelediği bir yükseklik problemini ve esere yazılan şerhi birlikte kaydeder.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Ma‘rifetü irtifâi’l-eşhâs risalesi, eser kataloğunda 25. kayıt.",
+      "onculler": "Mesâha geleneğinde uzaklık ve yükseklik tayini.",
+      "ihtiyat_kaydi": "Katalog pasajı hesap basamaklarını ya da ölçüm hatasını bildirmez.",
+      "sonraki_etki": "Muhammed b. Ahmed el-Lâhîcânî’nin 1105 hicrî tarihli şerhi Tahran’da müellif nüshasıyla kayıtlıdır.",
+      "gas": "GAS V, TR s. 329, PDF s. 349"
+    },
+    {
+      "no": 35,
+      "baslik": "Öklid ile Apollonios’un ilkelerini yeni bir ispat sırasına koymak",
+      "alt_baslik": "",
+      "alan": "Matematik öğretimi",
+      "metin": "İbnü’l-Heysem, iki müellifin matematik ilkelerini toplarken önermeleri ayırdığını, ardından geometri, hesap ve mantıktan aldığı ispatlarla yeni bir sırada kurduğunu anlatır. Kaynak metinlerindeki sırayı tersine çevirdiğini özellikle belirtir.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "Müellifin kendi eser listesinde geometrik ve aritmetik ilkeler kitabını tarif edişi, katalog nr. 34.",
+      "onculler": "Öklid’in Elementler’i ve Apollonios’un kitapları.",
+      "ihtiyat_kaydi": "İzlenen yöntem müellifin kendi beyanından bilinir. Pasaj tüm ispatların karşılaştırmasını içermez.",
+      "sonraki_etki": "İbn Ebî Usaybia’nın koruduğu liste, eserin öğretim düzenini izlemeye imkân verir.",
+      "gas": "GAS V, TR s. 331, PDF s. 351"
+    },
+    {
+      "no": 36,
+      "baslik": "Hesap problemlerini geometrik analiz ve sayısal belirlemeyle çözmek",
+      "alt_baslik": "",
+      "alan": "Aritmetik yöntem",
+      "metin": "Hesap ilkeleri derlemesinde Öklid’in aritmetik ve geometrik ilkelerinden hareket ettiğini, hesap problemlerini geometrik analiz ile sayısal belirlemeyi birlikte kullanarak çözdüğünü bildirir. Bu kitaptaki sunuşunda cebircilerin ilke ve ifadelerinden kaçındığını da açıklar.",
+      "dayanak_turu": "Metin ve kaynak",
+      "dayanak": "el-Kitâbü’l-câmi‘ fî usûli’l-hisâb için müellifin verdiği açıklama, katalog nr. 35.",
+      "onculler": "Öklid’in aritmetik ve geometrik ilkeleri.",
+      "ihtiyat_kaydi": "Tercih bu esere özgüdür. Kendi listesinde başka çalışmaları açıkça cebir ve mukabeleye dayanır.",
+      "sonraki_etki": "Yöntemin sonraki uygulayıcıları bu pasajda adlandırılmaz.",
+      "gas": "GAS V, TR s. 331, PDF s. 351"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Küresel aynada yansıma noktası",
+      "oncul": "Koni kesitleriyle inşa geleneği.",
+      "ibnul_heysem": "Verilen bir cisimden çıkan ışığı belirli bir göze ulaştıran ayna noktasını arar. Sezgin’in anlattığı çözüm geometriktir. Küresel ayna için kurulan problem konik ve silindirik aynalara da uygulanır.",
+      "sonraki": "Problema Alhazeni adıyla Barrow ve Huygens dâhil Avrupalı matematikçilerin ilgisini çekti.",
+      "gas": "GAS V, 358–360, TR s. 319–320"
+    },
+    {
+      "konu": "Paraboloidin hacmi ve dördüncü kuvvetler",
+      "oncul": "Sâbit b. Kurre ve Ebû Sehl el-Kûhî’nin ölçme yöntemleri.",
+      "ibnul_heysem": "Döndürülmüş bir parabolün oluşturduğu cismin hacmi için önceki ölçme yöntemlerini gözden geçirdi. Kesitlerin hacme katkısını hesaplarken karelerin ve küplerin toplamını aşan bir araç, dördüncü kuvvetler toplamı gerekti.",
+      "sonraki": "Suter risaleyi tercüme ederek önceki paraboloit hesaplarıyla karşılaştırdı.",
+      "gas": "GAS V, TR s. 39, 281, 319–320, 325"
+    },
+    {
+      "konu": "Paralellik postulası ve dikdörtgen",
+      "oncul": "Öklid’in Elementler’i ve önceki paralellik yorumları.",
+      "ibnul_heysem": "Öklid’in beşinci postulasını ele alırken sabit uzaklık ve hareket kavramlarından yararlandı. Dikdörtgenin açıları ile paralellik varsayımı arasındaki bağı incelemesi, bir geometrik önermenin hangi önkabullerle kurulabildiğini açığa çıkarır.",
+      "sonraki": "Ömer Hayyâm bu yöntemi özellikle hareketin geometriye sokulması bakımından eleştirdi.",
+      "gas": "GAS V, TR s. 44, 47, 321, 329–330"
+    },
+    {
+      "konu": "Ay ışığı ve tutulma görüntüsü",
+      "oncul": "Işığın doğası hakkındaki felsefî açıklamalar ile matematiksel optik geleneği.",
+      "ibnul_heysem": "Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. Bir karanlık hacme açılan delik ve karşıdaki yüzey, ışığın yayılışını geometrik olarak sınanabilir kılar. Güneş tutulmasının görüntüsünü ayrı bir risalede ele aldı.",
+      "sonraki": "Kemâleddin el-Fârisî tutulma üzerine metni yeniden ele aldı.",
+      "gas": "GAS VI, TR s. 218, 220–222"
+    }
+  ],
+  "harita_belge": [
+    {
+      "baslik": "İbnü’l-Heysem’in istinsah ettiği Konika",
+      "kod": "Müstensih nüshası",
+      "yazma": "Ayasofya 2762, 306 varak, H. 415",
+      "aciklama": "Apollonios’un eserinin Arapça metnini kopyaladığına tanıklık eder. Sezgin önsözün daha sonraki bir örnekten alındığını kaydeder.",
+      "gas": "GAS V, TR s. 124, PDF s. 144"
+    },
+    {
+      "baslik": "Yedi gezegenin hareketleri",
+      "kod": "Astronomi yazması",
+      "yazma": "Kuybişev, vr. 337a–394b, H. 9. yy.",
+      "aciklama": "Sezgin, mikrofilmin baskı sonuna doğru eline ulaşması nedeniyle ayrıntılı inceleme imkânının sınırlı kaldığını açıklar.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "sabit-b-kurre",
+      "ad": "Sâbit b. Kurre",
+      "tur": "Matematiksel öncül",
+      "kategori": "ilmî ilişki",
+      "alan": "Geometri",
+      "ozet": "Paraboloitlerin ölçülmesinde kullandığı yöntemler tartışıldı.",
+      "gas": "GAS V, TR s. 39, PDF s. 59"
+    },
+    {
+      "hedef": "",
+      "ad": "Ebû Sehl el-Kûhî",
+      "tur": "Matematiksel öncül",
+      "kategori": "ilmî ilişki",
+      "alan": "Geometri",
+      "ozet": "Paraboloit hacmi için kullandığı ispatları İbnü’l-Heysem yeniden ele aldı.",
+      "gas": "GAS V, TR s. 281, PDF s. 301"
+    },
+    {
+      "hedef": "",
+      "ad": "Benû Mûsâ",
+      "tur": "Önermelerini inceleyen müellif",
+      "kategori": "ilmî ilişki",
+      "alan": "Geometri",
+      "ozet": "Konika’nın girişindeki önermelerden biri müstakil bir risaleye konu oldu.",
+      "gas": "GAS V, TR s. 125, PDF s. 145"
+    },
+    {
+      "hedef": "ibn-sina",
+      "ad": "İbn Sînâ",
+      "tur": "Açıklamasını tartıştığı çağdaşı",
+      "kategori": "ilmî ilişki",
+      "alan": "Meteoroloji",
+      "ozet": "Gökkuşağı açıklamasını değerlendirdi.",
+      "gas": "GAS VII, TR s. 251, PDF s. 271"
+    },
+    {
+      "hedef": "el-biruni",
+      "ad": "Bîrûnî",
+      "tur": "Çağdaş paralel çalışma",
+      "kategori": "ilmî ilişki",
+      "alan": "Matematiksel coğrafya",
+      "ozet": "Kıble yönüne ilişkin geometrik çözümleri Sezgin tarafından karşılaştırılır.",
+      "gas": "GAS XIII, TR s. 274, PDF s. 288"
+    },
+    {
+      "hedef": "",
+      "ad": "Kemâleddin el-Fârisî",
+      "tur": "Şârihi",
+      "kategori": "ilmî ilişki",
+      "alan": "Optik",
+      "ozet": "Gökkuşağı ve tutulma çalışmalarını yeniden inceledi.",
+      "gas": "GAS VI, TR s. 222 ve VII, TR s. 251"
+    },
+    {
+      "hedef": "",
+      "ad": "Ömer Hayyâm",
+      "tur": "Eleştirmeni",
+      "kategori": "ilmî ilişki",
+      "alan": "Geometri",
+      "ozet": "Paralellerin ispatında hareketin kullanılmasına itiraz etti.",
+      "gas": "GAS V, TR s. 47, PDF s. 67"
+    },
+    {
+      "hedef": "",
+      "ad": "İbn Ebî Usaybia",
+      "tur": "Eser listesini aktaran biyografi yazarı",
+      "kategori": "ilmî ilişki",
+      "alan": "Bibliyografya",
+      "ozet": "Müellifin kendi fihristlerinin sonraki tanığıdır.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240"
+    },
+    {
+      "hedef": "",
+      "ad": "Hâkim-Biemrillâh",
+      "tur": "Saray ilişkisi",
+      "kategori": "ilmî ilişki",
+      "alan": "Biyografi",
+      "ozet": "Nil hakkındaki çağrı İbnü’l-Kıftî’den aktarılan rivayette yer alır.",
+      "gas": "GAS V, TR s. 319, PDF s. 339"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Risâle fî Misâhati’l-mücessemi’l-mükâ",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Paraboloidin hacmini hesaplar.",
+      "gas": "GAS V, TR s. 325, PDF s. 345",
+      "nushalar": [
+        "Londra, India Office 1270/11 (vr. 56–69)"
+      ],
+      "nesir_tercume": "H. Suter, Bibliotheca Mathematica 12 (1911–12), s. 289–332."
+    },
+    {
+      "no": 2,
+      "ad": "Makâle fî Terbîi’d-dâire",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Suter’e göre çalışma, dairenin kareleştirilmesinin mümkün oluşuna dair matematiksel ve felsefî gerekçeler sunar.",
+      "gas": "GAS V, TR s. 325, PDF s. 345",
+      "nushalar": [
+        "İstanbul, Carullah 1502/15 (H. 894)",
+        "Berlin 5941",
+        "Manchester 381",
+        "Vatikan 320"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 3,
+      "ad": "Makâle müstaksât fi’l-eşkâli’l-hilâliyye",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Hipokrat hilallerinin kareleştirilmesini inceler.",
+      "gas": "GAS V, TR s. 325, PDF s. 345",
+      "nushalar": [
+        "İstanbul, Atıf 1714/17",
+        "Londra, India Office 1270/12",
+        "Berlin, Or. Oct. 2970/3"
+      ],
+      "nesir_tercume": "Berlin nüshası için GAS VII, TR s. 364."
+    },
+    {
+      "no": 4,
+      "ad": "Havâssü’l-müselles min ciheti’l-amûd",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Üçgenin dikmesiyle ilgili özellikleri ve bunların genel şartlarını araştırır.",
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "nushalar": [
+        "Bankipore 2468 (H. 631)"
+      ],
+      "nesir_tercume": "Haydarabat 1938–39. H. Hermelink, Sudhoffs Archiv 48 (1964), s. 240–247."
+    },
+    {
+      "no": 5,
+      "ad": "Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Kutup yüksekliğini yüksek doğrulukla tayin etme usulü.",
+      "gas": "GAS V, TR s. 326, PDF s. 346 ve GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "İstanbul, Fatih 3439",
+        "İstanbul, Atıf 1714/4",
+        "Berlin, Oct. 2970/6",
+        "New York, Columbia University Or. 45 (vr. 19a–24a)"
+      ],
+      "nesir_tercume": "Ek nüsha için GAS VII, TR s. 364."
+    },
+    {
+      "no": 6,
+      "ad": "el-Kavlü’l-ma‘rûf bi’l-Garîb fî hisâbi’l-muâmelât",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Ticarî hesap üzerine risale. Sezgin eklerde bunu Kıptî hesap sistemini ele alan diğer muâmelât kitabından ayırır.",
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "nushalar": [
+        "İstanbul, Atıf 1714/13",
+        "Berlin, Or. Oct. 2970/17"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 7,
+      "ad": "Fasl fî Usûli’l-misâha ve zikrihâ bi’l-berâhîn",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Alan ve hacim ölçümünün ilkelerini ispatlarıyla verir.",
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "nushalar": [
+        "İstanbul, Fatih 3439/14",
+        "Londra, India Office 1270/9"
+      ],
+      "nesir_tercume": "Haydarabat, 1938. E. Wiedemann, Aufsätze I, s. 534 vd."
+    },
+    {
+      "no": 8,
+      "ad": "Kavl fî Misâhati’l-küre",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Kürenin ölçülmesini konu alır.",
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "nushalar": [
+        "İstanbul, Atıf 1714/20",
+        "Berlin, Oct. 2970/13",
+        "Petersburg, Or. Inst. 89/4"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 9,
+      "ad": "Makâle fî enne’l-küre evsau’l-eşkâli’l-mücesseme ve enne’d-dâire evsau’l-eşkâli’l-musattaha",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Eşit çevreli düzlem şekilleri ile eşit yüzeyli cisimlerde daire ve kürenin en büyük alan veya hacmi vermesini araştırır.",
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "nushalar": [
+        "İstanbul, Atıf 1714/18",
+        "Berlin, Oct. 2970/9"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 10,
+      "ad": "Kavl fi’stihrâci mes’ele adediyye",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Yediye bölünüp ikiden altıya kadar sayılara bölündüğünde bir kalanını veren sayıların bulunması. Tek çözüm ile çözüm dizisini ayırt eder.",
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "nushalar": [
+        "Londra, India Office 1270/20"
+      ],
+      "nesir_tercume": "Wiedemann, Aufsätze I, s. 529–531."
+    },
+    {
+      "no": 11,
+      "ad": "Mes’ele adediyye mücesseme",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Kübik sayılara ilişkin problem.",
+      "gas": "GAS V, TR s. 327, PDF s. 347",
+      "nushalar": [
+        "Londra, India Office 1270/17"
+      ],
+      "nesir_tercume": "J. Sesiano, Centaurus 20 (1976), s. 189–195. GAS VII, TR s. 364."
+    },
+    {
+      "no": 12,
+      "ad": "Makâle fi’l-ma‘lûmât",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Geometride verilen büyüklükler üzerine çalışma. Müellif, ilk kitaptaki yenilikler ile ikinci kitabın Öklid’le ilişkisini ayırır.",
+      "gas": "GAS V, TR s. 327, PDF s. 347",
+      "nushalar": [
+        "Paris 2458/5 (H. 539)",
+        "Kuybişev, yer numarası belirtilmemiş (vr. 304a–316b)"
+      ],
+      "nesir_tercume": "L. A. Sédillot, Journal asiatique 13 (1834), s. 435–458. Ek nüsha için GAS VII, TR s. 364."
+    },
+    {
+      "no": 13,
+      "ad": "Makâle fî Ameli’l-müsebba‘",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Yedigenin geometrik inşası.",
+      "gas": "GAS V, TR s. 327, PDF s. 347",
+      "nushalar": [
+        "İstanbul, Atıf 1714/19"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 14,
+      "ad": "Fasl fî mukaddimâti dıli’l-müsebba‘",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Düzgün yedigenin kenarını inşa etmek için önermeler. Arşimet üzerine sonradan eklenen kısa metinden ayrıdır.",
+      "gas": "GAS V, TR s. 327, PDF s. 347",
+      "nushalar": [
+        "Londra, India Office 734/21"
+      ],
+      "nesir_tercume": "C. Schoy, Hannover 1927, s. 84–91."
+    },
+    {
+      "no": 15,
+      "ad": "Kavl fî Semti’l-kıble bi’l-hisâb",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Kıble azimutunun hesap yoluyla bulunması.",
+      "gas": "GAS V, TR s. 327, PDF s. 347 ve GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "İstanbul, Fatih 3439/12",
+        "İstanbul, Atıf 1714/1",
+        "Tahran, Meclis 3900/1"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 16,
+      "ad": "İstihrâcü semti’l-kıble",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Sezgin’in önceki risaleden ayrı listelediği kıble tayini çalışması.",
+      "gas": "GAS V, TR s. 327, PDF s. 347 ve GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "İstanbul, Fatih 5396/5",
+        "Oxford, Bodleian Seld. 3140/7",
+        "Petersburg, Or. Inst. 89/9"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 17,
+      "ad": "Makâle fi’t-Tahlîl ve’t-terkîb",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Matematiksel analiz ve sentezin yöntemleri.",
+      "gas": "GAS V, TR s. 328, PDF s. 348",
+      "nushalar": [
+        "İstanbul, Reşit 1191/1",
+        "Dublin, Chester Beatty 3652/12",
+        "Kahire, Teymûr riyâd. 323",
+        "Kuybişev, yer numarası belirtilmemiş (vr. 317a–336b)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 18,
+      "ad": "Kitâbü’l-Muâmelât fi’l-hisâb",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Kıptî hesap sistemini açıklamaya çalışır. Garîb başlıklı eser ayrıca kayıtlıdır (GAS VII, TR s. 364).",
+      "gas": "GAS V, TR s. 328, PDF s. 348",
+      "nushalar": [
+        "İstanbul, Feyzullah 1365/2 (90 vr.)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 19,
+      "ad": "Risâle fî Hutûti’s-sâât",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Saat çizgilerini ve İbrâhim b. Sinân’ın önceki yöntemlere yönelttiği itirazları ele alır.",
+      "gas": "GAS V, TR s. 328, PDF s. 348 ve GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "İstanbul, Atıf 1714/7"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 20,
+      "ad": "Risâle fi’r-Ruhâmâti’l-ufkiyye",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Yatay güneş saatleri üzerine çalışma.",
+      "gas": "GAS V, TR s. 328, PDF s. 348 ve GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "İstanbul, Atıf 1714/6",
+        "Tahran, Tungâbunî 110/1",
+        "Berlin, Oct. 2970/14"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 21,
+      "ad": "Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Tek gölge kullanarak yerel meridyenin tayini.",
+      "gas": "GAS V, TR s. 328, PDF s. 348 ve GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [
+        "İstanbul, Atıf 1714/2",
+        "Berlin, Oct. 2970/4"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 22,
+      "ad": "Makâle fî Mesâili’t-telâkî",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Bir malı almak isteyen birden çok kişinin ödemeleri arasındaki ilişkileri genel bir hesap problemine dönüştürür.",
+      "gas": "GAS V, TR s. 328, PDF s. 348",
+      "nushalar": [
+        "Petersburg, Or. Inst. 89/7"
+      ],
+      "nesir_tercume": "Wiedemann, Aufsätze II, s. 616–621."
+    },
+    {
+      "no": 23,
+      "ad": "Mes’ele hendesiyye",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "İki kenarın toplamı, üçüncü kenar ve alan verilince üçgenin belirlenmesini inceler.",
+      "gas": "GAS V, TR s. 329, PDF s. 349",
+      "nushalar": [
+        "Oxford, Bodleian Seld. 3140, 7/5"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 24,
+      "ad": "Risâle fî Berkâri’d-devâiri’l-izâm",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Büyük dairelerin çizimiyle ilgili geometrik alet üzerine.",
+      "gas": "GAS V, TR s. 329, PDF s. 349",
+      "nushalar": [
+        "Londra, India Office 1270/16",
+        "Leiden, Or. 133/6"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 25,
+      "ad": "Ma‘rifetü irtifâi’l-eşhâsi’l-kâime ve a‘mideti’l-cibâl ve irtifâi’l-guyûm",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Dik duran nesnelerin, dağların ve bulutların yüksekliklerinin tayini.",
+      "gas": "GAS V, TR s. 329, PDF s. 349",
+      "nushalar": [
+        "Leiden, Or. 14/8",
+        "Tahran, Meclis 2773/2",
+        "New York, Columbia University Or. 45 (vr. 121–122)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 26,
+      "ad": "Makâle fîmâ ya‘ridu mine’l-ihtilâf fî irtifââti’l-kevâkib",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Yıldızların hesaplanan yüksekliklerindeki farklılıklar.",
+      "gas": "GAS V, TR s. 329, PDF s. 349",
+      "nushalar": [
+        "İstanbul, Fatih 3439 (vr. 151a–155a)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 27,
+      "ad": "Hallü şükûki Kitâbi Uklîdis fi’l-usûl ve şerhu meânîhi",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Elementler’in güçlüklerini ve kavramlarını açıklayan eser.",
+      "gas": "GAS V, TR s. 329, PDF s. 349",
+      "nushalar": [
+        "İstanbul Üniversitesi A. 800",
+        "Bursa, Haraççı 1172/2 (H. 477)",
+        "İstanbul, Fatih 3439/2"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 28,
+      "ad": "Şerhu musâderâti Uklîdis",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Öklid’in tanımları, aksiyomları ve postulaları üzerine şerh.",
+      "gas": "GAS V, TR s. 330, PDF s. 350",
+      "nushalar": [
+        "İstanbul, Feyzullah 1359/2",
+        "İstanbul, III. Ahmed 3454/2",
+        "Bursa, Haraççı 1172/1 (H. 477)",
+        "Cezayir 1446"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 29,
+      "ad": "Risâle fî Kısmeti’l-mikdâreyni’l-muhtelifeyn",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Elementler’in onuncu kitabında geçen eşit olmayan iki büyüklüğün bölünmesi.",
+      "gas": "GAS V, TR s. 330, PDF s. 350",
+      "nushalar": [
+        "Petersburg, Or. Inst. 89/5"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 30,
+      "ad": "Risâle fi’l-Fevâid ve’l-müstenbatât min şerhi’l-musâderât",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Postulatlar şerhinden çıkan sonuçlar üzerine mektup.",
+      "gas": "GAS V, TR s. 330, PDF s. 350",
+      "nushalar": [
+        "İstanbul, Carullah 2061/14"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 31,
+      "ad": "Makâle fî Kısmeti’l-hatt ellezî ista‘melehû Arşimîdis",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Arşimet’in Küre ve Silindir’inin ikinci kitabında kullandığı doğru parçasının bölünmesi.",
+      "gas": "GAS V, TR s. 330, PDF s. 350",
+      "nushalar": [
+        "İstanbul, III. Ahmed 3453/16",
+        "Londra, India Office 1270/18"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 32,
+      "ad": "Risâle fî Şekli Benî Mûsâ",
+      "alan": "Matematik",
+      "statu": "Yazma kaydı",
+      "ozet": "Benû Mûsâ’nın Apollonios’un Konika’sı için öne sürdüğü geometrik önermenin incelenmesi.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [
+        "İstanbul, Atıf 1714/16",
+        "Londra, British Museum Add. 14332/2"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 33,
+      "ad": "Şerhu Usûli Uklîdis fi’l-hendese ve’l-aded ve telhîsuhû",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Elementler’in geometrik ve aritmetik içeriğine ilişkin şerh ve özet.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 34,
+      "ad": "Kitâb fîhi’l-usûlü’l-hendesiyye ve’l-adediyye min kitâbey Uklîdis ve Abulîniyûs",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Öklid ve Apollonios’un eserlerindeki geometri ve sayı ilkelerini bir arada inceler.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 35,
+      "ad": "el-Kitâbü’l-câmi‘ fî usûli’l-hisâb",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Hesap sanatının ilkelerini derleyen kitap.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 36,
+      "ad": "Kitâb fî Tahlîli’l-mesâili’l-hendesiyye",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Geometrik problemlerin analizini konu alır.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 37,
+      "ad": "Kitâb fî Tahlîli’l-mesâili’l-adediyye bi-ciheti’l-cebr ve’l-mukâbele",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Sayı problemlerinin cebir ve mukabele aracılığıyla ispatlı çözümlemesi.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 38,
+      "ad": "Kitâb fî Tahlîli’l-mesâili’l-hendesiyye ve’l-adediyye cemîan",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Geometri ve aritmetik problemlerini birlikte ele alan ayrı fihrist maddesi.",
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 39,
+      "ad": "Makâle fî İcârâti’l-hufûr ve’l-ebniye",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Kazı ve yapı işleriyle ilgili geometrik hesaplar.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 40,
+      "ad": "Telhîsu makâlâti Abulîniyûs fî kutûi’l-mahrûtât",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Apollonios’un koni kesitleri üzerine kitaplarının özeti.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 41,
+      "ad": "Makâle fi’l-hisâbi’l-Hindî",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Hint hesap sistemi üzerine makale.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 42,
+      "ad": "Makâle fîmâ ted‘û ileyhi hâcetü’l-umûri’ş-şer‘iyye mine’l-umûri’l-hendesiyye",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Dinî uygulamalarda ihtiyaç duyulan geometri konuları.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 43,
+      "ad": "Kitâb fi’l-medhal ile’l-umûri’l-hendesiyye",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Geometriye giriş.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 44,
+      "ad": "Makâle fi’ntizâi’l-burhân alâ enne’l-kat‘a’z-zâid ve’l-hattayn…",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Hiperbol ile ona yaklaşan doğrular arasındaki ilişkinin ispatı. Başlık kısaltılmıştır.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 45,
+      "ad": "Ecvibetü seb‘i mesâil ta‘lîmiyye",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Bağdat’ta ortaya atılan yedi matematik sorusuna cevaplar.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 46,
+      "ad": "Makâle fi’stihrâci mâ beyne’l-beledeyn fi’l-bu‘d",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "İki yerin uzaklığını geometri yoluyla belirleme.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 47,
+      "ad": "Makâle fî Usûli’l-mesâili’l-adediyyeti’ş-şumm ve tahlîlihâ",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "İrrasyonel sayılara ilişkin problemlerin ilkeleri ve analizi.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 48,
+      "ad": "Makâle fî Halli şekkin redden alâ Uklîdis fi’l-makâleti’l-hâmise",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Öklid’in beşinci kitabındaki bir güçlük hakkında.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 49,
+      "ad": "Risâle fî Burhâni’ş-şekl ellezî kaddemehû Arşimîdis fî kısmeti’z-zâviye",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Arşimet’in açının üçe bölünmesi için kullandığı önermenin ispatı.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 50,
+      "ad": "Makâle fi’stihrâci erbaati hutût beyne hattayn",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "İki doğru parçası arasında dört orta orantılı bulunması.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 51,
+      "ad": "Makâle fî Havâssi’l-kat‘i’l-mükâ",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Parabolün özellikleri.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 52,
+      "ad": "Makâle fî Havâssi’l-kat‘i’z-zâid",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Hiperbolün özellikleri.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 53,
+      "ad": "Makâle fî Ameli muhammes fî murabba‘",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Bir dörtgen içine beşgen çizimi.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 54,
+      "ad": "Makâle fi’stihrâci dıli’l-muka‘ab",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Yazma kaydı",
+      "ozet": "Küpün kenarının bulunması. Sonraki ekte yazması tanımlanmıştır (GAS VII, TR s. 364).",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [
+        "Kuybişev, yer numarası belirtilmemiş (vr. 452a–b)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 55,
+      "ad": "Makâle fî A‘dâdi’l-vefk",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Sihirli karelerde sayıların düzenlenmesi.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 56,
+      "ad": "Makâle fi’l-küreti’l-müteharrike ale’s-sath",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Düzlem üzerinde hareket eden küre.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 57,
+      "ad": "Makâle fî Hisâbi’l-hataeyn",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Çift yanlış hesabı.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 58,
+      "ad": "Makâle fî Havâssi’d-devâir",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Yazma kaydı",
+      "ozet": "Dairelerin özellikleri. Daha sonraki yazma tespiti GAS VII, TR s. 365’tedir.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [
+        "Kuybişev, yer numarası belirtilmemiş (vr. 395a–451b)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 59,
+      "ad": "Makâle fî a‘zami’l-hutût elletî teka‘u fî kıt‘ati’d-dâire",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Bir daire parçasına çizilebilecek en uzun doğru.",
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 60,
+      "ad": "Makâle fî Şerhi’l-Arismâtîkî alâ tarîki’t-ta‘lîk",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Diophantos’un aritmetiği üzerine açıklayıcı notlar.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 61,
+      "ad": "Kavl fî Kısmeti’l-munharif",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Genel bir yamuğun bölünmesi.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 62,
+      "ad": "Kitâb fî Berkâri’l-kutû‘",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Kesitler üzerine iki makaleden oluşan tek eser.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 63,
+      "ad": "Makâle fî Merâkizi’l-eskâl",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Ağırlık merkezlerinin belirlenmesi.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 64,
+      "ad": "Hint hesabının temelleri üzerine makale",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Sezgin’in fihristinde 32. sıradadır. Aynı listedeki 9 numaralı Hint hesabı makalesinden ayrı kaydedilir.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 65,
+      "ad": "Makâle fî Halli şekkin fî mücessemâti Kitâbi Uklîdis",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Öklid’in katı cisimler geometrisindeki bir güçlüğü inceler.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 66,
+      "ad": "Kavl fî Halli şekkin fi’l-makâleti’s-sâniyete aşre min Kitâbi Uklîdis",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Öklid’in on ikinci kitabındaki bir güçlüğe dair.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 67,
+      "ad": "Hams makâlât fî Kitâbi Diyûfantis fî mesâili’l-cebr",
+      "alan": "Matematik · müellif fihristi",
+      "statu": "Fihrist kaydı",
+      "ozet": "Diophantos üzerine beş makale. İshak b. Yûnis’in İbnü’l-Heysem’den tuttuğu notlar biçiminde aktarılır.",
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 68,
+      "ad": "Risâle fî Hey’eti’l-âlem",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Dünyanın ve gök kürelerinin kuruluşunu fiziksel bir düzen içinde açıklar.",
+      "gas": "GAS VI, TR s. 219, PDF s. 235",
+      "nushalar": [
+        "Londra, India Office 1270/15",
+        "Kastamonu, Genel 2298"
+      ],
+      "nesir_tercume": "Jakob ben Mahir’in İbranice tercümesi."
+    },
+    {
+      "no": 69,
+      "ad": "Makâle fî Keyfiyyeti’r-rasad",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Astronomik gözlemin uygulanması hakkında.",
+      "gas": "GAS VI, TR s. 220, PDF s. 236",
+      "nushalar": [
+        "Dublin, Chester Beatty 4549"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 70,
+      "ad": "Makâle fî Dav’i’l-kamer",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Ay’ın aydınlanmış yüzeyindeki her noktadan ışık yayıldığını savunur. Ayna modelinin bu yayılmayı açıklamadaki güçlüğünü tartışır.",
+      "gas": "GAS VI, TR s. 220, PDF s. 236",
+      "nushalar": [
+        "Londra, India Office 1270/9"
+      ],
+      "nesir_tercume": "Haydarabat, 1938–39."
+    },
+    {
+      "no": 71,
+      "ad": "Risâle fî Edvâi’l-kevâkib",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Yıldız ışıklarının niteliğiyle Ay ışığının özel durumunu karşılaştırır.",
+      "gas": "GAS VI, TR s. 220, PDF s. 236",
+      "nushalar": [
+        "İstanbul, Fatih 3439/5 (H. 587)",
+        "İstanbul, Atıf 1714/12"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 72,
+      "ad": "Risâle fî Mâhiyyeti’l-eser ellezî fî vechi’l-kamer",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Ay yüzünde gözlenen lekelerin doğasını inceler.",
+      "gas": "GAS VI, TR s. 221, PDF s. 237",
+      "nushalar": [
+        "İskenderiye, Belediye 2096 d"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 73,
+      "ad": "Cevâb an suâli’s-sâil ani’l-mecerre",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Samanyolu’nun atmosferde mi yoksa gökte mi bulunduğunu sorar.",
+      "gas": "GAS VI, TR s. 221, PDF s. 237",
+      "nushalar": [
+        "Leiden, Or. 184/10 (H. 515)",
+        "Edirne, Selimiye 713/11"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 74,
+      "ad": "Risâle fî Halli şükûki hareketi’l-iltifâf",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Batlamyus’un eğim açıları hakkındaki açıklamalarına karşı çıkışları inceler.",
+      "gas": "GAS VI, TR s. 221, PDF s. 237",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 75,
+      "ad": "Risâle fî Sûreti’l-küsûf",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Bir açıklıktan geçen ışığın tutulma sırasında oluşturduğu görüntüyü inceler.",
+      "gas": "GAS VI, TR s. 221, PDF s. 237",
+      "nushalar": [
+        "İstanbul, Fatih 3439/3 (H. 586)",
+        "Londra, India Office 461/2"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 76,
+      "ad": "Risâle fî Hareketi’l-kamer",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Batlamyus’un Ay’ın ortalama hareketi hakkındaki açıklamalarını uzlaştırır.",
+      "gas": "GAS VI, TR s. 222, PDF s. 238",
+      "nushalar": [
+        "İstanbul, Fatih 3439/13 (H. 587)",
+        "Oxford, Bodleian Seld. 3140, 7/3"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 77,
+      "ad": "Kavl fî İhtilâfi manzari’l-kamer",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Ay paralaksı üzerine metin.",
+      "gas": "GAS VI, TR s. 222, PDF s. 238",
+      "nushalar": [
+        "Londra, India Office 1270/19",
+        "Petersburg, Or. Inst. 89/10"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 78,
+      "ad": "Tashîhu’l-a‘mâli’n-nücûmiyye",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Astronomik işlemlerin düzeltilmesi üzerine. Nüsha ile müellif listesi birlikte değerlendirilir.",
+      "gas": "GAS VI, TR s. 222, PDF s. 238",
+      "nushalar": [
+        "Oxford, Bodleian Seld. 3140, 7/8 (H. 633)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 79,
+      "ad": "Makâle fi’t-Tenbîh alâ mevâdıi’l-galat fî keyfiyyeti’r-rasad",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Rasat usullerinde hatanın doğabileceği yerleri belirler.",
+      "gas": "GAS VI, TR s. 222, PDF s. 238",
+      "nushalar": [
+        "İskenderiye, Belediye 2099 d"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 80,
+      "ad": "Hallü şükûk fî Kitâbi’l-Mecistî",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Almagest’in bazı âlimlere güç gelen pasajlarının çözümü.",
+      "gas": "GAS VI, TR s. 222, PDF s. 238",
+      "nushalar": [
+        "İstanbul, Fatih 3439/10 (H. 587)",
+        "İstanbul, Veliyüddin 2304/1"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 81,
+      "ad": "eş-Şükûk alâ Batlamyûs",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Batlamyus’un astronomi ve optik metinlerindeki güçlükleri ve fiziksel modellerini tartışır.",
+      "gas": "GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "Oxford, Bodleian Seld. 3140, 7/9 (H. 633)",
+        "İskenderiye, Belediye 2057 d"
+      ],
+      "nesir_tercume": "A. I. Sabra ve N. eş-Şihâbî, Kahire 1971 (GAS V, TR s. 151)."
+    },
+    {
+      "no": 82,
+      "ad": "Şerhu’l-Mecistî",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Almagest’i okuyanlar için açıklamalar. Sezgin şerhin girişinden örnek verir.",
+      "gas": "GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "İstanbul, III. Ahmed 3329/2"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 83,
+      "ad": "el-Mesâil ve’l-ecvibe",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Almagest’in birinci, dokuzuncu ve on üçüncü kitaplarındaki problemler.",
+      "gas": "GAS VI, TR s. 223, PDF s. 239",
+      "nushalar": [
+        "Oxford, Bodleian Thurston 3",
+        "Oxford, Bodleian Marsh. 713"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 84,
+      "ad": "Makâle fi’stihrâci hatti nısfi’n-nehâr alâ gâyeti’t-tahkîk",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Meridyenin hassas tayini üzerine çalışma. Tek gölgeyi konu alan risaleden ayrı listelenir.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [
+        "Berlin, Oct. 2970/5 (Kādîzâde istinsahı)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 85,
+      "ad": "Makâle fî enne mâ yürâ mine’s-semâ hüve ekser min nısfihâ",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Gökyüzünün görülebilen bölümünün yarıdan fazla oluşu. Sezgin iki telif şeklini bildirir.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [
+        "Oxford, Bodleian Thurston 3",
+        "Oxford, Bodleian Marsh. 713"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 86,
+      "ad": "Makâle fî Hareketi’l-iltifâf",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Aynı hareket hakkındaki güçlükleri inceleyen diğer risalede bu esere atıf vardır.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 87,
+      "ad": "Taşıyıcı yörüngede düzgün hareket üzerine makale",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Başlığı verilmeden tarif edilen gezegen teorisi çalışması. İçeriğine Hayyâm’ın göndermesi Kutbüddin eş-Şîrâzî aracılığıyla bilinir.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 88,
+      "ad": "Makâle fî Hey’eti harekâti külli vâhid mine’l-kevâkibi’s-seb‘a",
+      "alan": "Astronomi",
+      "statu": "Yazma kaydı",
+      "ozet": "Yedi gezegenin hareketlerinin ayrı ayrı tasviri.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [
+        "Kuybişev, yer numarası belirtilmemiş (vr. 337a–394b)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 89,
+      "ad": "Risâle ilâ ba‘di’r-rüesâ fi’l-hass alâ ameli’r-rasadi’n-nücûmî",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Devlet adamlarını astronomi gözlemlerini desteklemeye çağıran mektup.",
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 90,
+      "ad": "Kitâb fi’r-Redd alâ Ebi’l-Hasan Ali b. el-Abbâs b. Fesencus",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Fesencus’un astronomlara yönelttiği itirazlara cevap.",
+      "gas": "GAS VI, TR s. 225, PDF s. 241",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 91,
+      "ad": "Cevâb mâ ecâbe bihî Ebü’l-Hasan b. Fesencus",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Fesencus’un cevabına yazılan ikinci cevap. Tartışmanın farklı aşamasını belgeler.",
+      "gas": "GAS VI, TR s. 225, PDF s. 241",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 92,
+      "ad": "Makâle fî Rü’yeti’l-kevâkib",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Gezegenlerin görünürlüğü üzerine.",
+      "gas": "GAS VI, TR s. 225, PDF s. 241",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 93,
+      "ad": "Makâle fi’r-Redd alâ men hâlefehû fî mâhiyyeti’l-mecerre",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Samanyolu’nun niteliği konusunda karşı görüş sahiplerine cevap.",
+      "gas": "GAS VI, TR s. 225, PDF s. 241",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 94,
+      "ad": "Kitâbü’r-Redd ale’l-müneccimîn",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Necâşî ve İbn Tâvûs’un kayıtlarıyla zikredilen reddiye.",
+      "gas": "GAS VI, TR s. 225, PDF s. 241",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 95,
+      "ad": "Kitâb fî Tesbîti ahkâmi’n-nücûm bi-ciheti’l-burhân",
+      "alan": "Astronomi",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Astrolojik hükümlerin ispatına ilişkin başlık. Sezgin içerik değerlendirmesi yapabilmek için yeterli metin bulunmadığını bildirir.",
+      "gas": "GAS VI, TR s. 219, PDF s. 235",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 96,
+      "ad": "Telhîsu Kitâbi’l-Âsâri’l-ulviyye li-Aristâtâlîs",
+      "alan": "Meteoroloji",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Aristoteles’in meteorolojisinin özeti. İbn Ebî Usaybia II, 97’de anılır.",
+      "gas": "GAS VII, TR s. 251, PDF s. 271",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 97,
+      "ad": "Makâle fi’l-kevâkibi’l-hâdise",
+      "alan": "Meteoroloji",
+      "statu": "Kaynaklarda anılan",
+      "ozet": "Kuyrukluyıldızlar ve yıldız kaymalarıyla ilişkilendirilen atmosfer olayları üzerine.",
+      "gas": "GAS VII, TR s. 251, PDF s. 271",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 98,
+      "ad": "Makâle fî Kavsi kuzah ve’l-hâle",
+      "alan": "Meteoroloji",
+      "statu": "Mevcut",
+      "ozet": "Gökkuşağı ve hale hakkındaki deneysel açıklama. Kemâleddin el-Fârisî’nin eleştirileriyle birlikte izlenebilir.",
+      "gas": "GAS VII, TR s. 251, PDF s. 271",
+      "nushalar": [],
+      "nesir_tercume": "E. Wiedemann, SBPMSE 46 (1914), s. 39–56."
+    },
+    {
+      "no": 99,
+      "ad": "Kitâbü’l-Menâzır",
+      "alan": "Optik",
+      "statu": "Mevcut",
+      "ozet": "Küresel, konik ve silindirik aynalara ilişkin geometrik incelemeler içerir. Jordanus’un kürenin kesilmesi probleminde bu eserden yararlandığı da belirtilir.",
+      "gas": "GAS V, TR s. 221, 319–320",
+      "nushalar": [],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 100,
+      "ad": "Min kelâmi İbni’l-Heysem alâ mukaddimeti Arşimîdis fî dıli’l-müsebba‘",
+      "alan": "Geometri",
+      "statu": "Yazma kaydı",
+      "ozet": "Arşimet’in yedigen önermesi üzerine kısa metin. Sezgin eski kataloğunun 14. maddesinden ayrı olduğunu özellikle belirtir.",
+      "gas": "GAS VII, TR s. 364, PDF s. 384",
+      "nushalar": [
+        "Oxford, Bodleian Marsh. 713/32 (H. 765)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 101,
+      "ad": "Makâle fî Temâmi Kitâbi’l-Mahrûtât",
+      "alan": "Geometri",
+      "statu": "Yazma kaydı",
+      "ozet": "Konika’yı tamamlama çalışması. Sezgin bunun sekizinci kitapla özdeşliği konusunda soruyu açık bırakır.",
+      "gas": "GAS V, TR s. 125, PDF s. 145",
+      "nushalar": [
+        "Manisa, Genel 1706 (H. 699)"
+      ],
+      "nesir_tercume": ""
+    },
+    {
+      "no": 102,
+      "ad": "Risâle fi’stihrâci şükûki’l-mücessemât min Kitâbi Uklîdis, tetimmetü Kitâbi Îrûn",
+      "alan": "Geometri",
+      "statu": "Yazma kaydı",
+      "ozet": "Heron’un kitabına ek olarak korunan çalışma. Geometrik cisimlere dair güçlükleri konu alır.",
+      "gas": "GAS V, TR s. 137, PDF s. 157",
+      "nushalar": [
+        "İstanbul, Yeni Cami 217/2 (H. 893)"
+      ],
+      "nesir_tercume": ""
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 33,
+      "kutuphaneler": "İstanbul Üniversitesi A. 800 · İstanbul, Atıf 1714/1 · İstanbul, Atıf 1714/12 · İstanbul, Atıf 1714/13 · İstanbul, Atıf 1714/16 · İstanbul, Atıf 1714/17 · İstanbul, Atıf 1714/18 · İstanbul, Atıf 1714/19 · İstanbul, Atıf 1714/2 · İstanbul, Atıf 1714/20 · İstanbul, Atıf 1714/4 · İstanbul, Atıf 1714/6 · İstanbul, Atıf 1714/7 · İstanbul, Carullah 1502/15 (H. 894) · İstanbul, Carullah 2061/14 · İstanbul, Fatih 3439 · İstanbul, Fatih 3439 (vr. 151a–155a) · İstanbul, Fatih 3439/10 (H. 587) · İstanbul, Fatih 3439/12 · İstanbul, Fatih 3439/13 (H. 587) · İstanbul, Fatih 3439/14 · İstanbul, Fatih 3439/2 · İstanbul, Fatih 3439/3 (H. 586) · İstanbul, Fatih 3439/5 (H. 587) · İstanbul, Fatih 5396/5 · İstanbul, Feyzullah 1359/2 · İstanbul, Feyzullah 1365/2 (90 vr.) · İstanbul, III. Ahmed 3329/2 · İstanbul, III. Ahmed 3453/16 · İstanbul, III. Ahmed 3454/2 · İstanbul, Reşit 1191/1 · İstanbul, Veliyüddin 2304/1 · İstanbul, Yeni Cami 217/2 (H. 893)"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "Birleşik Krallık",
+      "sayi": 12,
+      "kutuphaneler": "Londra, British Museum Add. 14332/2 · Londra, India Office 1270/11 (vr. 56–69) · Londra, India Office 1270/12 · Londra, India Office 1270/15 · Londra, India Office 1270/16 · Londra, India Office 1270/17 · Londra, India Office 1270/18 · Londra, India Office 1270/19 · Londra, India Office 1270/20 · Londra, India Office 1270/9 · Londra, India Office 461/2 · Londra, India Office 734/21"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 9,
+      "kutuphaneler": "Berlin 5941 · Berlin, Oct. 2970/13 · Berlin, Oct. 2970/14 · Berlin, Oct. 2970/4 · Berlin, Oct. 2970/5 (Kādîzâde istinsahı) · Berlin, Oct. 2970/6 · Berlin, Oct. 2970/9 · Berlin, Or. Oct. 2970/17 · Berlin, Or. Oct. 2970/3"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "Birleşik Krallık",
+      "sayi": 8,
+      "kutuphaneler": "Oxford, Bodleian Marsh. 713 · Oxford, Bodleian Marsh. 713/32 (H. 765) · Oxford, Bodleian Seld. 3140, 7/3 · Oxford, Bodleian Seld. 3140, 7/5 · Oxford, Bodleian Seld. 3140, 7/8 (H. 633) · Oxford, Bodleian Seld. 3140, 7/9 (H. 633) · Oxford, Bodleian Seld. 3140/7 · Oxford, Bodleian Thurston 3"
+    },
+    {
+      "sehir": "Petersburg",
+      "ulke": "Rusya",
+      "sayi": 5,
+      "kutuphaneler": "Petersburg, Or. Inst. 89/10 · Petersburg, Or. Inst. 89/4 · Petersburg, Or. Inst. 89/5 · Petersburg, Or. Inst. 89/7 · Petersburg, Or. Inst. 89/9"
+    },
+    {
+      "sehir": "Kuybişev",
+      "ulke": "Rusya",
+      "sayi": 5,
+      "kutuphaneler": "Kuybişev, yer numarası belirtilmemiş (vr. 304a–316b) · Kuybişev, yer numarası belirtilmemiş (vr. 317a–336b) · Kuybişev, yer numarası belirtilmemiş (vr. 337a–394b) · Kuybişev, yer numarası belirtilmemiş (vr. 395a–451b) · Kuybişev, yer numarası belirtilmemiş (vr. 452a–b)"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 3,
+      "kutuphaneler": "Tahran, Meclis 2773/2 · Tahran, Meclis 3900/1 · Tahran, Tungâbunî 110/1"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 3,
+      "kutuphaneler": "Leiden, Or. 133/6 · Leiden, Or. 14/8 · Leiden, Or. 184/10 (H. 515)"
+    },
+    {
+      "sehir": "İskenderiye",
+      "ulke": "Mısır",
+      "sayi": 3,
+      "kutuphaneler": "İskenderiye, Belediye 2057 d · İskenderiye, Belediye 2096 d · İskenderiye, Belediye 2099 d"
+    },
+    {
+      "sehir": "New York",
+      "ulke": "ABD",
+      "sayi": 2,
+      "kutuphaneler": "New York, Columbia University Or. 45 (vr. 121–122) · New York, Columbia University Or. 45 (vr. 19a–24a)"
+    },
+    {
+      "sehir": "Dublin",
+      "ulke": "İrlanda",
+      "sayi": 2,
+      "kutuphaneler": "Dublin, Chester Beatty 3652/12 · Dublin, Chester Beatty 4549"
+    },
+    {
+      "sehir": "Bursa",
+      "ulke": "Türkiye",
+      "sayi": 2,
+      "kutuphaneler": "Bursa, Haraççı 1172/1 (H. 477) · Bursa, Haraççı 1172/2 (H. 477)"
+    },
+    {
+      "sehir": "Manchester",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "Manchester 381"
+    },
+    {
+      "sehir": "Vatikan",
+      "ulke": "Vatikan",
+      "sayi": 1,
+      "kutuphaneler": "Vatikan 320"
+    },
+    {
+      "sehir": "Bankipore",
+      "ulke": "Hindistan",
+      "sayi": 1,
+      "kutuphaneler": "Bankipore 2468 (H. 631)"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 1,
+      "kutuphaneler": "Paris 2458/5 (H. 539)"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 1,
+      "kutuphaneler": "Kahire, Teymûr riyâd. 323"
+    },
+    {
+      "sehir": "Cezayir",
+      "ulke": "Cezayir",
+      "sayi": 1,
+      "kutuphaneler": "Cezayir 1446"
+    },
+    {
+      "sehir": "Kastamonu",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Kastamonu, Genel 2298"
+    },
+    {
+      "sehir": "Edirne",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Edirne, Selimiye 713/11"
+    },
+    {
+      "sehir": "Manisa",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Manisa, Genel 1706 (H. 699)"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü’l-Kıftî, Hukemâ, s. 165–168",
+        "bilgi": "Basra ve Mısır hakkında biyografik rivayetler.",
+        "gas": "GAS V, TR s. 325, PDF s. 345"
+      },
+      {
+        "eser": "İbn Ebî Usaybia, Uyûnü’l-enbâ II, 90–98",
+        "bilgi": "Müellifin eser listelerinin nakli.",
+        "gas": "GAS V, TR s. 325, PDF s. 345"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "H. Suter, Bibliotheca Mathematica 12 (1911–12), 289–332",
+        "konu": "Paraboloidin ölçülmesi risalesi.",
+        "gas": "GAS V, TR s. 325, PDF s. 345"
+      },
+      {
+        "eser": "A. I. Sabra ve N. eş-Şihâbî, Kahire 1971",
+        "konu": "eş-Şükûk alâ Batlamyûs neşri.",
+        "gas": "GAS V, TR s. 151, PDF s. 171"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "M. Schramm, Ibn al-Haythams Weg zur Physik",
+        "konu": "Matematik, ışık ve fizik yöntemleri.",
+        "gas": "GAS V, TR s. 319 ve VI, TR s. 218"
+      },
+      {
+        "eser": "Karl Kohl, Über das Licht des Mondes",
+        "konu": "Ay ışığı araştırmasının yorumu.",
+        "gas": "GAS VI, TR s. 218, PDF s. 234"
+      },
+      {
+        "eser": "A. I. Sabra, Isis 58 (1967), 77–85",
+        "konu": "Alacakaranlık metninin gerçek müellifi.",
+        "gas": "GAS XI, TR s. 64, PDF s. 78"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "M. Krause, İstanbul matematik yazmalarının kataloğu",
+        "kapsam": "Fatih ve Atıf koleksiyonlarında nüsha teşhisleri.",
+        "gas": "GAS V, TR s. 325–331"
+      },
+      {
+        "eser": "Uri, Oxford kataloğu, nr. 877",
+        "kapsam": "Seld. 3140 mecmuasındaki astronomi ve geometri risaleleri.",
+        "gas": "GAS V, TR s. 327, 329 ve VI, TR s. 222–223"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "M. Cantor, matematik tarihi, I",
+        "konu": "Sezgin’in optik problemin tanımında başvurduğu ve matematikçi portresini tartıştığı tarih.",
+        "gas": "GAS V, TR s. 319, PDF s. 339"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Alacakaranlık risalesinin aidiyeti",
+      "tur": "Kaynak tenkidi",
+      "ozet": "De crepusculis adıyla 1542’de Lizbon’da basılan metin Alhazen’e mal edilmişti. Sezgin, Sabra’nın incelemesine dayanarak müellifi Muhammed b. Muâz olarak verir. Atmosfer yüksekliği hesabını bu nispet üzerinden İbnü’l-Heysem’e bağlamak hatalıdır.",
+      "gas": "GAS V, TR s. 324 ve XI, TR s. 64"
+    },
+    {
+      "baslik": "Konika’nın müellifi ve müstensihi",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Ayasofya 2762, İbnü’l-Heysem’in istinsah çalışmasına tanıklık eder. Apollonios’un metni ile onun üzerine yazılan telhis ve tamamlama ayrı kayıtlardır.",
+      "gas": "GAS V, TR s. 124, PDF s. 144"
+    },
+    {
+      "baslik": "İki ticarî hesap metni",
+      "tur": "Kaynak tenkidi",
+      "ozet": "VII. ciltteki ek, Feyzullah 1365/2’deki Kıptî hesap kitabı ile Garîb başlıklı metnin ayrı olduğunu açıkça belirtir.",
+      "gas": "GAS VII, TR s. 364, PDF s. 384"
+    },
+    {
+      "baslik": "Fihrist kaydından yazma nüshaya",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Küpün kenarı ve dairelerin özellikleri üzerine eserler V. ciltte müellif listesinde görünür. VII. cilt ekleri Kuybişev nüshalarını bildirir. Eski statü tek başına eserin kaybolduğunu göstermez.",
+      "gas": "GAS V, TR s. 332 ve VII, TR s. 364–365"
+    },
+    {
+      "baslik": "Yedigen için iki farklı öncül metni",
+      "tur": "Kaynak tenkidi",
+      "ozet": "VII. ciltte Arşimet’in yedigen önermesine ilişkin kısa metin eklenir. Sezgin bunu V. ciltteki 14 numaralı Fasl’dan ayırır.",
+      "gas": "GAS VII, TR s. 364, PDF s. 384"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS I, TR s. 198, PDF s. 216",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "İbn Ebî Hayseme ve İbnü’l-Heysem el-Mervezî"
+    },
+    {
+      "gas": "GAS III, TR s. 309, PDF s. 331",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Ebû Alî Muhammed b. el-Hasan İbnü’l-Heysem · Zoolojiye ilişkin tartışmalı isim kaydı"
+    },
+    {
+      "gas": "GAS III, TR s. 411, PDF s. 433",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Abdurrahman b. İshak İbnü’l-Heysem"
+    },
+    {
+      "gas": "GAS V, TR s. 39, PDF s. 59",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Sâbit b. Kurre · Paraboloidin hacmi ve dördüncü kuvvetler"
+    },
+    {
+      "gas": "GAS V, TR s. 43, PDF s. 63",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Küresel aynada yansıma noktası"
+    },
+    {
+      "gas": "GAS V, TR s. 44, PDF s. 64",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Paralellik postulası ve dikdörtgen"
+    },
+    {
+      "gas": "GAS V, TR s. 47, PDF s. 67",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Ömer Hayyâm"
+    },
+    {
+      "gas": "GAS V, TR s. 69, PDF s. 89",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Hipokrat hilalleri ve dairenin kareleştirilebilirliği"
+    },
+    {
+      "gas": "GAS V, TR s. 124, PDF s. 144",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Konika’nın müellifi ve müstensihi · İbnü’l-Heysem’in istinsah ettiği Konika · Apollonios’un Konika’sının aktarımı ve tamamlanması"
+    },
+    {
+      "gas": "GAS V, TR s. 125, PDF s. 145",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Makâle fî Temâmi Kitâbi’l-Mahrûtât · Benû Mûsâ · Apollonios’un Konika’sının aktarımı ve tamamlanması"
+    },
+    {
+      "gas": "GAS V, TR s. 137, PDF s. 157",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fi’stihrâci şükûki’l-mücessemât min Kitâbi Uklîdis, tetimmetü Kitâbi Îrûn"
+    },
+    {
+      "gas": "GAS V, TR s. 151, PDF s. 171",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "A. I. Sabra ve N. eş-Şihâbî, Kahire 1971"
+    },
+    {
+      "gas": "GAS V, TR s. 221, PDF s. 241",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Küreyi bölme probleminin koni kesitleriyle çözümü"
+    },
+    {
+      "gas": "GAS V, TR s. 281, PDF s. 301",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Ebû Sehl el-Kûhî"
+    },
+    {
+      "gas": "GAS V, TR s. 318, PDF s. 338",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Hayatı ve eserleri"
+    },
+    {
+      "gas": "GAS V, TR s. 319, PDF s. 339",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Hâkim-Biemrillâh · M. Cantor, matematik tarihi, I · Matematik ve optik · Küresel aynada yansıma noktası"
+    },
+    {
+      "gas": "GAS V, TR s. 320, PDF s. 340",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Küresel aynada yansıma noktası · Paraboloidin hacmi ve dördüncü kuvvetler · Küreyi bölme probleminin koni kesitleriyle çözümü · Orantının iki tanımı arasındaki bağı incelemek"
+    },
+    {
+      "gas": "GAS V, TR s. 321, PDF s. 341",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Paralellik postulası ve dikdörtgen · Belirli kalanlar veren sayıların genel çözümü"
+    },
+    {
+      "gas": "GAS V, TR s. 322, PDF s. 342",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Kıble ve kutup yüksekliğinin tayini · Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek · İzoperimetrik şekiller ve düzgün çokgenlerin alanı"
+    },
+    {
+      "gas": "GAS V, TR s. 323, PDF s. 343",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Kiriş hesabını üçgenin yüksekliği ve çevrel çemberi üzerinden kurmak · Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı"
+    },
+    {
+      "gas": "GAS V, TR s. 324, PDF s. 344",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı · Deneyi düzenli bir araştırma aracı olarak kullanmak"
+    },
+    {
+      "gas": "GAS V, TR s. 325, PDF s. 345",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fî Misâhati’l-mücessemi’l-mükâ · Makâle fî Terbîi’d-dâire · Makâle müstaksât fi’l-eşkâli’l-hilâliyye · İbnü’l-Kıftî, Hukemâ, s. 165–168 · İbn Ebî Usaybia, Uyûnü’l-enbâ II, 90–98 · H. Suter, Bibliotheca Mathematica 12 (1911–12), 289–332 · Paraboloidin hacmi ve dördüncü kuvvetler · Hipokrat hilalleri ve dairenin kareleştirilebilirliği"
+    },
+    {
+      "gas": "GAS V, TR s. 326, PDF s. 346",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Havâssü’l-müselles min ciheti’l-amûd · Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk · el-Kavlü’l-ma‘rûf bi’l-Garîb fî hisâbi’l-muâmelât · Fasl fî Usûli’l-misâha ve zikrihâ bi’l-berâhîn · Kavl fî Misâhati’l-küre · Makâle fî enne’l-küre evsau’l-eşkâli’l-mücesseme ve enne’d-dâire evsau’l-eşkâli’l-musattaha · Kavl fi’stihrâci mes’ele adediyye · Kıble ve kutup yüksekliğinin tayini · Belirli kalanlar veren sayıların genel çözümü · İzoperimetrik şekiller ve düzgün çokgenlerin alanı · Eşkenar üçgende bir iç noktadan indirilen dikmelerin toplamı"
+    },
+    {
+      "gas": "GAS V, TR s. 327, PDF s. 347",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Mes’ele adediyye mücesseme · Makâle fi’l-ma‘lûmât · Makâle fî Ameli’l-müsebba‘ · Fasl fî mukaddimâti dıli’l-müsebba‘ · Kavl fî Semti’l-kıble bi’l-hisâb · İstihrâcü semti’l-kıble · Kıble ve kutup yüksekliğinin tayini · Belirli kalanlar veren sayıların genel çözümü · Sabit uzunluğu iki doğru arasına yerleştirmek ve düzgün yedigeni çizmek · Verilen büyüklükler, analiz ve sentez"
+    },
+    {
+      "gas": "GAS V, TR s. 328, PDF s. 348",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Makâle fi’t-Tahlîl ve’t-terkîb · Kitâbü’l-Muâmelât fi’l-hisâb · Risâle fî Hutûti’s-sâât · Risâle fi’r-Ruhâmâti’l-ufkiyye · Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid · Makâle fî Mesâili’t-telâkî · Verilen büyüklükler, analiz ve sentez · Ortak alım problemlerinde işlem sırasının ispatı · Verilen alan ve kenar koşullarından üçgeni belirlemek"
+    },
+    {
+      "gas": "GAS V, TR s. 329, PDF s. 349",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Mes’ele hendesiyye · Risâle fî Berkâri’d-devâiri’l-izâm · Ma‘rifetü irtifâi’l-eşhâsi’l-kâime ve a‘mideti’l-cibâl ve irtifâi’l-guyûm · Makâle fîmâ ya‘ridu mine’l-ihtilâf fî irtifââti’l-kevâkib · Hallü şükûki Kitâbi Uklîdis fi’l-usûl ve şerhu meânîhi · Ortak alım problemlerinde işlem sırasının ispatı · Verilen alan ve kenar koşullarından üçgeni belirlemek · Çemberde simetrik iki noktadan kurulan kareler bağıntısı · Dağların, bulutların ve dik cisimlerin yüksekliğini tayin etmek"
+    },
+    {
+      "gas": "GAS V, TR s. 330, PDF s. 350",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Şerhu musâderâti Uklîdis · Risâle fî Kısmeti’l-mikdâreyni’l-muhtelifeyn · Risâle fi’l-Fevâid ve’l-müstenbatât min şerhi’l-musâderât · Makâle fî Kısmeti’l-hatt ellezî ista‘melehû Arşimîdis · Küreyi bölme probleminin koni kesitleriyle çözümü · Orantının iki tanımı arasındaki bağı incelemek · Eşit olmayan büyüklükleri bölme ve tüketme ispatı"
+    },
+    {
+      "gas": "GAS V, TR s. 331, PDF s. 351",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fî Şekli Benî Mûsâ · Şerhu Usûli Uklîdis fi’l-hendese ve’l-aded ve telhîsuhû · Kitâb fîhi’l-usûlü’l-hendesiyye ve’l-adediyye min kitâbey Uklîdis ve Abulîniyûs · el-Kitâbü’l-câmi‘ fî usûli’l-hisâb · Kitâb fî Tahlîli’l-mesâili’l-hendesiyye · Kitâb fî Tahlîli’l-mesâili’l-adediyye bi-ciheti’l-cebr ve’l-mukâbele · Kitâb fî Tahlîli’l-mesâili’l-hendesiyye ve’l-adediyye cemîan · Apollonios’un Konika’sının aktarımı ve tamamlanması · Diophantos’un problemlerini cebir öğretimine aktarmak · Öklid ile Apollonios’un ilkelerini yeni bir ispat sırasına koymak · Hesap problemlerini geometrik analiz ve sayısal belirlemeyle çözmek"
+    },
+    {
+      "gas": "GAS V, TR s. 332, PDF s. 352",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Makâle fî İcârâti’l-hufûr ve’l-ebniye · Telhîsu makâlâti Abulîniyûs fî kutûi’l-mahrûtât · Makâle fi’l-hisâbi’l-Hindî · Makâle fîmâ ted‘û ileyhi hâcetü’l-umûri’ş-şer‘iyye mine’l-umûri’l-hendesiyye · Kitâb fi’l-medhal ile’l-umûri’l-hendesiyye · Makâle fi’ntizâi’l-burhân alâ enne’l-kat‘a’z-zâid ve’l-hattayn… · Ecvibetü seb‘i mesâil ta‘lîmiyye · Makâle fi’stihrâci mâ beyne’l-beledeyn fi’l-bu‘d · Makâle fî Usûli’l-mesâili’l-adediyyeti’ş-şumm ve tahlîlihâ · Makâle fî Halli şekkin redden alâ Uklîdis fi’l-makâleti’l-hâmise · Risâle fî Burhâni’ş-şekl ellezî kaddemehû Arşimîdis fî kısmeti’z-zâviye · Makâle fi’stihrâci erbaati hutût beyne hattayn · Makâle fî Havâssi’l-kat‘i’l-mükâ · Makâle fî Havâssi’l-kat‘i’z-zâid · Makâle fî Ameli muhammes fî murabba‘ · Makâle fi’stihrâci dıli’l-muka‘ab · Makâle fî A‘dâdi’l-vefk · Makâle fi’l-küreti’l-müteharrike ale’s-sath · Makâle fî Hisâbi’l-hataeyn · Makâle fî Havâssi’d-devâir · Makâle fî a‘zami’l-hutût elletî teka‘u fî kıt‘ati’d-dâire"
+    },
+    {
+      "gas": "GAS V, TR s. 333, PDF s. 353",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Makâle fî Şerhi’l-Arismâtîkî alâ tarîki’t-ta‘lîk · Kavl fî Kısmeti’l-munharif · Kitâb fî Berkâri’l-kutû‘ · Makâle fî Merâkizi’l-eskâl · Hint hesabının temelleri üzerine makale · Makâle fî Halli şekkin fî mücessemâti Kitâbi Uklîdis · Kavl fî Halli şekkin fi’l-makâleti’s-sâniyete aşre min Kitâbi Uklîdis · Hams makâlât fî Kitâbi Diyûfantis fî mesâili’l-cebr · Diophantos’un problemlerini cebir öğretimine aktarmak"
+    },
+    {
+      "gas": "GAS VI, TR s. 73, PDF s. 89",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Bir astronomi modelinin nasıl sınanacağını tanımlamak"
+    },
+    {
+      "gas": "GAS VI, TR s. 74, PDF s. 90",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Bir astronomi modelinin nasıl sınanacağını tanımlamak"
+    },
+    {
+      "gas": "GAS VI, TR s. 75, PDF s. 91",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Bir astronomi modelinin nasıl sınanacağını tanımlamak"
+    },
+    {
+      "gas": "GAS VI, TR s. 216, PDF s. 232",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Astronomi maddesi · Gezegen modellerinin fiziksel yorumu"
+    },
+    {
+      "gas": "GAS VI, TR s. 217, PDF s. 233",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Gezegen modellerinin fiziksel yorumu · Dünya’nın hareketi ve gök cisimlerinde doğal hareket"
+    },
+    {
+      "gas": "GAS VI, TR s. 218, PDF s. 234",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Karl Kohl, Über das Licht des Mondes · Ay ışığı ve tutulma görüntüsü · Gezegen modellerinin fiziksel yorumu · Güneş saatinde eğri saat çizgileri"
+    },
+    {
+      "gas": "GAS VI, TR s. 219, PDF s. 235",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fî Hey’eti’l-âlem · Kitâb fî Tesbîti ahkâmi’n-nücûm bi-ciheti’l-burhân · Gezegen modellerinin fiziksel yorumu · Samanyolu’nun yerini yıldızlar küresinde belirlemek · Dünya’nın hareketi ve gök cisimlerinde doğal hareket"
+    },
+    {
+      "gas": "GAS VI, TR s. 220, PDF s. 236",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Makâle fî Keyfiyyeti’r-rasad · Makâle fî Dav’i’l-kamer · Risâle fî Edvâi’l-kevâkib · Ay ışığı ve tutulma görüntüsü · Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek"
+    },
+    {
+      "gas": "GAS VI, TR s. 221, PDF s. 237",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fî Mâhiyyeti’l-eser ellezî fî vechi’l-kamer · Cevâb an suâli’s-sâil ani’l-mecerre · Risâle fî Halli şükûki hareketi’l-iltifâf · Risâle fî Sûreti’l-küsûf · Ay ışığı ve tutulma görüntüsü · Yıldız ışığı ile Ay ışığını karşılaştırmak ve Ay lekelerini incelemek · Samanyolu’nun yerini yıldızlar küresinde belirlemek · Eğim açıları, Ay’ın ortalama hareketi ve paralaks"
+    },
+    {
+      "gas": "GAS VI, TR s. 222, PDF s. 238",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fî Hareketi’l-kamer · Kavl fî İhtilâfi manzari’l-kamer · Tashîhu’l-a‘mâli’n-nücûmiyye · Makâle fi’t-Tenbîh alâ mevâdıi’l-galat fî keyfiyyeti’r-rasad · Hallü şükûk fî Kitâbi’l-Mecistî · Ay ışığı ve tutulma görüntüsü · Eğim açıları, Ay’ın ortalama hareketi ve paralaks · Astronomik ölçümde hata kaynaklarını belirlemek"
+    },
+    {
+      "gas": "GAS VI, TR s. 223, PDF s. 239",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Makâle fi’stihrâci irtifâi’l-kutb alâ gâyeti’t-tahkîk · Kavl fî Semti’l-kıble bi’l-hisâb · İstihrâcü semti’l-kıble · Risâle fî Hutûti’s-sâât · Risâle fi’r-Ruhâmâti’l-ufkiyye · eş-Şükûk alâ Batlamyûs · Şerhu’l-Mecistî · el-Mesâil ve’l-ecvibe · Güneş saatinde eğri saat çizgileri"
+    },
+    {
+      "gas": "GAS VI, TR s. 224, PDF s. 240",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Risâle fi’stihrâci hatti nısfi’n-nehâr bi-zıllin vâhid · Makâle fi’stihrâci hatti nısfi’n-nehâr alâ gâyeti’t-tahkîk · Makâle fî enne mâ yürâ mine’s-semâ hüve ekser min nısfihâ · Makâle fî Hareketi’l-iltifâf · Taşıyıcı yörüngede düzgün hareket üzerine makale · Makâle fî Hey’eti harekâti külli vâhid mine’l-kevâkibi’s-seb‘a · Risâle ilâ ba‘di’r-rüesâ fi’l-hass alâ ameli’r-rasadi’n-nücûmî · Yedi gezegenin hareketleri · İbn Ebî Usaybia · Gezegen modellerinin fiziksel yorumu · Eğim açıları, Ay’ın ortalama hareketi ve paralaks · Astronomik ölçümde hata kaynaklarını belirlemek · Meridyenin ve yerel öğlenin hassas tayini · Görünür gökyüzünün yarım küreyi aşması"
+    },
+    {
+      "gas": "GAS VI, TR s. 225, PDF s. 241",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Kitâb fi’r-Redd alâ Ebi’l-Hasan Ali b. el-Abbâs b. Fesencus · Cevâb mâ ecâbe bihî Ebü’l-Hasan b. Fesencus · Makâle fî Rü’yeti’l-kevâkib · Makâle fi’r-Redd alâ men hâlefehû fî mâhiyyeti’l-mecerre · Kitâbü’r-Redd ale’l-müneccimîn · Samanyolu’nun yerini yıldızlar küresinde belirlemek"
+    },
+    {
+      "gas": "GAS VII, TR s. 182, PDF s. 202",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Gökkuşağı, hale ve ışığın yayılma süresi"
+    },
+    {
+      "gas": "GAS VII, TR s. 250, PDF s. 270",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Meteoroloji · Gökkuşağı, hale ve ışığın yayılma süresi"
+    },
+    {
+      "gas": "GAS VII, TR s. 251, PDF s. 271",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Telhîsu Kitâbi’l-Âsâri’l-ulviyye li-Aristâtâlîs · Makâle fi’l-kevâkibi’l-hâdise · Makâle fî Kavsi kuzah ve’l-hâle · İbn Sînâ · Gökkuşağı, hale ve ışığın yayılma süresi"
+    },
+    {
+      "gas": "GAS VII, TR s. 364, PDF s. 384",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Min kelâmi İbni’l-Heysem alâ mukaddimeti Arşimîdis fî dıli’l-müsebba‘ · İki ticarî hesap metni · Yedigen için iki farklı öncül metni · Kıptî hesap işlemlerini açıklamak"
+    },
+    {
+      "gas": "GAS VII, TR s. 365, PDF s. 385",
+      "bolum": "Bilimsel katkılar",
+      "icerik": "Kıptî hesap işlemlerini açıklamak"
+    },
+    {
+      "gas": "GAS X, TR s. 128, PDF s. 160",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Kıble tayini"
+    },
+    {
+      "gas": "GAS X, TR s. 254, PDF s. 286",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Avrupa’da eserlerin dolaşımı"
+    },
+    {
+      "gas": "GAS XI, TR s. 64, PDF s. 78",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "A. I. Sabra, Isis 58 (1967), 77–85 · Alacakaranlık eserinin nispeti"
+    },
+    {
+      "gas": "GAS XI, TR s. 176, PDF s. 190",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Enlem tayini · Kıble ve kutup yüksekliğinin tayini"
+    },
+    {
+      "gas": "GAS XIII, TR s. 274, PDF s. 288",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Bîrûnî · Trigonometrik yöntemler · Kıble ve kutup yüksekliğinin tayini"
+    },
+    {
+      "gas": "GAS XVI, TR s. 58, PDF s. 82",
+      "bolum": "Metin ve bibliyografya",
+      "icerik": "Modern araştırma kaydı"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya · Bilimsel katkılar"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Bilimsel katkılar · Metin ve bibliyografya"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Bilimsel katkılar · Metin ve bibliyografya"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "var",
+      "ozet": "Metin ve bibliyografya"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "tespit edilmedi",
+      "ozet": "Taramada bu kişiyle ilişkilendirilebilen müstakil bilgi belirlenemedi."
+    }
+  ]
+}

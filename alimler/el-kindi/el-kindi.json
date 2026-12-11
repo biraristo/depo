@@ -1,0 +1,3194 @@
+{
+  "id": "el-kindi",
+  "ad_kisa": "el-Kindî",
+  "ad_tam": "Ebû Yûsuf Ya‘kûb b. İshâk b. es-Sabbâh el-Kindî",
+  "arapca_ad": "أبو يوسف يعقوب بن إسحاق بن الصباح الكندي",
+  "lakaplar": [
+    "Feylesûfü'l-Arab",
+    "Arapların Filozofu"
+  ],
+  "bati_adlari": [
+    "Alkindus",
+    "Alkindi"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "Erken Abbasî Dönemi (Me'mûn – Mu‘tasım – Mütevekkil devri)",
+  "yuzyil_hicri": 3,
+  "dogum": "muhtemelen 190/805 (GAS III, 375)",
+  "vefat": "256/870'ten kısa süre sonra (alt. 260/873)",
+  "sehirler": [
+    "Kûfe",
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Kûfe",
+      "bolge": "Irak",
+      "gas": "GAS II, 538",
+      "not": "GAS'ta doğum yeri açıkça belirtilmez; ancak babası İshâk b. es-Sabbâh iki kez Kûfe valisi olmuş ve Kûfeli şairler arasında anılmıştır (GAS II, 538)."
+    },
+    "olum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "gas": "GAS X, 136; III, 244",
+      "not": "Hayatını Bağdat'ta Abbâsî sarayı çevresinde geçirmiş ve 256/870'ten kısa süre sonra (alt. 260/873) vefat etmiştir."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Ana ilmî faaliyet merkezi, Abbâsî sarayı çevresi ve Prens Ahmed b. el-Mu‘tasım'ın hocalığı; el-Belhî ve es-Serahsî'nin ders aldığı merkez",
+        "donem": "3./9. yüzyıl (Me'mûn, Mu‘tasım, Mütevekkil devirleri)",
+        "gas": "GAS X, 136; XIV, 190; V, 257; VI, 153"
+      },
+      {
+        "sehir": "Kûfe",
+        "bolge": "Irak",
+        "rol": "Aile kökeni (babasının iki kez valilik yaptığı şehir)",
+        "donem": "2./8. yüzyıl sonu",
+        "gas": "GAS II, 538"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Kûfe",
+        "bolge": "Irak",
+        "aciklama": "Aile kökeni ve babasının valilik merkezi",
+        "gas": "GAS II, 538"
+      },
+      {
+        "sira": 2,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Abbâsî saray çevresinde ana ilmî ve felsefî üretim merkezi",
+        "gas": "GAS X, 136; XIV, 190"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Felsefe",
+    "Bilimler Tasnifi",
+    "Tıp",
+    "Eczacılık",
+    "Zooloji & Veterinerlik",
+    "Kimya & Simya",
+    "Matematik",
+    "Optik",
+    "Astronomi",
+    "Astroloji",
+    "Meteoroloji",
+    "Hidroloji",
+    "Dil Felsefesi & Sesbilim",
+    "Müzik",
+    "Matematiksel Coğrafya",
+    "Haritacılık",
+    "Dinler Tarihi"
+  ],
+  "epigraf_ozet": "“Arapların filozofu” lakabıyla tanınan, felsefenin yanı sıra döneminin bütün doğa bilimlerinde eser veren ve meteorolojiden farmakolojiye, gnomonikten dünya haritacılığına kadar birçok alanda ilk özgün katkıları ortaya koyan kurucu polimat.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatına dayanır; dışarıdan hiçbir bilgi eklenmemiştir. GAS'ın felsefeye ayrılması planlanan XVIII. cildi yazılamadığından, el-Kindî'nin felsefesi burada yalnızca bilim tarihine yansıdığı ölçüde ele alınmıştır. Parantez içi atıflar özgün GAS cilt ve sayfa numaralarını gösterir: (VII, 242) = GAS VII, s. 242.",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-omer-el-kindi",
+      "ad": "Ebû Ömer Muhammed b. Yûsuf el-Kindî (ö. 350/961)",
+      "not": "Mısırlı tarihçi ve topografya müellifi (K. el-Vülât ve'l-kudât, Hıtatı Mısr). Cilt I, VI, XIV ve XV'te geçer.",
+      "gas": "GAS I, 358; XIV, 370"
+    },
+    {
+      "id": "omer-b-muhammed-el-kindi",
+      "ad": "Ömer b. Muhammed el-Kindî (İbnü'l-Kindî)",
+      "not": "Ebû Ömer el-Kindî'nin oğlu, Mısır tarihçisi (Fedâ'ilü Mısr).",
+      "gas": "GAS I, 358; XIV, 371"
+    },
+    {
+      "id": "ibnus-sikkit",
+      "ad": "Ebû Yûsuf Ya‘kûb b. İshâk İbnü's-Sikkît (ö. 243–244/857–858)",
+      "not": "Aynı künye ve isimle anılan Kûfeli filolog ve sözlükbilimci. Cilt II, IV, VII, VIII, IX, XV ve XVI'da geçer.",
+      "gas": "GAS VIII, 129–136"
+    },
+    {
+      "id": "abdulmesih-el-kindi",
+      "ad": "Abdülmesîh b. İshâk el-Kindî",
+      "not": "Halife el-Me'mûn nezdindeki din tartışmasına atfedilen Hıristiyan polemikçi.",
+      "gas": "GAS I, 612"
+    },
+    {
+      "id": "zeyd-el-kindi",
+      "ad": "Ebü'l-Yümn Tâceddîn Zeyd b. el-Hasan el-Kindî (ö. 613/1217)",
+      "not": "Bağdatlı nahivci ve el-Mütenebbî Dîvânı şârihi.",
+      "gas": "GAS II, 495–496"
+    },
+    {
+      "id": "cafer-el-varrak-el-kindi",
+      "ad": "Ca‘fer el-Varrâk el-Kindî",
+      "not": "Habeş el-Hâsib'in dikte ettiği astronomi makalesini yazan müstensih.",
+      "gas": "GAS VI, 175"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Modern Rüzgâr & Genleşme Yasası",
+      "deger": "850+ Yıl Önce",
+      "ozet": "Hava akımlarını gök kubbenin dönüşüyle değil, ekliptik eğikliğine bağlı sıcaklık farkı ve fiziksel genleşme yasasıyla açıkladı; Hadley (1685–1744) ve Kant'ı (1724–1804) önceledi.",
+      "gas": "GAS VII, 206, 242–244; XIV, 24"
+    },
+    {
+      "baslik": "Farmakolojide Geometrik Dizi",
+      "deger": "2 : 4 : 8 : 16",
+      "ozet": "Bileşik ilaçların tesir derecelerini geometrik dizi kanununa bağlayarak Cremonalı Gerhard çevirisiyle Rönesans'a kadar Avrupa ve İslam hekimlerini etkiledi.",
+      "gas": "GAS III, 216, 244–245"
+    },
+    {
+      "baslik": "Boşluksuz Meddücezir Kuramı",
+      "deger": "İlk Eksiksiz Model",
+      "ozet": "Gelgiti ayın yörünge hareketinden doğan ısı genleşmesine ve yeniay/dolunayda güneşin ek etkisine bağladı; Robert Grosseteste'ye kaynaklık etti.",
+      "gas": "GAS VI, 47; VII, 210, 254–256"
+    },
+    {
+      "baslik": "Me'mûn Geleneğinin En Eski Haritası",
+      "deger": "Harita No. 2",
+      "ozet": "es-Serahsî ile anılan ve Afrika'yı yarımada/üçgen biçiminde gösteren Oxford Laud. Or. 317 haritası, Marco Polo ve Çin dünya haritalarıyla paralellik taşır.",
+      "gas": "GAS X, 136, 316, 323; XII, 11; XIII, 242"
+    }
+  ],
+  "biyografi": [
+    "Doğum tarihi kesin olarak bilinmemektedir. Fuat Sezgin, Zooloji bölümünde el-Kindî'nin muhtemelen 190/805 ile 260/873 yılları arasında yaşadığını belirtir (GAS III, 375 / TR, 332); Tıp, Matematik, Astronomi, Astroloji, Dilbilgisi ve Coğrafya ciltlerinin tamamında ise vefatını 256/870 yılından kısa bir süre sonraya yerleştirir (GAS III, 244; V, 255; VI, 151; VII, 130; IX, 232; XIII, 242; XIV, 24).",
+    "Aile geçmişine dair külliyattaki en dikkat çekici kayıt babası [[ishak-b-es-sabbah-el-kindi|İshâk b. es-Sabbâh el-Eş‘asî el-Kindî]] hakkındadır. Şiir cildinde Kûfeli şairler arasında yer alan babası, arkadaşı Nusayb el-Asgar ile birlikte Halife el-Mehdî'yi ziyaret etmek üzere Hicaz'dan ayrılmış, iki kez Kûfe valisi olmuş, muhtemelen 193/809'dan önce vefat etmiş ve ardında az şiirli (mukıll) bir dîvân bırakmıştır (GAS II, 538 / TR, 527).",
+    "Hayatını 3./9. yüzyılda Bağdat'ta, Abbâsî sarayıyla sıkı ilişkiler içinde geçirmiştir (GAS X, 136 / TR, 123). Halife el-Mu‘tasım'ın oğlu [[ahmed-b-el-mutasim|Prens Ebü'l-Abbâs Ahmed b. el-Mu‘tasım]] onun öğrencisi olmuş; el-Kindî hem elementlerin ve en dış kürenin küreselliğine dair kozmoloji risalesini hem de zâtü'ş-şu‘beteyn aletine ilişkin astronomi-jeodezi yazısını bu prense ithaf etmiştir (GAS V, 257; VI, 153). Prens Ahmed aynı zamanda şair Ebû Temmâm'ın hamileri arasındaydı; Sezgin, Ebû Temmâm'ın bu çevrede yaşadığı nahoş karşılaşmaya dair Sûlî'nin rivayetine ve F. Rosenthal'ın 'al-Kindî als Literat' makalesine atıf yapar (GAS II, 552 / TR, 541). Ayrıca evrenin sonluluğu risalesini Ahmed b. Muhammed el-Hurâsânî'ye (GAS V, 257), kürek kemiği kehanetine dair R. fî ‘İlmi'l-ketif'i hekim [[yahya-b-maseveyh|Yahyâ b. Mâseveyh]]'e hitaben yazmış (GAS III, 246), Muhammed b. el-Cehm ile yazışmış (GAS VII, 124) ve [[mansur-b-talha|Mansûr b. Talha el-Huzâ‘î]]'nin K. el-Mü'nis adlı kitabını övmüştür (GAS V, 245). Batlamyus'un Coğrafya'sının Arapçaya ilk tercümesi de el-Kindî için yapılmış, ancak tercüme başarılı bulunmadığından eser sonradan [[sabit-b-kurre|Sâbit b. Kurre]] tarafından yeniden çevrilmiştir (GAS XIII, 204, 242).",
+    "Kaynaklar el-Kindî'nin çağdaşlarıyla gerilimli ilişkilerine de yer verir. İbnü'n-Nedîm'in aktardığına göre [[ebu-maser-el-belhi|Ebû Ma‘şer el-Belhî]] başlangıçta el-Kindî'den nefret ediyor, felsefe çalışmalarını eleştirip halkı ona karşı kışkırtıyordu; el-Kindî ise kurnazca bir yöntemle ona adamlar göndererek 47 yaşındayken aritmetik ve geometriyle ilgilenmesini sağladı ve Ebû Ma‘şer bu yolla ortaçağın en önemli astroloğu oldu (GAS VII, 139 / TR, 122). [[sabit-b-kurre|Sâbit b. Kurre]], nabız duraklamaları hakkında el-Kindî'ye karşı Süryanice iki risale halinde reddiye yazmış, bu reddiye öğrencisi Îsâ b. Üseyd tarafından Arapçaya çevrilip İshâk b. Huneyn'ce övülmüş, Sâbit'in ölümünden sonra ise İbn Kernîb tarafından reddedilmiştir (GAS III, 262 / TR, 229; V, 263 dn. 3). [[benu-musa|Benû Mûsâ]] kardeşler ve [[el-fergani|el-Fergânî]] el-Kindî'nin usturlap makalesini eleştirmiş, ancak [[el-biruni|el-Bîrûnî]] el-Fergânî'nin eleştirisini kınamıştır (GAS VI, 147, 151, 154). Astrolog İbnü'l-Hasîb ise el-Kindî'den daha uzun yaşadığını ve bir kitapta bizzat onun el yazısını gördüğünü kaydeder (GAS VII, 122–123).",
+    "el-Kindî'nin en önemli öğrencisi, tıpkı hocası gibi çok yönlü bir âlim olan [[es-serahsi|Ebü'l-Abbâs Ahmed b. Muhammed b. et-Tayyib es-Serahsî]]'dir (ö. 286/899) (GAS III, 259 / TR, 226). Coğrafyacı ve tabiat filozofu [[ebu-zeyd-el-belhi|Ebû Zeyd Ahmed b. Sehl el-Belhî]] (d. 236/850 – ö. 322/934) de Horasan'dan Irak'a gelerek Bağdat'ta el-Kindî'nin derslerine devam etmiş, felsefe, astronomi, astroloji ve coğrafya okumuştur (GAS VI, 190–191; XIV, 190)."
+  ],
+  "ilmi_sahsiyet": [
+    "P. Kraus'un aktardığına göre 3./9. yüzyıl müellifi el-Kindî'ye [[cabir-b-hayyan|Câbir b. Hayyân]] risaleleri boyutunda yaklaşık 250 eser nispet edilir; J. Ruska da onu [[ebubekir-er-razi|er-Râzî]], [[ibn-sina|İbn Sînâ]] ve [[el-biruni|el-Bîrûnî]] ile birlikte ansiklopedik bilgi sahibi büyük bilginler arasında sayar (GAS IV, 181, 184–185 / TR, 164, 167). Ana bilim dalı felsefenin yanı sıra tıp, eczacılık, zooloji, kimya, matematik, optik, astronomi, astroloji, meteoroloji, hidroloji, coğrafya, haritacılık, dil felsefesi, müzik, bilimler tasnifi ve dinler tarihi alanlarında yazmıştır (GAS XIII, 242). Ancak bu geniş külliyatın pek azı günümüze ulaşmış, ulaşanların da yalnızca bir kısmı incelenmiştir (GAS V, 255; VI, 151–152).",
+    "Fuat Sezgin (F. Rosenthal'ın incelemesine dayanarak), el-Kindî'nin bilimleri tasvirindeki karakteristik amacının Yunan seleflerinin ulaştığı sonuçları İslam âlimleri arasında yaygınlaştırmak ve popülerleştirmek olduğunu belirtir. Bunu yaparken çoğu kez doğrudan antik klasik metinleri değil, geç antik dönem şerh ve derlemelerini kullanır; astronomideki ana eseri Kitâb fi's-Sınâ‘ati'l-‘uzmâ bunun en açık örneği olarak İskenderiyeli Theon'un Almagest şerhine sıkı biçimde dayanır (GAS V, 184–186; VI, 152).",
+    "Buna karşılık el-Kindî, özellikle felsefe, farmakoloji ve meteorolojide bağımsız, matematiksel ve deneysel bir tutum sergiler. Felsefi risalelerinde evrenin küresel yapısını ve cisminin sonluluğunu [[aristoteles|Aristoteles]] ve [[batlamyus|Batlamyus]]'un betimleyici argümanları yerine geometrik-matematiksel kanıtlarla ispatlamaya çalışır (GAS V, 256–257). Evrenin beş temel ilkesini madde, biçim, hareket, uzam ve zaman olarak belirler (GAS IV, 228). Arap Aristotelizmini başlatan kişi olmasına rağmen Aristoteles'i yalnızca dar bir kapsamda izler ve gerektiğinde açıkça eleştirir (GAS VII, 207, 241, 259). Astrolojiyi ilke ve sonuçlarıyla kabul etmekle birlikte matematiksel yöntemlerle fizik yasalarına göre yürütmüş, sıradan batıl inançlara karşı sürekli polemiğe girmiştir (GAS VII, 130). Simya karşısındaki tutumu ve kîmiyâ' terimini sahte drog/yemek taklidi bağlamında kullanışı ise [[ebubekir-er-razi|er-Râzî]]'nin ona yönelik reddiyesine konu olmuştur (GAS IV, 6–7)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Meteorolojinin Fiziksel Bir Yasaya Dayandırılması (Genleşme Yasası)",
+      "alt_baslik": "Cisimlerin ısındıkça genleşip soğudukça büzüldüğü yasasını bütün atmosfer olaylarının temeline yerleştirdi.",
+      "alan": "Meteoroloji & Fizik",
+      "metin": "el-Kindî, bütün cisimlerin soğuğun derecesine göre büzülüp daha küçük bir mekâna, sıcağın derecesine göre genleşip daha büyük bir mekâna ihtiyaç duyduğunu fiziksel bir temel yasa olarak ortaya koyar. Meteorolojik olayların neredeyse tamamını bu ilkeden hareketle açıklar. Sezgin'e göre ilk kez el-Kindî'de bu açıklıkta ifade edilen genleşme yasası onun meteorolojisinin çıkış noktası olmuş; bu sayede meteoroloji el-Kindî'de 'yepyeni bir aşamaya' ulaşmış, fizik ve deneycilik belirleyici bir konuma yerleşmiştir.",
+      "dayanak_turu": "el-Kindî'nin Metni",
+      "dayanak": "Sezgin, yasayı el-Kindî'nin Ebû Rîde neşrindeki risalesinden (Resâ'il II, 71) Arapça aslıyla aktarır: “ve-küllü cismin berede inkabada ve'htâce ilâ mekânin asğar min mekânihî kable berdihî; ve-küllü cismin hamiye inbeseta ve'htâce ilâ mekânin a‘zam min mekânihî kable hamyihî.”",
+      "onculler": "Aristoteles bütün meteorolojik olayların nedenini (arche) nemli ve kuru buharlaşmada (Anathymiasis) görür. el-Kindî'de bu öğreti arka plana çekilmiş, buharlaşma olayların nedeni olmaktan çıkıp yalnızca maddesi sayılmıştır. Kuru buharlaşma da Aristoteles'teki gibi topraktan çıkan ateşli unsur (hypekkauma) değil, atmosferde asılı somut 'toprağımsı cisim' (cismün mine'l-ard — toz zerreleri) haline gelir. el-Kindî bazı noktalarda Theophrastos'a yakınsa da onun 'çoklu nedenler' anlayışını izlemez.",
+      "ihtiyat_kaydi": "Sezgin, el-Kindî'nin doğrudan öncüllerini bilmediğimizi vurgular; ayrıca el-Bîrûnî gibi büyük âlimlerin eserlerinin kayıp olması nedeniyle bu ilkenin sonraki Arap âlimleri arasında ne ölçüde kabul gördüğü sorusunun tam yanıtlanamadığını belirtir.",
+      "sonraki_etki": "Huneyn b. İshâk bu bilgilerden habersiz görünür. İbn Sînâ, Aristoteles'in kuru buharlaşma öğretisinin etkisinde kaldığı için genleşmeye dayalı fiziksel açıklamayı tam benimseyemez. İbnü'l-‘Amîd atmosferdeki genel dolaşım ilkesini alır, ancak altındaki dinamik genleşme ilkesini açıkça uygulamaz. el-Kazvînî (6./12. yy.) ise Acâ'ibü'l-mahlûkât'ta birbiriyle çelişen biçimde hem Aristoteles'in hem el-Kindî'nin açıklamalarını bir arada kullanır.",
+      "gas": "GAS VII, 206–208, 214, 241–242, 257–259, 262, 281, 298"
+    },
+    {
+      "no": 2,
+      "baslik": "Rüzgârların ve Genel Hava Dolaşımının Açıklanması",
+      "alt_baslik": "Rüzgârı sıcak ve soğuk bölgeler arasındaki hacim farkına bağladı; George Hadley ve Immanuel Kant'a atfedilen açıklamayı 850+ yıl önceledi.",
+      "alan": "Meteoroloji & Fizik",
+      "metin": "el-Kindî'ye göre hava, sıcaklıkla genleştiği bölgeden soğukla büzüldüğü bölgeye doğru akar (“fe-sâle'l-hevâ' min ciheti'l-mevdi‘i'l-münbesiti'l-hâr ilâ ciheti'l-mevdi‘i'l-münkabidi'l-bârid”). Güneşin etkisini belirsiz imgelerle değil, ekliptiğin eğikliğine bağlı olarak kuzey ve güney yarıkürede değişen sıcaklık farklarıyla kurar. Yazın kuzeyde ısınan hava genleşip güneye aktığından yaz rüzgârları çoğunlukla kuzeyden (şemâ'il), kış rüzgârları güneyden (cenâ'ib) eser. Yön değişiklikleri vadiler, taşkınlar, bataklıklar ve çayırlar gibi yerel topografik etkenlerden (el-esbâbü's-süfliyye) kaynaklanır. Bu açıklama modern bilim tarihinde George Hadley (1685–1744) ve Immanuel Kant'a (1724–1804) mal edilen modern rüzgâr öğretisiyle örtüşür.",
+      "dayanak_turu": "el-Kindî'nin Metni & Modern Karşılaştırma",
+      "dayanak": "Sezgin ilgili pasajları Resâ'il II, 71–72'den Arapça olarak aktarır; modern meteoroloji kuramıyla karşılaştırma için K. Schneider-Carius'un Wetterkunde, Wetterforschung (Münih 1955, s. 82–87) eserine başvurur.",
+      "onculler": "Aristoteles'e göre rüzgâr topraktan yükselen kuru buhardır ve eğri hareketi atmosferi beraberinde döndüren gök kubbenin rotasyonundan doğar. Theophrastos ise rüzgârı güneş ve havanın ataletiyle açıklar. el-Kindî, eski Yunanların dünyayı çevreleyen tatlı sulu 'Okeanos' metaforunu güneşin hareketine göre kuzey-güney yönünde akan bir 'su buharı / hava denizi' (el-buhâru's-sâ'il) olarak yorumlar (Theophrastos ve Poseidonios'ta geçen bu kavram Yunan literatüründe başka bir esinlenmeye yol açmamıştır).",
+      "ihtiyat_kaydi": "Cilt VII'de Sezgin ihtiyatlıdır: 'Doğrudan seleflerinin kimler olduğunu bilmediğimiz sürece' bu kuramı ilk ortaya atan kişinin el-Kindî olduğunu kabul edebileceğimizi söyler. Cilt XIV'te ise daha kesin bir dille: 'Bu açıklama Hadley veya Kant'a mal edilse de bu sonuca ilk ulaşan kişi aslen Ya‘kûb b. İshâk el-Kindî'dir' der.",
+      "sonraki_etki": "İbnü'l-‘Amîd rüzgârın maddesinin hava olduğunu savunarak el-Kindî'nin etkisiyle Aristoteles'e karşı çıkar; Mısır ve Hindistan yağmurlarını açıklarken el-Kindî'nin rüzgâr öğretisine dayanır. İbn Sînâ ise Aristoteles ile el-Kindî arasında orta yolu tutar.",
+      "gas": "GAS VII, 206–207, 242–244, 280–282, 296–298; XIV, 24"
+    },
+    {
+      "no": 3,
+      "baslik": "Yağış, Sis, Dolu, Fırtına, Kar ve Atmosferin Üst Sınırı",
+      "alt_baslik": "Yağmurda topografyayı hesaba kattı; sis üzerine bilinen en eski ayrıntılı açıklamayı yaptı; dolu, yıldırım ve karı yeni bir fiziksel bütünlükle açıkladı.",
+      "alan": "Meteoroloji & Fizik",
+      "metin": "Yağmur: Yükselen su buharının yoğuşmasında her durumda soğumayı şart koşar; dağların nemli havayı durdurmasını ve karşı rüzgârları hesaba katar. Mısır'da yağmur yağmamasını güneyinde deniz, kuzeyinde rüzgâr tutacak dağ bulunmaması ve Hint Okyanusu'nun kuzeybatısından (Bahrü'l-Habeşe) gelen rüzgârların Habeşistan dağlarında yön değiştirmesiyle açıklar. Sis (dabâb): Rüzgârların yere bastırdığı buluttur; güneş ve ayın görünürlüğü hava tahmini ölçütüdür; yüksek dağ zirvelerinde yoğun bulut içinde nefes almanın güçleştiğine dair gözlem aktarır ve bulutun üst katmanındaki toprağımsı kısmın alt bulutu yere bastırma rolünü ilk kez ortaya koyar. Dolu: Hem yüksek soğuk atmosferde donup düşerken kenarları eriyerek yuvarlaklaşmayla, hem de ilkbahar-sonbahar başlarında alçak bulutlarda Antiperistasis (iktisâmü'l-keyfiyyeti'l-fevâ'ili'l-mütedâdde) yasasıyla doğrudan yoğuşma sırasında donarak oluşur. Fırtına: Şimşek, yıldırım ve gök gürültüsünü tek nedene (rüzgâr sürtünmesiyle bulutun toprağımsı kısmının yanması) bağlar; yıldırımın 4 mekanik etkisini (yanık izi olmadan anında yok etmekten zararsız çarpmaya dek) bizzat gözlemleriyle sınıflandırır; gök gürültüsünün gerçekte şimşekten önce oluştuğunu söyler. Kar & Zemherîr: Karı yağmur damlalarının donmasıyla açıklar; açık havada bulutsuzken ani soğuk rüzgârla donup uğultuyla düşen karı 'zemherîr' diye adlandırır. Atmosferin üst sınırı: Aristoteles'in yüksek dağların rüzgârsız olduğu ve yağış üst sınırının alçak olduğu görüşünü reddeder.",
+      "dayanak_turu": "el-Kindî'nin Metni",
+      "dayanak": "Sezgin, Ebû Rîde neşrindeki risaleleri (Resâ'il II, 69–100, 105) ayrıntılı özetler ve kritik Arapça terimleri aktarır. Karşılaştırmalar için Aristoteles'in Meteorologica'sı, Theophrastos'un Süryanice-Arapça yoldan gelen meteorolojisi (Rampur 2367) ve O. Gilbert, P. Steinmetz ile W. Capelle'nin çalışmalarını kullanır.",
+      "onculler": "Aristoteles sisi bulut artığı, Arrian ise bulutun ön aşaması sayar; el-Kindî ikisinden de ayrılır. Doluda Aristoteles düşen yağmur damlalarının donmasını savunurken el-Kindî buhardaki sulu kısmın doğrudan yoğuşurken donduğunu savunur (Theophrastos benzer görüştedir ama gerekçe vermez). Fırtınada tek neden yaklaşımıyla Theophrastos'tan (gök gürültüsü için 7, şimşek için 4 neden) çok Aristoteles'e yakındır ama sıcak pneuma yerine toprağımsı yanmayı koyar. Karda Aristoteles'ten ayrılıp Theophrastos'un ikinci açıklamasına yaklaşır.",
+      "ihtiyat_kaydi": "Sis açıklamasının meteoroloji tarihinde 'en eski' olduğu tespiti 'bildiğimiz' kaydıyla yapılır. Sezgin ayrıca kayıp K. el-Âsâru'l-‘ulviyye yüzünden kuyrukluyıldız, Samanyolu ve deprem gibi konularda el-Kindî'nin Aristoteles'e ne kadar bağlı kaldığının bilinemediğini belirtir.",
+      "sonraki_etki": "Huneyn b. İshâk'ın dolu açıklaması el-Kindî ile dikkat çekici benzerlik taşır. İhvânü's-Safâ kar oluşumunda el-Kindî'nin açıklamasını benimser (Resâ'il II, 74). İbnü'l-‘Amîd dolu, şimşek, gök gürültüsü ve Mısır yağmurunda el-Kindî'ye bağlı kalır. İbn Sînâ'nın sis açıklamasının ise el-Kindî ile pek ortak noktası yoktur.",
+      "gas": "GAS VII, 207, 244–253, 259–264, 279–282, 296"
+    },
+    {
+      "no": 4,
+      "baslik": "Gökyüzünün Mavi Rengi ve Meteorolojik Optik",
+      "alt_baslik": "Mavi rengi göğün kendi rengi değil, karanlık ile güneşin aydınlattığı toz/buhar parçacıklarının karışımı olarak açıkladı.",
+      "alan": "Meteoroloji & Optik",
+      "metin": "el-Kindî'ye göre gökyüzünün mavi rengi gerçek bir renk değildir; 'gökyüzünün karanlığı ile güneş tarafından ışıldar hale getirilen havadaki toz, buhar vb. parçacıklarının karışımından' doğar. Sezgin, meteorolojik optikte 'ilk ve önemli adımın' el-Kindî tarafından atıldığını vurgular. el-Kindî'nin matematiksel-fiziksel yaklaşımı ve özellikle rengin basamaklandırılmasında 'bulanık ortam katmanının kalınlığını/yoğunluğunu' dikkate alması, onu Leonardo da Vinci'den çok Ernst Brücke'nin (1819–1892) düşüncelerine yaklaştırır.",
+      "dayanak_turu": "el-Kindî'nin Metni & İkincil İnceleme",
+      "dayanak": "Risalenin metni (Resâ'il II, 101–108), O. Spies'in İngilizce (1937) ve E. Wiedemann'ın Almanca (1915) tercümesi; Leonardo/Goethe kıyası Wiedemann'a, Brücke kıyası K. Schneider-Carius'a dayanır.",
+      "onculler": "Benzer açıklamalar yüzyıllar sonra Leonardo da Vinci (1452–1519) ve Johann Wolfgang von Goethe (1749–1832) tarafından geliştirilmiştir.",
+      "ihtiyat_kaydi": "Gök gürültüsü ve şimşek algılaması bağlamında ışığın hızının sonsuz, sesin hızının sonlu olduğu antik kabul el-Kindî'de de sürer.",
+      "sonraki_etki": "Işık hızının sonsuz olduğu görüşü el-Kindî'den İbn Sînâ'ya kadar kabul görmüş, ta ki İbnü'l-Heysem ışık hızının sonlu olduğunu gerekçeleriyle ortaya koyana kadar.",
+      "gas": "GAS VII, 208–209, 253–254, 260"
+    },
+    {
+      "no": 5,
+      "baslik": "Meddücezir (Gelgit) Kuramı ve Hidroloji",
+      "alt_baslik": "Gelgiti ay hareketinin doğurduğu ısı genleşmesine ve yeniay/dolunayda güneşin katkısına bağladı; hidrolojide yeraltı sularını savundu.",
+      "alan": "Meteoroloji & Hidroloji",
+      "metin": "el-Kindî iki tür med ayırır: sıvının madde artışı olmaksızın küçük hacimden büyük hacme geçtiği fiziksel med (güneşin iki yarıküredeki konumuna bağlı yıllık meddücezir dahil) ve nehirlerden madde artışıyla oluşan rastlantısal med. Açıklamasını üç temel fizik ilkesine dayandırır: (1) hacimler sıcaklıkla artar veya azalır, (2) dünyada boş uzam yoktur, (3) hızlı ve özellikle dairesel hareket eden cisimler duyularca algılanabilir bir ısı kazanır. Ayın dünya etrafındaki hareketinden doğan ısı denizde hacim artışına yol açar; bu etki dolunay ve yeniay (ilk ve son çeyrek) zamanlarında güneşin ek etkisiyle güçlenir — ki bu husus modern bilimce de doğrulanmıştır. Hidrolojide ise yeraltı sularının varlığını kabul ederek bunu reddeden Aristoteles'e (Meteorol. 355 b) ilkece karşı çıkar.",
+      "dayanak_turu": "el-Kindî'nin Metni & Klasik Tanıklık",
+      "dayanak": "Risalenin metni (Resâ'il II, 109–133) ve E. Wiedemann'ın kısmi Almanca tercümesi (Annalen der Physik 1922; Beiträge XXVII, 1912). el-Mes‘ûdî (Mürûc I, 244–255; Tenbîh 51) bu açıklamayı el-Kindî'nin kendi özgün katkısı olarak kaydeder.",
+      "onculler": "Yunanlarda konu Massilialı Pytheas ile başlar; Eratosthenes, Babilli Seleukos ve Poseidonios olayı ayla ilişkilendirip pneuma kavramıyla açıklamaya çalışmış, Pseudo-Aristoteles (Dünya Üzerine) ayın döngüsüne bağlamıştır. Sezgin'e göre el-Kindî'nin bu literatürde doğrudan selefi yoktur; kozmik olayın etiolojisinde boşluksuz ele alınan tek açıklamadır. Modern açıklamadan temel farkı, kinematik ısı yerine güneş ve ayın kütleçekiminin konmasıdır.",
+      "ihtiyat_kaydi": "Sezgin, Robert Grosseteste'nin 'yeni yöntemlerle bağımsız araştırma' yaptığı yönündeki modern kanaate kesinlikle katılmaz.",
+      "sonraki_etki": "Öğrencisi es-Serahsî meddücezirde hocasıyla tam görüş birliğindedir (el-Mes‘ûdî, Mürûc I, 259). Açıklama doğrudan veya dolaylı olarak Robert Grosseteste'nin (ö. 1253) De fluxu et refluxu maris eserine ulaşmıştır; ancak Grosseteste temel nokta olan sıcaklıkla hacim genleşmesini anlamamış, ay ışınlarının denizde buhar ve rüzgâr oluşturduğu görüşüne yönelerek el-Kindî'nin çok gerisinde kalmıştır.",
+      "gas": "GAS VI, 47; VII, 210, 254–257, 260, 269, 277; XIV, 220"
+    },
+    {
+      "no": 6,
+      "baslik": "Farmakolojide Nicel Yöntem (2:4:8:16) ve Parfüm Kimyası",
+      "alt_baslik": "Bileşik ilaçların tesir derecelerini geometrik diziye bağlayarak Rönesans'a kadar hekimleri etkiledi; parfüm ve drog taklidi kimyasını belgeledi.",
+      "alan": "Tıp, Eczacılık & Kimya",
+      "metin": "el-Kindî terkip edilmiş ilaçlarda Galenik nitelikler ve ölçüler teorisini aktarır; ancak dereceleri geometrik diziler kanunuyla (2:4:8:16) birbirine bağlayarak tam bir reçete yazmanın matematiksel olarak temellendirilebileceğine inanır. Bu risale Rönesans'a kadar çoğu hekimi etkilemiştir. Akrâbâzîn'inde (İhtiyârât) hakkında başka hiçbir şey bilinmeyen kadîm Arap tıp otoritelerine (Sâlih el-Yahûdî, Ebû Nasr ed-Dâmlî?, İbnü'l-Haffâf) dayanması bilhassa dikkate şayandır. K. fî Kîmiyâ'i'l-‘ıtr ve't-tas‘îdât eserinde (1) misk, amber, safran, zerdeçal (vars), ‘abîr, kâfur ve öd ağacı gibi drogların taklit/ikame tariflerini (sükk ve râmik dahil), (2) güzel kokulu yağ ve merhemleri, (3) aromatik suların damıtılmasını inceler; Kîmiyâ'ü't-tabîh'te de yemek taklitlerini ele alır. Görme teorisinde Öklid, Batlamyus ve Galen'i izleyerek Demokritos ve Aristoteles'i reddeder; et-Tıbbü'l-Bukrâtî ile Arap Hipokratçılığına erken katkı sunar.",
+      "dayanak_turu": "İkincil İnceleme & Klasik İktibaslar",
+      "dayanak": "L. Gauthier'nin neşir/tercümesi (1938), C. Lantzsch ve Neuburger'in (II, 167) tıp tarihi değerlendirmeleri; Akrâbâzîn için M. Levey (1962, 1966) ve er-Râzî el-Hâvî'deki 21+ iktibas; parfüm kitabı için K. Garbers (1948).",
+      "onculler": "Selefi Câbir b. Hayyân'da dört derece ve alt bölümler 1:3:5:8 oranındadır; el-Kindî'de oran geometrik olarak 2:4:8:16'dır. Sezgin, el-Kindî'nin bu sistemde Câbir'den mi yoksa Helenleşmiş halklardaki başka bir öncüden mi ilham aldığının hâlâ araştırılması gerektiğini belirtir.",
+      "ihtiyat_kaydi": "Sezgin, el-Kindî'nin yaklaşık 40 tıp eserinden pek azının bilindiğini ve yeni neşredilen iki ilaç risalesinin Arap tıbbı açısından henüz değerlendirilmediğini vurgular. Cilt III'te el-Kindî'ye kaydettiği Takvîmü's-sıhha'yı Cilt VII'de er-Râzî alıntısı nedeniyle bizzat reddeder. er-Râzî'nin K. er-Redd ‘ale'l-Kindî fî reddihî ‘ale's-sınâ‘a reddiyesinin araştırılması gerektiğini söyler.",
+      "sonraki_etki": "Cremonalı Gerhard tarafından De medicinarum compositarum gradibus investigandis libellus adıyla Latinceye çevrildi. er-Râzî el-Hâvî'de Akrâbâzîn ve diğer tıp risalelerinden çok sayıda iktibas yaptı; Muḥammed b. Aḥmed (K. Habîbi'l-‘arûs) K. el-‘Itr'dan yararlandı; İbn Cezle telhisini yaptı. Astro-tıp risalesi De signis astronomicae Batı Iatromathematik geleneğini derinden etkiledi.",
+      "gas": "GAS III, 27, 75, 216, 244–247, 340, 413; IV, 6–7; V, 410; VII, 379"
+    },
+    {
+      "no": 7,
+      "baslik": "Uygulamalı Geometri, Gnomonik, Astronomi ve Aletler",
+      "alt_baslik": "Güneş saatlerinde somut konstrüksiyon yöntemleri geliştirdi; 60'lık Batlamyus ve 150'lik Hint ceyb sistemlerini birlikte kullandı; atmosferik kırılmayı inceledi.",
+      "alan": "Matematik & Astronomi",
+      "metin": "Küresel (‘Amelü's-semt ‘ale'l-küre — kubbede saat delikleri açılan küresel güneş saati modeli) ve yatay (‘Amelü'r-ruhâme) güneş saati yazılarında Öklid'in soyut dili yerine zanaatkârca, kanıtsız ve somut inşa talimatları verir. Azimutu Batlamyus'tan çok farklı bir yolla bulur; gölge hesabında hem daire yarıçapını 60 birime bölen Batlamyus'un ceyb'ini hem de 150 parçaya bölen Hintlilerin ceyb'ini (jîva) kullanan okurları birlikte gözetir. İki bacaklı ölçüm aleti zâtü'ş-şu‘beteyn risalesinde aletsiz ölçüm yöntemini de verir (Batlamyus'un Triquetrum'undan farklıdır; Almagest ve Mâşâ'allâh'a atıf yapar). Kayıp R. fi'l-Menâziri'l-felekiyye'den alıntılar, astronomide ışın kırılması (refraksiyon) meselesiyle uğraştığını gösterir. Felsefi risalelerinde (küresellik ve evrenin sonluluğu) geometrik kanıtlara başvurur; K. el-Edvâr'da Âryabhaṭa (el-Ercebher) ve Brahmagupta'yı (Zîcü'l-Erkend) bilir.",
+      "dayanak_turu": "İkincil İnceleme & Alıntılar",
+      "dayanak": "Güneş saatleri için P. Luckey (1944, 1948), K. fi's-Sınâ‘a el-‘uzmâ için F. Rosenthal (1956), zâtü'ş-şu‘beteyn için E. Wiedemann (Beiträge XXI), felsefi kanıtlar için H. Khatchadourian & N. Rescher (Isis 1965).",
+      "onculler": "Luckey, Batlamyus'un Analemma'sının doğrudan esas alındığının kanıtlanamadığını belirtir. Rosenthal, K. fi's-Sınâ‘a el-‘uzmâ'nın doğrudan Almagest'e değil Theon'un giriş şerhine dayandığını, el-Kindî'nin yer çevresi (1° = 500 stadya, 360° = 18 myriad, çap ≈ 37.273 stadya) ve alan oranlarında (14:11:7, π = 22/7, kendi K. fi'l-Üker'ine atıfla) eklemeler yaptığını gösterir. Genç çağdaşı el-Mâhânî gnomonikte tasarı geometriden daha çok uzaklaşıp delil de sunmuştur.",
+      "ihtiyat_kaydi": "Sezgin'e göre el-Kindî'nin Arap-İslam astronomi tarihindeki yerine dair elimizdeki veriler en az olanlardır; atmosferik kırılma bilgisi yalnızca kayıp bir eserden alıntılara dayanır.",
+      "sonraki_etki": "el-Bîrûnî ayın uzaklığında Sinân b. el-Feth'i el-Kindî'ye yeğler; ancak usturlap yapımında Benû Mûsâ'ya katılarak el-Kindî'yi eleştiren el-Fergânî'yi İstî‘âbü'l-vücûh'ta kınar. Ayrıca Bîrûnî, el-Fergânî'nin el-Kâmil'inde Hâlid el-Merverrûdî ile el-Kindî'nin geliştirdiği özel azimutal projeksiyon metotlarının anıldığını bildirir. Dunes b. Temîm halkalı küre risalesinde, Levi ben Gerson ise Almagest eleştirisinde el-Kindî'yi kaynak alır. 5./11. yy. anonim 5. postula risalesi geometride harekete karşı çıkarken el-Kindî'yi alıntılar.",
+      "gas": "GAS V, 184–186, 197, 201, 255–259, 301, 394; VI, 23–24, 28–29, 53, 90, 147, 151–155, 196, 268; X, TR 101"
+    },
+    {
+      "no": 8,
+      "baslik": "Yunan Bilim Mirasının Aktarımında Düzeltici ve Şârih Rolü",
+      "alt_baslik": "Yunanca bilim eserlerinin ilk Arapça tercümelerini gözden geçirip ıslah etti ve terminoloji notları düştü.",
+      "alan": "Matematik & Bilim Tarihi",
+      "metin": "el-Kindî; Autolykos'un Dönen Küre'sinin tercümesini, Habîb b. Behrîz'in Süryaniceden çevirdiği Nikomakhos aritmetiğini (K. el-Arismâtîkî), Kustâ b. Lûkâ'nın Hypsikles tercümesini (K. el-Metâli‘ — Yunanlarda dairenin 360°'ye bölündüğü en eski eser) ve Öklid'in Elementler'inin 14–15. kitaplarını düzeltmiştir. Öklid'in optiğini özellikle gölgeyle yükseklik ölçümü bakımından önemli olan R. fî Islâhi'l-menâzır adıyla yeniden düzenlemiş, Almagest'teki halkalı küre bölümünü açıklamış, Öklid'in Elementler'indeki temel mantık-geometri terimlerini (el-haber, el-misâl, el-hulf, en-nazar, el-fasl, el-burhân, et-temâm) açıklayan bir not düşmüş, Öklid biyografisini (marangoz Apollonius anlatısıyla) aktarmış ve Platon'un Devlet'indeki sayılar üzerine yazmıştır. Batlamyus'un Coğrafya'sı da ilk kez onun için Arapçaya tercüme edilmiştir.",
+      "dayanak_turu": "Klasik Tanıklık & İkincil İnceleme",
+      "dayanak": "Düzeltmelerin çoğu İbnü'n-Nedîm'in ve İbnü'l-Kıftî'nin tanıklığına ve M. Steinschneider'in tercüme tarihine dayanır. Optik eseri için A. A. Björnbo ve S. Vogl (1912), Ayasofya 2457 vr. 42a notu.",
+      "onculler": "Nikomakhos'un kitabı 2./8. yüzyıl sonu–3./9. yüzyıl başında Tâhir b. el-Hüseyn için tercüme edilen en erken matematik eserlerindendir. Autolykos'un sonradan Sâbit b. Kurre tarafından ikinci kez mi yoksa aynı İshâk b. Huneyn tercümesi üzerinden mi düzeltildiği bilinmemektedir.",
+      "ihtiyat_kaydi": "Kahire Teymûr tıbb 177 yazmasının Hipokrat'ın Prognostikon'unun (Takdimetü'l-ma‘rife) el-Kindî tercümesi olduğu kaydı Sezgin'e göre şüphelidir. Paris 2457/9'daki anonim Elementler yazısının el-Kindî'nin Agrâdu K. Uklîdis'i ile özdeş olup olmadığı araştırılmalıdır.",
+      "sonraki_etki": "Hypsikles düzeltmesi h. 654'te Nasîrüddîn et-Tûsî tarafından Tahrîrü K. el-Metâli‘ adıyla yeniden işlendi. Nikomakhos düzeltmesi Elvira piskoposu Rebî‘ b. Yahyâ ve Kalonymos b. Kalonymos'un İbranice tercümesiyle yaşadı. Öklid Optiği ıslahı Cremonalı Gerhard tarafından Latinceye çevrildi.",
+      "gas": "GAS III, 32; V, 78, 82–85, 105–106, 117, 122, 145–146, 164–166, 256–259, 385; VI, 153–154; XIII, 204, 242"
+    },
+    {
+      "no": 9,
+      "baslik": "Kartografya: el-Kindî ve es-Serahsî Dünya Haritası",
+      "alt_baslik": "Öğrencisi es-Serahsî ile birlikte Me'mûn tipi haritaların günümüze ulaşan en eski örneğini çizdi.",
+      "alan": "Coğrafya & Haritacılık",
+      "metin": "el-Kindî ve öğrencisi es-Serahsî, Halife el-Me'mûn'un çizdirdiği haritadaki ökümenin temel hatlarına benzeyen bir dünya haritası çizmişlerdir. Kopyacılarca kısmen bozulmuş olsa da bu harita, Me'mûn örneğine göre çizilip günümüze ulaşan en eski dünya haritasıdır. Kaba hatlarıyla Afrika'nın yarımada/üçgen biçimini ve etrafının dolaşılabilirliğini, Hint Okyanusu ile 'Kara Okyanus' arasındaki bağlantıyı, yeryüzünün ada tasavvurunu ve bir ölçüde dağların perspektif çizimini gösterir. el-Kindî ayrıca meskûn dünyayı tasvir eden K. fî Resmi'l-ma‘mûr mine'l-ard, astronomik coğrafyaya dair K. el-Mesâkin ve meridyen/kıble/iklim mesafeleri risaleleri yazmıştır.",
+      "dayanak_turu": "Fuat Sezgin'in Kendi Tespiti",
+      "dayanak": "Harita, Oxford Bodleiana'daki anonim K. el-Cuğrâfiyâ yazmasının (Laud. Or. 317, vr. 10b–11a, h. 977/1570) içinde korunmuştur; Sezgin bunu GAS XII'de Harita No. 2 (s. 11) olarak yayımlayıp değerlendirir. el-Mes‘ûdî'nin Tenbîh'i (s. 25) el-Kindî'nin K. Resmi'l-ma‘mûr'unu kullandığını belgeler.",
+      "onculler": "Anonim yazarın el-Kindî ve es-Serahsî'nin bu haritayı Batlamyus'un kitabında bulduklarına dair notu, Sezgin'e göre Me'mûn coğrafyasını Batlamyus'unki ile karıştırmasından kaynaklanır.",
+      "ihtiyat_kaydi": "el-Kindî'nin K. fî Resmi'l-ma‘mûr eserinin Me'mûn coğrafyasının içeriğinden ne kadar uzaklaştığı sorusu Sezgin'e göre belki hiçbir zaman yanıtlanamayacaktır.",
+      "sonraki_etki": "Daha önce M. Amari, A. Seippel, E. Fagnan, Y. Kamal ve L. Bagrow tarafından yanlışlıkla İbn Sa‘îd el-Mağribî'ye atfedilmişti. Marco Polo haritasındaki Asya ve Hint Okyanusu kısımları bu haritayla benzerlikler taşır. W. Fuchs, 1953'te bu haritayı tanıdıktan sonra Çin dünya haritalarındaki (Chu Ssû-Pên, Li Tsê-Min, 1402 Kore haritası) Afrika'nın üçgen şeklinin Arap harita geleneğine dayandığını ortaya koymuştur. Modern Geographers. Biobibliographical Studies projesinde İslam dünyasından seçilen beş coğrafyacıdan biridir.",
+      "gas": "GAS X, 136–137, 316, 323–324, 560, 563; XI, TR 563; XII, Harita 2; XIII, 242–244, 413–415; XIV, XVIII–XIX"
+    },
+    {
+      "no": 10,
+      "baslik": "Bilimler Tasnifi, Dil Felsefesi, Müzik, Astroloji ve Dinler Tarihi",
+      "alt_baslik": "Bilimlerin tasnifinde en eski eser adlarını bıraktı; Arap yazısını fonetik açıdan eleştirdi; 693 ay yılı hilafet hesabı yaptı; dinler tarihine kaynak oldu.",
+      "alan": "Beşeri Bilimler & Astroloji",
+      "metin": "Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-insî ve K. Mâhiyyeti'l-‘ilm ve esnâfihî, Vâsıl b. Atâ'dan sonra bilim dallarının sistemleştirilmesine dair bilinen en eski eser başlıklarıdır. Dil Felsefesi & Sesbilim: Arapça yazıyı sözcükleri doğru aktarma bakımından yetersiz bulmuş, harekelerin sonradan telafi amacıyla eklendiğini belirtmiştir; ismin üç halini (yalın, akuzatif, genitif) doğa felsefesindeki üç fiziksel hareketle (ateş/havada merkezden dışa, toprak/suda merkeze doğru, gökyüzünde dairesel hareket) kıyaslamış; sesi tıbbî (R. fi'l-Lüsga) ve mûsikî (K. el-Musavvitâti'l-veteriyye) açıdan işlemiştir. Müzik: İshâk el-Mevsılî'nin klasik Arap geleneğinden farklı olarak Yunanca tercümelerden yararlanan bilimsel bir müzik teorisyenidir. Astroloji: R. fî Mülki'l-‘Arab ve kemmiyyetihî'de hilafetin 693 ay yılı süreceğini hesaplamıştır (Moğol yıkılışı 656 ay yılı: ~37 yıl sapma); astrolojiyi matematiksel-fiziksel ilkelerle yürütüp batıl inançlarla ve Dorotheos'la polemiğe girmiştir. Dinler Tarihi: Sâbiîler ve Keldaniler kitabı (es-Serahsî el yazısıyla) ile 249/863 tarihli Hindistan dinleri nüshası İbnü'n-Nedîm'in temel kaynağı olmuş; Sâbiîlerin Agathodaimon ve Hermes'i peygamber saydığını bildirmiş ve Hermes'in Makâle fi't-Tevhîd'ini takdir etmiştir.",
+      "dayanak_turu": "Klasik Tanıklık & İkincil İnceleme",
+      "dayanak": "İbnü'n-Nedîm (el-Fihrist s. 256, 257, 259, 318–320, 345–347), Hamza el-İsfahânî (Tenbîh s. 37), H. G. Farmer (müzik), G. Celentano (1979, sesbilim), O. Loth (1875, astroloji).",
+      "onculler": "Câbir b. Hayyân da Arap yazısını yetersiz bulmuştu; ancak el-Kindî'nin bilimler tasnifi dizgesi Câbir'inkinden belirgin biçimde ayrılır.",
+      "ihtiyat_kaydi": "el-Kindî'nin bilimler tasnifi eserleri günümüze ulaşmamıştır; P. Kunitzsch'in astrolojik kura kitaplarının (Devâzdeh hümrüc, Kur‘atü'l-Me'mûniyye) hakikiliğine dair şüphesini Sezgin paylaşmaz.",
+      "sonraki_etki": "Öğrencisi es-Serahsî, el-Kindî'nin yazı eleştirisini 40 harflik evrensel bir alfabe tasarlayarak ileri götürdü. Astroloji eserleri 11. yüzyıldan itibaren Latinceye çevrildi; Ebû Ma‘şer, İbn Hibintâ, ed-Dâmğânî (knd), el-Kasrânî (13 başlık), İbn Ebi'r-Ricâl, el-İsticcî, Nasîrüddîn et-Tûsî, el-Bîrûnî ve el-Mecrîtî (Picatrix) tarafından geniş ölçüde kullanıldı.",
+      "gas": "GAS I, 371–372, 383–384, 387–388; IV, 44–45, 47, 227; VII, 13–25, 36, 130–134, 146–147, 196, 326–327; IX, 229, 232, 250; XIV, 249"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Rüzgâr & Sirkülasyon",
+      "oncul": "Aristoteles: Kuru buharlaşma + gök kubbe dönüşü; Theophrastos: Atalet",
+      "kindi": "Ekliptik eğikliği + fiziksel genleşme yasası (sıcaktan soğuğa hava akışı) + yerel topografya",
+      "modern": "George Hadley (1685–1744) & Immanuel Kant (1724–1804)",
+      "gas": "GAS VII, 206, 242–244; XIV, 24"
+    },
+    {
+      "konu": "Göğün Mavi Rengi",
+      "oncul": "Gerçek renk veya belirsiz atmosferik izlenim",
+      "kindi": "Göğün karanlığı + ışıldayan toz/buhar + bulanık katman kalınlığı/yoğunluğu",
+      "modern": "Leonardo da Vinci, Goethe ve özellikle Ernst Brücke (1819–1892)",
+      "gas": "GAS VII, 208, 253–254"
+    },
+    {
+      "konu": "Meddücezir (Gelgit)",
+      "oncul": "Aristoteles: Güneş kaynaklı pnömatik etki (deprem kıyası)",
+      "kindi": "Ay hareketinden doğan ısı genleşmesi + dolunay/yeniayda güneşin ek etkisi",
+      "modern": "R. Grosseteste'ye aktarım; kütleçekimi öncesi boşluksuz tek kozmik model",
+      "gas": "GAS VI, 47; VII, 210, 254–256"
+    },
+    {
+      "konu": "Sis Oluşumu",
+      "oncul": "Aristoteles: Bulut artığı; Arrian: Bulutun ön aşaması",
+      "kindi": "Rüzgârla yere bastırılan bulut + toprağımsı üst katman + yüksek dağ gözlemi",
+      "modern": "Meteoroloji tarihinde bilinen en eski ayrıntılı sis teorisi",
+      "gas": "GAS VII, 246–247"
+    },
+    {
+      "konu": "Hidroloji",
+      "oncul": "Aristoteles (Meteorol. 355 b): Yeraltı sularını reddeder",
+      "kindi": "Yeraltı sularının varlığını ilkece kabul eder",
+      "modern": "Modern hidrojeoloji yaklaşımına öncülük",
+      "gas": "GAS VII, 257"
+    },
+    {
+      "konu": "Bileşik İlaç Oranları",
+      "oncul": "Galen (belirsiz tasnif); Câbir b. Hayyân (1:3:5:8)",
+      "kindi": "Geometrik dizi kanunu (2:4:8:16) ile nicel posoloji",
+      "modern": "Cremonalı Gerhard çevirisiyle Rönesans'a dek Avrupa tıbbı",
+      "gas": "GAS III, 216, 244–245"
+    },
+    {
+      "konu": "Gnomonik & Ceyb",
+      "oncul": "Batlamyus: Yalnızca 60'lık ceyb ve klasik azimut yöntemi",
+      "kindi": "Azimutu farklı yolla bulur; 60'lık Batlamyus ve 150'lik Hint ceyb'ini birleştirir",
+      "modern": "Erken İslam trigonometri ve güneş saati sentezi",
+      "gas": "GAS VI, 23–24, 152–153"
+    }
+  ],
+  "harita_belge": [
+    {
+      "baslik": "el-Kindî ve es-Serahsî Dünya Haritası",
+      "kod": "GAS XII · Harita No. 2 (s. 11)",
+      "yazma": "Oxford, Bodleiana, Laud. Or. 317, vr. 10b–11a (977/1570 tarihli nüsha)",
+      "aciklama": "Me'mûn dünya haritası örneğine göre çizilmiş, günümüze ulaşan en eski dünya haritasıdır. Daha önce yanlışlıkla İbn Sa‘îd el-Mağribî'ye atfedilmişti. Afrika'nın yarımada/üçgen biçimini ve etrafının dolaşılabilirliğini, Hint Okyanusu ile Kara Okyanus bağlantısını, yeryüzünün ada tasavvurunu ve dağların perspektif çizimini gösterir. Marco Polo ve Çin dünya haritalarıyla (1311–1402) dikkat çekici paralellik taşır.",
+      "gas": "GAS X, 136–137, 316, 323, 560, 563; XII, 22; XIII, 242–243, 413–415"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "ishak-b-es-sabbah-el-kindi",
+      "ad": "İshâk b. es-Sabbâh el-Kindî",
+      "tur": "Babası",
+      "kategori": "aile-ogrenci",
+      "alan": "Biyografi & Şiir",
+      "ozet": "Halife el-Mehdî'yi ziyaret için Hicaz'dan ayrıldı; iki kez Kûfe valisi oldu (ö. 193/809 öncesi); mukıll dîvân sahibi.",
+      "gas": "GAS II, 538"
+    },
+    {
+      "hedef": "es-serahsi",
+      "ad": "Ahmed b. et-Tayyib es-Serahsî",
+      "tur": "En Önemli Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Polimat",
+      "ozet": "Tıp, astroloji, meddücezir (tam görüş birliği), Dünya Haritası (Harita No. 2), 40 harflik alfabe ve Sâbiî kitabı nüshasında hocasını izledi (ö. 286/899).",
+      "gas": "GAS I, 387; III, 259; VII, 137, 269; IX, 229; XIII, 244"
+    },
+    {
+      "hedef": "ebu-zeyd-el-belhi",
+      "ad": "Ebû Zeyd el-Belhî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Coğrafya & Felsefe",
+      "ozet": "Horasan'dan Bağdat'a gelerek el-Kindî'den felsefe, astronomi, astroloji ve coğrafya okudu; ~70 kitap yazdı (ö. 322/934).",
+      "gas": "GAS VI, 190–191; XIV, 190"
+    },
+    {
+      "hedef": "ahmed-b-el-mutasim",
+      "ad": "Prens Ahmed b. el-Mu‘tasım",
+      "tur": "Öğrencisi & Hami",
+      "kategori": "aile-ogrenci",
+      "alan": "Saray & İthaf",
+      "ozet": "Halife el-Mu‘tasım'ın oğlu ve el-Kindî'nin öğrencisi; küresellik ve zâtü'ş-şu‘beteyn risaleleri ona ithaf edildi.",
+      "gas": "GAS II, 552; V, 257; VI, 153"
+    },
+    {
+      "hedef": "yahya-b-maseveyh",
+      "ad": "Yahyâ b. Mâseveyh",
+      "tur": "Muhatap / İthaf",
+      "kategori": "aile-ogrenci",
+      "alan": "Tıp",
+      "ozet": "el-Kindî, kürek kemiği kehanetine dair R. fî ‘İlmi'l-ketif eserini ona hitaben kaleme aldı.",
+      "gas": "GAS III, 246"
+    },
+    {
+      "hedef": "aristoteles",
+      "ad": "Aristoteles",
+      "tur": "Öncül & Kopuş",
+      "kategori": "oncul",
+      "alan": "Meteoroloji & Fizik",
+      "ozet": "Arap Aristotelizmini başlatmakla birlikte meteoroloji, hidroloji, optik ve meddücezirde Aristoteles'ten köklü biçimde ayrıldı.",
+      "gas": "GAS III, 75; VII, 206–214, 241–259"
+    },
+    {
+      "hedef": "batlamyus",
+      "ad": "Batlamyus (Ptolemaios)",
+      "tur": "Öncül & Kaynak",
+      "kategori": "oncul",
+      "alan": "Astronomi & Coğrafya",
+      "ozet": "Almagest (Theon üzerinden), Optik ve Coğrafya'sını işledi; gnomonik azimut, kırılma ve zâtü'ş-şu‘beteyn'de ondan ayrıldı.",
+      "gas": "GAS V, 184–186; VI, 28, 152–153; XIII, 204, 242"
+    },
+    {
+      "hedef": "oklid",
+      "ad": "Öklid",
+      "tur": "Islah & Biyografi",
+      "kategori": "oncul",
+      "alan": "Matematik & Optik",
+      "ozet": "Elementler (Agrâd, 14–15. kitaplar) ve Optik (Islâhu'l-menâzır) üzerine çalıştı; biyografisini aktardı.",
+      "gas": "GAS V, 83–85, 105–106, 117, 256–258"
+    },
+    {
+      "hedef": "iskenderiyeli-theon",
+      "ad": "İskenderiyeli Theon",
+      "tur": "Doğrudan Kaynak",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "el-Kindî'nin K. fi's-Sınâ‘a el-‘uzmâ eseri Theon'un Almagest girişine sıkı biçimde dayanır.",
+      "gas": "GAS V, 184–186; VI, 152"
+    },
+    {
+      "hedef": "cabir-b-hayyan",
+      "ad": "Câbir b. Hayyân",
+      "tur": "Öncül & Karşılaştırma",
+      "kategori": "oncul",
+      "alan": "Farmakoloji & Dil",
+      "ozet": "İlaç derecelerinde Câbir'in 1:3:5:8'ine karşı 2:4:8:16 oranını kurdu; Arap yazısı eleştirisinde paralellik, bilimler tasnifinde ayrışma gösterir.",
+      "gas": "GAS III, 216, 244; IV, 181, 227–228; IX, 229"
+    },
+    {
+      "hedef": "aryabhata-brahmagupta",
+      "ad": "Âryabhaṭa & Brahmagupta",
+      "tur": "Hint Kaynakları",
+      "kategori": "oncul",
+      "alan": "Matematik & Astronomi",
+      "ozet": "el-Kindî K. el-Edvâr'da Âryabhaṭîya (el-Ercebher) ve Zîcü'l-Erkend'i bilir; gnomonikte 150'lik Hint ceyb'ini kullanır.",
+      "gas": "GAS V, 197, 201; VI, 152–153"
+    },
+    {
+      "hedef": "dorotheos",
+      "ad": "Sidonlu Dorotheos",
+      "tur": "Kaynak & Polemik",
+      "kategori": "polemik",
+      "alan": "Astroloji",
+      "ozet": "Dorotheos'u esas almakla birlikte bazı görüşlerine karşı polemiğe girdi.",
+      "gas": "GAS VII, 36"
+    },
+    {
+      "hedef": "ebu-maser-el-belhi",
+      "ad": "Ebû Ma‘şer el-Belhî",
+      "tur": "Etkiledi & Polemik",
+      "kategori": "polemik",
+      "alan": "Astroloji",
+      "ozet": "el-Kindî kurnazca bir yolla 47 yaşındaki Ebû Ma‘şer'i aritmetik, geometri ve astrolojiye yönlendirdi; Ebû Ma‘şer onun Mülkü'l-Arab risalesini De magnis coniunctionibus'a aktardı; el-Kindî de Ebû Ma‘şer'in Cevâmidü'l-esrâr'ını 144 bölüme kısalttı.",
+      "gas": "GAS VII, 132, 139, 141, 146–147, 150"
+    },
+    {
+      "hedef": "sabit-b-kurre",
+      "ad": "Sâbit b. Kurre",
+      "tur": "Reddiye Aldı",
+      "kategori": "polemik",
+      "alan": "Tıp & Coğrafya",
+      "ozet": "Nabız duraklamaları hakkında Süryanice iki risale halinde el-Kindî'ye reddiye yazdı; ayrıca el-Kindî için yapılan Batlamyus Coğrafya tercümesini yeniledi.",
+      "gas": "GAS III, 262; V, 263 dn. 3; XIII, 242"
+    },
+    {
+      "hedef": "ebubekir-er-razi",
+      "ad": "Ebû Bekr er-Râzî",
+      "tur": "Reddiye & İktibas",
+      "kategori": "polemik",
+      "alan": "Simya & Tıp",
+      "ozet": "Simyada K. er-Redd ‘ale'l-Kindî fî reddihî ‘ale's-sınâ‘a'yı yazdı; tıpta ise el-Hâvî'de Akrâbâzîn ve tıp risalelerinden 25'ten fazla iktibas yaptı.",
+      "gas": "GAS III, 245–247; IV, 6–7"
+    },
+    {
+      "hedef": "benu-musa",
+      "ad": "Benû Mûsâ Kardeşler",
+      "tur": "Eleştiri Aldı",
+      "kategori": "polemik",
+      "alan": "Astronomi",
+      "ozet": "K. ‘Ameli'l-usturlâb'da el-Kindî'nin usturlap makalesini ciddi biçimde eleştirdiler.",
+      "gas": "GAS VI, 147, 154"
+    },
+    {
+      "hedef": "el-fergani",
+      "ad": "el-Fergânî",
+      "tur": "Eleştiri Aldı",
+      "kategori": "polemik",
+      "alan": "Astronomi & Coğrafya",
+      "ozet": "el-Kâmil'de el-Kindî'nin projeksiyon metodunu anmakla birlikte usturlap eleştirisinde Benû Mûsâ'ya hak verdi.",
+      "gas": "GAS VI, 151, 154; X, TR 101"
+    },
+    {
+      "hedef": "el-biruni",
+      "ad": "el-Bîrûnî",
+      "tur": "Savundu & Alıntıladı",
+      "kategori": "islam-etki",
+      "alan": "Astronomi & Meteoroloji",
+      "ozet": "İstî‘âbü'l-vücûh'ta el-Fergânî'nin el-Kindî eleştirisini kınadı; kocakarı soğukları ve astrolojide onu alıntıladı; ancak ayın uzaklığında Sinân b. el-Feth'i yeğledi.",
+      "gas": "GAS V, 301; VI, 154, 268; VII, 132–133, 260, 290"
+    },
+    {
+      "hedef": "ibn-sina",
+      "ad": "İbn Sînâ",
+      "tur": "Etkiledi (Orta Yol)",
+      "kategori": "islam-etki",
+      "alan": "Meteoroloji",
+      "ozet": "Rüzgâr kuramında Aristoteles ile el-Kindî arasında orta yol tuttu; ışık hızının sonsuzluğu kabulünde el-Kindî çizgisini sürdürdü.",
+      "gas": "GAS VII, 209, 296–298"
+    },
+    {
+      "hedef": "ibnul-amid",
+      "ad": "İbnü'l-‘Amîd",
+      "tur": "Etkiledi",
+      "kategori": "islam-etki",
+      "alan": "Meteoroloji",
+      "ozet": "el-Kindî'nin etkisiyle rüzgârda Aristoteles'e karşı çıktı; dolu, şimşek, gök gürültüsü ve Mısır yağmurunda ona bağlı kaldı.",
+      "gas": "GAS VII, 279–282"
+    },
+    {
+      "hedef": "el-mesudi",
+      "ad": "el-Mes‘ûdî",
+      "tur": "Etkiledi",
+      "kategori": "islam-etki",
+      "alan": "Coğrafya & Gelgit",
+      "ozet": "Mürûc ve Tenbîh'te meddücezir, yemek kimyası ve K. Resmi'l-ma‘mûr eserlerini kaynak kullandı.",
+      "gas": "GAS IV, 6; VII, 133, 255, 260, 277; XIII, 242; XIV, 220"
+    },
+    {
+      "hedef": "el-kasrani",
+      "ad": "Ya‘kûb el-Kasrânî",
+      "tur": "Etkiledi (13 Başlık)",
+      "kategori": "islam-etki",
+      "alan": "Astroloji",
+      "ozet": "el-Mesâ'il eserinde 13 ayrı astroloji başlığında el-Kindî'den doğrudan alıntı yaptı.",
+      "gas": "GAS VII, 134, 138"
+    },
+    {
+      "hedef": "huneyn-b-ishak",
+      "ad": "Huneyn b. İshâk",
+      "tur": "Paralellik",
+      "kategori": "islam-etki",
+      "alan": "Meteoroloji",
+      "ozet": "el-Kindî'nin meteoroloji metinlerinden habersiz görünse de dolu oluşumu açıklamaları dikkat çekici biçimde örtüşür.",
+      "gas": "GAS VII, 262–264"
+    },
+    {
+      "hedef": "el-kazvini",
+      "ad": "el-Kazvînî",
+      "tur": "Etkiledi",
+      "kategori": "islam-etki",
+      "alan": "Meteoroloji",
+      "ozet": "Acâ'ibü'l-mahlûkât'ta hava sirkülasyonu konusunda çelişkili biçimde hem Aristoteles'i hem el-Kindî'yi kullandı.",
+      "gas": "GAS VII, 208"
+    },
+    {
+      "hedef": "dunes-b-temim",
+      "ad": "Dunes b. Temîm",
+      "tur": "Etkiledi",
+      "kategori": "islam-etki",
+      "alan": "Astronomi",
+      "ozet": "Halkalı küre (zâtü'l-halak) risalesinde Batlamyus'la birlikte el-Kindî'yi alıntıladı.",
+      "gas": "GAS VI, 196"
+    },
+    {
+      "hedef": "gerhard-von-cremona",
+      "ad": "Cremonalı Gerhard",
+      "tur": "Batı'ya Mütercim",
+      "kategori": "bati",
+      "alan": "Tıp & Optik",
+      "ozet": "Bileşik ilaç dereceleri risalesini (De medicinarum compositarum gradibus) ve Öklid Optiği ıslahını (Islâhu'l-menâzır) Latinceye çevirdi.",
+      "gas": "GAS III, 245; V, 117"
+    },
+    {
+      "hedef": "robert-grosseteste",
+      "ad": "Robert Grosseteste",
+      "tur": "Batı'da Etkiledi",
+      "kategori": "bati",
+      "alan": "Meteoroloji & Gelgit",
+      "ozet": "De fluxu et refluxu maris eserinde gelgit konusunda büyük ölçüde el-Kindî'ye bağlı kaldı ama genleşme ilkesini anlayamadı.",
+      "gas": "GAS VI, 47; VII, 256"
+    },
+    {
+      "hedef": "levi-ben-gerson",
+      "ad": "Levi ben Gerson",
+      "tur": "Batı'da Etkiledi",
+      "kategori": "bati",
+      "alan": "Astronomi",
+      "ozet": "Almagest eleştirisinde Câbir b. Eflah, Sâbit b. Kurre ve el-Battânî ile birlikte el-Kindî'yi kaynak aldı.",
+      "gas": "GAS VI, 53"
+    },
+    {
+      "hedef": "marco-polo-cin",
+      "ad": "Marco Polo & Çin Haritacıları",
+      "tur": "Kartografik Paralellik",
+      "kategori": "bati",
+      "alan": "Haritacılık",
+      "ozet": "el-Kindî–es-Serahsî Dünya Haritası, Marco Polo'nun Asya/Hint Okyanusu tasviri ve Çin dünya haritalarındaki üçgen Afrika ile paralellik taşır.",
+      "gas": "GAS X, 316, 323–324, 563"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Risâle fî Ma‘rifeti kuve'l-edviyeti'l-mürekkebe",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Terkip edilmiş ilaçların tesir derecelerinin geometrik diziyle (2:4:8:16) belirlenmesi.",
+      "nushalar": [
+        "Münih, Bayerische Staatsbibliothek, Arab. 838 (vr. 28–37, h. 13. yy.)"
+      ],
+      "nesir_tercume": "nşr. & Fr. trc. L. Gauthier (Beyrut 1938); Lat. Cremonalı Gerhard (De medicinarum compositarum gradibus investigandis libellus)",
+      "gas": "GAS III, 245"
+    },
+    {
+      "no": 2,
+      "ad": "İhtiyârâtü Ebî Yûsuf el-Kindî li'l-edviyeti'l-mümtehaneti'l-mücerrebe ve hiye'l-Akrâbâzîn",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Denenmiş ilaçlar farmakopesi; kadîm Arap otoritelerine (Sâlih el-Yahûdî, Ebû Nasr ed-Dâmlî?, İbnü'l-Haffâf) dayanır.",
+      "nushalar": [
+        "İstanbul, Ayasofya 3603/2 (vr. 91–130, müellif nüshasından istinsah)"
+      ],
+      "nesir_tercume": "er-Râzî el-Hâvî'de 21 yerde iktibas; İng. trc. & inceleme M. Levey (1962, 1966)",
+      "gas": "GAS III, 245–246"
+    },
+    {
+      "no": 3,
+      "ad": "Kitâb fî Kîmiyâ'i'l-‘ıtr ve't-tas‘îdât (Kitâbü't-Tereffuk fi'l-‘ıtr)",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Parfüm kimyası, değerli drogların (misk, amber, safran, zerdeçal, kâfur, öd ağacı) taklidi, yağlar ve damıtma.",
+      "nushalar": [
+        "İstanbul, Ayasofya 3594 (99 vr., h. 405)",
+        "İstanbul, Topkapı III. Ahmet 1992/1 (1–81a, h. 10. yy.)",
+        "Kahire, Dârü'l-kütüb 5760 L (h. 14. yy.)",
+        "Halep, Hakîm Ktp. (Sbath 990)",
+        "Tahran, Melik 1569/4 (kısmî, h. 11. yy.)",
+        "Kahire, Dârü'l-kütüb hurûf 58 m (İbn Cezle telhisi, h. 1017)"
+      ],
+      "nesir_tercume": "nşr. & Alm. trc. K. Garbers (Leipzig 1948); Muḥammed b. Aḥmed yararlanmıştır",
+      "gas": "GAS III, 246, 340, 413; IV, 6"
+    },
+    {
+      "no": 4,
+      "ad": "Kitâbü'l-Bâh",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Cinsel sağlık hakkında.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832 (vr. 57–59a, h. 568)",
+        "Kahire, Dârü'l-kütüb (fotokopi)"
+      ],
+      "nesir_tercume": "Ritter (1932), s. 369; McCarthy, s. 68",
+      "gas": "GAS III, 245"
+    },
+    {
+      "no": 5,
+      "ad": "Risâle ilâ ba‘dı ihvânihî [fi]'l-emrâdi'l-balgamiyyeti'l-‘izâm",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Ağır balgamî hastalıklar; Tetimmetü Sıvâni'l-hikme içinde korunmuştur.",
+      "nushalar": [
+        "İstanbul, Beşirağa 494 (vr. 67a–70, h. 689)",
+        "Londra, British Museum 9033 (vr. 60a–65b)"
+      ],
+      "nesir_tercume": "F. Rosenthal, Orientalia 9 (1940), s. 185",
+      "gas": "GAS III, 245"
+    },
+    {
+      "no": 6,
+      "ad": "Risâle fi'l-Et‘ime (Risâle fî Tedbîri'l-et‘ime / Kîmiyâ'ü'l-et‘ime / Kîmiyâ'ü't-tabîh)",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Gıdalar ve yemeklerin taklidi hakkında.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 985)",
+        "Tahran, Melik 1569/3 (6 vr., h. 11. yy.)"
+      ],
+      "nesir_tercume": "el-Mes‘ûdî, Mürûc VIII, 176–177",
+      "gas": "GAS III, 246; IV, 6"
+    },
+    {
+      "no": 7,
+      "ad": "Risâle fî Tebyîni'l-‘udvi'r-re'îs min cismi'l-insân",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "İnsan vücudunun temel organı hakkında.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 986)"
+      ],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 246"
+    },
+    {
+      "no": 8,
+      "ad": "Risâle fî ‘İlleti'l-cüzâm ve edviyetihî",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Cüzzam hastalığının sebebi ve ilaçları.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 987)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, 246"
+    },
+    {
+      "no": 9,
+      "ad": "Risâle [fî] ‘Addati'l-kelbi'l-kelib",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Kuduz köpek ısırığı hakkında.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 988)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, 246"
+    },
+    {
+      "no": 10,
+      "ad": "Risâle fi'l-Hammâm",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Hamamın sağlığa etkisi.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 989)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, 246"
+    },
+    {
+      "no": 11,
+      "ad": "Risâle [fi]'l-Lüsga",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Pelteklik ve tıbbî açıdan sesbilim.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832 (vr. 64–66a, h. 568)"
+      ],
+      "nesir_tercume": "G. Celentano, Due scritti medici di al-Kindî (1979), s. 57–75",
+      "gas": "GAS III, 246; IX, 250"
+    },
+    {
+      "no": 12,
+      "ad": "Risâle fî ‘İlmi'l-ketif",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Kürek kemiğiyle kehanet (skapulomanti); Yahyâ b. Mâseveyh'e hitaben.",
+      "nushalar": [
+        "İstanbul, Nuruosmaniye 2840 (82 vr., h. 6. yy.)",
+        "İstanbul, Şehid Ali Paşa 1812 (51 vr., h. 948)",
+        "Bursa, Hüseyin Çelebi 882/5 (vr. 84a–89a, h. 725)",
+        "Tunus, Ahmediyye 5608 (h. 12. yy.)",
+        "Tunus, H. Hüsnî Ktp. 948 (5 vr.)",
+        "Bağdat, Methaf 1489"
+      ],
+      "nesir_tercume": "Lat. trc. muhtemelen Liber de spatula (Paris BN ms. lat. 4161)",
+      "gas": "GAS III, 246–247; V, 410"
+    },
+    {
+      "no": 13,
+      "ad": "Risâle [fî] ‘İlleti'l-behârîn li'l-emrâdi'l-hâdde",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Akut hastalıklarda kriz (buhran) hallerinin nedenleri (Cilt VII Eki).",
+      "nushalar": [
+        "Yemen (İbranice harfli yazma)"
+      ],
+      "nesir_tercume": "nşr. & Alm. trc. F. Klein-Franke, Israel Oriental Studies 5 (1975), s. 161–188",
+      "gas": "GAS III, 247; VII, 379"
+    },
+    {
+      "no": 14,
+      "ad": "Risâle fi'l-Edviyeti'l-müfrede elletî tef‘alü bi-havâssihâ fi's-sümûm",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Mevcut",
+      "ozet": "Özellikleriyle zehirlere karşı etki eden basit ilaçlar (Cilt V Eki).",
+      "nushalar": [
+        "Tahran, Meclis 1538 (mecmua içinde)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, 410"
+    },
+    {
+      "no": 15,
+      "ad": "De signis astronomicae applicatis ad medicinam",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Tercüme",
+      "ozet": "Astrolojik tıp (Iatromathematik); Batı'da büyük etki yapmıştır.",
+      "nushalar": [
+        "Münih ve Avrupa Latince yazmaları"
+      ],
+      "nesir_tercume": "R. Haubold (Leipzig 1921); İbnü'l-Behlûl alıntısı muhtemel",
+      "gas": "GAS III, 247; VII, 133"
+    },
+    {
+      "no": 16,
+      "ad": "Takvîmü's-sıhha bi'l-esbâbi's-sitte",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Reddedilen",
+      "ozet": "Cilt III'te el-Kindî'ye kaydedilmiş, ancak Cilt VII'de er-Râzî'yi alıntıladığı için Sezgin tarafından bizzat reddedilmiştir (4./10.–5./11. yy.).",
+      "nushalar": [
+        "İstanbul, Köprülü 960/2 (vr. 1–41)",
+        "Halep, Hakîm Ktp. (Sbath 984)"
+      ],
+      "nesir_tercume": "Sezgin öz-tashihi: el-Kindî'nin eseri olamaz",
+      "gas": "GAS III, 245 → VII, 379"
+    },
+    {
+      "no": 17,
+      "ad": "Takdimetü'l-ma‘rife (Hipokrat Prognostikon tercümesi)",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Şüpheli",
+      "ozet": "Kahire yazmasının el-Kindî tercümesini naklettiğine dair kayıt Sezgin'ce şüpheli bulunur.",
+      "nushalar": [
+        "Kahire, Teymûr tıbb 177"
+      ],
+      "nesir_tercume": "RIMA V, 247",
+      "gas": "GAS III, 32"
+    },
+    {
+      "no": 18,
+      "ad": "Kitâbü's-Semâ'im",
+      "alan": "Tıp & Eczacılık",
+      "statu": "İktibas",
+      "ozet": "Zehirler hakkında (Cilt VII Eki).",
+      "nushalar": [],
+      "nesir_tercume": "İbn Semecûn II, 75b, 161b, 198a, 199b alıntıları",
+      "gas": "GAS VII, 379"
+    },
+    {
+      "no": 19,
+      "ad": "Risâle fi'n-Nikris",
+      "alan": "Tıp & Eczacılık",
+      "statu": "İktibas",
+      "ozet": "Nikris (gut) hastalığı hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "er-Râzî, el-Hâvî I, 258; V, 90–91; XI, 160, 250",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 20,
+      "ad": "et-Teharruz [min] veca‘i'l-mi‘de",
+      "alan": "Tıp & Eczacılık",
+      "statu": "İktibas",
+      "ozet": "Mide ağrısından korunma.",
+      "nushalar": [],
+      "nesir_tercume": "er-Râzî, el-Hâvî V, 94",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 21,
+      "ad": "İsbâtü't-tıbb",
+      "alan": "Tıp & Eczacılık",
+      "statu": "İktibas",
+      "ozet": "Tıbbın ispatı.",
+      "nushalar": [],
+      "nesir_tercume": "er-Râzî, el-Hâvî V, 174",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 22,
+      "ad": "Kitâb [fi]'l-Edviyeti'l-müshile",
+      "alan": "Tıp & Eczacılık",
+      "statu": "İktibas",
+      "ozet": "Müshil ilaçlar hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "er-Râzî, el-Hâvî VI, 47, 51, 67, 98, 156, 157, 209; VII, 100",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 23,
+      "ad": "Risâle fi't-Tıbbi'l-Bukrâtî",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Hipokrat tıbbı üzerine erken inceleme.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 258; İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 27, 247"
+    },
+    {
+      "no": 24,
+      "ad": "Risâle fi'l-Gızâ' ve'd-devâ'i'l-mühlik",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Öldürücü gıda ve ilaç hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 25,
+      "ad": "Risâle fi'l-Ebhireti'l-musliha li'l-cevv mine'l-evbâ'",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Havayı salgın hastalıklardan arındıran buharlar.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247; VII, 261"
+    },
+    {
+      "no": 26,
+      "ad": "Risâle fi'l-Edviyeti'l-müşfiye mine'r-revâ'ihi'l-mu'ziye",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Zararlı kokulardan iyileştiren ilaçlar.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 27,
+      "ad": "Risâle [fî] Keyfiyyeti ishâli'l-edviye ve'ncizâbi'l-ahlât",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "İlaçların ishal etme ve hıltları çekme keyfiyeti.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 28,
+      "ad": "Risâle fî ‘İlleti nefsi'd-dem",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Kan tükürmenin sebebi.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 29,
+      "ad": "Risâle fî Eşfiyeti's-sümûm",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Zehirlerin panzehirleri.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 30,
+      "ad": "Risâle fî Keyfiyyeti'd-dimâğ (Keyyi'd-dimâğ)",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Beynin niteliği / dağlanması hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 31,
+      "ad": "Risâle [fi]'l-A‘râdi'l-hâdise mine'l-balgam ve ‘illeti mevti'l-füc'e",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Balgamdan doğan arazlar ve ani ölümün sebebi.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 32,
+      "ad": "Risâle ilâ Racul fî ‘ille şekâhâ ileyhi fî batnihî ve yedihî",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Karnındaki ve elindeki bir rahatsızlıktan şikâyet eden kişiye mektup.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 33,
+      "ad": "Risâle fî Aksâmi'l-hummeyât",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Humma (ateşli hastalık) türleri.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 34,
+      "ad": "Risâle fî ‘İlâci't-tıhâli'l-câsi' mine'l-a‘râdi's-sevdâviyye",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Sevdavî arazlardan sertleşen dalağın tedavisi.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 211",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 35,
+      "ad": "Risâle fî San‘ati et‘ime min gayri ‘anâsırihâ",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Asıl unsurları dışında yiyecek yapımı.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 36,
+      "ad": "Risâle fi'l-Hayât",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Hayat üzerine.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 37,
+      "ad": "Kitâbü'l-Edviyeti'l-mümtehane",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Denenmiş ilaçlar kitabı.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 38,
+      "ad": "Risâle fi'l-Fark beyne'l-cünûni'l-‘ârid min messi'ş-şeyâtîn ve beyne mâ yekûnü min fesâdi'l-ahlât",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Cin/şeytan dokunmasından sanılan delilik ile hıltların bozulmasından doğan delilik arasındaki fark.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 39,
+      "ad": "Risâle fî Îdâhi'l-‘ille fi's-semâ'imi'l-kâtileti's-semâ‘iyye ve hüve ‘ale'l-makâli'l-mutlaki'l-vebâ'",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Öldürücü zehirli rüzgârlar / veba üzerine.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 40,
+      "ad": "Cevâmi‘u Kitâbi'l-Edviyeti'l-müfrede li-Câlînûs",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Galen'in basit ilaçlar kitabının özeti.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 41,
+      "ad": "Risâle fi'l-İbâne ‘an menfa‘ati't-tıbb izâ kânet sınâ‘atü'n-nücûm makrûne bi-delâ'ilihâ",
+      "alan": "Tıp & Eczacılık",
+      "statu": "Kayıp",
+      "ozet": "Astroloji delilleriyle birleştiğinde tıbbın faydası.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebî Usaybi‘a I, 212",
+      "gas": "GAS III, 247"
+    },
+    {
+      "no": 42,
+      "ad": "Kitâb fi'l-Hayl ve'l-baytara",
+      "alan": "Zooloji & Veterinerlik",
+      "statu": "Şüpheli",
+      "ozet": "Atlar ve baytarlık; Sezgin, İbn Ahî Hizâm el-Hatbî ile karışma ihtimaline dikkat çeker.",
+      "nushalar": [
+        "Bağdat, Methaf 134 (112 vr., h. 1021, başı eksik)",
+        "Kahire, Dârü'l-kütüb tıbb 914"
+      ],
+      "nesir_tercume": "İbnü'l-Kıftî, Hukemâ' 376",
+      "gas": "GAS III, 375"
+    },
+    {
+      "no": 43,
+      "ad": "Risâle fî Ecsâdi'l-hayevân izâ fesedet",
+      "alan": "Zooloji & Veterinerlik",
+      "statu": "Kayıp",
+      "ozet": "Hayvan bedenlerinin bozulması hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 259; Kıftî 372; İbn Ebî Usaybi‘a I, 202",
+      "gas": "GAS III, 247, 375"
+    },
+    {
+      "no": 44,
+      "ad": "Risâle [fî] Envâ‘i'n-nahl ve kerâ'imihî",
+      "alan": "Zooloji & Veterinerlik",
+      "statu": "Kayıp",
+      "ozet": "Arı türleri ve kıymetlileri hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 261; Kıftî 375; İbn Ebî Usaybi‘a I, 213",
+      "gas": "GAS III, 375"
+    },
+    {
+      "no": 45,
+      "ad": "Risâle fi'l-Haşerât",
+      "alan": "Zooloji & Veterinerlik",
+      "statu": "Kayıp",
+      "ozet": "Böcekler hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 261; Kıftî 376; İbn Ebî Usaybi‘a I, 213",
+      "gas": "GAS III, 375"
+    },
+    {
+      "no": 46,
+      "ad": "Kitâbü'l-Baytara içindeki 'Ebû Yûsuf' reçeteleri",
+      "alan": "Zooloji & Veterinerlik",
+      "statu": "Şüpheli",
+      "ozet": "Anonim baytarlık kitabında 'min ‘ilâci Ebî Yûsuf (belki: el-Kindî)' kayıtları.",
+      "nushalar": [
+        "Oxford, Bodleiana, Pocock. 360 (vr. 46a, 67b, 86ab, 117a)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR 345"
+    },
+    {
+      "no": 47,
+      "ad": "Risâle fi'stihrâci'l-a‘dâdi'l-mudmere",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Akılda tutulan sayıların bulunması hakkında.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4830/3 (vr. 81a–86b, h. 627)"
+      ],
+      "nesir_tercume": "M. Krause, s. 449",
+      "gas": "GAS V, 257"
+    },
+    {
+      "no": 48,
+      "ad": "Risâle fî Îdâhi vicdâni eb‘âdi mâ beyne'n-nâzır ve merâkizi a‘mideti'l-cibâl... ve hiye tüsemmâ mûrîstas",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Gözlemci ile dağ tepeleri arasındaki mesafe, dağ yüksekliği, kuyu derinliği ve nehir genişliği ölçümü (Moristas).",
+      "nushalar": [
+        "İstanbul, Ayasofya 4830/13 (vr. 204a–210b, h. 626)",
+        "İstanbul, Ayasofya 4832/31 (vr. 66b–70a, h. 5. yy.)"
+      ],
+      "nesir_tercume": "M. Krause, s. 449",
+      "gas": "GAS V, 257"
+    },
+    {
+      "no": 49,
+      "ad": "‘Amelü's-semt ‘ale'l-küre",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Küre üzerinde yönün belirlenmesi ve kubbeli küresel güneş saati modeli.",
+      "nushalar": [
+        "Berlin, Staatsbibliothek, Ms. or. oct. 2294 (vr. 31b–33a)"
+      ],
+      "nesir_tercume": "Metin & Alm. trc. P. Luckey (Tübingen 1944; Orientalia 17, 1948)",
+      "gas": "GAS V, 255–257; VI, 154"
+    },
+    {
+      "no": 50,
+      "ad": "‘Amelü'r-ruhâme",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Yatay güneş saatinin geometrik olarak inşası.",
+      "nushalar": [
+        "Berlin, Staatsbibliothek, Ms. or. oct. 2294 (vr. 31b–33a)"
+      ],
+      "nesir_tercume": "İnceleme P. Luckey, Orientalia 17 (1948), s. 495 vd.",
+      "gas": "GAS V, 255–257; VI, 154"
+    },
+    {
+      "no": 51,
+      "ad": "Risâle fi's-Sebeb ellezî lehû nesebeti'l-kudemâ' el-eşkâle'l-hamse ile'l-ustukusât",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Eskilerin beş düzgün geometrik cismi elementlere ve gökyüzüne nispet etmelerinin nedeni.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/11 (vr. 14a–16b, h. 5. yy.)"
+      ],
+      "nesir_tercume": "H. Ritter (1932), s. 366",
+      "gas": "GAS V, 257"
+    },
+    {
+      "no": 52,
+      "ad": "Risâle ilâ Ahmed b. el-Mu‘tasım fî enne'l-‘anâsır ve'l-cirme'l-aksâ küriyyetü'ş-şekl",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Elementlerin ve en dış cismin küre biçiminde olduğunun geometrik kanıtı (Prens Ahmed'e).",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/17 (vr. 30a–32a, h. 5. yy.)"
+      ],
+      "nesir_tercume": "İng. trc. H. Khatchadourian & N. Rescher, Isis 56 (1965), s. 190–195",
+      "gas": "GAS V, 256–257"
+    },
+    {
+      "no": 53,
+      "ad": "Risâle ilâ Ahmed b. Muhammed el-Hurâsânî fî îdâhi tenâhî cirmi'l-‘âlem",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Evrenin cisminin sonluluğunun matematiksel kanıtı.",
+      "nushalar": [
+        "Bkz. Felsefe bölümü"
+      ],
+      "nesir_tercume": "İng. trc. H. Khatchadourian & N. Rescher, Isis 56 (1965), s. 426–433",
+      "gas": "GAS V, 256–257"
+    },
+    {
+      "no": 54,
+      "ad": "Risâle fî Islâhi'l-menâzır",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Öklid Optiği'nin yeniden düzenlenmesi; gölge aracılığıyla yükseklik ölçümünü içerir.",
+      "nushalar": [
+        "Paris, Bibliothèque nationale, ar. 2467/2 (vr. 56–58, h. 10. yy.)"
+      ],
+      "nesir_tercume": "A. A. Björnbo & S. Vogl (Leipzig-Berlin 1912); Lat. Cremonalı Gerhard (De aspectibus)",
+      "gas": "GAS V, 117, 256–257"
+    },
+    {
+      "no": 55,
+      "ad": "Islâhu Kitâbi İsiklâvus fi'l-metâli‘",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "Hypsikles'in doğuşlar kitabının Kustâ b. Lûkâ tercümesinin düzeltmesi; Nasîrüddîn et-Tûsî tahririyle günümüze ulaşmıştır.",
+      "nushalar": [
+        "İstanbul, Topkapı III. Ahmet 3453/10 ve 3456/12 (Tûsî tahriri, h. 654) ve çok sayıda yazma"
+      ],
+      "nesir_tercume": "Haydarabat 1940 basımı",
+      "gas": "GAS V, 145–146; VI, 154"
+    },
+    {
+      "no": 56,
+      "ad": "el-Kindî'nin matematik yazıları (derleme ekleri)",
+      "alan": "Matematik & Optik",
+      "statu": "Mevcut",
+      "ozet": "İki Tahran kodeksinin ekinde yer alan matematik risaleleri.",
+      "nushalar": [
+        "Tahran, Sipahsâlâr 559",
+        "Tahran, Sipahsâlâr 597"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, 257"
+    },
+    {
+      "no": 57,
+      "ad": "Agrâdu Kitâbi Uklîdis",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Öklid'in Elementler'inin amaçları; Ayasofya 2457 vr. 42a'da terminoloji notu; Paris 2457/9 ile özdeşlik sorusu.",
+      "nushalar": [
+        "İstanbul, Ayasofya 2457 (vr. 42a, terminoloji notu)"
+      ],
+      "nesir_tercume": "Fragman: İbnü'n-Nedîm 266; Kıftî, Hukemâ' 64–65",
+      "gas": "GAS V, 105–106, 257, 385"
+    },
+    {
+      "no": 58,
+      "ad": "Kitâbü'l-Mu‘tayât",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Data (Veriler) kitabı.",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ (Ayasofya 4830) alıntısı",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 59,
+      "ad": "Kitâb fi'l-Küre ve me'ttesale ‘ilmühû bi-‘ilmihâ mine'l-mücessemât ve evâ'il karîbe mine'l-basîtât",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Küre ve onunla bağlantılı cisimler kitabı.",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ alıntısı",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 60,
+      "ad": "Kitâb fî Hareketi'l-küre",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Kürenin hareketi hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ alıntısı",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 61,
+      "ad": "Kitâbü'l-Müdhal ile'l-‘aded",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Aritmetiğe giriş.",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ alıntısı",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 62,
+      "ad": "Kitâb fi'sti‘mâli'l-‘adedi'l-kıyâsî",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Analog (cebirsel) sayıların kullanımı.",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ alıntısı",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 63,
+      "ad": "Kitâb fi'sti‘mâli'l-‘adedi'l-hindî",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Hint sayılarının kullanımı.",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ alıntısı",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 64,
+      "ad": "Risâle fi'stihrâci bu‘di merkezi'l-kamer mine'l-ard",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Ayın merkezinin dünyaya uzaklığının belirlenmesi.",
+      "nushalar": [],
+      "nesir_tercume": "el-Bîrûnî, İfrâdü'l-makâl s. 214 alıntısı",
+      "gas": "GAS V, 258, 301"
+    },
+    {
+      "no": 65,
+      "ad": "Kitâb fi'l-Üker",
+      "alan": "Matematik & Optik",
+      "statu": "İktibas",
+      "ozet": "Daire, küp, silindir ve küre alan oranları (14:11:7, π = 22/7).",
+      "nushalar": [],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ'daki kendi atfı (Rosenthal s. 452)",
+      "gas": "GAS V, 185–186"
+    },
+    {
+      "no": 66,
+      "ad": "Risâle fi'l-Hutût ve'd-darb bi-‘adedi'ş-şa‘îr",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Darı taneleriyle çizgi çekme ve çarpma işlemi (Cantor I, 718).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, 256"
+    },
+    {
+      "no": 67,
+      "ad": "Risâle fî enne'l-Küre a‘zamü'l-eşkâli'l-cirmiyye ve'd-dâ'ire a‘zam min cemî‘i'l-eşkâli'l-basîta",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Kürenin cisimlerin, dairenin düzlem şekillerin en büyüğü olduğu hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm / Kıftî / İbn Ebî Usaybi‘a",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 68,
+      "ad": "Risâle fî Tastîhi'l-küre",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Kürenin düzleme yansıtılması.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 69,
+      "ad": "Risâle fi'l-Küriyyât",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Küresel geometri üzerine.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 70,
+      "ad": "Risâle fî Islâhi Kitâbi Uklîdis",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Öklid'in Elementler'inin düzeltilmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 71,
+      "ad": "Risâle fî Islâhi'l-makâleti'r-râbi‘a ‘aşre ve'l-hâmise ‘aşre min Kitâbi Uklîdis",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Elementler'in 14. ve 15. kitaplarının düzeltilmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 105, 258"
+    },
+    {
+      "no": 72,
+      "ad": "Risâle fî Takrîbi kavli Arşimîdis fî kadri kutri'd-dâ'ire min muhîtihâ",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Arşimet'in daire çapının çevresine oranı görüşünün kolaylaştırılması.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 122, 258"
+    },
+    {
+      "no": 73,
+      "ad": "Risâle fî ‘Ameli şekli'l-muvassatayn",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "İki orta orantı şeklinin konstrüksiyonu.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 74,
+      "ad": "Risâle fî Takrîbi veteri'd-dâ'ire",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Daire kirişinin yaklaşık belirlenmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 75,
+      "ad": "Risâle fî Takrîbi veteri't-tis‘",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Dokuzgen kirişinin yaklaşık belirlenmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 76,
+      "ad": "Risâle fî Kısmeti'd-dâ'ire selâsete aksâm",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Dairenin üç parçaya bölünmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 77,
+      "ad": "Risâle fî Misâhati îvân",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Bir salonun (eyvanın) ölçülmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 78,
+      "ad": "Risâle fî Taksîmi'l-müselles ve'l-murabba‘ ve ‘amelihimâ",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Üçgen ve dörtgenlerin bölünmesi ve konstrüksiyonu.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 79,
+      "ad": "Risâle fî Keyfiyyeti ‘ameli dâ'ire müsâviye li-sathi üstuvâne mefrûda",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Verilen silindir yüzeyine eşit dairenin inşası.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 80,
+      "ad": "Kitâb fî Şürûki'l-kevâkib ve gurûbihâ bi'l-hendese",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Yıldızların doğuş ve batışının geometrik gösterimi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258; VI, 154"
+    },
+    {
+      "no": 81,
+      "ad": "Risâle fi'l-Berâhîni'l-misâhiyye li-mâ ya‘rid mine'l-hisâbâti'l-felekiyye",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Astronomi hesaplarının geometrik delilleri.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258; VI, 154"
+    },
+    {
+      "no": 82,
+      "ad": "Risâle fî San‘ati'l-asturlâb bi'l-hendese",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Usturlabın geometrik konstrüksiyonu.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 258"
+    },
+    {
+      "no": 83,
+      "ad": "Risâle fi'stihrâci hatti nısfi'n-nehâr ve semti'l-kıble bi'l-hendese",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Meridyen çizgisi ve kıble yönünün geometrik konstrüksiyonu.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 260",
+      "gas": "GAS V, 258; VI, 154; XIII, 243"
+    },
+    {
+      "no": 84,
+      "ad": "Risâle fi'stihrâci's-sâ‘ât ‘alâ nısfi küre bi'l-hendese",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Yarıküre üzerinde saatlerin geometrik olarak bulunması.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 259"
+    },
+    {
+      "no": 85,
+      "ad": "Risâle fî ‘Ameli's-sâ‘ât ‘alâ safîha tünsabü ‘ale's-sathi'l-müvâzî li'l-ufk hayr min gayrihâ",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Yatay düzlemde dikey plakadaki saat çizgilerinin inşası.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 259"
+    },
+    {
+      "no": 86,
+      "ad": "Risâle fî Eb‘âdi mesâfâti'l-ekâlîm",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "İklimlerin/ülkelerin mesafeleri hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 260",
+      "gas": "GAS V, 259; XIII, 243"
+    },
+    {
+      "no": 87,
+      "ad": "Risâle fi'stihrâci âletin ve ‘amelihâ yüstahrec bihâ eb‘âdü'l-ecrâm",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Görülen cisimlerin uzaklığını ölçen aletin konstrüksiyonu ve işlevi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm; Suter 10–15",
+      "gas": "GAS V, 259; VI, 154"
+    },
+    {
+      "no": 88,
+      "ad": "Risâle fi'l-İbâne ‘ani'l-a‘dâd elletî zekerehâ Eflâtûn fi's-Siyâse",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Platon'un Devlet kitabında zikrettiği sayıların açıklaması.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 256",
+      "gas": "GAS V, 78, 259"
+    },
+    {
+      "no": 89,
+      "ad": "Risâle fî Te'lîfi'l-a‘dâd",
+      "alan": "Matematik & Optik",
+      "statu": "Kayıp",
+      "ozet": "Sayıların bileşimi hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS V, 259"
+    },
+    {
+      "no": 90,
+      "ad": "Kitâb fi's-Sınâ‘ati'l-‘uzmâ (Risâle fî Sınâ‘ati Batlamiyûs el-felekiyye)",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Astronomi ana eseri ('en büyük sanat' / technē megistē); Theon'un Almagest girişine dayanır.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4830/2 (vr. 53a–80b, h. 626)"
+      ],
+      "nesir_tercume": "F. Rosenthal, Al-Kindî and Ptolemy (Roma 1956, s. 436–456)",
+      "gas": "GAS V, 184–186; VI, 90, 152–153"
+    },
+    {
+      "no": 91,
+      "ad": "Risâle fi'stihrâci'l-eb‘âd bi-zâti'ş-şu‘beteyn",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "İki bacaklı ölçüm aleti ve aletsiz ölçüm yöntemleri (Prens Ahmed b. el-Mu‘tasım'a ithaf).",
+      "nushalar": [
+        "Leiden, Universiteitsbibliotheek, Or. 199/4 (vr. 29–36, h. 608)"
+      ],
+      "nesir_tercume": "E. Wiedemann, Beiträge XXI (Aufsätze I, 660 vd.)",
+      "gas": "GAS VI, 153"
+    },
+    {
+      "no": 92,
+      "ad": "Risâle fî Zâti'l-halak (Risâle fî ‘Ameli'l-halak es-sitt ve'sti‘mâlihâ)",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Almagest'in V. kitabındaki halkalı küre bölümünün açıklaması.",
+      "nushalar": [
+        "Paris, Bibliothèque nationale, ar. 2544/9 (vr. 56–60, h. 1012)",
+        "Dublin, Chester Beatty 5254 (vr. 190a–195a)"
+      ],
+      "nesir_tercume": "Dunes b. Temîm alıntısı (Ayasofya 4861/1, vr. 37a)",
+      "gas": "GAS VI, 153, 196"
+    },
+    {
+      "no": 93,
+      "ad": "Şerh âle uhrâ [fî] rasadi'l-felek",
+      "alan": "Astronomi",
+      "statu": "Şüpheli",
+      "ozet": "Gökyüzü gözlemi aleti şerhi ('belki el-Kindî'den').",
+      "nushalar": [
+        "Dublin, Chester Beatty 5254 (vr. 195a–196a)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 153–154"
+    },
+    {
+      "no": 94,
+      "ad": "Şerh âle uhrâ [fî] ma‘rifeti irtifâ‘i'ş-şems",
+      "alan": "Astronomi",
+      "statu": "Şüpheli",
+      "ozet": "Güneş yüksekliğini ölçen alet şerhi ('belki el-Kindî'den').",
+      "nushalar": [
+        "Dublin, Chester Beatty 5254 (vr. 196a–196b)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 153–154"
+    },
+    {
+      "no": 95,
+      "ad": "Şerh âle uhrâ yu‘rafu bihâ müsâmetetü'ş-şems nuktateyi'l-i‘tidâl ve'l-inkilâb",
+      "alan": "Astronomi",
+      "statu": "Şüpheli",
+      "ozet": "Gündönümleri ve ekinoksları belirleyen alet şerhi ('belki el-Kindî'den').",
+      "nushalar": [
+        "Dublin, Chester Beatty 5254 (vr. 196b)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 153–154"
+    },
+    {
+      "no": 96,
+      "ad": "Risâle fî ‘Ameli's-sâ‘ât fî safîha tunsabü ‘alâ sath müvâzî li'l-ufuk",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Ufka paralel platformda güneş saatlerinin yapımı.",
+      "nushalar": [
+        "Oxford, Bodleiana, Marsh 663/7 (vr. 190–195, h. 640)"
+      ],
+      "nesir_tercume": "Tıpkıbasım Zekeriyyâ Yûsuf (Bağdat 1962)",
+      "gas": "GAS VI, 154"
+    },
+    {
+      "no": 97,
+      "ad": "Kitâbü'l-Mesâkin",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Dünyanın meskûn bölümleri / astronomik coğrafya.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 991)"
+      ],
+      "nesir_tercume": "K. fi's-Sınâ‘a el-‘uzmâ'da 2 kez alıntılanır",
+      "gas": "GAS VI, 154; XIII, 242–243"
+    },
+    {
+      "no": 98,
+      "ad": "Risâle fi'n-Nücûm",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Yıldızlar hakkında.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 994)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 154"
+    },
+    {
+      "no": 99,
+      "ad": "Risâle fî ‘İlleti ihtilâfi'l-ezmân fi's-sene",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Yıl içinde gece ve gündüzün farklı uzunlukları.",
+      "nushalar": [
+        "Halep, Hakîm Ktp. (Sbath 992)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 154"
+    },
+    {
+      "no": 100,
+      "ad": "Kitâbü'l-Edvâr",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "Devirler; Âryabhaṭa (el-Ercebher) ve Brahmagupta (Zîcü'l-Erkend) bilgisi içerir.",
+      "nushalar": [
+        "İstanbul, Âşir Efendi 190 (vr. 13ab, Hatîb el-Bağdâdî içinde)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, 197, 201; VI, 154"
+    },
+    {
+      "no": 101,
+      "ad": "Usturlap Yapımı Hakkında Makalesi",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "Benû Mûsâ ve el-Fergânî'ce eleştirilmiş, el-Bîrûnî'ce el-Fergânî'ye karşı savunulmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "el-Bîrûnî, İstî‘âbü'l-vücûh (Cârullah 1451, vr. 9a)",
+      "gas": "GAS VI, 147, 151, 154"
+    },
+    {
+      "no": 102,
+      "ad": "Risâle fi'l-Menâziri'l-felekiyye",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "Astronomide ışığın atmosferik kırılmasının (refraksiyon) hesaba katılması.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm ve alıntılar",
+      "gas": "GAS VI, 28–29, 155"
+    },
+    {
+      "no": 103,
+      "ad": "Kitâb fi'mtinâ‘i vücûdi misâhati'l-feleki'l-aksa'l-müdebbir li'l-eflâk",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "En dış feleğin ölçümünün imkânsızlığına dair.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 154–155"
+    },
+    {
+      "no": 104,
+      "ad": "Risâle fî Zâhirâti'l-felek",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gök feleğindeki görüntüler.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 105,
+      "ad": "Risâle fî enne tabî‘ate'l-felek muhâlifetün li-tabâ'i‘i'l-‘anâsıri'l-erba‘a ve ennehû tabî‘atün hâmise",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gök feleğinin dört unsurdan farklı beşinci bir tabiat olduğu.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 106,
+      "ad": "Risâle fi'l-‘Âlemi'l-aksâ",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "En dış felek hakkında.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 107,
+      "ad": "Risâle fî enne rü'yete'l-hilâl lâ tudbatu bi'l-hakîka ve inneme'l-kavl fîhâ bi't-takrîb",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Hilalin görünürlüğünün kesin değil ancak takriben belirlenebileceği.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 108,
+      "ad": "Risâle fî Mesâ'il sü'ile ‘anhâ min ahvâli'l-kevâkib",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gökcisimlerinin durumu üzerine sorulan sorular.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 109,
+      "ad": "Risâle fî Cevâbi mesâ'il tabî‘iyye fî keyfiyyât nücûmiyye",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gökcisimlerinin doğa felsefesi özelliklerine dair soruların cevapları.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 110,
+      "ad": "Risâle fî-mâ yünsebü ileyhi küllü beled mine'l-büldân ilâ burc mine'l-bürûc ve kevkeb mine'l-kevâkib",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Her beldeye nispet edilen burç ve yıldızlar.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 111,
+      "ad": "Risâle fî Îzâhi ‘illeti rücû‘i'l-kevâkib",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gezegenlerin geri hareketinin sebebi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 112,
+      "ad": "Risâle [fî] Sür‘ati mâ yürâ min hareketi'l-kevâkib izâ kânet fi'l-ufk ve ibtâ'ihâ küllemâ ‘alet",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gökcisimlerinin ufukta hızlı, yükseldikçe yavaş görünmesi.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 113,
+      "ad": "Risâle fi'l-İbâne ‘ani'l-ihtilâf ellezî fi'l-eşhâsı'l-‘âliye",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Gökcisimlerindeki farklılıkların açıklaması.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm",
+      "gas": "GAS VI, 155"
+    },
+    {
+      "no": 114,
+      "ad": "Risâle fi'l-Kadâ' ‘ale'l-küsûf",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Güneş tutulmalarına göre hüküm çıkarma.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/27 (vr. 57ab, h. 5. yy.)",
+        "Kahire, Dârü'l-kütüb (fotoğraf)"
+      ],
+      "nesir_tercume": "Lat. muhtemelen De accidentium stellarum proprietate",
+      "gas": "GAS VII, 131"
+    },
+    {
+      "no": 115,
+      "ad": "Risâle fî Mülki'l-‘Arab ve kemmiyyetihî",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Arap egemenliğinin (hilafetin) 693 ay yılı süreceği hesabı.",
+      "nushalar": [
+        "Londra, British Library, Add. 7473 (vr. 175–178, h. 639)"
+      ],
+      "nesir_tercume": "nşr. O. Loth (Leipzig 1875); Ebû Ma‘şer (De magnis coniunctionibus II, 8) & Mecrîtî (Picatrix)",
+      "gas": "GAS VII, 131, 146–147"
+    },
+    {
+      "no": 116,
+      "ad": "İhtiyârâtü'l-eyyâm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Ay'ın gezegenlerle konumuna göre uygun gün seçimi.",
+      "nushalar": [
+        "Leiden, Or. 199/2 (vr. 19–20)",
+        "İstanbul, Topkapı Emanet 1735/7 (vr. 115ab, h. 12. yy.)"
+      ],
+      "nesir_tercume": "İnceleme E. Wiedemann (1912)",
+      "gas": "GAS VII, 131–132"
+    },
+    {
+      "no": 117,
+      "ad": "Kitâbü Sinî'l-‘âlem",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Dünya yılları; İbrâhîm en-Nâsırî derlemesinde seçmeler.",
+      "nushalar": [
+        "Tahran, Meclis 6501/3 (vr. 248–280, h. 9. yy.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 25, 132"
+    },
+    {
+      "no": 118,
+      "ad": "Makâle ‘alâ Tehâvîli's-sinîn",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Yıl dönüşümleri; yağmur tahminleri bölümü içerir.",
+      "nushalar": [
+        "El Escorial 918/2 (vr. 10–11, eksik)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132, 326"
+    },
+    {
+      "no": 119,
+      "ad": "el-İntihâ'ât min sinî'l-‘âlem",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Dünya yılları üzerine ayrı bir astroloji yazısı.",
+      "nushalar": [
+        "Tahran, Dânişgâh 2031/3 (vr. 199a–201a, h. 1031)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 120,
+      "ad": "Kitâbü Devâ'ir hümrüc (Devâzdeh hümrüc / Devâzdeh burc)",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Astrolojik kura kitabı; Ebû Ma‘şer'in 288 bölümlük K. Cevâmidü'l-esrâr'ını 144 bölüme kısaltır.",
+      "nushalar": [
+        "İstanbul, İÜ Ktp. A.Y. 6292 (79 vr., h. 1179)",
+        "Kahire, Dârü'l-kütüb hurûf 15"
+      ],
+      "nesir_tercume": "P. Kunitzsch (1968)",
+      "gas": "GAS VII, 132, 150"
+    },
+    {
+      "no": 121,
+      "ad": "Risâle fî Sıfati rûhâniyyâti'l-kevâkib",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Yedi gezegenin rûhâniyeti.",
+      "nushalar": [
+        "Halep, Menâdilî Ktp. (Sbath 997)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 122,
+      "ad": "er-Risâletü'l-Hükmiyye (el-Hikmiyye?) fî esrâri'r-rûhâniyye",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Rûhâniyat sırları hakkında astroloji risalesi.",
+      "nushalar": [
+        "Halep, Menâdilî Ktp. (Sbath 996)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 123,
+      "ad": "Risâle fî Beyâni vakti'l-icâbe li'd-du‘â' min cihâti't-tencîm (Risâle fî Taharrî vaktin...)",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Duaların kabulü için en uygun vaktin astrolojik tespiti.",
+      "nushalar": [
+        "İstanbul, Esad Efendi 3628/4 (vr. 11–13)",
+        "İstanbul, Râgıb Paşa 1461/35 (vr. 189–190)",
+        "Tahran, Meclis 4001/9 (vr. 112–114, h. 1014)",
+        "Tahran, Dânişkede-i Hukûk 62 B (vr. 237b–239b, h. 11. yy.)"
+      ],
+      "nesir_tercume": "nşr. & TR trc. M. Türker Küyel (1972); M. Mehdî (Kahire 1976); el-Bîrûnî alıntısı",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 124,
+      "ad": "Fasl fî ma‘rifeti'd-delîl ve hüve'l-müstevlî ‘ale'n-nisbe (min kitâbi Restak?)",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Teşhis edilmemiş astroloji fragmanı.",
+      "nushalar": [
+        "El Escorial 938/8 (vr. 57–61)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 125,
+      "ad": "‘İlelü'l-hey'et",
+      "alan": "Astroloji",
+      "statu": "İktibas",
+      "ozet": "Astroloji özetleri.",
+      "nushalar": [
+        "Berlin, Staatsbibliothek 5900 (vr. 124–129b)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 126,
+      "ad": "Farsça tercümesiyle astroloji makalesi",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Farsça çevirili astroloji risalesi.",
+      "nushalar": [
+        "Tahran, Melik 643/1 (vr. 1b–6b, h. 11. yy.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 132"
+    },
+    {
+      "no": 127,
+      "ad": "Kitâbü'l-Kur‘ati'l-Me'mûniyye",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Astrolojik kura kitabı.",
+      "nushalar": [
+        "İstanbul, Ayasofya 1999/3 (vr. 59–138, h. 907)",
+        "Kahire, Dârü'l-kütüb hurûf 53 (muhtemel)"
+      ],
+      "nesir_tercume": "P. Kunitzsch (1968)",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 128,
+      "ad": "Risâle fi'l-Mevâdi‘ elletî yuzannu enne'd-defîne fîhâ min kenzin ev gayrihî",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Define/hazine yerlerinin yıldız falıyla tespiti.",
+      "nushalar": [
+        "Oxford, Bodleiana, Marsh 663 (vr. 196–197, h. 640)"
+      ],
+      "nesir_tercume": "F. Rosenthal, JAOS 69 (1949), s. 149–150",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 129,
+      "ad": "Delâlâtü'l-kevâkib",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Gezegenlerin delaletleri; el-Bîrûnî Tefhîm 301–302 alıntısı.",
+      "nushalar": [
+        "Tahran, Meclis 6452 (vr. 107ab, h. 10. yy.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 18, 133"
+    },
+    {
+      "no": 130,
+      "ad": "Kitâbü'l-Erba‘în faslan",
+      "alan": "Astroloji",
+      "statu": "İktibas",
+      "ozet": "Kırk fasıl kitabı.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebi'r-Ricâl, el-Bâri‘ (7 kez alıntı)",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 131,
+      "ad": "el-Kitâbü'l-A‘zam",
+      "alan": "Astroloji",
+      "statu": "İktibas",
+      "ozet": "Büyük astroloji kitabı.",
+      "nushalar": [],
+      "nesir_tercume": "İbn Ebi'r-Ricâl, el-Bâri‘ 67b–68a",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 132,
+      "ad": "Ef‘âlü'l-eşhâsi'l-‘ulviyye ve'l-ecsâmi's-semâviyye fî hâze'l-‘âlem",
+      "alan": "Astroloji",
+      "statu": "İktibas",
+      "ozet": "Gökcisimlerinin bu âlemdeki etkileri.",
+      "nushalar": [],
+      "nesir_tercume": "el-Mes‘ûdî, Mürûc I, 164–165",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 133,
+      "ad": "el-Müdhalü'l-evsat",
+      "alan": "Astroloji",
+      "statu": "İktibas",
+      "ozet": "Orta astroloji girişi.",
+      "nushalar": [],
+      "nesir_tercume": "Ebû Mervân el-İsticcî, R. fi't-Tesyîrât (Escurial 939/2, vr. 12a)",
+      "gas": "GAS VII, 134, 196"
+    },
+    {
+      "no": 134,
+      "ad": "De iudiciis astrorum (45 bölüm)",
+      "alan": "Astroloji",
+      "statu": "Tercüme",
+      "ozet": "Yalnızca Latince tercümesiyle bilinen astroloji eseri.",
+      "nushalar": [
+        "Avrupa Latince yazmaları"
+      ],
+      "nesir_tercume": "Carmody, s. 78",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 135,
+      "ad": "Dispositio de planetis",
+      "alan": "Astroloji",
+      "statu": "Tercüme",
+      "ozet": "Gezegenlerin konumları üzerine Latince metin.",
+      "nushalar": [
+        "Avrupa Latince yazmaları"
+      ],
+      "nesir_tercume": "Carmody, s. 82",
+      "gas": "GAS VII, 133"
+    },
+    {
+      "no": 136,
+      "ad": "el-Kasrânî Derlemesindeki 13 el-Kindî Astroloji Başlığı",
+      "alan": "Astroloji",
+      "statu": "İktibas",
+      "ozet": "Gemiler, hamilelik/çocuklar, elçiler, hastalar, evlilik, kaçak/kayıp, hırsızlar, sefer, mahpus vb.",
+      "nushalar": [
+        "Berlin yazması (el-Kasrânî, 13 ayrı pasaj)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 134"
+    },
+    {
+      "no": 137,
+      "ad": "İbnü'n-Nedîm'deki 9 Kayıp Astroloji Risalesi",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "Suveri'l-mevâlîd; Nümûdârât/hîlâc/kedhudâh; Tesyîr ve ‘ameli'ş-şu‘â‘; Takdimeti'l-ma‘rife; 1.–3. Makale; Müdhal ‘ale'l-mesâ'il; Delâ'ili'n-nahseyn; ‘İleli'l-evdâ‘; Matrahi'ş-şu‘â‘.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 257, 259",
+      "gas": "GAS VII, 133–134"
+    },
+    {
+      "no": 138,
+      "ad": "Fi'l-‘İlleti'lletî lehâ tekûnü ba‘du'l-mevâdi‘ lâ tekâdü tumtir",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Bazı bölgelerde (Mısır) yağmur yağmamasının sebebi, genleşme yasası ve modern rüzgâr kuramı.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/9 (vr. 13b–14a, h. 568)"
+      ],
+      "nesir_tercume": "nşr. M. A. Ebû Rîde, Resâ'il II (Kahire 1953), s. 69–75",
+      "gas": "GAS VII, 242–245, 259"
+    },
+    {
+      "no": 139,
+      "ad": "Risâle fî ‘İlleti's-selc ve'l-bered ve'l-berk ve's-savâ‘ik ve'r-ra‘d ve'z-zemherîr",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Kar, dolu (Antiperistasis), şimşek, yıldırımın 4 mekanik etkisi, gök gürültüsü ve zemherîr.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/13 (vr. 21ab, h. 568)"
+      ],
+      "nesir_tercume": "nşr. Ebû Rîde II, 79–85",
+      "gas": "GAS VII, 247–252, 259–260"
+    },
+    {
+      "no": 140,
+      "ad": "Risâle fi'l-‘İlleti'lletî lehâ yebrudu a‘lâ'l-cev ve yeshunu mâ karube mine'l-ard",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Yüksek hava katmanlarının soğuk, yere yakın olanların sıcak olmasının sebebi.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/7 (vr. 10b–12b, h. 568)"
+      ],
+      "nesir_tercume": "nşr. Ebû Rîde II, 86–100",
+      "gas": "GAS VII, 252–253, 260"
+    },
+    {
+      "no": 141,
+      "ad": "Risâle fî ‘İlleti'l-levni'l-lâzuverdî ellezî yürâ fi'l-cev ve yuzannu ennehû levnü's-semâ'",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Gökyüzünün mavi rengi (meteorolojik optik).",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/4 (vr. 7a–8a, h. 568)",
+        "Oxford, Bodleiana, Selden 3140, 7/13 (vr. 199a–200b, h. 633)"
+      ],
+      "nesir_tercume": "nşr. Ebû Rîde II, 101–108; İng. O. Spies (1937); Alm. E. Wiedemann (1915)",
+      "gas": "GAS VII, 253–254, 260"
+    },
+    {
+      "no": 142,
+      "ad": "Risâle fi'l-‘İlleti'l-fâ‘ile li'l-med ve'l-cezr",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Meddücezir (gelgit) kuramı ve yeraltı suları (hidroloji).",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/1 (vr. 1–5a, h. 568)",
+        "Oxford, Bodleiana, Selden 3140, 7/12 (vr. 190a–198b, h. 633)"
+      ],
+      "nesir_tercume": "nşr. Ebû Rîde II, 109–133; kısmi Alm. E. Wiedemann (1922); el-Mes‘ûdî Tenbîh 51",
+      "gas": "GAS VII, 254–257, 260; XIV, 220"
+    },
+    {
+      "no": 143,
+      "ad": "Risâle [fî] ‘İlleti kevni'd-dabâb",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Sisin oluşumu (meteoroloji tarihindeki en eski ayrıntılı sis teorisi).",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/10 (vr. 14ab, h. 568)"
+      ],
+      "nesir_tercume": "nşr. Ebû Rîde II, 76–78",
+      "gas": "GAS VII, 246–247, 260"
+    },
+    {
+      "no": 144,
+      "ad": "Risâle fî ‘İlleti'l-berdi'l-müsemmâ berdi'l-‘acûz",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "İktibas",
+      "ozet": "Kocakarı soğuklarının sebebi.",
+      "nushalar": [],
+      "nesir_tercume": "el-Bîrûnî, el-Âsâru'l-bâkıye s. 255",
+      "gas": "GAS VII, 260"
+    },
+    {
+      "no": 145,
+      "ad": "Risâle fî Ehdâsi'l-cev",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Astrometeorolojik hava tahminleri.",
+      "nushalar": [
+        "İstanbul, Fatih 5411/10 (vr. 147a–149a, h. 688)",
+        "İstanbul, Hamidiye 1446 (vr. 155b–156a, h. 596)"
+      ],
+      "nesir_tercume": "nşr. F. Rosenthal (1956), Y. Y. Meskûnî (Bağdat 1964); Lat. De impressionibus aeris",
+      "gas": "GAS VII, 326"
+    },
+    {
+      "no": 146,
+      "ad": "er-Riyâh & el-Emtâr",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Rüzgâr ve yağmur tahminleri (Tehâvîlü's-sinîn'den bölümler; es-Siczî alıntısı).",
+      "nushalar": [
+        "Tahran, Meclis 6452 (vr. 104b–106b, h. 10. yy.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 18, 326–327"
+    },
+    {
+      "no": 147,
+      "ad": "Risâle fî ‘İleli'l-kuve'l-mensûbe ile'l-eşhâsi'l-‘âliye ed-dâlle ‘ale'l-matar",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Tercüme",
+      "ozet": "Yağmuru haber veren göksel güçlerin nedenleri.",
+      "nushalar": [
+        "Avrupa Latince yazmaları"
+      ],
+      "nesir_tercume": "Lat. De pluviis / De imbribus (Venedik 1507, Paris 1540)",
+      "gas": "GAS VII, 327"
+    },
+    {
+      "no": 148,
+      "ad": "Kitâbü'l-Âsâri'l-‘ulviyye (+ 7 kayıp meteoroloji yazısı)",
+      "alan": "Meteoroloji & Astrometeoroloji",
+      "statu": "Kayıp",
+      "ozet": "Meteoroloji başyapıtı; ayrıca kuyrukluyıldız, h. 222 büyük gök olayı, göktaşları (el-Ecrâmü'l-hâbita), yeraltı rüzgârları/depremler ve haleler risaleleri.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 260–261; Kıftî 374–376; İbn Ebî Usaybi‘a I, 211–213",
+      "gas": "GAS VII, 241, 260–261"
+    },
+    {
+      "no": 149,
+      "ad": "el-Kindî ve es-Serahsî Dünya Haritası",
+      "alan": "Coğrafya & Haritacılık",
+      "statu": "Mevcut",
+      "ozet": "Me'mûn örneğine göre günümüze ulaşan en eski dünya haritası (Cilt XII, Harita No. 2).",
+      "nushalar": [
+        "Oxford, Bodleiana, Laud. Or. 317 (vr. 10b–11a, h. 977/1570)"
+      ],
+      "nesir_tercume": "GAS XII, Harita No. 2 (s. 11)",
+      "gas": "GAS X, 136; XII, 22; XIII, 242–243, 414"
+    },
+    {
+      "no": 150,
+      "ad": "Kitâb fî Resmi'l-ma‘mûr mine'l-ard",
+      "alan": "Coğrafya & Haritacılık",
+      "statu": "İktibas",
+      "ozet": "Meskûn dünyanın tasviri.",
+      "nushalar": [],
+      "nesir_tercume": "el-Mes‘ûdî, Tenbîh 25; Oxford Laud. Or. 317 izleri",
+      "gas": "GAS XIII, 242, 414"
+    },
+    {
+      "no": 151,
+      "ad": "er-Risâletü'l-Kübrâ fi'r-rub‘i'l-meskûn",
+      "alan": "Coğrafya & Haritacılık",
+      "statu": "Kayıp",
+      "ozet": "Meskûn yeryüzü çeyreği hakkında büyük inceleme.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 260",
+      "gas": "GAS XIII, 243"
+    },
+    {
+      "no": 152,
+      "ad": "Kitâb fî Aksâmi'l-‘ilm el-insî & Kitâb Mâhiyyeti'l-‘ilm ve esnâfihî",
+      "alan": "Bilimler Tasnifi & Felsefe",
+      "statu": "Kayıp",
+      "ozet": "İslam dünyasında bilim dallarının sınıflandırılmasına dair bilinen en eski iki eser başlığı.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 256",
+      "gas": "GAS I, 383–384"
+    },
+    {
+      "no": 153,
+      "ad": "Fî Vahdâniyyetillâh ve tenâhî cirmi'l-‘âlem",
+      "alan": "Bilimler Tasnifi & Felsefe",
+      "statu": "Mevcut",
+      "ozet": "Evrenin cisminin sonluluğunun matematiksel kanıtı.",
+      "nushalar": [
+        "İstanbul yazmaları"
+      ],
+      "nesir_tercume": "Resâ'il neşri; Khatchadourian & Rescher (1965)",
+      "gas": "GAS V, 256–257"
+    },
+    {
+      "no": 154,
+      "ad": "Risâle fî Mâhiyyeti'n-nevm ve'r-rü'yâ",
+      "alan": "Bilimler Tasnifi & Felsefe",
+      "statu": "Mevcut",
+      "ozet": "Uyku ve rüyanın mahiyeti; tabî‘atü'l-hayevân bahsini içerir.",
+      "nushalar": [
+        "Resâ'il I (Kahire 1950), s. 306–307"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, 376"
+    },
+    {
+      "no": 155,
+      "ad": "Kitâbü'l-Musavvitâti'l-veteriyye",
+      "alan": "Dil, Müzik & Dinler Tarihi",
+      "statu": "Mevcut",
+      "ozet": "Mûsikî açısından ses kuramı.",
+      "nushalar": [
+        "İstanbul yazmaları"
+      ],
+      "nesir_tercume": "G. Celentano (1979)",
+      "gas": "GAS IX, 250"
+    },
+    {
+      "no": 156,
+      "ad": "Risâle fi'l-Lafz (3 kısım) / Risâle fî Sıfati'l-belâğa / Risâle fî ‘Anâsıri'l-ahbâr",
+      "alan": "Dil, Müzik & Dinler Tarihi",
+      "statu": "Kayıp",
+      "ozet": "Dil felsefesi ve belâgat üzerine üç risale.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm 261; İbn Ebî Usaybi‘a I, 214",
+      "gas": "GAS IX, 232"
+    },
+    {
+      "no": 157,
+      "ad": "Sâbiîler ve Keldaniler Hakkında Kitabı",
+      "alan": "Dil, Müzik & Dinler Tarihi",
+      "statu": "İktibas",
+      "ozet": "Öğrencisi es-Serahsî'nin el yazısıyla İbnü'n-Nedîm'e ulaşan dinler tarihi kaynağı.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm, el-Fihrist 318–320",
+      "gas": "GAS I, 387–388"
+    },
+    {
+      "no": 158,
+      "ad": "Hindistan ve Çin Dinleri Kitabı (+ 249/863 tarihli el-Kindî nüshası)",
+      "alan": "Dil, Müzik & Dinler Tarihi",
+      "statu": "İktibas",
+      "ozet": "Hindistan mabetleri, putları, dinleri ve Çin üzerine temel kaynak.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'n-Nedîm, el-Fihrist 345–347",
+      "gas": "GAS I, 388; XIV, 249"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 31,
+      "kutuphaneler": "Ayasofya (4830, 4832, 3603, 3594, 1999, 2457), Topkapı III. Ahmet & Emanet, Beşirağa, Nuruosmaniye, Şehid Ali Paşa, Köprülü, Âşir Efendi, İÜ Ktp. A.Y., Esad Efendi, Râgıb Paşa, Fatih, Hamidiye"
+    },
+    {
+      "sehir": "Halep",
+      "ulke": "Suriye",
+      "sayi": 12,
+      "kutuphaneler": "Hakîm Koleksiyonu (Sbath 984–994), Menâdilî Ktp. (Sbath 996–997)"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 11,
+      "kutuphaneler": "Melik, Meclis (1538, 4001, 6452, 6501), Sipahsâlâr (559, 597), Dânişgâh, Dânişkede-i Hukûk"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 7,
+      "kutuphaneler": "Dârü'l-kütüb (5760 L, hurûf 15, 53, 58 m, tıbb 914, fotokopiler), Teymûr tıbb 177"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "İngiltere",
+      "sayi": 6,
+      "kutuphaneler": "Bodleiana: Marsh 663 (2 eser), Selden 3140 (2 eser), Laud. Or. 317 (Harita No. 2), Pocock. 360"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 3,
+      "kutuphaneler": "Staatsbibliothek (Ms. or. oct. 2294 [2 eser], 5900)"
+    },
+    {
+      "sehir": "Dublin",
+      "ulke": "İrlanda",
+      "sayi": 4,
+      "kutuphaneler": "Chester Beatty 5254 (Zâtü'l-halak + 3 şüpheli alet şerhi)"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "İngiltere",
+      "sayi": 2,
+      "kutuphaneler": "British Museum 9033; British Library Add. 7473"
+    },
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 2,
+      "kutuphaneler": "Methaf 134, 1489"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 2,
+      "kutuphaneler": "Bibliothèque nationale ar. 2467/2, 2544/9 (+ lat. 4161)"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 2,
+      "kutuphaneler": "Universiteitsbibliotheek Or. 199/2, 199/4"
+    },
+    {
+      "sehir": "El Escorial",
+      "ulke": "İspanya",
+      "sayi": 2,
+      "kutuphaneler": "Escorial 918/2, 938/8"
+    },
+    {
+      "sehir": "Tunus",
+      "ulke": "Tunus",
+      "sayi": 2,
+      "kutuphaneler": "Ahmediyye 5608; H. Hüsnî Ktp. 948"
+    },
+    {
+      "sehir": "Münih",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Bayerische Staatsbibliothek Arab. 838"
+    },
+    {
+      "sehir": "Yemen",
+      "ulke": "Yemen",
+      "sayi": 1,
+      "kutuphaneler": "İbranice harfli yazma (R. fî ‘İlleti'l-behârîn)"
+    },
+    {
+      "sehir": "Bursa",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Hüseyin Çelebi 882/5"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm (ö. 385/995 sonrası), el-Fihrist",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Hayatı, eser listeleri, Ebû Ma‘şer rivayeti, Sâbiî ve Hint dinleri kitapları, Öklid fragmanı, Batlamyus Coğrafya tercümesi.",
+        "gas": "I, 383–388; V, 82, 257–258; VI, 153–155; VII, 133–139; XIII, 242–243; XIV, 249"
+      },
+      {
+        "eser": "İbnü'l-Kıftî (ö. 646/1248), Târîhu'l-hukemâ', s. 64–65, 369–376",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Eser listesi, Öklid biyografi efsanesi ve Agrâd fragmanı.",
+        "gas": "III, 375; V, 83, 257–258; VII, 260"
+      },
+      {
+        "eser": "İbn Ebî Usaybi‘a (ö. 668/1270), ‘Uyûnü'l-enbâ', I, 206–214",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "En geniş tıp, meteoroloji ve dil eserleri listesi; el-Âsâru'l-‘ulviyye'yi yalnız o kaydeder.",
+        "gas": "III, 244–247; VII, 241, 260–261; IX, 232"
+      },
+      {
+        "eser": "İbn Cülcül (ö. 384/994 sonrası), Tabakâtü'l-etıbbâ', s. 73–74",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Hekim olarak el-Kindî.",
+        "gas": "III, 245"
+      },
+      {
+        "eser": "el-Mes‘ûdî (ö. 345/956), Mürûcü'z-zeheb & et-Tenbîh",
+        "nitelik": "Rivayet / İktibas",
+        "bilgi": "Meddücezir, K. Resmi'l-ma‘mûr, yemek kimyası ve astroloji makalesi.",
+        "gas": "IV, 6; VII, 133, 255, 277; XIII, 242; XIV, 220"
+      },
+      {
+        "eser": "el-Bîrûnî (ö. 440/1048 sonrası), el-Âsâr, et-Tefhîm, İfrâdü'l-makâl, İstî‘âbü'l-vücûh",
+        "nitelik": "İktibas & Tenkit",
+        "bilgi": "Ay uzaklığı, kocakarı soğukları, astroloji tablosu, usturlap savunusu, projeksiyon.",
+        "gas": "V, 258, 301; VI, 154, 268; VII, 132–133, 260; X, TR 101"
+      },
+      {
+        "eser": "Hamza el-İsfahânî (ö. 360/970 sonrası), et-Tenbîh ‘alâ hudûsi't-tashîf, s. 37",
+        "nitelik": "Rivayet",
+        "bilgi": "Arap yazısı eleştirisi ve ismin üç halinin fiziksel hareketlerle kıyası.",
+        "gas": "IX, 232"
+      },
+      {
+        "eser": "Ebû Bekr er-Râzî (ö. 313/925), el-Hâvî & K. er-Redd ‘ale'l-Kindî",
+        "nitelik": "İktibas & Reddiye",
+        "bilgi": "Akrâbâzîn ve 4 kayıp tıp risalesinden yoğun iktibaslar; simya reddiyesi.",
+        "gas": "III, 245–247; IV, 6–7"
+      },
+      {
+        "eser": "İbn Ebi'r-Ricâl (ö. 432/1040 sonrası), el-Bâri‘ fî ahkâmi'n-nücûm",
+        "nitelik": "İktibas",
+        "bilgi": "K. el-Erba‘în faslan, el-K. el-A‘zam ve 7 başlıksız astroloji alıntısı.",
+        "gas": "VII, 133–134"
+      },
+      {
+        "eser": "Ya‘kûb el-Kasrânî, el-Mesâ'il (Berlin yazması)",
+        "nitelik": "İktibas",
+        "bilgi": "13 ayrı astroloji başlığında el-Kindî alıntıları.",
+        "gas": "VII, 134, 138"
+      },
+      {
+        "eser": "el-Hatîb el-Bağdâdî (ö. 463/1071), R. fî ‘İlmi'n-nücûm (Âşir 190)",
+        "nitelik": "İktibas",
+        "bilgi": "K. el-Edvâr'dan günümüze ulaşan tek fragman (Âryabhaṭa & Brahmagupta).",
+        "gas": "V, 197, 201; VI, 154"
+      },
+      {
+        "eser": "Ebû Mesleme el-Mecrîtî, Gâyetü'l-hakîm (Picatrix), s. 175–176",
+        "nitelik": "İktibas",
+        "bilgi": "R. fî Mülki'l-‘Arab alıntısı.",
+        "gas": "VII, 131"
+      },
+      {
+        "eser": "Ebû Ma‘şer el-Belhî (ö. 272/886), K. Cümel min delâlâti'l-eşhâsi'l-‘ulviyye",
+        "nitelik": "İktibas",
+        "bilgi": "R. fî Mülki'l-‘Arab'ın büyük bölümünü (II, 8) korur.",
+        "gas": "VII, 131, 146–147"
+      },
+      {
+        "eser": "Ebû Bekr es-Sûlî (ö. 335/946), Ahbâru Ebî Temmâm, s. 230–233",
+        "nitelik": "Rivayet",
+        "bilgi": "Öğrencisi Prens Ahmed b. el-Mu‘tasım ve Ebû Temmâm çevresi.",
+        "gas": "II, 552"
+      },
+      {
+        "eser": "İbn Tâvûs (ö. 664/1266), Ferecü'l-mehmûm, s. 128–129",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Astronom olarak el-Kindî.",
+        "gas": "VI, 153"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "M. A. Ebû Rîde, Resâ'ilü'l-Kindî el-felsefiyye, I–II (Kahire 1950–1953)",
+        "dil": "Arapça",
+        "konu": "Meteoroloji, meddücezir, mavi gökyüzü ve felsefe risaleleri",
+        "gas": "III, 376; VII, 241–260"
+      },
+      {
+        "eser": "A. Bedevî, Resâ'il felsefiyye li'l-Kindî ve'l-Fârâbî ve İbn Bâcce ve İbn ‘Adî (Kahire 1980)",
+        "dil": "Arapça",
+        "konu": "Felsefi risaleler",
+        "gas": "XVI, 63"
+      },
+      {
+        "eser": "L. Gauthier, Antécédents gréco-arabes de la psychophysique (Beyrut 1938)",
+        "dil": "Fransızca",
+        "konu": "R. fî Ma‘rifeti kuve'l-edviyeti'l-mürekkebe",
+        "gas": "III, 245"
+      },
+      {
+        "eser": "K. Garbers, Buch über die Chemie des Parfüms und die Destillationen (Leipzig 1948)",
+        "dil": "Almanca",
+        "konu": "K. fî Kîmiyâ'i'l-‘ıtr ve't-tas‘îdât",
+        "gas": "III, 246; IV, 6"
+      },
+      {
+        "eser": "M. Levey, The Medical Formulary or Aqrābādhīn of al-Kindī (Madison 1966)",
+        "dil": "İngilizce",
+        "konu": "Akrâbâzîn (İhtiyârât)",
+        "gas": "III, 246"
+      },
+      {
+        "eser": "F. Klein-Franke, Israel Oriental Studies 5 (1975), s. 161–188",
+        "dil": "Almanca",
+        "konu": "R. fî ‘İlleti behârîni'l-emrâdi'l-hâdde (Yemen yazması)",
+        "gas": "VII, 379"
+      },
+      {
+        "eser": "A. A. Björnbo & S. Vogl, Alkindi, Tideus und Pseudo-Euklid (Leipzig-Berlin 1912)",
+        "dil": "Latince-Almanca",
+        "konu": "R. fî Islâhi'l-menâzır (De aspectibus)",
+        "gas": "V, 117, 258"
+      },
+      {
+        "eser": "H. Khatchadourian & N. Rescher, Isis 56 (1965), s. 190–195, 426–433",
+        "dil": "İngilizce",
+        "konu": "Küresellik ve evrenin sonluluğu risaleleri",
+        "gas": "V, 256–257"
+      },
+      {
+        "eser": "O. Loth, al-Kindî als Astrolog (Festschrift Fleischer, Leipzig 1875, s. 263–309)",
+        "dil": "Almanca",
+        "konu": "R. fî Mülki'l-‘Arab ve kemmiyyetihî",
+        "gas": "VII, 3, 130–131, 147"
+      },
+      {
+        "eser": "O. Spies, JRAS Bombay 13 (1937), s. 7–19",
+        "dil": "İngilizce",
+        "konu": "Gökyüzünün mavi rengi risalesi",
+        "gas": "VII, 260"
+      },
+      {
+        "eser": "E. Wiedemann, Elster-Geitel Armağanı (Braunschweig 1915), s. 118–126",
+        "dil": "Almanca",
+        "konu": "Gökyüzünün mavi rengi",
+        "gas": "VII, 254, 260"
+      },
+      {
+        "eser": "E. Wiedemann, Annalen der Physik 67 (1922), s. 374–387",
+        "dil": "Almanca",
+        "konu": "Meddücezir risalesi (kısmî)",
+        "gas": "VII, 254, 260"
+      },
+      {
+        "eser": "M. Türker Küyel, Araştırma 10 (1972), s. 1–14 & M. Mehdî (Kahire 1976)",
+        "dil": "Türkçe / Arapça",
+        "konu": "Dua kabul vakti risalesi",
+        "gas": "VII, 132"
+      },
+      {
+        "eser": "F. Rosenthal, JAOS 76 (1956), s. 27–31 & Y. Y. Meskûnî (Bağdat 1964)",
+        "dil": "İngilizce / Arapça",
+        "konu": "R. fî Ehdâsi'l-cev ve İstanbul yazmaları",
+        "gas": "VI, TR 416; VII, 326"
+      },
+      {
+        "eser": "Zekeriyyâ Yûsuf (Bağdat 1962) & P. Luckey (Tübingen 1944)",
+        "dil": "Arapça / Almanca",
+        "konu": "Güneş saati risalesi & ‘Amelü's-semt ‘ale'l-küre",
+        "gas": "VI, 154"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "P. Luckey, Orientalia 17 (1948), s. 494–503",
+        "konu": "Güneş saatleri, kılgısal geometri ve ceyb kavramı",
+        "gas": "V, 255–257; VI, 23–24, 152–153"
+      },
+      {
+        "eser": "F. Rosenthal, Al-Kindî and Ptolemy (Roma 1956, II, 436–456)",
+        "konu": "K. fi's-Sınâ‘a el-‘uzmâ ve Theon ilişkisi",
+        "gas": "V, 184–186, 256; VI, 88, 152–154"
+      },
+      {
+        "eser": "F. Rosenthal, JAOS 69 (1949), s. 149–152 (Kindiana)",
+        "konu": "Oxford ve astroloji yazmaları",
+        "gas": "VI, 154, TR 302; VII, 132–133"
+      },
+      {
+        "eser": "F. Rosenthal, Orientalia 11 (1942), s. 275–279 (al-Kindî als Literat)",
+        "konu": "Edebî yönü, Prens Ahmed ve Ebû Temmâm",
+        "gas": "II, 552"
+      },
+      {
+        "eser": "E. Wiedemann (1905, 1911, 1912a, 1912b, Beiträge XXI)",
+        "konu": "Meteoroloji, zâtü'ş-şu‘beteyn, İhtiyârât, denizlerin büyüklüğü, biyografi",
+        "gas": "V, 365; VI, 153; VII, 131, 259–260"
+      },
+      {
+        "eser": "R. Haubold, Ein Münchener handschriftlicher Text angeblich des Alkindi (1921)",
+        "konu": "De signis astronomicae (Sezgin itirazı)",
+        "gas": "III, 247"
+      },
+      {
+        "eser": "M.-Th. d'Alverny, Trois opuscules inédits d'al-Kindi (1958)",
+        "konu": "Latince Liber de spatula",
+        "gas": "III, 247"
+      },
+      {
+        "eser": "P. Kunitzsch, ZDMG 118 (1968), s. 300–307",
+        "konu": "Devâzdeh hümrüc & Kur‘atü'l-Me'mûniyye (Sezgin itirazı)",
+        "gas": "VII, 132–133, 150"
+      },
+      {
+        "eser": "S. Hamarneh (1965) & M. Djalili (1963) & M. Levey (Chymia 1962)",
+        "konu": "Hekim ve kimyacı olarak el-Kindî",
+        "gas": "III, 245–246"
+      },
+      {
+        "eser": "G. Celentano, AION 39 Suppl. 18 (1979), s. 57–75",
+        "konu": "Tıbbî ve mûsikî ses düşüncesi",
+        "gas": "IX, 250"
+      },
+      {
+        "eser": "H. G. Farmer, Glasgow Un. Or. Soc. Trans. 16 (1955–1956), s. 29–38",
+        "konu": "Ritim, renk ve parfüm 'ethos'u",
+        "gas": "III, 413"
+      },
+      {
+        "eser": "A. Ghaussy, Aufbau und System der Philosophie und der Wissenschaften (1961)",
+        "konu": "el-Kindî, el-Fârâbî ve İbn Sînâ bilimler sistemi",
+        "gas": "IV, 227"
+      },
+      {
+        "eser": "R. C. Dales, Isis 57 (1966), s. 455–474",
+        "konu": "Robert Grosseteste'nin el-Kindî'ye bağlılığı",
+        "gas": "VII, 256"
+      },
+      {
+        "eser": "W. Fuchs, Imago Mundi 10 (1953), s. 50–51",
+        "konu": "Çin dünya haritaları ve el-Kindî–es-Serahsî haritası",
+        "gas": "X, 323–324, 563"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "H. Ritter, Schriften Ja‘qûb ibn İshâq al-Kindî's in Stambuler Bibliotheken, Arch. Or. 4 (1932), s. 363–372",
+        "kapsam": "İstanbul kütüphanelerindeki (Ayasofya 4830, 4832 vb.) temel yazma tespiti",
+        "gas": "I, TR 719; III, 245–246; V, 257; VI, TR 416; VII, 131, 259–260"
+      },
+      {
+        "eser": "R. J. McCarthy, et-Tesânîfü'l-mensûbe ilâ feylesûfi'l-‘Arab (Bağdat 1962)",
+        "kapsam": "Genel eser listesi ve yazmalar",
+        "gas": "III, 245–246, 375; VI, 154, TR 266"
+      },
+      {
+        "eser": "M. Krause, Stambuler Handschriften islamischer Mathematiker (1936), s. 449–450",
+        "kapsam": "İstanbul matematik yazmaları",
+        "gas": "V, 257"
+      },
+      {
+        "eser": "N. Rescher, Al-Kindi: An Annotated Bibliography (Pittsburgh 1964)",
+        "kapsam": "el-Kindî bibliyografyası",
+        "gas": "V, 257; VII, 259"
+      },
+      {
+        "eser": "H. Suter, Die Mathematiker und Astronomen der Araber (1900), s. 23–26",
+        "kapsam": "Matematik, astronomi ve astroloji eserleri",
+        "gas": "V, 257; VI, 153–155; VII, 133–134"
+      },
+      {
+        "eser": "C. Brockelmann, GAL I, 209; Suppl. I, 374",
+        "kapsam": "Genel eser kataloğu",
+        "gas": "III, 245; V, 257; VII, 131"
+      },
+      {
+        "eser": "M. Steinschneider, Europ. Übers. & Hebr. Übers.",
+        "kapsam": "Latince ve İbranice tercümeler",
+        "gas": "III, 245; V, 165–166"
+      },
+      {
+        "eser": "F. J. Carmody, Arabic Astronomical and Astrological Sciences in Latin Translation (1956), s. 78–84",
+        "kapsam": "Latince astroloji ve astrometeoroloji tercümeleri",
+        "gas": "VII, 133, 260, 327"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "K. Sprengel (1823), F. Wüstenfeld (No. 57), L. Choulant, L. Leclerc, M. Neuburger (II, 167, 205)",
+        "konu": "Tıp tarihlerinde el-Kindî ve Rönesans etkisi",
+        "gas": "III, 245"
+      },
+      {
+        "eser": "M. Cantor (I, 718, 761) & H. Weißenborn (1892)",
+        "konu": "Matematik ve hesaplama tarihi",
+        "gas": "V, 256–257"
+      },
+      {
+        "eser": "K. Schneider-Carius, Wetterkunde, Wetterforschung (Münih 1955)",
+        "konu": "Modern meteoroloji (Hadley, Kant, Brücke) karşılaştırması",
+        "gas": "VII, 242, 254"
+      },
+      {
+        "eser": "W. Capelle, P. Steinmetz & O. Gilbert",
+        "konu": "Antik Yunan (Aristoteles & Theophrastos) meteoroloji ve meddücezir kıyası",
+        "gas": "VII, 241–256"
+      },
+      {
+        "eser": "P. Kraus, Jābir ibn Ḥayyān (Kahire 1942–1943)",
+        "konu": "Câbir'le ilaç dereceleri, 5 ilke ve ~250 eser karşılaştırması",
+        "gas": "III, 216; IV, 184, 228"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Takvîmü's-sıhha Öz-Tashihi (Cilt III → Cilt VII)",
+      "tur": "Sezgin Öz-Tashihi",
+      "ozet": "Sezgin, Cilt III'te Köprülü 960/2 yazmasına dayanarak el-Kindî'nin 1 numaralı tıp eseri olarak kaydettiği Takvîmü's-sıhha bi'l-esbâbi's-sitte'yi Cilt VII Ekleri'nde bizzat reddeder: Eser er-Râzî'yi alıntıladığı için el-Kindî'ye ait olamaz (4./10.–5./11. yy.).",
+      "gas": "GAS III, 245 → VII, 379"
+    },
+    {
+      "baslik": "Dünya Haritasının İbn Sa‘îd'den Kurtarılması",
+      "tur": "Aidiyet Düzeltmesi",
+      "ozet": "Oxford Laud. Or. 317 haritası daha önce Amari, Seippel, Fagnan, Kamal ve Bagrow tarafından yanlışlıkla İbn Sa‘îd el-Mağribî'ye atfedilmişti; Sezgin bunun Me'mûn geleneğindeki el-Kindî ve es-Serahsî haritası olduğunu ispatlar.",
+      "gas": "GAS X, 323; XIII, 413–415"
+    },
+    {
+      "baslik": "De pluviis Özdeşleştirme Hatası (Ritter, Carmody, McCarthy)",
+      "tur": "Şarkiyatçı Eleştirisi",
+      "ozet": "Fiziksel meteoroloji eseri R. fî ‘İlleti's-selc ve'l-bered...'in Latince De pluviis ile özdeşleştirilmesi yanlıştır; De pluviis (De imbribus) astrometeoroloji risalesinin tercümesidir.",
+      "gas": "GAS VII, 260, 327"
+    },
+    {
+      "baslik": "R. fi'l-Kadâ' ‘ale'l-küsûf ve De iudiciis astrorum Karışıklığı",
+      "tur": "Şarkiyatçı Eleştirisi",
+      "ozet": "Casiri'nin Escurial kaydı ve Carmody'nin bu 1 sayfalık tutulma risalesini 45 bölümlük Latince De iudiciis astrorum ile özdeşleştirmesi yanlıştır; R. fi'l-Kadâ' muhtemelen De accidentium stellarum proprietate ile özdeştir.",
+      "gas": "GAS VII, 131 dn. 3, 133"
+    },
+    {
+      "baslik": "De signis astronomicae ve R. Haubold İtirazı",
+      "tur": "Şarkiyatçı Eleştirisi",
+      "ozet": "R. Haubold'un (1921) Arnold von Villanova benzerliği üzerinden eserin el-Kindî'ye yanlış atfedildiği iddiasını Sezgin 'hiç de ikna edici değil' diyerek reddeder.",
+      "gas": "GAS III, 247"
+    },
+    {
+      "baslik": "P. Kunitzsch ve Astrolojik Kura Kitapları",
+      "tur": "Şarkiyatçı Eleştirisi",
+      "ozet": "P. Kunitzsch'in K. Devâ'ir hümrüc ve K. el-Kur‘atü'l-Me'mûniyye'nin hakikiliğine yönelik şüpheci tutumunu Sezgin paylaşmaz.",
+      "gas": "GAS VII, 132–133"
+    },
+    {
+      "baslik": "Prognostikon Tercümesi & K. fi'l-Hayl ve'l-baytara Şüpheleri",
+      "tur": "İhtiyat Kaydı",
+      "ozet": "Kahire Teymûr tıbb 177'nin el-Kindî tercümesi olduğu beyanı şüphelidir; K. fi'l-Hayl ve'l-baytara'da İbn Ahî Hizâm ile karışma ihtimali vardır.",
+      "gas": "GAS III, 32, 375"
+    },
+    {
+      "baslik": "Van Vloten'in el-Câhiz ve Entelektüel Hareket Tezine İtiraz",
+      "tur": "Tarih Yazımı Eleştirisi",
+      "ozet": "Van Vloten'in 'büyük entelektüel hareketin' ancak el-Kindî ve halefleriyle başladığı iddiasına karşı Sezgin, el-Câhiz'den önceki dönemde de güçlü Yunan tesiri ve sistematik bulunduğunu vurgular.",
+      "gas": "GAS III, 369"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "I, 371",
+      "bolum": "Kültür ve Edebiyat Tarihi",
+      "icerik": "Farmer'a göre Yunanca tercümelerden yararlanan bilimsel müzik teorisyeni."
+    },
+    {
+      "gas": "I, 383–384",
+      "bolum": "Bilimlerin Sınıflandırılması",
+      "icerik": "K. fî Aksâmi'l-‘ilm el-insî ve K. Mâhiyyeti'l-‘ilm: bilinen en eski bilimler tasnifi eser adları."
+    },
+    {
+      "gas": "I, 387–388",
+      "bolum": "İbnü'n-Nedîm (el-Fihrist)",
+      "icerik": "es-Serahsî yazısıyla Sâbiîler ve Keldaniler kitabı; 249/863 tarihli Hindistan dinleri nüshası."
+    },
+    {
+      "gas": "II, 538",
+      "bolum": "Bağdat'taki Kûfeli Şairler",
+      "icerik": "Babası İshâk b. es-Sabbâh el-Eş‘asî el-Kindî (2 kez Kûfe valisi, mukıll şair)."
+    },
+    {
+      "gas": "II, 552",
+      "bolum": "Ebû Temmâm",
+      "icerik": "Öğrencisi Prens Ahmed b. el-Mu‘tasım ve Ebû Temmâm çevresi."
+    },
+    {
+      "gas": "III, 27",
+      "bolum": "Tıp: Hipokrat",
+      "icerik": "et-Tıbbü'l-Bukrâtî adlı erken Hipokratçılık incelemesi."
+    },
+    {
+      "gas": "III, 32",
+      "bolum": "Tıp: Hipokrat",
+      "icerik": "Prognostikon'un el-Kindî tercümesi olduğu kaydı (şüpheli)."
+    },
+    {
+      "gas": "III, 75",
+      "bolum": "Tıp: Galen / Optik",
+      "icerik": "Öklid, Batlamyus ve Galen'i izleyip Demokritos–Aristoteles görme teorisini reddi."
+    },
+    {
+      "gas": "III, 216",
+      "bolum": "Tıp: Câbir b. Hayyân",
+      "icerik": "İlaç dereceleri: Câbir 1:3:5:8, el-Kindî 2:4:8:16 (geometrik oran)."
+    },
+    {
+      "gas": "III, 244–247",
+      "bolum": "Arap Hekimler ve Eczacılar",
+      "icerik": "Ana Tıp ve Eczacılık maddesi (~40 eser, Akrâbâzîn, parfüm kimyası, astro-tıp)."
+    },
+    {
+      "gas": "III, 259",
+      "bolum": "Tıp: es-Serahsî",
+      "icerik": "es-Serahsî, el-Kindî'nin en önemli ve çok yönlü talebesidir."
+    },
+    {
+      "gas": "III, 262",
+      "bolum": "Tıp: Sâbit b. Kurre",
+      "icerik": "Sâbit'in nabız duraklamaları konusunda el-Kindî'ye Süryanice reddiyesi."
+    },
+    {
+      "gas": "III, 340",
+      "bolum": "Tıp: Muḥammed b. Aḥmed",
+      "icerik": "K. Habîbi'l-‘arûs müellifinin el-Kindî'nin K. el-‘Itr'ından yararlanması."
+    },
+    {
+      "gas": "III, 369",
+      "bolum": "Zooloji: el-Câhiz",
+      "icerik": "Van Vloten'in el-Kindî merkezli entelektüel hareket tezine Sezgin'in itirazı."
+    },
+    {
+      "gas": "III, 375–376",
+      "bolum": "Zooloji ve Veterinerlik",
+      "icerik": "Ana Zooloji maddesi (4 eser + R. fî Mâhiyyeti'n-nevm'de tabî‘atü'l-hayevân)."
+    },
+    {
+      "gas": "III, 413",
+      "bolum": "İlaveler",
+      "icerik": "H. G. Farmer'ın ritim, renk ve parfüm 'ethos'u çalışması."
+    },
+    {
+      "gas": "IV, 6–7",
+      "bolum": "Simya – Kimya Giriş",
+      "icerik": "el-Kindî–er-Râzî karşıtlığı, Kîmiyâ'ü't-tabîh, Kîmiyâ'ü'l-‘ıtr ve er-Râzî reddiyesi."
+    },
+    {
+      "gas": "IV, 44–45, 47",
+      "bolum": "Hermes & Agathodaimon",
+      "icerik": "Hermes'in Makâle fi't-Tevhîd'ini takdiri; Sâbiîlerin ikisini peygamber saydığı tanıklığı."
+    },
+    {
+      "gas": "IV, 181, 184",
+      "bolum": "Câbir b. Hayyân",
+      "icerik": "Ruska'nın ansiklopedik bilgin kıyası; Kraus'un ~250 eser tespiti."
+    },
+    {
+      "gas": "IV, 227–228",
+      "bolum": "Câbir b. Hayyân",
+      "icerik": "Bilimler tasnifi farkı ve el-Kindî'nin beş ilkesi (madde, biçim, hareket, uzam, zaman)."
+    },
+    {
+      "gas": "V, 29",
+      "bolum": "Matematik Giriş",
+      "icerik": "Arap matematiğinin felsefi yönleri incelemelerinin en erken el-Kindî dönemini kapsaması."
+    },
+    {
+      "gas": "V, 78–186",
+      "bolum": "Yunan Kaynakları",
+      "icerik": "Platon (78), Autolykos (82), Öklid (83–85, 105–106, 117), Arşimet (122), Hypsikles (145), Nikomakhos (165–166), Theon (184–186)."
+    },
+    {
+      "gas": "V, 197, 201",
+      "bolum": "Hint Kaynakları",
+      "icerik": "K. el-Edvâr'da Âryabhaṭa (el-Ercebher) ve Brahmagupta (Zîcü'l-Erkend) bilgisi."
+    },
+    {
+      "gas": "V, 223, 245",
+      "bolum": "Câbir & Mansûr b. Talha",
+      "icerik": "Câbir kıyası; Mansûr b. Talha'nın K. el-Mü'nis'ini övmesi."
+    },
+    {
+      "gas": "V, 255–259",
+      "bolum": "Arap Matematikçiler",
+      "icerik": "Ana Matematik maddesi (güneş saatleri, kılgısal geometri, 40+ eser)."
+    },
+    {
+      "gas": "V, 301, 385, 394",
+      "bolum": "Sinân b. el-Feth & Anonimler",
+      "icerik": "Bîrûnî'nin ay uzaklığı tercihi; anonim Elementler & 5. postula alıntısı."
+    },
+    {
+      "gas": "V, 410",
+      "bolum": "III. Cilt İçin Ekler",
+      "icerik": "R. fi'l-Edviyeti'l-müfrede... fi's-sümûm (Tahran) & R. fî ‘İlmi'l-ketif (Tunus 948)."
+    },
+    {
+      "gas": "VI, 23–29",
+      "bolum": "Astronomi Giriş",
+      "icerik": "Gnomonik azimut farkı; kayıp R. fi'l-Menâziri'l-felekiyye'de atmosferik kırılma."
+    },
+    {
+      "gas": "VI, 47, 53",
+      "bolum": "Avrupa'ya Etki",
+      "icerik": "Robert Grosseteste (gelgit) ve Levi ben Gerson (Almagest eleştirisi)."
+    },
+    {
+      "gas": "VI, 90, 147, 151",
+      "bolum": "Batlamyus, Benû Mûsâ, Fergânî",
+      "icerik": "K. fi's-Sınâ‘a el-‘uzmâ; Benû Mûsâ & el-Fergânî'nin usturlap eleştirisi."
+    },
+    {
+      "gas": "VI, 151–155",
+      "bolum": "Arap Astronomlar",
+      "icerik": "Ana Astronomi maddesi (ceyb, zâtü'ş-şu‘beteyn, zâtü'l-halak, 26+ eser)."
+    },
+    {
+      "gas": "VI, 191, 196, 268, 286",
+      "bolum": "Belhî, Dunes, Bîrûnî, Anonim",
+      "icerik": "Belhî'nin hocası; Dunes alıntısı; Bîrûnî İstî‘âb; R. ‘Ameli'l-mevlidi'r-rasadî."
+    },
+    {
+      "gas": "VII, 13–36",
+      "bolum": "Astroloji Giriş & Dorotheos",
+      "icerik": "Batı'ya tercümeler; doksograflar (İbn Hibintâ, Dâmğânî, Tûsî vb.); Dorotheos polemiği."
+    },
+    {
+      "gas": "VII, 122–124",
+      "bolum": "İbnü'l-Hasîb & M. b. el-Cehm",
+      "icerik": "İbnü'l-Hasîb'in el-Kindî'nin el yazısını görmesi; Muhammed b. el-Cehm yazışmaları."
+    },
+    {
+      "gas": "VII, 130–134",
+      "bolum": "Arap Astrologlar",
+      "icerik": "Ana Astroloji maddesi (693 ay yılı hesabı, 30+ eser, el-Kasrânî 13 alıntı)."
+    },
+    {
+      "gas": "VII, 137–150, 162–196",
+      "bolum": "es-Serahsî, Ebû Ma‘şer & Sonrakiler",
+      "icerik": "Ebû Ma‘şer'i astrolojiye yönlendirmesi, De magnis coniunctionibus, İbn Hibintâ, el-İsticcî."
+    },
+    {
+      "gas": "VII, 204–214",
+      "bolum": "Meteoroloji Giriş & Aristoteles",
+      "icerik": "Genleşme yasası, mavi gökyüzü, ışık hızı, meddücezir, Anathymiasis dönüşümü."
+    },
+    {
+      "gas": "VII, 241–261",
+      "bolum": "Arap Meteorologlar",
+      "icerik": "Ana Meteoroloji maddesi (21 sayfalık dev analiz: rüzgâr, sis, dolu, yıldırım, optik, gelgit, hidroloji)."
+    },
+    {
+      "gas": "VII, 262–298",
+      "bolum": "Huneyn, Serahsî, İbnü'l-‘Amîd, Bîrûnî, İbn Sînâ",
+      "icerik": "Sonraki meteorologlar üzerindeki etki ve karşılaştırmalar."
+    },
+    {
+      "gas": "VII, 326–327, 333",
+      "bolum": "Astrometeoroloji",
+      "icerik": "Ana Astrometeoroloji maddesi (De impressionibus aeris, De pluviis) & İbnü'l-Behlûl."
+    },
+    {
+      "gas": "VII, 379, TR 345",
+      "bolum": "III. Cilt İçin Ekler",
+      "icerik": "Takvîmü's-sıhha öz-tashihi; Yemen behârîn yazması; K. es-Semâ'im; Oxford Baytara."
+    },
+    {
+      "gas": "IX, 229, 232, 250",
+      "bolum": "Dil Felsefesi & Ekler",
+      "icerik": "Ana Dil Felsefesi maddesi: Arap yazısı eleştirisi, 3 hal–3 hareket kıyası, sesbilim."
+    },
+    {
+      "gas": "X, TR 101; 136–137, 316, 323, 560, 563",
+      "bolum": "Matematiksel Coğrafya I",
+      "icerik": "Azimutal projeksiyon; el-Kindî–es-Serahsî Haritası; Marco Polo & Çin haritaları."
+    },
+    {
+      "gas": "XII, Harita 2 (s. 11)",
+      "bolum": "Haritalar Cildi",
+      "icerik": "Oxford Bodleiana Laud. Or. 317 (977/1570) Dünya Haritası."
+    },
+    {
+      "gas": "XIII, 204, 242–244, 413–415",
+      "bolum": "Matematiksel Coğrafya – Müellifler",
+      "icerik": "Ana Coğrafya maddesi; Batlamyus Coğrafya tercümesi; Oxford yazması tahlili."
+    },
+    {
+      "gas": "XIV, XVIII, 24, 190, 220, 249",
+      "bolum": "Beşeri Coğrafya I",
+      "icerik": "Geographers projesi; Hadley/Kant öncesi rüzgâr; Belhî'nin hocası; meddücezir; 249/863 Hindistan nüshası."
+    },
+    {
+      "gas": "XVI, 63",
+      "bolum": "Edebiyat I",
+      "icerik": "A. Bedevî'nin Resâ'il felsefiyye li'l-Kindî... neşri zikri."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Müzik, bilimler tasnifi, dinler tarihi"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "Babası İshâk; Prens Ahmed"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "ana",
+      "ozet": "2 Ana Madde (244–247, 375–376)"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "var",
+      "ozet": "er-Râzî reddiyesi, 5 ilke, Hermes"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana Madde (255–259) + Cilt III Eki"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "ana",
+      "ozet": "Ana Madde (151–155), kırılma, ceyb"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "3 Ana Madde + Takvîmü's-sıhha tashihi"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca İbnü's-Sikkît)"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "ana",
+      "ozet": "Ana Madde (232), Arap yazısı eleştirisi"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "var",
+      "ozet": "Projeksiyon, Harita No. 2, Çin/Marco Polo"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "var",
+      "ozet": "Dünya Haritası dizin kaydı"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "ana",
+      "ozet": "Harita No. 2 (Oxford Laud. Or. 317)"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "ana",
+      "ozet": "Ana Madde (242–243), Batlamyus çevirisi"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "Hadley/Kant, Belhî, Hindistan nüshası"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Kayıt yok (yalnızca Ebû Ömer el-Kindî)"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "var",
+      "ozet": "A. Bedevî Resâ'il felsefiyye zikri"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "yok",
+      "ozet": "Kayıt yok (başka el-Kindî nisbeliler)"
+    }
+  ]
+}

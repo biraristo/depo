@@ -1,0 +1,1563 @@
+{
+  "id": "es-siczi",
+  "ad_kisa": "es-Siczî",
+  "ad_tam": "Ebû Saîd Ahmed b. Muhammed b. Abdülcelîl es-Siczî",
+  "arapca_ad": "أبو سعيد أحمد بن محمد بن عبد الجليل السجزي",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "doga-mat",
+  "donem": "4./10. yüzyılın ikinci yarısı",
+  "yuzyil_hicri": 4,
+  "dogum": "Belirtilmiyor",
+  "vefat": "Belirtilmiyor",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS V, TR s. 293, PDF s. 313",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "olum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS V, TR s. 293, PDF s. 313",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Belirlenemedi",
+        "bolge": "Fars",
+        "rol": "Fars’taki dostlarına ve Şîraz mühendislerinin sorularına metinlerinde yer verir. Bu ilişki ikamet yerini belirlemez.",
+        "donem": "4./10. yüzyılın ikinci yarısı",
+        "gas": "GAS VI, TR s. 194, PDF s. 210 / GAS V, TR s. 294, PDF s. 314"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Belirlenemedi",
+        "bolge": "Belirlenemedi",
+        "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
+        "gas": "GAS V, TR s. 293, PDF s. 313"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Geometri",
+    "Astronomi",
+    "Astroloji",
+    "Astrometeoroloji"
+  ],
+  "epigraf_ozet": "Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Açının üçe bölünmesinde konikler",
+      "deger": "Geometri",
+      "ozet": "Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "baslik": "Dairenin yediye bölünmesi",
+      "deger": "Geometri",
+      "ozet": "Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü. Arşimet’e nispet edilen çözümün niteliğini tartıştı.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    }
+  ],
+  "biyografi": [
+    "Siczî’nin faaliyet dönemi, Paris 2457 numaralı matematik mecmuasında 358/969 tarihli istinsahı ve çağdaşlarının tanıklığıyla belirlenebilir. Bîrûnî ondan söz eder, Siczî de bazı matematik tartışmalarında Bîrûnî’nin çözümünü zikreder. Bu karşılıklı tanıklık, geometrik problemlerin tek bir okul içinde tartışılmadığını gösterir. (GAS V, TR s. 293, PDF s. 313)"
+  ],
+  "ilmi_sahsiyet": [
+    "Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı. İspatın ait olduğu problem belirli bir geometrik inşadır. (GAS V, TR s. 294, PDF s. 314)",
+    "Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü. Arşimet’e nispet edilen çözümün niteliğini tartıştı. Açı üçlemesi ve yedigen inşası farklı problemlerdir. (GAS V, TR s. 294, PDF s. 314)",
+    "Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir. Hilâlî adı verilen başka bir alet de bildirilir. Bîrûnî, benzer bir alet yapan Ca‘fer ile Siczî’nin birbirinden haberdar olup olmadığını bilmez. (GAS VI, TR s. 193, PDF s. 209)",
+    "Ebû Ma‘şer’in eserlerinden seçmeler hazırladı. Kendi kitaplarında astrolojik hükümlerde kullanılan kuralları konularına göre düzenledi. Özetlenen kaynağın müellifi ile seçmeyi hazırlayan kişi ayrılır. (GAS VII, TR s. 155, PDF s. 175)",
+    "Yağmur alametlerini ayrı bir eserde ele aldı. Kavuşumlara ilişkin eserinde de hava olaylarını tartıştı. Tarihsel öngörülerin doğruluk sınaması bu kayıtların konusu değildir. (GAS VII, TR s. 291, PDF s. 311)",
+    "Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir. Batlamyus’un 23°51′ değeriyle farkı gösterir ve önceki kitaplarda aktarılan ölçülerin denetlenmesini ister. Ölçüm sonucunun uyuşması aynı aletin kullanıldığını göstermez. (GAS VI, TR s. 194, PDF s. 210)",
+    "Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir. Bu çalışmada Siczî’nin rolü müstensihliktir. (GAS V, TR s. 116, PDF s. 136)",
+    "Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı. Eserin adına ve yönteminin konusuna bir iktibas tanıklık eder. (GAS VI, TR s. 195, PDF s. 211)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Açının üçe bölünmesinde konikler",
+      "alt_baslik": "Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi.",
+      "alan": "Geometri",
+      "metin": "Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi. Öncüllerinin ve çağdaşlarının çözümlerini de sıraladı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, TR s. 294, PDF s. 314 — Bir çemberi eşkenarlı hiperbol ile kesiştirerek açı bölme problemini inceledi.",
+      "onculler": "Sâbit b. Kurre ve Kûhî’nin geometrik çözüm yolları.",
+      "ihtiyat_kaydi": "İspatın ait olduğu problem belirli bir geometrik inşadır.",
+      "sonraki_etki": "Paris mecmuası yöntemlerin aynı külliyat içinde karşılaştırılmasını sağlar.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "no": 2,
+      "baslik": "Dairenin yediye bölünmesi",
+      "alt_baslik": "Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü.",
+      "alan": "Geometri",
+      "metin": "Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü. Arşimet’e nispet edilen çözümün niteliğini tartıştı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, TR s. 294, PDF s. 314 — Yedigenin kenarını belirleme problemini koni kesitleriyle çözdü.",
+      "onculler": "Arşimet geleneğindeki yerleştirme problemleri.",
+      "ihtiyat_kaydi": "Açı üçlemesi ve yedigen inşası farklı problemlerdir.",
+      "sonraki_etki": "Schoy bu metni inceleyip Almancaya çevirdi.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "no": 3,
+      "baslik": "Dünya’nın dönüşünü esas alan usturlap",
+      "alt_baslik": "Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir.",
+      "alan": "Astronomik aletler",
+      "metin": "Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir. Hilâlî adı verilen başka bir alet de bildirilir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VI, TR s. 193, PDF s. 209 — Kayık biçimli zevrakî usturlabın kuruluşu, görünür gök hareketini Dünya’nın dönmesiyle açıklayan kabulle ilişkilendirilir.",
+      "onculler": "Nestûlus’un aletleri ve hareketli Dünya tartışması.",
+      "ihtiyat_kaydi": "Bîrûnî, benzer bir alet yapan Ca‘fer ile Siczî’nin birbirinden haberdar olup olmadığını bilmez.",
+      "sonraki_etki": "[[el-biruni|Bîrûnî]] iki aleti ve bunların kuruluşuna dair bilgiyi aktarır.",
+      "gas": "GAS VI, TR s. 193, PDF s. 209"
+    },
+    {
+      "no": 4,
+      "baslik": "Astroloji metinlerinin seçimi ve düzenlenmesi",
+      "alt_baslik": "Ebû Ma‘şer’in eserlerinden seçmeler hazırladı.",
+      "alan": "Astroloji",
+      "metin": "Ebû Ma‘şer’in eserlerinden seçmeler hazırladı. Kendi kitaplarında astrolojik hükümlerde kullanılan kuralları konularına göre düzenledi.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VII, TR s. 155, PDF s. 175 — Ebû Ma‘şer’in eserlerinden seçmeler hazırladı.",
+      "onculler": "[[ebu-maser-el-belhi|Ebû Ma‘şer]]’in astroloji külliyatı.",
+      "ihtiyat_kaydi": "Özetlenen kaynağın müellifi ile seçmeyi hazırlayan kişi ayrılır.",
+      "sonraki_etki": "Seçmelerin yazmaları iki müellifin metin ilişkisini izlemeye imkân verir.",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    },
+    {
+      "no": 5,
+      "baslik": "Yağmur işaretlerinin kaydı",
+      "alt_baslik": "Yağmur alametlerini ayrı bir eserde ele aldı.",
+      "alan": "Astrometeoroloji",
+      "metin": "Yağmur alametlerini ayrı bir eserde ele aldı. Kavuşumlara ilişkin eserinde de hava olaylarını tartıştı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VII, TR s. 291, PDF s. 311 — Yağmur alametlerini ayrı bir eserde ele aldı.",
+      "onculler": "Astrometeoroloji literatürü.",
+      "ihtiyat_kaydi": "Tarihsel öngörülerin doğruluk sınaması bu kayıtların konusu değildir.",
+      "sonraki_etki": "Tahran ve İstanbul’daki metinler bu iki çalışma için tanıktır.",
+      "gas": "GAS VII, TR s. 291, PDF s. 311"
+    },
+    {
+      "no": 6,
+      "baslik": "Ekliptik eğikliğinin ölçümü",
+      "alt_baslik": "Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir.",
+      "alan": "Gözlem astronomisi",
+      "metin": "Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir. Batlamyus’un 23°51′ değeriyle farkı gösterir ve önceki kitaplarda aktarılan ölçülerin denetlenmesini ister.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VI, TR s. 194, PDF s. 210 — Siczî, kendi ölçümünden 23°35′ elde ettiğini bildirir.",
+      "onculler": "Batlamyus’un ölçümü ve Habeş’in aynı sonuca ulaşan hesabı.",
+      "ihtiyat_kaydi": "Ölçüm sonucunun uyuşması aynı aletin kullanıldığını göstermez.",
+      "sonraki_etki": "Terkîbü’l-eflâk’ın İstanbul, Leiden, Tahran ve Meşhed nüshaları metni aktarır.",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "no": 7,
+      "baslik": "Geometrik metinlerin istinsahı",
+      "alt_baslik": "Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir.",
+      "alan": "Matematik metinlerinin aktarımı",
+      "metin": "Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS V, TR s. 116, PDF s. 136 — Siczî’nin 358 tarihli istinsahı, Eutokios’un Arşimet şerhinden gelen yardımcı önerme parçasının aktarımını tarihlendirmeye imkân verir.",
+      "onculler": "Sâbit b. Kurre’nin nakli ve Eutokios’un açıklamaları.",
+      "ihtiyat_kaydi": "Bu çalışmada Siczî’nin rolü müstensihliktir.",
+      "sonraki_etki": "Paris 2457/44, metni 191–192. varaklarda muhafaza eder.",
+      "gas": "GAS V, TR s. 116, PDF s. 136"
+    },
+    {
+      "no": 8,
+      "baslik": "Kuzey ve güney usturlaplarının birleştirilmesi",
+      "alt_baslik": "Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı.",
+      "alan": "Astronomik aletler",
+      "metin": "Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS VI, TR s. 195, PDF s. 211 — Siczî, kuzey ve güney usturlaplarını birbirine uyduran kuralları müstakil bir eserde topladı.",
+      "onculler": "Kuzey ve güney yarımkürelerine göre düzenlenen usturlaplar.",
+      "ihtiyat_kaydi": "Eserin adına ve yönteminin konusuna bir iktibas tanıklık eder.",
+      "sonraki_etki": "[[el-biruni|Bîrûnî]] eseri iktibas etmiştir.",
+      "gas": "GAS VI, TR s. 195, PDF s. 211"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [
+    {
+      "baslik": "Misahatü l-üker bi'l-üker",
+      "kod": "Paris 2457/46",
+      "yazma": "Paris 2457/46",
+      "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    }
+  ],
+  "iliskiler": [
+    {
+      "hedef": "el-biruni",
+      "ad": "Bîrûnî",
+      "tur": "Metinler arası ilişki",
+      "kategori": "ilmi",
+      "alan": "Geometri",
+      "ozet": "[[el-biruni|Bîrûnî]] iki aleti ve bunların kuruluşuna dair bilgiyi aktarır.",
+      "gas": "GAS VI, TR s. 193, PDF s. 209"
+    },
+    {
+      "hedef": "ebu-maser-el-belhi",
+      "ad": "Ebû Ma‘şer",
+      "tur": "Metinler arası ilişki",
+      "kategori": "ilmi",
+      "alan": "Geometri",
+      "ozet": "[[ebu-maser-el-belhi|Ebû Ma‘şer]]’in astroloji külliyatı.",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Misahatü l-üker bi'l-üker",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "kürelerin küreler (?) aracılığıyla ölçülmesi hakkında, Paris 2457/46 (vr. 195-198, müellif nüshası, h. 358, bkz. Vajda, s. 481)",
+      "nushalar": [
+        "Paris 2457/46"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "no": 2,
+      "ad": "Ecvibe ʿan mesâʾil se ʿelehâ ʿanhü* ba ʿdu mühendisi Şîrâz",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Şirazlı bir geometricınin ona sorduğu on problemin çözümü hakkında makaleâîi ai Paris 2457/31 (vr. 151-156, müellif nüshası, h. 358, bkz. Vajda, s. 250)",
+      "nushalar": [
+        "Paris 2457/31"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "no": 3,
+      "ad": "Risâle ilâ Ebi'l-Ḥüseyn Muḥammed b. ʿAbdilcelîl havâşṣi'ş-şekli'l-mücessemi'l-hadis min idâreti'l-kaṭ i'z-zâ id ve'l-mükâ",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Ebü'l-Ḥüseyn'e gönderilmiş olan ve hiperbollerle parabollerin rotasyonuyla oluşan cisimlerin özelliklerini konu eden yaziâ_ Paris 2457/28 (vr. 137-139, müellif nüshası, h. 358, bkz. Vajda, s. 585)",
+      "nushalar": [
+        "Paris 2457/28"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 4,
+      "ad": "Kitâb fi Havâṣṣi'l-mücessemi'n-nâkış ve'z-zâ' id ve'l-mükâ",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"rotasyon elipsoidinin ve parabolik kubbenin özellikleri hakkında\", Reşit 1191/3 (vr. 63-65)",
+      "nushalar": [
+        "Reşit 1191/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 5,
+      "ad": "Risâle fi Havâşṣi'-kubbeti'z-zâ'ide ve'l-mükâfiye",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "hiperbolik ve parabolik kubbenin özellikleri hakkında_ Reşit 1191/4 (vr. 66-68)",
+      "nushalar": [
+        "Reşit 1191/4"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 6,
+      "ad": "Risâle fi Vaş i'l-mahrûṭıyye",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"koni kesitlerinin betimlemesi\", Leiden, Or. 168/1 (vr. 1-22, h. 587, bkz. Voorh., s. 306); kısmen trc. eden Fr. Woepcke, Trois traités arabes sur le compas parfait, Notices et extraits 22/1874/112-115",
+      "nushalar": [
+        "Leiden, Or. 168/1"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 7,
+      "ad": "Risâle Kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "düz çizgili açının üç eşit parçaya ayrılması hakkında, müellif kendi çözümünün yanı sıra S̱âbit b. Kure'nin, Ya'küb eş-Şemsî'nin (?), Ebû Sehl el-Kûhî'nin, eş-Şâganî'nin ve el-Bîrünî nin çözümlerine yer veriyor. Leiden, Or. 168/2 yazması (vr. 23-40, bkz. Voorh., s. 301), kısmen tercüme eden Fr. Woepcke, Algěbre, 117-127, krş. aş. no. 8",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâb ʿAmeli'l-müsebba\" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"daire içinde yedigenin oluşturulması ve düz çizgili açının üç eşit parçaya bölünmesi hakkında Reşit 1191/9 (vr. 80-83), Kahire, Dâr, riyâd. 41 m (113ᵇ-116ª, [332] h. 1153, bkz. kat., V', 203), Almancaya tercüme eden ve inceleyen C. Schoy, Isis 8/1926/21-40",
+      "nushalar": [
+        "Reşit 1191/9"
+      ],
+      "nesir_tercume": "Almancaya tercüme eden ve inceleyen C. Schoy, Isis 8/1926/21-40.",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 9,
+      "ad": "Risâle fi İhrâci'l-hutût ʿl-mevdû'a mine'n-nukaṭi'l-mu'ṭât",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "«belli bir dairede verilen noktalardan çizgilerin çekilmesi hakkında\", Paris 2458 (1\"-4, h. 539, bkz. Vajda, s. 597), sorulan 13 problem hakkında, bkz. A. Sédillot, Notices et extraits 13/1838/143-145Řš",
+      "nushalar": [
+        "Paris 2458"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 10,
+      "ad": "Risâle Keyfiyyeti taşavvuri'l-hattayn ellezeyn yakrubân ve lâ yeltekiyân",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "birbirine yaklaşan, fakat kesişmeyen iki çizginin nasıl tasavvur edilebileceği hakkında makale (hiperbol asimptotları hakkında), Reşit 1191/7 (vr. 73-79), Meşhed, Riḍâ 5521/3 (s. 17-22, h. 867, bkz. kat., VIII, 349)",
+      "nushalar": [
+        "Reşit 1191/7",
+        "Meşhed, Riḍâ 5521/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 11,
+      "ad": "Risâle stihraci hatt müstakim ile'l-hattayni'l-müstakimeyni l-mefrüdayn",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "verilen iki doğruya bir doğrunun çizilmesi hakkında, Reşit 1191/21 (vr. 126-128), Dublin, Ch. Beatty 3652/3 (30-31ª, h. 612)",
+      "nushalar": [
+        "Reşit 1191/21",
+        "Dublin, Ch. Beatty 3652/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 12,
+      "ad": "Cevâbü mesʾele ʿan kitâbi Yûḥannâ b. Yûsuf min inkisâmi hatt müstakim bi-nışfeyn ve tebyînü haṭâi Yühannâ fizâlike",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"(el-Melikü'l-'Âdil Ebû Caʿfer Aḥmed b. Muḥammed'in) bir doğrunun iki eşit parçaya bölünmesine ilişkin Yûḥannâ b. Yûsuf'un (kitabındaki) sorusuna yanıt ve çözümünde yaptığı bir yanlışın açıklaması Paris 2457/10 (vr. 52-53, müellif nüshası, h. 358, bkz. Vajda, s. 353)",
+      "nushalar": [
+        "Paris 2457/10"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 13,
+      "ad": "Risâle ilâ Ebî ʿAlî Nazif b. Yümn el-müteṭabbib fî ʿameli müşelles hâddi'z-zevâyâ min hattayn müstakimeyn muhtelifeyn",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "thekim Ebû ʿAll'ye gönderilen yazı ….. eşit olmayan iki doğrudan dar açılı bir üçgenin oluşturulması hakkında\", Paris 2457/27 (vr. 136-137, müellif nüshası, h. 358, bkz. Vajda, s. 585)",
+      "nushalar": [
+        "Paris 2457/27"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 14,
+      "ad": "Risâle fi Tahşîli îkā i'n-nisebi'l-mü ellefeti'l-isney ʿaşere fi'ş-şekli'l-kattâ ʿi'l-musattah bi-terceme vâhide ve keyfiyyeti'l-aşl ellezi tetevelledü minhü hâzihi'l-vücûh",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"düzlemsel en büyük küresel açı önermesiyle 12 birleşik orantının örtüşmesinin sağlanması hakkında, tek bir yönteme göre ve bu formüllerin oluşturulmasını sağlayan zeminin özelliğine göreâ ', Leiden, Or. 168/3 (vr. 41-44, bkz. Voorh., s. 304), bkz. H. Bürger ve K. Kohl, a.g.e., s. 49-53",
+      "nushalar": [
+        "Leiden, Or. 168/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 295, PDF s. 315"
+    },
+    {
+      "no": 15,
+      "ad": "Risâle fi'ş-Şekli'l-kattâ'",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "en büyük küresel açı önermesi hakkında, no. 14'te zikredilen ve içinde sık sık sözü edilen makaleyle aynı değil. Bankipore 2468/40 yazması (276-279%, h. 632, bkz. kat., XXII, 90-91); basımı Haydarabat 1948",
+      "nushalar": [],
+      "nesir_tercume": "basımı Haydarabat 1948.",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 16,
+      "ad": "Tahşîlü'l-kavânîni'l-hendesiyyeti'l-mahdüde",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "belli geometri kurallarının elde edilmesi, Reşit 1191/6 (vr. 70-72), Paris 2458(vr. 4-5, h. 539, bkz. Vajda, 660); Sédillot'un bir özeti, a.g.e., s. 159- 160'",
+      "nushalar": [
+        "Reşit 1191/6",
+        "Paris 2458"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 17,
+      "ad": "Risâle fil-Burhâni ʿl-hendesi",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "geometrik kanıt hakkında, Carullah 2060/17 (173ᵇ-174ª, h. 911). '",
+      "nushalar": [
+        "Carullah 2060/17"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 18,
+      "ad": "Risâle fî İhrâci'l-hutût min tarafi kuṭri'd-dâʾire ile'l-'amûdi'l-vâkı' ʿalâ hatṭi'lkutr",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "belli doğruların dairenin çapının uç noktalarından düşey çizgiler [333] halinde bu çapa nasıl çekilebileceği, Dublin, Ch. Beatty 3652/10 (64'-66ª, h. 612, müellif nüshasından çıkartılmış kopya)",
+      "nushalar": [
+        "Dublin, Ch. Beatty 3652/10"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 19,
+      "ad": "Havâşşu'l-a ʿmide fi'l-müselles",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "üçgende dikey düşmelerin özellikleri, Reşit 1191/20 (vr. 127-128), Dublin, Ch. Beatty 3652/11 (66ª-67, h. 612, müellif nüshasından çıkartılan kopya)",
+      "nushalar": [
+        "Reşit 1191/20",
+        "Dublin, Ch. Beatty 3652/11"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 20,
+      "ad": "el-Müdhal ilâ ʿilmi'l-hendese",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "geometri bilimine giriş, Dublin, Ch. Beatty 3652 (vr. 1-17, h. 612, müellif nüshasından çıkartılan kopya), muhtemelen Muḳaddime ʿl-hendese Kahire, Teymûr, riyâd. 140 (21 vr., h. 11. yy.) ile aynı",
+      "nushalar": [
+        "Dublin, Ch. Beatty 3652",
+        "Kahire, Teymûr, riyâd. 140"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 21,
+      "ad": "Risâle fi Havâşṣi murabba ʿi kuṭri'd-dâʾire",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "daire çapının üzerinde oluşturulan karenin özellikleri, Reşit 1191/5 (vr. 69-70), Dublin, Ch. Beatty 3652/4 (31ª-31ᵇ, h. 612, müellif nüshasından çıkartılan kopya)",
+      "nushalar": [
+        "Reşit 1191/5",
+        "Dublin, Ch. Beatty 3652/4"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 22,
+      "ad": "Risâle fi Cevabi mesâ il hendesiyye",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "geometri problemleri hakkında yazı (no. 10, n 11 ile aynı mı?). Reşit 1191/19 yazması (113-125), Dublin, Ch. Beatty 3652/8 (vr. 53- 61ª, h. 612, müellif nüshasından çıkartılan kopya)",
+      "nushalar": [
+        "Dublin, Ch. Beatty 3652/8"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 23,
+      "ad": "Risâle fi'l-Mesâ'ili'l-muhtâre",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Şiraz ve Horasan'dan matematikçilerin ortaya attığı seçilmiş geometri problemleri hakkında, Reşit 1192/2 (vr. 31-62), Dublin, Ch. Beatty 3652/7 (vr. 35-52, h. 612, müellif nüshasından çıkartılan kopya)",
+      "nushalar": [
+        "Reşit 1192/2",
+        "Dublin, Ch. Beatty 3652/7"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 24,
+      "ad": "Risâle fî İhrâci hatt müstakim ilâ hatt mu tâ min nukta mu 'ṭât",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "verilen bir noktadan verilen bir doğruya çekilen doğru hakkında, Dublin, Ch. Beatty 3652/9 (61ᵇ-64ª, h. 612, müellif nüshasından çıkartılan kopya)",
+      "nushalar": [
+        "Dublin, Ch. Beatty 3652/9"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 25,
+      "ad": "Risâle fi Ma'rifeti'l-hattayni'l-müstakim ve'l-münhani",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "düz ve eğri çizgi hakkındaki bilgiye dair, New York, Columbia Un., Ms. Or. 45/12 (bkz. G. Awad, Sumer 7/1951/29)",
+      "nushalar": [
+        "New York, Columbia, Ms. Or. 45/12"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 26,
+      "ad": "Risâle Şan'ati âle tu'ref bihe'l-eb'âd",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "mesafelerin saptanması için bir aletin konstrüksiyonu hakkında, Leiden, Or. 14/5 (s. 223-226, h. 589, bkz. Voorh., s. 301), New York, Columbia Un., Ms. Or. 45/11 (bkz. Awad, Sumer 7/1951/29)",
+      "nushalar": [
+        "Leiden, Or. 14/5"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 27,
+      "ad": "Ta likāt hendesiyye",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "geometri notları (müellif tarafından Tahşilü'l-kavânini'l-hendesiyye'de zikrediliyor, bkz. Kurbânî, 263-264), Dublin, Ch. Beatty 3045/14 (74ª-89ᵇ, h. 699)",
+      "nushalar": [
+        "Dublin, Ch. Beatty 3045/14"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 28,
+      "ad": "Apollonios’un Konika’sında hiperbol çizimi üzerine",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Pergeli Apollonius'un Conica eserinin 5. kitabından hiperbolün asimptotlarına orantısı hakkında bir makale, bkz. yk., s. 140.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 296, PDF s. 316"
+    },
+    {
+      "no": 29,
+      "ad": "Sebtü berâhîni ba'di eşkâli Kitâbi Uklidis fi'l- Uṣûl fi'ş-şekli's-sânî mine'l-makāleti'l-ûlâ",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Oklid' in Elementler hakkındaki yazısının, yani ilk kitabın ikinci yazısındaki belli bir önermesi için kanıtların ortaya konulması hakkında\" (belki bununla birlikte birkaç tane daha) Londra, Ind. Off. 1270 (vr. 87- 100, h. 10. yy., bkz. Loth no. 734)",
+      "nushalar": [
+        "Londra, Ind. Off. 1270"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 30,
+      "ad": "Risâle fî Berâhîni'l-makāleti'l-ûlâ mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Elementler'in ilk kitabındaki kanıtlar hakkında\", Reşit 1191/10 (vr. 84-87)",
+      "nushalar": [
+        "Reşit 1191/10"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 31,
+      "ad": "R fî Berâhîni'l-makāleti's-s̱âniye mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "[334] \"Elementler' in ikinci kitabındaki kanıtlar hakkında Reşit 1191/11 (vr. 89-90)",
+      "nushalar": [
+        "Reşit 1191/11"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 32,
+      "ad": "Risâle fî Berâhîni'l-makāletis-sâlise mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Elementler'in üçüncü kitabındaki kanıtlar hakkında\", Reşit 1191/12 (vr. 90-94)",
+      "nushalar": [
+        "Reşit 1191/12"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 33,
+      "ad": "Risâle Berâhîni'l-makāleti'r-râbi'a mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Elementler'in dördüncü kitabındaki kanıtlar hakkında\", Reşit 1191/13 (vr. 94-99)",
+      "nushalar": [
+        "Reşit 1191/13"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 34,
+      "ad": "Risâle fî Berâhîni'l-makāletis-sâdise mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Elementler'in altıncı kitabındaki kanıtlar hakkında\", Reşit 1191/14 (vr. 99-104)",
+      "nushalar": [
+        "Reşit 1191/14"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 35,
+      "ad": "Risâle fi Berâhîni'l-makāleti's-sâlise ʿaṣre mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Elemenler'in on üçüncü kitabındaki kanıtlar hakkında\", Reşit 1191/16 (vr. 104-106)",
+      "nushalar": [
+        "Reşit 1191/16"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 36,
+      "ad": "Risâle Berâhîni'l-makāleti'r-râbi a ʿaṣre mine'l-Uṣûl",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Elementler'in on dördüncü kitabındaki kanıtlar hakkında\", Reşit 1191/16 (f. 106)",
+      "nushalar": [
+        "Reşit 1191/16"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 37,
+      "ad": "İstidrâk ve şekk fi'ş-şekli'r-râbi' ʿaşer mine'l-makāleti's-s̱âniye ʿaṣre min Kitâbi'l-Uṣûl li-Uḳlîdis",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Oklid' in Elementler'inin on ikinci kitabının on dördüncü önermesine ilişkin kuşkular ve bu önermenin düzeltilmesi\", Reşit 1191/17 (vr. 107), Dublin, Ch. Beatty 3652/5 (vr. 32, h. 612)",
+      "nushalar": [
+        "Reşit 1191/17",
+        "Dublin, Ch. Beatty 3652/5"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 38,
+      "ad": "Risâle fi Halli şekk fi'ş-şekli's-s̱âlis ve'l-'işrîn",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "\"Öklid' in Elementler'inin birinci kitabındaki 23. önermeye ilişkin bir kuşkunun ortaydan kaldırılması hakkında, Reşit 1191/18 (vr. 108-110)",
+      "nushalar": [
+        "Reşit 1191/18"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 39,
+      "ad": "Risâle fi'l-Cevâb ʿani'l-mesâʾil elleti sü ile halli'l-eşkâli'l-me'hûze min K. el-Me hûzât li-Arşimîdis",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Arşimet'in Lemmalar eserindeki önermelerin açıklanmasına dair sorulara yanıt, Paris 2458/3 (vr. 5-9, h. 539); bir genel değerlendirmeyi ortaya koyan Sédillot, a.g.e., s. 156-159",
+      "nushalar": [
+        "Paris 2458/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 40,
+      "ad": "Burhân ʿalâ mesʾele min K. Arşimîdis gayru mâ evredehû hüve",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Arşimet'in kitabından (muhtemelen Lemmalar) bir probleme ilişkin Arşimet'in kendisinin kanıtından farklılık gösteren kanıt, Tahran, Dânişgâh 1751/6 (65°, h. 1283, bkz. kat., VIII, 275); bkz. buna ilişkin Kurbânî, 264",
+      "nushalar": [
+        "Tahran, Dânişgâh 1751/6"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 41,
+      "ad": "Kitâb fî ʿAmeli'l-asṭurlâb",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "usturlabın konstrüksiyonu hakkında, Saray, II. Ahmet, 3342/9 (32 vd., eksik, bkz. Krause, 468-9), büyük ölçüde matematik içerikli, dört türe ayrılmış halde: 1. - el-Mukaddimâtü ʿl-hendesiyye elleti yuhtâcü ileyhâ fi'd-düstûrât ve keyfiyyetü ṣan ati'l-asṭurlâbi ş-şimâlî ve'l-cenîbi bi-ṭarîḳi'l-hendeseti'ṣ-ṣınâ ʿiyye, 2. fî vad'i'l-cedâvil ve ʿilelihâ. 3. envâ i'l-asṭurlâbât ... 4. zikri ṣan'ati'r-ruhâmât ve'l-âlât elletî zekertühâ",
+      "nushalar": [
+        "Saray, II. Ahmet, 3342/9"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 42,
+      "ad": "Risâle Havâşşi'l-kaṭ'i'n-nâkış",
+      "alan": "Geometri",
+      "statu": "İktibas",
+      "ozet": "elipsin özellikleri hakkında, müellif tarafından Tahşîlü'l-kavânîni'l-hendesiyye' de alıntılanıyor, bkz. Kurbânî, 263-264",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, TR s. 297, PDF s. 317"
+    },
+    {
+      "no": 43,
+      "ad": "Kitâb Terkîbu'l-eflâk",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "ʿAdududdevle'ye ithaf edilmiştir, kürelerin yapıları, büyüklükleri, uzaklıkları ve hareketlerine dair kısa bir tasvirdir, üç bölümden müteşekkildir: 1. faşlu'l-mudhal ilâ ʿilmi'l-hey'e; 2. zikr hey'eti'l-felek; 3. keyfiyyet taşvirihâ ve-mekâdîr eb'âdihâ ve ecrâmihâ. Uçüncü bölümde müellif, selefierinin kitaplarında yer alan ölçüm hatalarına karşı uyarmaktadır. Bundan dolayı veriler mümkün olduğunca denetlenmelidir. Ekliptik eğrisi için kendi ölçümleriyle Ḥabeş ile aynı olan 23° 35' değerini bulmuştur, aynı zamanda Batlamyus'un bulduğu değer (23° 51') ile kendisi arasındaki farka da işaret eder. Yazmalar: Laleli, 2707 (18 vr., h. 12. yy., bkz. Krause, s. 469), İstanbul Üniversite Kütüphanesi A. Y., 371 (8. vr., h. 1116), Beyazıt, 4627/4 (80ᵇ-92ª, h. 1179), Leiden Or., 2541/1 (s. 1-26, h. 646, bkz. Voorh. 374), Tahran, Meclis, 174 (bkz. Kat II, 94), Meşhed, Riḍâ, 7503 (10 vr., h. 12. yy., bkz. Kat. VIII, 86), Leningrad, Az. Muz., 3692/3 (vr. 13-26, bkz. Rozenfeld: Fiz. Mat. 1/1966/261)",
+      "nushalar": [
+        "İstanbul Üniversite Kütüphanesi A. Y., 371",
+        "Leiden Or., 2541/1",
+        "Tahran, Meclis, 174",
+        "Meşhed, Riḍâ, 7503"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 193, PDF s. 209"
+    },
+    {
+      "no": 44,
+      "ad": "Risâle fi Key şan'ati'l-âlâti'n-nücûmiyye",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "astronomi cihazlarının yapımına dairdir, Ebû ʿAbdullâh Muḥammed b. Aḥmed adlı bir kimse için telif edilmiştir. Saray, III. Ahmet, 3342/7 (123ª-129ᵇ, h. 634, bkz. Krause, s. 468). Yazma maalesef kitabın çok küçük bir kısmını ihtiva etmektedir: \"el-hamd li-llâh rabbi'l-'âlemîn ve'l-'âkibe li'l-muttakîn ... emmâ baʿd, fe inne men tevessele bi ʿilm ilâ ʿilm fe kad tevessele bi habl lâ tusbetu kuvâhu ….. en-nev' el-evvel fi'l-mukaddimâti'l-hendesiyye elleti yuhtâcu ilaeyhâ fi'd-dustûrât ve fikey ṣan ʿati'l-asturlâbi ş-şimâlî ve'l-cenûbî bi-ṭarîki ʿl-hendese eş-şinâ ʿiyye .... es-Siczî'nin bu makaleyi tamamlayıp tamamlamadığı bilinmemektedir; ayrıca bu kitapla aşağıdaki eserin arasındaki ilişki muğlaktır",
+      "nushalar": [
+        "Saray, III. Ahmet, 3342/7"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "no": 45,
+      "ad": "Fî Keyfiyyet şan'at cemî i'l-asṭurlâbât",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "tüm usturlap çeşitlerinin yapımına dairdir, Ebü'l-Huseyn Muḥammed b. ʿAbdülcelil için telif edilmiştir, Saray, III. Ahmet, 3342 (129°-153° •, h. 634). Şu kısmı ihtiva eder: \"İnnî lemmâ ferağtu - eṭâlellâh bekâ' eş- şeyh el-fâdil Ebi'l-Huseyn Muḥammed b. ʿAbdülcelil [226] ve edâme te ʿyîdehû - min istinbâṭ enwâ i'l-asturlâbâti'l-ʿarabiyye el-mufide el-mustahdese ve ʿamiltu ba dehâ li'l-hizâna el-ma mûre ve elleftu kütüben fiküll mâ ʿamiltuhü fi'l-ʿamel ve küll vâhid minha baʿd mâ kaddemtu misâlât şana tuhâ kaşadtu en ʿellife kitâben keyfiyyet şan'at cemî' hâzihi'l-âlât ... ve ene ukaddimu fihâza'l-kitâb mukaddimât hendesiyyae yehtâcu'ş-şâni' <ileyhâ fi>' burhâni'l-usṭurlâb ... \". Kitap dört bölümden müteşekkildir: en-nev'u'l-evvel fi'l-mukaddimâti'l-hendesiyye elleti yuhtâcu ileyhâ fi'd-düstûrât ve keyfiyyet ṣan ʿati'l-asṭurlâb eş-şimâli ve'l-cenübi bi tariki'l-hendese eş-şinâ \"iyye. en-nev'u's-sânîfi vad'i'l-cedâvil ve ʿilelihâ. - en-nev'u's-s̱âlis flenwâ i'l-asṭurlâbât elletî istahrectuhâ.\" Maalesef makale üçüncü bölümde kesilmektedir. - Yazma: Saray III. Ahmet, 3342 (153°)",
+      "nushalar": [
+        "Saray, III. Ahmet, 3342",
+        "Saray III. Ahmet, 3342"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "no": 46,
+      "ad": "Risâle ilâ Ebî Muḥammed ʿAbdullâh b. ʿAlî el-Ḥâsib fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Meşhed, Riḍâ 5286 (13 vr., h. 1067, bkz. Kat. VIII, 35). Şu kısmı ihtiva eder: \"Kâne baʿd eşdikâ' inâ bi Fâris harîşan ʿalâ en unṣi' lehû risâle fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan .i (Kataloğa göre)",
+      "nushalar": [
+        "Meşhed, Riḍâ 5286"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "no": 47,
+      "ad": "Risâletü’l-usturlâb",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "R. el-Asturlab Şiraz, Kitâbhâna-i Millî (bkz. Neşriyye V, 251).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "no": 48,
+      "ad": "el-Amel bi’s-safîhati’l-âfâkıyye",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "K. el-ʿAmel bi'ş-şafiha el-âfâkiyye, Emîr Ebü'l-Huseyn Ṭâhir b. Muḥammed es-Siczî için telif edilmiştir, Şam, Ẓâhiriyye, 9255 (55 vr., bkz. Kat. Hey'e, s. 211). es-Siczî bu makaleyi hamisinin isteği üzerine daha önceden varolan fakat müellifi bilinmeyen 45 bölümlük aynı konulu eserin devamı olarak kaleme almıştır. es-Siczi, 120 bölümden müteşekkil olan bu eserde matematiksel astronominin tanımlamalarına ve hesap yöntemlerine geniş bir yer vermiştir. Şu kısmı da içermektedir: \"İnne'l-emîr es-seyyid ….. ʿalâ teshîl sebîli'n-nâs ilâ derek mubteğâhum min dînihim ve dünyâhum lâ yezâl ye ʿmur bi ihdâs şey' baʿd şey' ...",
+      "nushalar": [
+        "Şam, Ẓâhiriyye, 9255"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "no": 49,
+      "ad": "Risâle fi Semti'l-kible",
+      "alan": "Astronomi",
+      "statu": "Mevcut",
+      "ozet": "kıble yönünün tayin edilmesine dairdir, el-Bîrûnî' de bahsi geçer, Tesṭîhu'ş-şuver, Tahran, Dânişgâh, 5469, 11ª",
+      "nushalar": [
+        "Tahran, Dânişgâh, 5469"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 195, PDF s. 211"
+    },
+    {
+      "no": 50,
+      "ad": "Zevrakî usturlap üzerine kitap",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "el-Asturlâb ez-zevrakî hakkında bir kitap, el-Bîrûnî kitabı tanıyordu (Tatrik, Paris yazması, 2498, 9ª)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 195, PDF s. 211"
+    },
+    {
+      "no": 51,
+      "ad": "Kitâb fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "birleşik usturlabın (kuzey ve güney usturlaplarının birbirine uydurulmasının) yöntemlerine dairdir. el-Bîrûnî tarafından iktibas edilmiştir, İstí âbu'l-vücûh, Cârullâh, 1451, 25°",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, TR s. 195, PDF s. 211"
+    },
+    {
+      "no": 52,
+      "ad": "Kitâb el-Müdhal ilâ ilmi aḥkâmi'n-nücûm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "ʿastrolojiye giriş kitabı\"; müellif burada okura astrolojinin temel problemleri ve terimleri hakkında özet halinde açıklamalarda bulunmayı amaçlıyor ve bunun için astronominin yardımcı araçlarına kısaca değinmeyi de gerekli görüyor. Yazmalar: Hamidiye 837 (1ᵇ-16ª, h. 1049, bkz. Krause, s. 469), Reisülküttap 570/1 (1°-15*, h. 1091, bkz. a.y.), Esat 1998/1 (1°-14\", h. 12. yy., bkz. a.y.), Paris 6686 (vr. 2-18, h. 1157, bkz. Vajda, 486), Br. Libr., Or. 1346 (vr. 3-17, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), Tahran, Milli 1634/1 (vr. 1-19, h. 11. yy.), Meşhed 6350/1 (vr. 1-27, h. 13. yy., bkz. kat. VIII, 120)",
+      "nushalar": [
+        "Hamidiye 837",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Milli 1634/1",
+        "Meşhed 6350/1"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    },
+    {
+      "no": 53,
+      "ad": "Tahşilü'l-kavânîn li-stinbâṭi'l-aḥkâm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "gezegenlerin etkilerini belirlemek için kullanılan temel kuralların anlatımı. Müellif burada astrolojik kehanetin türlerini ve hedeflerini sistematik biçimde sıralamayı hedefliyor. Yazmalar: Hamidiye 837/2 (16ᵇ-18ª, h. 1049, bkz. Krause, s. 469), Reisülküttap 570/2 (15ª-17, h. 1091, bkz. a.y.), Esat 1998/2 (14ᵇ-16ª, h. 12. yy., a.y.), Paris 6224 (vr. 29-30, h. 12. yy., bkz. Vajda, s. 718), a.y. 6686 (vr. 18-22, h. 1157, a.y. 718), Br. Libr., Add. 7490/9 (vr. 205-208, h. 1055, bkz. kat. no. 415, s. 198), a.y., Or. 1346/2 (vr. 17-19, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), Tahran, Milli 1634/2 (vr. 19-21, h. 11. yy.), Tahran, Meclis 174 (11ª-12ᵇ, h. 1235, krş. kat. II, 94), Meşhed 6350/2 (vr. 27-35, h. 13. yy., bkz. kat. VIII, 120)",
+      "nushalar": [
+        "Hamidiye 837/2",
+        "Paris 6224",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Milli 1634/2",
+        "Tahran, Meclis 174",
+        "Meşhed 6350/2"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    },
+    {
+      "no": 54,
+      "ad": "Muntehab K. el-Mevâlîd",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "(li-Ebî Maʿşer), burada Ebû Maʿşer'in doğum astrolojisi kitabını 23 bölüm halinde özetliyor, kısmen de tablolar halinde (bkz. yk., s. 145)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    },
+    {
+      "no": 55,
+      "ad": "Kitâb ez-Zâ'ircât fi'l-hîlâc ve'l-kedhudâh",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "ainsanların ömür sürelerine ve yıldız falının ʿefendilerine' dair tablolar kitabı; beş tablo oluşturuyor ve bunu yaparken Hermes'i, Ptolemaios'u, Dorotheos'u ve \"modern\" âlimleri (el-muhdesûn) esas alıyor. Yazmalar: Hamidiye 837/3 (vr. 19-22ª, h. 1049, bkz. Krause, s. 469), Reisülküttap 570/4 (25ᵇ- 28ª, h. 1091, a.y.), Esat 1998/4 (23ᵇ-26ª, h. 12. yy., a.y.), Paris 6686 (vr. 23-31, h. 1157, bkz. Vajda, 731), Br. Libr., Or. 1346/4 (vr. 27-30, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), Tahran, Milli 1634/3 (vr. 21-24, h. 11. yy.), Tahran, Meclis 174 [179] (12°-15º, h. 1235, krş. kat. II, 94), Meşhed 6350/3 (vr. 35-42, h. 13. yy., bkz. kat. VIII, 120)",
+      "nushalar": [
+        "Hamidiye 837/3",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Milli 1634/3",
+        "Meşhed 6350/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    },
+    {
+      "no": 56,
+      "ad": "Cevâmiʿ K. Tahvîli sinî'-mevâlîd",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "(li-Ebi Maʿşer), Ebû Ma' şer'in \"doğum yıllarının dönüşümlerâ hakkındaki kitabının bir düzenlemesi, 18 bölümden oluşuyor ve ağırlıklı olarak tablolar şeklinde sunuluyor, bkz. yk., s. 142",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 156, PDF s. 176"
+    },
+    {
+      "no": 57,
+      "ad": "Kitâb Mizâcâtü'l-kavâkib fi'ctimâ ʿihâ ve'ftirâkihâ fî mevâdi ihâ mine'l-felek",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "geegenlerin gökyüzündeki kavuşumları ve ayrılmaları sırasındaki karakterleri hakkında (alametler bakımından), 6 tablo halinde. Yazmalar: Hamidiye 837/6 (63-75ª, h. 1049, bkz. Krause, s. 470), Reisülküttap 570/5 (28°-58%, h. 1091, a.y.), Esat 1998/5 (26°-53%, 12. yy., a.y.), Paris 6686 (vr. 63-75, h. 1157, bkz. Vajda, 483), Br. Libr., Or. 1346/6 (vr. 58-70, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), Tahran, Meclis 174 (55ª-56ª, h. 1235, krş. kat. II, 94), a.y. 1508 (derleme kitapta s. 75'ten itibaren, bkz. kat. XIX, 530); Farsça trc. muhtemelen Ebü'l-Ḳâsim el-Yezdî, Tahran, Meclis 6399 (vr. 522-553, h. 13. yy., bkz. kat. XIX, 530), Meşhed 6350/7 (vr. 60-138, h. 13. yy., bkz. kat. VIII, 121)",
+      "nushalar": [
+        "Hamidiye 837/6",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Meclis 174",
+        "Tahran, Meclis 6399",
+        "Meşhed 6350/7"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 156, PDF s. 176"
+    },
+    {
+      "no": 58,
+      "ad": "Kitâb el-Es ʿâr",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "\"fiyatların (astrolojik kehaneti) kitabı\", 10 bölümden oluşuyor, Hamidiye 837/7 (75ᵇ-77ª, h. 1049, bkz. Krause, 470), Reisülküttap 570/7 (69ª-70ᵇ, h. 1091, a.y.), Esat 1998/7 (66ᵇ-68ª, h. 12. yy., a.y.), Paris 6686 (derleme kitapta, h. 1157, bkz. Vajda, 272), Br. Libr., Add. 7409/10 (vr. 208-211, h. 1055, bkz. kat. no. 415, s. 198), a.y., Or. 1346 (vr. 70-72, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), Tahran, Millî 1147/2 (vr. 148-153, h. 10. yy.), a.y. 1634/6 (3 vr., h. 11. yy.), Tahran, Aşğar Mehdevî Ktp. (bkz. Neşriyye II, 108), Tahran, Meclis 174 (56ª-57ª, h. 1235, krş. kat. I1, 94), Meşhed 6350/7 (vr. 164-168, h. 13. yy., bkz. kat. VIII, 122), Kahire, Dâr 79 s (vr. 1-2, h. 1335, bkz. Suppl. I, 44)",
+      "nushalar": [
+        "Hamidiye 837/7",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Millî 1147/2",
+        "Meşhed 6350/7"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 156, PDF s. 176"
+    },
+    {
+      "no": 59,
+      "ad": "Kitâb el-İḫtiyârât",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "başlangıçlar hakkında, üç ana bölümden oluşuyor: 1. Ayın diğer gezegenlere göre beş temel konumu uyarınca başlangıçlar (fi'l-ihtiyârât bi't-tişâlâti'lkamer bi'l-kevâkib min cemî i'l-vıücûh elleti hiye'l-mukârene ve't-tesdis ve't-terbi' ve'ł-teslis ve ʿl-mukâbele). -2. Gündelik yaşamdaki belli şeyler için başlangıçlar (fi'l-ihtiyârât ʿalâ şey'in mine'l-eşyâ'i l-cuz'iyye mimmâ yebdû li-külli vâhidin mine'n-nâs). - 3. Uygun olan ya da olmayan zamanlar için başlangıçlar yıldız falının oluşturulması (fi'l-evkâti ʿl-mahmûde ve'l-mezmûme mine'l-eyyâm ve's-sâʿât ve'ş-şuhûr). Yazmalar: Hamidiye 837/8 (77ᵇ-85ª, h. 1049, bkz. Krause, s. 470), Reisülküttap 570/8 (71ª-78ᵇ, h. 1091, a.y.), Esat 1998/8 (68°-76°, •, h. 12. yy., a.y.), Ayasofya 2672/3 (55ª-63ª, h. 7. yy., a.y.), Paris 6686 (vr. 77-84, h. 1157, bkz. Vajda, 398), Br. Libr., Or. 1346/8 (vr. 72-81, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta h. 1009), Tahran, Millî 1634/7 (yakl. 10 vr., h. 11. yy.), Tahran, Meclis 174 (57ª-64ª, h. 1235, krş. kat. II, 94), Meşhed 6350/8 (vr. 168-185, h. 13. yy., bkz. kat. VIII, 122), Kahire, Dâr 79 s (vr. 3-10, h. 1335, bkz. Suppl. I, 28)",
+      "nushalar": [
+        "Hamidiye 837/8",
+        "Ayasofya 2672/3",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Millî 1634/7",
+        "Tahran, Meclis 174",
+        "Meşhed 6350/8"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 156, PDF s. 176"
+    },
+    {
+      "no": 60,
+      "ad": "Müntehab min K. el-Ulûf",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "(li-Ebî Maʿşer) bkz. yk., s. 143",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 156, PDF s. 176"
+    },
+    {
+      "no": 61,
+      "ad": "Kitâb el-Me'ânîfi aḥkâmi'n-nücûm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "astrolojinin ana problemlerinin anlamları, 8 bölümden oluşuyor: 1. el-kavl ʿale'l-cihât elleti [180] yecibu en tu'rafe kable'n-nazar 'ṣ-ṣûre. - 2. kavl ʿale'l-mevâdi ' elletî yelzemu ehlü ṣinâ ati't-tencîm el-haṭâ ve'z-zelle fîhâ. - 3. el-kavl ʿala'stinbâṭi'l-aḥkâm. - 4. el-kavl fi'n-nevâdir ʿalâ ṭarîḳi'l-mesʾele ve'l-cevâb. - 5. el-kavl fi'l-ihtiyârât. - 6. el-kavl fivad i cadâvil li-ma rifeti delâ ili ecza i'l-feleki l-mukasseme bi-selâsi mi e ve-sittin cüz'en. - 7. el-kavl fi'l-hilâc ve'l-kedhudâh ve-edillâ ʿi'l-mülûki ve'l-intihâ'ât ve-edillâ'i't-tahvîl ve-htilâfi ârâ'i'l-ḳudemâʾ fîhâ. - 8. el-kavl nüketi ve-nevâdiri mâ yeka'u fi'n-nücûmi min ekâvili'l-ḳudemâʾ ve l-mundesin. Ptolemaios, Dorotheos, Hermes, Stephanos, Antiochos, ʿUmer b. el-Ferruḫân, Yaʿḳûb b. Ṭârik'in K. el-Misâlât'1, Ebû Maʿşer, Zâdenferrûh (!), Mâṣâ' allâh, Askiblûs (Asklepios?), Ebû Saʿîd b. Behremân adlı bir kişi, İbn Merdîs (?) adlı bir kişi alıntılanıyor. Yazmalar: Hamidiye 837/10 (vr. 97-116, h. 1049, bkz. Krause, s. 470), Reisülküttap 570/10 (92ª-94ᵇ, h. 1091, a.y.), Esat 1998/10 (88°-108', h. 12. yy., a.y.), Paris 6686 (vr. 95°-119, h. 1157, bkz. Vajda 438), Br. Libr., Or. 1346/10 (vr. 92- 113, h. 1179, bkz. Rieu 776), Ch. Beatty 4079 (derleme kitapta, h. 1009), a.y. 4512/10 (174ª-174ᵇ, eksik), Tahran, Millî 1634/9 (ykl. 20 vr., h. 11. yy.), Tahran, Meclis 174 (75ª-85ª, h. 1235, krş. kat. II, 94), Meşhed 6350/10 (s. 214-257, bkz. kat. VIII, 122), Kahire, Dâr 79 s (vr. 21-40, h. 1335, bkz. kat., Suppl. III, 73), Tunis, Bibl. Nat. 08910/3 (78ª-101ª, h. 1168); Farsçaya tercüme muhtemelen Ebü'l-Ḳâsim el-Yezdî, Tahran, Meclis 6399 (vr. 429-444, h. 13. yy., bkz. kat. XIX, 529)",
+      "nushalar": [
+        "Hamidiye 837/10",
+        "Paris 6686",
+        "Tahran, Millî 1634/9",
+        "Tahran, Meclis 174",
+        "Meşhed 6350/10",
+        "Tahran, Meclis 6399"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 156, PDF s. 176"
+    },
+    {
+      "no": 62,
+      "ad": "Kitâb ed-Delâʾil flahkâmi'n-nücûm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "astrolojik kehanetler hakkında; müellif, astrolojik kararlar hakkında ayrıntılı bir kitap yazmayı amaçlıyor, kitapta seleflerinin eserlerindeki önemli bilgilere yer veriyor. Fakat müellif kullandığı otoritelere nadiren gönderme yapıyor. Yalnızca birkaç yerde Dorotheos'a, Ebû Maʿşer'e, Sehl b. Bişr'e ve bir kez de kendi K. el-Mesâʾil flesrâri ʿilmi'n-nücûm'una göndermede bulunuyor. Yazmalar: Hamidiye 837/11 (vr. 117-132ª, h. 1049, bkz. Krause, s. 470), Reisülküttap 570/11 (114°-130%, h. 1091, a.y.), Esat 1998/11 (109ª-121ª, h. 12. yy., a.y.), Paris 6686 (derleme kitapta, h. 1157, krş. Vajda 297), Br. Libr., Add. 7490/8 (vr. 186-205, h. 1055, bkz. kat. no. 415, s. 198), a. y., Or. 1346/11 (vr. 113-128, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), a.y. 4512/11 (174ᵇ-183ª, h. 12. yy.), Milano, Ambros. C 170 (vr. 99-103, bkz. RSO VIII, 267-269), Tahran, Meclis 174 (85ª-108ª, h. 1235), a.y. 2723/1 (vr. 1-48, h. 1264, bkz. kat. IX,1, 51), a.y. 6361/1 (vr. 2-65, h. 1283, bkz. kat. XIX, 409), Tahran, Dânişgâh 482 (vr. 112-153, h. 915, bkz. kat. IV, 885), Tahran,-Milli 1634 (derleme kitapta, h. 11. yy.), Meşhed 6350/11 (vr. 257-291, h. 13. yy., bkz. kat. VIII, 123), Kahire, Dâr 79 s (vr. 40-54, h. 1335, bkz. kat., Suppl. I, 322)",
+      "nushalar": [
+        "Hamidiye 837/11",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Meclis 174",
+        "Tahran, Dânişgâh 482",
+        "Tahran,-Milli 1634",
+        "Meşhed 6350/11"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 157, PDF s. 177"
+    },
+    {
+      "no": 63,
+      "ad": "Kitâb Ma'rifetü fethi'l-ebvâb",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "dünyadaki değişiklikler için gezegenlerin konstellasyonunun zamanlarının anlaşılması hakkında', burada [181] el-Bîrûnî'nin aynı konu hakkındaki bir makalesini alıntılıyor. Yazmalar: Reisülküttap 570/12 (130ᵇ-133ª, h. 1091, bkz. Krause, s. 470), Esat 1998/12 (121ª-123ª, h. 12. yy., a.y.), Paris 6686 (vr. 136-139, h. 1157, bkz. Vajda, 461), Br. Libr., Or. 1346/12 (vr. 128- 131, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (bir deleme kitap, h. 1009), a.y. 4512/12 (183'-184\", h. 12. yy.), Kahire, Dâr 79 s (vr. 56-58, h. 1335, bkz. kat. Suppl. III, 77), Tahran, Meclis 2723/2 (s. 48-55, bkz. kat. IX,1, 51), a.y. 6361/2 (vr. 65-74, h. 1293, bkz. kat. XIX, 409-410), Meşhed 6350/12 (vr. 291-295, h. 13. yy…, bkz. kat. 123)",
+      "nushalar": [
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079",
+        "Tahran, Meclis 2723/2",
+        "Meşhed 6350/12"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 157, PDF s. 177"
+    },
+    {
+      "no": 64,
+      "ad": "Kitâb Hülûlu'l-kevâkibi'l-bürûci'l-işney ʿaşer",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "\"gezegenlerin on iki zodyak burcuna girişi hakkındaiaî astrolojik coğrafya konusunu ele alıyor. es-Siczî konusunu geegenlerin zodyak burçlarına şu ya da bu konumda girdiklerinde belli ülkelerde neler olabileceğinden hareketle işliyor. Yazmalar: Hamidiye 837/12 (132º-140ª, h. 1049, bkz. Krause, s. 471), Reisülküttap 570/13 (133ª-142ᵇ, h. 1091, a.y.), Esat 1998/13 (123ª-129ᵇ, h. 12. yy., a.y.), Paris 6686 (vr. 139-162, h. 1157, bkz. Vajda, 384), Br. Libr., Or. 1346/13 (vr. 131-140, h. 1179, bkz. Rieu no. 776), Dublin, Ch. Beatty 4079 (derleme kitapta, h. 1009), a.y. 4512 (184ª-185ª, h. 1183), Kahire, Dâr 79 s (vr. 58-65, h. 1335, bkz. kat., Suppl. I, 285). Ayrıca şunları kaleme aldı (fakat krş. Pingree'deki listeden farkı, Abû Ma'shar, s. 21-22)",
+      "nushalar": [
+        "Hamidiye 837/12",
+        "Paris 6686",
+        "Dublin, Ch. Beatty 4079"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 157, PDF s. 177"
+    },
+    {
+      "no": 65,
+      "ad": "Kitâb Zerâduşt şuveri derecâti'l-felek",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "\"Zerdüşt' ün zodyak burçfi gürlerinin dereceleri hakkındaki kitabının (düzenlemesi)\" bkz. yk., s. 85",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 158, PDF s. 178"
+    },
+    {
+      "no": 66,
+      "ad": "Ma'rifetü evkâti'ṭ-ṭilesmât ʿalâ ekvâli'l-ḳudemâʾ",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "eskilerin (astrologlar) görüşlerine dayanarak tılsımlar (üretimi) için uygun zamanların bilinmesine dair, Kahire, Dâr 79 s (vr. 77-79, h. 1335. bkz. kat. Suppl. III, 77), Br. Libr., Or. 1346/15 (vr. 153-155, h. 1179, bkz. Rieu no. 776)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 158, PDF s. 178"
+    },
+    {
+      "no": 67,
+      "ad": "Kitâb el-Emṭâr",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "astrometeorolojik bir kitap bkz. aş., s. 334",
+      "nushalar": [
+        "Tahran, Meclis 6415",
+        "Tahran, Asgar Mehdevî 306/4"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 291, PDF s. 311"
+    },
+    {
+      "no": 68,
+      "ad": "Kitâb el-Kirânât ve-tehâvîlü sini'l-ʿâlem",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "kavuşumlar ve dünya yıllarının dönüşümü hakkında 14 bölüm halinde kitap, Nuruosmaniye 2795/1 (1-65ª, h. 690, bkz. Krause, s. 524-525), Paris 2581 (vr. 1-65, h. 8. yy. başları) . Bu yazının kime ait olduğunu teşhis etmek D. Pingree'ye nasip oldu; içeriği ayrıntılı biçimde incelemeden önce (bkz. Abu Ma ʿshar, s. 70-127) şu özeti veriyor: \"Kitap, al-Sizî'nin giriş bölümünde açıkladığı üzere, eski çalışmalardaki malzemelerin bir derlemesi (ve tablolar halinde gösterimi); bu, müellifin izlediği standart yöntemdi. Genel astroloji alaninı kapsıyor, buna, kitab al-Ulüf a bir tür ekleme olarak astrolojik tarih de dahil; Aşağıda göreceğimiz gibi, kayaklarından biri Hârûn al-Rashîd'in döneminden bir astroloji metniydi - [182] belki İbn Navbakht, Abû Ma shar, ve el-Bîrûnî tarafından kullanılmıştır - ayrıca Sasani malzemesini ve geç Emevi Dönemi astroloji çalışmalarından öğeleri de içeriyor\" (a.e., s. 71-72)",
+      "nushalar": [
+        "Nuruosmaniye 2795/1",
+        "Paris 2581"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 158, PDF s. 178"
+    },
+    {
+      "no": 69,
+      "ad": "Kitâb el-Mesâʾil esrâri ʿilmi'n-nücûm",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Hamidiye 837, 118ª",
+      "nushalar": [
+        "Hamidiye 837"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 158, PDF s. 178"
+    },
+    {
+      "no": 70,
+      "ad": "Kitâb el-Evkât",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "astroloji bakımından uygun zamanlar hakkında, bizzat müellif tarafından K. el-Kirânâť'ında alıntılanıyor, Nuruosmaniye 2795, 3°, 11°",
+      "nushalar": [
+        "Nuruosmaniye 2795"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 158, PDF s. 178"
+    },
+    {
+      "no": 71,
+      "ad": "Bir mesahacının sorusuna cevap",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "es-Siczî: Ekleme: no. 36, Mesʾele se'elehâ ba'du'l-messâh ʿan Aḥmed ... ve- cevâbuhû ʿanhâ, Oxford, Bodl., Thurst. 3970.3 (56°-584, h. 675).",
+      "nushalar": [
+        "Oxford, Bodl., Thurst. 3970"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 72,
+      "ad": "Fî ameli’l-burhâni’l-mahrûtî",
+      "alan": "Geometri",
+      "statu": "İktibas",
+      "ozet": "Ekleme: no. 37, K. fi'Ameli'l-bürhâni'l-mahrüṭî, koni kesitlerine dayanarak kanıtlamak hakkında, müellifi fi tarafından R.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 73,
+      "ad": "Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye",
+      "alan": "Geometri",
+      "statu": "İktibas",
+      "ozet": "Ekleme no. 38: K. fî Teshîli's-sübül li-stihrâci'l-eşkâli'l-hendesiyye, geometrik şekillerin hesaplanması hakkında, başlıksız makalede (bkz. yk., no. 25) müellif tarafından alıntılanıyor, Cod. Leiden 227%, Cod. New York 115ª, Lahor yazması, M. Nebî han'ın özel mülkiyetinde (derleme kitapta, 26 vr., h. 557).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 74,
+      "ad": "Bir dosta ikizkenar üçgenin inşası üzerine mektup",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Ekleme: no. 39, R. ilâ ba'di eşdikâ'ihî fi'stihrâci ʿameli'l-müsellesi'l-müsâvi's-sâkeyn ʿalâ hattin müstaḳîm mu tâ bi-ṭarîki külli, verilen bir düzlem üzerinde eş- kenar üçgenin hesaplanması hakkında bir arkadaşa yazılan mektup, Lahor, M. Nebî Khan'ın özel mülkiyetinde (derleme kitapta 5 vr., h. 557).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 75,
+      "ad": "Cevâbü mesâili adediyye ale’t-tarîki’l-küllî",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Ekleme: no. 40, R.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 76,
+      "ad": "Fî enne’d-dıl‘a gayru müşârik li’l-kutr",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Ekleme: no. 41, R. fienne'd-dil'e ğayri müşârikin li'l-kutr, Lahor, a.y. (5 vr., h. 557).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 77,
+      "ad": "Fî resmi’l-müseddes fi’l-murabba‘ ve’l-murabba‘ ale’l-müseddes",
+      "alan": "Geometri",
+      "statu": "Mevcut",
+      "ozet": "Ekleme: no. 42, R. fî Resmi'l-müseddes fi'l-mürebba' ve'l-mürebba' ʿale'l-müseddes, Lahor, a.y. (6 vr., h. 557).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 78,
+      "ad": "Fi’l-müselles",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 79,
+      "ad": "Fi’d-devâiri’l-mütemâsse",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 80,
+      "ad": "Burhânü Kitâbi Arşimedis fi’d-devâiri’l-mütemâsse",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 81,
+      "ad": "Cevâbü mes’ele min darbi’l-ka‘beteyn fi’l-hendese",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 82,
+      "ad": "Amelü berkâri’l-mahrût",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 83,
+      "ad": "Fî enne’l-eşkâle küllehâ mine’d-dâire",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    },
+    {
+      "no": 84,
+      "ad": "İhrâcü’l-hattayni’l-müstakīmeyni min nuktateyn",
+      "alan": "Geometri",
+      "statu": "Kayıp",
+      "ozet": "Başlık Lahor mecmuasının eser listesinde korunur. Müstakil metin burada gösterilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 363, PDF s. 383"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Paris",
+      "ulke": "",
+      "sayi": 10,
+      "kutuphaneler": "Paris 2457/10 · Paris 2457/27 · Paris 2457/28 · Paris 2457/31 · Paris 2457/46 · Paris 2458 · Paris 2458/3 · Paris 2581 · Paris 6224 · Paris 6686"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "",
+      "sayi": 4,
+      "kutuphaneler": "Leiden Or., 2541/1 · Leiden, Or. 14/5 · Leiden, Or. 168/1 · Leiden, Or. 168/3"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Londra, Ind. Off. 1270"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "",
+      "sayi": 16,
+      "kutuphaneler": "Tahran, Asgar Mehdevî 306/4 · Tahran, Dânişgâh 1751/6 · Tahran, Dânişgâh 482 · Tahran, Dânişgâh, 5469 · Tahran, Meclis 174 · Tahran, Meclis 2723/2 · Tahran, Meclis 6399 · Tahran, Meclis 6415 · Tahran, Meclis, 174 · Tahran, Milli 1634/1 · Tahran, Milli 1634/2 · Tahran, Milli 1634/3 · Tahran, Millî 1147/2 · Tahran, Millî 1634/7 · Tahran, Millî 1634/9 · Tahran,-Milli 1634"
+    },
+    {
+      "sehir": "Meşhed",
+      "ulke": "",
+      "sayi": 11,
+      "kutuphaneler": "Meşhed 6350/1 · Meşhed 6350/10 · Meşhed 6350/11 · Meşhed 6350/12 · Meşhed 6350/2 · Meşhed 6350/3 · Meşhed 6350/7 · Meşhed 6350/8 · Meşhed, Riḍâ 5286 · Meşhed, Riḍâ 5521/3 · Meşhed, Riḍâ, 7503"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Oxford, Bodl., Thurst. 3970"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Kahire, Teymûr, riyâd. 140"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "R. Havâşşi'l-kaṭ'i'n-nâkış",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "elipsin özellikleri hakkında, müellif tarafından Tahşîlü'l-kavânîni'l-hendesiyye' de alıntılanıyor, bkz. Kurbânî, 263-264",
+        "gas": "GAS V, TR s. 297, PDF s. 317"
+      },
+      {
+        "eser": "Zevrakî usturlap üzerine kitap",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "el-Asturlâb ez-zevrakî hakkında bir kitap, el-Bîrûnî kitabı tanıyordu (Tatrik, Paris yazması, 2498, 9ª)",
+        "gas": "GAS VI, TR s. 195, PDF s. 211"
+      },
+      {
+        "eser": "K. fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "birleşik usturlabın (kuzey ve güney usturlaplarının birbirine uydurulmasının) yöntemlerine dairdir. el-Bîrûnî tarafından iktibas edilmiştir, İstí âbu'l-vücûh, Cârullâh, 1451, 25°",
+        "gas": "GAS VI, TR s. 195, PDF s. 211"
+      },
+      {
+        "eser": "Fî ameli’l-burhâni’l-mahrûtî",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "Ekleme: no. 37, K. fi'Ameli'l-bürhâni'l-mahrüṭî, koni kesitlerine dayanarak kanıtlamak hakkında, müellifi fi tarafından R.",
+        "gas": "GAS VII, TR s. 363, PDF s. 383"
+      },
+      {
+        "eser": "Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "Ekleme no. 38: K. fî Teshîli's-sübül li-stihrâci'l-eşkâli'l-hendesiyye, geometrik şekillerin hesaplanması hakkında, başlıksız makalede (bkz. yk., no. 25) müellif tarafından alıntılanıyor, Cod. Leiden 227%, Cod. New York 115ª, Lahor yazması, M. Nebî han'ın özel mülkiyetinde (derleme kitapta, 26 vr., h. 557).",
+        "gas": "GAS VII, TR s. 363, PDF s. 383"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "K. ʿAmeli'l-müsebba\" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye",
+        "dil": "GAS kaydına göre",
+        "konu": "Almancaya tercüme eden ve inceleyen C. Schoy, Isis 8/1926/21-40.",
+        "gas": "GAS V, TR s. 295, PDF s. 315"
+      },
+      {
+        "eser": "R. fi'ş-Şekli'l-kattâ'",
+        "dil": "GAS kaydına göre",
+        "konu": "basımı Haydarabat 1948.",
+        "gas": "GAS V, TR s. 296, PDF s. 316"
+      }
+    ],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Açının üçe bölünmesinde konikler",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "İspatın ait olduğu problem belirli bir geometrik inşadır.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "baslik": "Dairenin yediye bölünmesi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Açı üçlemesi ve yedigen inşası farklı problemlerdir.",
+      "gas": "GAS V, TR s. 294, PDF s. 314"
+    },
+    {
+      "baslik": "Dünya’nın dönüşünü esas alan usturlap",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Bîrûnî, benzer bir alet yapan Ca‘fer ile Siczî’nin birbirinden haberdar olup olmadığını bilmez.",
+      "gas": "GAS VI, TR s. 193, PDF s. 209"
+    },
+    {
+      "baslik": "Astroloji metinlerinin seçimi ve düzenlenmesi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Özetlenen kaynağın müellifi ile seçmeyi hazırlayan kişi ayrılır.",
+      "gas": "GAS VII, TR s. 155, PDF s. 175"
+    },
+    {
+      "baslik": "Yağmur işaretlerinin kaydı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Tarihsel öngörülerin doğruluk sınaması bu kayıtların konusu değildir.",
+      "gas": "GAS VII, TR s. 291, PDF s. 311"
+    },
+    {
+      "baslik": "Ekliptik eğikliğinin ölçümü",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Ölçüm sonucunun uyuşması aynı aletin kullanıldığını göstermez.",
+      "gas": "GAS VI, TR s. 194, PDF s. 210"
+    },
+    {
+      "baslik": "Geometrik metinlerin istinsahı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Bu çalışmada Siczî’nin rolü müstensihliktir.",
+      "gas": "GAS V, TR s. 116, PDF s. 136"
+    },
+    {
+      "baslik": "Kuzey ve güney usturlaplarının birleştirilmesi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Eserin adına ve yönteminin konusuna bir iktibas tanıklık eder.",
+      "gas": "GAS VI, TR s. 195, PDF s. 211"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS V, TR s. 294, PDF s. 314",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Misahatü l-üker bi'l-üker · Ecvibe ʿan mesâʾil se ʿelehâ ʿanhü* ba ʿdu mühendisi Şîrâz · Açının üçe bölünmesinde konikler · Dairenin yediye bölünmesi"
+    },
+    {
+      "gas": "GAS V, TR s. 295, PDF s. 315",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "R. ilâ Ebi'l-Ḥüseyn Muḥammed b. ʿAbdilcelîl havâşṣi'ş-şekli'l-mücessemi'l-hadis min idâreti'l-kaṭ i'z-zâ id ve'l-mükâ · K. fi Havâṣṣi'l-mücessemi'n-nâkış ve'z-zâ' id ve'l-mükâ · R. fi Havâşṣi'-kubbeti'z-zâ'ide ve'l-mükâfiye · R. fi Vaş i'l-mahrûṭıyye · R. Kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye · K. ʿAmeli'l-müsebba\" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye · R. fi İhrâci'l-hutût ʿl-mevdû'a mine'n-nukaṭi'l-mu'ṭât · R. Keyfiyyeti taşavvuri'l-hattayn ellezeyn yakrubân ve lâ yeltekiyân · R. stihraci hatt müstakim ile'l-hattayni'l-müstakimeyni l-mefrüdayn · Cevâbü mesʾele ʿan kitâbi Yûḥannâ b. Yûsuf min inkisâmi hatt müstakim bi-nışfeyn ve tebyînü haṭâi Yühannâ fizâlike · R. ilâ Ebî ʿAlî Nazif b. Yümn el-müteṭabbib fî ʿameli müşelles hâddi'z-zevâyâ min hattayn müstakimeyn muhtelifeyn · R. fi Tahşîli îkā i'n-nisebi'l-mü ellefeti'l-isney ʿaşere fi'ş-şekli'l-kattâ ʿi'l-musattah bi-terceme vâhide ve keyfiyyeti'l-aşl ellezi tetevelledü minhü hâzihi'l-vücûh"
+    },
+    {
+      "gas": "GAS V, TR s. 296, PDF s. 316",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "R. fi'ş-Şekli'l-kattâ' · Tahşîlü'l-kavânîni'l-hendesiyyeti'l-mahdüde · R. fil-Burhâni ʿl-hendesi · R. fî İhrâci'l-hutût min tarafi kuṭri'd-dâʾire ile'l-'amûdi'l-vâkı' ʿalâ hatṭi'lkutr · Havâşşu'l-a ʿmide fi'l-müselles · el-Müdhal ilâ ʿilmi'l-hendese · R. fi Havâşṣi murabba ʿi kuṭri'd-dâʾire · R. fi Cevabi mesâ il hendesiyye · R. fi'l-Mesâ'ili'l-muhtâre · R. fî İhrâci hatt müstakim ilâ hatt mu tâ min nukta mu 'ṭât · R. fi Ma'rifeti'l-hattayni'l-müstakim ve'l-münhani · R. Şan'ati âle tu'ref bihe'l-eb'âd · Ta likāt hendesiyye · Apollonios’un Konika’sında hiperbol çizimi üzerine"
+    },
+    {
+      "gas": "GAS V, TR s. 297, PDF s. 317",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Sebtü berâhîni ba'di eşkâli Kitâbi Uklidis fi'l- Uṣûl fi'ş-şekli's-sânî mine'l-makāleti'l-ûlâ · R. fî Berâhîni'l-makāleti'l-ûlâ mine'l-Uṣûl · R fî Berâhîni'l-makāleti's-s̱âniye mine'l-Uṣûl · R. fî Berâhîni'l-makāletis-sâlise mine'l-Uṣûl · R. Berâhîni'l-makāleti'r-râbi'a mine'l-Uṣûl · R. fî Berâhîni'l-makāletis-sâdise mine'l-Uṣûl · R. fi Berâhîni'l-makāleti's-sâlise ʿaṣre mine'l-Uṣûl · R. Berâhîni'l-makāleti'r-râbi a ʿaṣre mine'l-Uṣûl · İstidrâk ve şekk fi'ş-şekli'r-râbi' ʿaşer mine'l-makāleti's-s̱âniye ʿaṣre min Kitâbi'l-Uṣûl li-Uḳlîdis · R. fi Halli şekk fi'ş-şekli's-s̱âlis ve'l-'işrîn · R. fi'l-Cevâb ʿani'l-mesâʾil elleti sü ile halli'l-eşkâli'l-me'hûze min K. el-Me hûzât li-Arşimîdis · Burhân ʿalâ mesʾele min K. Arşimîdis gayru mâ evredehû hüve · K. fî ʿAmeli'l-asṭurlâb · R. Havâşşi'l-kaṭ'i'n-nâkış"
+    },
+    {
+      "gas": "GAS VI, TR s. 193, PDF s. 209",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. Terkîbu'l-eflâk · Dünya’nın dönüşünü esas alan usturlap"
+    },
+    {
+      "gas": "GAS VI, TR s. 194, PDF s. 210",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "R. fi Key şan'ati'l-âlâti'n-nücûmiyye · Fî Keyfiyyet şan'at cemî i'l-asṭurlâbât · R. ilâ Ebî Muḥammed ʿAbdullâh b. ʿAlî el-Ḥâsib fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan · Risâletü’l-usturlâb · el-Amel bi’s-safîhati’l-âfâkıyye · Ekliptik eğikliğinin ölçümü"
+    },
+    {
+      "gas": "GAS VI, TR s. 195, PDF s. 211",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "R. fi Semti'l-kible · Zevrakî usturlap üzerine kitap · K. fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi · Kuzey ve güney usturlaplarının birleştirilmesi"
+    },
+    {
+      "gas": "GAS VII, TR s. 155, PDF s. 175",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. el-Müdhal ilâ ilmi aḥkâmi'n-nücûm · Tahşilü'l-kavânîn li-stinbâṭi'l-aḥkâm · Muntehab K. el-Mevâlîd · K. ez-Zâ'ircât fi'l-hîlâc ve'l-kedhudâh · Astroloji metinlerinin seçimi ve düzenlenmesi"
+    },
+    {
+      "gas": "GAS VII, TR s. 156, PDF s. 176",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Cevâmiʿ K. Tahvîli sinî'-mevâlîd · K. Mizâcâtü'l-kavâkib fi'ctimâ ʿihâ ve'ftirâkihâ fî mevâdi ihâ mine'l-felek · K. el-Es ʿâr · K. el-İḫtiyârât · Müntehab min K. el-Ulûf · K. el-Me'ânîfi aḥkâmi'n-nücûm"
+    },
+    {
+      "gas": "GAS VII, TR s. 157, PDF s. 177",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. ed-Delâʾil flahkâmi'n-nücûm · K. Ma'rifetü fethi'l-ebvâb · K. Hülûlu'l-kevâkibi'l-bürûci'l-işney ʿaşer"
+    },
+    {
+      "gas": "GAS VII, TR s. 158, PDF s. 178",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. Zerâduşt şuveri derecâti'l-felek · Ma'rifetü evkâti'ṭ-ṭilesmât ʿalâ ekvâli'l-ḳudemâʾ · K. el-Kirânât ve-tehâvîlü sini'l-ʿâlem · K. el-Mesâʾil esrâri ʿilmi'n-nücûm · K. el-Evkât"
+    },
+    {
+      "gas": "GAS VII, TR s. 291, PDF s. 311",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "K. el-Emṭâr · Yağmur işaretlerinin kaydı"
+    },
+    {
+      "gas": "GAS VII, TR s. 363, PDF s. 383",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Bir mesahacının sorusuna cevap · Fî ameli’l-burhâni’l-mahrûtî · Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye · Bir dosta ikizkenar üçgenin inşası üzerine mektup · Cevâbü mesâili adediyye ale’t-tarîki’l-küllî · Fî enne’d-dıl‘a gayru müşârik li’l-kutr · Fî resmi’l-müseddes fi’l-murabba‘ ve’l-murabba‘ ale’l-müseddes · Fi’l-müselles · Fi’d-devâiri’l-mütemâsse · Burhânü Kitâbi Arşimedis fi’d-devâiri’l-mütemâsse · Cevâbü mes’ele min darbi’l-ka‘beteyn fi’l-hendese · Amelü berkâri’l-mahrût · Fî enne’l-eşkâle küllehâ mine’d-dâire · İhrâcü’l-hattayni’l-müstakīmeyni min nuktateyn"
+    },
+    {
+      "gas": "GAS V, TR s. 116, PDF s. 136",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Geometrik metinlerin istinsahı"
+    },
+    {
+      "gas": "GAS V, TR s. 293, PDF s. 313",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Biyografi"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "var",
+      "ozet": "Misahatü l-üker bi'l-üker, Ecvibe ʿan mesâʾil se ʿelehâ ʿanhü* ba ʿdu mühendisi Şîrâz, Açının üçe bölünmesinde konikler, Dairenin yediye bölünmesi, R. ilâ Ebi'l-Ḥüseyn Muḥammed b. ʿAbdilcelîl havâşṣi'ş-şekli'l-mücessemi'l-hadis min idâreti'l-kaṭ i'z-zâ id ve'l-mükâ, K. fi Havâṣṣi'l-mücessemi'n-nâkış ve'z-zâ' id ve'l-mükâ, R. fi Havâşṣi'-kubbeti'z-zâ'ide ve'l-mükâfiye, R. fi Vaş i'l-mahrûṭıyye, R. Kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye, K. ʿAmeli'l-müsebba\" fi'd-dâʾire ve kısmeti'z-zâviyeti'l-müstakimeti'l-hattayn bi-selâseti aksâm mütesâviye, R. fi İhrâci'l-hutût ʿl-mevdû'a mine'n-nukaṭi'l-mu'ṭât, R. Keyfiyyeti taşavvuri'l-hattayn ellezeyn yakrubân ve lâ yeltekiyân, R. stihraci hatt müstakim ile'l-hattayni'l-müstakimeyni l-mefrüdayn, Cevâbü mesʾele ʿan kitâbi Yûḥannâ b. Yûsuf min inkisâmi hatt müstakim bi-nışfeyn ve tebyînü haṭâi Yühannâ fizâlike, R. ilâ Ebî ʿAlî Nazif b. Yümn el-müteṭabbib fî ʿameli müşelles hâddi'z-zevâyâ min hattayn müstakimeyn muhtelifeyn, R. fi Tahşîli îkā i'n-nisebi'l-mü ellefeti'l-isney ʿaşere fi'ş-şekli'l-kattâ ʿi'l-musattah bi-terceme vâhide ve keyfiyyeti'l-aşl ellezi tetevelledü minhü hâzihi'l-vücûh, R. fi'ş-Şekli'l-kattâ', Tahşîlü'l-kavânîni'l-hendesiyyeti'l-mahdüde, R. fil-Burhâni ʿl-hendesi, R. fî İhrâci'l-hutût min tarafi kuṭri'd-dâʾire ile'l-'amûdi'l-vâkı' ʿalâ hatṭi'lkutr, Havâşşu'l-a ʿmide fi'l-müselles, el-Müdhal ilâ ʿilmi'l-hendese, R. fi Havâşṣi murabba ʿi kuṭri'd-dâʾire, R. fi Cevabi mesâ il hendesiyye, R. fi'l-Mesâ'ili'l-muhtâre, R. fî İhrâci hatt müstakim ilâ hatt mu tâ min nukta mu 'ṭât, R. fi Ma'rifeti'l-hattayni'l-müstakim ve'l-münhani, R. Şan'ati âle tu'ref bihe'l-eb'âd, Ta likāt hendesiyye, Apollonios’un Konika’sında hiperbol çizimi üzerine, Sebtü berâhîni ba'di eşkâli Kitâbi Uklidis fi'l- Uṣûl fi'ş-şekli's-sânî mine'l-makāleti'l-ûlâ, R. fî Berâhîni'l-makāleti'l-ûlâ mine'l-Uṣûl, R fî Berâhîni'l-makāleti's-s̱âniye mine'l-Uṣûl, R. fî Berâhîni'l-makāletis-sâlise mine'l-Uṣûl, R. Berâhîni'l-makāleti'r-râbi'a mine'l-Uṣûl, R. fî Berâhîni'l-makāletis-sâdise mine'l-Uṣûl, R. fi Berâhîni'l-makāleti's-sâlise ʿaṣre mine'l-Uṣûl, R. Berâhîni'l-makāleti'r-râbi a ʿaṣre mine'l-Uṣûl, İstidrâk ve şekk fi'ş-şekli'r-râbi' ʿaşer mine'l-makāleti's-s̱âniye ʿaṣre min Kitâbi'l-Uṣûl li-Uḳlîdis, R. fi Halli şekk fi'ş-şekli's-s̱âlis ve'l-'işrîn, R. fi'l-Cevâb ʿani'l-mesâʾil elleti sü ile halli'l-eşkâli'l-me'hûze min K. el-Me hûzât li-Arşimîdis, Burhân ʿalâ mesʾele min K. Arşimîdis gayru mâ evredehû hüve, K. fî ʿAmeli'l-asṭurlâb, R. Havâşşi'l-kaṭ'i'n-nâkış, Geometrik metinlerin istinsahı, Biyografi"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "K. Terkîbu'l-eflâk, Dünya’nın dönüşünü esas alan usturlap, R. fi Key şan'ati'l-âlâti'n-nücûmiyye, Fî Keyfiyyet şan'at cemî i'l-asṭurlâbât, R. ilâ Ebî Muḥammed ʿAbdullâh b. ʿAlî el-Ḥâsib fi'l-ʿamel bi'l-aṣturlâbi'l-muserṭan, Risâletü’l-usturlâb, el-Amel bi’s-safîhati’l-âfâkıyye, Ekliptik eğikliğinin ölçümü, R. fi Semti'l-kible, Zevrakî usturlap üzerine kitap, K. fi Kavânîn mizâcâti ʿl-asṭurlâbi'ş-şimâlî me'a'l-cenûbi, Kuzey ve güney usturlaplarının birleştirilmesi"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "K. el-Müdhal ilâ ilmi aḥkâmi'n-nücûm, Tahşilü'l-kavânîn li-stinbâṭi'l-aḥkâm, Muntehab K. el-Mevâlîd, K. ez-Zâ'ircât fi'l-hîlâc ve'l-kedhudâh, Astroloji metinlerinin seçimi ve düzenlenmesi, Cevâmiʿ K. Tahvîli sinî'-mevâlîd, K. Mizâcâtü'l-kavâkib fi'ctimâ ʿihâ ve'ftirâkihâ fî mevâdi ihâ mine'l-felek, K. el-Es ʿâr, K. el-İḫtiyârât, Müntehab min K. el-Ulûf, K. el-Me'ânîfi aḥkâmi'n-nücûm, K. ed-Delâʾil flahkâmi'n-nücûm, K. Ma'rifetü fethi'l-ebvâb, K. Hülûlu'l-kevâkibi'l-bürûci'l-işney ʿaşer, K. Zerâduşt şuveri derecâti'l-felek, Ma'rifetü evkâti'ṭ-ṭilesmât ʿalâ ekvâli'l-ḳudemâʾ, K. el-Kirânât ve-tehâvîlü sini'l-ʿâlem, K. el-Mesâʾil esrâri ʿilmi'n-nücûm, K. el-Evkât, K. el-Emṭâr, Yağmur işaretlerinin kaydı, Bir mesahacının sorusuna cevap, Fî ameli’l-burhâni’l-mahrûtî, Teshîlü’s-sübül li’stihrâci’l-eşkâli’l-hendesiyye, Bir dosta ikizkenar üçgenin inşası üzerine mektup, Cevâbü mesâili adediyye ale’t-tarîki’l-küllî, Fî enne’d-dıl‘a gayru müşârik li’l-kutr, Fî resmi’l-müseddes fi’l-murabba‘ ve’l-murabba‘ ale’l-müseddes, Fi’l-müselles, Fi’d-devâiri’l-mütemâsse, Burhânü Kitâbi Arşimedis fi’d-devâiri’l-mütemâsse, Cevâbü mes’ele min darbi’l-ka‘beteyn fi’l-hendese, Amelü berkâri’l-mahrût, Fî enne’l-eşkâle küllehâ mine’d-dâire, İhrâcü’l-hattayni’l-müstakīmeyni min nuktateyn"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    }
+  ]
+}

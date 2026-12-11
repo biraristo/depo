@@ -1,0 +1,959 @@
+{
+  "id": "ibnul-cezzar",
+  "ad_kisa": "İbnü'l-Cezzâr",
+  "ad_tam": "Ebû Ca‘fer Ahmed b. İbrâhim b. Ebî Hâlid İbnü’l-Cezzâr",
+  "arapca_ad": "أبو جعفر أحمد بن إبراهيم بن أبي خالد ابن الجزار",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "doga-mat",
+  "donem": "4./10. yüzyıl",
+  "yuzyil_hicri": 4,
+  "dogum": "Yılı belirtilmiyor.",
+  "vefat": "369/979",
+  "sehirler": [
+    "Kayrevan",
+    "Münestîr"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS III, PDF s. 287",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "olum_yeri": {
+      "sehir": "Belirlenemedi",
+      "bolge": "Belirlenemedi",
+      "gas": "GAS III, PDF s. 287",
+      "not": "Başvurulan biyografik pasajda şehir adı verilmez."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Kayrevan",
+        "bolge": "İfrîkıye",
+        "rol": "Biyografide belirtilen faaliyet merkezi.",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS III, PDF s. 287"
+      },
+      {
+        "sehir": "Münestîr",
+        "bolge": "İfrîkıye",
+        "rol": "Biyografide belirtilen faaliyet merkezi.",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS III, PDF s. 287"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Kayrevan",
+        "bolge": "İfrîkıye",
+        "aciklama": "Biyografide bildirilen güzergâh.",
+        "gas": "GAS III, PDF s. 287"
+      },
+      {
+        "sira": 2,
+        "sehir": "Münestîr",
+        "bolge": "İfrîkıye",
+        "aciklama": "Biyografide bildirilen güzergâh.",
+        "gas": "GAS III, PDF s. 287"
+      },
+      {
+        "sira": 3,
+        "sehir": "Kayrevan",
+        "bolge": "İfrîkıye",
+        "aciklama": "Biyografide bildirilen güzergâh.",
+        "gas": "GAS III, PDF s. 287"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Tıp",
+    "Eczacılık",
+    "Tarih",
+    "Coğrafya"
+  ],
+  "epigraf_ozet": "İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Basit ilaç bilgisinin düzenlenmesi",
+      "deger": "Tıp",
+      "ozet": "İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir.",
+      "gas": "GAS III, TR s. 266, PDF s. 288"
+    },
+    {
+      "baslik": "Farklı okuyucular için tıp kitapları",
+      "deger": "Tıp",
+      "ozet": "Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi. Tıp bilgisinin düzeni genel bir hastalık listesinden okuyucunun imkânları ve yaşına doğru değişir.",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    }
+  ],
+  "biyografi": [
+    "Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğrencisiydi. Yaz ortalarında Münestîr ribâtına gittiği anlatılır. Sezgin’in ölüm tarihini değerlendirirken kullandığı tanıklardan biri İbn Cülcül’dür. Yazılarının önemli bir kısmı Latinceye aktarılmış, bunların bazılarında müellifin adı silinmiştir. (GAS III, PDF s. 287)"
+  ],
+  "ilmi_sahsiyet": [
+    "İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir. Tercümelerdeki başlıklar ayrıca birer telif sayılmaz. (GAS III, TR s. 266, PDF s. 288)",
+    "Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi. Tıp bilgisinin düzeni genel bir hastalık listesinden okuyucunun imkânları ve yaşına doğru değişir. Seyahat kitabıyla Rufus’un metni arasındaki ilişkinin derecesi ihtiyatla değerlendirilir. (GAS III, TR s. 267, PDF s. 289)",
+    "Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı. Böylece tıp ile bölge tasviri aynı soruda buluşur. Sonraki eleştirmenin doğrudan gözlemleri ile müellifin açıklamaları ayrı tanıklardır. (GAS XIV, TR s. 331, PDF s. 347)",
+    "Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı. Eserin kapsamı, tüm vakalara uygulanabilen bir tanı kuralı olarak genişletilemez. (GAS XIV, TR s. 332, PDF s. 348)",
+    "On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi. Böylece hekimlik çevresini aşan bir tarih malzemesi topladı. Eserin sonraki kullanımı on cildin tamamının korunduğu anlamına gelmez. (GAS III, TR s. 268, PDF s. 290)",
+    "Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı. Sezgin tıp kataloğuna Rabat’ta korunan bir nüsha daha ekler. İlave yazmanın tarihi eserin telif tarihi değildir. (GAS XIV, TR s. 332, PDF s. 348)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Basit ilaç bilgisinin düzenlenmesi",
+      "alt_baslik": "İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar.",
+      "alan": "Eczacılık ve botanik",
+      "metin": "İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 266, PDF s. 288 — İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar.",
+      "onculler": "Basit ilaç ve madde bilgisi geleneği.",
+      "ihtiyat_kaydi": "Tercümelerdeki başlıklar ayrıca birer telif sayılmaz.",
+      "sonraki_etki": "Stephanus’un Latince çevirisi Liber fiduciae adıyla bilinir.",
+      "gas": "GAS III, TR s. 266, PDF s. 288"
+    },
+    {
+      "no": 2,
+      "baslik": "Farklı okuyucular için tıp kitapları",
+      "alt_baslik": "Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi.",
+      "alan": "Tıp",
+      "metin": "Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi. Tıp bilgisinin düzeni genel bir hastalık listesinden okuyucunun imkânları ve yaşına doğru değişir.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 267, PDF s. 289 — Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi.",
+      "onculler": "Tedbîr ve sağlığın korunması literatürü.",
+      "ihtiyat_kaydi": "Seyahat kitabıyla Rufus’un metni arasındaki ilişkinin derecesi ihtiyatla değerlendirilir.",
+      "sonraki_etki": "Zâdü’l-müsâfir’in Latince dolaşımı Viaticum adıyla izlenir.",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 3,
+      "baslik": "Mısır’daki salgınların bölgesel açıklaması",
+      "alt_baslik": "Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı.",
+      "alan": "Coğrafî tıp",
+      "metin": "Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı. Böylece tıp ile bölge tasviri aynı soruda buluşur.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 331, PDF s. 347 — Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı.",
+      "onculler": "Coğrafî tıp ve çevre gözlemi.",
+      "ihtiyat_kaydi": "Sonraki eleştirmenin doğrudan gözlemleri ile müellifin açıklamaları ayrı tanıklardır.",
+      "sonraki_etki": "Ali b. Rıdvân karşı görüşleriyle birlikte bu malzemeyi korur.",
+      "gas": "GAS XIV, TR s. 331, PDF s. 347"
+    },
+    {
+      "no": 4,
+      "baslik": "Benzer nedenli hastalıklarda ayırıcı tanı",
+      "alt_baslik": "Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı.",
+      "alan": "Klinik tıp",
+      "metin": "Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 332, PDF s. 348 — Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı.",
+      "onculler": "Tıbbî belirti ve hastalık tasnifi.",
+      "ihtiyat_kaydi": "Eserin kapsamı, tüm vakalara uygulanabilen bir tanı kuralı olarak genişletilemez.",
+      "sonraki_etki": "Bağdat ve Patna tanıkları daha sonraki katalog bilgilerinde belirtilir.",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "no": 5,
+      "baslik": "Afrika tarihine biyografik kaynak sağlaması",
+      "alt_baslik": "On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi.",
+      "alan": "Tarih",
+      "metin": "On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi. Böylece hekimlik çevresini aşan bir tarih malzemesi topladı.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS III, TR s. 268, PDF s. 290 — On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi.",
+      "onculler": "Muasırların biyografilerinin derlenmesi.",
+      "ihtiyat_kaydi": "Eserin sonraki kullanımı on cildin tamamının korunduğu anlamına gelmez.",
+      "sonraki_etki": "Anonim el-Uyûn ve’l-hadâik, Afrika için bu çalışmayı başlıca kaynak olarak kullanır.",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 6,
+      "baslik": "Çocuk sağlığı üzerine müstakil eser",
+      "alt_baslik": "Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı.",
+      "alan": "Çocuk sağlığı",
+      "metin": "Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı. Sezgin tıp kataloğuna Rabat’ta korunan bir nüsha daha ekler.",
+      "dayanak_turu": "GAS metni ve eser tanıklığı",
+      "dayanak": "GAS XIV, TR s. 332, PDF s. 348 — Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı.",
+      "onculler": "Tedbîr literatürü.",
+      "ihtiyat_kaydi": "İlave yazmanın tarihi eserin telif tarihi değildir.",
+      "sonraki_etki": "Eser Muhammed el-Habîb el-Hîle tarafından 1968’de Tunus’ta yayımlandı ve Almancaya çevrildi.",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [
+    {
+      "baslik": "el-İ‘timâd fi’l-edviyeti’l-müfrede",
+      "kod": "Ayasofya 3564",
+      "yazma": "Ayasofya 3564",
+      "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
+      "gas": "GAS III, TR s. 266, PDF s. 288"
+    }
+  ],
+  "iliskiler": [],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-İ‘timâd fi’l-edviyeti’l-müfrede",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "K. I ʿtimâdi'l-edviyeti'l-müfrede, bilhassa Batı dünyasında çok fazla tanınan bu kitap, Stephanus De Caesaraugusta tarafından Liber fiduciae de simplicus medicinis adıyla Latinceye tercüme edilmiş, tekrar tekrar istinsah edilmiş ve Yunanca ve İbraniceye tercüme edilmiştir. Bu kitabın Batı tıbbı için önemi, ilk kez Steinschneider'ın keşfettiği gibi, bilhassa Constantinus Africanus tarafından Liber de gradibus adıyla intihal edilmiş olmasından kaynaklanır (bkz. Constantinus Africanus und seine arabischen Quellen, Virchow's Archiv 37/1866/365 vd.). Steinschneider'a göre, Liber de gradibus'un yeni bir başlıkla Arapça aslının ara sıra keyfi olarak değiştirilmesi ve çok fazla kısaltılması dışında [305] ortaya koyduğu hiçbir şey yoktur. Arapça Yazmalar: Ayasofya 3564 (ilk üç makālât, 4.'sü noksan, 140 vr., h. 539, bkz. Fihr. maht. III,2, 18), Florenz, Laurenz. 256/374 (190 vr., h. 6. yy.), Br. Mus., Or. 3832/4 (bir parça, vr. 41-57, h. 1081, bkz. Suppl. No. 811), Cezayir 1746/3 (vr. 113-216, h. 10. yy.), Halep, el-Cerrâh (bkz. Sbath, Fihris I, 76, No. 617), Telhis, Rabâṭ 1121 (154ª-161ª, bkz. Kat. II, No. 2545; RIMA V, 254), bir kısım: Ṭabâ'i u'l- ʿakākir, Ẓâhiriyye, ṭıbb 32 (76°-81\", h. 910). \"Bu eser, doğa bilimleriyle ilgili olmasının yanı sıra, eş anlamlılar teorisiyle (Synonymik), dolayısıyla linguistikle de ilgilidir; bu ise ilaçların farklı dillerde ya da dolaylı bir şekilde, mesela bi'r-rümiyye, bi l-färisiyye, bis-süryâniyye, bi l-berberiyye (anlaşılan o ki 10. yüzyıl Berbericesine sık rastlanmaz), bi'n-nabaṭıyye ..., gibi ülke adlarının bildirilmesiyle yapılır.\" Steinschneider, İbn ul-Gezzar's Adminiculum, ZDMG 32/1878/728-733, bkz. yine Meyerhof, Un glossaire, s. XXIV.",
+      "nushalar": [
+        "Ayasofya 3564"
+      ],
+      "nesir_tercume": "Latinceye tercüme edilmiş, tekrar tekrar istinsah edilmiş ve Yunanca ve İbraniceye tercüme edilmiştir. Bu kitabın Batı tıbbı için önemi, ilk kez Steinschneider'ın keşf",
+      "gas": "GAS III, TR s. 266, PDF s. 288"
+    },
+    {
+      "no": 2,
+      "ad": "Zâdü’l-müsâfir ve kūtü’l-hâdır",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Yolculukta karşılaşılan tıbbî meseleleri ele alır. XIV. cilt, ilk katalogda bu esere bağlanan üç nüshanın Tıbbü’l-fukarâ’ya ait olduğunu bildirir. İzmir ve Dresden yazmalarının tıpkıbasımı 1996’da iki cilt hâlinde yayımlanmıştır. GAS XIV, TR s. 332, PDF s. 348",
+      "nushalar": [
+        "Paris 2884",
+        "Kahire VI, 37",
+        "Tahran, Melik 4486"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 266, PDF s. 288"
+    },
+    {
+      "no": 3,
+      "ad": "Ṭıbbü'l-fukarâ' ve'l-mesâkîn",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Gotha 2034 (vr. 1-26), Escurial 857/2 (vr. 61-101, h. 907), Bursa, Haraçç1 1126/1 (1ª-48ᵇ, h. 805), Cambridge, Or. 1021/12 (vr. 1-26, h. 1121, bkz. Arberry 29a), Paris 3038 (vr. 1-54, Vajda 699), Bağdat, Methaf 2103 (14 vr., h. 12. yy., bkz. G. Awad, Sumer 15/1959/15), Rabâṭ, Kettânî 938 (bkz. 82-134, h. 1128) XIV. ciltte düzeltilen üç nüsha bu esere aittir. GAS XIV, TR s. 332, PDF s. 348",
+      "nushalar": [
+        "Gotha 2034",
+        "Escurial 857/2",
+        "Cambridge, Or. 1021/12",
+        "Paris 3038",
+        "Dublin, Chester Beatty 5224",
+        "Washington, Army Med. Libr. 92/1",
+        "Kahire, tıbb, maš 37 m"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 4,
+      "ad": "Kitâb Ebdâli'l-'akākir",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Escurial 896/5 (vr. 61ª-63), Bedelü'l-'akākir, Buhayra, Aḥmed Hayrî Ktp.'si, fotoğraf, Dâr, ṭıbb L. 5636 (s. 158-166. Bkz. RIMA V, 254)",
+      "nushalar": [
+        "Escurial 896/5"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 5,
+      "ad": "Kitâb el-Mi de",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Escurial 852/4 (vr. 68-69, h. 575), Ẓâhiriyye, ṭıbb 99 (139 vr., h. 695, bkz. Kat., s. 256), bu yazı, muhtemelen intihal edilmiş bir eser olan Liber de stomacho ile aynıdır, bkz. aş. mülâhaza",
+      "nushalar": [
+        "Escurial 852/4"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 6,
+      "ad": "Risâle fî Siyâseti'ş-şıbyân ve tedbîrihim",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Venedik, Naniana II, 240, eskiden Escurial'ın demirbaşında bulunuyordu: Mecmü ʿa min ekāvili'l-evâ'il siyâseti'l-etfâl, bkz. Morata, Andalus 2/1934/110. Bkz. yine aş., s. 413",
+      "nushalar": [
+        "Venedik, Naniana II, 240"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 7,
+      "ad": "Ṭıbbü l-meşâyih ve hıfzu şıhhatihim",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Buhayra, Aḥmed Hayrî Ktp.'si (bkz. 108- 158, bkz. RIMA VI, 63, fotoğraf, Dâr, Suppl. II, 109)",
+      "nushalar": [
+        "Riyad, M. b. Suûd Üniversitesi 1123/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "no": 8,
+      "ad": "Kitâb fi Fünûni ṭ-ṭîb ve'l-'ttr",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Ankara, Saib 5143 (18 vr., h. 8. yy.), Vehbi 1481 (62 vr., h. 1322)",
+      "nushalar": [
+        "Ankara, Saib 5143"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 9,
+      "ad": "Kitâbü’l-Havâs",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "K. el-Havâşs, İbn Ebî Uşaybi a tarafından zikredilen bu eserin Latince ve İbranice tercümeleri günümüze ulaşmıştır, bkz. Steinschneider, Hebr: Übers. No. 452. \"Bu yazı, ʿspecifica' diye adlandırılan, bizim ise ʿberaber tesir eden (sympathetisch)' dediğimiz ilaçlarla meşgul olur, çünkü bu ilaçların tesirine, hastalıkların ve onlara tekabül eden ilaçların niteliklerine dair genel teoriden çıkmayan hususî bir özellik atfedilir\" (Steinschneider, a.e.).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "no": 10,
+      "ad": "Risâle fi’n-nisyân",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Unutkanlık ve hafizayı besleyen şeyler üzerine bir sultana hitaben yazdığı risâle, İbranice tercümesiyle günümüze ulaşmıştır; kitabın asıl ismini tespit etmek zordur. \"Müellifin melankoli hakkındaki meçhul yazıyı iktibas ettiği bu küçük incelemenin, Constantinus Africanus'un de Oblivione adıyla kendi eseri diye umûma yaydığı Latince tercümeyle olan rabıtası mühimdir\" (Steinschneider, a.g.e.), krş. Schipperges, Assimilation, s. 46. Constantinus'un intihal ettiği De coitu büyük ihtimalle buraya aittir, ki muhtemel kaynağı Trallesli Alexander idi. Bu yazı, Zâdü'l-müsâfir'in Liber sextus'uyla büyük benzerlik taşır, ki onun ilgili bölümü Constantinus'un tercümesinde bulunmaz (bkz. B. Ben Yahia, Constantin l'Africain et l'école de Solerne, Cahiers de Tunisie 3/1955/57). Constantinus'un elindeki örneğin, İbnü'l-Cezzâr'ın müstakil bir yazısı olup olmadığı ya da bu örneğin Zâdü'l-müsâfir'in eksik olan bölümlerini ihtiva edip etmediği araştırılması gereken bir meseledir, krş. yine Schipperges, Assimiltion, s. 44.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 11,
+      "ad": "el-Bugye",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "ya da K. fi'l-Edviyeti'l-mürekkebe, Halep, el-Cezzâr (bkz. Sbath, Fihris I, 76, No. 618)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 12,
+      "ad": "Kitâbü’l-Ahcâr",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "K. el-Aḥcâr'dan et-Temîmî'nin el-Mürşid'inde kaynak olarak istifade edilir (bkz. aş., s. 317).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 13,
+      "ad": "Kitâb el-ʿUdde li-ṭûli'l-müdde",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "bu eser, İbnü'l-Cezzâr'ın [307] en mühim tip kitabıdır ki İbn Ebî Uşaybi' a bunu görmüştür. Bu kitap, ʿAlî b. İbrâhîm b. Buhtîşûiun Teşrîhu'l-'ayn'ında zikredilir, bkz. Meyerhof, Arch. f. Gesch. d. Med. 20/1928/75. (bkz. yine aş., s. 413 vd.)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 14,
+      "ad": "Kūtü’l-mukīm",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 15,
+      "ad": "Risâle fi’n-nefs ve zikri ihtilâfi’l-evâil fîhâ",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 16,
+      "ad": "et-Tehazzür min ihrâci’d-dem min gayri hâcet",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 17,
+      "ad": "Risâle fi’z-zükâm",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 18,
+      "ad": "Risâle fi’n-nevm ve’l-yakaza",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 19,
+      "ad": "Mücerrebât fi’t-tıbb",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 20,
+      "ad": "Nasâihu’l-ebrâr",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 21,
+      "ad": "el-Muhteberât",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 22,
+      "ad": "İstihâne bi’l-mevt",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 23,
+      "ad": "Fi’l-mak‘ade ve evcâihâ",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 24,
+      "ad": "el-Mükellel fi’l-edeb",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 25,
+      "ad": "el-Bülga fî hıfzı’s-sıhha",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 26,
+      "ad": "Makāle fi’l-hammâmât",
+      "alan": "Tıp",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 27,
+      "ad": "et-Ta‘rîf bi-sahîhi’t-târîh",
+      "alan": "Tarih",
+      "statu": "İktibas",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 28,
+      "ad": "Ahbârü’d-devle",
+      "alan": "Tarih ve edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 29,
+      "ad": "el-Fusûl fî sâiri’l-ulûm ve’l-belâgāt",
+      "alan": "Tarih ve edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "no": 30,
+      "ad": "Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "ve-'ilâci mâ yutehavvefu minhu, Mısır' da salgın hastalıkların ortaya çıkmasının nedenlerine dair kitap. İbn Ebî Uşaybi ʿa tarafından tanıtılmıştır II, 39; ʿAlî b. Riḍvân tarafından Risale",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 331, PDF s. 347"
+    },
+    {
+      "no": 31,
+      "ad": "Acâibü’l-büldân",
+      "alan": "Coğrafya",
+      "statu": "İktibas",
+      "ozet": "2. - K. ʿAcâ'ibü'l-büldân (ya da ʿAcâ'ibü'l-ard), alıntılar: Ebû ʿAbdullâh ez-Zührî, K. el-Cuğrâfiyâ, Şam 1968, s. 194, 233, 259, 260, 276, 279, 289; İbnü 1-Bayṭâr, el-Câmiʿ li-müfredâti'l-edviye ve'l-ecziye II, Bûlâḳ Hicri 1291, s. 167; Aḥmed b. ʿAlî b. Zünbül el-Mahalli'nin (960/1553civarı, bkz. Brockelmann G II, 298) Tuḥfetü'l-mülük ve'r-rağâ'ib li-mâ fi'l-berri ve'l-bahri min el-'acâ'ibi ve'l-ğarâ'ib adlı eserinin kaynakları arasında yer alır. Yazmalar Oxford, Bodl., Hunt. 189 (281 vd., 1023 H., bkz. Cat. Uri, s. 193, bkz. Nicoll, s. 124).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 331, PDF s. 347"
+    },
+    {
+      "no": 32,
+      "ad": "Maḳâle fi'ṭ-Ṭuhâl",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "dalak iltihabına dair, Oxford, Bodl., Marsh. 215/4 (63b-78a, bkz. Uri, s. 137, No. 579)",
+      "nushalar": [
+        "Oxford, Bodl., Marsh. 215/4"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "no": 33,
+      "ad": "Kitâb fî Ekâvîli Câlînûs fi'l-haṣâi'l-mütevellid ve'l-mesâne",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Galen'in böbrek ve mesane taşları üzerine görüşlerine dair, Oxford, Bodl., Marsh. 215/3 (506-62b)",
+      "nushalar": [
+        "Oxford, Bodl., Marsh. 215/3"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "no": 34,
+      "ad": "Kitâb ʿAlâ re'yi İbukrâṭ ve-Câlînûs fi's-su'âl ve-esbâbihî ve-ṭarâ' iki ʿilâcihî",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Hipokrat'ın öksürük ve tedavisine dair görüşleri hakkında, Oxford, Marsh. 215/2 (34b-49b, bkz. Uri No. 579, s. 137)",
+      "nushalar": [
+        "Oxford, Marsh. 215/2"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "no": 35,
+      "ad": "Kitâb el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "diferansiyel teşhise dair; Bağdat ve Patna'da bulunan yazmalara (bkz. GAS V, 413) ek olarak şu yazmalar da keşfedilmiştir: İstanbul, Saray, Ahmet III, 2120 (53 vd.), Londra, Wel- Icome Hist. Med. Libr. Or. 145 (32 vd., Hicri 12. yy.), Tahran, Malik 4573 (vr. 35-44a, Hicri 1086). Eser Ebû Bekr Muḥammed b. Zekeriyyâʾ er-Râzî'nin yazarlığı altında S. Kaṭâye tarafından K. el-Fârik ev el-fürûk ev kelâm fi'l-fürûk beyne'l-emrâd adı altında yayımlanmıştır, Halep 1978",
+      "nushalar": [
+        "İstanbul, Saray, Ahmet III, 2120",
+        "Tahran, Malik 4573"
+      ],
+      "nesir_tercume": "yayımlanmıştır, Halep 1978.",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "no": 36,
+      "ad": "Kitâbü’l-Cüzâm",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 18, K. el-Cuzâm, Elephantiasis hakkında (eserin Latince tercümesinin, fakat müellif olarak onstantinus Africanus ismi altında günümüze ulaştığı anlaşılıyor) müellif tarafından K. aṭ-Ṭihal' de (okz. yk., no. 17) alıntılanıyor. Sezgin, Constantinus Africanus adı altında bir Latince tercümenin de korunduğu ihtimalini verir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 37,
+      "ad": "Kitâbü’l-Yerekān",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 19, K. el-Yerekân sarılık hakkında, müellif tarafından K. eṭ-Ṭihâl' de (bkz. yk., no. 17) alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 38,
+      "ad": "el-Fusûl fî usûli’t-tıb",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 20, K. el-Fuṣûl fî uşûli'ṭ-ṭib, tıbbın yöntemleri hakkında, müellif tarafından K. et-Tihal' de (bkz. yk., no. 17) alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 39,
+      "ad": "Kitâbü’l-İstiskā",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 21, K. el-Istiskâ', ödem hakkında, müellif tarafından K. eṭ-Ṭihâl de (bkz. yk., no. 17) alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 40,
+      "ad": "Kitâbü’s-Semâim",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 22, K. es-Semâ'im (ya da K. es-Sumûm), zehirler kitabı, İbn Semecûn tarafından II, 4ª, 74\", 116ª, 118ª, 176ª, 198h, 206ª, 266ª, II (Brit. Libr.) 8\", 10\", 25ª, 35\", 36ª, 36 de; Mervân b. Cenâḥ tarafından Telhiş 8ª, 15h, 19ª, 38ª, 44ª, 64ª, 78ª, 79%, 80%, 83''de alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 41,
+      "ad": "Kitâbü’l-Edhân",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 23, K. el-Edhân, yağlar kitabı, İbn Semecûn tarafından II, 19° de alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 42,
+      "ad": "Kitâbü’l-Bedî‘",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 24, K. el-Bedí', ilaçlar hakkında, İbn Semecûn tarafından II, 102ª, 108ª' da; Mervân b. Cenâḥ tarafından Telhiş 24%, 25ª, 71ª, 71\"'de alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    },
+    {
+      "no": 43,
+      "ad": "Kitâbü’l-Et‘ime",
+      "alan": "Tıp",
+      "statu": "İktibas",
+      "ozet": "No. 25, K. el-Et ʿime, İbn Semecûn tarafından II, 143ª' da alıntılanıyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, TR s. 340, PDF s. 360"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Paris",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Paris 2884 · Paris 3038"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Tahran, Malik 4573 · Tahran, Melik 4486"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "",
+      "sayi": 3,
+      "kutuphaneler": "Oxford, Bodl., Marsh. 215/3 · Oxford, Bodl., Marsh. 215/4 · Oxford, Marsh. 215/2"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Kahire VI, 37 · Kahire, tıbb, maš 37 m"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "Kitâbü’l-Ahcâr",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "K. el-Aḥcâr'dan et-Temîmî'nin el-Mürşid'inde kaynak olarak istifade edilir (bkz. aş., s. 317).",
+        "gas": "GAS III, TR s. 268, PDF s. 290"
+      },
+      {
+        "eser": "et-Ta‘rîf bi-sahîhi’t-târîh",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.",
+        "gas": "GAS III, TR s. 268, PDF s. 290"
+      },
+      {
+        "eser": "Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "ve-'ilâci mâ yutehavvefu minhu, Mısır' da salgın hastalıkların ortaya çıkmasının nedenlerine dair kitap. İbn Ebî Uşaybi ʿa tarafından tanıtılmıştır II, 39; ʿAlî b. Riḍvân tarafından Risale",
+        "gas": "GAS XIV, TR s. 331, PDF s. 347"
+      },
+      {
+        "eser": "Acâibü’l-büldân",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "2. - K. ʿAcâ'ibü'l-büldân (ya da ʿAcâ'ibü'l-ard), alıntılar: Ebû ʿAbdullâh ez-Zührî, K. el-Cuğrâfiyâ, Şam 1968, s. 194, 233, 259, 260, 276, 279, 289; İbnü 1-Bayṭâr, el-Câmiʿ li-müfredâti'l-edviye ve'l-ecziye II, Bûlâḳ Hicri 1291, s. 167; Aḥmed b. ʿAlî b. Zünbül el-Mahalli'nin (960/1553civarı, bkz. Brockelmann G II, 298) Tuḥfetü'l-mülük ve'r-rağâ'ib li-mâ fi'l-berri ve'l-bahri min el-'acâ'ibi ve'l-ğarâ'ib adlı eserinin kaynakları arasında yer alır. Yazmalar Oxford, Bodl., Hunt. 189 (281 vd., 1023 H., bkz. Cat. Uri, s. 193, bkz. Nicoll, s. 124).",
+        "gas": "GAS XIV, TR s. 331, PDF s. 347"
+      },
+      {
+        "eser": "Kitâbü’l-Cüzâm",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 18, K. el-Cuzâm, Elephantiasis hakkında (eserin Latince tercümesinin, fakat müellif olarak onstantinus Africanus ismi altında günümüze ulaştığı anlaşılıyor) müellif tarafından K. aṭ-Ṭihal' de (okz. yk., no. 17) alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "Kitâbü’l-Yerekān",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 19, K. el-Yerekân sarılık hakkında, müellif tarafından K. eṭ-Ṭihâl' de (bkz. yk., no. 17) alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "el-Fusûl fî usûli’t-tıb",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 20, K. el-Fuṣûl fî uşûli'ṭ-ṭib, tıbbın yöntemleri hakkında, müellif tarafından K. et-Tihal' de (bkz. yk., no. 17) alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "Kitâbü’l-İstiskā",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 21, K. el-Istiskâ', ödem hakkında, müellif tarafından K. eṭ-Ṭihâl de (bkz. yk., no. 17) alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "Kitâbü’s-Semâim",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 22, K. es-Semâ'im (ya da K. es-Sumûm), zehirler kitabı, İbn Semecûn tarafından II, 4ª, 74\", 116ª, 118ª, 176ª, 198h, 206ª, 266ª, II (Brit. Libr.) 8\", 10\", 25ª, 35\", 36ª, 36 de; Mervân b. Cenâḥ tarafından Telhiş 8ª, 15h, 19ª, 38ª, 44ª, 64ª, 78ª, 79%, 80%, 83''de alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "Kitâbü’l-Edhân",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 23, K. el-Edhân, yağlar kitabı, İbn Semecûn tarafından II, 19° de alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "Kitâbü’l-Bedî‘",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 24, K. el-Bedí', ilaçlar hakkında, İbn Semecûn tarafından II, 102ª, 108ª' da; Mervân b. Cenâḥ tarafından Telhiş 24%, 25ª, 71ª, 71\"'de alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      },
+      {
+        "eser": "Kitâbü’l-Et‘ime",
+        "nitelik": "İktibas tanığı",
+        "bilgi": "No. 25, K. el-Et ʿime, İbn Semecûn tarafından II, 143ª' da alıntılanıyor.",
+        "gas": "GAS VII, TR s. 340, PDF s. 360"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "el-İ‘timâd fi’l-edviyeti’l-müfrede",
+        "dil": "GAS kaydına göre",
+        "konu": "Latinceye tercüme edilmiş, tekrar tekrar istinsah edilmiş ve Yunanca ve İbraniceye tercüme edilmiştir. Bu kitabın Batı tıbbı için önemi, ilk kez Steinschneider'ın keşf",
+        "gas": "GAS III, TR s. 266, PDF s. 288"
+      },
+      {
+        "eser": "K. el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ",
+        "dil": "GAS kaydına göre",
+        "konu": "yayımlanmıştır, Halep 1978.",
+        "gas": "GAS XIV, TR s. 332, PDF s. 348"
+      }
+    ],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Basit ilaç bilgisinin düzenlenmesi",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Tercümelerdeki başlıklar ayrıca birer telif sayılmaz.",
+      "gas": "GAS III, TR s. 266, PDF s. 288"
+    },
+    {
+      "baslik": "Farklı okuyucular için tıp kitapları",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Seyahat kitabıyla Rufus’un metni arasındaki ilişkinin derecesi ihtiyatla değerlendirilir.",
+      "gas": "GAS III, TR s. 267, PDF s. 289"
+    },
+    {
+      "baslik": "Mısır’daki salgınların bölgesel açıklaması",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Sonraki eleştirmenin doğrudan gözlemleri ile müellifin açıklamaları ayrı tanıklardır.",
+      "gas": "GAS XIV, TR s. 331, PDF s. 347"
+    },
+    {
+      "baslik": "Benzer nedenli hastalıklarda ayırıcı tanı",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Eserin kapsamı, tüm vakalara uygulanabilen bir tanı kuralı olarak genişletilemez.",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    },
+    {
+      "baslik": "Afrika tarihine biyografik kaynak sağlaması",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "Eserin sonraki kullanımı on cildin tamamının korunduğu anlamına gelmez.",
+      "gas": "GAS III, TR s. 268, PDF s. 290"
+    },
+    {
+      "baslik": "Çocuk sağlığı üzerine müstakil eser",
+      "tur": "Kaynak ve nispet değerlendirmesi",
+      "ozet": "İlave yazmanın tarihi eserin telif tarihi değildir.",
+      "gas": "GAS XIV, TR s. 332, PDF s. 348"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS III, TR s. 266, PDF s. 288",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "el-İ‘timâd fi’l-edviyeti’l-müfrede · Zâdü’l-müsâfir ve kūtü’l-hâdır · Basit ilaç bilgisinin düzenlenmesi"
+    },
+    {
+      "gas": "GAS III, TR s. 267, PDF s. 289",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Ṭıbbü'l-fukarâ' ve'l-mesâkîn · K. Ebdâli'l-'akākir · K. el-Mi de · R. fî Siyâseti'ş-şıbyân ve tedbîrihim · K. fi Fünûni ṭ-ṭîb ve'l-'ttr · Kitâbü’l-Havâs · Farklı okuyucular için tıp kitapları"
+    },
+    {
+      "gas": "GAS XIV, TR s. 332, PDF s. 348",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Ṭıbbü l-meşâyih ve hıfzu şıhhatihim · Maḳâle fi'ṭ-Ṭuhâl · K. fî Ekâvîli Câlînûs fi'l-haṣâi'l-mütevellid ve'l-mesâne · K. ʿAlâ re'yi İbukrâṭ ve-Câlînûs fi's-su'âl ve-esbâbihî ve-ṭarâ' iki ʿilâcihî · K. el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ · Benzer nedenli hastalıklarda ayırıcı tanı · Çocuk sağlığı üzerine müstakil eser"
+    },
+    {
+      "gas": "GAS III, TR s. 268, PDF s. 290",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Risâle fi’n-nisyân · el-Bugye · Kitâbü’l-Ahcâr · K. el-ʿUdde li-ṭûli'l-müdde · Kūtü’l-mukīm · Risâle fi’n-nefs ve zikri ihtilâfi’l-evâil fîhâ · et-Tehazzür min ihrâci’d-dem min gayri hâcet · Risâle fi’z-zükâm · Risâle fi’n-nevm ve’l-yakaza · Mücerrebât fi’t-tıbb · Nasâihu’l-ebrâr · el-Muhteberât · İstihâne bi’l-mevt · Fi’l-mak‘ade ve evcâihâ · el-Mükellel fi’l-edeb · el-Bülga fî hıfzı’s-sıhha · Makāle fi’l-hammâmât · et-Ta‘rîf bi-sahîhi’t-târîh · Ahbârü’d-devle · el-Fusûl fî sâiri’l-ulûm ve’l-belâgāt · Afrika tarihine biyografik kaynak sağlaması"
+    },
+    {
+      "gas": "GAS XIV, TR s. 331, PDF s. 347",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr · Acâibü’l-büldân · Mısır’daki salgınların bölgesel açıklaması"
+    },
+    {
+      "gas": "GAS VII, TR s. 340, PDF s. 360",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Kitâbü’l-Cüzâm · Kitâbü’l-Yerekān · el-Fusûl fî usûli’t-tıb · Kitâbü’l-İstiskā · Kitâbü’s-Semâim · Kitâbü’l-Edhân · Kitâbü’l-Bedî‘ · Kitâbü’l-Et‘ime"
+    },
+    {
+      "gas": "GAS III, PDF s. 287",
+      "bolum": "Biyografi, eser ve katkı tanıkları",
+      "icerik": "Biyografi"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "var",
+      "ozet": "el-İ‘timâd fi’l-edviyeti’l-müfrede, Zâdü’l-müsâfir ve kūtü’l-hâdır, Basit ilaç bilgisinin düzenlenmesi, Ṭıbbü'l-fukarâ' ve'l-mesâkîn, K. Ebdâli'l-'akākir, K. el-Mi de, R. fî Siyâseti'ş-şıbyân ve tedbîrihim, K. fi Fünûni ṭ-ṭîb ve'l-'ttr, Kitâbü’l-Havâs, Farklı okuyucular için tıp kitapları, Risâle fi’n-nisyân, el-Bugye, Kitâbü’l-Ahcâr, K. el-ʿUdde li-ṭûli'l-müdde, Kūtü’l-mukīm, Risâle fi’n-nefs ve zikri ihtilâfi’l-evâil fîhâ, et-Tehazzür min ihrâci’d-dem min gayri hâcet, Risâle fi’z-zükâm, Risâle fi’n-nevm ve’l-yakaza, Mücerrebât fi’t-tıbb, Nasâihu’l-ebrâr, el-Muhteberât, İstihâne bi’l-mevt, Fi’l-mak‘ade ve evcâihâ, el-Mükellel fi’l-edeb, el-Bülga fî hıfzı’s-sıhha, Makāle fi’l-hammâmât, et-Ta‘rîf bi-sahîhi’t-târîh, Ahbârü’d-devle, el-Fusûl fî sâiri’l-ulûm ve’l-belâgāt, Afrika tarihine biyografik kaynak sağlaması, Biyografi"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Kitâbü’l-Cüzâm, Kitâbü’l-Yerekān, el-Fusûl fî usûli’t-tıb, Kitâbü’l-İstiskā, Kitâbü’s-Semâim, Kitâbü’l-Edhân, Kitâbü’l-Bedî‘, Kitâbü’l-Et‘ime"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "Ṭıbbü l-meşâyih ve hıfzu şıhhatihim, Maḳâle fi'ṭ-Ṭuhâl, K. fî Ekâvîli Câlînûs fi'l-haṣâi'l-mütevellid ve'l-mesâne, K. ʿAlâ re'yi İbukrâṭ ve-Câlînûs fi's-su'âl ve-esbâbihî ve-ṭarâ' iki ʿilâcihî, K. el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ, Benzer nedenli hastalıklarda ayırıcı tanı, Çocuk sağlığı üzerine müstakil eser, Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr, Acâibü’l-büldân, Mısır’daki salgınların bölgesel açıklaması"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "—",
+      "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
+    }
+  ]
+}

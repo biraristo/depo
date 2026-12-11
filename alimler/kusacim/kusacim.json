@@ -1,0 +1,1199 @@
+{
+  "id": "kusacim",
+  "ad_kisa": "Küşâcim",
+  "ad_tam": "Ebü'l-Feth Mahmûd (b. Muhammed) b. el-Hüseyn b. es-Sindî (= Şâhek, ya da b. Şâhek) Küşâcim",
+  "arapca_ad": "أبو الفتح محمود (بن محمد) بن الحسين بن السندي كشاجم",
+  "lakaplar": [
+    "Küşâcim",
+    "İbn es-Sindî (= Şâhek ya da b. Şâhek)",
+    "Seyfüddevle'nin Aşçısı ve Nedîmi",
+    "Sekreter (Kâtip), Şair ve Musâhip"
+  ],
+  "bati_adlari": [
+    "Kušāğim (Alma Giese, GAS II, 500)",
+    "Kusağim (GAS IX, 294; XVI, 405)",
+    "Küşâcim"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "4./10. Yüzyıl Abbâsî ve Hamdânî (Seyfüddevle) Dönemi",
+  "yuzyil_hicri": 4,
+  "dogum": "GAS'ta doğum yılı belirtilmemiştir; Filistin'de er-Remle'de büyüdüğü ve 304/916 yılında Halep'te hadis ve fıkıh okuduğu kaydedilir (GAS II, 499–500)",
+  "vefat": "350/961 veya 360/971 (GAS II, 499–500'de 350/961 ileri sürülmekle birlikte 360/971 yılında ölmüş olmasının daha muhtemel olduğu belirtilir; GAS III, 378'de '360/960 ve 360/970 arasında', GAS XVI, 405'te '350/961 veya 360/971' kayıtlıdır)",
+  "sehirler": [
+    "er-Remle",
+    "Halep",
+    "Kudüs",
+    "Şam",
+    "Bağdat",
+    "Mısır"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "er-Remle",
+        "bolge": "Filistin",
+        "rol": "Büyüdüğü ve ilk yetişme çağını geçirdiği şehir ('Kendisi er-Remle'de, Filistin'de büyüdü'; genel olarak Suriye ve Filistin'de yaşamıştır)",
+        "donem": "3./9. yüzyıl sonu – 4./10. yüzyıl başı",
+        "gas": "GAS II, 499; XVI, 405"
+      },
+      {
+        "sehir": "Halep",
+        "bolge": "Suriye",
+        "rol": "Erken bir dönemde yerleştiği, 304/916 yılında hadis ve fıkıh okuduğu ve Seyfüddevle'nin (yönetimi 333/945–356/967) aşçısı ve nedîmi olarak kariyerinin doruk noktasına ulaştığı ana faaliyet merkezi",
+        "donem": "304/916'dan itibaren; Seyfüddevle devri (333/945–356/967)",
+        "gas": "GAS II, 499–500; XVI, 405 (İçindekiler TR 380: Suriye)"
+      },
+      {
+        "sehir": "Kudüs",
+        "bolge": "Filistin",
+        "rol": "Sık sık yaptığı seyahatlerin kendisini götürdüğü şehirlerden biri",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS II, 499"
+      },
+      {
+        "sehir": "Şam",
+        "bolge": "Suriye",
+        "rol": "Sık sık yaptığı seyahatlerin kendisini götürdüğü şehirlerden biri",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS II, 499"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Ailesinin göç ettiği Irak bölgesinde bulunan ve sık sık yaptığı seyahatlerin kendisini götürdüğü merkez",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS II, 499; XVI, 405"
+      },
+      {
+        "sehir": "Mısır",
+        "bolge": "Mısır",
+        "rol": "Birçok kez seyahat ettiği bölge (örneğin 339/950 yılında Mısır'a gittiği belgelenmiştir; GAS'ta şehir adı verilmeden yalnızca 'Mısır' kaydedilir)",
+        "donem": "4./10. yüzyıl (örn. 339/950)",
+        "gas": "GAS II, 499"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "er-Remle",
+        "bolge": "Filistin",
+        "aciklama": "Irak'a göç etmiş Hintli-İranlı bir ailenin soyundan gelen Küşâcim'in Filistin'de büyüdüğü ilk merkez (GAS'ta doğum yeri açıkça belirtilmez)",
+        "gas": "GAS II, 499; XVI, 405"
+      },
+      {
+        "sira": 2,
+        "sehir": "Halep",
+        "bolge": "Suriye",
+        "aciklama": "Erken bir dönemde yerleştiği ve burada 304/916 yılında hadis ve fıkıh okuduğu şehir",
+        "gas": "GAS II, 499–500"
+      },
+      {
+        "sira": 3,
+        "sehir": "Kudüs",
+        "bolge": "Filistin",
+        "aciklama": "Sık sık yaptığı seyahatlerin götürdüğü Filistin merkezi",
+        "gas": "GAS II, 499"
+      },
+      {
+        "sira": 4,
+        "sehir": "Şam",
+        "bolge": "Suriye",
+        "aciklama": "Sık sık yaptığı seyahatlerin götürdüğü Suriye merkezi",
+        "gas": "GAS II, 499"
+      },
+      {
+        "sira": 5,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Sık sık yaptığı seyahatlerin götürdüğü Abbâsî başkenti",
+        "gas": "GAS II, 499"
+      },
+      {
+        "sira": 6,
+        "sehir": "Mısır",
+        "bolge": "Mısır",
+        "aciklama": "Birçok kez gittiği yer; örneğin 339/950 yılında Mısır'a yaptığı seyahat GAS'ta tarihlenerek kaydedilmiştir",
+        "gas": "GAS II, 499"
+      },
+      {
+        "sira": 7,
+        "sehir": "Halep",
+        "bolge": "Suriye",
+        "aciklama": "Seyfüddevle'nin (yönetimi 333/945–356/967) aşçısı ve nedîmi olarak kariyerinin doruk noktasına ulaştığı Hamdânî saray merkezi (GAS'ta ölüm yeri belirtilmez)",
+        "gas": "GAS II, 500; XVI, 405"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Şiir & Betimleyici Edebiyat (Vasf)",
+    "Edebî Nesir & İnşâ (Kâtiplik)",
+    "Nedîmlik & Âdâb-ı Muâşeret",
+    "Avcılık, Şahincilik & Doğancılık",
+    "Zooloji & Veterinerlik (Hipoloji)",
+    "Yemek Sanatı (Aşçılık)",
+    "Müzik",
+    "Astronomi, Matematik & Tıp (İlgi Alanları)"
+  ],
+  "epigraf_ozet": "Irak'a göç eden Hintli-İranlı bir aileden gelip Filistin'de er-Remle'de büyüyen, Halep'te Seyfüddevle'nin aşçısı ve nedîmi olarak kariyerinin zirvesine ulaşan 4./10. yüzyıl şairi, münşîsi ve polimatı; betimleyici Abbâsî şiiri (*vaṣf*) ve nedîmlik edebiyatının (*K. Edebi'n-nedîm*) önde gelen temsilcisi olmasının yanı sıra 18 hayvan türünü tasvir edip [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'yi tenkit ettiği *K. el-Meşâyid ve'l-metârid* ve atlar ile şahinlere dair *K. en-Nüzeh* eserleriyle İslam avcılık, şahincilik ve zooloji literatürünün başlıca müelliflerinden biridir.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `kusacim` ham ve temiz tarama dosyalarındaki metin ve dizin verilerine dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyatta Küşâcim'in er-Remle'de büyüdüğü belirtilmekle birlikte doğum yeri, doğum tarihi ve ölüm yeri açıkça zikredilmediğinden `cografya_ve_rota` şemasında `dogum_yeri` ve `olum_yeri` `null` bırakılmıştır. GAS II, 499–500 (PDF=506–507) ile XVI, 405–406'daki (PDF=389–390) metinlerin tamamı okunmuş; temiz özet dosyasında `[...]` ile kısaltılan GAS II, 500 maddesindeki 3., 4. ve 5. eserler (`K. el-Meşâyid ve'l-meṭârid`, `K. en-Nüzeh`, `et-Tardiyyât fi'l-kaṣâ'id ve'l-eş‘âr`, `Ḫaṣâ'iṣu'ṭ-ṭarab`) ile GAS XVI, 405–406 maddesi ham tarama dosyası ve dizin kayıtlarından eksiksiz olarak derlenmiştir. GAS II, PDF=506'nın üst kısmında yer alan bir önceki şair (el-Ve'vâ' ed-Dımaşkî, krş. GAS IX, 294) ve sonraki maddelerdeki eş-Şanevberî (II, 501–502), en-Nâşî (II, 565–566), es-Serî er-Reffâ’ (II, 626–627) ile Küşâcim'in iki oğlu (Ebü'l-Ferec b. Küşâcim ve Ebû Nasr b. Ebi'l-Feth Küşâcim) `adas_uyarisi` bölümünde açıkça ayrıştırılmıştır.",
+  "adas_uyarisi": [
+    {
+      "id": "ebul-ferec-b-kusacim",
+      "ad": "Ebü'l-Ferec b. Küşâcim (Oğlu ve Dîvân Râvîsi)",
+      "not": "Şair Küşâcim'in oğullarından biridir; babasının Dîvân'ını düzenleyen Ebû Bekr Muhammed b. Abdullâh el-Hamdûnî, Ebü'l-Ferec b. Küşâcim'in rivayetinden bazı eklentileri dîvâna dahil etmiştir (Habîb Zeyyât, Meşrik 35/1941/182 vd.; Hayriyye M. Mahfûz, Dîvân, giriş s. 6). GAS II Dizininde (TR 718) s. 500 kaydıyla geçer.",
+      "gas": "GAS II, 500 (TR İndeks 718)"
+    },
+    {
+      "id": "ebu-nasr-b-ebil-feth-kusacim",
+      "ad": "Ebû Nasr b. Ebi'l-Feth Küşâcim (Şair Oğlu)",
+      "not": "Küşâcim'in şair olan oğludur; es-Se‘âlibî'nin Yetîmetü'd-dehr (I, 301–305) adlı eserinde ele alınır ve GAS II Dizininde (TR 599) s. 501 kaydıyla babasından ayrı listelenir.",
+      "gas": "GAS II, 501 (TR İndeks 599)"
+    },
+    {
+      "id": "el-veva-ed-dimaski",
+      "ad": "el-Ve'vâ' ed-Dımaşkî (Önceki Şair Maddesi, GAS II, 498–499)",
+      "not": "GAS II taramasında PDF=506'nın üst yarısında yer alan Necef (Sâdık Kemmûne ve Muhammed es-Semâvî), er-Riyâd, Escurial 369/4, Leningrad As. Mus. 50 & 78, Yale L-24, Berlin 7588/2 yazmaları ile I. Kračkovskij (1914) ve Sâmî ed-Dehhân (1950) neşirleri Küşâcim'den hemen önceki şair maddesinin (GAS IX, 294'te doğrulandığı üzere el-Ve'vâ' ed-Dımaşkî, GAS II, 498–499) devamıdır; Küşâcim'e ait değildir.",
+      "gas": "GAS II, PDF=506 (499 üstü); IX, 294"
+    },
+    {
+      "id": "es-sanevberi",
+      "ad": "eş-Şanevberî (Ebû Bekr Ahmed b. Muhammed, ö. 334/945)",
+      "not": "GAS II, 501–502'de (PDF=508) Küşâcim'den hemen sonra gelen şairdir. Küşâcim ile yakın arkadaştı ve Seyfüddevle'nin Musul ve Halep'teki kütüphanecisiydi; ancak Kalküta As. Soc. Pa 15 yazması, er-Ravdiyyât (1932) ve İhsân Abbâs (1970) Dîvân neşri Küşâcim'e değil eş-Şanevberî'ye aittir.",
+      "gas": "GAS II, 501–502 (PDF=508)"
+    },
+    {
+      "id": "el-halidiyyan",
+      "ad": "el-Hâlidiyyân (el-Hâlidî Kardeşler — Dîvân Karışması)",
+      "not": "Küşâcim'in yandaşı ve taklitçisi olan es-Serî er-Reffâ’nın, Küşâcim'in dîvânından yaptığı el yazısı kopyaları daha iyi satabilmek için el-Hâlidiyyân kardeşlerin en iyi şiirlerinden birkaçını araya eklediği ileri sürülmüştür (Yetîme II, 118; İbn Hallikân I, 252).",
+      "gas": "GAS II, 500, 626"
+    },
+    {
+      "id": "kuseyyir-azze",
+      "ad": "Küşeyyir Azze b. Abdurrahmân b. el-Esved",
+      "not": "Alfabetik dizin sayfalarında (GAS II TR 732; XVII TR 344) Küşâcim ile yan yana yer alan farklı dönem şairidir; isim başlangıcı benzerliği dışında Küşâcim ile bir ilgisi yoktur.",
+      "gas": "GAS II, 408–409 (TR İndeks 732); XVI, 281, 303; XVII, TR 344"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Dîvân ve Betimleyici Şiir (*Vasf*)",
+      "deger": "14 Yazma / Seçki",
+      "ozet": "Ebû Bekr el-Hamdûnî tarafından konusal ve alfabetik olarak düzenlenen *Dîvân*'ı İstanbul, Kahire, Halep, Leiden, Leningrad, Princeton, Londra, Yale ve Berlin yazmalarında korunmuş; Abbâsî betimleyici şiirinin (*vaṣf*) başlıca örneklerinden biri olmuştur.",
+      "gas": "GAS II, 500; IX, 294; XVI, 405–406"
+    },
+    {
+      "baslik": "Avcılık, Şahincilik ve Zooloji (*K. el-Meşâyid ve'l-metârid*)",
+      "deger": "18 Hayvan Tasviri",
+      "ozet": "Avcılık ve doğancılık literatürünün temel eserlerinden biri olup zooloji kısmında köpekten çitaya, deve kuşundan kertenkeleye 18 hayvan türünü tasvir eder ve [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'yi tenkit eder.",
+      "gas": "GAS I, 375; II, 500, 565; III, 368, 378; XVI, 406"
+    },
+    {
+      "baslik": "Hipoloji & Veterinerlik (*K. en-Nüzeh* / *K. el-Baytara*)",
+      "deger": "2 Müstakil Risâle",
+      "ozet": "Esasen atlara hasredilen *K. en-Nüzeh*, D. Möller'in tespitine göre bir atlar ve bir şahinler kitabının meçhul bir kâtip tarafından *K. el-Baytara* adıyla birleştirilmesinden oluşur.",
+      "gas": "GAS II, 500; III, 378"
+    },
+    {
+      "baslik": "Nedîmlik, İnşâ, Mutfak ve Müzik Eserleri",
+      "deger": "5 Kültür & Saray Kitabı",
+      "ozet": "*K. Edebi'n-nedîm*, *K. er-Resâ'il*, el-Kalkaşendî'nin mülkiyetindeki *Kenzü'l-küttâb*, yemek sanatına dair *K. et-Tabîh* ve müzik üzerine *Hasâ'isu't-tarab* ile saray kültürünün çok yönlü literatürünü üretmiştir.",
+      "gas": "GAS II, 500–501; XVI, 405; XVII, TR 137, 308, 417, 437"
+    }
+  ],
+  "biyografi": [
+    "Ebü'l-Feth Mahmûd (b. Muhammed) b. el-Hüseyn b. es-Sindî (= Şâhek, ya da b. Şâhek) Küşâcim, Irak'a göç etmiş olan Hintli-İranlı (Hintli-Farslı) bir ailenin soyundandı (GAS II, 499; XVI, 405). GAS'ta doğum yılı ve doğum yeri açıkça belirtilmez; ancak kendisinin Filistin'deki er-Remle'de büyüdüğü ve genel olarak Suriye ile Filistin'de yaşadığı kaydedilir (GAS II, 499; XVI, 405). Hayatının gidişatı içinde sekreter (kâtip), şair ve nedîm (musâhip) olarak temayüz etti (GAS II, 499; XVI, 405).",
+    "Gençlik ve olgunluk dönemlerinde yaptığı sık sık seyahatler Küşâcim'i Kudüs'e, Şam'a, Bağdat'a ve birçok kez Mısır'a — örneğin 339/950 yılında — götürdü (GAS II, 499). Bununla birlikte erken bir dönemde Halep'e yerleştiği anlaşılır; burada 304/916 yılında hadis ve fıkıh okudu (GAS II, 499–500). Kariyerinin doruk noktasına ise Hamdânî emîri Seyfüddevle'nin (yönetimi 333/945–356/967) aşçısı ve nedîmi olarak ulaştı (GAS II, 500). Halep'te Seyfüddevle'nin kütüphanecisi olarak yaşayan şair eş-Şanevberî (ö. 334/945) ile yakın arkadaştı (GAS II, 501–502).",
+    "Küşâcim'in ilgi alanları yalnızca şiir ve inşâ ile sınırlı kalmamış; GAS II, 499'da astronomi, yemek sanatı ve müzikle ilgilendiği, ayrıca tıpla da uğraştığının söylendiği kaydedilirken, GAS XVI, 405'te ilgi alanları şiirin dışında nesir, müzik, tıp, matematik, aşçılık sanatı ve doğancılık olarak sayılır (GAS II, 499; XVI, 405). Şâbüştî (*Diyârât*, s. 167) onun 'çok sayıda kitapları' bulunduğunu belirtir (GAS II, 500). Şiir ve nesir rivayetinde ailesi de rol oynamış, oğullarından Ebü'l-Ferec b. Küşâcim dîvânının rivayetine eklentiler aktarmış, diğer oğlu Ebû Nasr b. Ebi'l-Feth Küşâcim ise bizzat şair olarak *Yetîmetü'd-dehr*'de (I, 301–305) anılmıştır (GAS II, 500–501).",
+    "Vefat tarihi konusunda kaynaklarda iki rivayet yer alır: 350/961 yılında öldüğü ileri sürülmekteyse de Fuat Sezgin, Muhammed Es‘ad Tales'in araştırmasına (*el-Hayâtü'l-ictimâ‘iyye fi'l-karneyni's-sâlis ve'r-râbi‘*, *MM‘I‘I* 2/1952, s. 289–297) dayanarak 360/971 yılında ölmüş olmasının daha muhtemel olduğunu belirtir (GAS II, 499–500). GAS XVI, 405'te de '350/961 veya 360/971 yılında ölmüştür', GAS III, 378'de ise 'ö. 360/960 ve 360/970 arasında' ifadesi yer alır (GAS III, 378; XVI, 405). Hayatı ve eserleri [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 139, 168), [[el-mesudi|el-Mes‘ûdî]] (*Mürûc* VIII, 318), eş-Şâbüştî (*Diyârât* 167–170) ve İbnü'l-‘İmâd (*Şezerât* III, 37–38) gibi klasik kaynaklarda belgelenmiştir (GAS II, 500)."
+  ],
+  "ilmi_sahsiyet": [
+    "Fuat Sezgin'in külliyattaki üç ayrı ciltte (Cilt II Şiir, Cilt III Zooloji-Veterinerlik ve Cilt XVI Edebî Nesir) müstakil maddeler hâlinde sunduğu Küşâcim portresi, 4./10. yüzyıl Suriye-Filistin ve Hamdânî saray muhitinin çok yönlü edîb-polimat tipini yansıtır (GAS II, 499–501; III, 378; XVI, 405–406). Sezgin onu Cilt XVI İçindekiler bölümünde edebî nesrin Suriye kolu içinde konumlandırırken, 'saygın bir şair' olmasının yanında kâtip ve musâhip kimliğine ve nesir, müzik, tıp, matematik, aşçılık sanatı ile doğancılık alanlarındaki geniş ilgi yelpazesine dikkat çeker (GAS XVI, 405, TR 380).",
+    "Edebiyat sahasında Küşâcim'in şairlik kimliği, özellikle Abbâsî dönemi betimleyici şiir (*vaṣf*) geleneği içinde öne çıkar; bu yönü Alma Giese'nin doktora tezi (*Waṣf bei Kušāğim. Eine Studie zur beschreibenden Dichtkunst der Abbasidenzeit*, 1981) ve ‘İsâm Abdül‘alî'nin çalışmasıyla (*el-Vaṣf fî şi‘ri Küşâcim*, 1980/1981) müstakil olarak incelenmiştir (GAS IX, 294; XVI, 405–406). Şiirleri İbnü'n-Nedîm döneminde 100 varaklık bir dîvân hâlindeyken, 4./10. yüzyılda el-Hamdûnî tarafından konusal ve alfabetik olarak tertip edilerek günümüze ulaşmıştır (GAS II, 500).",
+    "Tabiat bilimleri ve avcılık literatürü bakımından Küşâcim, sırf edebî malzeme aktaran bir şair değil, önceki otoriteleri eleştirel gözle okuyan ve zoolojik gözlemleri sistematik biçimde tasvir eden bir müelliftir (GAS III, 368, 378). *K. el-Meşâyid ve'l-metârid* adlı eserinde [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr* kitabını tenkit etmesi (GAS III, 368) ve eserin zooloji bölümünde köpekten geyiğe, çitadan karakulağa, deve kuşundan kertenkeleye dek on sekiz farklı hayvanı tasvir etmesi (GAS III, 378), onun doğancılık, avcılık ve hayvan bilimi alanındaki özgün yerini gösterir."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Şiir Dîvânı, Betimleyici Şiir (*Vasf*) ve Dîvânın Rivayet Tarihi",
+      "alt_baslik": "el-Hamdûnî Tertibi, Ebü'l-Ferec Eklentileri ve es-Serî er-Reffâ’ Müdahalesi",
+      "alan": "Şiir & Edebiyat",
+      "metin": "Küşâcim, Hamdânî saray çevresinin en saygın şairlerinden biri olup [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 168) tarafından 100 varak tuttuğu bildirilen bir *Dîvân* bırakmıştır (GAS II, 500; XVI, 405). Günümüze ulaşan metin, Ebû Bekr Muhammed b. Abdullâh el-Hamdûnî (4./10. yy.) tarafından konusal bölümleme ve alfabetik düzen içinde tertip edilmiş, şairin oğullarından Ebü'l-Ferec b. Küşâcim'in rivayetinden bazı eklentiler de bu derlemeye dahil edilmiştir (GAS II, 500). Şiirinde özellikle betimleyici sanat (*vaṣf*) öne çıkmış; bu özellik Alma Giese (1981) ve ‘İsâm Abdül‘alî (1980/1981) tarafından Abbâsî betimleyici şiiri çerçevesinde incelenmiştir (GAS IX, 294; XVI, 405–406). Ayrıca *ed-Dürrü'l-ferîd*'de çok sayıda beyti muhafaza edilmiştir (GAS II, 500).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "Veliyeddin 2592, Köprülü 1261; Kahire Dâr edeb 597, 15989 z, edeb 4579, edeb 79 m; Halep Yûsuf Bahhâş; Leiden Or. 720; Leningrad Or. Ins. B 89; Garrett 23; Brit. Mus. Add. 19538; Yale L-347; Berlin 7584 & 8483/21; ed-Dürrü'l-ferîd; Beyrut 1313 ve Hayriyye M. Mahfûz (Bağdat 1970) neşirleri; İhsân Abbâs (1976) ilaveleri (GAS II, 500; IX, 294; XVI, 405).",
+      "onculler": "Abbâsî betimleyici şiir geleneği ve Seyfüddevle çevresindeki Halep edebî muhiti; yakın arkadaşı eş-Şanevberî (GAS II, 501–502; XVI, 405).",
+      "ihtiyat_kaydi": "Küşâcim'in yandaşı ve taklitçisi olan şair [[es-seri-er-reffa|es-Serî er-Reffâ’]]'nın, dîvânın yazmalarını toplayıp kopyalayarak ticaretini yaptığı ve satış kazancını artırmak için el-Hâlidiyyân kardeşlerin en iyi şiirlerinden birkaçını araya eklediği ileri sürülmüş, [[es-sealibi|es-Se‘âlibî]] de (*Yetîme* II, 118) bu tür suretleri gördüğünü bildirmiştir (GAS II, 500, 626). Kahire Dâr edeb 4579 yazmasının ise başlangıcı bozuktur (GAS II, 500).",
+      "sonraki_etki": "14 farklı yazma ve seçki nüshasında İstanbul'dan Princeton'a, Leningrad'dan Londra'ya kadar yayılmış; [[es-seri-er-reffa|es-Serî er-Reffâ’]] onu taklit etmiş; modern dönemde Beyrut (1313), Hayriyye M. Mahfûz (1970) ve İhsân Abbâs (1976) yayınlarıyla yeniden değerlendirilmiştir (GAS II, 500; IX, 294; XVI, 405).",
+      "gas": "GAS II, 500, 626; IX, 294; XVI, 405–406; XVII, TR 353"
+    },
+    {
+      "no": 2,
+      "baslik": "Avcılık, Doğancılık ve Karşılaştırmalı Zooloji (*K. el-Meşâyid ve'l-metârid*)",
+      "alt_baslik": "18 Hayvan Türünün Tasviri, Ebû Hâtim es-Sicistânî Tenkidi ve Tarihî-Edebî İktibaslar",
+      "alan": "Zooloji, Avcılık & Şahincilik",
+      "metin": "Küşâcim'in *K. el-Meşâyid ve'l-metârid* adlı eseri, Arap-İslam avcılık ve şahincilik literatürünün günümüze ulaşan temel metinlerinden biridir (GAS II, 500; III, 378; XVI, 406). Ağırlıklı olarak avcılık konularını inceleyen eserin zoolojiye ilişkin bölümünde D. Möller'in (*Falknereiliteratur*, s. 70–72) tespitine göre şu hayvanlar tasvir edilir: köpek, geyik, tavşan, tilki, yaban eşeği, yabani boğa, çita, ceylanlar, leopar, sırtlanlar, yaban domuzu, yabani kediler, ayı, deve kuşu, akbaba, karakulak, gelincik, kertenkele ve benzeri türler (GAS III, 378). Eser aynı zamanda önceki zooloji literatürüne eleştirel bir yaklaşım içerir: [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr* adlı kitabı bu eserde tenkit edilmiştir (GAS III, 368). Ayrıca metin içerisinde Ebû Ahmed Yahyâ b. Alî b. Yahyâ b. Ebû Mansûr el-Müneccim (s. 174) hakkında biyografik bilgi ve en-Nâşî'nin *Nazmü'n-nesebi'ş-şerîfi'n-nebevî* şiirinden fragmanlar muhafaza edilmiştir (GAS I, 375; II, 565).",
+      "dayanak_turu": "Yazma, Neşir & İnceleme",
+      "dayanak": "Tahran Meclis 294 yazması (144 ve devamı, H. 617); Muhammed Es‘ad Talas neşri (Bağdat 1954; R. Sellheim incelemesi, Oriens 9/1956/156–158); İsrâ’îl Ebû Zü'eyb (RAAD 18/1943/210–222); D. Möller, Falknereiliteratur, s. 59, 65, 70–72 (GAS I, 375; II, 500, 565; III, 368, 378; XVI, 406).",
+      "onculler": "[[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr*'i ve erken Abbâsî dönemi avcılık-şahincilik geleneği (GAS III, 368, 378).",
+      "ihtiyat_kaydi": "GAS II, 565'te en-Nâşî'nin *Nazmü'n-nesebi'ş-şerîfi'n-nebevî* fragmanlarının aktarıldığı kaynaklar arasında *Küşâcim, Meşâyid* ve *a. mlf., Beyzere* zikredilirken, Sezgin bu şiirin en-Nâşî el-Ekber ile en-Nâşî el-Asgar arasında karıştırılmış olmasının olanaksız olmadığını kaydeder (GAS II, 565).",
+      "sonraki_etki": "[[ibn-ebid-dunya|İbn Ebî'd-Dünyâ]] dışındaki erken dönem kaynaklar arasında Yahyâ b. Alî el-Müneccim biyografisi için referans kaynağı olmuş (GAS I, 375); modern araştırmalarda D. Möller'in şahincilik literatürü incelemesinde (1965) ve Es‘ad Talas'ın 1954 neşrinde ana metin olarak incelenmiştir (GAS III, 368, 378; XVI, 406).",
+      "gas": "GAS I, 375; II, 500, 565; III, 368, 378; XVI, 406; XVII, TR 410"
+    },
+    {
+      "no": 3,
+      "baslik": "Hipoloji, Şahincilik ve Veterinerlik Mecmuası (*K. en-Nüzeh* ve *K. el-Baytara*)",
+      "alt_baslik": "Atlar ve Şahinler Risâlelerinin Kâtip Tarafından Birleştirilmesi",
+      "alan": "Veterinerlik & Hipoloji",
+      "metin": "GAS II, 500'de günümüze ulaştığı belirtilen *K. en-Nüzeh*, GAS III, 378'deki Zooloji–Veterinerlik bölümünde esasen atlara hasredilmiş bir eser olarak incelenir (GAS II, 500; III, 378). D. Möller'in (*Falknereiliteratur*, s. 61) filolojik tespitine göre bu eser gerçekte müstakil iki risâleden — yani bir atlar ve bir de şahinler kitabından — meydana gelir; meçhul bir kâtip bunları *K. el-Baytara* (veterinerlik kitabı) adı altında bir araya getirmiştir (GAS III, 378). İlk risalenin başlık sayfası kaybolduktan sonra, kitabın başına ikinci kısmın başlık sayfası yerleştirilmiş ve bu ikinci kısma kâtip tarafından *K. en-Nüzeh* başlığı verilmiştir (GAS III, 378). Ayrıca GAS II, 565'te en-Nâşî'nin şiir fragmanlarının aktarıldığı ikinci bir kaynak olarak Küşâcim'in *Beyzere* (şahincilik/doğancılık) eseri anılmaktadır (GAS II, 565).",
+      "dayanak_turu": "İnceleme & Dizin Kaydı",
+      "dayanak": "D. Möller, Falknereiliteratur, s. 61; GAS II, 500, 565; GAS III, 378 ve Cilt III Kitap İsimleri İndeksi (TR 399, 421) (GAS II, 500, 565; III, 378).",
+      "onculler": "Arap hipoloji (atçılık), baytara (veterinerlik) ve doğancılık (*beyzere*) literatürü (GAS III, 378).",
+      "ihtiyat_kaydi": "GAS II, 500'de *K. en-Nüzeh*'in günümüze ulaştığı belirtilmekle birlikte ayrıca bir yazma kütüphane numarası verilmemiştir; eserin *K. el-Baytara* ve iki ayrı risâle (atlar + şahinler) şeklindeki terkibi D. Möller'in (s. 61) analizine dayanmaktadır. GAS II, 565'teki `a. mlf., Beyzere` kaydının bu şahinler risalesiyle veya *K. el-Meşâyid* ile ilişkisi metinde ayrıca açıklanmamıştır (GAS II, 565; III, 378).",
+      "sonraki_etki": "GAS III Kitap İsimleri Dizininde Küşâcim adına hem *K. el-Baytara* (s. 378; TR 399) hem *K. en-Nüzeh* (s. 378; TR 421) ayrı başlıklarla tescil edilerek veterinerlik ve doğancılık literatürü tarihine girmiştir.",
+      "gas": "GAS II, 500, 565; III, 378 (TR İndeks 399, 421)"
+    },
+    {
+      "no": 4,
+      "baslik": "Nedîmlik Kültürü, İnşâ ve Kâtiplik Literatürü (*K. Edebi'n-nedîm*, *K. er-Resâ'il*, *Kenzü'l-küttâb*)",
+      "alt_baslik": "Suriye İnşâ ve Musâhabe Geleneği ve el-Kalkaşendî'deki Alıntılar",
+      "alan": "Edebî Nesir & İnşâ",
+      "metin": "Küşâcim, GAS XVI İçindekiler bölümünde edebî nesrin Suriye muhiti yazarları arasında yer alır ve kâtip ile musâhip kimliğiyle öne çıkar (GAS II, 499; XVI, 405, TR 380). Bu alandaki üç temel eseri onun bürokratik inşâ ve saray musâhabeti birikimini ortaya koyar: (1) *K. Edebi'n-nedîm* (İskenderiye 1329 baskısında *Edebü'n-nüdemâ' ve letâ'ifü'z-zurefâ'* adıyla), Paris 3301 ve Berlin or. oct. 1094 yazmalarıyla günümüze ulaşmış ve Bûlâk 1298 ile İskenderiye 1329'da basılmıştır; (2) *K. er-Resâ'il*, [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 139) tarafından kaydedilmiştir; (3) *Kenzü'l-küttâb* ise 8./14.–9./15. yüzyılda [[el-kalkasendi|el-Kalkaşendî]]'nin mülkiyetinde hâlâ bulunuyordu ve *Subhu'l-a‘şâ*'da (I, 154, 162, 163) alıntılanmıştır (GAS II, 500–501).",
+      "dayanak_turu": "Yazma, Neşir & İktibas",
+      "dayanak": "Paris 3301 (77 vr., H. 8. yy., Vajda 244), Berlin or. oct. 1094; Bûlâk 1298 ve İskenderiye 1329 baskıları (Müşâr, Fihrist 34); İbnü'n-Nedîm 139; el-Kalkaşendî, Subhu'l-a‘şâ I, 154, 162, 163; H. Mahfûz, Dîvân, giriş s. 4; GAS XVII İndeks TR 308, 417, 437 (GAS II, 500–501; XVI, 405).",
+      "onculler": "Abbâsî dönemi kâtiplik (küttâb) ve saray nedîmliği (*münâdeme*) geleneği (GAS II, 499–501; XVI, 405).",
+      "ihtiyat_kaydi": "*K. er-Resâ'il* yalnızca İbnü'n-Nedîm'in (s. 139) kaydıyla bilinmektedir; *Kenzü'l-küttâb* ise el-Kalkaşendî'nin mülkiyetinde bulunmasına karşın GAS'ta günümüze ulaşan bir yazması gösterilmemiştir. Tarama dosyasında GAS XVI, 405 metninin yalnızca Dîvân, Meşâyid ve giriş paragrafı yer aldığından, *Edebü'n-nedîm*, *K. er-Resâ'il* ve *Kenzü'l-küttâb*'ın XVI, 405'teki varlığı GAS XVII dizininden (TR 308, 417, 437) teyit edilmektedir.",
+      "sonraki_etki": "*K. Edebi'n-nedîm* modern matbaa döneminde Bûlâk (1298) ve İskenderiye'de (1329) iki kez neşredilmiş; *Kenzü'l-küttâb* ise Memlük dönemi inşâ ansiklopedisi *Subhu'l-a‘şâ*'da doğrudan kaynak olarak kullanılmıştır (GAS II, 500–501).",
+      "gas": "GAS II, 500–501; XVI, 405 (GAS XVII, TR 308, 417, 437)"
+    },
+    {
+      "no": 5,
+      "baslik": "Yemek Sanatı, Müzik, Av Şiiri ve Çok Yönlü İlmî İlgi Alanları",
+      "alt_baslik": "*K. et-Tabîh*, *Hasâ'isu't-tarab*, *et-Tardiyyât* ve Astronomi–Matematik–Tıp İlgisi",
+      "alan": "Kültür Tarihi, Müzik & Bilimler",
+      "metin": "Seyfüddevle'nin aşçısı olarak da görev yapan Küşâcim, yemek sanatına dair *K. et-Tabîh* (*Keşfü'z-zunûn* 1432'de *K. eş-Şobîh* adıyla kayıtlı), müzik ve tarab üzerine *Hasâ'isu't-tarab* (*Keşfü'z-zunûn* 705) ve av şiirleri üzerine *et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr* (*Keşfü'z-zunûn* 1110) başlıklı eserler kaleme almıştır (GAS II, 500; XVI, 405; XVII, TR 137). Ayrıca Fuat Sezgin, Küşâcim'in ilgi alanları arasında GAS II, 499'da astronomi, yemek sanatı, müzik ve ('uğraştığı söyleniyor' kaydıyla) tıbbı; GAS XVI, 405'te ise nesir, müzik, tıp, matematik, aşçılık sanatı ve doğancılığı zikreder (GAS II, 499; XVI, 405).",
+      "dayanak_turu": "Biyobibliyografik Kayıt",
+      "dayanak": "Keşfü'z-zunûn s. 705 (*Hasâ'isu't-tarab*), s. 1110 (*et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr*), s. 1432 (*K. et-Tabîh* / *K. eş-Şobîh*); GAS II, 499–500; XVI, 405; XVII, TR 137 (GAS II, 499–500; XVI, 405).",
+      "onculler": "Hamdânî saray kültürü, Abbâsî mûsiki ve mutfak edebiyatı ile çok disiplinli kâtip-edîp eğitimi (GAS II, 499–500; XVI, 405).",
+      "ihtiyat_kaydi": "*K. et-Tabîh*, *Hasâ'isu't-tarab* ve *et-Tardiyyât*'ın günümüze ulaşan yazma nüshaları GAS'ta belirtilmemiştir. Tıp ile uğraştığı bilgisi GAS II, 499'da 'uğraştığı söyleniyor' ihtiyatıyla verilir; ayrıca astronomi, matematik (GAS XVI, 405) ve tıp alanlarında Küşâcim'e ait müstakil bir kitap külliyatta (GAS III Tıp, V Matematik, VI Astronomi) kaydedilmemiştir.",
+      "sonraki_etki": "*K. et-Tabîh*, *Hasâ'isu't-tarab* ve *et-Tardiyyât* Osmanlı bibliyografya geleneğinde Kâtib Çelebi'nin *Keşfü'z-zunûn*'unda tespit edilerek muhafaza edilmiş; Küşâcim, GAS XVI'da edebî ve bilimsel ilgi alanları birleşen çok yönlü bir müellif olarak değerlendirilmiştir (GAS II, 500; XVI, 405).",
+      "gas": "GAS II, 499–500; XVI, 405; XVII, TR 137"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Betimleyici Abbâsî Şiiri (*Vasf*) ve Dîvân Tertibi",
+      "oncul": "Klasik Abbâsî saray şiiri ve eş-Şanevberî ile paylaşılan tabiat-nesne betimleme duyarlığı",
+      "kusacim": "Dîvânının el-Hamdûnî tarafından konusal ve alfabetik olarak tertip edilmesi; *vaṣf* (betimleme) sanatının şiirinin ana ekseni hâline gelmesi",
+      "modern": "Alma Giese (*Waṣf bei Kušāğim*, 1981) ve ‘İsâm Abdül‘alî'nin (1980/1981) Abbâsî betimleyici şiir tarihi incelemeleri",
+      "gas": "GAS II, 500–502; IX, 294; XVI, 405–406"
+    },
+    {
+      "konu": "Avcılık, Şahincilik ve Eleştirel Zooloji",
+      "oncul": "[[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr*'i ve erken dönem avcılık risâleleri",
+      "kusacim": "*K. el-Meşâyid ve'l-metârid*'de Ebû Hâtim'in tenkit edilmesi ve 18 hayvan türünün sistematik zoolojik tasviri; *K. en-Nüzeh*'te at ve şahin risâlelerinin yer alması",
+      "modern": "D. Möller'in (*Falknereiliteratur*, 1965) şahincilik literatürü tahlili ve Es‘ad Talas'ın (1954) neşri",
+      "gas": "GAS III, 368, 378; XVI, 406"
+    },
+    {
+      "konu": "Çok Yönlü Saray Nedîmliği ve Kâtiplik Literatürü",
+      "oncul": "Erken Abbâsî kâtip (*küttâb*) ve musâhip geleneği",
+      "kusacim": "Nedîmlik adabı (*K. Edebi'n-nedîm*), kâtiplik (*Kenzü'l-küttâb*), mutfak sanatı (*K. et-Tabîh*) ve müziği (*Hasâ'isu't-tarab*) tek bir müellif profilinde birleştirmesi",
+      "modern": "el-Kalkaşendî'nin (*Subhu'l-a‘şâ*) iktibasları ve Bûlâk / İskenderiye matbu neşirleri",
+      "gas": "GAS II, 499–501; XVI, 405"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "seyfuddevle",
+      "ad": "Seyfüddevle (Hamdânî Hükümdarı, 333/945–356/967)",
+      "tur": "Hâmî & Saray Efendisi",
+      "kategori": "islam-etki",
+      "alan": "Saray Kültür Tarihi & Şiir",
+      "ozet": "Küşâcim, Halep'te Seyfüddevle'nin aşçısı ve nedîmi olarak kariyerinin doruk noktasına ulaşmıştır.",
+      "gas": "GAS II, 500"
+    },
+    {
+      "hedef": "es-sanevberi",
+      "ad": "eş-Şanevberî (ö. 334/945)",
+      "tur": "Yakın Arkadaş & Çağdaş Şair",
+      "kategori": "islam-etki",
+      "alan": "Şiir & Tabiat Tasviri",
+      "ozet": "275/888'den önce muhtemelen Hatay'da doğup Musul ve Halep'te Seyfüddevle'nin kütüphanecisi olarak yaşayan şair eş-Şanevberî, Küşâcim ile yakın arkadaştı.",
+      "gas": "GAS II, 501–502"
+    },
+    {
+      "hedef": "es-seri-er-reffa",
+      "ad": "es-Serî er-Reffâ’",
+      "tur": "Yandaş, Taklitçi & Dîvân Müstensihi",
+      "kategori": "polemik",
+      "alan": "Şiir & Yazma Rivayeti",
+      "ozet": "Küşâcim'in yandaşı ve taklitçisi olan şair es-Serî er-Reffâ’, Küşâcim'in dîvân yazmalarını toplayıp kopyalamış ve ticaretini yapmış; satış kazancını artırmak için el-Hâlidiyyân kardeşlerin en iyi şiirlerinden birkaçını araya eklediği ileri sürülmüştür (Yetîme II, 118; İbn Hallikân I, 252).",
+      "gas": "GAS II, 500, 626"
+    },
+    {
+      "hedef": "el-halidiyyan",
+      "ad": "el-Hâlidiyyân (el-Hâlidî Kardeşler)",
+      "tur": "Dîvâna Şiirleri Karıştırılan Çağdaş Şairler",
+      "kategori": "polemik",
+      "alan": "Şiir & Metin Tenkidi",
+      "ozet": "es-Serî er-Reffâ’ tarafından Küşâcim'in dîvân kopyalarının satışını artırmak için en iyi şiirlerinden birkaçı Dîvân'a dahil edildiği ileri sürülen şair kardeşlerdir; es-Se‘âlibî bu tür suretleri gördüğünü bildirir.",
+      "gas": "GAS II, 500, 626"
+    },
+    {
+      "hedef": "ebu-bekr-el-hamduni",
+      "ad": "Ebû Bekr Muhammed b. Abdullâh el-Hamdûnî (4./10. yy.)",
+      "tur": "Dîvân Mürettibi",
+      "kategori": "islam-etki",
+      "alan": "Şiir & Edebî Derleme",
+      "ozet": "Küşâcim'in günümüze ulaşan Dîvân'ını konusal bölümleme ve alfabetik düzen içinde tertip etmiş ve şairin oğlu Ebü'l-Ferec b. Küşâcim'in rivayetinden bazı eklentileri dahil etmiştir.",
+      "gas": "GAS II, 500"
+    },
+    {
+      "hedef": "ebul-ferec-b-kusacim",
+      "ad": "Ebü'l-Ferec b. Küşâcim",
+      "tur": "Oğlu & Dîvân Râvîsi",
+      "kategori": "islam-etki",
+      "alan": "Şiir Rivayeti",
+      "ozet": "Şairin oğullarından biridir; el-Hamdûnî, onun rivayetinden bazı eklentileri Küşâcim'in Dîvân'ına dahil etmiştir (Habîb Zeyyât, Meşrik 35/1941/182 vd.).",
+      "gas": "GAS II, 500 (TR İndeks 718)"
+    },
+    {
+      "hedef": "ebu-nasr-b-kusacim",
+      "ad": "Ebû Nasr b. Ebi'l-Feth Küşâcim",
+      "tur": "Şair Oğlu",
+      "kategori": "islam-etki",
+      "alan": "Şiir",
+      "ozet": "Küşâcim'in şair olan oğludur; hakkında es-Se‘âlibî'nin Yetîme'sinde (I, 301–305) bilgi verilir.",
+      "gas": "GAS II, 501 (TR İndeks 599)"
+    },
+    {
+      "hedef": "ebu-hatim-es-sicistani",
+      "ad": "Ebû Hâtim es-Sicistânî",
+      "tur": "Tenkit Edilen Öncül",
+      "kategori": "elestiri",
+      "alan": "Zooloji & Şahincilik",
+      "ozet": "Ebû Hâtim es-Sicistânî'nin *K. et-Tayri'l-kebîr* adlı eseri, Küşâcim'in *K. el-Meşâyid ve'l-metârid* adlı kitabında tenkit edilmiştir (Möller, Falknereiliteratur, s. 59, 65).",
+      "gas": "GAS III, 368"
+    },
+    {
+      "hedef": "yahya-b-ali-el-muneccim",
+      "ad": "Ebû Ahmed Yahyâ b. Alî b. Yahyâ b. Ebû Mansûr el-Müneccim (241–300 H.)",
+      "tur": "Biyografik Kaynak Konusu",
+      "kategori": "oncul",
+      "alan": "Edebiyat & Müzik Tarihi",
+      "ozet": "Küşâcim'in *K. el-Meşâyid ve'l-metârid* (s. 174) adlı eseri, el-Muvaffak'ın sarayında yaşayan edip ve müzik kuramı uzmanı Yahyâ b. Alî el-Müneccim hakkındaki kaynaklar arasında anılır.",
+      "gas": "GAS I, 375"
+    },
+    {
+      "hedef": "en-nasi-el-ekber",
+      "ad": "en-Nâşî el-Ekber (veya en-Nâşî el-Asgar?)",
+      "tur": "Şiir Fragmanı Aktarılan Şair",
+      "kategori": "oncul",
+      "alan": "Şiir & Antoloji",
+      "ozet": "Hz. Peygamber'e 77 beyitlik övgü şiiri *Nazmü'n-nesebi'ş-şerîfi'n-nebevî*'nin fragmanları (en-Nâşî el-Asgar ile karıştırılma ihtimali hariç tutulmadan) Küşâcim'in *Meşâyid* ve *Beyzere* eserlerinde aktarılmıştır.",
+      "gas": "GAS II, 565"
+    },
+    {
+      "hedef": "el-kalkasendi",
+      "ad": "el-Kalkaşendî",
+      "tur": "Takipçi & İktibas Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "İnşâ & Kâtiplik",
+      "ozet": "Küşâcim'in *Kenzü'l-küttâb* adlı eseri el-Kalkaşendî'nin mülkiyetinde bulunuyordu ve kendisi *Subhu'l-a‘şâ* (I, 154, 162, 163) adlı eserinde buradan alıntılar yapmıştır.",
+      "gas": "GAS II, 501"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "Klasik Biyobibliyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Bibliyografi",
+      "ozet": "*el-Fihrist* (s. 139, 168) adlı eserinde Küşâcim'in biyografisini, *K. er-Resâ'il* kitabını ve *Dîvân*'ının 100 varak tuttuğunu kaydetmiştir.",
+      "gas": "GAS II, 500"
+    },
+    {
+      "hedef": "el-mesudi",
+      "ad": "el-Mes‘ûdî",
+      "tur": "Klasik Tarihî Kaynak",
+      "kategori": "islam-etki",
+      "alan": "Tarih & Edebiyat",
+      "ozet": "*Mürûcü'z-zeheb* (VIII, 318) adlı eserinde Küşâcim hakkında kayıt düşmüştür.",
+      "gas": "GAS II, 500"
+    },
+    {
+      "hedef": "es-sabusti",
+      "ad": "eş-Şâbüştî",
+      "tur": "Klasik Biyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat & Tarih",
+      "ozet": "*K. ed-Diyârât* (s. 167–170) adlı eserinde Küşâcim'in biyografisini aktarmış ve 'çok sayıda kitapları' olduğunu belirtmiştir.",
+      "gas": "GAS II, 500"
+    },
+    {
+      "hedef": "es-sealibi",
+      "ad": "es-Se‘âlibî",
+      "tur": "Edebî Kaynak & Metin Tenkitçisi",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat Tarihi",
+      "ozet": "*Yetîme* (I, 301–305; II, 118) adlı eserinde Küşâcim'in şair oğlu Ebû Nasr'a yer vermiş ve es-Serî er-Reffâ’'nın el-Hâlidiyyân şiirlerini kattığı Küşâcim Dîvânı suretlerini bizzat gördüğünü bildirmiştir.",
+      "gas": "GAS II, 500, 501, 626"
+    },
+    {
+      "hedef": "ibn-hallikan",
+      "ad": "İbn Hallikân",
+      "tur": "Klasik Biyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Biyografi & Edebiyat",
+      "ozet": "*Vefeyâtü'l-a‘yân* (I, 252) adlı eserinde es-Serî er-Reffâ’'nın Küşâcim Dîvânı kopyalarına el-Hâlidiyyân şiirlerini eklemesi rivayetini aktarmıştır.",
+      "gas": "GAS II, 500"
+    },
+    {
+      "hedef": "ibnul-imad",
+      "ad": "İbnü'l-‘İmâd",
+      "tur": "Klasik Biyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Biyografi",
+      "ozet": "*Şezerâtü'z-zeheb* (III, 37–38) adlı eserinde Küşâcim maddesine yer vermiştir.",
+      "gas": "GAS II, 500"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Dîvân",
+      "alternatif_ad": "Dîvânü Küşâcim (Ebû Bekr Muhammed b. Abdullâh el-Hamdûnî tertibi)",
+      "alan": "Şiir",
+      "statu": "Mevcut",
+      "ozet": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'e (s. 168) göre 100 varak tuttuğu ileri sürülür. Yandaşı ve taklitçisi [[es-seri-er-reffa|es-Serî er-Reffâ’]]'nın dîvân yazmalarını toplayıp kopyaladığı ve satış kazancını artırmak için el-Hâlidiyyân kardeşlerin en iyi şiirlerinden birkaçını araya eklediği ileri sürülür (*Yetîme* II, 118; İbn Hallikân I, 252). Günümüze Ebû Bekr Muhammed b. Abdullâh el-Hamdûnî'nin (4./10. yy.) konusal bölümleme ve alfabetik düzen içinde tertip ettiği ve şairin oğlu Ebü'l-Ferec b. Küşâcim'in rivayetinden eklentiler kattığı nüsha ulaşmıştır (H. Mahfûz, giriş s. 6). Ayrıca *ed-Dürrü'l-ferîd*'de çok sayıda beyti bulunur.",
+      "nushalar": [
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Veliyeddin Efendi",
+          "no": "2592",
+          "varak": "93 vr.",
+          "tarih": "bkz. O. Rescher, ZDMG 64/1910/502"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Köprülü",
+          "no": "1261",
+          "varak": "105 vr.",
+          "tarih": "h. 1073 (bkz. O. Rescher, MSOS 14/1911/168)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "edeb 597",
+          "varak": "-",
+          "tarih": "h. 1276 (bkz. kat.? III, 144)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "15989 z (edeb 597'nin fotoğrafı)",
+          "varak": "-",
+          "tarih": "bkz. kat. Suppl. I, 335"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "edeb 4579",
+          "varak": "167 vr.",
+          "tarih": "h. 603, başlangıcı bozuk (bkz. kat.? III, 144, krş. Mahfûz, a.g.e., s. 7–14)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "edeb 79 m",
+          "varak": "-",
+          "tarih": "h. 1055 (bkz. kat.? III, 144)"
+        },
+        {
+          "sehir": "Halep",
+          "kutuphane": "Yûsuf Bahhâş Kütüphanesi",
+          "no": "975",
+          "varak": "-",
+          "tarih": "bkz. Sbath I, 112, no. 975"
+        },
+        {
+          "sehir": "Leiden",
+          "kutuphane": "Universiteitsbibliotheek",
+          "no": "Or. 720",
+          "varak": "79 vr.",
+          "tarih": "bkz. Voorh. 64"
+        },
+        {
+          "sehir": "Leningrad",
+          "kutuphane": "Or. Ins. (Asiatisches Institut)",
+          "no": "B 89",
+          "varak": "vr. 33–112",
+          "tarih": "h. 1055 (bkz. RIMA 6/1960/321, krş. Rosen, Notices 269; Mahfûz, a.g.e., s. 16)"
+        },
+        {
+          "sehir": "Princeton",
+          "kutuphane": "Garrett",
+          "no": "23",
+          "varak": "117 vr.",
+          "tarih": "h. 514"
+        },
+        {
+          "sehir": "Londra",
+          "kutuphane": "British Museum",
+          "no": "Add. 19538",
+          "varak": "94 vr.",
+          "tarih": "h. 1054 (bkz. kat. no. 1071, s. 488)"
+        },
+        {
+          "sehir": "New Haven",
+          "kutuphane": "Yale University Library",
+          "no": "L-347",
+          "varak": "125 vr.",
+          "tarih": "h. 13. yy. (bkz. Nemoy no. 324)"
+        },
+        {
+          "sehir": "Berlin",
+          "kutuphane": "Staatsbibliothek",
+          "no": "7584 (seçki)",
+          "varak": "s. 146–156",
+          "tarih": "h. 1257"
+        },
+        {
+          "sehir": "Berlin",
+          "kutuphane": "Staatsbibliothek",
+          "no": "8483/21 (seçki)",
+          "varak": "vr. 181a",
+          "tarih": "-"
+        }
+      ],
+      "nesir_tercume": "Basımı Beyrut 1313; Kahire, Leningrad ve Garrett yazmalarına göre edisyon kritik: Hayriyye Muhammed Mahfûz, Bağdat 1970 (GAS II, 500; XVI, 405); Dîvân üzerine ilaveler: İhsân Abbâs, *Dîvânü Küşâcim [takyîm ve idâfa]*, *el-Mevrid* (Bağdat) 5,2/1976/281–290 (GAS IX, 294; XVI, 405).",
+      "gas": "GAS II, 500, 626; IX, 294; XVI, 405–406; XVII, TR 353"
+    },
+    {
+      "no": 2,
+      "ad": "K. Edebi'n-nedîm",
+      "alternatif_ad": "Edebü'n-nedîm; Edebü'n-nüdemâ' ve letâ'ifü'z-zurefâ'",
+      "alan": "Edebiyat & Âdâb",
+      "statu": "Mevcut",
+      "ozet": "Nedîmlik (saray musâhipliği) adabı ve zariflerin nükteleri üzerine kaleme aldığı eseridir; İskenderiye 1329 baskısında *Edebü'n-nüdemâ' ve letâ'ifü'z-zurefâ'* adıyla yayımlanmıştır. GAS XVII dizininde (TR 308) GAS XVI, 405'e de atfedilir.",
+      "nushalar": [
+        {
+          "sehir": "Paris",
+          "kutuphane": "Bibliothèque nationale",
+          "no": "3301",
+          "varak": "77 vr.",
+          "tarih": "h. 8. yy. (krş. Vajda 244)"
+        },
+        {
+          "sehir": "Berlin",
+          "kutuphane": "Staatsbibliothek",
+          "no": "or. oct. 1094",
+          "varak": "-",
+          "tarih": "-"
+        }
+      ],
+      "nesir_tercume": "Basımı Bûlâk 1298 ve *Edebü'n-nüdemâ' ve letâ'ifü'z-zurefâ'* olarak İskenderiye 1329 (krş. Müşâr, *Fihrist* 34).",
+      "gas": "GAS II, 500; XVI, 405 (GAS XVII, TR İndeks 308)"
+    },
+    {
+      "no": 3,
+      "ad": "K. el-Meşâyid ve'l-metârid",
+      "alternatif_ad": "el-Meşâyid ve'l-matârid",
+      "alan": "Avcılık, Şahincilik & Zooloji",
+      "statu": "Mevcut",
+      "ozet": "Ağırlıklı olarak avcılık konularını inceleyen, doğancılık ve şahincilik literatürü içindeki temel eseridir (GAS II, 500; III, 378). Zooloji kısmında 18 hayvan türü tasvir edilir: köpek, geyik, tavşan, tilki, yaban eşeği, yabani boğa, çita, ceylanlar, leopar, sırtlanlar, yaban domuzu, yabani kediler, ayı, deve kuşu, akbaba, karakulak, gelincik, kertenkele vs. (Möller, s. 70–72; GAS III, 378). Eserde [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr*'i tenkit edilir (GAS III, 368); ayrıca s. 174'te Yahyâ b. Alî el-Müneccim hakkında bilgi ve en-Nâşî'nin şiirinden fragmanlar aktarılır (GAS I, 375; II, 565).",
+      "nushalar": [
+        {
+          "sehir": "Tahran",
+          "kutuphane": "Meclis Kütüphanesi",
+          "no": "294",
+          "varak": "144 ve devamı",
+          "tarih": "H. 617 (GAS XVI, 406)"
+        }
+      ],
+      "nesir_tercume": "Neşr. Muhammed Es‘ad Talas, Bağdat 1954 (kitap incelemesi: R. Sellheim, *Oriens*, Leiden 9/1956/156–158); ayrıca bkz. İsrâ’îl Ebû Zü'eyb, *K. el-Meşâyid ve'l-meṭârid te'lîf ... Küşâcim*, *Mecelletü'l-Mecma‘i'l-‘İlmiyyi'l-‘Arabî* (Şam) 18/1943/210–222 (GAS XVI, 406).",
+      "gas": "GAS I, 375; II, 500, 565; III, 368, 378; XVI, 406; XVII, TR 410"
+    },
+    {
+      "no": 4,
+      "ad": "K. en-Nüzeh",
+      "alan": "Veterinerlik, Hipoloji & Şahincilik",
+      "statu": "Mevcut",
+      "ozet": "GAS II, 500'de *K. el-Meşâyid ve'l-metârid* ile birlikte günümüze ulaştığı belirtilen ve GAS III, 378'de esasen atlara hasredildiği kaydedilen eseridir. D. Möller'e (*Falknereiliteratur*, s. 61) göre bu eser müstakil iki risâleden — yani bir atlar ve bir de şahinler kitabından — oluşur; meçhul bir kâtip bunları *K. el-Baytara*'da (veterinerlik kitabı) bir araya getirmiş, başlık sayfası kaybolunca ikinci kısmın başlık sayfasını (*K. en-Nüzeh*) kitabın başına koymuştur (GAS III, 378).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 500 (TR İndeks 617); III, 378 (TR İndeks 421)"
+    },
+    {
+      "no": 5,
+      "ad": "K. el-Baytara (Atlar ve Şahinler Risâleleri Mecmuası)",
+      "alan": "Veterinerlik & Şahincilik",
+      "statu": "Şüpheli",
+      "ozet": "GAS III Kitap İsimleri Dizininde (TR 399) `K. el-Baytara (Küşâcim) 378` kaydıyla yer alan başlıktır. GAS III, 378'de D. Möller'in (*Falknereiliteratur*, s. 61) tespitine dayanılarak, meçhul bir kâtibin Küşâcim'in bir atlar ve bir de şahinler kitabından oluşan iki müstakil risâlesini *K. el-Baytara* (veterinerlik kitabı) adıyla bir araya getirdiği ve başlık sayfası kaybolduktan sonra ikinci kısmın başlık sayfası olan *K. en-Nüzeh*'i kitabın başına koyduğu açıklanır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS III, 378 (TR İndeks 399)"
+    },
+    {
+      "no": 6,
+      "ad": "et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr",
+      "alan": "Şiir (Av Şiirleri)",
+      "statu": "Kayıp",
+      "ozet": "Av şiirleri (tardiyyât) konulu kaside ve şiirleri üzerine eseridir; Kâtib Çelebi'nin *Keşfü'z-zunûn* (s. 1110) adlı eserinde kaydedilir (GAS II, 500).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 500 (TR İndeks 772)"
+    },
+    {
+      "no": 7,
+      "ad": "Hasâ'isu't-tarab",
+      "alan": "Müzik",
+      "statu": "Kayıp",
+      "ozet": "Müzik ve tarabın özellikleri hakkında kaleme aldığı eserdir; *Keşfü'z-zunûn*'da (s. 705) zikredilir (GAS II, 500).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 500 (TR İndeks 580)"
+    },
+    {
+      "no": 8,
+      "ad": "K. et-Tabîh",
+      "alternatif_ad": "K. eş-Şobîh (Keşfü'z-zunûn 1432'deki adlandırma)",
+      "alan": "Yemek Sanatı (Aşçılık)",
+      "statu": "Kayıp",
+      "ozet": "Yemek sanatı (aşçılık) üzerine kaleme aldığı kitaptır; *Keşfü'z-zunûn*'da (s. 1432) *K. eş-Şobîh* (tarama metninde `k. eş-Şobih`) biçiminde kaydedilir ve GAS XVII dizininde (TR 137) GAS XVI, 405'e de atfedilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 500 (TR İndeks 772); XVI, 405 (GAS XVII, TR İndeks 137)"
+    },
+    {
+      "no": 9,
+      "ad": "K. er-Resâ'il",
+      "alan": "Edebî Nesir & İnşâ",
+      "statu": "Kayıp",
+      "ozet": "Mektuplar ve risaleler derlemesi olup [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 139) tarafından zikredilir ve GAS XVII dizininde (TR 417) GAS XVI, 405'e de atfedilir (GAS II, 500).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 500 (TR İndeks 617); XVI, 405 (GAS XVII, TR İndeks 417)"
+    },
+    {
+      "no": 10,
+      "ad": "Kenzü'l-küttâb",
+      "alan": "İnşâ & Kâtiplik Sanatı",
+      "statu": "İktibas",
+      "ozet": "Kâtipler için kaleme aldığı eseridir; buradan alıntılar yapan [[el-kalkasendi|el-Kalkaşendî]]'nin mülkiyetinde bulunuyordu hâlâ (*Subhu'l-a‘şâ* I, 154, 162, 163; krş. H. Mahfûz, *Dîvân*, giriş s. 4). GAS XVII dizininde (TR 437) GAS XVI, 405'e de atfedilir.",
+      "nushalar": [],
+      "nesir_tercume": "el-Kalkaşendî, *Subhu'l-a‘şâ* I, 154, 162, 163 (iktibaslar).",
+      "gas": "GAS II, 501; XVI, 405 (GAS XVII, TR İndeks 437)"
+    },
+    {
+      "no": 11,
+      "ad": "el-Beyzere (Beyzere)",
+      "alan": "Şahincilik & Edebiyat",
+      "statu": "İktibas",
+      "ozet": "GAS II, 565'te en-Nâşî'nin *Nazmü'n-nesebi'ş-şerîfi'n-nebevî* şiirinin fragmanlarını aktaran kaynaklar arasında *Küşâcim, Meşâyid* ile birlikte ayrıca `a. mlf., Beyzere` şeklinde zikredilen eserdir. GAS II, 499–501 ve III, 378'deki Küşâcim eser listelerinde bu adla müstakil bir başlık yer almayıp yalnızca *K. el-Meşâyid* ve *K. en-Nüzeh* içindeki şahinler kitabı anılır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 565"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 4,
+      "kutuphaneler": "Dârü'l-Kütüb (edeb 597, 15989 z [edeb 597 fotoğrafı], edeb 4579, edeb 79 m — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 3,
+      "kutuphaneler": "Staatsbibliothek (7584 ve 8483/21 [*Dîvân* seçkisi]; or. oct. 1094 [*K. Edebi'n-nedîm*])",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 2,
+      "kutuphaneler": "Veliyeddin 2592, Köprülü 1261 (*Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Halep",
+      "ulke": "Suriye",
+      "sayi": 1,
+      "kutuphaneler": "Yûsuf Bahhâş Kütüphanesi (Sbath I, 112, no. 975 — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 1,
+      "kutuphaneler": "Universiteitsbibliotheek (Or. 720 — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Leningrad",
+      "ulke": "Rusya",
+      "sayi": 1,
+      "kutuphaneler": "Or. Ins. (Asiatisches Institut, B 89 — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Princeton",
+      "ulke": "ABD",
+      "sayi": 1,
+      "kutuphaneler": "Garrett (23 — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "British Museum (Add. 19538 — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "New Haven",
+      "ulke": "ABD",
+      "sayi": 1,
+      "kutuphaneler": "Yale University Library (L-347 — *Dîvân*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 1,
+      "kutuphaneler": "Bibliothèque nationale (3301 — *K. Edebi'n-nedîm*)",
+      "gas": "GAS II, 500"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 1,
+      "kutuphaneler": "Meclis Kütüphanesi (294 — *K. el-Meşâyid ve'l-metârid*)",
+      "gas": "GAS XVI, 406"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm (ö. 380/990), el-Fihrist, s. 139, 168",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Küşâcim'in biyografisi, *K. er-Resâ'il* adlı eseri ve *Dîvân*'ının 100 varak tuttuğu kaydı.",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "el-Mes‘ûdî (ö. 345/956), Mürûcü'z-zeheb, VIII, 318",
+        "nitelik": "Tarihî & Edebî Kaynak",
+        "bilgi": "Küşâcim hakkında klasik biyografi ve tarihî kayıt.",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "eş-Şâbüştî (ö. 388/998), K. ed-Diyârât, s. 167–170",
+        "nitelik": "Biyografi & Kitap Kaydı",
+        "bilgi": "Küşâcim'in biyografisi ve 'çok sayıda kitapları' bulunduğu kaydı.",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "es-Se‘âlibî (ö. 429/1038), Yetîmetü'd-dehr, I, 301–305; II, 118",
+        "nitelik": "Edebiyat Tarihi & Metin Tenkidi",
+        "bilgi": "Oğlu Ebû Nasr b. Ebi'l-Feth Küşâcim maddesi (I, 301–305) ve es-Serî er-Reffâ’'nın el-Hâlidiyyân şiirlerini kattığı Küşâcim Dîvânı suretlerini gördüğü bilgisi (II, 118).",
+        "gas": "GAS II, 500, 501, 626"
+      },
+      {
+        "eser": "İbn Hallikân (ö. 681/1282), Vefeyâtü'l-a‘yân, I, 252",
+        "nitelik": "Biyografi",
+        "bilgi": "es-Serî er-Reffâ’'nın Küşâcim'in dîvân yazmalarını toplayıp kopyalaması ve el-Hâlidiyyân şiirlerini eklemesi rivayeti.",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "el-Kalkaşendî (ö. 821/1418), Subhu'l-a‘şâ, I, 154, 162, 163",
+        "nitelik": "İktibas & Kaynak Tanıklığı",
+        "bilgi": "Küşâcim'in *Kenzü'l-küttâb* adlı eserinin mülkiyetinde bulunduğunu gösterir ve eserden alıntılar içerir.",
+        "gas": "GAS II, 501"
+      },
+      {
+        "eser": "Kâtib Çelebi (ö. 1067/1657), Keşfü'z-zunûn, s. 705, 1110, 1432",
+        "nitelik": "Bibliyografya",
+        "bilgi": "*Hasâ'isu't-tarab* (705), *et-Tardiyyât fi'l-kasâ'id ve'l-eş‘âr* (1110) ve *K. et-Tabîh* / *K. eş-Şobîh* (1432) kayıtları.",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "İbnü'l-‘İmâd (ö. 1089/1679), Şezerâtü'z-zeheb, III, 37–38",
+        "nitelik": "Biyografi",
+        "bilgi": "Küşâcim'in biyografik özeti.",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "ed-Dürrü'l-ferîd",
+        "nitelik": "Şiir Antolojisi",
+        "bilgi": "Küşâcim'e ait çok sayıda beytin korunduğu antoloji.",
+        "gas": "GAS II, 500"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Dîvân, Beyrut 1313",
+        "dil": "Arapça",
+        "konu": "Dîvân'ın erken matbu baskısı",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Hayriyye Muhammed Mahfûz, Dîvânü Küşâcim, Bağdat 1970",
+        "dil": "Arapça",
+        "konu": "Kahire, Leningrad ve Garrett yazmalarına göre Dîvân'ın edisyon kritiği (giriş s. 4, 6, 7–14, 16)",
+        "gas": "GAS II, 500–501; XVI, 405"
+      },
+      {
+        "eser": "İhsân Abbâs, Dîvânü Küşâcim [takyîm ve idâfa], el-Mevrid (Bağdat) 5,2/1976/281–290",
+        "dil": "Arapça",
+        "konu": "1970 Bağdat Dîvân neşrinin değerlendirilmesi ve yeni şiir ilaveleri",
+        "gas": "GAS IX, 294; XVI, 405"
+      },
+      {
+        "eser": "K. Edebi'n-nedîm, Bûlâk 1298; ayrıca Edebü'n-nüdemâ' ve letâ'ifü'z-zurefâ' olarak İskenderiye 1329",
+        "dil": "Arapça",
+        "konu": "Nedîmlik adabı üzerine eserinin iki baskısı",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Muhammed Es‘ad Talas, K. el-Meşâyid ve'l-metârid, Bağdat 1954",
+        "dil": "Arapça",
+        "konu": "Avcılık, şahincilik ve zooloji kitabının neşri",
+        "gas": "GAS XVI, 406"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "M. Canard, Sayf al-Daula, Recueil de textes ..., Cezayir 1934, bkz. indeks",
+        "konu": "Seyfüddevle çevresi ve Küşâcim metinleri",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Habîb Zeyyât, el-Meşrik 35/1941/182 vd.",
+        "konu": "Şairin oğlu Ebü'l-Ferec b. Küşâcim ve Dîvân rivayeti",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "İsrâ’îl Ebû Zü'eyb, K. el-Meşâyid ve'l-meṭârid te'lîf ... Küşâcim, Mecelletü'l-Mecma‘i'l-‘İlmiyyi'l-‘Arabî (Şam) 18/1943/210–222",
+        "konu": "*K. el-Meşâyid ve'l-metârid* üzerine inceleme",
+        "gas": "GAS XVI, 406"
+      },
+      {
+        "eser": "Şefik Cebrî, RAAD 18/1943/304–306",
+        "konu": "Küşâcim ve Dîvân üzerine inceleme",
+        "gas": "GAS IX, 294"
+      },
+      {
+        "eser": "Es‘ad Tales (Muhammed Es‘ad Talas), el-Hayâtü'l-ictimâ‘iyye fi'l-karneyni's-s̱âlis ve'r-râbi‘, MM‘I‘I 2/1952/289–297",
+        "konu": "360/971 vefat tarihinin muhtemel olduğunu ortaya koyan sosyo-tarihî inceleme",
+        "gas": "GAS II, 499–500"
+      },
+      {
+        "eser": "R. Sellheim, [M. E. Talas'ın K. el-Meşâyid ve'l-metârid neşri incelemesi], Oriens (Leiden) 9/1956/156–158",
+        "konu": "Bağdat 1954 neşrinin eleştirel değerlendirmesi",
+        "gas": "GAS XVI, 406"
+      },
+      {
+        "eser": "M. Kâmil Hüseyn, Fi'l-edebi'l-mışrî, Kahire ts., s. 250–253",
+        "konu": "Mısır edebiyatı ve seyahatleri bağlamında Küşâcim",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "H. Ritter, Geheimnisse, s. 179 dipnot",
+        "konu": "Şiir ve edebî sanatlar bağlamında Küşâcim",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "D. Möller, Falknereiliteratur, s. 59, 61, 65, 70–72",
+        "konu": "Ebû Hâtim tenkidi, *K. en-Nüzeh* / *K. el-Baytara* analizi ve *K. el-Meşâyid*'deki 18 hayvanın zoolojik incelemesi",
+        "gas": "GAS III, 368, 378"
+      },
+      {
+        "eser": "Alma Giese, Der arabische Dichter Kušāğim (Gießen doktora tezi); yayım: Waṣf bei Kušāğim. Eine Studie zur beschreibenden Dichtkunst der Abbasidenzeit (Gießen 1980), Berlin 1981",
+        "konu": "Küşâcim ve Abbâsî dönemi betimleyici şiiri (*vaṣf*) üzerine monografi",
+        "gas": "GAS II, 500; IX, 294; XVI, 405"
+      },
+      {
+        "eser": "P. Ory (Arabica 30/1983/214–215), J. W. Weil (WZKM 75/1983/230) ve M. Ullmann (Der Islam 60/1983/318–319)",
+        "konu": "Alma Giese'nin *Waṣf bei Kušāğim* (1981) kitabı hakkında tanıtım ve değerlendirmeler",
+        "gas": "GAS XVI, 405"
+      },
+      {
+        "eser": "‘İsâm Abdül‘alî, el-Vaṣf fî şi‘ri Küşâcim, Mecelletü Külliyyeti'l-Âdâb (Bağdat) 29/1980 (1981)/219–253 [GAS XVI, 405–406'da: 29/1981/473–487]",
+        "konu": "Küşâcim'in şiirinde betimleme (*vaṣf*)",
+        "gas": "GAS IX, 294; XVI, 405–406"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "O. Rescher, ZDMG 64/1910/502 & MSOS 14/1911/168",
+        "kapsam": "Veliyeddin 2592 ve Köprülü 1261 Dîvân yazmaları",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Kahire Dârü'l-Kütüb Kataloğu III, 144 ve Suppl. I, 335",
+        "kapsam": "edeb 597, 15989 z, edeb 4579 ve edeb 79 m Dîvân yazmaları",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "P. Sbath, Fihris I, 112, no. 975",
+        "kapsam": "Halep, Yûsuf Bahhâş Kütüphanesi Dîvân yazması",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "P. Voorhoeve, s. 64",
+        "kapsam": "Leiden, Or. 720 Dîvân yazması",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "RIMA 6/1960/321 ve V. Rosen, Notices, s. 269",
+        "kapsam": "Leningrad, Or. Ins. B 89 Dîvân yazması",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "British Museum Kataloğu, no. 1071, s. 488",
+        "kapsam": "Brit. Mus. Add. 19538 Dîvân yazması",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "L. Nemoy, no. 324",
+        "kapsam": "Yale L-347 Dîvân yazması",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "G. Vajda, s. 244",
+        "kapsam": "Paris 3301 *K. Edebi'n-nedîm* yazması",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Müşâr, Fihrist, s. 34",
+        "kapsam": "*Edebü'n-nüdemâ' ve letâ'ifü'z-zurefâ'* İskenderiye 1329 baskısı",
+        "gas": "GAS II, 500"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "C. Brockelmann, GAL I, 85, S I, 137",
+        "konu": "Arap edebiyatı tarihinde Küşâcim maddesi ve yazma listesi",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Hayreddîn ez-Ziriklî, el-A‘lâm, VIII, 43–44",
+        "konu": "Modern Arapça biyobibliyografya",
+        "gas": "GAS II, 500"
+      },
+      {
+        "eser": "Ömer Rızâ Kehhâle, Mu‘cemü'l-mü'ellifîn, XII, 159–160",
+        "konu": "Biyografik kaynakça özeti",
+        "gas": "GAS II, 500"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Ölüm Tarihi Tartışması (350/961 vs. 360/971) ve GAS III, 378 Atıf Kayması",
+      "tur": "Kronoloji & Baskı Tenkidi",
+      "ozet": "GAS II, 499–500'de Küşâcim'in 350/961 yılında öldüğünün ileri sürüldüğü, fakat Muhammed Es‘ad Tales'in (*MM‘I‘I* 2/1952/289–297) incelemesine dayanılarak 360/971 yılında ölmüş olmasının daha muhtemel bulunduğu belirtilir. GAS XVI, 405 her iki tarihi verirken, GAS III, 378'de `ö. 360/960 ve 360/970 arasında, bkz. GAS I` ifadesiyle hem 350/960 yerine 360/960 hem de GAS II yerine GAS I atfı yer almaktadır.",
+      "gas": "GAS II, 499–500; III, 378; XVI, 405"
+    },
+    {
+      "baslik": "Dîvân Yazmalarına el-Hâlidiyyân Şiirlerinin Karıştırılması",
+      "tur": "Metin & Rivayet Tenkidi",
+      "ozet": "Küşâcim'in yandaşı ve taklitçisi [[es-seri-er-reffa|es-Serî er-Reffâ’]]'nın, Küşâcim Dîvânı kopyalarını daha kârlı satabilmek için aralarına el-Hâlidiyyân kardeşlerin en iyi şiirlerinden birkaçını eklediği ileri sürülür (*Yetîme* II, 118; İbn Hallikân I, 252); [[es-sealibi|es-Se‘âlibî]] bu tür suretleri bizzat gördüğünü bildirir.",
+      "gas": "GAS II, 500, 626"
+    },
+    {
+      "baslik": "*K. en-Nüzeh* ile *K. el-Baytara* Başlık Sayfası Karışıklığı",
+      "tur": "Kodikolojik Tenkit",
+      "ozet": "D. Möller'e (*Falknereiliteratur*, s. 61) göre *K. en-Nüzeh*, biri atlar ve biri şahinler hakkında iki müstakil risâleden oluşur; meçhul bir kâtip bunları *K. el-Baytara*'da bir araya getirmiş, ilk başlık sayfası kaybolduktan sonra ikinci kısmın başlık sayfasını (*K. en-Nüzeh*) kitabın başına koymuştur.",
+      "gas": "GAS III, 378"
+    },
+    {
+      "baslik": "Ebû Hâtim es-Sicistânî Tenkidi ve en-Nâşî Fragmanı İhtiyatı",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Küşâcim, *K. el-Meşâyid ve'l-metârid*'inde [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin *K. et-Tayri'l-kebîr* adlı kitabını tenkit etmiştir (GAS III, 368). Öte yandan GAS II, 565'te en-Nâşî el-Ekber'in *Nazmü'n-nesebi'ş-şerîfi'n-nebevî* şiirinin fragmanları için *Küşâcim, Meşâyid* ve *a. mlf., Beyzere* anılırken Sezgin, şiirin en-Nâşî el-Asgar ile karıştırılmış olmasının olanaksız olmadığını kaydeder.",
+      "gas": "GAS II, 565; III, 368"
+    },
+    {
+      "baslik": "İlgi Alanları – Eser Envanteri Farkı ve Tarama/Bibliyografya Notu",
+      "tur": "Metodolojik İhtiyat",
+      "ozet": "GAS II, 499'da astronomi, yemek sanatı, müzik ve ('uğraştığı söyleniyor' kaydıyla) tıp; GAS XVI, 405'te nesir, müzik, tıp, matematik, aşçılık ve doğancılık ilgi alanları arasında sayılsa da külliyatta astronomi, matematik veya tıbba dair müstakil eseri kaydedilmemiştir. *K. et-Tabîh* *Keşfü'z-zunûn* 1432'de *K. eş-Şobîh* diye geçer; ‘İsâm Abdül‘alî makalesi GAS IX, 294'te `29/1980 (1981)/219–253`, XVI, 405–406'da `29/1981/473–487` olarak verilmiştir.",
+      "gas": "GAS II, 499–500; IX, 294; XVI, 405–406"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "I, 375",
+      "bolum": "Tarih — Ebû Ahmed Yahyâ b. Alî el-Müneccim",
+      "icerik": "Yahyâ b. Alî b. Yahyâ b. Ebû Mansûr el-Müneccim'in (241–300 H.) kaynakları arasında `Küşâcim, Meşâyid, 174` kaydı."
+    },
+    {
+      "gas": "II, 499–501",
+      "bolum": "Şiir — Abbâsî Dönemi / Seyfüddevle ve Çevresi (Ana Madde)",
+      "icerik": "Ana Şiir ve Biyografi Maddesi: Hintli-İranlı köken, er-Remle, seyahatler (Kudüs, Şam, Bağdat, Mısır 339/950), Halep'te 304/916 eğitimi, Seyfüddevle'nin aşçısı ve nedîmi, vefatı (350/961 veya 360/971), klasik-modern kaynaklar ve 8 ana eser (Dîvân + 14 yazma/seçki, K. Edebi'n-nedîm, K. el-Meşâyid ve'l-metârid, K. en-Nüzeh, et-Tardiyyât, Hasâ'isu't-tarab, K. et-Tabîh, K. er-Resâ'il, Kenzü'l-küttâb) ile oğulları."
+    },
+    {
+      "gas": "II, 501–502",
+      "bolum": "Şiir — eş-Şanevberî",
+      "icerik": "Şair eş-Şanevberî'nin (ö. 334/945) Küşâcim ile yakın arkadaş olduğu bilgisi."
+    },
+    {
+      "gas": "II, 565",
+      "bolum": "Şiir — en-Nâşî el-Ekber",
+      "icerik": "*Nazmü'n-nesebi'ş-şerîfi'n-nebevî* fragmanlarının aktarıldığı kaynaklar arasında `Küşâcim, Meşâyid; a. mlf., Beyzere;` kaydı."
+    },
+    {
+      "gas": "II, 626",
+      "bolum": "Şiir — es-Serî er-Reffâ’",
+      "icerik": "es-Serî er-Reffâ’'nın el-Hâlidî kardeşlerin şiirlerini daha iyi satabilmek için Küşâcim'in Dîvân kopyalarına dahil ettiği ve es-Se‘âlibî'nin bu tür suretleri gördüğü bilgisi."
+    },
+    {
+      "gas": "II, TR İndeks 580, 599, 617, 652, 718, 732, 755, 765, 772",
+      "bolum": "Cilt II İndeksler",
+      "icerik": "`Ebû Naṣr b. Ebi'l-Fetḥ Küşâcim 501` (TR 599); `Ebü'l-Ferec b. Küşâcim 500` (TR 718); `Küşâcim bkz. Maḥmûd b. el-Ḥüseyn b. es-Sindî 499-501` (TR 732); `Küşâcim 499-501, 626` (TR 652); eser kayıtları: *Edebü'n-nüdemâ'* (TR 755), *Ḫaṣâ'iṣu'ṭ-ṭarab* (TR 580), *K. el-Meşâyid ve'l-meṭârid* (TR 765), *K. er-Resâ'il* & *K. en-Nüzeh* (TR 617), *K. eṭ-Ṭabîḫ* & *et-Tardiyyât* (TR 772)."
+    },
+    {
+      "gas": "III, 368",
+      "bolum": "Zooloji — Ebû Hâtim es-Sicistânî",
+      "icerik": "Ebû Hâtim es-Sicistânî'nin *K. et-Tayri'l-kebîr* adlı eserinin Küşâcim'in *K. el-Meşâyid ve'l-metârid*'inde tenkit edilmesi."
+    },
+    {
+      "gas": "III, 378 (İçindekiler TR 453)",
+      "bolum": "Zooloji – Veterinerlik (Ana Zooloji Maddesi)",
+      "icerik": "*K. el-Meşâyid ve'l-metârid* (18 hayvanın zoolojik tasviri) ve *K. en-Nüzeh* (atlar ve şahinler risalelerinin *K. el-Baytara* altında birleştirilip başlık sayfası değişmesi analizi, Möller s. 61, 70–72)."
+    },
+    {
+      "gas": "III, TR İndeks 388, 389, 399, 418, 421",
+      "bolum": "Cilt III İndeksler",
+      "icerik": "`Küşâcim bkz. Maḥmûd b. el-Ḥüseyn` (TR 388); `Maḥmûd b. el-Ḥüseyn Küşâcim 378, 368` (TR 389); `K. el-Bayṭara (Küşâcim) 378` (TR 399); `K. el-Meşâyid ve'l-meṭârid (Küşâcim) 368, 378` (TR 418); `K. en-Nüzeh (Küşâcim) 378` (TR 421)."
+    },
+    {
+      "gas": "IX, 294 (PDF 304, TR 288)",
+      "bolum": "Dilbilgisi — II. Cilt Üzerine Zeyl (S. 499–501)",
+      "icerik": "Dîvân ilaveleri (İ. Abbâs, *Mevrid* 1976), Ş. Cebrî (*RAAD* 1943), Alma Giese (*Waṣf bei Kušāğim*, 1981) ve ‘İ. Abd‘alî (*el-Vaṣf fî şi‘ri Küşâcim*, 1980/1981)."
+    },
+    {
+      "gas": "IX, TR İndeks 339, 340",
+      "bolum": "Cilt IX İndeksler",
+      "icerik": "`Küşâcim bkz. Maḥmûd b. el-Ḥüseyn` (TR 339); `Maḥmûd b. el-Ḥüseyn Küşâcim 294` (TR 340)."
+    },
+    {
+      "gas": "XVI, 405–406 (İçindekiler TR 380)",
+      "bolum": "Edebiyat I — Edebî Nesir / Suriye (Ana Nesir Maddesi)",
+      "icerik": "Hintli-Farslı aile kökeni, genel olarak Suriye ve Filistin'de yaşaması, kâtip-musâhip ve şairliği, ilgi alanları (nesir, müzik, tıp, matematik, aşçılık sanatı, doğancılık), 350/961 veya 360/971 vefatı, *Dîvân* (H. M. Mahfûz 1970, İ. Abbâs 1976, A. Giese 1981 + 3 inceleme, ‘İ. Abdül‘alî 1981) ve *K. el-Meşâyid ve'l-matârid* (Tahran Meclis 294, M. E. Talas 1954 + R. Sellheim 1956, İ. Ebû Zü'eyb 1943)."
+    },
+    {
+      "gas": "XVII, TR İndeks 137, 308, 344, 345, 353, 410, 417, 437",
+      "bolum": "Cilt XVII İndeksler",
+      "icerik": "`Küşâcim bkz. Maḥmûd b. el-Ḥüseyn b. es-Sindî` (TR 344); `Maḥmûd b. el-Ḥüseyn b. es-Sindî Ebü'l-Fetḥî [Ebü'l-Fetḥ] Küşâcim XVI, 405–406` (TR 345); *Dîvân* XVI, 405–406 (TR 353); *Edebü'n-nedîm* XVI, 405 (TR 308); *K. el-Meşâyid ve'l-meṭârid* XVI (TR 410); *K. er-Resâ'il* XVI, 405 (TR 417); *K. eṭ-Ṭabîḫ* XVI, 405 (TR 137); *Kenzü'l-küttâb* XVI, 405 (TR 437)."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Yahyâ b. Alî el-Müneccim maddesinde kaynak: Küşâcim, Meşâyid, 174 (s. 375)"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "ana",
+      "ozet": "Ana Madde (499–501): Biyografi, 8 eser, 14 Dîvân yazması; eş-Şanevberî (501–502), en-Nâşî (565), es-Serî er-Reffâ’ (626)"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "ana",
+      "ozet": "Ana Zooloji–Veterinerlik Maddesi (378): K. el-Meşâyid (18 hayvan), K. en-Nüzeh / K. el-Baytara; Ebû Hâtim tenkidi (368)"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Kayıt yok (matematikle ilgilendiği GAS XVI, 405'te zikredilir)"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Kayıt yok (astronomiyle ilgilendiği GAS II, 499'da zikredilir)"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "II. Cilt Zeyli (294): Dîvân ilaveleri (İ. Abbâs 1976), Ş. Cebrî (1943), A. Giese (1981) & ‘İ. Abd‘alî (1980/1981)"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "Ana Edebî Nesir Maddesi (405–406, Suriye): İlgi alanları, Dîvân neşir/incelemeleri ve K. el-Meşâyid (Tahran yazması & Talas 1954)"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "İndeksler: Küşâcim (TR 344–345), Dîvân, Edebü'n-nedîm, K. el-Meşâyid, K. er-Resâ'il, K. et-Tabîh, Kenzü'l-küttâb (XVI, 405–406)"
+    }
+  ]
+}

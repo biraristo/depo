@@ -1,0 +1,1223 @@
+{
+  "id": "ebu-ishak-es-sabi",
+  "ad_kisa": "Ebû İshâk es-Sâbi’",
+  "ad_tam": "Ebû İshâk İbrâhîm b. Hilâl b. İbrâhîm el-Harrânî es-Sâbi’",
+  "arapca_ad": "أبو إسحاق إبراهيم بن هلال بن إبراهيم الحراني الصابئ",
+  "lakaplar": [
+    "el-Harrânî",
+    "Büveyhî Dîvânü'l-İnşâ Reisi",
+    "el-Kâtib"
+  ],
+  "bati_adlari": [
+    "Abû Ishâq eṣ-Ṣâbiʾ",
+    "Abû Isḥâq Ibrâhîm eṣ-Ṣâbiʾ",
+    "Ibrâhîm b. Hilâl al-Ḥarrânî"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "4./10. Yüzyıl Büveyhî Dönemi",
+  "yuzyil_hicri": 4,
+  "dogum": "313/925 (GAS II, 592; V, 314)",
+  "vefat": "384/994 (GAS II, 592; V, 314; XVI, 397, 446–447)",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Ana ilmî, bürokratik ve edebî faaliyet merkezi: Mu‘izzüddevle ve ‘İzzüddevle dönemlerinde Dîvânü'l-inşâ'yı yönettiği, Arapça fennî nesir akımını Bağdat kaleminden başlattığı ve Şerefüddevle'nin gözlemevinde Ebû Sehl el-Kûhî ve diğer âlimlerle birlikte 378/988 astronomi gözlemleri yaptığı merkez (GAS Cilt XVI İçindekiler bölümünde Bağdat altında tasnif edilir; köken nisbesi el-Harrânî olmakla birlikte doğum ve ölüm yerleri GAS'ta açıkça belirtilmez)",
+        "donem": "4./10. yüzyılın ikinci yarısı (313/925–384/994)",
+        "gas": "GAS II, 592; V, 314–315; XVI, 397, 403, 446–448"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Büveyhî Dîvânü'l-inşâ yöneticiliği (Mu‘izzüddevle ve ‘İzzüddevle devri), Bağdat inşâ kaleminde fennî nesir ekolünün temsili ve 378/988 yılında Şerefüddevle gözlemevindeki astronomi rasatlarının yürütüldüğü tek belgelenmiş faaliyet şehri (GAS'ta ayrıca seyahat veya başka ikamet şehri kaydedilmemiştir; GAS II, 592'de Halep yalnızca 7./13. yy.'da Dîvân yazmasının bilindiği yer olarak anılır)",
+        "gas": "GAS II, 592; V, 314–315; XVI, 397, 403"
+      }
+    ]
+  },
+  "disiplinler": [
+    "İnşâ & Fennî Nesir",
+    "Şiir & Antoloji",
+    "Tarih Yazıcılığı",
+    "Edebiyat Kuramı",
+    "Matematik & Geometri",
+    "Astronomi"
+  ],
+  "epigraf_ozet": "Mu‘izzüddevle ve ‘İzzüddevle dönemlerinde Büveyhî Dîvânü'l-inşâ'sını yöneten, [[ibnul-amid|İbnü'l-‘Amîd]] ile birlikte Bağdat kaleminden çıkan kafiyeli ve figürlü fennî nesir (*et-taṣnî‘*) akımının kurucu temsilcilerinden biri ve *K. et-Tâcî* ile bu üslubu tarih yazımına taşıyan öncü müellif; aynı zamanda Bağdat'taki Şerefüddevle gözlemevinde 378/988 astronomi gözlemlerine katılan ve Ebû Sehl el-Kûhî ile ileri geometri yazışmaları yürüten matematikçi ve astronom.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `ebu-ishak-es-sabi` tarama dosyalarındaki metin ve dizin verilerine dayanır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. GAS metinlerinde `el-Harrânî` nisbesi geçmekle birlikte doğum yeri ve ölüm yeri açıkça belirtilmediğinden `cografya_ve_rota` içinde `dogum_yeri` ve `olum_yeri` `null` bırakılmıştır. Cilt I dizininde (TR 749, 830; I, 184) künye benzerliğiyle eşleşen muhaddis `Ebû İshâk İbrâhîm b. Ebî Sâbit` adaş olarak ayrıştırılmıştır. Cilt VII dizininde (TR 378, 386) s. 331'e atıf bulunmakla birlikte taramada Cilt VII gövde metni yer almadığından içerik uydurulmamıştır. Cilt XVI, 447–448 geçişindeki tarama kesintisi ile Cilt XVII dizinindeki `K. İḫtiyâr şi‘ri'l-Mühellebî` (XVI, 448) ve Cilt XVII, TR 310'daki `eş-Şa‘bî` [es-Sâbi’] yazım varyantı olduğu gibi belgelenmiştir.",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-ishak-ibn-ebi-sabit",
+      "ad": "Ebû İshâk İbrâhîm b. Ebî Sâbit (Hadis, GAS I, 184)",
+      "not": "Cilt I Hadis bölümünde (s. 184) ve dizininde (`Ebû İsḥâḳ İbr. b. a. S̱âbit, bkz. İbr. b. M.`, TR 749, 830) yer alan erken dönem muhaddisidir. Tarama sorgusunun 'Ebû İshâk ... Sâbit' kısmını yakalaması sebebiyle dosyaya girmiştir; Büveyhî kâtibi, şairi ve matematikçisi Ebû İshâk İbrâhîm b. Hilâl es-Sâbi’ ile hiçbir ilgisi yoktur.",
+      "gas": "GAS I, 184 (TR İndeks 749, 830)"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Büveyhî Dîvânü'l-İnşâsı ve Resâ'il Külliyatı",
+      "deger": "7 Dosya / 12+ Yazma",
+      "ozet": "Mu‘izzüddevle ve ‘İzzüddevle dönemlerinde Dîvânü'l-inşâ'yı yönetti; resmî ve edebî mektupları İstanbul, Paris, Leiden, Kahire ve Tahran kütüphanelerindeki çok sayıda yazmada korundu.",
+      "gas": "GAS II, 592; XVI, 446–448"
+    },
+    {
+      "baslik": "Tarih Yazımında Fennî Nesir (*K. et-Tâcî*)",
+      "deger": "Öncü Tarihçi",
+      "ozet": "[[ibnul-amid|İbnü'l-‘Amîd]] ile birlikte Bağdat'ta başlattığı kafiyeli ve figürlü fennî nesir (*et-taṣnî‘*) üslubunu Büveyhî tarihine dair *K. et-Tâcî* ile tarih yazıcılığına taşıyan belki ilk müelliftir.",
+      "gas": "GAS XVI, 397–399"
+    },
+    {
+      "baslik": "Şerefüddevle Gözlemevi Rasatları",
+      "deger": "378/988",
+      "ozet": "Bağdat'ta Şerefüddevle'nin gözlemevinde Ebû Sehl el-Kûhî ve Ebü'l-Vefâ’ el-Bûzecânî gibi âlimlerle birlikte güneşin yengeç ve terazi burcuna girişine ilişkin gözlemleri yürüttü.",
+      "gas": "GAS V, 314–315"
+    },
+    {
+      "baslik": "Ebû Sehl el-Kûhî ile Geometri Yazışmaları",
+      "deger": "2 Mektup + 2 Yanıt",
+      "ozet": "Ebû Sehl el-Kûhî'ye yönelttiği geometri soruları ve şüpheleri ile el-Kûhî'nin ağırlık merkezi ve kareleştirme üzerine yanıtları Ayasofya, Kahire ve Şam yazmalarında günümüze ulaştı.",
+      "gas": "GAS V, 314, 320–321, 402"
+    }
+  ],
+  "biyografi": [
+    "Ebû İshâk İbrâhîm b. Hilâl b. İbrâhîm el-Harrânî es-Sâbi’, 313/925 yılında dünyaya geldi ve 384/994 yılında vefat etti (GAS II, 592; V, 314; XVI, 397, 446–447). Fuat Sezgin onu şair, edebiyatçı, münşî, tarihçi, matematikçi ve astronom kimlikleriyle Cilt II (Şiir), Cilt V (Matematik) ve Cilt XVI'da (Edebiyat/İnşâ) müstakil maddeler hâlinde inceler; ayrıca Cilt VII (Astroloji ve Meteoroloji) dizininde s. 331 kaydıyla anar (GAS II, 592; V, 314; VII, TR 378, 386; XVI, 446–448). Külliyatta `el-Harrânî` nisbesi dışında doğum ve ölüm yerleri açıkça belirtilmez; ancak hem bürokratik-edebî çalışmaları hem de bilimsel faaliyetleri Bağdat'ta toplanmış olup Cilt XVI İçindekiler bölümünde de Bağdat muhiti içinde sınıflandırılmıştır (GAS V, 314; XVI, 397, 403, 448).",
+    "Siyasî ve idarî kariyerinde Büveyhî emîrlerinden Mu‘izzüddevle ve ‘İzzüddevle dönemlerinde Bağdat'ta Dîvânü'l-inşâ'yı yönetti (GAS II, 592). Bağdat inşâ kalemindeki bu görevi çerçevesinde 4./10. yüzyılın ikinci yarısında gelişen ve kısa sürede İran'daki emir saraylarına kadar yayılan Arapça fennî nesir akımının [[ibnul-amid|İbnü'l-‘Amîd]] (ö. 360/970) ile birlikte ilk temsilcilerinden biri oldu (GAS XVI, 397). Saray ve vezir çevreleriyle doğrudan temas hâlinde olarak Büveyhî hükümdarı ‘Adudüddevle'nin doğum günü için bir risale kaleme aldı, Vezir Ebû Muhammed el-Hasan b. Muhammed el-Mühellebî'ye hitaben bir risale ve Vezir Muhammed b. Bakıyye / el-Kâdî Ebû Bekr b. Kurey‘a adına bir risale yazdı (GAS XVI, 447–448).",
+    "Edebiyat ve devlet kâtipliğinin yanı sıra Ebû İshâk es-Sâbi’, Bağdat'ta yüksek matematik ve astronomi çevrelerinin aktif bir üyesiydi (GAS II, 592; V, 314–315). Büveyhî hükümdarı Şerefüddevle'nin talimatıyla Bağdat'ta kurulan gözlemevinde, Halife el-Me’mûn dönemindekilere benzer astronomi gözlemleri yürüten heyette yer aldı; bu heyette gözlemevinin başındaki Ebû Sehl Veycen b. Rüstem el-Kûhî ile birlikte el-Kâdî Ebû Bekr b. Sabr, el-Kâdî Ebü'l-Hasen el-Hûzî, Ebû Sa‘d el-Fadl b. Bûlus en-Nasrânî eş-Şîrâzî, Ebü'l-Vefâ’ Muhammed b. Muhammed el-Bûzecânî, Ebû Hâmid Ahmed b. Muhammed es-Sâğânî, Ebü'l-Hasen Muhammed b. Muhammed es-Sâmirî ve Ebü'l-Hasen el-Mağribî bulunuyordu (GAS V, 314–315 dn. 1). 378/988 yılında güneşin yengeç ve terazi burcuna girişine ilişkin olarak gerçekleştirdikleri gözlemlerin tutanağı İbnü'l-Kıftî'nin *Hukemâ’* (s. 351–353) eserinde korunmuştur (GAS V, 315 dn. 2). Ayrıca Ebû Sehl el-Kûhî ile doğrudan geometri soruları üzerine mektuplaşmış ve İbnü'l-Kıftî'nin (s. 75) bizzat gördüğünü bildirdiği üçgenlerin çeşitli biçimleri hakkında bir kitap yazmıştır (GAS V, 314, 320, 402).",
+    "Çağdaş şair ve ediplerle de yoğun münasebet kuran es-Sâbi’, [[es-serif-er-radi|eş-Şerîf er-Radî]] ile manzum ve mensur mektuplaşmalarda bulundu (*Nüsaḫu'l-mukâtebât* / *Mürâselât*), es-Serî er-Reffâ’ tarafından el-Hâlidiyyân kardeşlerden şikâyet eden bir şiire muhatap edildi, kendisi de el-Hâlidiyyân'ı ve Alî b. el-Enbârî'yi kınayan risaleler kaleme aldı (GAS II, 627; XVI, 447–448). 384/994'te öldüğünde [[es-serif-er-radi|eş-Şerîf er-Radî]] onun için bir ağıt kaleme aldı; bu ağıt hem İstanbul Üniversitesi Kütüphanesi A.Y. 3515 yazmasında es-Sâbi’'in özgeçmişiyle birlikte yer aldı hem de İbn Cinnî tarafından *K. Tefsîr el-‘Aleviyyât* (ya da *K. Tefsîr merâsî's-selâse ve'l-kaṣîde er-râ'iyye li'ş-Şerîf er-Raḍî*) adlı eserde şerh edildi (GAS II, 597; XVI, 356, 447). Hayatı ve eserleri [[ibnu-n-nedim|İbnü'n-Nedîm]], el-Husrî, [[es-sealibi|es-Se‘âlibî]], Hilâl es-Sâbi’, İbn Hallikân, Yâkût, en-Nüveyrî ve İbnü'l-Kıftî tarafından belgelenmiştir (GAS II, 592; V, 314; XVI, 446)."
+  ],
+  "ilmi_sahsiyet": [
+    "Fuat Sezgin'in 17 ciltlik GAS külliyatındaki değerlendirmeleri, Ebû İshâk es-Sâbi’'i edebiyat–bürokrasi alanıyla doğa–matematik bilimlerini birleştiren 4./10. yüzyıl Bağdat entelektüel profilinin seçkin bir temsilcisi olarak ortaya koyar (GAS II, 592; V, 314–315; XVI, 397, 446–448). Edebiyat tarihinde özellikle Şevkî Dayf'ın *et-taṣnî‘ fi'l-ḥayâti'l-‘arabiyye* (Arapların hayatında süsleme) olarak tanımladığı ve Bağdat inşâ kaleminde başlayıp İran saraylarına yayılan fennî nesir akımının [[ibnul-amid|İbnü'l-‘Amîd]] ile birlikte ilk temsilcisi sayılır (GAS XVI, 397). Bu üslup aşamasında Dayf, es-Sâbi’, Bedî‘uzzamân el-Hemezânî ve Ebû Bekr el-Hârizmî nezdinde sözbilimsel figürlerin ve secili nesrin yoğun kullanımında sonraki nesilleri de etkileyen bir *taṣannu‘* (yapmacık/sanatlı söyleyiş) eğilimi tespit eder (GAS XVI, 398–399).",
+    "Bürokratik inşâ sanatının sınırlarını aşarak üslup yeniliğini tarih yazımına ve edebiyat kuramına taşıması, es-Sâbi’'in edebî şahsiyetinin ayırt edici yönüdür. Sezgin, Büveyhî tarihi hakkında kaleme aldığı *K. et-Tâcî* ile yeni nesir üslubunu tarih kitaplarına sokan belki de ilk tarihçi olduğunu vurgular ve bu çizginin Gazneli tarihçi el-‘Utbî'nin *K. el-Yemenî*'siyle devam ettiğini belirtir (GAS XVI, 397–398). Ayrıca edebî türler üzerine kaleme aldığı risale (A. Arazi neşri) ve Vezir el-Mühellebî'nin şiirlerinden yaptığı seçki (*K. İḫtiyâr şi‘ri'l-Mühellebî*), kuramsal ve antolojik duyarlılığını gösterir (GAS XVI, 448; XVII, İndeks 426).",
+    "Matematik ve astronomi alanında ise es-Sâbi’, yalnızca hamî çevresinden bir edip değil, teknik sorular yönelten bir araştırmacı ve rasathane heyetinin doğrudan katılımcısıdır (GAS V, 314–315). Ebû Sehl el-Kûhî'ye gönderdiği ikinci mektupta kendi çıkardığı sonuçlarda ortaya çıkan şüphelerin (*şükûk*) incelenmesini istemesi (GAS V, 314), Yunan geleneğinin (Arşimet ve Pergeli Apollonius) Arap matematikçilerince ileri düzeye taşındığı analiz problemlerine aktif katılımını yansıtır (GAS V, 314–315, 320). Aynı şekilde 378/988 yılında Bağdat'ta Şerefüddevle gözlemevindeki güneş dönencesi ve ekinoks gözlemlerinde Ebû Sehl el-Kûhî ve Ebü'l-Vefâ’ gibi isimlerle yan yana görev alması, pratik astronomi çalışmalarındaki yerini belgeler (GAS V, 314–315)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Büveyhî Dîvânü'l-İnşâsı ve Resâ'il Külliyatının Kurumsallaşması",
+      "alt_baslik": "7 Dosyalı Resmî ve Hususî Mektuplar Koleksiyonu ve İstanbul–Kahire–Paris Yazma Mirası",
+      "alan": "İnşâ & Fennî Nesir",
+      "metin": "Ebû İshâk es-Sâbi’, Mu‘izzüddevle ve ‘İzzüddevle dönemlerinde Büveyhî Dîvânü'l-inşâ'sını yöneterek resmî devlet yazışmaları ile hususî edebî mektupları döneminin en etkili nesir örneklerine dönüştürdü (GAS II, 592; XVI, 446–448). İstanbul Üniversitesi Kütüphanesi A.Y. 3515 yazmasında (300 vr. ve devamı, H. 13. yy.), kendi özgeçmişi ve [[es-serif-er-radi|eş-Şerîf er-Radî]]'nin ona yazdığı ağıt dışında külliyatı şu yedi tematik dosya hâlinde düzenlenmiştir: *er-Resâʾil ve'l-menâşîr ve'l-ems̱ile*, *el-futûḥ*, *el-‘uhûd*, *et-tehânî ve't-te‘âzî*, *el-mu‘âtebât ve'ş-şefâ‘ât*, *el-mekâtîb*, *er-rikā‘ ve'l-mekâtîb min ġayri Dîvâni'l-ḫilâfe* (GAS XVI, 447). Külliyatından *K. el-İ‘tizârât* ile [[es-serif-er-radi|eş-Şerîf er-Radî]] ile manzum-mensur yazışmaları (*Nüsaḫu'l-mukâtebât*) da müstakil parçalar hâlinde günümüze ulaşmış; eş-Şeyzerî'nin *Cemheretü'l-islâm*'ı ile el-Husrî'nin eseri ise ek risale ve mektuplarını korumuştur (GAS XVI, 447–448).",
+      "dayanak_turu": "Yazma & İktibas",
+      "dayanak": "İstanbul Üniv. A.Y. 3515, Reisülküttap 901, Âşir Efendi 317 (OCR: Air 317), Topkapı Revan 1599, Veliyeddin 2631; Paris 3314, 6195; Leiden Or. 766; Kahire Dâr edeb 1466, 116 m, edeb 1527, Ezher edeb 7156; Tahran Meclis 4849; Tunus Bibl. H. H. Abdülvahhâb; eş-Şeyzerî, Cemheretü'l-islâm; es-Se‘âlibî, Yetîme II, 242–312 (GAS XVI, 446–448).",
+      "onculler": "4./10. yüzyıl ikinci yarısı Bağdat inşâ kalemi geleneği ve [[ibnul-amid|İbnü'l-‘Amîd]]'in (ö. 360/970) edebî nesir üslubu (GAS XVI, 397).",
+      "ihtiyat_kaydi": "Tunus H. H. Abdülvahhâb yazmasındaki *Nüsaḫu'l-mukâtebât* derlemesinin [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 134) tarafından *Mürâselâtü'ş-Şerîf er-Raḍî* olarak tanımlanan derleme olup olmadığı hakkında Sezgin 'belki de' diyerek ihtiyat kaydı düşer (GAS XVI, 448). Ayrıca tarama dosyasında GAS XVI, 447–448 geçişindeki ilk yazma kaydının başı (`... devamı, bkz. Rescher, ZDMG 68/1914/380`) yer almamaktadır.",
+      "sonraki_etki": "[[es-sealibi|es-Se‘âlibî]] tarafından *Yetîme* (II, 242–312) ve cinas örnekleri için *K. el-Ecnâs ve't-tecnîs* içinde kaynak olarak kullanılmış; el-Husrî, Hilâl es-Sâbi’, Yâkût, en-Nüveyrî ve eş-Şeyzerî tarafından aktarılarak Bağdat'tan İran saraylarına yayılan inşâ geleneğinin kurucu referanslarından biri olmuştur (GAS XVI, 106–107, 397, 446–448).",
+      "gas": "GAS II, 592; XVI, 106–107, 397, 446–448"
+    },
+    {
+      "no": 2,
+      "baslik": "Fennî Nesir (*et-Taṣnî‘ / Taṣannu‘*) ve Tarih Yazıcılığında Üslup Dönüşümü",
+      "alt_baslik": "K. et-Tâcî ile Tarih Edebiyatında Kafiyeli ve Figürlü Nesir",
+      "alan": "Tarih Yazıcılığı & Belâgat",
+      "metin": "4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp İran'daki emir saraylarına hızla ulaşan ve dil figürleri ile kafiyeli nesrin (seci) yoğun kullanımına dayanan fennî nesir (*et-taṣnî‘ fi'l-ḥayâti'l-‘arabiyye*) akımının ilk temsilcileri [[ibnul-amid|İbnü'l-‘Amîd]] ve Ebû İshâk es-Sâbi’'dir (GAS XVI, 397). Fuat Sezgin'in tespitine göre es-Sâbi’, Büveyhî tarihi hakkında kaleme aldığı *K. et-Tâcî* adlı eserinde bu yeni nesir üslubuna bağlılığını ortaya koyan belki de ilk tarihçidir (GAS XVI, 397). Aynı eserdeki Taberistan ve Gîlân Alîleri ile ilgili tarihî malzeme modern araştırmalarda (W. Madelung, 1967) ayrıca incelenmiştir (GAS XVI, 446).",
+      "dayanak_turu": "İktibas & İnceleme",
+      "dayanak": "GAS XVI, 397–399 (TR 358–359) fennî nesir tarihi tahlili; Ş. Dayf, el-Fen ve mezâhibuhû fi'n-nesri'l-‘arabî, s. 217–225; W. Madelung, JNES 26/1967/17–57 (GAS XVI, 397–399, 446).",
+      "onculler": "4./10. yüzyıl ikinci yarısı Bağdat kaleminde doğan dil figürlü ve kafiyeli nesir akımı; [[ibnul-amid|İbnü'l-‘Amîd]] (GAS XVI, 397).",
+      "ihtiyat_kaydi": "Sezgin, *K. et-Tâcî*'nin yeni nesir üslubunu tarih kitaplarına sokan ilk eser olduğu değerlendirmesini 'belki de' kaydıyla ihtiyatla sunar; Ş. Dayf ise bu evrede sözbilimsel figürler ve nesir kafiyelerindeki aşırılaşma temayülünü *taṣannu‘* ('yapmacık') kavramıyla eleştirir (GAS XVI, 397–399).",
+      "sonraki_etki": "Gazneli tarihçi Ebü'n-Nasr Muhammed b. Abdülcebbâr el-‘Utbî (ö. ~425/1034), Tâceddîn es-Sübkî'nin bildirdiğine göre Harezm ve çevresinde bu üslup sebebiyle makâmât kitabına tercih edilen muhafaza edilmiş *K. el-Yemenî* adlı eserinde es-Sâbi’'i takip etmiştir (GAS XVI, 397–398).",
+      "gas": "GAS XVI, 397–399, 446"
+    },
+    {
+      "no": 3,
+      "baslik": "Ebû Sehl el-Kûhî ile Yüksek Geometri Yazışmaları ve Üçgenler Kitabı",
+      "alt_baslik": "Geometrik Şüpheler, Ağırlık Merkezi Problemleri ve İstanbul–Kahire–Şam Yazmaları",
+      "alan": "Matematik & Geometri",
+      "metin": "Edebiyatçı kimliğinin yanında matematikçi ve astronom olan Ebû İshâk es-Sâbi’, Büveyhî dönemi Bağdat matematik okulunun önde gelen ismi Ebû Sehl Veycen b. Rüstem el-Kûhî ile doğrudan bilimsel yazışma yürütmüştür (GAS V, 314–315, 320). Matematik konulu yazıları arasında günümüze ulaşan iki mektup (*Risâle ilâ Ebî Sehl el-Kûhî* ve *R. es-Sâbi’ ilâ Ebî Sehl el-Kûhî yes'elühü'n-nazar fî şükûk ‘aradat lehû me'stahrecehû ...*), es-Sâbi’'in geometrik çıkarımlarında karşılaştığı şüpheleri el-Kûhî'ye sunarak incelemesini istediğini gösterir (GAS V, 314). el-Kûhî'nin bu sorulara verdiği iki cevap (*el-Cevâb min Ebî Sehl ilâ Ebî İshâk es-Sâbi’* ve ikinci yanıt), el-Kûhî'nin ağırlık merkezinin bulunması (infinitesimal yöntemlerin başlangıcı) alanındaki dikkate değer başarılarını ve bununla bağlantılı başarısız olmuş bir kareleştirmesini konu edinmektedir (GAS V, 320). Ayrıca İbnü'l-Kıftî (*Hukemâ’*, s. 75), es-Sâbi’'in üçgenlerin çeşitli biçimleri hakkında kaleme aldığı bir kitabını bizzat gördüğünü bildirir (GAS V, 314).",
+      "dayanak_turu": "Yazma & Biyobibliyografik Kayıt",
+      "dayanak": "Ayasofya 4832 (vr. 129 [OCR: 129%] ve 131b–133a, H. 5. yy.), Kahire Dâr riyâd. 40 m (vr. 209 ve 211–213, H. 1159), Şam Zâhiriyye 5648 (vr. 196–214, H. 1305); el-Kûhî no. 23–24 (Ayasofya 4832 ve Kahire riyâd. 40 m); İbnü'l-Kıftî, Hukemâ’, s. 75–76 (GAS V, 314, 320, 402).",
+      "onculler": "Arşimet ve Pergeli Apollonius tarafından zemini hazırlanan ve Arap matematikçileri tarafından yüksek dereceli denklemlere götüren analitik geometri problemleri olarak geliştirilen gelenek (GAS V, 314–315).",
+      "ihtiyat_kaydi": "Matematik yazıları arasında günümüze yalnızca Ebû Sehl el-Kûhî'ye gönderdiği iki mektup ulaşmıştır; İbnü'l-Kıftî'nin (s. 75) gördüğü üçgenlerin çeşitli biçimleri hakkındaki kitap günümüze ulaşmamıştır. Ayrıca Ayasofya 4832'deki ilk mektubun varak kaydı taramada `129%` (OCR artığı) şeklinde geçer (GAS V, 314).",
+      "sonraki_etki": "Ebû Sehl el-Kûhî ile karşılıklı geometri yazışmaları, sonsuz küçük (infinitesimal) yöntemlerin erken tarihine ışık tutan metinlerle birlikte H. 5. yüzyıldan H. 14./20. yüzyıl başına (Zâhiriyye 5648, H. 1305) dek mecmua yazmalarında birlikte istinsah edilerek korunmuştur (GAS V, 314, 320, 402).",
+      "gas": "GAS V, 314–315, 320, 402"
+    },
+    {
+      "no": 4,
+      "baslik": "Şerefüddevle Gözlemevi Astronomi Gözlemleri (378/988)",
+      "alt_baslik": "Bağdat Rasathanesinde Güneşin Yengeç ve Terazi Burcuna Giriş Gözlemleri",
+      "alan": "Astronomi",
+      "metin": "Ebû İshâk es-Sâbi’, Bağdat'ta Büveyhî hükümdarı Şerefüddevle'nin talimatıyla kurulan ve Halife el-Me’mûn dönemindekilere benzer astronomi gözlemleri yürüten seçkin astronomlar heyetinde yer almıştır (GAS V, 314–315). Heyette gözlemevinin önde gelen ismi Ebû Sehl el-Kûhî ile birlikte el-Kâdî Ebû Bekr b. Sabr, el-Kâdî Ebü'l-Hasen el-Hûzî, Ebû Sa‘d el-Fadl b. Bûlus en-Nasrânî eş-Şîrâzî, Ebü'l-Vefâ’ Muhammed b. Muhammed el-Bûzecânî, Ebû Hâmid Ahmed b. Muhammed es-Sâğânî, Ebü'l-Hasen Muhammed b. Muhammed es-Sâmirî ve Ebü'l-Hasen el-Mağribî bulunuyordu (GAS V, 315 dn. 1). 378/988 yılında güneşin yengeç ve terazi burcuna girmesine ilişkin olarak yürüttükleri gözlemlerin tutanağı İbnü'l-Kıftî'nin *Hukemâ’* (s. 351–353) adlı eserinde günümüze ulaşmıştır (GAS V, 315 dn. 2).",
+      "dayanak_turu": "İktibas",
+      "dayanak": "İbnü'l-Kıftî, Hukemâ’, s. 75–76 ve 351–353 (378/988 yılı gözlem tutanağı) (GAS V, 314–315).",
+      "onculler": "Halife el-Me’mûn döneminde yürütülen resmî astronomi gözlemleri geleneği (GAS V, 314–315).",
+      "ihtiyat_kaydi": "Fuat Sezgin, Kıftî'deki gözlem tutanağının veriler ve katılanların isimleri dışında pek fazla önemli teknik ayrıntı içermediğini ve Kıftî'nin geniş kapsamlı bir yazıdan yalnızca bir kısım alıntılar yaptığını kaydeder. Ayrıca taramada Cilt VI (Astronomi) eşleşmesi ve Cilt VII s. 331 gövde metni yer almamaktadır (GAS V, 315 dn. 2; VII, TR 386).",
+      "sonraki_etki": "378/988 tarihli Bağdat rasathanesi belgesinde Ebû Sehl el-Kûhî ve Ebü'l-Vefâ’ el-Bûzecânî ile aynı gözlem ekibinin üyesi olarak İslam astronomi tarihi kaynaklarına geçmiştir (GAS V, 314–315).",
+      "gas": "GAS V, 314–315"
+    },
+    {
+      "no": 5,
+      "baslik": "Şiir Dîvânı, Edebî Türler Risalesi ve Antoloji Çalışmaları",
+      "alt_baslik": "eş-Şerîf er-Radî ile Nazım–Nesir Mektuplaşmaları, Şeyzerî İktibasları ve el-Mühellebî Şiir Seçkisi",
+      "alan": "Şiir & Edebiyat Kuramı",
+      "metin": "Ebû İshâk es-Sâbi’ yalnız mensur inşâ ustası değil, aynı zamanda şiirleri müstakil bir *Dîvân*'da toplanmış bir şair ve edebiyat eleştirmeniydi (GAS II, 592; XVI, 448). [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 134) tarafından kaydedilen *Dîvân*'ının bir örneği 7./13. yüzyılda Halep'te hâlâ biliniyordu (GAS II, 592). eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı antolojisinde bir kasidesi (s. 371–373), [[es-serif-er-radi|eş-Şerîf er-Radî]] ile gerçekleştirdiği nazım ve nesir yazışmaları ise Tunus yazmasında (*Nüsaḫu'l-mukâtebât*) korunmuştur (GAS XVI, 447–448). Ayrıca edebî türler üzerine müstakil bir risale (A. Arazi neşri, 1986) ve Vezir el-Mühellebî'nin şiirlerinden seçmeler içeren *K. İḫtiyâr şi‘ri'l-Mühellebî* adlı bir antoloji eseri kaleme almıştır (GAS XVI, 448; XVII, TR İndeks 426).",
+      "dayanak_turu": "Yazma, İktibas & Biyobibliyografik Kayıt",
+      "dayanak": "İbnü'n-Nedîm, el-Fihrist 134; P. Sbath, MIE 49/1946/22; Tunus Bibl. H. H. Abdülvahhâb (45 vr. ve dev.); eş-Şeyzerî, Cemheretü'l-islâm 371–373; Berlin 7603/3 (vr. 95a) & Gotha 26 (vr. 151a); GAS XVII İndeks 426 (GAS II, 592, 597; XVI, 447–448).",
+      "onculler": "Abbâsî saray şiiri ve Vezir el-Mühellebî çevresinin edebî geleneği (GAS II, 592; XVI, 447–448).",
+      "ihtiyat_kaydi": "*Dîvân*'ının 7./13. yüzyılda Halep'te bir örneği biliniyor olsa da GAS II, 592'de günümüze ulaşmış müstakil bir Dîvân yazması zikredilmemektedir. *K. İḫtiyâr şi‘ri'l-Mühellebî* ise tarama dosyasında yalnızca Cilt XVII dizininde (TR 426; atıf: XVI, 448) görülebilmektedir.",
+      "sonraki_etki": "[[es-serif-er-radi|eş-Şerîf er-Radî]] ile manzum-mensur mektuplaşmaları ve kendisine yazılan ağıt İbn Cinnî tarafından şerh edilmiş (GAS XVI, 356), es-Serî er-Reffâ’ el-Hâlidiyyân şikâyetini ona yönelttiği bir şiirle dile getirmiştir (GAS II, 627).",
+      "gas": "GAS II, 592, 597, 627; XVI, 356, 447–448; XVII, TR 426"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Resmî İnşâ & Fennî Nesir (*et-Taṣnî‘*)",
+      "oncul": "4./10. yüzyıl ortasına kadar geleneksel devlet yazışmaları ve mütevazı nesir dili",
+      "ebu_ishak": "[[ibnul-amid|İbnü'l-‘Amîd]] ile birlikte Bağdat kaleminde dil figürleri ve kafiyeli nesre (seci) dayalı fennî nesir (*et-taṣnî‘*) ekolünün ilk temsili ve 7 dosyalı kurumsal Dîvânü'l-inşâ külliyatı",
+      "modern": "İran saraylarına yayılan inşâ geleneği; [[es-sealibi|es-Se‘âlibî]]'nin cinas ve belâgat örneklemeleri; Ş. Dayf'ın *taṣannu‘* tahlili",
+      "gas": "GAS XVI, 106–107, 397–399, 447–448"
+    },
+    {
+      "konu": "Tarih Yazıcılığında Üslup (*K. et-Tâcî*)",
+      "oncul": "Kafiyeli ve figürlü süsleme kaygısı taşımayan erken dönem tarih anlatımı",
+      "ebu_ishak": "Büveyhî tarihi *K. et-Tâcî* ile yeni fennî nesir üslubunu tarih yazıcılığına taşıyan belki de ilk tarihçi",
+      "modern": "Gazneli tarihçi el-‘Utbî'nin Harezm'de makâmâta tercih edilen *K. el-Yemenî* adlı tarih eseri",
+      "gas": "GAS XVI, 397–398"
+    },
+    {
+      "konu": "Yüksek Geometri & Bilimsel Yazışma",
+      "oncul": "Arşimet ve Pergeli Apollonius'un konik ve geometrik analiz geleneği",
+      "ebu_ishak": "Kendi geometrik çıkarımlarında beliren şüpheleri (*şükûk*) Ebû Sehl el-Kûhî'ye yönelterek aktif problem sorgulaması ve üçgenlerin çeşitli biçimleri üzerine kitap",
+      "modern": "el-Kûhî'nin ağırlık merkezi (infinitesimal yöntemlerin başlangıcı) ve kareleştirme tartışmalarını içeren yanıtlarıyla ortak mecmua geleneği",
+      "gas": "GAS V, 314–315, 320, 402"
+    },
+    {
+      "konu": "Gözlemsel Astronomi Pratiği",
+      "oncul": "Halife el-Me’mûn dönemindeki kurumsal rasathane gözlemleri",
+      "ebu_ishak": "378/988 yılında Bağdat'ta Şerefüddevle gözlemevinde Ebû Sehl el-Kûhî ve Ebü'l-Vefâ’ ile birlikte güneşin yengeç ve terazi burcuna giriş gözlemlerine katılım",
+      "modern": "İbnü'l-Kıftî'nin (*Hukemâ’*, s. 351–353) aktardığı 378/988 tarihli gözlem tutanağı",
+      "gas": "GAS V, 314–315"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "ebu-sehl-el-kuhi",
+      "ad": "Ebû Sehl Veycen b. Rüstem el-Kûhî",
+      "tur": "Matematik Muhatabı & Gözlemevi Meslektaşı",
+      "kategori": "polemik",
+      "alan": "Matematik & Astronomi",
+      "ozet": "Ebû İshâk es-Sâbi’ matematik alanında el-Kûhî'ye geometri soruları ve şüpheler içeren iki mektup yazmış, el-Kûhî bunlara ağırlık merkezi (infinitesimal yöntemlerin başlangıcı) ve kareleştirme tartışmalarını içeren iki risale ile yanıt vermiştir. İkili ayrıca 378/988'de Bağdat'taki Şerefüddevle gözlemevinde birlikte çalışmıştır.",
+      "gas": "GAS V, 314–315, 320–321, 402"
+    },
+    {
+      "hedef": "es-serif-er-radi",
+      "ad": "eş-Şerîf er-Radî",
+      "tur": "Mektuplaşma Arkadaşı & Ağıt Şairi",
+      "kategori": "islam-etki",
+      "alan": "Şiir & İnşâ",
+      "ozet": "es-Sâbi’ ile manzum ve mensur mektuplaşmalar (*Nüsaḫu'l-mukâtebât* / *Mürâselât*) gerçekleştirmiş; Berlin 7603/3 (vr. 95a) ve Gotha 26 (vr. 151a) yazmalarında es-Sâbi’'e dair şiir kayıtları yer almış; es-Sâbi’'in 384/994'teki vefatı üzerine yazdığı ağıt ise İÜ A.Y. 3515 yazmasına girmiş ve İbn Cinnî tarafından şerh edilmiştir.",
+      "gas": "GAS II, 597; XVI, 356, 447–448"
+    },
+    {
+      "hedef": "ibnul-amid",
+      "ad": "İbnü'l-‘Amîd",
+      "tur": "Paralel Kurucu & Öncül",
+      "kategori": "oncul",
+      "alan": "Fennî Nesir (İnşâ)",
+      "ozet": "4./10. yüzyılın ikinci yarısında Bağdat kaleminde başlayıp İran saraylarına yayılan dil figürlü ve kafiyeli fennî nesir (*et-taṣnî‘*) akımının Ebû İshâk es-Sâbi’ ile birlikte ilk iki temsilcisinden biridir.",
+      "gas": "GAS XVI, 397"
+    },
+    {
+      "hedef": "el-utbi",
+      "ad": "Ebü'n-Nasr Muhammed b. Abdülcebbâr el-‘Utbî",
+      "tur": "Tarih Yazımında Takipçisi",
+      "kategori": "islam-etki",
+      "alan": "Tarih & Fennî Nesir",
+      "ozet": "es-Sâbi’'in Büveyhî tarihine dair *K. et-Tâcî* eserinde başlattığı yeni fennî nesir üslubunu tarih yazımında takip ederek Harezm'de makâmâta tercih edilen *K. el-Yemenî* eserini kaleme almıştır.",
+      "gas": "GAS XVI, 397–398"
+    },
+    {
+      "hedef": "es-sealibi",
+      "ad": "Ebû Mansûr es-Se‘âlibî",
+      "tur": "Biyografi & Belâgat İktibası",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat & Belâgat",
+      "ozet": "*Yetîme* (II, 242–312) adlı eserinde es-Sâbi’'e geniş yer ayırmış ve *K. el-Ecnâs ve't-tecnîs* adlı kitabında cinas türleri için onun kitaplarından örnekler aktarmıştır.",
+      "gas": "GAS XVI, 106–107, 446"
+    },
+    {
+      "hedef": "ibn-cinni",
+      "ad": "Ebü'l-Feth Osmân İbn Cinnî",
+      "tur": "Ağıt Şârihi (Dolaylı)",
+      "kategori": "islam-etki",
+      "alan": "Şiir Şerhi",
+      "ozet": "eş-Şerîf er-Radî'nin dört şiirine dair *K. Tefsîr el-‘Aleviyyât* / *merâsî's-selâse* adlı ayrıntılı yorumunda, şairin Ebû İshâk es-Sâbi’ için yazdığı ağıtı da şerh etmiştir.",
+      "gas": "GAS XVI, 356"
+    },
+    {
+      "hedef": "es-seri-er-reffa",
+      "ad": "es-Serî er-Reffâ’",
+      "tur": "Muhatap Şair",
+      "kategori": "polemik",
+      "alan": "Şiir",
+      "ozet": "es-Serî er-Reffâ’, basılı dîvânında yer almayan ve *A‘yânü'ş-şî‘a*'ya dahil edilen şiirleri arasında Ebû İshâk es-Sâbi’'ye yönelttiği ve el-Hâlidiyyân kardeşlerden şikâyet ettiği bir şiir kaleme almıştır.",
+      "gas": "GAS II, 627"
+    },
+    {
+      "hedef": "el-halidiyyan",
+      "ad": "el-Hâlidiyyân (el-Hâlidî Kardeşler)",
+      "tur": "Eleştiri & Şikâyet Konusu",
+      "kategori": "polemik",
+      "alan": "Edebiyat & Şiir",
+      "ozet": "es-Serî er-Reffâ’, es-Sâbi’'ye hitap ettiği şiirinde el-Hâlidiyyân kardeşlerden şikâyet etmiş; es-Sâbi’'in bizzat el-Hâlidiyyân'ı kınamak için yazdığı bir risale de eş-Şeyzerî'nin *Cemheretü'l-islâm* (s. 221–222) eserinde korunmuştur.",
+      "gas": "GAS II, 627; XVI, 447"
+    },
+    {
+      "hedef": "ali-b-el-enbari",
+      "ad": "Alî b. el-Enbârî",
+      "tur": "Kınama Mektubu Muhatabı",
+      "kategori": "polemik",
+      "alan": "İnşâ",
+      "ozet": "Ebû İshâk es-Sâbi’'in Alî b. el-Enbârî'yi kınamak için yazdığı mektup eş-Şeyzerî'nin *Cemheretü'l-islâm* (s. 213–215) adlı eserinde aktarılmıştır.",
+      "gas": "GAS XVI, 447"
+    },
+    {
+      "hedef": "muizzuddevle",
+      "ad": "Mu‘izzüddevle (Büveyhî Emîri)",
+      "tur": "Hami & Devlet Başkanı",
+      "kategori": "islam-etki",
+      "alan": "Devlet Yönetimi & İnşâ",
+      "ozet": "Ebû İshâk es-Sâbi’, Mu‘izzüddevle döneminde Dîvânü'l-inşâ'yı yönetmiştir.",
+      "gas": "GAS II, 592"
+    },
+    {
+      "hedef": "izzuddevle",
+      "ad": "‘İzzüddevle (Büveyhî Emîri)",
+      "tur": "Hami & Devlet Başkanı",
+      "kategori": "islam-etki",
+      "alan": "Devlet Yönetimi & İnşâ",
+      "ozet": "Ebû İshâk es-Sâbi’, ‘İzzüddevle döneminde Dîvânü'l-inşâ'yı yönetmiştir.",
+      "gas": "GAS II, 592"
+    },
+    {
+      "hedef": "adududdevle",
+      "ad": "‘Adudüddevle (Büveyhî Hükümdarı)",
+      "tur": "Hami & Saray Muhatabı",
+      "kategori": "islam-etki",
+      "alan": "İnşâ & Saray Edebiyatı",
+      "ozet": "es-Sâbi’, ‘Adudüddevle'nin doğum günü için bir risale kaleme almış (eş-Şeyzerî, s. 511–513); saray yazışmaları J. Chr. Bürgel'in *Die Hofkorrespondenz ‘Aḍud ad-Daulas* incelemesinde ele alınmıştır.",
+      "gas": "GAS XVI, 446–448"
+    },
+    {
+      "hedef": "serefuddevle",
+      "ad": "Şerefüddevle (Büveyhî Hükümdarı)",
+      "tur": "Gözlemevi Hamisi",
+      "kategori": "islam-etki",
+      "alan": "Astronomi",
+      "ozet": "Bağdat'ta Şerefüddevle'nin talimatıyla kurulan gözlemevinde Ebû İshâk es-Sâbi’ ve diğer sekiz âlim 378/988 yılında astronomi gözlemleri yürütmüştür.",
+      "gas": "GAS V, 314–315"
+    },
+    {
+      "hedef": "el-muhellebi",
+      "ad": "Vezir Ebû Muhammed el-Hasan b. Muhammed el-Mühellebî",
+      "tur": "Vezir, Muhatap & Şair",
+      "kategori": "islam-etki",
+      "alan": "İnşâ & Şiir",
+      "ozet": "es-Sâbi’ Vezir el-Mühellebî'ye bir risale yazmış (eş-Şeyzerî, s. 271–272) ve onun şiirlerinden *K. İḫtiyâr şi‘ri'l-Mühellebî* adlı bir seçki derlemiştir.",
+      "gas": "GAS XVI, 447–448; XVII, TR 426"
+    },
+    {
+      "hedef": "muhammed-b-bakiyye",
+      "ad": "Vezir Muhammed b. Bakıyye & el-Kâdî Ebû Bekr b. Kurey‘a",
+      "tur": "Adına Risale Yazılan Muhatap",
+      "kategori": "islam-etki",
+      "alan": "İnşâ",
+      "ozet": "es-Sâbi’'in Vezir Muhammed b. Bakıyye / el-Kâdî Ebû Bekr b. Kurey‘a adına yazdığı risale eş-Şeyzerî'nin *Cemheretü'l-islâm* (s. 261–262) eserinde korunmuştur.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "hedef": "ebul-vefa-el-buzecani",
+      "ad": "Ebü'l-Vefâ’ Muhammed b. Muhammed el-Bûzecânî",
+      "tur": "Gözlemevi Meslektaşı",
+      "kategori": "islam-etki",
+      "alan": "Astronomi & Matematik",
+      "ozet": "Bağdat'ta Şerefüddevle'nin gözlemevinde Ebû İshâk es-Sâbi’ ve Ebû Sehl el-Kûhî ile birlikte 378/988 astronomi gözlemlerini yürüten âlimler arasında yer almıştır.",
+      "gas": "GAS V, 315 dn. 1"
+    },
+    {
+      "hedef": "es-sagani",
+      "ad": "Ebû Hâmid Ahmed b. Muhammed es-Sâğânî",
+      "tur": "Gözlemevi Meslektaşı",
+      "kategori": "islam-etki",
+      "alan": "Astronomi & Matematik",
+      "ozet": "Bağdat'ta Şerefüddevle'nin gözlemevinde Ebû İshâk es-Sâbi’ ve diğer yedi âlimle birlikte 378/988 astronomi gözlemlerine katılmıştır.",
+      "gas": "GAS V, 315 dn. 1"
+    },
+    {
+      "hedef": "bediuzzaman-el-hemezani",
+      "ad": "Bedî‘uzzamân el-Hemezânî",
+      "tur": "Paralel Üslup Temsilcisi",
+      "kategori": "islam-etki",
+      "alan": "Fennî Nesir & Belâgat",
+      "ozet": "Ş. Dayf'ın tahlilinde es-Sâbi’ ve Ebû Bekr el-Hârizmî ile birlikte 4./10. yüzyıl *taṣannu‘* nesir evresinde zikredilmiş; ayrıca es-Se‘âlibî'nin *K. el-Ecnâs ve't-tecnîs* eserinde cinas örnekleri alınan müellifler arasında yan yana yer almıştır.",
+      "gas": "GAS XVI, 106–107, 398–399"
+    },
+    {
+      "hedef": "ebu-bekr-el-harizmi",
+      "ad": "Ebû Bekr el-Hârizmî",
+      "tur": "Paralel Üslup Temsilcisi",
+      "kategori": "islam-etki",
+      "alan": "Fennî Nesir",
+      "ozet": "4./10. yüzyıl fennî nesir gelişiminin *taṣannu‘* evresinde Bedî‘uzzamân ve Ebû İshâk es-Sâbi’ ile birlikte anılan çağdaş münşîdir.",
+      "gas": "GAS XVI, 398–399"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "Biyobibliyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Bibliyografi",
+      "ozet": "*el-Fihrist* (s. 134) adlı eserinde es-Sâbi’'in şiirlerinin bir dîvânda toplandığını, biyografisini ve (Sezgin'in muhtemelen eş-Şerîf er-Radî yazışmasıyla özdeşleştirdiği) *Mürâselâtü'ş-Şerîf er-Raḍî* derlemesini kaydetmiştir.",
+      "gas": "GAS II, 592; XVI, 446, 448"
+    },
+    {
+      "hedef": "ibnul-kifti",
+      "ad": "İbnü'l-Kıftî",
+      "tur": "Bilim Tarihi & Biyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Matematik & Astronomi Tarihi",
+      "ozet": "*Hukemâ’* (s. 75–76) adlı eserinde es-Sâbi’'in biyografisini vermiş, üçgenlerin çeşitli biçimleri hakkındaki kitabını gördüğünü bildirmiş ve 378/988 Şerefüddevle gözlem tutanağını (s. 351–353) aktarmıştır.",
+      "gas": "GAS V, 314–315"
+    },
+    {
+      "hedef": "es-seyzeri",
+      "ad": "eş-Şeyzerî",
+      "tur": "İktibas & Koruyucu Kaynak",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat & Antoloji",
+      "ozet": "*Cemheretü'l-islâm* adlı eserinde es-Sâbi’'in beş risale/mektubunu (s. 213–215, 221–222, 261–262, 271–272, 511–513) ve bir kasidesini (s. 371–373) korumuştur.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "hedef": "yakut-el-hamevi",
+      "ad": "Yâkût el-Hamevî",
+      "tur": "Biyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat & Biyografi",
+      "ozet": "*İrşâdü'l-erîb* (I, 324–358) adlı eserinde Ebû İshâk es-Sâbi’ hakkında kapsamlı biyografik bilgi ve metinler aktarmıştır.",
+      "gas": "GAS XVI, 446"
+    },
+    {
+      "hedef": "hilal-es-sabi",
+      "ad": "Hilâl es-Sâbi’",
+      "tur": "Tarihî Kaynak",
+      "kategori": "islam-etki",
+      "alan": "Bürokrasi Tarihi",
+      "ozet": "*K. el-Vüzerâ’* (s. 170, 312) adlı eserinde Ebû İshâk es-Sâbi’ hakkında tarihî kayıtlar aktarmıştır.",
+      "gas": "GAS XVI, 446"
+    },
+    {
+      "hedef": "el-husri",
+      "ad": "Ebû İshâk el-Husrî",
+      "tur": "Biyografi & Mektup Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "*Zeyl* (s. 252–254) ve ana eserindeki indeks kayıtlarında es-Sâbi’'in biyografisine ve diğer mektuplarına yer vermiştir.",
+      "gas": "GAS XVI, 446, 447"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "er-Resâ'il",
+      "alternatif_ad": "7 Dosyalı İnşâ Külliyatı (İÜ A.Y. 3515: er-Resâʾil ve'l-menâşîr ve'l-ems̱ile; el-futûḥ; el-‘uhûd; et-tehânî ve't-te‘âzî; el-mu‘âtebât ve'ş-şefâ‘ât; el-mekâtîb; er-rikā‘ ve'l-mekâtîb min ġayri Dîvâni'l-ḫilâfe)",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "Mevcut",
+      "ozet": "Büveyhî Dîvânü'l-inşâ yöneticiliği dönemindeki resmî yazışmaları ve hususî mektuplarını içeren ana inşâ külliyatıdır. İstanbul Üniv. A.Y. 3515 yazması, es-Sâbi’'in özgeçmişi ve [[es-serif-er-radi|eş-Şerîf er-Radî]]'nin ona yazdığı ağıt dışında metinleri 7 dosya hâlinde ihtiva eder. Ayrıca GAS XVI, 447 başında tarama kesintisi sebebiyle yalnız sonu (`... devamı, bkz. Rescher, ZDMG 68/1914/380`) görülen bir yazma kaydı daha bulunmaktadır.",
+      "nushalar": [
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Üniversite Kütüphanesi",
+          "no": "A.Y. 3515",
+          "varak": "300 vr. ve devamı",
+          "tarih": "H. 13. yüzyıl (özgeçmiş, eş-Şerîf er-Radî ağıtı ve 7 dosya hâlinde metinler)"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Reisülküttap",
+          "no": "901",
+          "varak": "169 vr. ve devamı",
+          "tarih": "H. 1083"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Âşir Efendi (taramada: Air)",
+          "no": "317",
+          "varak": "226 vr. ve devamı",
+          "tarih": "H. 6. yüzyıl (bkz. Rescher, ZDMG 68/1914/388; Fihr. maht. I, 523)"
+        },
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Topkapı Sarayı, Revan",
+          "no": "1599",
+          "varak": "236 vr. ve devamı",
+          "tarih": "H. 11. yüzyıl (bkz. Kat. III, 343)"
+        },
+        {
+          "sehir": "Paris",
+          "kutuphane": "Bibliothèque nationale",
+          "no": "3314",
+          "varak": "vr. 87–201",
+          "tarih": "bkz. Vajda 578"
+        },
+        {
+          "sehir": "Paris",
+          "kutuphane": "Bibliothèque nationale",
+          "no": "6195",
+          "varak": "188 vr. ve devamı",
+          "tarih": "H. 11. yüzyıl (bkz. M. Jawâd, REI 12/1938/286)"
+        },
+        {
+          "sehir": "Leiden",
+          "kutuphane": "Universiteitsbibliotheek",
+          "no": "Or. 766",
+          "varak": "228 vr. ve devamı",
+          "tarih": "H. 8. yüzyıl (bkz. Voorhoeve s. 284)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "edeb 1466",
+          "varak": "-",
+          "tarih": "H. 1316 (bkz. Kat. III, 392)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "116 m",
+          "varak": "-",
+          "tarih": "bkz. Kat. III, 392"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "edeb 1527",
+          "varak": "-",
+          "tarih": "bkz. Kat. III, s. 158 ve Kat. Suppl. I, 434"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Ezher",
+          "no": "edeb 7156",
+          "varak": "188 vr. ve devamı",
+          "tarih": "H. 1291 (bkz. Kat. V, 122)"
+        },
+        {
+          "sehir": "Tahran",
+          "kutuphane": "Meclis",
+          "no": "4849",
+          "varak": "171 vr. ve devamı",
+          "tarih": "H. 7. yüzyıl"
+        }
+      ],
+      "nesir_tercume": "Yazılarından seçme (*el-Muḫtâr*): nşr. Ş. Arslân, Baabda (Lübnan) 1898, tıpkıbasım Beyrut 1966; bir risalenin Almanca tercümesi: J. Chr. Bürgel, Die Hofkorrespondenz ʿAḍud ad-Daulas, Wiesbaden 1965, s. 43–44; mektupların incelenmesi ve ilk neşri: K. U. Hachmeier (2002); diğer mektuplar için bkz. el-Husrî (İndeks).",
+      "gas": "GAS II, 592; XVI, 446–448"
+    },
+    {
+      "no": 2,
+      "ad": "K. el-İ‘tizârât",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "Mevcut",
+      "ozet": "GAS XVI, 447–448'de 'Tek parçalar' başlığı altında kaydedilen ve özür/mazeret mektuplarından oluşan risalesidir.",
+      "nushalar": [
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Veliyeddin Efendi",
+          "no": "2631",
+          "varak": "118a–123b",
+          "tarih": "H. 6. yüzyıl"
+        }
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 3,
+      "ad": "Nüsaḫu'l-mukâtebât mine'n-naẓm ve'n-neṣr el-câriye beyne'ş-Şerîf er-Raḍî ve beyne Ebî İsḥâḳ eṣ-Ṣâbiʾ",
+      "alternatif_ad": "Resâʾil eṣ-Ṣâbiʾ ve'ş-Şerîf er-Raḍî (İbnü'n-Nedîm s. 134: Mürâselâtü'ş-Şerîf er-Raḍî?)",
+      "alan": "Edebiyat & Şiir",
+      "statu": "Mevcut",
+      "ozet": "Ebû İshâk es-Sâbi’ ile [[es-serif-er-radi|eş-Şerîf er-Radî]] arasında cereyan eden manzum ve mensur mektuplaşmaların derlemesidir. Sezgin bunun belki de [[ibnu-n-nedim|İbnü'n-Nedîm]], s. 134'te *Mürâselâtü'ş-Şerîf er-Raḍî* olarak tanımladığı derleme olduğunu belirtir.",
+      "nushalar": [
+        {
+          "sehir": "Tunus",
+          "kutuphane": "Bibliothèque H. H. Abdülvahhâb",
+          "no": "-",
+          "varak": "45 vr. ve devamı",
+          "tarih": "krş. Fihr. maht. I, 520"
+        }
+      ],
+      "nesir_tercume": "H. H. Abdülvahhâb yazmasına göre *Resâʾil eṣ-Ṣâbiʾ ve'ş-Şerîf er-Raḍî*, nşr. M. Y. Necm, Kuveyt 1961; ayrıca bkz. Ş. Arslân neşri *el-Muḫtâr*, Baabda 1898 / Beyrut 1966.",
+      "gas": "GAS XVI, 448"
+    },
+    {
+      "no": 4,
+      "ad": "Alî b. el-Enbârî'yi Kınamak İçin Yazdığı Mektup",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "İktibas",
+      "ozet": "Alî b. el-Enbârî'yi kınamak amacıyla kaleme aldığı mektubudur; eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı eserinde (s. 213–215) korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "eş-Şeyzerî, Cemheretü'l-islâm, s. 213–215.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 5,
+      "ad": "el-Hâlidiyyân'ı Kınadığı Risale",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "İktibas",
+      "ozet": "el-Hâlidiyyân (el-Hâlidî kardeşler) hakkında kınama içerikli risalesidir; eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı eserinde (s. 221–222) korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "eş-Şeyzerî, Cemheretü'l-islâm, s. 221–222.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 6,
+      "ad": "Vezir Muhammed b. Bakıyye / el-Kâdî Ebû Bekr b. Kurey‘a Adına Yazdığı Risale",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "İktibas",
+      "ozet": "Vezir Muhammed b. Bakıyye / el-Kâdî Ebû Bekr b. Kurey‘a adına kaleme aldığı risaledir; eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı eserinde (s. 261–262) korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "eş-Şeyzerî, Cemheretü'l-islâm, s. 261–262.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 7,
+      "ad": "Vezir Ebû Muhammed el-Hasan b. Muhammed el-Mühellebî'ye Yazdığı Risale",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "İktibas",
+      "ozet": "Büveyhî veziri Ebû Muhammed el-Hasan b. Muhammed el-Mühellebî'ye hitaben kaleme aldığı risaledir; eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı eserinde (s. 271–272) korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "eş-Şeyzerî, Cemheretü'l-islâm, s. 271–272.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 8,
+      "ad": "‘Adudüddevle'nin Doğum Günü İçin Yazdığı Risale",
+      "alan": "Edebiyat & İnşâ",
+      "statu": "İktibas",
+      "ozet": "Büveyhî hükümdarı ‘Adudüddevle'nin doğum günü münasebetiyle yazdığı risaledir; eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı eserinde (s. 511–513) korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "eş-Şeyzerî, Cemheretü'l-islâm, s. 511–513.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 9,
+      "ad": "Edebî Türler Hakkında Risale (Une épître sur les genres littéraires)",
+      "alan": "Edebiyat Kuramı",
+      "statu": "Mevcut",
+      "ozet": "Ebû İshâk İbrâhîm b. Hilâl es-Sâbi’'in edebî türler üzerine kaleme aldığı ve Albert Arazi tarafından 1986'da yayımlanan risalesidir.",
+      "nushalar": [],
+      "nesir_tercume": "Albert Arazi, Une épître d'Ibrahim b. Hilal al-Sābi sur les genres littéraires, Studies in Islamic history and civilisation in honour of Professor David Ayalon, M. Sharon (ed.), Leiden 1986, s. 473–505.",
+      "gas": "GAS XVI, 448"
+    },
+    {
+      "no": 10,
+      "ad": "K. et-Tâcî",
+      "alan": "Tarih Yazıcılığı & Fennî Nesir",
+      "statu": "İktibas",
+      "ozet": "Büveyhî tarihi hakkında kaleme aldığı eserdir. Sezgin, es-Sâbi’'in bu eserle yeni kafiyeli/figürlü nesir üslubunu tarih kitaplarına sokan belki de ilk tarihçi olduğunu belirtir (GAS XVI, 397); ayrıca W. Madelung (1967) eserdeki Taberistan ve Gîlân Alîlerine dair kayıtları incelemiştir (GAS XVI, 446).",
+      "nushalar": [],
+      "nesir_tercume": "W. Madelung, Abû Isḥâq eṣ-Ṣâbiʾ on the Alids of Ṭabaristân and Gîlân, JNES 26 (1967), s. 17–57.",
+      "gas": "GAS XVI, 397 (TR 358), 446"
+    },
+    {
+      "no": 11,
+      "ad": "K. İḫtiyâr şi‘ri'l-Mühellebî",
+      "alan": "Şiir & Antoloji",
+      "statu": "Kayıp",
+      "ozet": "Vezir el-Mühellebî'nin şiirlerinden yaptığı seçki kitabıdır. GAS XVII Kitaplar Dizini'nde (TR 426) Ebû İshâk es-Sâbi’ adına GAS XVI, 448 atfıyla listelenir; tarama dosyasında GAS XVI, 448'deki ilgili madde satırı yer almadığından nüsha veya neşir kaydı doğrulanamamıştır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 448 (GAS XVII, TR İndeks 426)"
+    },
+    {
+      "no": 12,
+      "ad": "Dîvân (Şiir Dîvânı)",
+      "alan": "Şiir",
+      "statu": "Kayıp",
+      "ozet": "Ebû İshâk es-Sâbi’'in [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 134) tarafından zikredilen toplanmış şiir dîvânıdır; bunun bir örneği 7./13. yüzyılda Halep'te hâlâ biliniyordu (P. Sbath, MIE 49/1946/22). GAS II, 592'de günümüze ulaşan bir Dîvân yazması kaydedilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 592"
+    },
+    {
+      "no": 13,
+      "ad": "Ebû İshâk es-Sâbi’'ye Ait Kaside",
+      "alan": "Şiir",
+      "statu": "İktibas",
+      "ozet": "eş-Şeyzerî'nin *Cemheretü'l-islâm* adlı eserinde (s. 371–373) muhafaza edilen kasidesidir.",
+      "nushalar": [],
+      "nesir_tercume": "eş-Şeyzerî, Cemheretü'l-islâm, s. 371–373.",
+      "gas": "GAS XVI, 447–448"
+    },
+    {
+      "no": 14,
+      "ad": "Risâle ilâ Ebî Sehl el-Kûhî",
+      "alan": "Matematik & Geometri",
+      "statu": "Mevcut",
+      "ozet": "Matematikçi Ebû Sehl Veycen b. Rüstem el-Kûhî'ye hitaben yazdığı iki mevcut matematik mektubundan ilkidir (GAS V, 314, no. 1). Şam, Zâhiriyye 5648 nüshası V. Cilt Eklemeler (s. 402) bölümünde eklenmiştir.",
+      "nushalar": [
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ayasofya",
+          "no": "4832",
+          "varak": "vr. 129 (taramada OCR: 129%)",
+          "tarih": "H. 5. yüzyıl (bkz. Krause, s. 468)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "riyâd. 40 m",
+          "varak": "vr. 209",
+          "tarih": "H. 1159"
+        },
+        {
+          "sehir": "Şam",
+          "kutuphane": "Zâhiriyye",
+          "no": "5648",
+          "varak": "vr. 196–214 içinde",
+          "tarih": "H. 1305 (bkz. kat., s. 73–74; GAS V, 402)"
+        }
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, 314, 402"
+    },
+    {
+      "no": 15,
+      "ad": "R. eṣ-Ṣâbiʾ ilâ Ebî Sehl el-Kûhî yes'elühü'n-naẓar fî şükûk ‘araḍat lehû me'staḫrecehû ...",
+      "alan": "Matematik & Geometri",
+      "statu": "Mevcut",
+      "ozet": "Ebû İshâk es-Sâbi’'in geometrik çıkarımlarında karşılaştığı şüphelerin incelenmesini istemek üzere Ebû Sehl el-Kûhî'ye gönderdiği ikinci mektuptur (GAS V, 314, no. 2). el-Kûhî'nin bu sorulara verdiği cevaplar (GAS V, 320, no. 23–24) ağırlık merkezinin bulunması (infinitesimal yöntemlerin başlangıcı) ve el-Kûhî'nin başarısız olmuş bir kareleştirmesini ele alır.",
+      "nushalar": [
+        {
+          "sehir": "İstanbul",
+          "kutuphane": "Ayasofya",
+          "no": "4832/25",
+          "varak": "vr. 131b–133a",
+          "tarih": "H. 5. yüzyıl (bkz. Krause, s. 468)"
+        },
+        {
+          "sehir": "Kahire",
+          "kutuphane": "Dârü'l-Kütüb",
+          "no": "riyâd. 40 m",
+          "varak": "vr. 211–213",
+          "tarih": "H. 1159 (bkz. kat. V¹, 201)"
+        },
+        {
+          "sehir": "Şam",
+          "kutuphane": "Zâhiriyye",
+          "no": "5648",
+          "varak": "vr. 196–214 içinde",
+          "tarih": "H. 1305 (bkz. kat., s. 73–74; GAS V, 402)"
+        }
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, 314, 320, 402"
+    },
+    {
+      "no": 16,
+      "ad": "Üçgenlerin Çeşitli Biçimleri Hakkında Kitap",
+      "alan": "Matematik & Geometri",
+      "statu": "Kayıp",
+      "ozet": "Üçgenlerin çeşitli biçimleri üzerine kaleme aldığı eserdir; İbnü'l-Kıftî (*Hukemâ’*, s. 75) bu kitabı bizzat gördüğünü belirtir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, 314"
+    },
+    {
+      "no": 17,
+      "ad": "378/988 Şerefüddevle Gözlemevi Güneş Gözlemleri Tutanağı (Ortak Gözlem Kaydı)",
+      "alan": "Astronomi",
+      "statu": "İktibas",
+      "ozet": "Bağdat'ta Şerefüddevle'nin talimatıyla 378/988 yılında güneşin yengeç ve terazi burcuna girmesine ilişkin olarak Ebû Sehl el-Kûhî, Ebü'l-Vefâ’ el-Bûzecânî, es-Sâğânî ve diğer beş âlimle birlikte gerçekleştirdiği astronomi gözlemlerinin tutanağıdır; İbnü'l-Kıftî (*Hukemâ’*, s. 351–353) içinde alıntılarla günümüze ulaşır.",
+      "nushalar": [],
+      "nesir_tercume": "İbnü'l-Kıftî, Hukemâ’, s. 351–353.",
+      "gas": "GAS V, 314–315"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 7,
+      "kutuphaneler": "Üniversite Ktp. A.Y. 3515, Reisülküttap 901, Âşir Efendi 317 (OCR: Air 317), Topkapı Revan 1599, Veliyeddin 2631, Ayasofya 4832 (vr. 129 ve 131b–133a)",
+      "gas": "GAS V, 314; XVI, 447–448"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 6,
+      "kutuphaneler": "Dârü'l-Kütüb (edeb 1466, 116 m, edeb 1527, riyâd. 40 m [2 risale]), Ezher (edeb 7156)",
+      "gas": "GAS V, 314; XVI, 447"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 2,
+      "kutuphaneler": "Bibliothèque nationale (3314, 6195)",
+      "gas": "GAS XVI, 447"
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 2,
+      "kutuphaneler": "Zâhiriyye 5648 (vr. 196–214 içinde el-Kûhî'ye gönderilen iki matematik yazısı)",
+      "gas": "GAS V, 402"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 1,
+      "kutuphaneler": "Universiteitsbibliotheek (Or. 766)",
+      "gas": "GAS XVI, 447"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 1,
+      "kutuphaneler": "Meclis Kütüphanesi (4849)",
+      "gas": "GAS XVI, 447"
+    },
+    {
+      "sehir": "Tunus",
+      "ulke": "Tunus",
+      "sayi": 1,
+      "kutuphaneler": "Bibliothèque H. H. Abdülvahhâb (*Nüsaḫu'l-mukâtebât*)",
+      "gas": "GAS XVI, 448"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm (ö. 380/990), el-Fihrist, s. 134",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Şiirlerinin bir dîvânda toplandığı, genel biyografisi ve *Mürâselâtü'ş-Şerîf er-Raḍî* kaydı.",
+        "gas": "GAS II, 592; XVI, 446, 448"
+      },
+      {
+        "eser": "es-Se‘âlibî (ö. 429/1038), Yetîmetü'd-dehr II, 242–312; K. el-Ecnâs ve't-tecnîs",
+        "nitelik": "Biyografi & İktibas",
+        "bilgi": "Hayatı ve nesrinden geniş seçki (*Yetîme*) ile cinas çeşitleri için kitaplarından örnekler (*K. el-Ecnâs*).",
+        "gas": "GAS XVI, 106–107, 446"
+      },
+      {
+        "eser": "el-Husrî (ö. 413/1022), Zeyl, s. 252–254 ve İndeks",
+        "nitelik": "Biyografi & İktibas",
+        "bilgi": "Edebî biyografisi ve diğer mektuplarına dair iktibaslar.",
+        "gas": "GAS XVI, 446, 447"
+      },
+      {
+        "eser": "Hilâl es-Sâbi’ (ö. 448/1056), K. el-Vüzerâ’, s. 170, 312",
+        "nitelik": "Tarihî Kaynak",
+        "bilgi": "Ebû İshâk es-Sâbi’ hakkında bürokrasi ve tarih kayıtları.",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "İbnü'l-Kıftî (ö. 646/1248), İhbârü'l-‘ulemâ’ bi-ahbâri'l-hukemâ’, s. 75–76, 351–353",
+        "nitelik": "Bilim Tarihi & Tutanağı",
+        "bilgi": "Matematik/astronomi biyografisi, üçgenler kitabını görmesi (s. 75) ve 378/988 Şerefüddevle gözlemevi tutanağı (s. 351–353).",
+        "gas": "GAS V, 314–315"
+      },
+      {
+        "eser": "Yâkût el-Hamevî (ö. 626/1229), İrşâdü'l-erîb I, 324–358",
+        "nitelik": "Biyografi & İktibas",
+        "bilgi": "Kapsamlı edebî biyografisi ve metin örnekleri.",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "İbn Hallikân (ö. 681/1282), Vefeyâtü'l-a‘yân I, 14–15",
+        "nitelik": "Biyografi",
+        "bilgi": "Temel biyografi maddesi.",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "en-Nüveyrî (ö. 733/1333), Nihâyetü'l-ereb I, 40",
+        "nitelik": "Ansiklopedik Kaynak",
+        "bilgi": "Edebî ve tarihî atıf.",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "eş-Şeyzerî, Cemheretü'l-islâm, s. 213–215, 221–222, 261–262, 271–272, 371–373, 511–513",
+        "nitelik": "İktibas",
+        "bilgi": "Alî b. el-Enbârî ve el-Hâlidiyyân kınamaları, Vezir b. Bakıyye/İbn Kurey‘a, el-Mühellebî ve ‘Adudüddevle risaleleri ile bir kasidesi.",
+        "gas": "GAS XVI, 447–448"
+      },
+      {
+        "eser": "İbn Cinnî (ö. 392/1002), K. Tefsîr el-‘Aleviyyât / merâsî's-selâse (Yâkût, İrşâd V, 30–31)",
+        "nitelik": "Şiir Şerhi",
+        "bilgi": "eş-Şerîf er-Radî'nin Ebû İshâk es-Sâbi’'in ölümüne yazdığı ağıtın da yer aldığı dört şiirine ayrıntılı yorum.",
+        "gas": "GAS XVI, 356"
+      },
+      {
+        "eser": "Tâceddîn es-Sübkî (ö. 771/1370)",
+        "nitelik": "Tarihî Değerlendirme",
+        "bilgi": "es-Sâbi’'in *K. et-Tâcî* üslubunu takip eden el-‘Utbî'nin *K. el-Yemenî*'sinin Harezm'de makâmâta tercih edilmesi hakkında.",
+        "gas": "GAS XVI, 397–398"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Ş. Arslân, el-Muḫtâr (yazılarından bir seçme), Baabda (Lübnan) 1898; tıpkıbasım Beyrut 1966",
+        "dil": "Arapça",
+        "konu": "Ebû İshâk es-Sâbi’'in mektup ve risalelerinden seçme neşir",
+        "gas": "GAS XVI, 448"
+      },
+      {
+        "eser": "M. Y. Necm, Resâʾil eṣ-Ṣâbiʾ ve'ş-Şerîf er-Raḍî, Kuveyt 1961",
+        "dil": "Arapça",
+        "konu": "Tunus H. H. Abdülvahhâb yazmasına göre eş-Şerîf er-Radî ile yazışmalarının neşri",
+        "gas": "GAS XVI, 448"
+      },
+      {
+        "eser": "J. Chr. Bürgel, Die Hofkorrespondenz ʿAḍud ad-Daulas, Wiesbaden 1965, s. 43–44",
+        "dil": "Almanca",
+        "konu": "Risalelerinden birinin Almanca tercümesi",
+        "gas": "GAS XVI, 448"
+      },
+      {
+        "eser": "Albert Arazi, Une épître d'Ibrahim b. Hilal al-Sābi sur les genres littéraires, Studies in Islamic history and civilisation in honour of Professor David Ayalon, M. Sharon (ed.), Leiden 1986, s. 473–505",
+        "dil": "Fransızca / Arapça",
+        "konu": "Edebî türler hakkındaki risalesinin neşir ve incelemesi",
+        "gas": "GAS XVI, 448"
+      },
+      {
+        "eser": "Klaus U. Hachmeier, Die Briefe Abû Isḥâq İbrâhîm eṣ-Ṣâbiʾs (st. 384/994 A.H./A.D.), Hildesheim, Zürich, New York 2002",
+        "dil": "Almanca / Arapça",
+        "konu": "Ünlü Arap inşâ kâtibinin mektup derlemesi üzerine araştırmalar ve bazı mektuplarının ilk neşri",
+        "gas": "GAS XVI, 446–447"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "F. Krenkow, EI¹ IV, 20–21 & F. C. De Blois, EI² VIII, 674",
+        "konu": "İslam Ansiklopedisi maddeleri",
+        "gas": "GAS XVI, 446–447"
+      },
+      {
+        "eser": "Z. Mübârek, en-Neşrü'l-fennî II, 290–301",
+        "konu": "Arap fennî nesri tarihinde Ebû İshâk es-Sâbi’",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "Ş. Dayf, el-Fen ve meẕâhibuhû fi'n-neşri'l-‘arabî, s. 217–225",
+        "konu": "Fennî nesir (*et-taṣnî‘* / *taṣannu‘*) akımı ve es-Sâbi’'in yeri",
+        "gas": "GAS XVI, 397–399, 446"
+      },
+      {
+        "eser": "H. Ritter, Geheimnisse, s. 327–328, 335",
+        "konu": "Edebî sanatlar ve üslup incelemesi",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "J. Chr. Bürgel, Die Hofkorrespondenz ʿAḍud ad-Daulas, Wiesbaden 1965, s. 18–21, 21–23, 112–121",
+        "konu": "‘Adudüddevle dönemi saray yazışmaları",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "W. Madelung, Abû Isḥâq eṣ-Ṣâbiʾ on the Alids of Ṭabaristân and Gîlân, JNES (Chicago) 26/1967/17–57",
+        "konu": "Taberistan ve Gîlân Alîleri hakkında es-Sâbi’'in tarihî verileri",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "A. el-Cündî, Beyne kâtib ve şâ‘ir, Mecelletü'l-Mecma‘i'l-‘İlmiyyi'l-‘Arabî (Şam) 44/1969/866–874",
+        "konu": "Kâtip ve şair kimliği üzerine inceleme",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "‘A. Hasan Emîn, Ebû İsḥâḳ eṣ-Ṣâbiʾ sîreten ve fennen, Mecelletü Külliyyeti'l-Âdâb (Bağdat) 18/1974/7–27",
+        "konu": "Hayatı ve edebî sanatı üzerine inceleme",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "M. Van Damme, Les quarante-deux premières lettres du secrétaire buyide Abû Isḥâq eṣ-Ṣâbiʾ (m. en 384/994) et leur répartition dans quelques autres ms., Arabica 21/1974/184–186",
+        "konu": "İlk 42 mektubunun farklı yazmalardaki dağılımı",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "M. Van Damme, Les sources écrites concernant l'oeuvre du secrétaire buyide Abû Isḥâq eṣ-Ṣâbiʾ, Cezayir 1973, s. 175–181 (krş. Bû Yahyâ eş-Şâzilî, Tunus 12/1975/167)",
+        "konu": "Eserlerine dair yazılı kaynaklar",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "M. A. Talas, Mecelletü'l-Mecma‘i'l-‘İlmiyyi'l-‘Arabî (Şam) 30/1955/453–454",
+        "konu": "İbn Cinnî'nin eş-Şerîf er-Radî ağıtlarına şerhi",
+        "gas": "GAS XVI, 356"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "P. Sbath, Mémoires de l'Institut d'Égypte (MIE) 49/1946/22",
+        "kapsam": "7./13. yy.'da Halep'te bilinen Dîvân örneği",
+        "gas": "GAS II, 592"
+      },
+      {
+        "eser": "M. Krause, Stambuler Handschriften islamischer Mathematiker, s. 468",
+        "kapsam": "Ayasofya 4832'deki el-Kûhî yazışmaları",
+        "gas": "GAS V, 314, 320"
+      },
+      {
+        "eser": "Kahire Dârü'l-Kütüb Kataloğu V¹, 201; III, 158, 392; Suppl. I, 434",
+        "kapsam": "riyâd. 40 m matematik yazması ve edeb 1466, 116 m, edeb 1527 yazmaları",
+        "gas": "GAS V, 314; XVI, 447"
+      },
+      {
+        "eser": "Şam Zâhiriyye Kataloğu, s. 73–74",
+        "kapsam": "Zâhiriyye 5648 (vr. 196–214) matematik mektupları",
+        "gas": "GAS V, 402"
+      },
+      {
+        "eser": "O. Rescher, ZDMG 68/1914/380, 388",
+        "kapsam": "İstanbul kütüphanelerindeki Resâ'il yazmaları (Âşir 317 vb.)",
+        "gas": "GAS XVI, 447"
+      },
+      {
+        "eser": "Fihristü'l-mahtûtât (Fihr. maht.) I, 520, 523",
+        "kapsam": "Tunus H. H. Abdülvahhâb ve İstanbul Âşir 317 yazmaları",
+        "gas": "GAS XVI, 447–448"
+      },
+      {
+        "eser": "Topkapı Sarayı Kütüphanesi Kataloğu (Kat.) III, 343; Ezher Kat. V, 122",
+        "kapsam": "Revan 1599 ve Ezher edeb 7156 yazmaları",
+        "gas": "GAS XVI, 447"
+      },
+      {
+        "eser": "G. Vajda (s. 578), M. Jawâd (REI 12/1938/286) ve P. Voorhoeve (s. 284)",
+        "kapsam": "Paris 3314, Paris 6195 ve Leiden Or. 766 yazmaları",
+        "gas": "GAS XVI, 447"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "C. Brockelmann, GAL G I, 96, S I, 153–154",
+        "konu": "Arap edebiyatı tarihindeki yeri ve bibliyografya",
+        "gas": "GAS XVI, 446"
+      },
+      {
+        "eser": "H. Suter, Die Mathematiker und Astronomen der Araber und ihre Werke, s. 70",
+        "konu": "Matematikçi ve astronom olarak biyografik kaydı",
+        "gas": "GAS V, 314"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Tarih Yazıcılığında Fennî Nesir Başlangıcı ve *Taṣannu‘* Değerlendirmesi",
+      "tur": "Üslup & İhtiyat Kaydı",
+      "ozet": "Fuat Sezgin, es-Sâbi’'in *K. et-Tâcî* ile yeni fennî nesir üslubunu tarih yazımına sokan ilk tarihçi olduğunu 'belki de' ihtiyatıyla ifade eder. Ş. Dayf ise es-Sâbi’, Bedî‘uzzamân ve Ebû Bekr el-Hârizmî evresinde sözbilimsel figürlerin ve secili nesrin yoğun kullanımında sonraki nesilleri de etkileyen abartılı bir temayül görerek bunu *taṣannu‘* ('yapmacık') olarak adlandırır.",
+      "gas": "GAS XVI, 397–399"
+    },
+    {
+      "baslik": "*Nüsaḫu'l-mukâtebât* ile İbnü'n-Nedîm'deki *Mürâselâtü'ş-Şerîf er-Raḍî* Özdeşliği",
+      "tur": "Bibliyografik İhtiyat",
+      "ozet": "Tunus H. H. Abdülvahhâb yazmasında bulunan ve M. Y. Necm tarafından yayımlanan eş-Şerîf er-Radî yazışmaları (*Nüsaḫu'l-mukâtebât*) hakkında Sezgin, 'Bu belki de İbnü'n-Nedîm, s. 134'te *Mürâselâtü'ş-Şerîf er-Raḍî* olarak tanımladığı derlemedir' diyerek ihtiyatlı bir özdeşleştirme yapar.",
+      "gas": "GAS XVI, 448"
+    },
+    {
+      "baslik": "378/988 Şerefüddevle Gözlemevi Tutanağının İçerik Sınırlılığı",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "İbnü'l-Kıftî'nin (*Hukemâ’*, s. 351–353) aktardığı 378/988 yılı güneşin yengeç ve terazi burcuna giriş gözlem tutanağının, geniş kapsamlı bir yazıdan yapılan kısmi bir alıntı olup veriler ve katılan âlimlerin isimleri dışında pek fazla önemli bilgi içermediği Sezgin tarafından dipnotta vurgulanır.",
+      "gas": "GAS V, 315 dn. 2"
+    },
+    {
+      "baslik": "el-Kûhî ile Geometri Yazışmalarında Ağırlık Merkezi ve Başarısız Kareleştirme",
+      "tur": "Matematik Tarihi Tenkidi",
+      "ozet": "Ebû İshâk es-Sâbi’'in sorularına el-Kûhî'nin verdiği yanıtların, ağırlık merkezinin bulunması alanındaki dikkate değer başarıların (infinitesimal yöntemlerin başlangıcı) yanı sıra el-Kûhî'nin başarısız olmuş bir kareleştirmesini de konu edindiği kaydedilir.",
+      "gas": "GAS V, 320"
+    },
+    {
+      "baslik": "Tarama Kapsamı, OCR Varyantları ve Adaş Ayıklaması",
+      "tur": "Metodolojik İhtiyat",
+      "ozet": "Cilt I dizininde (I, 184; TR 749, 830) geçen muhaddis Ebû İshâk İbrâhîm b. Ebî Sâbit adaş olarak ayrıştırılmıştır. Cilt VII dizininde (TR 378, 386) s. 331'e atıf bulunmakla birlikte tarama dosyasında gövde metni yer almamaktadır. Cilt XVI, 447–448 geçişinde ilk yazma satırının başı kesik yansımış; Cilt XVII dizininde ise isim OCR nedeniyle `eş-Şa‘bî` (TR 310), `K. İḫtiyâr şi‘ri'l-Mühellebî` (XVI, 448; TR 426) ise ek başlık olarak tespit edilmiştir.",
+      "gas": "GAS I, 184; VII, TR 378, 386; XVI, 447–448; XVII, TR 310, 426"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "II, 592",
+      "bolum": "Şiir — Abbâsî Dönemi",
+      "icerik": "Ana Şiir Maddesi: 313/925 doğumu, Mu‘izzüddevle ve ‘İzzüddevle döneminde dîvânü'l-inşâ yöneticiliği, 384/994 vefatı, toplanmış Dîvân'ı (İbnü'n-Nedîm 134) ve 7./13. yy.'da Halep'te bilinen örneği (P. Sbath)."
+    },
+    {
+      "gas": "II, 597",
+      "bolum": "Şiir — Bağdat ve Sâmerrâ (eş-Şerîf er-Radî)",
+      "icerik": "eş-Şerîf er-Radî'nin seçkileri ve tek tük şiirleri arasında Ebû İshâk es-Sâbi’ kaydı (Berlin 7603/3, vr. 95a ve Gotha 26, vr. 151a)."
+    },
+    {
+      "gas": "II, 627",
+      "bolum": "Şiir — Abbâsî Dönemi (es-Serî er-Reffâ’)",
+      "icerik": "es-Serî er-Reffâ’'nın Ebû İshâk es-Sâbi’'ye yönelttiği ve el-Hâlidiyyân kardeşlerden şikâyet ettiği şiiri."
+    },
+    {
+      "gas": "II, TR İndeks 716, 305",
+      "bolum": "Cilt II İndeksler",
+      "icerik": "`Ebû İsḥâḳ eṣ-Ṣâbiʾ bkz. İbrâhîm b. Hilâl` (TR 716) ve `İbrâhîm b. Hilâl Ebû İsḥâḳ eṣ-Ṣâbiʾ 592` (TR 305)."
+    },
+    {
+      "gas": "V, 314 (TR 280; İçindekiler TR 341)",
+      "bolum": "Arap Matematikçileri",
+      "icerik": "Ana Matematik Maddesi: 313/925–384/994, Şerefüddevle gözlemevi çalışmaları, Ebû Sehl el-Kûhî'ye 2 matematik mektubu (Ayasofya 4832, Kahire riyâd. 40 m) ve İbnü'l-Kıftî'nin (s. 75) gördüğü üçgenler kitabı."
+    },
+    {
+      "gas": "V, 314–315",
+      "bolum": "Arap Matematikçileri — Ebû Sehl el-Kûhî",
+      "icerik": "378/988 yılında Bağdat'ta Şerefüddevle'nin talimatıyla güneş gözlemleri yürüten 9 kişilik gözlemevi heyeti içinde yer alması (dn. 1–2)."
+    },
+    {
+      "gas": "V, 320–321 (TR 285)",
+      "bolum": "Arap Matematikçileri — Ebû Sehl el-Kûhî (No. 23–24)",
+      "icerik": "el-Kûhî'nin Ebû İshâk es-Sâbi’'in geometri sorularına verdiği iki yanıt (ağırlık merkezi / infinitesimal yöntemler ve başarısız kareleştirme; Ayasofya 4832, Kahire riyâd. 40 m)."
+    },
+    {
+      "gas": "V, 402 (TR 361)",
+      "bolum": "V. Cilt İçin Eklemeler (S. 314)",
+      "icerik": "Ebû Sehl el-Kûhî'ye gönderdiği iki yazının bir diğer kopyası: Şam, Zâhiriyye 5648 (vr. 196–214, H. 1305)."
+    },
+    {
+      "gas": "V, TR İndeks 419, 422",
+      "bolum": "Cilt V İndeksler",
+      "icerik": "`Ebû İsḥâḳ eṣ-Ṣâbiʾ bkz. İbrâhîm b. Hilâl b.` (TR 419) ve `İbrâhîm b. Hilâl b. İbrâhîm el-Harrâni Ebû İsḥâḳ eṣ-Ṣâbiʾ 314, 315, 320, 402` (TR 422)."
+    },
+    {
+      "gas": "VII, 331 (TR İndeks 378, 386)",
+      "bolum": "Cilt VII İndeksler",
+      "icerik": "`Ebû İsḥâḳ eş-Şâbî' bkz. İbrâhîm b. Hilâl` (TR 378) ve `İbrâhîm b. Hilâl Ebû İsḥâḳ eş-Şâbî' 331` (TR 386) — taramada gövde metni bulunmamaktadır."
+    },
+    {
+      "gas": "XVI, 106–107 (TR 97)",
+      "bolum": "Edebiyat I — es-Se‘âlibî",
+      "icerik": "es-Se‘âlibî'nin *K. el-Ecnâs ve't-tecnîs* eserinde cinas türleri için Ebû İshâk es-Sâbi’'in kitaplarından örnekler vermesi."
+    },
+    {
+      "gas": "XVI, 356 (TR 322)",
+      "bolum": "Edebiyat I — Antolojiler / İbn Cinnî",
+      "icerik": "İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* / *merâsî's-selâse* eserinde eş-Şerîf er-Radî'nin Ebû İshâk es-Sâbi’'ye yazdığı ağıtı yorumlaması."
+    },
+    {
+      "gas": "XVI, 397–399 (TR 358–359)",
+      "bolum": "Edebiyat I — Fennî Nesir Tarihine Giriş",
+      "icerik": "İbnü'l-‘Amîd ile Bağdat kaleminde fennî nesir (*et-taṣnî‘* / *taṣannu‘*) akımının ilk temsilcisi olması ve *K. et-Tâcî* ile bu üslubu tarih yazımına sokan belki ilk tarihçi sayılması (el-‘Utbî'ye etkisi)."
+    },
+    {
+      "gas": "XVI, 446–448 (TR 403–404; İçindekiler TR 448)",
+      "bolum": "Edebiyat I — Bağdat İnşâ Kalemi (Ana Madde)",
+      "icerik": "Ana Edebiyat/İnşâ Maddesi: klasik kaynaklar, modern incelemeler, *er-Resâ'il* yazmaları (İÜ A.Y. 3515 7 dosya vb.), *K. el-İ‘tizârât*, *Nüsaḫu'l-mukâtebât*, eş-Şeyzerî iktibasları, neşirler ve edebî türler risalesi."
+    },
+    {
+      "gas": "XVII, TR İndeks 137, 310, 426",
+      "bolum": "Cilt XVII İndeksler",
+      "icerik": "`Ebû İsḥâḳ eş-Şaʿbî [es-Sâbi’] bkz. İbrâhîm b. Hilâl b. İbrâhîm` (TR 310); `(Ebû İsḥâḳ eṣ-Ṣâbiʾ) XVI, 448` (TR 137); `K. İḫtiyâr şiʿri'l-Mühellebî (Ebû İsḥâḳ eṣ-Ṣâbiʾ) XVI, 448` (TR 426)."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Kayıt yok (dizinde eşleşen Ebû İshâk İbrâhîm b. Ebî Sâbit [I, 184] adaş olarak ayrıştırıldı)"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "ana",
+      "ozet": "Ana Şiir Maddesi (592): Dîvân, 313–384; eş-Şerîf er-Radî (597) & es-Serî er-Reffâ’ (627)"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana Madde (314): el-Kûhî'ye 2 mektup, üçgenler kitabı, 378/988 gözlemevi (315), el-Kûhî yanıtları (320) & Zâhiriyye eki (402)"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Tarama kaydı yok (gözlem faaliyetleri V, 314–315'te belgelenmiştir)"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Dizinde s. 331 kaydı (TR 378, 386); gövde metni taramada yer almamaktadır"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "Ana İnşâ Maddesi (446–448): Resâ'il yazmaları, K. et-Tâcî & fennî nesir (397–399), Se‘âlibî (106–107), İbn Cinnî (356)"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "var",
+      "ozet": "İndeksler: eş-Şa‘bî [es-Sâbi’] (TR 310), XVI, 448 atfı (TR 137) & K. İḫtiyâr şi‘ri'l-Mühellebî (TR 426)"
+    }
+  ]
+}

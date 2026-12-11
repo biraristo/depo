@@ -1,0 +1,11 @@
+{
+  "id": "el-asmai",
+  "ad": "el-Asma‘î",
+  "gemini_durum": "bekliyor",
+  "claude_durum": "tamamlandi",
+  "claude_guncelleme": "2026-12-10T15:31:25",
+  "chatgpt_durum": "bekliyor",
+  "notlar": "Claude iş hattı: yazar ajan + bağımsız denetçi ajan + ana ajan son kontrolü. Ayrıntı claude_inceleme.md'de.",
+  "eser_sayisi": 110,
+  "katki_sayisi": 34
+}

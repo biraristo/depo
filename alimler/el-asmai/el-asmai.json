@@ -1,0 +1,2820 @@
+{
+  "id": "el-asmai",
+  "ad_kisa": "el-Asma‘î",
+  "ad_tam": "Ebû Sa‘îd ‘Abdülmelik b. Kureyb el-Bâhilî el-Asma‘î",
+  "arapca_ad": "أبو سعيد عبد الملك بن قريب الأصمعي",
+  "lakaplar": [
+    "el-Asma‘î (GAS VIII, 71)",
+    "el-Bâhilî (GAS VIII, 71)"
+  ],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "filolog-şiir-râvîsi",
+  "donem": "Abbasî Dönemi, 2./8. yüzyılın ikinci yarısı – 3./9. yüzyılın başı",
+  "yuzyil_hicri": 3,
+  "dogum": "122/740, Basra (GAS VIII, 71; III, 364)",
+  "vefat": "GAS'ta iki ayrı tarih: 213/828 (VIII, 71; IX, 66; XV, 7; XVI, 26) ve 216/831 (II, 62, 613; III, 364; IV, 333; VII, 344). Bkz. tenkitler.",
+  "sehirler": [
+    "Basra",
+    "Bağdat",
+    "Mekke"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Basra",
+      "bolge": "Irak",
+      "not": "Doğum yeri olarak verilir.",
+      "gas": "GAS VIII, 71"
+    },
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Basra",
+        "bolge": "Irak",
+        "rol": "Doğum yeri; memleketinde öğrenim görmüş, başlangıçta yoksul koşullarda yaşamıştır (GAS VIII, 71).",
+        "donem": "GAS'ta belirtilmiyor",
+        "gas": "GAS VIII, 71"
+      },
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Hârûn'un halifeliğinde şöhreti üzerine halife onu Bağdat'a çağırıp oğlu el-Emîn'in eğitimini ona emanet etmiştir (GAS VIII, 71).",
+        "donem": "Hârûn er-Reşîd dönemi",
+        "gas": "GAS VIII, 71"
+      },
+      {
+        "sehir": "Mekke",
+        "bolge": "Hicaz",
+        "rol": "Şenferâ'nın şiirlerini Mekke'de İmâm eş-Şâfi‘î ile birlikte okuduğu aktarılır (GAS II, 134).",
+        "donem": "GAS'ta belirtilmiyor",
+        "gas": "GAS II, 134"
+      }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Sözlükbilim ve filoloji",
+    "Arap şiiri rivayeti ve dîvân düzenleme",
+    "Antoloji (Asma‘iyyât)",
+    "Edebiyat eleştirisi ve belâgat",
+    "Zooloji",
+    "İnsan anatomisi terminolojisi",
+    "Botanik",
+    "Envâ (meteoroloji-astronomi)",
+    "Coğrafya",
+    "Biçim bilgisi (sarf)",
+    "Atasözleri"
+  ],
+  "epigraf_ozet": "Basra'da 122/740'ta doğan, nâdir haberlerin ve eski Arap şiirinin rivayetinde öne çıkan, Hârûn er-Reşîd'in oğlu el-Emîn'in eğitimi için Bağdat'a çağırdığı filolog. Asma‘iyyât antolojisini ve çok sayıda şair dîvânının düzenlemesini, Fuhûletü'ş-şu‘arâ' kitapçığını, K. el-Ecnâs'ı ve at, deve, koyun, vahşi hayvan, insan anatomisi, bitki, envâ ve Arabistan coğrafyası üzerine sözlükbilimsel monografileri kaleme almış; sonraki lügatçıların ve coğrafyacıların başlıca kaynaklarından biri olmuştur.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in Arap-İslam Bilimler Tarihi'ne (GAS) dayanır; dışarıdan bilgi eklenmemiştir. Atıflar özgün cilt ve sayfa numaralarını gösterir. el-Asma‘î GAS'ta tek madde olarak değil, ciltlere dağılmış biçimde ele alınır: şiir/dîvân rivayeti ve Asma‘iyyât (II, 55–56 ve ilgili şair maddeleri; kendi şiiri II, 613), zooloji (III, 364–365), botanik (IV, 333–334), envâ (VII, 344–345), sözlükbilim (VIII, 71–76; Ekler 267–268), biçim bilgisi (IX, 66–67), coğrafya (XV, 7–8) ve edebiyat kuramı/antolojiler (XVI, 26–28; 273–278). Sezgin'in bu ciltlerde verdiği dîvân düzenlemeleri ve rivayet ettiği dîvânlar (XVI, 275–276; II'deki şair maddeleri) ayrı eser kaydı ve ayrı katkı olarak işlenmiştir; salt ‘kaynak olarak anılma’ olan yerler kapsam tablosunda ayrıca işaretlenmiştir. Özgün VIII. cildin 12, 13, 52, 260, 266–268 ile XVI. cildin 274. sayfa işaretleri Türkçe metinde eksik ya da düzensizdir (metin boş değildir); bu sayfalar satır içi işaretler ve komşu sayfalardan yeniden kurulmuştur. Bkz. tenkitler ve rapor.",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-ubeyde",
+      "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
+      "not": "Başlıca rakibi; GAS VIII, 71 başındaki ilk eser sırası (K. ed-Devâhî, el-Hudûd, el-Kavârîr, el-Bekre, el-Bülh, Âşâru'l-cezûr, Mecâz el-Kur'ân vb.) ona aittir, el-Asma‘î'ye atfedilmemiştir.",
+      "gas": "GAS VIII, 71"
+    },
+    {
+      "id": "ibn-ahil-asmai",
+      "ad": "İbn Ahi'l-Asma‘î ‘Abdurrahmân b. ‘Abdullâh",
+      "not": "Yeğeni; ayrı bir kişidir. Yâkût'un Cezîretü'l-‘Arab'ı tanıması İbn Düreyd'in bu yeğenden rivayeti üzerinden anlatılır.",
+      "gas": "GAS XV, 7; XVI, 280"
+    },
+    {
+      "id": "muhammed-abdulcevad-el-asmai",
+      "ad": "Muhammed ‘Abdülcevâd el-Asma‘î",
+      "not": "Çağdaş neşirci; GAS XVI, 379'da Beyrut 1984 neşri anılan çağdaş neşirci; bilgileri el-Asma‘î'ye yüklenmemiştir.",
+      "gas": "GAS XVI, 379; XVI, 379"
+    },
+    {
+      "id": "abdulcevad-el-cumerd",
+      "ad": "‘Abdülcevâd el-Cûmerd",
+      "not": "el-Asma‘î üzerine modern monografi (Beyrut 1955) yazarıdır; kaynak olarak anılır (GAS VIII, 72).",
+      "gas": "GAS VIII, 72"
+    },
+    {
+      "id": "pseudo-asmai",
+      "ad": "Pseudo-Asma‘î",
+      "not": "Nihâyetü'l-ereb fî ahbâri'l-furs ve'l-‘arab ve Vasâyâ el-mülûk gibi sonradan ona nispet edilen eserlerin yazarı/derleyicisi; bu eserlerin bilgisi el-Asma‘î'ye mal edilmemiştir (bkz. eserler).",
+      "gas": "GAS XVI, 276–277; XVII, 12, 18"
+    },
+    {
+      "id": "kureybe-ummul-behlul",
+      "ad": "Kureybe Ümmü'l-Behlûl el-Esediyye",
+      "not": "‘Kureyb’ kökü nedeniyle aramaya karışan kadın; el-Asma‘î ile ilgisi yoktur.",
+      "gas": "GAS II, 86–87"
+    },
+    {
+      "id": "ebu-kureyb",
+      "ad": "Ebû Kureyb ve Küreyb adlı kişiler",
+      "not": "Ebû Kureyb Muhammed b. el-‘Alâ (ö. 247/861) ve Küreyb adlı başka kişiler; el-Asma‘î'nin babası Kureyb ile karıştırılmamalıdır.",
+      "gas": "GAS I, 22, 30, 286"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Asma‘iyyât ve dîvân düzenlemeleri",
+      "deger": "92 kasîde ve 71 şairin parçaları",
+      "ozet": "Asma‘iyyât antolojisi ile pek çok şairin filolojik dîvân düzenlemesi; bir kısmı [[ibn-dureyd|İbn Düreyd]], Ebû Hâtim ve [[ebu-ali-el-kali|el-Kâlî]] yoluyla İspanya'ya ulaşmıştır.",
+      "gas": "GAS II, 55–56; XVI, 275–276; VIII, 72"
+    },
+    {
+      "baslik": "Fuhûletü'ş-şu‘arâ' ve edebî terimler",
+      "deger": "Elde kalan en eski edebiyat eleştirisi kitapçığı; K. el-Ecnâs",
+      "ozet": "Şairlerin ‘fahl’ derecesine dair genellikle gerekçesiz hükümler ve tecnîs üzerine monografi; mutâbaka, iltifât ve isti‘âre konularında kendisine dayanan anlatımlar.",
+      "gas": "GAS II, 94; XVI, 13, 18, 26–28, 42, 46"
+    },
+    {
+      "baslik": "Hayvan, insan, bitki, envâ ve coğrafya monografileri",
+      "deger": "Ebû ‘Ubeyd'deki alıntılar: deve ~400, vahşi hayvan ~90, at ~40, koyun ~40, botanik ~200",
+      "ozet": "Halk el-insân, el-Fark, el-Vuhûş, el-Hayl, el-İbil, eş-Şâ', en-Nebât, el-Envâ', Cezîretü'l-‘Arab gibi eserler.",
+      "gas": "GAS III, 364–365; IV, 333–334; VII, 344–345; VIII, 73–75; XV, 7–8"
+    },
+    {
+      "baslik": "Sözlükbilim ve dil bilgisi",
+      "deger": "Eşanlamlı, zıt anlamlı, etimoloji, kalb-ibdâl, sarf",
+      "ozet": "el-Müterâdif, el-Eddâd, el-İştikâk, el-Kalb ve'l-ibdâl, el-Emsâl, Fe‘altü ve ef‘altü, el-Memdûd ve'l-maksûr vb.",
+      "gas": "GAS VIII, 72–73; IX, 66–67"
+    }
+  ],
+  "biyografi": [
+    "Sezgin'e göre Ebû Sa‘îd ‘Abdülmelik b. Kureyb el-Bâhilî 122/740'ta Basra'da doğmuş, memleketinde öğrenim görmüş ve başlangıçta yoksul koşullarda yaşamıştır (GAS VIII, 71; ayrıca III, 364).",
+    "Hocaları [[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]], ‘Îsâ b. ‘Umer, Halefü'l-Ahmer, [[yunus-b-habib|Yûnus b. Habîb]] ve el-Halîl b. Ahmed; öğrencileri [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]], Ebû ‘Ubeyd el-Kâsım b. Sellâm, er-Riyâşî ve es-Sükkerî'dir (GAS VIII, 71).",
+    "İlmî ağırlığı nâdir haberler ve eski Arap şiirinin rivayetindedir; dindarlığı sebebiyle Kur'an ve hadisi yorumlamadığı söylenir. Hârûn'un halifeliğinde şöhreti öyle yayılmıştır ki halife onu Bağdat'a çağırıp oğlu el-Emîn'in eğitimini ona vermiştir. Başlıca rakibi [[ebu-ubeyde|Ebû ‘Ubeyde]]'ye karşı, kendini daha iyi sunması nedeniyle saray ve ileri gelen ailelerce sıklıkla tercih edilmiştir (GAS VIII, 71).",
+    "Ölüm yılı GAS'ta 213/828 (VIII, 71) ya da 216/831 (II, 62, 613; III, 364; IV, 333) olarak geçer; IV, 333'te 215 ve 217 kabul edilemez denir. Ölüm yeri belirtilmez."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin, el-Kıftî'ye atfen el-Asma‘î'nin haber ve şiir rivayetinde [[ebu-ubeyde|Ebû ‘Ubeyde]] ve Ebû Zeyd'den daha ustaca olduğunun övüldüğünü aktarır (GAS XVI, 26–27).",
+    "Eserlerinin içerik bakımından yetersiz ve parçalı bulunduğu, rivayetlerinin hatalı sayıldığı, Asma‘iyyât'ın da rağbet görmediği belirtilir (GAS XVI, 275; II, 55–56).",
+    "Şiir eleştirisinde Nâbiğa ez-Zübyânî'ye çok yüksek bir yer vermiş, ‘fahl’ terimini çok sıkı kullanmış, hükümlerini çoğunlukla gerekçelendirmemiştir (GAS XVI, 26–28; II, 94)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Nâdir haberlerin ve eski şiirin rivayeti",
+      "alt_baslik": "İlmî ağırlığı haber ve şiir rivayetinde",
+      "alan": "Şiir Rivayeti",
+      "metin": "Sezgin'e göre el-Asma‘î'nin ilmî çalışmalarının ağırlık noktası nâdir haberler ve eski Arap şiirinin rivayetidir (GAS VIII, 71). el-Kıftî'ye atfen haber ve şiirleri [[ebu-ubeyde|Ebû ‘Ubeyde]] ve Ebû Zeyd'den daha ustaca naklettiği için övülür (GAS XVI, 26–27).",
+      "dayanak_turu": "Biyobibliyografi",
+      "dayanak": "GAS VIII, 71; XVI, 26–27",
+      "onculler": "[[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]], Halefü'l-Ahmer, [[yunus-b-habib|Yûnus b. Habîb]]",
+      "ihtiyat_kaydi": "Eleştirmenler rivayetlerini hatalı bulmuştur (GAS XVI, 275).",
+      "sonraki_etki": "Ebû Hâtim, Ebû ‘Ubeyd ve diğer öğrencilerinin kaynağı",
+      "gas": "GAS VIII, 71; XVI, 26–27, 275"
+    },
+    {
+      "no": 2,
+      "baslik": "Asma‘iyyât antolojisi",
+      "alt_baslik": "92 kasîde ve 71 şairden parçalar",
+      "alan": "Şiir Antolojisi",
+      "metin": "Asma‘iyyât, Hammâd er-Râviye ve el-Mufaddal'dan sonraki üçüncü büyük antolojidir: 92 kasîde ve 71 şairin parçaları (44 câhiliyye, 14 muhadram, 6 İslâmî, 7 meçhul). Hârûn er-Reşîd'in isteğiyle derlendiği söylenir. Mukıllûn şairlerden bir seçmedir; Sezgin, Brockelmann'ın malzemenin büyük ölçüde tükendiği görüşünü reddeder (GAS II, 55–56).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS II, 55–56; XVI, 262, 275",
+      "onculler": "Hammâd er-Râviye, el-Mufaddal b. Seleme",
+      "ihtiyat_kaydi": "İyi karşılanmadığı belirtilir; İbnü'n-Nedîm'in kötüleyici hükmü Sezgin'e göre Asma‘iyyât'a değil dîvân düzenlemelerine aittir.",
+      "sonraki_etki": "Ahlwardt (1902) ve Şâkir-Hârûn (1955) neşirleri; el-Ahfeş el-Asgar'ın el-İhtiyâreyn'i Mufaddaliyyât ve Asma‘iyyât'ın özetidir (GAS XVI, 336)",
+      "gas": "GAS II, 53–56; XVI, 262, 275, 336"
+    },
+    {
+      "no": 3,
+      "baslik": "Altı şairin dîvânı",
+      "alt_baslik": "Tarafe tertibinin filolojik kökeni",
+      "alan": "Dîvân Düzenleme",
+      "metin": "el-Asma‘î Nâbiğa ez-Zübyânî, ‘Antere, Tarafe, Züheyr, ‘Alkame ve İmruülkays şiirlerini düzenlemiştir. Tarafe'nin en eski filolojik tertibi ona dayanır; Ebû ‘Amr b. el-Alâ'nın ona rivayet izni vermiş olması muhtemeldir. [[ibnus-sikkit|İbnü's-Sikkît]]'in şerhi onun tertibine dayanır (GAS II, 117, 120).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS II, 108, 117, 120; XVI, 275",
+      "onculler": "[[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]]",
+      "ihtiyat_kaydi": "‘Muhtemeldir’ ifadesi Sezgin'e aittir.",
+      "sonraki_etki": "[[ibnus-sikkit|İbnü's-Sikkît]]'in şerhi; Şentemerî şerhi",
+      "gas": "GAS II, 108, 117, 120"
+    },
+    {
+      "no": 4,
+      "baslik": "Câhiliyye ve muhadram şairlerin dîvân düzenlemeleri",
+      "alt_baslik": "XVI, 275–276 listesine göre onlarca şair",
+      "alan": "Dîvân Düzenleme",
+      "metin": "Sezgin, XVI, 275–276'da el-Asma‘î'nin düzenlediği/rivayet ettiği dîvânları sıralar: Lebîd, el-A‘şâ Meymûn, ‘Urve b. el-Verd, Mühelhil, Evs b. Hacer, el-Mütelemmis, A‘şâ Bâhile, el-Hutay'e, Düreyd b. es-Simme, Hassân b. Sâbit, el-Hansâ', Ebû Zü‘eyb ve çok sayıda başkası. Her biri eser kayıtlarında ayrı verilmiştir.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS XVI, 275–276; 127, 132, 142, 149, 172, 174, 187, 189, 196, 203, 205, 211, 212, 213–214, 222, 228, 237, 243, 246, 248, 249, 252, 256, 257, 267, 269, 286, 291, 313, 333, 336, 345",
+      "onculler": "[[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]]",
+      "ihtiyat_kaydi": "Listenin İbnü'n-Nedîm'deki 24 tertibe dayandığı belirtilir; hangilerinin günümüze ulaştığı çoğu için açıklanmaz.",
+      "sonraki_etki": "Dîvânların bir kısmı [[ebu-ali-el-kali|el-Kâlî]] ile İspanya'ya ulaştı (örn. ‘Amr b. Şe's)",
+      "gas": "GAS 127, 132, 142, 149, 172, 174, 187, 189, 196, 203, 205, 211, 212, 213–214, 222, 228, 237, 243, 246, 248, 249, 252, 256, 257, 267, 269, 286, 291, 313, 333, 336, 345; XVI, 275–276"
+    },
+    {
+      "no": 5,
+      "baslik": "İslâmî ve Emevî dönemi şairlerinin dîvân düzenlemeleri",
+      "alt_baslik": "Cerîr, el-Ferezdak, el-‘Accâc, Ru'be, Zürrumme vb.",
+      "alan": "Dîvân Düzenleme",
+      "metin": "Sezgin'in listesinde Cerîr (tertiplerden biri el-Asma‘î'nin eliyle yazılmıştır), el-Ferezdak (tertip kısmen kalmıştır), el-‘Accâc, Ru'be, Zürrumme (el-Asma‘î tertibinin nüshaları Vatikan 1109/5, Tahran Sipahsâlâr 3337 vb.), er-Râ‘î, İbn Kays er-Rukayyât, İbn Herme ve Ebû Hayye en-Numeyrî yer alır.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS 358, 362, 367, 368–369, 386, 388–389, 396, 418, 445, 465; XVI, 275–276",
+      "onculler": "Ebû ‘Amr eş-Şeybânî (Nekâ'id'de)",
+      "ihtiyat_kaydi": "Her tertibin bugünkü durumu tek tek belirtilmemiştir.",
+      "sonraki_etki": "[[ebu-ali-el-kali|el-Kâlî]] ve [[ibn-dureyd|İbn Düreyd]] yoluyla İspanya",
+      "gas": "GAS II, 358, 362, 367, 368, 396, 418, 445, 465"
+    },
+    {
+      "no": 6,
+      "baslik": "Nekâ'id tertibi",
+      "alt_baslik": "Cerîr ve el-Ahtal",
+      "alan": "Şiir (Nekâ'id)",
+      "metin": "Cerîr-el-Ahtal nekâ'idinin ikinci tertibi el-Asma‘î'nin rivayetiyle günümüze ulaşmıştır; Beyazıt 5471 nüshası bu metindir. Neşri yanlışlıkla Ebû Temmâm'a atfedilmiştir (GAS II, 319–321; XVI, 262–263, 275). Cerîr-‘Umer b. Lece' nekâ'idinin de el-Asma‘î ve Şeybânî tertipleri anılır.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS II, 62, 87, 319–321, 358, 365; XVI, 262–263",
+      "onculler": "Ebû ‘Amr eş-Şeybânî",
+      "ihtiyat_kaydi": "II, 62 ile II, 320 arasındaki ifade farkı tenkitlerde işlenmiştir.",
+      "sonraki_etki": "Sâlhânî (1914–21) ve İhsân en-Nass (1982) neşirleri",
+      "gas": "GAS II, 319–321; XVI, 262–263, 275"
+    },
+    {
+      "no": 7,
+      "baslik": "Recez şiiri uzmanlığı",
+      "alt_baslik": "K. el-Erâcîz ve el-Ağleb derlemesi",
+      "alan": "Şiir (Recez)",
+      "metin": "el-Asma‘î recez şiirinde uzman olarak tanınmış, çok sayıda recez şairinin dîvânını düzenlemiş ve K. el-Erâcîz'i yazmıştır (GAS XVI, 275; II, 65). 20 şiirlik el-Ağleb derlemesi ve recezdeki otorite olarak ünü II, 163'te anılır.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS II, 65, 163; XVI, 275",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "K. el-Erâcîz'in kendisi günümüze ulaşmamıştır.",
+      "sonraki_etki": "Antolojisini muhtemelen öğrencisi ‘Alî b. el-Mübârek el-Lihyânî rivayet etmiştir.",
+      "gas": "GAS II, 65, 163; XVI, 275"
+    },
+    {
+      "no": 8,
+      "baslik": "Fuhûletü'ş-şu‘arâ'",
+      "alt_baslik": "Elde kalan en eski edebiyat eleştirisi kitapçığı",
+      "alan": "Edebiyat Eleştirisi",
+      "metin": "Şairlerin ‘fahl’ olarak sınıflandırıldığı bu kitapçıkta terim çok sıkı kullanılır; Nâbiğa ez-Zübyânî'ye çok yüksek, belki ilk yer verilir. Hükümler çoğunlukla gerekçesizdir ve öğrencisi [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]]'nin sorularına cevap biçimindedir. Sezgin, şiir hükümlerinin 2./8. yüzyılın ilk yarısında da bulunduğunu, ancak gerekçesiz olduklarını belirtir (GAS XVI, 26–28; II, 94).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS II, 94; XVI, 26–28",
+      "onculler": "Hükümlerin öncülleri: 2./8. yüzyıl ilk yarısı şiir eleştirileri (kişi belirtilmez)",
+      "ihtiyat_kaydi": "Mâcid eş-Şâyiğ ve diğerlerinin incelemeleri kaynakçada anılır; nüshanın Ebû Hâtim'e atfı da vardır.",
+      "sonraki_etki": "Merzübânî el-Muvaşşah'ta kitabı kullanmıştır (GAS XVI, 28).",
+      "gas": "GAS II, 94; XVI, 26–28"
+    },
+    {
+      "no": 9,
+      "baslik": "Tecnîs (K. el-Ecnâs)",
+      "alt_baslik": "İlk tecnîs monografisi",
+      "alan": "Belâgat",
+      "metin": "el-Asma‘î K. el-Ecnâs'ta tecnîsin çeşitlerini ele almıştır. [[ibn-dureyd|İbn Düreyd]] tecnîs teriminin onun icadı olduğunu söyler (XVI, 28 dipnot); [[ibnul-muteaz|İbnü'l-Mu‘tez]] Bedî‘ 25'te kaynak olarak yalnız onu anar (XVI, 42, 45–46).",
+      "dayanak_turu": "Sonraki Âlimin Alıntısı",
+      "dayanak": "GAS VIII, 73; XVI, 28, 42, 45–46",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "İbn Düreyd'in ‘icat’ ifadesi Sezgin'in kendi hükmü değildir, aktarımdır.",
+      "sonraki_etki": "[[ibnul-muteaz|İbnü'l-Mu‘tez]], Bedî‘",
+      "gas": "GAS VIII, 73; XVI, 28, 42, 45–46"
+    },
+    {
+      "no": 10,
+      "baslik": "Mutâbaka, iltifât ve isti‘âre",
+      "alt_baslik": "Belâgat terimlerinin ilk kullananı",
+      "alan": "Belâgat",
+      "metin": "Mutâbaka İbn Reşîk (‘Umde II, 7), iltifât Ebû Hilâl el-‘Askerî (Sınâ‘ateyn 407) tarafından el-Asma‘î'ye bağlanır; Bâkıllânî (İ‘câzü'l-Kur'ân I, 108) isti‘âre bâbını onun ayrıca işlediğini söyler. [[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]], [[ebu-ubeyde|Ebû ‘Ubeyde]], Hammâd ve el-Asma‘î ayet yarımlarını isti‘âre altında ele almıştır. [[ibnul-muteaz|İbnü'l-Mu‘tez]]'in ilk beş terimi (isti‘âre, tecnîs, mutâbaka, reddü a‘câzi'l-kelâm, el-mezhebü'l-kelâmî) el-Asma‘î, [[el-cahiz|Câhiz]] ve diğerlerinin eserlerinden almış olduğu, Sezgin'in kendi kanaatidir (‘Ben ise… düşünüyorum’; GAS XVI, 66; ayrıca XVI, 13, 15–16, 18).",
+      "dayanak_turu": "Sonraki Âlimlerin Alıntıları",
+      "dayanak": "GAS XVI, 13, 15–16, 18, 66",
+      "onculler": "[[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]], [[ebu-ubeyde|Ebû ‘Ubeyde]], Hammâd",
+      "ihtiyat_kaydi": "Aktarılan görüşler sonraki yazarlarındır; Sezgin kaynaklarını belirtir.",
+      "sonraki_etki": "[[ibnul-muteaz|İbnü'l-Mu‘tez]], İbn Reşîk, el-‘Askerî, Bâkıllânî",
+      "gas": "GAS XVI, 13, 15–16, 18, 66"
+    },
+    {
+      "no": 11,
+      "baslik": "Şairlerin ve şiirlerin metin eleştirisi",
+      "alt_baslik": "Sahte şiir, ‘abîd eş-şi‘r’, müvelled şâhid sorunu",
+      "alan": "Şiir Eleştirisi",
+      "metin": "el-Asma‘î Züheyr ve el-Hutay'e'ye ‘abîdü'ş-şi‘r’ der (II, 23). ‘Alkame için Lahmî Kâbûs ve Zibrikân'ı anan şiiri sahte sayar (II, 121); Züheyr'in uzun düzeltmelerini eleştirir (II, 119). Nahiv öğrenmiş müvelled şairlerin beyitlerini şâhid saymaz (II, 347, el-Kümeyt; Tırımmâh II, 351). Ru'be'nin babası el-‘Accâc'dan aşırdığını ve hata yaptığını söyler (II, 368). Ebû Du‘âd'a ait kırk kasîdenin gerçekte Halef el-Ahmer'e ait olduğu tespiti II, 168'de anılır. Ayrıca el-Asma‘î'nin Beşşâr'ı ‘şairlerin mührü’ saydığı (II, 456), bazı şairleri önemli şairler arasında andığı (II, 154) ve ‘Îsâ b. Yezîd'i uydurmakla suçladığı (XVI, 187) aktarılır.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS II, 23, 119, 121, 168, 347, 351, 368",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Bunlar şiir bölümündeki dağınık notlardır; Sezgin ayrıca değerlendirmez.",
+      "sonraki_etki": "Cürcânî, Vesâta 47 (Hicaz rivayeti yorumu)",
+      "gas": "GAS II, 23, 119, 121, 168, 347, 351, 368"
+    },
+    {
+      "no": 12,
+      "baslik": "Sözlükbilimsel monografi geleneği",
+      "alt_baslik": "Konulu lügat risâleleri",
+      "alan": "Sözlükbilim",
+      "metin": "el-Asma‘î'nin eserleri eş anlamlılar, zıt anlamlılar, etimoloji, kalb-ibdâl ve atasözlerinin arasında müterâdif, müşterek, eddâd ve iştikâk türleri anılır; zıt anlamlılar türü ‘oldukça erken’ bir türdür (GAS VIII, 11). Eserleri Ebû ‘Ubeyd'in Garîbü'l-musannef'ine, oradan el-Ezherî'ye kaynak olmuştur (GAS VIII, 71–72, 82). Ebû ‘Ubeyd'in Garîb kitabının kaynaklarından olduğu belirtilir.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS VIII, 11, 71–76, 82",
+      "onculler": "[[ebu-ubeyde|Ebû ‘Ubeyde]] (Basra okulu içinde)",
+      "ihtiyat_kaydi": "Bazı eserlerin nispeti tartışmalıdır (el-Ezherî'nin kuşkuları: VIII, 72).",
+      "sonraki_etki": "Ebû ‘Ubeyd, el-Ezherî, Hârzencî",
+      "gas": "GAS VIII, 11, 71–76, 82"
+    },
+    {
+      "no": 13,
+      "baslik": "Eş anlamlılar: el-Müterâdif",
+      "alt_baslik": "Cemhere ve Tekmile'nin kaynağı",
+      "alan": "Sözlükbilim",
+      "metin": "Zâhiriyye taş. 128'deki K. Mâ ihtelefet elfâzuhû ve ittefekat me‘ânîhi (el-Müterâdif) günümüze ulaşmıştır; [[ibn-dureyd|İbn Düreyd]]'in Cemhere'sinin ve Hârzencî'nin Tekmile'sinin kaynağıdır (GAS VIII, 73).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 73; XVI, 277",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Sezgin başka ayrıntı vermez.",
+      "sonraki_etki": "[[ibn-dureyd|İbn Düreyd]], Hârzencî",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 14,
+      "baslik": "Zıt anlamlılar: K. el-Eddâd",
+      "alt_baslik": "Nispeti tartışmalı eser",
+      "alan": "Sözlükbilim",
+      "metin": "el-Enbârî'deki 24 alıntı muhtemelen el-Asma‘î'nin Eddâd'ındandır (Ekler VIII, 267). Haffner'in Viyana 355/6'ya dayanan neşri tartışmalıdır: Abdel-Tawab ‘leyse li'l-Eşma‘î’ der; yazma muhtemelen [[ibnus-sikkit|İbnü's-Sikkît]]'in Eddâd'ının redaksiyonudur (VIII, 133).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS VIII, 73, 133, 267",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Metnin kimliği belirsizdir.",
+      "sonraki_etki": "el-Enbârî",
+      "gas": "GAS VIII, 73, 133, 267"
+    },
+    {
+      "no": 15,
+      "baslik": "Etimoloji: K. el-İştikâk",
+      "alt_baslik": "Tür adlarının köken açıklaması",
+      "alan": "Sözlükbilim",
+      "metin": "K. el-İştikâk günümüze ulaşmıştır (Meşhed Rıdâ 3644; Reisülküttap 879/4); Hârzencî'nin Tekmile'sinin kaynağıdır. Ünlü neşirleri Zâhir (1953–54) ve Âl Yâsîn (1968)'dir (GAS VIII, 72; XVI, 277).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 72; XVI, 277",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Sezgin eserin içeriğini ayrıntılandırmaz.",
+      "sonraki_etki": "Hârzencî, Tekmile",
+      "gas": "GAS VIII, 72; XVI, 277"
+    },
+    {
+      "no": 16,
+      "baslik": "Atasözleri: K. el-Emsâl",
+      "alt_baslik": "Atasözü yazımının öncülerinden",
+      "alan": "Atasözleri",
+      "metin": "Atasözü derlemesi yazanlar arasında el-Asma‘î'den sonra Ebû ‘Ubeyd gelir (VIII, 84). Eser alıntılardan yeniden kurulmuş ve Mu‘aybid tarafından yayımlanmıştır (Ekler VIII, 72; XVI, 277). Anonim bir atasözü kitabı da el-Asma‘î'yi anar (VIII, 261).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS VIII, 72, 84, 261; XVI, 277",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Sezgin alıntılardan yeniden kurulduğunu belirtir (XVI, 277).",
+      "sonraki_etki": "Ebû ‘Ubeyd el-Emsâl",
+      "gas": "GAS VIII, 72, 84, 261"
+    },
+    {
+      "no": 17,
+      "baslik": "Biçim bilgisi (sarf)",
+      "alt_baslik": "Müzekker-müennes, fe‘altü ve ef‘altü, memdûd-maksûr, mesâdir, hemz",
+      "alan": "Sarf",
+      "metin": "Sezgin'e göre el-Asma‘î çok sayıda sözlük eseri yazmış ve biçim bilgisiyle ilgilenmiştir (IX, 66). K. el-Müzekker ve'l-mü‘ennes, K. Fe‘altü ve ef‘altü, K. el-Memdûd ve'l-maksûr, K. el-Mesâdir ve K. el-Hemz bu alandaki eserleridir (IX, 66–67).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS IX, 66–67, 76",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Fe‘altü ve ef‘altü'nün Kahire luğa 265 nüshası Ebû Hâtim'e yanlış atfedilir (IX, 76).",
+      "sonraki_etki": "Sâgânî, Suyûtî, [[ibn-dureyd|İbn Düreyd]]",
+      "gas": "GAS IX, 66–67, 76"
+    },
+    {
+      "no": 18,
+      "baslik": "İnsan anatomisi terminolojisi: Halk el-insân",
+      "alt_baslik": "İnsan vücudunun adlandırılması",
+      "alan": "İnsan Anatomisi Terminolojisi",
+      "metin": "K. Halk el-insân Viyana 355/1, Kahire Teymûr luğa 248, San‘â luğa 33 ve başka nüshalarla günümüze ulaşmıştır; Haffner'in neşrindedir (1905). Sâgânî, İbnü's-Sîd, [[ibn-dureyd|İbn Düreyd]] ve Suyûtî eseri kaynak olarak kullanmıştır (GAS VIII, 73–74).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 73–74; III, 364–365",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "GAS eserin içeriğini sistematik özetlemez.",
+      "sonraki_etki": "Sâgânî, İbnü's-Sîd, [[ibn-dureyd|İbn Düreyd]], Suyûtî",
+      "gas": "GAS VIII, 73–74"
+    },
+    {
+      "no": 19,
+      "baslik": "Kadın sıfatları: Nu‘ût en-nisâ'",
+      "alt_baslik": "İnsan terminolojisi",
+      "alan": "İnsan Terminolojisi",
+      "metin": "K. Nu‘ût en-nisâ' bir San‘â yazmasından Diem tarafından yayımlanmıştır (MUSJ 48/1973–74/281–288). VIII, 75'te K. el-Evkât için de aynı Diem atfının tekrar edilmesi Sezgin'in kaydındaki tekrardır.",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 74–75",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Aynı neşir atfı iki eser için verilmiştir (tenkitlere bakınız).",
+      "sonraki_etki": "Yok",
+      "gas": "GAS VIII, 74–75"
+    },
+    {
+      "no": 20,
+      "baslik": "İnsan ve vahşi hayvan organ adlarının ayrımı: K. el-Fark",
+      "alt_baslik": "İnsan-hayvan adlandırma farkı",
+      "alan": "Zooloji ve Anatomi",
+      "metin": "K. el-Fark Viyana 355/3 ve Kahire Teymûr yazmalarıyla ulaşmış, Müller (1876) ve Temîmî (1987) tarafından yayımlanmıştır. el-Hüzeylî ve Sâbit b. Ebî Sâbit eseri kaynak almış, Cevherî alıntılamıştır; Ebû ‘Ubeyd'deki alıntıları eksiktir (GAS VIII, 74; III, 365).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 74; III, 365",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Ebû ‘Ubeyd alıntıları tam değildir.",
+      "sonraki_etki": "el-Hüzeylî, Sâbit b. Ebî Sâbit, Cevherî",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 21,
+      "baslik": "Vahşi hayvanlar: K. el-Vuhûş",
+      "alt_baslik": "Yaklaşık 90 alıntı",
+      "alan": "Zooloji",
+      "metin": "K. el-Vuhûş Viyana 355/2, Paris 3939/2 ve Bağdat nüshalarıyla elde olup Geyer (1888) ve el-‘Atiyye tarafından yayımlanmıştır. Ebû ‘Ubeyd eserden yaklaşık 90 alıntı yapmıştır; en-Nadr b. Şümeyl'in aynı adlı kitabı yanlışlıkla ona atfedilmiştir (GAS VIII, 74; III, 365).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 74; III, 365",
+      "onculler": "en-Nadr b. Şümeyl (aynı adlı eser yanlışlıkla atfedilir)",
+      "ihtiyat_kaydi": "Bu atıf hatası Sezgin'in dipnotundadır.",
+      "sonraki_etki": "Ebû ‘Ubeyd (yaklaşık 90 yerde), Sâgânî (Tekmile)",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 22,
+      "baslik": "At: K. el-Hayl, Halku'l-feres, Tesmiyetü'l-hayl",
+      "alt_baslik": "At terminolojisi",
+      "alan": "Zooloji (At)",
+      "metin": "K. el-Hayl Zâhiriyye, Kahire ve Köprülü nüshalarıyla bilinir; Haffner (1895), el-Kaysî (1969) ve Hilâl Nâcî (1983) yayımlamıştır. Ebû ‘Ubeyd'de yaklaşık 40 alıntı bulunur; İbn Sîde'nin kaynağıdır. Halku'l-feres Cevherî'nin K. el-Feres'inde anılır; Tesmiyetü'l-hayl kabâili'l-‘arab eser listelerinde yoktur ve yazma ona nispet edilir (GAS VIII, 74; III, 365). III, 365 dipnotunda İbn Hallikân I, 362'ye göre el-Asma‘î atlara dair tüm tasvirleri istenildiği gibi yapmıştır.",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 74; III, 364–365",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Tesmiyetü'l-hayl'ın nispeti eser listelerince doğrulanmaz.",
+      "sonraki_etki": "Ebû ‘Ubeyd, İbn Sîde, Cevherî",
+      "gas": "GAS VIII, 74; III, 364–365"
+    },
+    {
+      "no": 23,
+      "baslik": "Koyun: K. eş-Şâ'",
+      "alt_baslik": "Koyun ve keçi terminolojisi",
+      "alan": "Zooloji (Koyun)",
+      "metin": "K. eş-Şâ' çok sayıda yazmayla (Escorial 1705/4, Kahire, İstanbul, Yale L-335 vb.) mevcuttur; Haffner (1896) ve Temîmî yayımlamıştır. Ebû ‘Ubeyd'de yaklaşık 40 alıntı vardır (GAS VIII, 74; III, 365).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 74; III, 365",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Yok",
+      "sonraki_etki": "Ebû ‘Ubeyd",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 24,
+      "baslik": "Deve: K. el-İbil",
+      "alt_baslik": "İki rivayetli deve monografisi",
+      "alan": "Zooloji (Deve)",
+      "metin": "K. el-İbil'in iki rivayeti vardır; Viyana 355/5, Escorial 1705/3, Atıf 2003/4 ve başka nüshaları bulunur; Haffner (1905) ve ed-Dâmin (2003) yayımlamıştır. Ebû ‘Ubeyd'de yaklaşık 400 alıntı yer alır (GAS VIII, 74–75; III, 365).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 74–75; III, 365",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Yok",
+      "sonraki_etki": "Ebû ‘Ubeyd",
+      "gas": "GAS VIII, 74–75; III, 365"
+    },
+    {
+      "no": 25,
+      "baslik": "Zoolojide el-Asma‘î'nin yeri",
+      "alt_baslik": "Filolojik-zoolojik çalışmaların ana kaynağı",
+      "alan": "Zooloji",
+      "metin": "Sezgin'e göre el-Asma‘î meşhur bir filologdur ve zooloji alanındaki filolojik çalışmaları sonradan çokça kullanılmıştır; [[el-cahiz|Câhiz]], Hayevân'ında onu alıntılar (III, 365). Hayvan terimleri monografileri VIII, 73–74'te sıralanır.",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS III, 364–365",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Yok",
+      "sonraki_etki": "[[el-cahiz|Câhiz]], Demîrî, Ebû ‘Ubeyd",
+      "gas": "GAS III, 364–365"
+    },
+    {
+      "no": 26,
+      "baslik": "Botanik: K. en-Nebât ve'ş-şecer",
+      "alt_baslik": "Alıntılara dayalı eski bir bitki kitabı",
+      "alan": "Botanik",
+      "metin": "Ebû ‘Ubeyd el-Asma‘î'den yaklaşık 200 bitki açıklaması alıntılar; Ebû Hanîfe basılı bölümde 14 kez, K. en-Nebât III ve V'de toplam 137 alıntı yapar. Sezgin, bu alıntıların günümüzdeki metinden daha ayrıntılı, muhtemelen daha eski bir rivayeti gösterdiğini belirtir. Silberberg'e göre günümüzdeki metin yaklaşık 300 bitki adının listesidir, özgün sayılmaz ve sözlüklerdeki alıntıların hiçbiri Haffner neşrinde bulunmaz; Silberberg el-Asma‘î'nin botanik ilgisini alıntılarla gösterir (GAS IV, 333–334). IV, 308'de el-Asma‘î, [[ibnus-sikkit|İbnü's-Sikkît]] ve en-Nadr b. Şümeyl'in araştırılması gereken botanik öncüler olduğu belirtilir.",
+      "dayanak_turu": "Sezgin'in Tespiti ve Modern Araştırmacı Değerlendirmesi",
+      "dayanak": "GAS IV, 308, 333–334; VIII, 75",
+      "onculler": "en-Nadr b. Şümeyl, [[ibnus-sikkit|İbnü's-Sikkît]] (çağdaşlar)",
+      "ihtiyat_kaydi": "Metnin özgünlüğü Silberberg tarafından reddedilir; Sezgin bu görüşü aktarır.",
+      "sonraki_etki": "Ebû Hanîfe ed-Dîneverî, Ebû ‘Ubeyd, İbn Sîde, Ezherî",
+      "gas": "GAS IV, 308, 333–334; VIII, 75"
+    },
+    {
+      "no": 27,
+      "baslik": "Yer, gök ve bitkilerin sıfatları",
+      "alt_baslik": "R. fî Şıfâti'l-ard ve's-semâ' ve'n-nebâtât",
+      "alan": "Botanik ve Gök-Yer",
+      "metin": "Risale Kahire Dâr mecm. 122'de (vr. 161–167) bulunur (VII, 345); VIII, 75 bunun K. eş-Şıfât'ın parçası olabileceğini sorar. Parça olup olmadığı VIII, 75'te sorulur.",
+      "dayanak_turu": "Yazma",
+      "dayanak": "GAS VIII, 75; VII, 345",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Parça olup olmadığı belirsizdir.",
+      "sonraki_etki": "Hârzencî",
+      "gas": "GAS VIII, 75; VII, 345"
+    },
+    {
+      "no": 28,
+      "baslik": "Envâ ve meteoroloji",
+      "alt_baslik": "K. el-Envâ', K. el-Evkât, K. Miyâh el-‘arab",
+      "alan": "Envâ",
+      "metin": "K. el-Envâ' [[ibn-kuteybe|İbn Kuteybe]] (Envâ' 158–159, 166), el-Merzûkî (Ezmine) ve İbn ‘Âsım'da alıntılanır. K. el-Evkât ve K. Miyâhu'l-‘arab da anılır; es-Se‘âlibî Fıkhu'l-luğa 148'de yağış zamanlarına dair alıntı yapar. el-Muhassas'ta 22 yer anılır (GAS VII, 345).",
+      "dayanak_turu": "Sonraki Âlimlerin Alıntıları",
+      "dayanak": "GAS VII, 344–345; XV, 8",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Eserler günümüze ulaşmamıştır.",
+      "sonraki_etki": "[[ibn-kuteybe|İbn Kuteybe]], el-Merzûkî, İbn ‘Âsım, es-Se‘âlibî, İbn Sîde",
+      "gas": "GAS VII, 344–345"
+    },
+    {
+      "no": 29,
+      "baslik": "Cezîretü'l-‘Arab coğrafyası",
+      "alt_baslik": "Arabistan'ın dört bölgeli tasviri",
+      "alan": "Coğrafya",
+      "metin": "K. Cezîretü'l-‘Arab temel ve oldukça kapsamlı bir eserdir; yalnız yarımadayla sınırlı değildir (Sîrâf, Belh, Semerkant), fiziki coğrafyayı da içerir ve Arabistan'ı Yemen, Necd, Hicaz, Tihâme olarak dörde böler (Yâkût II, 78). Yâkût'ta yaklaşık 350 alıntısı vardır; adı yalnız 30 kez anılır, çoğunda ‘el-Asma‘î’ denir. Eser sonraki coğrafyacılar arasında çok rağbet görmüştür (GAS XV, 7–8; XIV, 7).",
+      "dayanak_turu": "Sonraki Âlimin Alıntıları (Sezgin'in dökümü)",
+      "dayanak": "GAS XV, 7–8, 27; XIV, 7",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Eser kaybolmuştur; içerik alıntılardan bilinir.",
+      "sonraki_etki": "Yâkût, el-Bekrî, ez-Zemahşerî, Luğde el-İsfahânî",
+      "gas": "GAS XV, 7–8, 27; XIV, 7"
+    },
+    {
+      "no": 30,
+      "baslik": "Konut ve yer adı terimleri: K. ed-Dârât",
+      "alt_baslik": "‘Dâr’ içeren 16–17 yer adı",
+      "alan": "Coğrafya ve Maddî Kültür",
+      "metin": "K. ed-Dârât birkaç yazmayla (Kahire, Yale, Ayasofya 4836) bulunur; Haffner (el-Bulga, 1908) ve Yüsrâ ‘Abdülganî yayımlamıştır. ‘Dâr’ içeren 16–17 yer adını ve ilgili terimleri anar; muhtemelen K. el-Ahbiye ve'l-büyût ile aynıdır (GAS VIII, 75–76; XV, 19–20).",
+      "dayanak_turu": "Yazma & Neşir",
+      "dayanak": "GAS VIII, 75–76; XV, 19–20; XVI, 278",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Yok",
+      "sonraki_etki": "Yâkût (ed-Dârât ile birlikte neşredilir)",
+      "gas": "GAS VIII, 75–76; XV, 19–20"
+    },
+    {
+      "no": 31,
+      "baslik": "Maddî kültür sözlükleri",
+      "alt_baslik": "Silâh, semer-licâm, rahl, delv, meysir-kıdâh, hamr, sehâb",
+      "alan": "Maddî Kültür",
+      "metin": "K. es-Silâh (Escorial 1895'te derleme halinde) İbn Sîde'nin kaynağıdır. K. es-Serc ve'l-licâm, er-Rahl, ed-Delv, es-Saky ve'l-mevârid, el-Meysir ve'l-kıdâh, Esmâ' el-hamr ve Esmâ' es-sehâb de anılır (GAS VIII, 75–76, 268; XVI, 278).",
+      "dayanak_turu": "Sezgin'in Tespiti",
+      "dayanak": "GAS VIII, 75–76, 268; XVI, 278",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Çoğu kayıptır.",
+      "sonraki_etki": "İbn Sîde",
+      "gas": "GAS VIII, 75–76, 268"
+    },
+    {
+      "no": 32,
+      "baslik": "Kur'an ve hadise yaklaşımı",
+      "alt_baslik": "İhtiyatlı tutum",
+      "alan": "Hadis ve Kur'an Filolojisi",
+      "metin": "Sezgin'e göre el-Asma‘î dindarlığı nedeniyle Kur'an'ı ve hadisi yorumlamamıştır (rivayet edilir). Buna rağmen Garîb el-hadîs kitabı bütün listelerde anılır ve Ebû ‘Ubeyd'in eserinin kaynağıdır (GAS VIII, 71, 76).",
+      "dayanak_turu": "Biyobibliyografi",
+      "dayanak": "GAS VIII, 71, 76",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Çelişkili izlenim: yorumdan kaçınması ve Garîb el-hadîs'in anılması; Sezgin uzlaştırmaz.",
+      "sonraki_etki": "Ebû ‘Ubeyd",
+      "gas": "GAS VIII, 71, 76"
+    },
+    {
+      "no": 33,
+      "baslik": "Hocalık ve öğretim",
+      "alt_baslik": "Öğrenciler ve Emîn'in terbiyesi",
+      "alan": "Eğitim",
+      "metin": "Hârûn onu oğlu el-Emîn'in eğitimiyle görevlendirmiştir. Öğrencileri [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]], Ebû ‘Ubeyd, er-Riyâşî, es-Sükkerî, Ebû Nasr el-Bâhilî, el-Lihyânî ve yeğeni İbn Ahi'l-Asma‘î'dir (GAS VIII, 71, 88, 93, 96, 126; XVI, 280).",
+      "dayanak_turu": "Biyobibliyografi",
+      "dayanak": "GAS VIII, 71, 88, 93, 96, 126; XVI, 280",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Öğrenci listeleri parça parça verilmiştir.",
+      "sonraki_etki": "Öğrencileri yoluyla İspanya'ya (Ebû Hâtim → [[ibn-dureyd|İbn Düreyd]] → [[ebu-ali-el-kali|el-Kâlî]])",
+      "gas": "GAS VIII, 71–72, 88, 93, 96, 126"
+    },
+    {
+      "no": 34,
+      "baslik": "Sonraki lügat ve edebiyat eserlerinin kaynağı",
+      "alt_baslik": "Eğânî, Muvaşşah, Muhassas, Tekmile",
+      "alan": "Kaynak Değeri",
+      "metin": "Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin Eğânî'deki rivayetleri çoğunlukla el-Asma‘î'dir (XVI, 162, 334–335). İbn Sîde'nin Muhassas'ı, Hârzencî'nin Tekmile'si, Zemahşerî ve Yâkût eserlerinden yararlanmıştır (VII, 344–345; VIII, 72–76; XV, 7–8, 27).",
+      "dayanak_turu": "Sonraki Âlimlerin Kullanımı",
+      "dayanak": "GAS XVI, 162, 334–335; VII, 344–345; VIII, 72–76; XV, 27",
+      "onculler": "Yok",
+      "ihtiyat_kaydi": "Yok",
+      "sonraki_etki": "Ebü'l-Ferec, el-Yezîdî, İbn Sîde, Hârzencî, Yâkût",
+      "gas": "GAS XVI, 162, 334–335; VII, 344–345; XV, 27"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Şiir değerlendirmesi",
+      "oncul": "2./8. yüzyıl ilk yarısındaki gerekçesiz hükümler",
+      "asmai": "Fuhûle'de ‘fahl’ ölçütü; Nâbiğa'ya yüksek yer; hükümler gerekçesiz",
+      "modern": "Torrey (1911), Mâcid eş-Şâyiğ (1990)",
+      "gas": "GAS XVI, 26–28; II, 94"
+    },
+    {
+      "konu": "Edebî terimler",
+      "oncul": "Ebû ‘Amr b. el-‘Alâ, Ebû ‘Ubeyde, Hammâd (isti‘âre)",
+      "asmai": "Tecnîs, mutâbaka, iltifât, isti‘âre konularında anılır",
+      "modern": "Sezgin kaynak gösterir; ek yorum yok",
+      "gas": "GAS XVI, 13, 15–16, 18, 28, 66"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "ebu-amr-b-el-ala",
+      "ad": "Ebû ‘Amr b. el-‘Alâ",
+      "tur": "Hocası",
+      "kategori": "oncul",
+      "alan": "Rivayet",
+      "ozet": "Hocalarından biri; Tarafe tertibi için rivayet izni vermiş olması muhtemeldir.",
+      "gas": "GAS VIII, 71; II, 117"
+    },
+    {
+      "hedef": "yunus-b-habib",
+      "ad": "Yûnus b. Habîb",
+      "tur": "Hocası",
+      "kategori": "oncul",
+      "alan": "Filoloji",
+      "ozet": "Hocalarından biri.",
+      "gas": "GAS VIII, 71"
+    },
+    {
+      "hedef": "el-halil-b-ahmed",
+      "ad": "el-Halîl b. Ahmed",
+      "tur": "Hocası",
+      "kategori": "oncul",
+      "alan": "Filoloji",
+      "ozet": "Hocalarından biri.",
+      "gas": "GAS VIII, 71"
+    },
+    {
+      "hedef": "halef-el-ahmer",
+      "ad": "Halefü'l-Ahmer",
+      "tur": "Hocası",
+      "kategori": "oncul",
+      "alan": "Şiir",
+      "ozet": "Hocalarından biri; ayrıca II, 168'de kırk kasîde onun adına anılır.",
+      "gas": "GAS VIII, 71; II, 168"
+    },
+    {
+      "hedef": "isa-b-umer",
+      "ad": "‘Îsâ b. ‘Umer",
+      "tur": "Hocası",
+      "kategori": "oncul",
+      "alan": "Filoloji",
+      "ozet": "Hocalarından biri.",
+      "gas": "GAS VIII, 71"
+    },
+    {
+      "hedef": "es-safii",
+      "ad": "eş-Şâfi‘î",
+      "tur": "Birlikte Şiir Okuduğu",
+      "kategori": "oncul",
+      "alan": "Şiir",
+      "ozet": "Şenferâ ve Hüzeyl dîvânlarını onunla Mekke'de okur/ondan dinler.",
+      "gas": "GAS II, 134; I, 484"
+    },
+    {
+      "hedef": "nafi-b-abdurrahman-el-leysi",
+      "ad": "Nâfi‘ b. ‘Abdurrahmân el-Leysî",
+      "tur": "Hocası",
+      "kategori": "oncul",
+      "alan": "Kıraat",
+      "ozet": "Öğrencileri arasında el-Asma‘î anılır.",
+      "gas": "GAS I, 9"
+    },
+    {
+      "hedef": "hammad-er-raviye",
+      "ad": "Hammâd er-Râviye",
+      "tur": "Antoloji Öncülü",
+      "kategori": "oncul",
+      "alan": "Antoloji",
+      "ozet": "Asma‘iyyât ondan sonraki üçüncü büyük antolojidir.",
+      "gas": "GAS II, 55"
+    },
+    {
+      "hedef": "el-mufaddal-b-seleme",
+      "ad": "el-Mufaddal b. Seleme (el-Mufaddal ed-Dabbî)",
+      "tur": "Antoloji Öncülü",
+      "kategori": "oncul",
+      "alan": "Antoloji",
+      "ozet": "Asma‘iyyât el-Mufaddal'ın seçmesi gibi mukıllûn şairlerden seçmedir.",
+      "gas": "GAS II, 55"
+    },
+    {
+      "hedef": "ebu-ubeyde",
+      "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
+      "tur": "Rakibi",
+      "kategori": "polemik",
+      "alan": "Filoloji",
+      "ozet": "Başlıca rakibidir; saray onu tercih etmiştir.",
+      "gas": "GAS VIII, 71"
+    },
+    {
+      "hedef": "ebu-zeyd-el-ensari",
+      "ad": "Ebû Zeyd el-Ensârî",
+      "tur": "Çağdaş",
+      "kategori": "polemik",
+      "alan": "Rivayet",
+      "ozet": "Haber ve şiir naklinde el-Asma‘î'nin onlardan daha usta olduğu söylenir.",
+      "gas": "GAS XVI, 26–27"
+    },
+    {
+      "hedef": "ebu-hatim-es-sicistani",
+      "ad": "Ebû Hâtim es-Sicistânî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Fuhûle'nin soruları ondan gelir; eserlerini İspanya'ya ulaştıran zincirin başıdır.",
+      "gas": "GAS VIII, 71, 93; XVI, 26–28"
+    },
+    {
+      "hedef": "ebu-ubeyd-el-kasim",
+      "ad": "Ebû ‘Ubeyd el-Kâsım b. Sellâm",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "el-Asma‘î'nin eserlerini Garîbü'l-musannef'te çokça alıntılar.",
+      "gas": "GAS VIII, 71; III, 365; IV, 333"
+    },
+    {
+      "hedef": "er-riyasi",
+      "ad": "er-Riyâşî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Hüzeyl dîvân tertibi ve Eğânî rivayetleri onun üzerindendir.",
+      "gas": "GAS VIII, 71, 96; II, 45; XVI, 162"
+    },
+    {
+      "hedef": "es-sukkeri",
+      "ad": "es-Sükkerî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Garîb el-hadîs nüshası onun elindeydi; Ebû Kebîr dîvânı ona dayanır.",
+      "gas": "GAS VIII, 71, 76; II, 252"
+    },
+    {
+      "hedef": "ebu-nasr-el-bahili",
+      "ad": "Ebû Nasr el-Bâhilî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "el-Asma‘î'nin eserlerini rivayet etmiştir.",
+      "gas": "GAS VIII, 88; II, 58"
+    },
+    {
+      "hedef": "el-lihyani",
+      "ad": "‘Alî b. el-Mübârek el-Lihyânî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Recez",
+      "ozet": "Antolojisini muhtemelen o rivayet etmiştir.",
+      "gas": "GAS VIII, 126; XVI, 275"
+    },
+    {
+      "hedef": "ibn-ahil-asmai",
+      "ad": "İbn Ahi'l-Asma‘î ‘Abdurrahmân",
+      "tur": "Yeğeni",
+      "kategori": "aile-ogrenci",
+      "alan": "Coğrafya",
+      "ozet": "Cezîretü'l-‘Arab'ın İbn Düreyd'e geçişi bu yeğen üzerindendir.",
+      "gas": "GAS XV, 7; XVI, 280"
+    },
+    {
+      "hedef": "el-esrem",
+      "ad": "el-Esrem",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Öğrencileri arasında anılır.",
+      "gas": "GAS VIII, 90"
+    },
+    {
+      "hedef": "ibn-dureyd",
+      "ad": "İbn Düreyd",
+      "tur": "Rivayet Eden",
+      "kategori": "islam-etki",
+      "alan": "Lügat",
+      "ozet": "Ebû Hâtim yoluyla el-Asma‘î'den alır; tecnîs terimini ona atfeder; Hüzeyl dîvânını rivayet eder.",
+      "gas": "GAS XVI, 28; II, 45; XV, 7"
+    },
+    {
+      "hedef": "ebu-ali-el-kali",
+      "ad": "Ebû ‘Alî el-Kâlî",
+      "tur": "Aktaran",
+      "kategori": "islam-etki",
+      "alan": "Rivayet",
+      "ozet": "el-Asma‘î'nin eserlerini ve dîvân tertiplerini İspanya'ya taşır.",
+      "gas": "GAS VIII, 72; II, 228"
+    },
+    {
+      "hedef": "ibnus-sikkit",
+      "ad": "İbnü's-Sikkît",
+      "tur": "Şerh Eden",
+      "kategori": "islam-etki",
+      "alan": "Şiir",
+      "ozet": "Altı şair dîvânı şerhi el-Asma‘î'ye dayanır.",
+      "gas": "GAS II, 120"
+    },
+    {
+      "hedef": "el-ahfes-el-asgar",
+      "ad": "el-Ahfeş el-Asgar",
+      "tur": "Şerh Eden",
+      "kategori": "islam-etki",
+      "alan": "Botanik/Şiir",
+      "ozet": "Nebât şerhleri ve el-İhtiyâreyn.",
+      "gas": "GAS VIII, 174; XVI, 336"
+    },
+    {
+      "hedef": "ibnul-muteaz",
+      "ad": "İbnü'l-Mu‘tez",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Belâgat",
+      "ozet": "Bedî‘te ilk beş terimi el-Asma‘î, Câhiz vd. eserlerinden alır.",
+      "gas": "GAS XVI, 42, 45–46, 66"
+    },
+    {
+      "hedef": "el-merzubani",
+      "ad": "el-Merzübânî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Muvaşşah'ta Fuhûle'yi kullanır.",
+      "gas": "GAS XVI, 28"
+    },
+    {
+      "hedef": "ebul-ferec-el-isfahani",
+      "ad": "Ebü'l-Ferec el-İsfahânî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Eğânî'de kaynak olarak kullanır.",
+      "gas": "GAS XVI, 334–335"
+    },
+    {
+      "hedef": "el-cahiz",
+      "ad": "el-Câhiz",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Zooloji",
+      "ozet": "Hayevân'da el-Asma‘î'yi alıntılar; XVII, 20'ye göre onunla çalışmıştır.",
+      "gas": "GAS VII, 345; XVII, 20"
+    },
+    {
+      "hedef": "ibn-kuteybe",
+      "ad": "İbn Kuteybe",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Envâ",
+      "ozet": "Envâ' 158–159, 166'da alıntılar.",
+      "gas": "GAS VII, 344"
+    },
+    {
+      "hedef": "ebu-hanife-ed-dineveri",
+      "ad": "Ebû Hanîfe ed-Dîneverî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Botanik",
+      "ozet": "K. en-Nebât'ta 137 alıntı yapar.",
+      "gas": "GAS IV, 334"
+    },
+    {
+      "hedef": "ibn-side",
+      "ad": "İbn Sîde",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Lügat",
+      "ozet": "Muhassas'ta el-Hayl, es-Silâh vb. kaynaktır.",
+      "gas": "GAS VII, 345; VIII, 74, 76"
+    },
+    {
+      "hedef": "yakut",
+      "ad": "Yâkût el-Hamevî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Coğrafya",
+      "ozet": "Yaklaşık 350 alıntı yapar.",
+      "gas": "GAS XV, 7–8"
+    },
+    {
+      "hedef": "el-bekri",
+      "ad": "el-Bekrî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Coğrafya",
+      "ozet": "Mu‘cem'de alıntılar.",
+      "gas": "GAS XV, 7–8"
+    },
+    {
+      "hedef": "ez-zemahseri",
+      "ad": "ez-Zemahşerî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Coğrafya",
+      "ozet": "el-Cibâl ve'l-emkine ve'l-miyâh'ın kaynağıdır.",
+      "gas": "GAS XV, 27"
+    },
+    {
+      "hedef": "el-ezheri",
+      "ad": "el-Ezherî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Lügat",
+      "ozet": "Ebû ‘Ubeyd veya Hârzencî yoluyla kullanır.",
+      "gas": "GAS VIII, 82"
+    },
+    {
+      "hedef": "el-harzenci",
+      "ad": "Hârzencî",
+      "tur": "Kullanan",
+      "kategori": "islam-etki",
+      "alan": "Lügat",
+      "ozet": "Tekmile'nin kaynaklarından.",
+      "gas": "GAS VIII, 72–75"
+    },
+    {
+      "hedef": "silberberg",
+      "ad": "B. Silberberg",
+      "tur": "Modern Araştırmacı",
+      "kategori": "bati",
+      "alan": "Botanik",
+      "ozet": "K. en-Nebât'ın özgünlüğünü reddeder.",
+      "gas": "GAS IV, 333–334"
+    },
+    {
+      "hedef": "haffner",
+      "ad": "A. Haffner",
+      "tur": "Modern Neşreden",
+      "kategori": "bati",
+      "alan": "Neşir",
+      "ozet": "Zooloji ve diğer monografilerin neşirleri.",
+      "gas": "GAS VIII, 73–76"
+    },
+    {
+      "hedef": "ahlwardt",
+      "ad": "W. Ahlwardt",
+      "tur": "Modern Neşreden",
+      "kategori": "bati",
+      "alan": "Şiir",
+      "ozet": "Asma‘iyyât neşri (1902).",
+      "gas": "GAS II, 55–56"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-Asma‘iyyât",
+      "alan": "Şiir & Antoloji",
+      "statu": "Mevcut",
+      "ozet": "Hammâd er-Râviye ve el-Mufaddal'dan sonra üçüncü büyük şiir antolojisi; 92 kasîde ve 71 şairin parçalarını içerir (44 câhiliyye, 14 muhadram, 6 İslâmî dönem şairi, 7 meçhul). Hârûn er-Reşîd'in isteğiyle derlendiği söylenir (Hizâne IV, 235). el-Mufaddal'ınki gibi mukıllûn şairlerden bir seçmedir; Brockelmann'ın ‘malzemenin büyük ölçüde tükendiği’ görüşünü Sezgin kabul etmez. İyi karşılanmadığı belirtilir; İbnü'n-Nedîm'in ‘kıt‘a kebîre min eş‘âri'l-‘arab leyset bi'l-merdıyye…’ hükmü yanlışlıkla Asma‘iyyât'a bağlanmıştır; Ahlwardt bu hükmün Asma‘iyyât'a yönelik olmadığını fark etmiş, ancak başka bir yorum getirmemiştir; Sezgin ifadenin el-Asma‘î'nin çok sayıdaki dîvân düzenlemesine yönelik olduğunu söyler ve ‘ihtişâru'r-rivâye’yi ‘ihtişâru'l-merviyye’ biçiminde anlar. II, 54'e göre Yale L-107 ve Viyana 449 nüshalarında Mufaddaliyyât ile birlikte yer alır; el-Asma‘î'nin Mufaddaliyyât'a şiir eklediği görüşü de aktarılır (Lyall katılmaz).",
+      "nushalar": [
+        "İstanbul, Köprülü 1394/2 (vr. 151a–219a, h. 5. yy.)",
+        "Kahire, Dâr edeb 40 ş (45 vr., h. 1285; eş-Şenkîtî'nin kopyası)",
+        "San‘â, Mütevekkiliye (h. 611)",
+        "Viyana 449 (vr. 150–190, h. 1250)",
+        "Yale L-107 (161 vr., h. 1097; Mufaddaliyyât ile birlikte)"
+      ],
+      "nesir_tercume": "W. Ahlwardt, Berlin 1902; A. M. Şâkir ve ‘Abdüsselâm Hârûn, Kahire 1955, 2. bs. 1964; ayrıca Barth, WZKM 18/1904 ve Kabâve, MMLA 47/1972 (XVI, 275)",
+      "gas": "GAS II, 53–56; XVI, 262, 275"
+    },
+    {
+      "no": 2,
+      "ad": "Fuhûletü'ş-şu‘arâ'",
+      "alan": "Edebiyat Eleştirisi",
+      "statu": "Mevcut",
+      "ozet": "Elde kalan en eski Arapça edebiyat eleştirisi kitapçığı. Şairleri ‘fahl’ ölçütüyle değerlendirir; terimi çok sıkı kullanır, Nâbiğa ez-Zübyânî'ye çok yüksek, belki ilk yeri verir. Hükümleri çoğunlukla gerekçesizdir ve öğrencisi (râvî) Ebû Hâtim es-Sicistânî'nin sorularına cevap biçimindedir. Ebû Hâtim es-Sicistânî'nin eseri olarak da neşredilmiştir (M. ‘Abdülkâdir Ahmed, 1991); Torrey'in neşri İngilizce tercümedir.",
+      "nushalar": [
+        "Kahire, Ezher Abâza 7323 (= mec. 1181, 27–59 ve devamı)",
+        "Yale L-49 (Zâhiriyye nüshasından kopya, MS 1890; Nemoy 386)"
+      ],
+      "nesir_tercume": "Torrey, İngilizce tercüme, ZDMG 65/1911/487–516; tıpkıbasım Münecid 1971; Hafâcî ve Zeynî, Kahire 1953; Ebû Cürey, 1414/1994 (Su'âlâtü Ebî Hâtim…); M. ‘Abdülkâdir Ahmed, 1411/1991 (Ebû Hâtim'in eseri olarak); Mâcid eş-Şâyiğ, el-Eşma‘î, dirâse ve tahlîl, Beyrut 1990 (inceleme)",
+      "gas": "GAS II, 94; XVI, 26–28"
+    },
+    {
+      "no": 3,
+      "ad": "K. eş-Şu‘arâ'",
+      "alan": "Şiir",
+      "statu": "Kayıp",
+      "ozet": "II, 94'te Tayâlisî, Mükâsere 31'de alıntılandığı belirtilir; Sezgin ayrıca günümüze ulaşmış Fuhûletü'ş-şu‘arâ'nın yalnızca onun kabul gördüğü şairlere ilişkin yargılarını içerdiğini söyler.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 94"
+    },
+    {
+      "no": 4,
+      "ad": "K. el-Ecnâs",
+      "alan": "Edebiyat Eleştirisi & Belâgat",
+      "statu": "Kayıp",
+      "ozet": "Tecnîsin çeşitlerini ele alan eser (XVI, 27). İbn Düreyd'in aktardığına göre el-Asma‘î bu edebî sanatı ilk getiren kişidir (XVI, 27 ve dipnot); İbnü'l-Mu‘tez Bedî‘ 25'te tecnîs için onu kaynak gösterir ve Sezgin'e göre bu, İbnü'l-Mu‘tez'in kaynakları arasında gösterdiği tek kitaptır (XVI, 13, 18, 42); XVI, 46'ya göre konuyla ilgili bilinen en eski monografidir. VIII, 73 aynı eseri ‘bir eş anlamlılar kitabı’ olarak niteler ve el-Ezherî'ye göre Hârzencî'nin Tekmile kaynaklarındandır (iki cilt arasındaki nitelendirme farkı için bkz. tenkitler). Kısmen el-Hatîb el-İskâfî'nin Mecâlis'ine ek parçada olabilir (Köprülü 209, 124b); Gotha 423 (51 vr.) eş anlamlılık bilimine dair bir kitap olarak ona atfedilir ve bu nispetin haklılığı araştırılmalıdır (VIII, 73).",
+      "nushalar": [
+        "Köprülü 209, 124b (olası parça; el-İskâfî Mecâlis ekinde)",
+        "Gotha 423 (51 vr.; nispeti araştırılmalı)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73; XVI, 13, 18, 27–28, 42, 46"
+    },
+    {
+      "no": 5,
+      "ad": "Nekâ'idu Cerîr ve'l-Ahtal (el-Asma‘î düzenlemesi)",
+      "alan": "Şiir (Nekâ'id)",
+      "statu": "Mevcut",
+      "ozet": "İbnü'n-Nedîm'e göre Ebû ‘Amr eş-Şeybânî ve el-Asma‘î tarafından düzenlenen Nekâ'idu Cerîr ve'l-Ahtal, el-Asma‘î'nin inceleme yazısında günümüze ulaşmıştır (II, 320–321); XVI, 263'e göre bu ikinci nekâ'id kitabından yalnızca el-Asma‘î'nin düzenlemesi kalmıştır. Yazmanın başlığı ve neşredenin onu Ebû Temmâm'ın bir inceleme yazısı sanması yanıltıcıdır (II, 320–321; XVI, 275).",
+      "nushalar": [
+        "İstanbul, Beyazıt 5471 (144 vr., h. 4. yy., II, 320; XVI, 275'te ‘148 ve devamı’)",
+        "Viyana Nat.-Bibl. mixt 906 (86 ve devamı; Beyazıt yazmasının kopyası)"
+      ],
+      "nesir_tercume": "A. Sâlhânî, MFOB 7/1914–21/321–381; İhsân en-Nass, 1982 (XVI, 275)",
+      "gas": "GAS II, 319–321; XVI, 262–263, 275"
+    },
+    {
+      "no": 6,
+      "ad": "Nekâ'idu Cerîr ve ‘Umer b. Lece'",
+      "alan": "Şiir (Nekâ'id)",
+      "statu": "Kayıp",
+      "ozet": "Cerîr–‘Umer b. Lece' nekâ'idi el-Asma‘î, Ebû ‘Amr eş-Şeybânî ve Muhammed b. Habîb tarafından düzenlenmiştir (II, 358, 365; İbnü'n-Nedîm 106); bu derlemeler günümüze ulaşmamıştır (II, 365). XVI, 263'e göre bu birinci nekâ'id kitabından yalnızca İbn Meymûn'un Müntehe't-taleb'inde Cerîr'e karşı yazılmış 10 hicâ (730 dize) muhafaza edilmiştir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 62, 358, 365; XVI, 262–263, 275–276"
+    },
+    {
+      "no": 7,
+      "ad": "K. el-Erâcîz",
+      "alan": "Şiir (Recez)",
+      "statu": "Kayıp",
+      "ozet": "Recez şiiri antolojisi/düzenlemesi; el-Asma‘î recez uzmanı olarak tanınmış, birçok recez şairinin dîvânını düzenlemiştir. Antolojisini muhtemelen öğrencisi ‘Alî b. el-Mübârek el-Lihyânî rivayet etmiştir (‘Askerî, Tashîf 185). Kaynak olarak İbnü'n-Nedîm 55, el-Kıftî İnbâh II, 203, İbn Hallikân I, 365 ve Suyûtî Buğye 314 gösterilir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 65; XVI, 275"
+    },
+    {
+      "no": 8,
+      "ad": "K. Me‘âni'ş-şi‘r",
+      "alan": "Şiir & Filoloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm 55'e göre el-Asma‘î'ye ait Me‘ânî'ş-şi‘r, konulara göre sınıflandırılan şiir derlemeleri arasında anılır (II, 58); Ebû Nasr el-Bâhilî'nin rivayet ettiği (Ezherî, Tehzîb I, 15) ve Cuzûlî'de de anıldığı belirtilir (XVI, 275).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 58; XVI, 275"
+    },
+    {
+      "no": 9,
+      "ad": "Dîvân (el-Asma‘î'nin kendi şiirleri)",
+      "alan": "Şiir",
+      "statu": "Mevcut",
+      "ozet": "Şair kitaplarında kasîde ve recez şairi olarak geçer (İbnü'l-Cerrâh 30–32; Simtü'l-le'âlî 351); dîvânı mukıllûn sayılır (İbnü'n-Nedîm, Tahran 187). Asma‘iyyât no. 58'deki (Kahire no. 90) 43 beyitlik urcûze ona ait olabilir (II, 613). XVI, 276 kendi şiirlerinden oluşan dîvân için aşağıdaki yazmaları verir.",
+      "nushalar": [
+        "Berlin 7535/2 ve 3",
+        "Berlin 8254/14",
+        "Berlin 8367 (40a, kenar notu)",
+        "Paris 2405 (160 a-b, h. 12. yy.; Vajda 543)"
+      ],
+      "nesir_tercume": "N. el-Mûsâ, MMMA (Kahire) 13/1967/342",
+      "gas": "GAS II, 613; XVI, 276"
+    },
+    {
+      "no": 10,
+      "ad": "Eş‘âru's-sitte (altı şairin dîvânı: Nâbiğa ez-Zübyânî, ‘Antere, Tarafe, Züheyr, ‘Alkame, İmruülkays)",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "XVI, 276, ‘kısmen muhafaza edilmiş dîvân düzenlemeleri’ başlığı altında altı şairin eserlerini sayar. II, 120'ye göre altı şair derlemesi Hammâd er-Râviye'ye, Ebû ‘Ubeyde'ye, el-Mufaddal'a, Ebû ‘Amr eş-Şeybânî'ye ve el-Asma‘î'ye kadar geri uzanır (eş-Şentemerî'nin belirttiği üzere). Tarafe dîvânının en eski filolojik tertibi el-Asma‘î'ye kadar gider ve ona Tarafe'nin şiirlerini rivayet hakkını muhtemelen Ebû ‘Amr b. el-‘Alâ vermiştir (II, 117). el-Asma‘î ve Ebû ‘Amr eş-Şeybânî'nin satır arası şerhli inceleme yazısı nüshalar halinde mevcuttur (II, 120); İbnü's-Sikkît'in el-Asma‘î'ye dayanan şerhi Tunus ve Bağdat nüshalarındadır (II, 117).",
+      "nushalar": [
+        "Tunus, Ahmediye 4609 (h. 10. yy.; İbnü's-Sikkît'in el-Asma‘î'ye dayanan şerhi, II, 117; el-Asma‘î–Şeybânî inceleme yazısı olarak da II, 120)",
+        "Bağdat, Evkâf 493/2 (İbnü's-Sikkît şerhinin başka bir kopyası, II, 117)",
+        "Ch. Beatty 3507 (49 vr., h. 5. yy.; II, 120)",
+        "Fes, Karaviyyîn 1288 (h. 998; II, 117, 120)",
+        "Yale L-206 (178 vr., h. 13. yy.; Nemoy 383; II, 120)",
+        "Paris 5651 (vr. 309–329; Vajda 305; II, 120)",
+        "Paris 5322 (vr. 228–256, h. 12. yy.) ve 5375 (vr. 21–30, h. 12. yy.) (II, 117'de Tarafe dîvânının yazmaları olarak verilir)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 117, 120; XVI, 275–276"
+    },
+    {
+      "no": 11,
+      "ad": "Lebîd dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, dîvânı düzenleyen filologlar arasında sayılır (İbnü'n-Nedîm 158); günümüze ulaşan tertip eṭ-Ṭûsî'nindir, el-Asma‘î tertibinin akıbeti belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 127; XVI, 275–276"
+    },
+    {
+      "no": 12,
+      "ad": "el-A‘şâ Meymûn dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, dîvânın düzenleyici ve şârihleri arasında sayılır (İbnü'n-Nedîm 158); R. Geyer, elindeki yazmalardan hareketle küçük dîvânın derleyicisi olarak düşünülebilecek tek kişinin el-Asma‘î olduğu sonucuna varır. Hangi tertibin günümüze ulaştığı el-Asma‘î için belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 132; XVI, 275–276"
+    },
+    {
+      "no": 13,
+      "ad": "‘Urve b. el-Verd dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre el-Asma‘î, es-Sükkerî ve İbnü's-Sikkît'in düzenlemeleri vardır; sonuncusu bilinen tek yazmada ulaşmıştır. el-Asma‘î'nin inceleme yazısı muhtemelen İbn Düreyd üzerinden el-Kâlî'ye, oradan İspanya'ya geçmiştir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 142; XVI, 275–276"
+    },
+    {
+      "no": 14,
+      "ad": "Mühelhil dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Kayıp",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, İbnü's-Sikkît ve es-Sükkerî tarafından düzenlenen dîvân GAS'a göre muhtemelen kayıptır; bir nüshası el-Kâlî tarafından İspanya'da tanıtılmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 149; XVI, 275–276"
+    },
+    {
+      "no": 15,
+      "ad": "Evs b. Hacer dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Kayıp",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. GAS ‘şimdiye kadar dîvânın hiçbir nüshası bulunamadı’ der (dîvân genel olarak). Eğ. XI, 71–72'ye göre el-Asma‘î ve Ebû ‘Ubeyde'nin birer inceleme yazısı kaleme aldıkları sonucuna varılabilir; el-Kâlî'nin götürdüğü nüsha eksiksizdir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 172; XVI, 275–276"
+    },
+    {
+      "no": 16,
+      "ad": "el-Mütelemmis dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Günümüze ulaşan dîvân, Ebû ‘Ubeyde ve el-Asma‘î'nin inceleme yazılarından hareketle Ebü'l-Hasen el-Esrem (ö. 232/847) tarafından düzenlenmiştir; Barth'ın bunu ‘Eşrem ve Ebû ‘Ubeyde'nin el-Asma‘î adına inceleme yazısı’ saymasını GAS yanlış bulur (dolaylı: el-Asma‘î'ye dayanan rivayet).",
+      "nushalar": [
+        "Londra, Brit. Mus. Or. 7783 (31 vr., h. 6. yy.; doğru başlık: Rivâyetü Ebi'l-Hasen el-Esrem ‘an Ebî ‘Ubeyde ve Ebî ‘Amr eş-Şeybânî ve'l-Asma‘î ve gayrihim)",
+        "İstanbul, Ayasofya 3931 (vr. 1–27, h. 566; başlığı yanlış verilmiştir)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 174; XVI, 275–276"
+    },
+    {
+      "no": 17,
+      "ad": "A‘şâ Bâhile dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Kayıp",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın el-Asma‘î, İbnü's-Sikkît ve es-Sükkerî tarafından düzenlendiği ve Sa‘leb tarafından rivayet edildiği belirtilir; GAS ‘eser günümüze ulaşmadı’ der.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 187; XVI, 275–276"
+    },
+    {
+      "no": 18,
+      "ad": "el-Müsakkib el-‘Abdî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Yazmalara göre filolojik düzenlemeler Ebû ‘Amr eş-Şeybânî, Ebû ‘Ubeyde, el-Asma‘î, el-Ahvel ve başkalarınca yapılmıştır; el-Kâlî dîvânı İbn Düreyd'in yanında okuyup bir nüshasını Kordoba'ya götürmüştür. Günümüze ulaşan yazmaların hangi tertibe ait olduğu el-Asma‘î için belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 189; XVI, 275–276"
+    },
+    {
+      "no": 19,
+      "ad": "Selâme b. Cendel dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Yazmalara göre dîvân için Ebû ‘Amr eş-Şeybânî ve el-Asma‘î'nin inceleme yazıları mevcuttur; el-Kâlî'nin İspanya'ya götürdüğü nüsha el-Asma‘î'nin inceleme yazısına dayanıyor olabilir; el-Ahvel'in düzenlemesi günümüze ulaşmıştır. (Madde II, 192'de başlar; XVI, 275–276 sayfayı 193 verir.)",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 192–193; XVI, 275–276"
+    },
+    {
+      "no": 20,
+      "ad": "İbn Ahmar el-Bâhilî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Kayıp",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î düzenlemiş ve Ebû Hâtim, İbn Düreyd, el-Kâlî yoluyla İspanya'ya ulaşmıştır; Hizâne yazarı onu hâlâ birden fazla nüshada okuyabilmiştir. GAS'a göre Kureşî, Cemhere 158–160'taki 52 beyitlik kasîde dışında yalnızca küçük fragmanlar günümüze ulaşmıştır (Şi‘ru ‘Amr b. Ahmer el-Bâhilî, Hüseyn ‘Atvân, Şam 1971).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 196; XVI, 275–276"
+    },
+    {
+      "no": 21,
+      "ad": "Süheym b. Vesîl dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbn Hallikân'ın hâlâ bildiği küçük dîvânının el-Asma‘î, İbnü's-Sikkît ve es-Sükkerî tarafından düzenlendiği belirtilir (İbnü'n-Nedîm 158); hangi tertibin ulaştığı el-Asma‘î için belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 203; XVI, 275–276"
+    },
+    {
+      "no": 22,
+      "ad": "Mütemmim b. Nüveyre dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Kayıp",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı İbnü'n-Nedîm'e göre Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî düzenlemiştir; GAS ‘eser günümüze ulaşmadı’ der.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 205; XVI, 275–276"
+    },
+    {
+      "no": 23,
+      "ad": "Tufeyl el-Ganevî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î'nin dîvân üzerine yazdığı ve Ebû Hâtim es-Sicistânî üzerinden İspanya'ya ulaşan inceleme yazısı Ebû Hâtim'in rivayetinde günümüze ulaşmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 211; XVI, 275–276"
+    },
+    {
+      "no": 24,
+      "ad": "Bişr b. Ebî Hâzim dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î, İbnü's-Sikkît ve es-Sükkerî diğer inceleme yazılarını kaleme almıştır (İbnü'n-Nedîm 158); edisyonu yapılmış yazmalar bir başka inceleme yazısından alınmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 212; XVI, 275–276"
+    },
+    {
+      "no": 25,
+      "ad": "el-Hâdire dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Muhammed b. el-‘Abbâs el-Yezîdî'nin (ö. 310/922) el-Asma‘î'ye dayanan inceleme yazısı günümüze ulaşmıştır; ayrıca es-Sükkerî'nin inceleme yazısı da vardır.",
+      "nushalar": [
+        "Leiden Or. 115 (şerhli, 20 vr.)",
+        "Leiden Or. 2670 (5 vr., genç)",
+        "Paris 5891 (11 vr., h. 892; Vajda 304)",
+        "Cambridge Add. 3193 (vr. 33–65, h. 1285; Browne 427)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 213–214; XVI, 275–276"
+    },
+    {
+      "no": 26,
+      "ad": "en-Nemir b. Tevleb dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın eleştiri yazılarını el-Asma‘î, İbnü'l-A‘râbî ve es-Sükkerî kaleme almıştır; şerhli düzenlemeyi Muhammed b. Habîb yazmıştır. el-Kâlî muhtemelen dîvânı İbn Düreyd'in yanında okumuştur.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 222; XVI, 275–276"
+    },
+    {
+      "no": 27,
+      "ad": "‘Amr b. Şe's el-Esedî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, İbn Habîb ve es-Sükkerî düzenlemiştir (İbnü'n-Nedîm 158); bir bölümünü el-Kâlî 330/942'de İspanya'ya götürmüştür. Günümüze 9 kasîde ve uzunca fragmanlar (toplam 200 beyit) Müntehe't-taleb V'te (Yale vr. 78a–86) ulaşmıştır; bunların el-Asma‘î tertibiyle ilgisi belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 228; XVI, 275–276"
+    },
+    {
+      "no": 28,
+      "ad": "el-Hutay'e dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î'nin dîvânı Ebû ‘Amr b. el-‘Alâ'nın önünde okuyan Ebû Hâtim üzerinden anılan inceleme yazısı; günümüze ulaşanlar İbnü's-Sikkît ve es-Sükkerî'nin derlemeleridir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 237; XVI, 275–276"
+    },
+    {
+      "no": 29,
+      "ad": "el-‘Abbâs b. Mirdâs dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Kayıp",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-‘Askerî, Tashîf 96'ya göre el-Asma‘î'ye ait düzenleme GAS II, 243'e ilave olarak anılır (XVI, 276); II, 243 dîvânın İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî tarafından tahkik edildiğini söyler ve ‘eser muhtemelen kayboldu’ der.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 243; XVI, 275–276"
+    },
+    {
+      "no": 30,
+      "ad": "en-Nâbiğa el-Ca‘dî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. 2./8. ve 3./9. yüzyılda dîvân el-Asma‘î, İbnü's-Sikkît, eṭ-Ṭûsî, Sa‘leb, İbnü'l-Enbârî ve es-Sükkerî tarafından düzenlenmiştir; hangi tertibin ulaştığı el-Asma‘î için belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 246; XVI, 275–276"
+    },
+    {
+      "no": 31,
+      "ad": "Humeyd b. Sevr dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, Ebû ‘Amr eş-Şeybânî, İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir; el-Kâlî dîvânı İbn Zekeriyyâ el-Verrâk'ın bir kopyasından bilmekteydi.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 248; XVI, 275–276"
+    },
+    {
+      "no": 32,
+      "ad": "İbn Mukbil dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î, İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir; bir tahkik el-Kâlî aracılığıyla İspanya'da biliniyordu.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 249; XVI, 275–276"
+    },
+    {
+      "no": 33,
+      "ad": "Ebû Kebîr el-Hüzelî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı es-Sükkerî'nin el-Asma‘î'ye dayanan inceleme yazısında günümüze ulaşmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 252; XVI, 275–276"
+    },
+    {
+      "no": 34,
+      "ad": "Ebû Zü‘eyb el-Hüzelî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın günümüze ulaşan yazmaları, er-Riyâşî ve İbn Habîb üzerinden rivayet edilen el-Asma‘î'nin, Ebû ‘Amr eş-Şeybânî'nin ve İbnü'l-A‘râbî'nin eleştiri yazılarını esas alan es-Sükkerî'nin şerhli inceleme yazısına dayanır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 256; XVI, 275–276"
+    },
+    {
+      "no": 35,
+      "ad": "Ebû Hırâş el-Hüzelî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı ya da bir bölümü es-Sükkerî'nin el-Asma‘î'ye dayanan inceleme yazısında günümüze ulaşmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 257; XVI, 275–276"
+    },
+    {
+      "no": 36,
+      "ad": "Düreyd b. es-Simme dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî düzenlemiştir; el-Kâlî dîvânı İbn Düreyd'in yanında okumuştur; ‘Aynî ve Hizâne artık dîvândan söz etmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 267; XVI, 275–276"
+    },
+    {
+      "no": 37,
+      "ad": "Ma‘n b. Evs dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı düzenleyen filologlar Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî'dir; el-Kâlî dîvânı 330/942'de Kordoba'ya götürmüş, bu inceleme yazısından 10 varak günümüze ulaşmıştır (Escurial legajo 1921, h. 4. yy.); el-Asma‘î tertibiyle ilgisi belirtilmez.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 269; XVI, 275–276"
+    },
+    {
+      "no": 38,
+      "ad": "Kays b. el-Hatîm dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın en azından mevcut hali el-Kisâ'î, Ebû ‘Amr eş-Şeybânî, Ebû ‘Ubeyde, el-Asma‘î ve eṭ-Ṭûsî gibi 2./8. yüzyıl filologlarının eleştiri yazılarına dayanır; el-Kâlî'nin götürdüğü tahkikin muhtemelen el-Asma‘î'ninki olduğu belirtilir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 286; XVI, 275–276"
+    },
+    {
+      "no": 39,
+      "ad": "Hassân b. Sâbit dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Ebû Hâtim dîvânı el-Asma‘î'nin yanında okumuştur; bu inceleme yazısı muhtemelen İspanya'ya ulaşmıştır; es-Sükkerî'nin günümüze ulaşan şerhi ağırlıklı olarak İbn Habîb'in inceleme yazısına dayanır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 291; XVI, 275–276"
+    },
+    {
+      "no": 40,
+      "ad": "el-Hansâ' dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î ve Ebû ‘Amr eş-Şeybânî şiirleri üzerinde çalışmıştır; el-Ahfeş'in şerhi İbnü'l-A‘râbî'ye ve el-Asma‘î'ye dayanır ve eksik biçimde günümüze ulaşmıştır.",
+      "nushalar": [
+        "Kahire, Dâr edeb 570 (104 vr., h. 620; el-Ahfeş'in şerhi, eksik)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 313; XVI, 275–276"
+    },
+    {
+      "no": 41,
+      "ad": "Humeyd el-Erkat dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î, İbnü's-Sikkît, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir; İbnü'l-Müstevfî (ö. 637/1239) bir nüshasını hâlâ kullanıyordu.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 333; XVI, 275–276"
+    },
+    {
+      "no": 42,
+      "ad": "Yezîd b. et-Tasriyye dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Başka bir inceleme yazısı el-Asma‘î'ye dayanıyordu; eṭ-Ṭûsî'nin düzenlemesi de anılır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 336; XVI, 275–276"
+    },
+    {
+      "no": 43,
+      "ad": "A‘şâ Hamdân dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î dîvân üzerine bir inceleme yazısı kaleme almış, Ebü'l-Ferec bu inceleme yazısını hâlâ bilmektedir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 345; XVI, 275–276"
+    },
+    {
+      "no": 44,
+      "ad": "Ebü'l-Esved ed-Du'elî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. İbnü'n-Nedîm 158'e göre dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî düzenlemiştir; günümüze ulaşan inceleme yazısı es-Sükkerî'ye aittir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 346; XVI, 275–276"
+    },
+    {
+      "no": 45,
+      "ad": "Cerîr dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânın inceleme yazılarından birini bizzat el-Asma‘î kaleme almış, bir diğerini Ebû ‘Amr eş-Şeybânî yazmış, sonraki tahkiklerden birini İbnü's-Sikkît yapmıştır (İbnü'n-Nedîm 158).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 358; XVI, 275–276"
+    },
+    {
+      "no": 46,
+      "ad": "el-Ferezdak dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î de dîvânı düzenlemiştir; düzenlemesi günümüze kısmen ulaşmıştır (II, 362); el-Asma‘î'nin günümüze kısmen ulaşan inceleme yazısı Kahire 1293 baskısında yer alır (II, 363).",
+      "nushalar": [
+        "Basılı: Mecmû‘ müştemil ‘alâ hamseti devâvîn, Kahire 1293, s. 138–199 (el-Asma‘î'nin inceleme yazısı, kısmen)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 362–363; XVI, 275–276"
+    },
+    {
+      "no": 47,
+      "ad": "el-‘Accâc dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î'nin inceleme yazısı günümüze ulaşmıştır.",
+      "nushalar": [
+        "İstanbul, Fatih 3953 (124 vr., h. 6. yy.)",
+        "Nuruosmaniye 3983 (169 vr., h. 1113; Fatih nüshasının kopyası)",
+        "Kahire, Dâr edeb 517 (h. 1289), edeb 1839 (h. 1297), edeb 45 ş (135 vr.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 367; XVI, 275–276"
+    },
+    {
+      "no": 48,
+      "ad": "Ru'be dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Ebû ‘Amr b. el-‘Alâ'nın inceleme yazısı el-Asma‘î tarafından şerh edilmiştir (İbnü'n-Nedîm 158); Ebû Hâtim ve İbn Düreyd üzerinden el-Kâlî'ye ulaşmış, 330/942'de İspanya'ya götürülmüştür; ‘Abdülkâdir el-Bağdâdî el-Asma‘î'nin şerhini kullanmıştır (Hizâne I, 39, 41, IV, 267).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 368–369; XVI, 275–276"
+    },
+    {
+      "no": 49,
+      "ad": "Ziyâd el-A‘cem dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Ekler: dîvânını düzenleyen el-Asma‘î (İbn Hacer, İsâbe IV, 199–200); II, 374'e ilave.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 282; XVI, 275–276"
+    },
+    {
+      "no": 50,
+      "ad": "Müderris b. Rib‘î dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı aralarında el-Asma‘î ve es-Sükkerî'nin de bulunduğu çok sayıda filolog düzenlemiştir (İbnü'n-Nedîm 158); Yâkût dîvânı İbnü'l-Aşşâr'ın (ö. 576/1180) el yazısından biliyordu.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 386; XVI, 275–276"
+    },
+    {
+      "no": 51,
+      "ad": "er-Râ‘î dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvân el-Asma‘î'nin inceleme yazısıyla ya da rivayetiyle el-Bekrî'nin Mu‘cem'inde kullanılmıştır; Ebû Hâtim dîvânı onun yanında okumuştur. Bir inceleme yazısı, belki el-Asma‘î'ninki, h. 5. yüzyılda İspanya'da biliniyordu; sonraki tahkikleri es-Sükkerî, Sa‘leb ve İbnü'l-Enbârî yapmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 388–389; XVI, 275–276"
+    },
+    {
+      "no": 52,
+      "ad": "Zürrumme dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Mevcut",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. el-Asma‘î'nin inceleme yazısı bir dizi yazmayla günümüze ulaşmıştır (2. bölüm el-Asma‘î'nin inceleme yazısındadır).",
+      "nushalar": [
+        "Tahran, Sipahsâlâr 3337 (146 vr., h. 600 civarı)",
+        "Vatikan 1109/5 (vr. 75–132, h. 607; el-Asma‘î'nin inceleme yazısı, en-Necîremî rivayeti)",
+        "Londra, Brit. Mus. Add. 7573 (95 vr., h. 727'den önce; el-Asma‘î'nin inceleme yazısı)",
+        "Berlin, Dahdah 231 bis (201 vr.; şimdi Marburg quart 2046; el-Asma‘î'nin inceleme yazısı)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 396; XVI, 275–276"
+    },
+    {
+      "no": 53,
+      "ad": "İbn Kays er-Rukayyât dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, eṭ-Ṭûsî ve es-Sükkerî düzenlemiştir (İbnü'n-Nedîm, İngilizce trc. 346); günümüze ulaşan, İbn Habîb'in inceleme yazısıdır (es-Sükkerî rivayeti); şerhte 5 yerde el-Asma‘î anılır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 418; XVI, 275–276"
+    },
+    {
+      "no": 54,
+      "ad": "İbn Herme dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. XVI, 276 listede anar; II'deki maddede (444–445) el-Asma‘î'nin dîvânı düzenlediğine dair kayıt bulunmaz, yalnızca el-Asma‘î ve İbnü'l-A‘râbî'ye göre Hicazlı iyi şairler dizisinin onunla bittiği belirtilir (II, 444).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 445; XVI, 275–276"
+    },
+    {
+      "no": 55,
+      "ad": "Ebû Hayye en-Numeyrî dîvânının el-Asma‘î tertibi",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "el-Asma‘î'nin dîvân düzenlemesi/inceleme yazısı. Dîvânı el-Asma‘î, es-Sükkerî ve başkaları düzenlemiştir (İbnü'n-Nedîm 158); 50 varak olduğu söylenir (İbnü'n-Nedîm 162); on bir şiiri (yaklaşık 550 beyit) Müntehe't-taleb V'te (Yale vr. 20–37) ulaşmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 465; XVI, 275–276"
+    },
+    {
+      "no": 56,
+      "ad": "K. el-Ağleb derlemesi (20 şiir)",
+      "alan": "Şiir (Dîvân)",
+      "statu": "Belirsiz",
+      "ozet": "XVI, 275–276 listesinde yoktur. II, 163: el-Asma‘î, el-Ağleb'in yalnızca iki buçuk gerçek şiirini bildiğini (Fuhûle 25) söylemiş, buna karşın başka bir vesileyle yirmi şiirlik bir derleme ortaya koymuş ve recez şiirini en iyi bilenlerden biri olarak anılmıştır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 163"
+    },
+    {
+      "no": 57,
+      "ad": "Dîvânü'l-Hüzeliyyîn (el-Asma‘î rivayeti)",
+      "alan": "Şiir (Dîvân)",
+      "statu": "İktibas",
+      "ozet": "Hüzeyl şairlerinin dîvânlarından el-Asma‘î'nin tertibi er-Riyâşî yoluyla bilinir; İbn Düreyd'in de rivayet etmiş göründüğü, el-Kâlî'nin dîvândan 14 cüz'ü onun yanında okuduğu belirtilir (II, 45); zincir: er-Riyâşî – el-Asma‘î – Ebû ‘Umâre b. Ebî Tarafe el-Hüzelî ve İbn İdrîs (eş-Şâfi‘î). el-Asma‘î'nin eş-Şâfi‘î'den Dîvânü'l-Hüzeliyyîn'i dinlediği de belirtilir. Müntehe't-talab V (Yale vr. 176a–224) belki ona dayanır.",
+      "nushalar": [
+        "Yale, Müntehe't-talab V (vr. 176a–224; olası bağ)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 45; I, 484; XVI, 275"
+    },
+    {
+      "no": 58,
+      "ad": "Dîvânü'ş-Şenferâ (el-Asma‘î rivayeti)",
+      "alan": "Şiir (Dîvân)",
+      "statu": "İktibas",
+      "ozet": "Şenferâ'nın şiirlerini Mekke'de İmâm eş-Şâfi‘î ile okuduğu aktarılır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 134; I, 484"
+    },
+    {
+      "no": 59,
+      "ad": "K. el-Emsâl",
+      "alan": "Atasözleri",
+      "statu": "İktibas",
+      "ozet": "Eser listelerinde zikredilir; sonraki emsâl kitaplarının neredeyse hepsinde alıntıları vardır (VIII, 72; Meydânî'de de). XVI, 277'ye göre alıntılardan bir araya getirilmiş ve neşredilmiştir. Ebû ‘Ubeyd'in Emsâl'i, el-Asma‘î dâhil Basralı ve Kûfelilerin aktarımlarını toplar (VIII, 84); Ebû Nasr el-Bâhilî ve Ebû Hâtim'in de rivayet ettiği belirtilir (VIII, 72).",
+      "nushalar": [
+        "Yazma yok; alıntılardan kurulmuş"
+      ],
+      "nesir_tercume": "M. Cebbâr el-Mu‘aybid, Bağdat 2000 (XVI, 277)",
+      "gas": "GAS VIII, 72, 84; XVI, 277"
+    },
+    {
+      "no": 60,
+      "ad": "Hüve ef‘alü min kezâ",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "Yaklaşık 10 yaprak tutarında bir derleme; Hamza el-İsfahânî'de bulunur.",
+      "nushalar": [
+        "Hamza el-İsfahânî'nin eserinde (yaklaşık 10 yaprak)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 72"
+    },
+    {
+      "no": 61,
+      "ad": "K. el-İştikâk (İştikâku'l-esmâ')",
+      "alan": "Sözlükbilim (Etimoloji)",
+      "statu": "Mevcut",
+      "ozet": "Etimolojik ilkeye göre düzenlenen yazı türünün (iştikâk) örneği olarak anılır (VIII, 11); Ezherî'ye göre Hârzencî'nin Tekmile'sinin kaynaklarındandır.",
+      "nushalar": [
+        "Meşhed, Rıdâ 3644 (11 vr., h. 12. yy.)",
+        "İstanbul, Reisülküttap 879/4 (109a–114b, h. 1107)",
+        "Kahire, Dâr luğa 6 ş (s. 23–27)",
+        "Teymûr (?)"
+      ],
+      "nesir_tercume": "S. Zâhir, RAAD 28/1953/355–364, 559–574; 29/1954/22–35, 184–202; M. H. Âl Yâsîn, MMII 16/1968/317–356 ve Bağdat 1968; S. en-Nu‘aymî, Bağdat 1968; Ramadân ‘Abdüttevvâb ve Salâhaddîn el-Hâdî, Kahire 1980 ve 1994 (XVI, 277)",
+      "gas": "GAS VIII, 11, 72; XVI, 277"
+    },
+    {
+      "no": 62,
+      "ad": "K. el-Lugât",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Bütün listelerde adı geçer; Suyûtî, Müzhir I, 263–264'teki alıntı bundan olabilir.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 63,
+      "ad": "K. en-Nevâdir",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "Bütün listelerde kayıtlıdır; Ebû Ya‘lâ ve Ebû Nasr el-Bâhilî rivayet etmiştir; Hârzencî'nin Tekmile'sinin kaynaklarındandır. Ekler: Tâc XI, 528'de (Ebû Ya‘lâ rivayetiyle), I, 411 ve XIV, 276'da alıntılanır; el-Enbârî'nin Zâhir'indeki 103 alıntı bu esere ya da bu gruptan başka bir esere dayanır (VIII, 267).",
+      "nushalar": [
+        "Yazma yok; alıntılardan kurulmuş"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73, 267"
+    },
+    {
+      "no": 64,
+      "ad": "Nevâdiru'l-a‘râb",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "K. en-Nevâdir'den bağımsız olarak bütün eser listelerinde bulunur (VIII, 73); II, 87 İbnü'n-Nedîm'in ayrıca bir K. Nevâdiri'l-a‘râb'ı andığını söyler.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73; II, 87"
+    },
+    {
+      "no": 65,
+      "ad": "K. Mâ tekelleme bihi'l-‘arab fe kesüra efvâhi'n-nâs",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Yalnız İbnü'n-Nedîm'de geçen eser.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 66,
+      "ad": "Lahnü'l-‘âmme",
+      "alan": "Dil Hataları",
+      "statu": "Kayıp",
+      "ozet": "İbn Hayr'a göre (Fihrist 375); İbn Ya‘îş'e göre ‘K. fî mâ yelhanu fîhi'l-‘âmme’ (VIII, 73).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 67,
+      "ad": "K. Mâ ihtelefet elfâzuhû ve ittefekat me‘ânîhi (el-Müterâdif)",
+      "alan": "Sözlükbilim (Eş anlamlılar)",
+      "statu": "Mevcut",
+      "ozet": "Eş anlamlı sözcükler kitabı; Cemhere ve Tekmile'nin kaynağıdır.",
+      "nushalar": [
+        "Zâhiriyye taş. 128 (vr. 128–132, h. 9. yy.)"
+      ],
+      "nesir_tercume": "M. Sultân, Şam 1951; Mâcid Hasan ez-Zehebî, Şam 1986 (XVI, 277)",
+      "gas": "GAS VIII, 73; XVI, 277"
+    },
+    {
+      "no": 68,
+      "ad": "K. el-Eddâd",
+      "alan": "Sözlükbilim (Zıt anlamlılar)",
+      "statu": "Şüpheli",
+      "ozet": "Bütün eser listelerinde adı geçer (VIII, 73). el-Enbârî'deki 24 alıntı muhtemelen bu eserdendir (Ekler, VIII, 267). A. Haffner, Viyana 355/6 (139a–149b, h. 4. yy.) yazmasındaki zıt anlamlılar kitabını yazmadaki bir veri nedeniyle el-Asma‘î'nin eseri olarak neşretmiştir (Beyrut 1912, s. 5–70); R. Abdel-Tawab buna ‘K. el-Eddâd li'l-Eşma‘î leyse li'l-Eşma‘î’ diyerek karşı çıkar ve GAS'a göre bu yazma yüksek ihtimalle İbnü's-Sikkît'in Eddâd'ının başka bir redaksiyonunu içerir (VIII, 133).",
+      "nushalar": [
+        "Viyana 355/6 (139a–149b, h. 4. yy.; Haffner'in el-Asma‘î'ye nispet ettiği metin; GAS'a göre muhtemelen İbnü's-Sikkît'in eserinin başka bir redaksiyonu)"
+      ],
+      "nesir_tercume": "Haffner, Drei arabische Quellenwerke über die Addâd, Beyrut 1912, s. 5–70 (el-Asma‘î adıyla)",
+      "gas": "GAS VIII, 73, 133, 267"
+    },
+    {
+      "no": 69,
+      "ad": "K. el-Kalb ve'l-ibdâl",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Bütün eser listelerinde adı geçer; muhtemel alıntılar İbnü's-Sikkît'in aynı adlı kitabında ve Suyûtî, Müzhir I, 478–479'dadır (VIII, 73).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 70,
+      "ad": "K. el-Ebvâb",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Kıftî ve İbn Hayr'a göre ‘el-Ebvâb’; İbnü'n-Nedîm'de sehven ‘el-Esvâb’ yazılmıştır. Alıntı: Bağdâdî, Ebyâtü'l-Muğnî III, 82; Hizâne IV, 200 (el-Kâlî, Emâlî I, 246'ya göre) (VIII, 73).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 71,
+      "ad": "K. el-Elfâz",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Bütün eser listelerinde adı geçer (VIII, 73).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "no": 72,
+      "ad": "K. Garîb el-hadîs",
+      "alan": "Hadis Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "Bütün listelerde anılır; İbnü'n-Nedîm es-Sükkerî'nin elinden yaklaşık 200 yapraklık bir nüshasını görmüştür. Ebû ‘Ubeyd'in eserinin kaynağıdır; Suyûtî yanlışlıkla ‘Garîbü'l-Kur'ân’ der.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 73,
+      "ad": "K. eş-Şıfât",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "Berlin 6973/3 yazmasının kenar notlarında rüzgârın eş anlamlıları için anılır (VII, 345); VIII, 74–75 ‘Şıfâti'l-ard…’ risalesinin bunun bir parçası olup olmadığını sorar; Ezherî'ye göre bu eser Hârzencî'nin Tekmile kaynaklarındandır (VIII, 75).",
+      "nushalar": [
+        "Berlin 6973/3 (kenar notu)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 345; VIII, 74–75"
+    },
+    {
+      "no": 74,
+      "ad": "K. Halk el-insân",
+      "alan": "İnsan Anatomisi Terminolojisi",
+      "statu": "Mevcut",
+      "ozet": "İnsan ve hayvanlara dair monografiler arasında anılır (VIII, 73); Sâgânî'nin Tekmile kaynaklarındandır; alıntılar İbnü's-Sîd (İktidâb 144) ve İbn Düreyd'de (Cemhere I, 207) vardır, Suyûtî'nin Gâyetü'l-ihsân'ında (Berlin 7038) de tahmin edilir.",
+      "nushalar": [
+        "Viyana 355/1 (1b–44a, h. 4. yy.)",
+        "Kahire, Teymûr luğa 248 (19 vr., h. 14. yy.)",
+        "Necef, es-Semâvî mirası (RIMA 4/1958/216 no. 37) ve kopyası",
+        "San‘â, Mütevekkiliyye luğa 33 (86 vr., h. 6. yy.); kopyası Kahire Ma‘hedü'l-Mahtûtât'ta"
+      ],
+      "nesir_tercume": "A. Haffner, Texte zur arab. Lexikographie (el-Kenzü'l-luğavî), Leipzig 1905, s. 158–232 (tıpkıbasım Bağdat 1971); J. Gropper, Viyana 1887 (tez)",
+      "gas": "GAS VIII, 73–74"
+    },
+    {
+      "no": 75,
+      "ad": "K. Nu‘ût en-nisâ'",
+      "alan": "İnsan Terminolojisi",
+      "statu": "Mevcut",
+      "ozet": "Kadın sıfatları kitabı.",
+      "nushalar": [
+        "San‘â yazması (ayrıntı verilmemiş)"
+      ],
+      "nesir_tercume": "W. Diem, MUSJ 48/1973–74/281–288",
+      "gas": "GAS VIII, 74"
+    },
+    {
+      "no": 76,
+      "ad": "K. el-Fark (beyne mâ li'l-insân ve'l-vuhûş)",
+      "alan": "Zooloji & Anatomi",
+      "statu": "Mevcut",
+      "ozet": "İnsan ile hayvan organ adlarını ayıran eser; herhalde el-Hüzeylî'nin aynı adlı eserlerinde ve Sâbit b. Ebî Sâbit'te kaynaktır; Cevherî'de alıntılanır. Ebû ‘Ubeyd'in alıntıları eksiktir (Abdel-Tawab 92–93).",
+      "nushalar": [
+        "Viyana 355/3 (53a–59b, h. 4. yy.)",
+        "Kahire, Teymûr luğa 331/5 ve 459/6 (h. 609)"
+      ],
+      "nesir_tercume": "D. H. Müller, SBAW Viyana 83/1876/235–288; Sabîh et-Temîmî, Beyrut 1987 ve 1992 (XVI, 277)",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 77,
+      "ad": "K. el-Vuhûş",
+      "alan": "Zooloji (Vahşi Hayvanlar)",
+      "statu": "Mevcut",
+      "ozet": "Sâgânî'nin Tekmile kaynaklarındandır (VIII, 74); Ebû ‘Ubeyd'de yaklaşık 90 yerde (tüm ayrıntısıyla olmaksızın) alıntılanır (III, 365). En-Nadr b. Şümeyl'in K. el-Vuhûş'u yanlışlıkla ona nispet edilmiştir (III, 365 dipnot).",
+      "nushalar": [
+        "Viyana 355/2 (44a–53b, h. 4. yy.)",
+        "Paris 3939/2 (vr. 121–140, h. 802; Vajda 727)",
+        "Bağdat, Küll. el-Âdâb (eski Ma‘hedü'd-Dirâsât el-İslâmiyye)",
+        "Kahire, Teymûr luğa 331/4"
+      ],
+      "nesir_tercume": "R. Geyer, SBAW Viyana 115/1888/353–420; Celîl el-‘Atiyye, Doha 10/1987 ve Beyrut 1989",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 78,
+      "ad": "K. el-Hayl",
+      "alan": "Zooloji (At)",
+      "statu": "Mevcut",
+      "ozet": "İbn Sîde'nin Muhassas'ının kaynağıdır (VIII, 74); Ebû ‘Ubeyd'de yaklaşık 40 yerde alıntı (III, 365).",
+      "nushalar": [
+        "Zâhiriyye mec. 24 (138a–145b, h. 410)",
+        "Kahire, Dâr luğa 11 ş ve luğa 4820 h (24 vr., h. 1335)",
+        "Kahire, Teymûr luğa 331/3",
+        "İstanbul, Köprülü 1360 (47 vr., h. 11. yy.)"
+      ],
+      "nesir_tercume": "A. Haffner, SBAW 132/1895/1–62; N. H. el-Kaysî, Bağdat 1969; Hilâl Nâcî, Mevrid 12,4/1983/177–222",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 79,
+      "ad": "Tesmiyetü'l-hayl fî kabâili'l-‘arab",
+      "alan": "Zooloji (At)",
+      "statu": "Şüpheli",
+      "ozet": "Eser listelerinde yoktur; yazma el-Asma‘î'ye nispet edilir.",
+      "nushalar": [
+        "İstanbul, Atıf 2003/2 (vr. 13–29, h. 1110)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 74"
+    },
+    {
+      "no": 80,
+      "ad": "Halku'l-feres",
+      "alan": "Zooloji (At)",
+      "statu": "İktibas",
+      "ozet": "Cevherî'nin K. el-Feres'inde anılır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 74"
+    },
+    {
+      "no": 81,
+      "ad": "K. eş-Şâ'",
+      "alan": "Zooloji (Koyun)",
+      "statu": "Mevcut",
+      "ozet": "Ebû ‘Ubeyd, büyük ihtimalle bu ve bir başka kitaptan toplam 40 yerde alıntı yapar (III, 365).",
+      "nushalar": [
+        "Escorial 1705/4 (34a–38a, h. 499; el-Cevâlikî tarafından)",
+        "Bağdat, Küll. el-Âdâb (derlemenin 5. parçası)",
+        "Bağdat, Methaf (Âlûsî) 8653/3 (6 vr., h. 1317) ve 8700/2 (vr. 9–15)",
+        "Semarra, İmâm Mehdî",
+        "Kahire, Dâr luğa 229; mec. 166 m (24a–28b, h. 1205); mec. 2 ş; Teymûr luğa 164 ve 331/1",
+        "İstanbul, Ragıp 1486/3 (172b–178a, h. 1116)",
+        "İstanbul, Veliyüddin 3178/6 (29a–31b, h. 10. yy.)",
+        "İstanbul, Atıf 2003/5 (59a–64b, h. 1100)",
+        "Yale L-335 (8 vr., h. 1310; Nemoy 1499)"
+      ],
+      "nesir_tercume": "Haffner, SBAW 133 (1896) bl. IV (32 s.); Sabîh et-Temîmî, 1987 ve 1992",
+      "gas": "GAS VIII, 74; III, 365"
+    },
+    {
+      "no": 82,
+      "ad": "K. el-İbil",
+      "alan": "Zooloji (Deve)",
+      "statu": "Mevcut",
+      "ozet": "Literatürde sıkça alıntılanır; en az iki versiyonu rivayet edilir (VIII, 74); Ebû ‘Ubeyd'de 400 yerde alıntı (III, 365).",
+      "nushalar": [
+        "Viyana 355/5 (97a–139a, h. 4. yy.)",
+        "Escorial 1705/3 (27a–33a, h. 499)",
+        "İstanbul, Atıf 2003/4 (48a–58a, h. 1100)",
+        "İstanbul, Veliyüddin 3178/5 (24a–29a, h. 10. yy.)",
+        "Bağdat, Methaf 8700/1 (vr. 1–9)",
+        "Semarra, İmâm Mehdî (h. 983'ten önce)",
+        "Kahire, Teymûr mec. 50/5 (s. 103–125, h. 13. yy.)"
+      ],
+      "nesir_tercume": "Haffner, Texte zur arab. Lexikographie 1905, s. 66–136 ve 137–157; Hâtim Sâlih ed-Dâmin, Şam 2003",
+      "gas": "GAS VIII, 74–75; III, 365"
+    },
+    {
+      "no": 83,
+      "ad": "K. en-Nebât (ve'ş-şecer)",
+      "alan": "Botanik",
+      "statu": "Şüpheli",
+      "ozet": "Bitki adları listesi niteliğinde yaklaşık 300 bitki adı içeren basılı metin. Sezgin'in aktardığına göre Silberberg bunu özgün saymaz ve sözlüklerdeki el-Asma‘î alıntılarından hiçbirini Haffner neşrinde bulmaz; Ebû Hanîfe'de 137 alıntı, ayrıca Garîbü'l-musannef, Muhassas, Tehzîb, Lisân ve Tâc'daki alıntılar daha ayrıntılı ve belki daha eski bir rivayeti gösterir.",
+      "nushalar": [
+        "Medine, ‘Ârif Hikmet mec. 207 (vr. 55–61, h. 7. yy.; Ekler: mec. 116 eski veya 33/2, vr. 344–366)",
+        "Kahire, Dâr mec. 6 ş (6 vr., h. 11. yy.)",
+        "Kahire, Dâr luğa 229 (11 vr.)",
+        "Kahire, Teymûr ta'rîh 890 (eski nüsha, 18 vr.)",
+        "Yale L-217 (16 vr., h. 13. yy.; Nemoy 150, 1496)"
+      ],
+      "nesir_tercume": "Haffner, Dix anciens traités, Beyrut 1914, s. 17–92; ‘A. Y. el-Ğuneym, Kahire 1972",
+      "gas": "GAS VIII, 75; IV, 333–334"
+    },
+    {
+      "no": 84,
+      "ad": "K. en-Nahl (ve'l-kerm) (el-Asma‘î'ye nispet edilen)",
+      "alan": "Botanik",
+      "statu": "Reddedilen",
+      "ozet": "Haffner'in ‘K. en-Nahl ve'l-kerm’ olarak neşrettiği metin VIII, 75'e göre el-Asma‘î'nin kitabı değil, Ebû ‘Ubeyd'in Garîbü'l-musannef'indeki ilgili bölümdür (Abdel-Tawab 96–97); IV, 336'ya göre ise (Dix anciens traités, 1914, s. 93–98) muhtemelen Ebû Hâtim'den kaynaklanır (Abdel-Tawab 95–98). IV, 334: neşreden yanlışlıkla el-Asma‘î'ye nispet etmiştir. K. el-Kerm, İbn Kuteybe'nin Cerâşîm'inde bize ulaşan eserden farklı bir kitaptır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "Haffner (neşreden)",
+      "gas": "GAS VIII, 75; IV, 334, 336"
+    },
+    {
+      "no": 85,
+      "ad": "R. fî Şıfâti'l-ard ve's-semâ' ve'n-nebâtât",
+      "alan": "Botanik & Gök-Yer",
+      "statu": "Mevcut",
+      "ozet": "Toprağın, gökyüzünün ve bitkilerin betimlenmesine dair risale (VII, 345); günümüze ulaşmıştır (XV, 8); VIII, 75 bunun K. eş-Şıfât'ın bir bölümü olup olmadığını sorar.",
+      "nushalar": [
+        "Kahire, Dâr mecm. 122 (vr. 161–167)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 345; VIII, 75; XV, 8"
+    },
+    {
+      "no": 86,
+      "ad": "K. el-Envâ'",
+      "alan": "Envâ",
+      "statu": "İktibas",
+      "ozet": "el-Asma‘î'nin Arap ulusal astronomisi ve meteorolojisine dair makaleleri arasında anılır (VII, 344); alıntılar: İbn Kuteybe (Envâ' 158–159, 166), el-Merzûkî (Ezmine) ve İbn ‘Âsım'da alıntılanır.",
+      "nushalar": [
+        "Yazma yok; alıntılar"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 344"
+    },
+    {
+      "no": 87,
+      "ad": "K. el-Evkât",
+      "alan": "Envâ & Zaman",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm s. 55'te zikredilir (VII, 345); VIII, 75 Sana'daki bir yazmadan olası bir parça için W. Diem'in Nu‘ût en-nisâ' için de verilen aynı yayınını (MUSJ 48/1973–74/281–288) anar.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 345; VIII, 75"
+    },
+    {
+      "no": 88,
+      "ad": "K. Miyâh el-‘arab",
+      "alan": "Coğrafya & Hidrografya",
+      "statu": "İktibas",
+      "ozet": "Su çıkan yerler ve vahalar hakkında, muhtemelen meteorolojik konuları da ele alan eser (İbnü'n-Nedîm 55); eş-Se‘âlibî Fıkhu'l-luğa 148'de yağmur zamanları bağlamında alıntılar; el-Muhassas'ta 22 yer (VII, 345). XV, 8: Arapların su kaynaklarına dairdir, günümüze ulaşmamıştır.",
+      "nushalar": [
+        "Yazma yok; alıntılar"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 345; XV, 8"
+    },
+    {
+      "no": 89,
+      "ad": "K. Cezîret el-‘arab",
+      "alan": "Coğrafya",
+      "statu": "İktibas",
+      "ozet": "Arabistan'ı Yemen, Necd, Hicaz ve Tihâme olarak dört bölüme ayırır; kapsamı yarımadayla sınırlı değildir (Sîrâf, Belh, Semerkant) ve fiziki coğrafyayı da içerir. Yâkût'ta yaklaşık 350 alıntı vardır; adı yalnız 30 kez anılır. Yâkût eseri İbn Düreyd'in el-Asma‘î'nin yeğeni ‘Abdurrahmân'dan rivayeti yoluyla tanır. Arabistan hakkındaki risaleden yapıldığı tahmin edilen alıntılar Bekrî'nin Mu‘cem'inde de vardır (XV, 20); ez-Zemahşerî'nin el-Cibâl ve'l-emkine ve'l-miyâh'ında kaynaktır.",
+      "nushalar": [
+        "Yazma yok; Yâkût, Bekrî ve Tâc XVII, 519'daki alıntılardan bilinir"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS XV, 7–8, 27; XIV, 7; VIII, 75, 268"
+    },
+    {
+      "no": 90,
+      "ad": "K. ed-Dârât",
+      "alan": "Coğrafya & Maddî Kültür",
+      "statu": "Mevcut",
+      "ozet": "‘Dâr’ sözcüğüyle oluşan 16 ya da 17 yer adı kaydı (XV, 19: 16 ya da 17 isim; XV, 20: 17 coğrafi tabir; Ayasofya 4836'daki risale kısmen el-Asma‘î'nin eseriyle özdeştir); muhtemelen eser listelerindeki K. el-Ahbiye (ve'l-büyût) ile aynıdır (VIII, 75).",
+      "nushalar": [
+        "Kahire, Dâr luğa 229/5 (3 s.)",
+        "Kahire, Dâr mec. 166 m (31a–32b, h. 1205)",
+        "Yale L-334 (4 vr., h. 1310; Nemoy 1356)",
+        "İstanbul, Ayasofya 4836 (158a–159b, h. 6. yy.)"
+      ],
+      "nesir_tercume": "Haffner, el-Bulga, Beyrut 1908, s. 3–16; Yüsrâ ‘Abdülganî ‘Abdullâh, Beyrut 1987",
+      "gas": "GAS VIII, 75–76; XV, 19–20; XVI, 277–278"
+    },
+    {
+      "no": 91,
+      "ad": "K. es-Silâh",
+      "alan": "Maddî Kültür",
+      "statu": "Mevcut",
+      "ozet": "Silâh adları; İbn Sîde'nin kaynağıdır. Escorial 1895'teki metin h. 523 tarihli bir derlemedir.",
+      "nushalar": [
+        "Escorial 1895 (derleme, h. 523)"
+      ],
+      "nesir_tercume": "M. Cebbâr el-Mu‘aybid, Mevrid 16,11/1987/67–122",
+      "gas": "GAS VIII, 76; XVI, 278"
+    },
+    {
+      "no": 92,
+      "ad": "K. el-Meysir ve'l-kıdâh",
+      "alan": "Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "İbn Hayr'da ‘Esmâ'u'l-kıdâh’ adıyla anılır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 75"
+    },
+    {
+      "no": 93,
+      "ad": "K. es-Serc ve'l-licâm ve'l-burâ ve'l-ikâl (ve't-türs ve'n-nibel)",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'e göre ‘es-Serc ve'l-licâm ve'l-burâ ve'l-ikâl’, Kıftî'ye göre ‘es-Serc ve'l-licâm ve't-türs ve'n-nibel’; muhtemelen kısmen K. es-Silâh ile aynıdır (VIII, 76).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 94,
+      "ad": "K. er-Rahl",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm ve Kıftî'ye göre (VIII, 76).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 95,
+      "ad": "K. ed-Delv",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm ve Kıftî'ye göre (VIII, 76).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 96,
+      "ad": "K. es-Saky ve'l-mevârid (ve'l-evrâd)",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "Kıftî tarafından zikredilir (İnbâh I, 108); Ezherî'ye göre ‘es-Saky ve'l-evrâd’ adıyla Hârzencî'nin Tekmile kaynağıdır (VIII, 76).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 97,
+      "ad": "K. el-Asvât",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "Yalnız İbnü'n-Nedîm'de adı verilir; tahmini alıntı Suyûtî, Müzhir I, 52'dedir (VIII, 76).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 98,
+      "ad": "K. Esmâ' el-hamr",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'de adı geçer (VIII, 76).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 99,
+      "ad": "K. Esmâ' es-sehâb",
+      "alan": "Sözlükbilim & Maddî Kültür",
+      "statu": "İktibas",
+      "ozet": "Tâc III, 43'te (shb) alıntılanır (Ekler, VIII, 268).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 268"
+    },
+    {
+      "no": 100,
+      "ad": "K. el-Müzekker ve'l-mü'ennes",
+      "alan": "Biçim Bilgisi",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm ve Kıftî'de belirtilir (IX, 66); Ekler: muhtemelen İbnü'l-Enbârî'nin aynı adlı eserinde alıntılanmıştır (IX, 242).",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 66; Ekler IX, 242"
+    },
+    {
+      "no": 101,
+      "ad": "K. Fe‘altü ve ef‘altü",
+      "alan": "Biçim Bilgisi",
+      "statu": "Şüpheli",
+      "ozet": "IX, 66 İbn Düreyd (Cemhere III, 434), İbnü'n-Nedîm ve diğerlerinde gösterilen bu eseri ve dört yazmayı el-Asma‘î'nin eseri olarak verir; buna karşılık IX, 76 (Ebû Hâtim maddesi) eserin eser listelerinde bulunmadığını, Kahire luğa 265 nüshasının yanlışlıkla el-Asma‘î'ye atfedildiğini ve H. İ. el-‘Atıyye'nin çalışmasının eseri doğru biçimde Ebû Hâtim'e atfettiğini söyler.",
+      "nushalar": [
+        "Kahire, Dâr mec. 234 (h. 979)",
+        "Kahire, Dâr luğa 265 (antoloji; IX, 76'ya göre yanlışlıkla el-Asma‘î'ye atfedilmiş)",
+        "Kahire, Dâr luğa 487 (antoloji)",
+        "Yale L-274 (65 vr., h. 1309; Nemoy 149)"
+      ],
+      "nesir_tercume": "H. İ. el-‘Atıyye, Basra 1979 (Ebû Hâtim'in eseri olarak, IX, 76)",
+      "gas": "GAS IX, 66, 76"
+    },
+    {
+      "no": 102,
+      "ad": "K. el-Memdûd ve'l-maksûr",
+      "alan": "Biçim Bilgisi",
+      "statu": "İktibas",
+      "ozet": "İbnü'n-Nedîm ve sonrakilerce belirtilir (‘el-Memdûd ve'l-maksûr’ ya da ‘el-Maksûr ve'l-memdûd’); el-Kâlî'nin aynı adı taşıyan kitabında, Suyûtî'de (Müzhir II, 117, 304), Sâgânî'nin Şevârid'inde (Şehit Ali 2719, 36b) ve Lisân XIX, 373'te alıntılar vardır (IX, 66).",
+      "nushalar": [
+        "Yazma yok; alıntılar"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 66–67"
+    },
+    {
+      "no": 103,
+      "ad": "K. el-Mesâdir",
+      "alan": "Biçim Bilgisi",
+      "statu": "İktibas",
+      "ozet": "İbnü'n-Nedîm ve sonrakilerce belirtilir; muhtemel alıntılar İbn Düreyd, Cemhere III, 467–471'dedir (IX, 66).",
+      "nushalar": [
+        "Yazma yok; alıntılar"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 66–67"
+    },
+    {
+      "no": 104,
+      "ad": "K. el-Hemz (el-Hemze ve tahfîfuhû / el-Hemzeteyn)",
+      "alan": "Biçim Bilgisi",
+      "statu": "İktibas",
+      "ozet": "İbn Hayr'da anılır; Şâgânî Tekmile'sinin kaynağıdır.",
+      "nushalar": [
+        "Yazma yok; alıntılar"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 66–67"
+    },
+    {
+      "no": 105,
+      "ad": "Târîhu mülûki'l-‘arab el-evveliyye min Benî Hûd",
+      "alan": "Tarih",
+      "statu": "Şüpheli",
+      "ozet": "Paris 6726 yazmasında el-Asma‘î'ye nispet edilir; Pseudo-İbnü's-Sikkît elindedir. Rosenthal daha geç bir tarih önerir.",
+      "nushalar": [
+        "Paris 6726 (vr. 27 ve devamı, h. 243; sözde İbnü's-Sikkît'in el yazısıyla)"
+      ],
+      "nesir_tercume": "M. H. Âl Yâsîn, Bağdat 1959",
+      "gas": "GAS XVI, 276–277"
+    },
+    {
+      "no": 106,
+      "ad": "K. Vasâyâ el-mülûk",
+      "alan": "Tarih",
+      "statu": "Şüpheli",
+      "ozet": "Paris 6738 (44 yaprak, h. 952); metnin dörtte üçü Bağdat 1913'te el-Vessâ'nın eseri olarak, Milano ve San‘â yazmalarında Di‘bil b. ‘Alî el-Huzâ‘î'nin eseri olarak geçer.",
+      "nushalar": [
+        "Paris 6738 (vr. 44 ve devamı, h. 952)"
+      ],
+      "nesir_tercume": "Bağdat 1913 (el-Vessâ'ya nispetle)",
+      "gas": "GAS XVI, 276–277"
+    },
+    {
+      "no": 107,
+      "ad": "Nihâyetü'l-ereb fî ahbâri'l-furs ve'l-‘arab (el-Asma‘î'ye nispet edilen)",
+      "alan": "Tarih",
+      "statu": "Reddedilen",
+      "ozet": "Brockelmann bu anonim eseri yanlışlıkla Paris 6726 ile eşleştirmişti; kitap ilginçtir ancak hâlâ anonimdir (XVI, 276). Grignaschi el-Asma‘î'ye ait yazmanın Paris kodeksini gerçek kabul eder ve diğerini, kesin olmamakla birlikte, el-Asma‘î'den ilhamla yazılmış sahte bir nüsha sayar (XVI, 277). XVII, 12'ye göre İbnü'l-Mukaffa‘ eserin başlıca kaynaklarından biridir; XVII, 18'e göre eser, İbnü'l-Mukaffa‘'a ait Siyer mülûki'l-‘acem'e dayanan sahte bir esere dayanır.",
+      "nushalar": [
+        "Londra Add. 18.505 (168 ve devamı, h. 12. yy.)",
+        "Londra Add. 23.298 (267 ve devamı, h. 1043)",
+        "Cambridge Qq 225 (232 ve devamı, h. 1024)",
+        "Gotha 1741 (276 ve devamı)",
+        "Kahire, Dâr ta'rîh 4505 (h. 1134)"
+      ],
+      "nesir_tercume": "E. G. Browne, JRAS 1900/195–259 (Grignaschi: BEO 22/1969 ve 26/1973)",
+      "gas": "GAS XVI, 277; XVII, 12, 18"
+    },
+    {
+      "no": 108,
+      "ad": "Munâzarâtü'l-Eşma‘î ma‘a İbni'l-A‘râbî",
+      "alan": "Filoloji (Münâzara)",
+      "statu": "Mevcut",
+      "ozet": "Kâzımiyye'de, Mîrza Muhammed el-Hemezânî koleksiyonunda anılır.",
+      "nushalar": [
+        "Kâzımiyye, M. el-Hemezânî koleksiyonu (özel mülk, Mîrza Muhammed el-Hemezânî)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 109,
+      "ad": "K. Usûl el-kelâm",
+      "alan": "Filoloji",
+      "statu": "Kayıp",
+      "ozet": "Bütün listelerde anılır, kayıptır.",
+      "nushalar": [
+        "GAS'ta belirtilmiyor"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 76"
+    },
+    {
+      "no": 110,
+      "ad": "el-Müntekâ min ahbâri'l-Eşma‘î",
+      "alan": "Edebiyat (Haber)",
+      "statu": "Mevcut",
+      "ozet": "er-Reba‘î (379/989) derlemesi (GAS I, 204 no. 243.3); el-Asma‘î'nin haberlerinden seçmedir.",
+      "nushalar": [
+        "Zâhiriyye mec. 46/14"
+      ],
+      "nesir_tercume": "‘İzzüddîn et-Tenûhî, RAAD XIII, 1933",
+      "gas": "GAS VIII, 76; I, 204"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Viyana",
+      "ulke": "Avusturya",
+      "sayi": 7,
+      "kutuphaneler": "355/1–3, 355/5, 355/6, 449, mixt 906"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 23,
+      "kutuphaneler": "Dâr (luğa, mec., edeb), Teymûr (luğa 248, 331, 164, 459, 890, mec. 50), Ezher Abâza 7323, ta'rîh 4505"
+    },
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 14,
+      "kutuphaneler": "Köprülü 1394/2, 1360, 209; Beyazıt 5471; Reisülküttap 879/4; Atıf 2003; Veliyüddin 3178; Ragıp 1486/3; Ayasofya 4836; Fatih 3953"
+    },
+    {
+      "sehir": "Escorial",
+      "ulke": "İspanya",
+      "sayi": 3,
+      "kutuphaneler": "1705/3, 1705/4, 1895"
+    },
+    {
+      "sehir": "Yale (New Haven)",
+      "ulke": "ABD",
+      "sayi": 8,
+      "kutuphaneler": "L-107, L-49, L-206, L-217, L-274, L-334, L-335"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 7,
+      "kutuphaneler": "3939/2, 2405, 5651, 5322, 5375, 6726, 6738"
+    },
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 5,
+      "kutuphaneler": "Küll. el-Âdâb, Methaf 8653, 8700, Evkâf 493/2"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 5,
+      "kutuphaneler": "6973/3, 7038, 7535, 8254, 8367"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "İngiltere",
+      "sayi": 4,
+      "kutuphaneler": "Add. 18.505, 23.298, 7573"
+    },
+    {
+      "sehir": "San‘â",
+      "ulke": "Yemen",
+      "sayi": 3,
+      "kutuphaneler": "Mütevekkiliyye (Asma‘iyyât h. 611; luğa 33; Nu‘ût en-nisâ')"
+    },
+    {
+      "sehir": "Semarra",
+      "ulke": "Irak",
+      "sayi": 2,
+      "kutuphaneler": "İmâm Mehdî"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "Suudi Arabistan",
+      "sayi": 1,
+      "kutuphaneler": "‘Ârif Hikmet mec. 207"
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 3,
+      "kutuphaneler": "Zâhiriyye mec. 24, taş. 128, mec. 46/14"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 2,
+      "kutuphaneler": "Or. 115, Or. 2670"
+    },
+    {
+      "sehir": "Cambridge",
+      "ulke": "İngiltere",
+      "sayi": 2,
+      "kutuphaneler": "Add. 3193, Qq 225"
+    },
+    {
+      "sehir": "Gotha",
+      "ulke": "Almanya",
+      "sayi": 2,
+      "kutuphaneler": "423, 1741"
+    },
+    {
+      "sehir": "Vatikan",
+      "ulke": "Vatikan",
+      "sayi": 1,
+      "kutuphaneler": "1109/5"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 1,
+      "kutuphaneler": "Sipahsâlâr 3337"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm, el-Fihrist 55–56",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "Eser listesinin ana kaynağı; 24 dîvân düzenlemesini verir.",
+        "gas": "VIII, 71–72; XVI, 275"
+      },
+      {
+        "eser": "Târîhu Bağdâd X, 410–420",
+        "nitelik": "Biyografi",
+        "bilgi": "Hayat bilgisi kaynağı olarak sayılır.",
+        "gas": "VIII, 71–72"
+      },
+      {
+        "eser": "el-Kıftî, İnbâh II, 197–205",
+        "nitelik": "Biyografi",
+        "bilgi": "Rivayet ustalığına ilişkin övgüler (II, 201) ve eser kayıtları.",
+        "gas": "VIII, 71–72; XVI, 26–27"
+      },
+      {
+        "eser": "ez-Zeccâcî, Mecâlis; Zübeydî; Sîrâfî; Ebü't-Tayyib, Merâtib; Enbârî, Nüzhe; İbn Hallikân; Suyûtî, Buğye",
+        "nitelik": "Biyografi ve tabakat",
+        "bilgi": "VIII, 71–72'de biyografik kaynak olarak sayılır; kayıp eserler İbnü'n-Nedîm, Kıftî, İbn Hallikân, Suyûtî Buğye ve Keşfü'z-zunûn'dan aktarılır.",
+        "gas": "VIII, 71–72"
+      },
+      {
+        "eser": "İbn Hayr, Fehrese 374–375, 390–391",
+        "nitelik": "Endülüs rivayet kaydı",
+        "bilgi": "Eserlerin Ebû Hâtim, İbn Düreyd ve el-Kâlî yoluyla İspanya'ya ulaşması; İhtiyârâtü'l-Mufaddal ve'l-Eşma‘î.",
+        "gas": "VIII, 72; XVI, 336"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Asma‘iyyât (Ahlwardt, Berlin 1902; Şâkir-Hârûn, Kahire 1955)",
+        "dil": "Arapça",
+        "konu": "Antoloji",
+        "gas": "II, 55–56"
+      },
+      {
+        "eser": "Texte zur arab. Lexikographie (Haffner, Leipzig 1905)",
+        "dil": "Arapça",
+        "konu": "Halk el-insân, el-İbil",
+        "gas": "VIII, 73–75"
+      },
+      {
+        "eser": "Fuhûletü'ş-şu‘arâ' (Torrey, ZDMG 1911)",
+        "dil": "İngilizce tercüme",
+        "konu": "Edebiyat eleştirisi",
+        "gas": "II, 94; XVI, 26–28"
+      },
+      {
+        "eser": "K. el-Vuhûş (Geyer 1888), K. el-Fark (Müller 1876), K. el-Hayl (Haffner 1895), K. eş-Şâ' (Haffner 1896)",
+        "dil": "Arapça",
+        "konu": "Zooloji",
+        "gas": "VIII, 74"
+      },
+      {
+        "eser": "Dix anciens traités (Haffner, Beyrut 1914)",
+        "dil": "Arapça",
+        "konu": "K. en-Nebât",
+        "gas": "VIII, 75; IV, 333–334"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "B. Silberberg",
+        "konu": "K. en-Nebât'ın özgün olmadığını savunur.",
+        "gas": "IV, 333–334"
+      },
+      {
+        "eser": "Abdel-Tawab",
+        "konu": "Ebû ‘Ubeyd'deki alıntı sayılarını ve el-Eddâd/en-Nahl nispetlerini inceler.",
+        "gas": "III, 365; VIII, 133; IV, 334"
+      },
+      {
+        "eser": "Mâcid eş-Şâyiğ, el-Eşma‘î, dirâse ve tahlîl (Beyrut 1990)",
+        "konu": "Fuhûle ve genel inceleme.",
+        "gas": "XVI, 28"
+      },
+      {
+        "eser": "‘Abdülcevâd el-Cûmerd (Beyrut 1955)",
+        "konu": "Biyografik inceleme.",
+        "gas": "VIII, 72"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Vajda, Nemoy, Brockelmann vb. katalogları",
+        "kapsam": "Paris, Yale ve diğer nüshalar",
+        "gas": "VIII, 73–76"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Brockelmann, GAL",
+        "konu": "Asma‘iyyât için ‘malzeme tükendi’ görüşü Sezgin tarafından reddedilir.",
+        "gas": "II, 55–56"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Ölüm tarihi: 213/828 ve 216/831",
+      "tur": "Kronoloji Çelişkisi",
+      "ozet": "GAS'ta iki tarih bulunur: 213/828 (VIII, 71; IX, 66; XV, 7; XVI, 26, 273) ve 216/831 (II, 62, 87, 613; III, 364; IV, 333; VII, 344). IV, 333 ‘h. 215 veya h. 217 kabul edilemez, bkz. GAS II’ der. XVI, 262'de iki ayrı tarih de geçer.",
+      "gas": "GAS VIII, 71; II, 62; IV, 333; XVI, 262"
+    },
+    {
+      "baslik": "XV, 7'de baskı hatası",
+      "tur": "Baskı Hatası",
+      "ozet": "Ölüm yılı ‘213/328’ biçiminde basılmıştır; 213/828 olması gerekir.",
+      "gas": "GAS XV, 7"
+    },
+    {
+      "baslik": "Ad biçimleri",
+      "tur": "Kimlik Sorunu",
+      "ozet": "III, IV ve VII'de ‘b. Kureyb b. ‘Alî’, VIII'de ‘el-Bâhilî’, IV'te ‘Kurayb’, XVI, 262'de ‘Küreyb’ yazılır.",
+      "gas": "GAS III, 364; IV, 333; VIII, 71; XVI, 262"
+    },
+    {
+      "baslik": "Nekâ'id'in hangi tertibinin kaldığı",
+      "tur": "Metin Sorunu",
+      "ozet": "II, 62 ile II, 320 arasında el-Asma‘î ve Şeybânî tertiplerinden hangisinin günümüze ulaştığı konusunda ifade farkı vardır; XVI, 262–263 el-Asma‘î tertibinin ulaştığını söyler.",
+      "gas": "GAS II, 62, 320; XVI, 262–263"
+    },
+    {
+      "baslik": "Diem atfının tekrarı",
+      "tur": "Atıf Hatası",
+      "ozet": "Aynı Diem atfı (MUSJ 48/1973–74/281–288) VIII, 74'te Nu‘ût en-nisâ' için ve VIII, 75'te K. el-Evkât için verilir.",
+      "gas": "GAS VIII, 74–75"
+    },
+    {
+      "baslik": "K. el-Eddâd nispeti",
+      "tur": "Atıf Sorunu",
+      "ozet": "Haffner'in neşri Abdel-Tawab'a göre el-Asma‘î'nin değildir; Reisülküttap 875 ve B. Vehbi 1947 nüshaları başkasına aittir.",
+      "gas": "GAS VIII, 73, 133"
+    },
+    {
+      "baslik": "K. en-Nahl ve'l-kerm",
+      "tur": "Atıf Hatası",
+      "ozet": "Neşreden Haffner eseri hatayla el-Asma‘î'ye atfetmiştir; metin Ebû ‘Ubeyd'in Garîbü'l-musannef'indendir.",
+      "gas": "GAS IV, 334"
+    },
+    {
+      "baslik": "K. el-Vuhûş nispeti",
+      "tur": "Atıf Hatası",
+      "ozet": "en-Nadr b. Şümeyl'in K. el-Vuhûş'u yanlışlıkla el-Asma‘î'ye atfedilmiştir.",
+      "gas": "GAS III, 365"
+    },
+    {
+      "baslik": "K. en-Nebât özgünlüğü",
+      "tur": "Modern Değerlendirme Farkı",
+      "ozet": "Silberberg basılı metni özgün saymaz; Ebû Hanîfe'nin Nebât'ında el-Asma‘î'den çok sayıda (VIII, 75: 137) alıntı vardır; bunun daha ayrıntılı bir rivayeti gösterdiği Sezgin'in çıkarımıdır.",
+      "gas": "GAS IV, 333–334; VIII, 75"
+    },
+    {
+      "baslik": "İbnü'n-Nedîm'in Asma‘iyyât hükmü",
+      "tur": "Yorum Farkı",
+      "ozet": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'in hoşnutsuz hükmü yanlışlıkla Asma‘iyyât'a bağlanmıştır; Ahlwardt, hükmün Asma‘iyyât'a ilişkin olmadığını görmüş, başka bir okuma önermemiştir (II, 55); dîvân düzenlemeleri için bkz. XVI, 275.",
+      "gas": "GAS II, 55"
+    },
+    {
+      "baslik": "Nihâyetü'l-ereb ve Târîh mülûki'l-‘arab",
+      "tur": "Atıf Sorunu",
+      "ozet": "Sezgin, Brockelmann'ın anonim eseri Paris 6726 ile eşleştirmesini yanlış bulur; Grignaschi Paris kodeksini gerçek, diğerini kesin olmamakla birlikte el-Asma‘î'den esinlenen sahte sayar.",
+      "gas": "GAS XVI, 276–277"
+    },
+    {
+      "baslik": "Fe‘altü ve ef‘altü nispeti",
+      "tur": "Atıf Sorunu",
+      "ozet": "IX, 66 dört yazmayı el-Asma‘î'nin eseri olarak verir; IX, 76 ise eseri Ebû Hâtim'e ait sayar ve Kahire luğa 265'in el-Asma‘î'ye nispetini yanlış bulur.",
+      "gas": "GAS IX, 66, 76"
+    },
+    {
+      "baslik": "İbnü'n-Nedîm'de el-Ebvâb",
+      "tur": "Baskı Hatası",
+      "ozet": "[[ibnu-n-nedim|İbnü'n-Nedîm]] ‘el-Esvâb’ yazar; bu bir hatadır.",
+      "gas": "GAS VIII, 73"
+    },
+    {
+      "baslik": "Eksik sayfa işaretleri",
+      "tur": "Metin Sorunu",
+      "ozet": "Türkçe metinde VIII, 12, 13, 52, 260, 266–268 ve XVI, 274 işaretleri eksik/düzensizdir; sayfalar komşu işaretlerden kurulmuştur.",
+      "gas": "GAS VIII, 12–13, 52, 260, 266–268; XVI, 274"
+    },
+    {
+      "baslik": "K. en-Nahl ve'l-kerm nispeti",
+      "tur": "Atıf Sorunu",
+      "ozet": "VIII, 75 Haffner'in neşrini Ebû ‘Ubeyd'in Garîb bölümüne bağlar; IV, 336 ise metnin muhtemelen Ebû Hâtim'den geldiğini söyler (Abdel-Tawab 95–98).",
+      "gas": "GAS VIII, 75; IV, 336"
+    },
+    {
+      "baslik": "K. el-Ecnâs içeriği",
+      "tur": "Yorum Farkı",
+      "ozet": "VIII, 73 eseri eş anlamlılarla ilişkilendirir; XVI, 27 ise [[ibn-dureyd|İbn Düreyd]]'in eseri tecnîs monografisi saydığını aktarır.",
+      "gas": "GAS VIII, 73; XVI, 27"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "II, 55–56",
+      "bolum": "Şiir – Antolojiler",
+      "icerik": "Asma‘iyyât."
+    },
+    {
+      "gas": "II, 94",
+      "bolum": "Şiir – Edebiyat eleştirisi",
+      "icerik": "Fuhûletü'ş-şu‘arâ', K. eş-Şu‘arâ'."
+    },
+    {
+      "gas": "II, 613",
+      "bolum": "Şiir – Şairler",
+      "icerik": "el-Asma‘î'nin kendi şiirleri."
+    },
+    {
+      "gas": "III, 364–365",
+      "bolum": "Zooloji",
+      "icerik": "Hayvan monografileri."
+    },
+    {
+      "gas": "IV, 333–334",
+      "bolum": "Botanik",
+      "icerik": "K. en-Nebât."
+    },
+    {
+      "gas": "VII, 344–345",
+      "bolum": "Astronomi/Envâ",
+      "icerik": "K. el-Envâ', Evkât, Miyâh."
+    },
+    {
+      "gas": "VIII, 71–76",
+      "bolum": "Filoloji",
+      "icerik": "Biyografi ve eser listesi."
+    },
+    {
+      "gas": "VIII, 267–268",
+      "bolum": "Filoloji – Ekler",
+      "icerik": "Nevâdir, Eddâd, Cezîre, Esmâ' es-sehâb."
+    },
+    {
+      "gas": "IX, 66–67",
+      "bolum": "Dil bilgisi",
+      "icerik": "Sarf eserleri."
+    },
+    {
+      "gas": "XV, 7–8",
+      "bolum": "Coğrafya",
+      "icerik": "Cezîretü'l-‘Arab."
+    },
+    {
+      "gas": "XVI, 26–28",
+      "bolum": "Edebiyat kuramı",
+      "icerik": "Fuhûle, tecnîs."
+    },
+    {
+      "gas": "XVI, 273–278",
+      "bolum": "Ekler",
+      "icerik": "Dîvân listeleri, nüsha ve neşir eklemeleri."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "Biyografik anılar",
+      "durum": "var",
+      "ozet": "Nâfi‘ ve diğer kişilerin öğrencisi, kaynak anıları."
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "ana",
+      "ozet": "Asma‘iyyât, dîvân tertipleri, Fuhûle."
+    },
+    {
+      "cilt": "III",
+      "konu": "Zooloji",
+      "durum": "ana",
+      "ozet": "Hayvan monografileri."
+    },
+    {
+      "cilt": "IV",
+      "konu": "Botanik",
+      "durum": "ana",
+      "ozet": "K. en-Nebât."
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astronomi/Envâ",
+      "durum": "var",
+      "ozet": "Envâ ve meteoroloji."
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Filoloji",
+      "durum": "ana",
+      "ozet": "Ana madde."
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dil bilgisi",
+      "durum": "var",
+      "ozet": "Sarf."
+    },
+    {
+      "cilt": "X",
+      "konu": "Teknik",
+      "durum": "yok",
+      "ozet": "Taranan sayfalarda el-Asma‘î'ye ilişkin içerik bulunmadı."
+    },
+    {
+      "cilt": "XI",
+      "konu": "Teknik",
+      "durum": "yok",
+      "ozet": "Taranan sayfada ilgili içerik bulunmadı."
+    },
+    {
+      "cilt": "XII",
+      "konu": "Kayıt yok",
+      "durum": "yok",
+      "ozet": "Kayıt yok."
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Teknik",
+      "durum": "yok",
+      "ozet": "Taranan sayfalarda ilgili içerik bulunmadı."
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Coğrafya",
+      "durum": "var",
+      "ozet": "Cezîre'nin etkisi."
+    },
+    {
+      "cilt": "XV",
+      "konu": "Coğrafya",
+      "durum": "ana",
+      "ozet": "Cezîretü'l-‘Arab."
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Ek (Edebiyat)",
+      "durum": "ana",
+      "ozet": "Edebiyat kuramı ve ekler."
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Etkileşim",
+      "durum": "var",
+      "ozet": "Öğrenciler ve Nihâyetü'l-ereb."
+    }
+  ]
+}

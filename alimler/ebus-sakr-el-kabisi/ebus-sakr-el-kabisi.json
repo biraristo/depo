@@ -1,0 +1,843 @@
+{
+  "id": "ebus-sakr-el-kabisi",
+  "ad_kisa": "Ebü's-Sakr el-Kabîsî",
+  "ad_tam": "Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî el-Hâşimî",
+  "arapca_ad": "أبو الصقر عبد العزيز بن عثمان القبيصي الهاشمي",
+  "lakaplar": [
+    "el-Hâşimî",
+    "Seyfüddevle Çevresi Âlimi"
+  ],
+  "bati_adlari": [
+    "Alcabizio",
+    "el-Kabîsî"
+  ],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "doga-mat",
+  "donem": "4./10. Yüzyıl (Seyfüddevle Dönemi)",
+  "yuzyil_hicri": 4,
+  "dogum": "GAS'ta belirtilmemiştir (GAS V, 311)",
+  "vefat": "GAS'ta kesin vefat yılı belirtilmemiştir; Seyfüddevle (ö. 356/967) çevresinde yaşamış ve 4./10. yüzyılın ikinci yarısında faaliyet göstermiştir (GAS V, 311–312; VI, 91, 208; VII, 170)",
+  "sehirler": [
+    "GAS'ta şehir belirtilmemiştir (Seyfüddevle çevresi)"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": null,
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [],
+    "seyahat_rotasi": [],
+    "not": "GAS metinlerinde Ebü's-Sakr el-Kabîsî'nin doğum yeri, ölüm yeri veya ikamet ettiği şehir açıkça belirtilmemektedir. Fuat Sezgin yalnızca 'Nerede ve ne zaman yaşadığı hakkında pek bilgi bulunmuyor' kaydını düşer ve âlimin Seyfüddevle'nin (ö. 356/967) arkadaş/saray çevresinde yaşadığını ve faaliyet gösterdiğini belirtir (GAS V, 311–312; VI, 208; VII, 170). GAS dışından herhangi bir şehir veya coğrafî merkez eklenmemiştir."
+  },
+  "disiplinler": [
+    "Matematiksel Astronomi",
+    "Astroloji & İlmî Metodoloji",
+    "Matematik",
+    "Astronomi Eleştirisi",
+    "Şiir (Doğa Olayları)"
+  ],
+  "epigraf_ozet": "Seyfüddevle'nin (ö. 356/967) çevresinde faaliyet gösteren 4./10. yüzyıl matematikçi, astronom ve astroloğu; Batlamyus'un *Almagest*'i üzerine dersler verip *Şukûku'l-Mecistî* ve el-Fergânî şerhi kaleme alan, gök cisimlerinin boyut ve uzaklıkları için yalnız Güneş ve Ay ile yetinilmeyip tüm gezegenlere geometrik kanıt (*burhân hendesî*) getirmeye yönelen, astronomi ile astrolojiyi epistemolojik olarak ayırıp uygulayıcılarını dört basamakta sınıflandırarak 30 soruluk bir sınav risalesi düzenleyen ve *K. el-Müdhal ilâ ‘ilmi'n-nücûm* adlı eseriyle 11. yüzyıldan itibaren Batı'da `Alcabizio` adıyla Latin Aristotelizmini etkileyen kurucu müellif.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `ebus-sakr-el-kabisi` tarama dosyalarındaki metin ve dizin verilerine dayanır; dışarıdan hiçbir bilgi, şehir, tarih, eser adı veya yorum eklenmemiştir. GAS metinlerinde doğum ve ölüm yeri ile ikamet şehri açıkça zikredilmediğinden `cografya_ve_rota` içinde `dogum_yeri` ve `olum_yeri` `null` bırakılmış, `faaliyet_merkezleri` ve `seyahat_rotasi` ise GAS dışı ekleme yapmamak için boş tutulmuştur. Taramada aynı nisbeyle eşleşen beş ayrı şahsiyet (Mâlikî fakih ve muhaddis Ebü'l-Hasan Alî b. Muhammed b. Halef el-Kâbisî [ö. 403/1012], *Muvatta'* şârihi İdrîs el-Kâbisî, Halîfe b. Abdullâh el-Kabîsî, 5./11. yy. simyacısı İfrûzîn [?] b. Ma‘mer el-Kâbisî ve Ebü'l-Alâ' el-Ma‘arrî çevresinden Nasr b. Sadaka el-Kâbisî en-Nahvî) `adas_uyarisi` içinde ayıklanmıştır. Ayrıca GAS V, 312 devamı (PDF 298) ile GAS VII, 170–171 devamı (PDF 169) tarama dosyasında kesik olduğundan, bu sayfalara ait bilgiler yalnızca taramada bulunan yan atıflar ve Cilt V ile Cilt VII dizin kayıtları çerçevesinde ihtiyatla aktarılmıştır. Türkçe GAS metinlerindeki OCR kaynaklı `Ebü'ş-Şakr` ve `el-'İrânî` yazımları kanonik imlâyla verilip özgün metin farkları tenkit bölümünde belgelenmiştir.",
+  "adas_uyarisi": [
+    {
+      "id": "ebul-hasan-ali-el-kabisi",
+      "ad": "Ebü'l-Hasan Alî b. Muhammed b. Halef el-Meâfirî el-Kayrevânî el-Kâbisî (ö. 403/1012, Fıkıh, Hadis & Kıraat)",
+      "not": "324/936 yılında doğan, âmâ olan, 352/963'te Mekke ve Mısır'a gidip 357/967'de Kayrevân'a dönen ve 403/1012'de orada ölen Mâlikî fakih ve muhaddistir (GAS I, 482–483). Mâlik'in *el-Muvatta'*'ındaki İbnü'l-Kâsım rivayetini *el-Mulahhas* eserinde muhafaza etmiş (GAS I, 460, 464, 466), İbn Haldûn'un İbn Ebû Zeyd'e nispet ettiği *Ahkâmü'l-mu‘allimîn ve'l-müte‘allimîn* (metinde: Ahmed b. Muhammed el-Kâbisî) eserinin yazarı olarak anılmış (GAS I, 482 dn. 1b), ayrıca Ebû Sa‘îd Halef el-Berâzi‘î (GAS I, 483–484), Ahmed b. Ammâr el-Mehdevî (GAS IX, 215–216; Cilt IX dizini TR 325'te `‘Alî b. Ca‘fer er-Râzî es-Sa‘îdî Ebü'l-Hasen el-Kâbisî` künyesiyle geçer) ve İbn Şeref el-Kayrevânî'nin (GAS XVI, 113; XVII, TR 301, 313) hocası olarak zikredilmiştir. Astronom ve astrolog Ebü's-Sakr el-Kabîsî ile ilgisi yoktur.",
+      "gas": "GAS I, 460, 464, 466, 482–484 (TR İndeks 233, 798); IX, 215–216 (TR İndeks 325, 331); XVI, 113; XVII, TR 301, 313"
+    },
+    {
+      "id": "idris-el-kabisi",
+      "ad": "İdrîs el-Kâbisî (?) (*Muvatta'* Şârihi, GAS I, 463)",
+      "not": "Cilt I Fıkıh bölümünde (s. 463, No. 23) Mâlik'in *el-Muvatta'*'ı üzerine *el-Mesâlik ‘alâ Muvattâ’i Mâlik* (Medine, Osmân 3) adlı şerhin yazarı olarak soru işaretiyle (`No. 10?`) kaydedilen kişidir. Ebü's-Sakr el-Kabîsî ile ilgisi yoktur.",
+      "gas": "GAS I, 463 (TR İndeks 779)"
+    },
+    {
+      "id": "halife-b-abdullah-el-kabisi",
+      "ad": "Halîfe b. Abdullâh el-Kabîsî (el-Kaysî?, GAS I İndeks)",
+      "not": "Cilt I İndeksi'nde (PDF 816, TR 798) `el-Ḳaysî bkz. Ḫalîfe b. ʿAl. el-Kabîsî` şeklinde geçmektedir; astronom Ebü's-Sakr el-Kabîsî ile ilgisi yoktur.",
+      "gas": "GAS I, TR İndeks 798"
+    },
+    {
+      "id": "ifruzin-b-mamer-el-kabisi",
+      "ad": "İfrûzîn (?) b. Ma‘mer el-Kâbisî (5./11. Yüzyıl Simyacısı, GAS IV, 291)",
+      "not": "Cilt IV Simya bölümünde (s. 291; dizin TR 330'da s. 290 atfıyla) bilgelerin taşı hakkındaki simya konulu *el-Kasîdetü'n-nûniyye* şârihlerinden ikincisi olarak anılan 5./11. yüzyıl simyacısıdır (Carullah 2065/16, vr. 179a–188b, h. 10. yy.; Leiden Or. 2845, 9 vr., h. 1125). Ebü's-Sakr el-Kabîsî ile ilgisi yoktur.",
+      "gas": "GAS IV, 291 (TR İndeks 330)"
+    },
+    {
+      "id": "nasr-b-sadaka-el-kabisi",
+      "ad": "Nasr b. Sadaka el-Kâbisî en-Nahvî el-Endelüsî (GAS XVII, 200)",
+      "not": "Cilt XVII'de Ebü'l-Alâ' el-Ma‘arrî'den (ö. 449/1057) Ma‘arrâ'da okuyan veya eserlerini yayan Endülüslü dilbilimci (*en-Nahvî*) ve âlimler arasında kaydedilmiştir. Ebü's-Sakr el-Kabîsî ile ilgisi yoktur.",
+      "gas": "GAS XVII, 200 (İndeks TR 217)"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Gezegen Uzaklıkları ve Boyutlarına Geometrik Kanıt",
+      "deger": "2 Müstakil Risale",
+      "ozet": "Batlamyus'un yalnız Güneş ve Ay için sunduğu geometrik delili diğer tüm gezegenlere genişletmek üzere *R. fi'l-Eb‘âd ve'l-ecrâm* ile ikinci bir boyutlar/uzaklıklar makalesi kaleme aldı ve [[el-biruni|el-Bîrûnî]] tarafından *Kânûn*'da alıntılandı.",
+      "gas": "GAS VI, 209–210"
+    },
+    {
+      "baslik": "Astronomi–Astroloji Ayrımı ve 30 Soruluk İmtihan",
+      "deger": "4 Sınıf · 30 Soru",
+      "ozet": "Astronomiyi astrolojiden üstün ve bağımsız konumlandırdı; astronomları *el-müneccimü't-tâm* dâhil 4 gruba ayırıp alt üç grubu sınamak için 30 soru ve cevap hazırladı; astrolojiyi ise 5 kısma bölerek acemilerden korunmasını savundu.",
+      "gas": "GAS V, 312; VI, 210; VII, 170–171"
+    },
+    {
+      "baslik": "*K. el-Müdhal* ve Batı'da `Alcabizio` Etkisi",
+      "deger": "5 Fasıl · Latince Aktarım",
+      "ozet": "Astrolojiye giriş niteliğindeki 5 fasıllık *K. el-Müdhal ilâ ‘ilmi'n-nücûm* ile Dorotheos, el-Enderzegar ve el-Fezârî'nin *el-Urcûze fi'l-Hudûd*'unu korudu; 11. yy.'dan itibaren Latinceye çevrilerek Rönesans Batı düşüncesini etkiledi.",
+      "gas": "GAS VI, 123; VII, 14, 38, 81, 102, 170–171"
+    },
+    {
+      "baslik": "el-Fergânî Şerhi ve *Almagest* Şüpheleri",
+      "deger": "30 Bölüm · Şukûk",
+      "ozet": "[[el-fergani|el-Fergânî]]'nin 30 bölümlük *K. el-Fusûl*'ünü sırasıyla şerh ederek Arap astronomlarının 66 yılda 1° presesyon değerini kaydetti; ayrıca *Şukûku'l-Mecistî* ve *‘İlelü'z-zîcât* eserlerini kaleme aldı.",
+      "gas": "GAS VI, 91, 151, 208–210"
+    }
+  ],
+  "biyografi": [
+    "Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî el-Hâşimî, 4./10. yüzyılda yaşamış bir astrolog, astronom ve matematikçidir (GAS V, 311; VI, 208; VII, 170). Fuat Sezgin, el-Kabîsî'nin nerede ve ne zaman yaşadığı hakkında kaynaklarda pek bilgi bulunmadığını özellikle vurgular (GAS V, 311). Bu sebeple doğum yılı, vefat yılı, doğum yeri ve ölüm yeri GAS külliyatında kayıtlı değildir; ancak faaliyet dönemine ilişkin olarak [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 265) ve Hamdânî hükümdarı Seyfüddevle (ö. 356/967) ile kurduğu bağlar temel kronolojik çerçeveyi sağlar (GAS V, 311–312; VI, 91, 208; VII, 170).",
+    "[[ibnu-n-nedim|İbnü'n-Nedîm]]'in *el-Fihrist* (s. 265) adlı eserinde verdiği bilgiye göre Ebü's-Sakr el-Kabîsî, âlim Alî b. Ahmed el-İmrânî'nin (GAS V, 311'deki tarama metninde OCR nedeniyle `el-‘İrânî`, bkz. V, 291) uşağı (*gulâm*ı) idi (GAS V, 311). Yine İbnü'n-Nedîm'in aktardığına göre el-Kabîsî, Batlamyus'un *Almagest*'i üzerine dersler vermekteydi; Sezgin Cilt V'te bunu İbnü'n-Nedîm'in yaşadığı dönem olan '4./10. yüzyılın 2. yarısı'na yerleştirirken (GAS V, 312), Cilt VI'nın Astroloji/Astronomi bölümünde (s. 91) onun *Şukûku'l-Mecistî* müellifi olarak '356/967 yıllarında çalıştığını' belirtir; bununla birlikte Cilt VI'daki ana maddede (s. 208) İbnü'n-Nedîm s. 265 atfıyla '4./10. yüzyılın ilk çeyreğinde' *Almagest* hakkında ders verdiği ifadesi yer alır (GAS V, 312; VI, 91, 208).",
+    "Hayatının belgelenmiş başlıca hamîlik ve entelektüel muhiti, Emir Seyfüddevle'nin (ö. 356/967) arkadaş ve saray çevresidir (GAS V, 312; VI, 208, 210; VII, 170). Ebü's-Sakr el-Kabîsî, Seyfüddevle'nin çevresinde yaşayarak onun için gökkuşağı hakkında bir şiir kaleme almış, ayrıca kendisine *R. fi'l-Eb‘âd ve'l-ecrâm* başlıklı gök cisimlerinin uzaklık ve büyüklükleri risalesini ithaf etmiştir (GAS V, 312; VI, 209). Benzer şekilde el-Kabîsî'nin Chester Beatty 5254 yazmasında (vr. 244a–252b) korunan ikinci uzaklık ve büyüklük risalesi de 'Efendimiz (*seyyidunâ*)—Allah ömrünü uzun etsin—benden yıldızların cisimlerinin büyüklüklerini, Dünya'ya oranlarını ve ondan uzaklıklarını bilme yolunu zikretmemi istedi' kaydıyla bir hamî talebine cevap niteliğindedir (GAS VI, 209–210).",
+    "Yine Seyfüddevle için kaleme aldığı *R. fî İmtihâni'l-müneccimîn* adlı eser, el-Kabîsî'nin kurumsal bilim politikasına dair görüşlerini yansıtır (GAS V, 312; VI, 210). el-Kabîsî bu risalede astronom ve astrologların devlet tarafından bir imtihana tabi tutulmaları gerektiğini savunmuş, ancak hamîsi Seyfüddevle'nin böyle bir imtihan tesis etmekten çekinmesi üzerine bu alanda mutlaka bulunması gereken bilgi seviyesini gösterebilmek amacıyla eseri bizzat yazmak durumunda kaldığını ifade etmiştir (GAS VI, 210). Yaşamına dair başlıca klasik kaynaklar [[ibnu-n-nedim|İbnü'n-Nedîm]] (s. 265) ile Zahîrüddîn el-Beyhakî'nin *Tetimme*'sidir (s. 85) (GAS VII, 170)."
+  ],
+  "ilmi_sahsiyet": [
+    "Fuat Sezgin'in 17 ciltlik GAS külliyatındaki değerlendirmeleri, Ebü's-Sakr el-Kabîsî'yi hem matematiksel astronomi ile pratik-kuramsal astroloji arasında açık sınırlar çizen metodik bir bilgin hem de Yunan ve erken İslam birikimini aktaran bir şârih ve müellif olarak konumlandırır (GAS V, 311–312; VI, 208–210; VII, 170). Bununla birlikte Sezgin, el-Kabîsî'nin eserleri hakkında henüz sağlam bir modern inceleme bulunmadığını açıkça belirtir ve günümüze ulaşmış eserlerinin yüzeysel incelenmesinde dahi onun büyük ölçüde Batlamyus'a bağımlı olduğunun görüldüğünü vurgular (GAS VI, 208).",
+    "Bu genel bağımlılığa rağmen el-Kabîsî, eleştirel farkındalıktan yoksun bir takipçi değildir. Bir yandan *Şerhu'l-Fusûl* (vr. 94b) adlı şerhinde Hiparkhos'un uzun gözlemlerine karşın Güneş yılı ile yıldız yılı arasındaki farkı göremediği hâlde Batlamyus'un bunu başardığına dair (Sezgin tarafından 'doğru olmayan' şeklinde düzeltilen) bir kanaat ileri sürerken (GAS VI, 208), diğer yandan *Almagest*'in eksikliklerini kısmen biliyor ve *Şukûku'l-Mecistî* adlı müstakil bir şüpheler risalesi kaleme alıyordu (GAS VI, 91, 208, 210). Aynı şekilde *R. fi'l-Eb‘âd ve'l-ecrâm*'da Batlamyus'un yalnız Güneş ve Ay için geometrik delil sunup diğer gezegenleri ihmal ettiğini, önceki *ecrâm ve eb‘âd* müelliflerinin de bu verileri delilsiz ve taklit yoluyla aktardığını eleştirerek tüm gezegenler için geometrik kanıt (*burhân hendesî*) geliştirme görevini üstlenmiştir (GAS VI, 209–210).",
+    "el-Kabîsî'nin ilmî şahsiyetinin en özgün yönlerinden biri, disiplinler arası hiyerarşi ve meslekî ehliyet anlayışıdır. Birlikte *sınâ‘atü'n-nücûm* diye anılan astronomi ve astrolojiyi iki farklı düzeyde değerlendirerek astronomiyi daha üst bir seviyeye yerleştirir ve astrolojiden bağımsız görür (GAS VI, 210). Astronomları dört yetkinlik sınıfına ayırması ve son üç grubu sınamak için 30 soru hazırlaması, astrolojiyi ise *sınâ‘atü'l-ahkâm* adıyla beş bölüme ayırarak 'acemilerden korunması gerektiğini' savunması (GAS VI, 210; VII, 170–171), bilimsel disiplini ehliyetsiz uygulayıcılardan ayırma çabasını ortaya koyar. Alî b. Îsâ el-Usturlâbî'nin astroloji karşıtı risalesine reddiye yazması (GAS VI, 145; VII, 26, 29) ve *K. el-Müdhal* ile Dorotheos, el-Enderzegar ve el-Fezârî gibi erken kaynakları koruması (GAS VI, 123; VII, 38, 81, 102), 4./10. yüzyıl astroloji geleneği içindeki kurucu rolünü pekiştirir."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Gök Cisimlerinin Boyut ve Uzaklıklarına Geometrik Delil Geliştirilmesi",
+      "alt_baslik": "*R. fi'l-Eb‘âd ve'l-ecrâm* ve İkinci Boyutlar/Uzaklıklar Risalesi",
+      "alan": "Matematiksel Astronomi",
+      "metin": "Ebü's-Sakr el-Kabîsî, Emir Seyfüddevle'ye ithaf ettiği *R. fi'l-Eb‘âd ve'l-ecrâm* adlı eserinde, ilk dönem bilginlerinin Güneş ile Ay'ın büyüklükleri ve yeryüzünden uzaklıkları hakkında aktardıkları verilerin âlimler ve insanlar arasında hayranlık uyandırdığını belirtir; ancak Batlamyus'un yalnızca Güneş ve Ay'ın büyüklük ve uzaklıkları için geometrik delil (*burhân hendesî*) getirip diğer gezegenlerden söz etmediğini, kendisinden önceki *ecrâm ve eb‘âd* kitaplarının yazarlarının da geri kalan gezegenlerin büyüklük ve uzaklıklarını herhangi bir kanıt olmaksızın taklitle (*taklîden bi gayr burhân*) aktardıklarını tespit eder (GAS VI, 209–210). el-Kabîsî, bu eksikliği gidermeyi kendine görev edinerek önceki müelliflerin zikrettiği tüm veriler için geometrik kanıtlar getirdiğini ve onların söylediklerine ilaveler yaptığını bildirir (GAS VI, 209). Aynı problem hakkındaki ikinci risalesinde (Ch. Beatty 5254) ise hamîsinin isteği üzerine yıldızların cisimlerinin büyüklüklerini, Dünya'ya oranlarını ve uzaklıklarını bilme yöntemini eskilerin Dünya'nın gök kürenin merkezinde bulunduğuna dair kanıtı ve *Almagest* V. kitap temelinde ele alır (GAS VI, 209–210).",
+      "dayanak_turu": "Yazma & İktibas",
+      "dayanak": "İstanbul, Ayasofya 4832, vr. 88b–94a (H. 5. yy., bkz. Krause, s. 463); Dublin, Chester Beatty 5254, vr. 244a–252b (sonu yok, H. 10. yy.); [[el-biruni|el-Bîrûnî]], *el-Kânûnü'l-Mes‘ûdî*, s. 1306, 1311 (GAS VI, 209–210).",
+      "onculler": "Batlamyus (*Almagest* V. kitap — yalnız Güneş ve Ay için geometrik kanıt sunmuştur) ve diğer gezegenleri delilsiz aktaran önceki *ashâb kütübi'l-ecrâm ve'l-eb‘âd* müellifleri (GAS VI, 209–210).",
+      "ihtiyat_kaydi": "Ch. Beatty 5254 yazmasının sonu eksiktir (vr. 244a–252b). Ayrıca GAS VI, 208'de Sezgin, el-Kabîsî'nin eserleri üzerinde henüz sağlam bir inceleme yapılmadığını vurgular.",
+      "sonraki_etki": "*R. fi'l-Eb‘âd ve'l-ecrâm*, [[el-biruni|el-Bîrûnî]] tarafından *el-Kânûnü'l-Mes‘ûdî* adlı eserinde (s. 1306, 1311) doğrudan kaynak olarak alıntılanmıştır (GAS VI, 209).",
+      "gas": "GAS VI, 208–210"
+    },
+    {
+      "no": 2,
+      "baslik": "Astronomi ve Astroloji Ayrımı, Dört Sınıflı Taksonomi ve 30 Soruluk İmtihan",
+      "alt_baslik": "*R. fî İmtihâni'l-müneccimîn* Çerçevesinde Bilim Sınıflaması ve Meslekî Denetim",
+      "alan": "Astronomi & Astroloji Metodolojisi",
+      "metin": "Seyfüddevle için yazdığı *R. fî İmtihâni'l-müneccimîn* risalesinde el-Kabîsî, astronom ve astrologların devlet tarafından sınava tabi tutulmaları gerektiğini savunmuş; hamîsi Seyfüddevle böyle bir imtihan kurmaktan çekindiği için bu alanda zorunlu olan seviyeyi ortaya koymak üzere bu risaleyi bizzat kaleme almıştır (GAS V, 312; VI, 210). Eserde birlikte *sınâ‘atü'n-nücûm* diye adlandırılan astronomi ile astrolojiyi iki ayrı düzeye ayırarak astronomiyi daha üst bir mertebeye yerleştirir ve astrolojiden bağımsız kabul eder (GAS VI, 210). Astronomları (*ashâb sınâ‘ati'l-hisâb*) dört sınıfa ayırır: (1) *el-müneccimü't-tâm* (bağımsız çalışan, *Almagest*'e hâkim, gezegenlerin hareket, büyüklük ve uzaklıklarını akılcı delillerle ortaya koyabilen, bağımsız cetveller hazırlayıp gözlem yapabilen tam astronom); (2) kapsamlı astronomi bilgisine sahip ve pratiği mükemmel yürütüp delil getiremeyen sınıf; (3) okuyarak veya işiterek birçok bilgi ve denkleme hâkim olsa da konunun inceliklerini kavrayamayan sınıf; (4) bilgisini yalnız astronomi aletlerine borçlu saf pratisyenler (GAS VI, 210). el-Kabîsî son üç sınıfı sınamak için 30 soru ve cevap düzenlemiş (GAS VI, 210; VII, 171), ayrıca astrolojiyi *sınâ‘atü'l-ahkâm* adıyla beşe ayırarak acemilerden korunması gerektiğini savunmuştur (GAS VII, 170).",
+      "dayanak_turu": "Yazma & Öz-Atıf",
+      "dayanak": "Şam, Zâhiriyye 4871, vr. 66b–72a (H. 557); el-Kabîsî'nin *R. fi'l-Eb‘âd ve'l-ecrâm*, vr. 90b'deki öz-atıf kaydı (GAS VI, 210; VII, 170–171, Dizin TR 403).",
+      "onculler": "Astronomi ve astrolojinin ortak *sınâ‘atü'n-nücûm* adlandırması altında iç içe değerlendirildiği gelenek; *Almagest* temelli kuramsal astronomi ve pratik âlet/zîc uygulamaları (GAS VI, 210).",
+      "ihtiyat_kaydi": "GAS VII, 170 metni s. 171'in başlangıcında kesilmekte olup 30 sorunun tüm ayrıntıları ve metnin neşir durumu taramada sınırlı özet hâlinde yer almaktadır (GAS VI, 210; VII, 170–171).",
+      "sonraki_etki": "Astrolojinin acemilerden korunması ve astronomi ile astrolojinin epistemolojik ayrımı konusunda Arap bilim metodolojisinin nadir kurumsal sınav modellerinden birini sunmuştur; risale ayrıca *Şukûku'l-Mecistî* ve *Mesâ'il* (vr. 67a) için birincil tanıklık sağlar (GAS VI, 210; VII, 170).",
+      "gas": "GAS V, 312; VI, 210; VII, 170–171"
+    },
+    {
+      "no": 3,
+      "baslik": "el-Fergânî'nin *K. el-Fusûl* Şerhi ve Arap Astronomlarının Presesyon Değeri",
+      "alt_baslik": "30 Bölümlük Şerh, Ekinoks Devinimi (66 Yılda 1°) ve Hiparkhos Değerlendirmesi",
+      "alan": "Matematiksel Astronomi",
+      "metin": "Ebü's-Sakr el-Kabîsî, [[el-fergani|el-Fergânî]]'nin *K. el-Fusûl* adlı temel astronomi kitabını 30 bölümünü sırasıyla açıklayarak kısmen yorumlamıştır (*Şerh K. el-Fusûl li'l-Fergânî*, Ayasofya 4832, vr. 94a–114b; GAS VI, 151, 209). Şerhin günümüze ulaşan bölümleri, el-Kabîsî'nin hem Arap ayları hesabından (*şehr 30, şehr 29* ve 30 yıllık çevrimde 11 gün fazlası; vr. 94a başlangıcı) hem de astronomi tarihi tartışmalarından haberdar olduğunu gösterir (GAS VI, 209). Bu eserde (vr. 101a) aktardığı en dikkat çekici kayıtlardan biri, Batlamyus'un verilerini kontrol eden ve aralarında Benû Mûsâ'nın da bulunduğu Arap astronomlarının, Batlamyus'tan farklı olarak gece-gündüz eşitliğinin devinimi (presesyon) için **66 yılda 1°** değerini buldukları bilgisidir (GAS VI, 209). Aynı eserin 94b varağında ise Hiparkhos'un uzun gözlemlerine rağmen Güneş yılı ile yıldız yılı arasındaki farkı fark etmeyip bunu Batlamyus'un başardığı yönünde hatalı bir görüş ileri sürmüştür (GAS VI, 208).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Ayasofya 4832/19, vr. 94a–114b (H. 5. yy.; bkz. Krause, s. 463; GAS VI, 151, 208–209).",
+      "onculler": "[[el-fergani|el-Fergânî]]'nin *K. el-Fusûl*'ü (GAS VI, 150–151), Batlamyus'un presesyon ve yıl uzunluğu verileri ile Benû Mûsâ dâhil Batlamyus'un verilerini denetleyen Arap astronomları (GAS VI, 208–209).",
+      "ihtiyat_kaydi": "Fuat Sezgin, şerhin *K. el-Fusûl*'ü 'kısmen' yorumladığını (GAS VI, 151) ve el-Kabîsî'nin Hiparkhos hakkındaki kanaatinin 'doğru olmadığını' (GAS VI, 208) açıkça kayda geçirir. Ayasofya 4832/19 varak numarası GAS VI, 151'de OCR sebebiyle `94°-114°` şeklinde basılmıştır.",
+      "sonraki_etki": "Benû Mûsâ ve erken Arap astronomlarının 66 yılda 1° presesyon ölçümüne dair önemli bir tarihî tanıklığı günümüze taşımıştır (GAS VI, 209).",
+      "gas": "GAS V, 312 (Dizin TR 319); VI, 151, 208–209"
+    },
+    {
+      "no": 4,
+      "baslik": "*Almagest* Dersleri, *Şukûku'l-Mecistî* ve Zîc Eleştirisi",
+      "alt_baslik": "Batlamyus Astronomisinin Öğretimi ve Şüpheler/Hatalar Literatürü",
+      "alan": "Astronomi Eleştirisi",
+      "metin": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'in (s. 265) verdiği bilgiye göre Ebü's-Sakr el-Kabîsî, Batlamyus'un *Almagest*'i üzerine dersler vermekteydi (GAS V, 312; VI, 208). Her ne kadar günümüze ulaşan metinleri yüzeysel bir incelemede büyük ölçüde Batlamyus'a bağımlı görünse de Sezgin onun *Almagest*'in eksiklerini kısmen biliyor olması gerektiğini belirtir ve GAS VI, 91'deki *Almagest* şerh/eleştiri listesinin 14. sırasında zikredilen *Şukûku'l-Mecistî* ('Almagest'ten Şüpheler') adlı eseri kaleme almış olduğunu kaydeder (GAS VI, 91, 208, 210). el-Kabîsî bu eseri bizzat *R. fî İmtihâni'l-müneccimîn*'de (vr. 67a) anmaktadır (GAS VI, 208, 210). Ayrıca astronomi cetvellerinin (zîclerin) hatalarını incelediği *‘İlelü'z-zîcât* adlı bir kitap ile (*R. fi'l-Eb‘âd ve'l-ecrâm*, vr. 91b atfı) astronomi problemlerini topladığı kapsamlı *Mesâ'il (el-müneccimîn)* (*el-kitâbü'l-kebîr*, *İmtihân*, vr. 67a atfı) eserini yazmıştır (GAS VI, 210).",
+      "dayanak_turu": "Öz-Atıf & Biyobibliyografik Kayıt",
+      "dayanak": "[[ibnu-n-nedim|İbnü'n-Nedîm]], *el-Fihrist*, s. 265; *R. fî İmtihâni'l-müneccimîn* (Zâhiriyye 4871, vr. 67a); *R. fi'l-Eb‘âd ve'l-ecrâm* (Ayasofya 4832, vr. 91b) (GAS V, 312; VI, 91, 208, 210).",
+      "onculler": "Batlamyus'un *Almagest*'i ve el-Fârâbî, Ebü'l-Kâsım b. Ma‘dân gibi *Almagest* şârih ve şüphe yazarları (GAS VI, 91).",
+      "ihtiyat_kaydi": "*Şukûku'l-Mecistî*, *‘İlelü'z-zîcât* ve *Mesâ'il (el-müneccimîn)* eserlerinin hiçbiri müstakil yazma hâlinde günümüze ulaşmamıştır; yalnız müellifin kendi atıflarından bilinmektedir (GAS VI, 208, 210). Ayrıca *Almagest* derslerinin tarihi GAS V, 312'de '4./10. yüzyılın 2. yarısı', GAS VI, 208'de ise '4./10. yüzyılın ilk çeyreği' olarak verilir.",
+      "sonraki_etki": "Ebü'l-Vefâ' el-Bûzecânî gibi haleflerinin de yer aldığı İslam astronomisindeki *Almagest* şüpheleri (*şükûk*) çizgisinin 4./10. yüzyıldaki erken halkalarından birini teşkil etmiştir (GAS VI, 91).",
+      "gas": "GAS V, 312; VI, 91, 208, 210"
+    },
+    {
+      "no": 5,
+      "baslik": "*K. el-Müdhal ilâ ‘ilmi'n-nücûm*, Öncül Kaynakların Korunması ve Batı'ya (`Alcabizio`) Aktarım",
+      "alt_baslik": "5 Fasıllık Astroloji Girişi, el-Fezârî/Dorotheos/el-Enderzegar İktibasları ve Latin Aristotelizmi",
+      "alan": "Astroloji & Bilim Aktarımı",
+      "metin": "el-Kabîsî'nin astroloji alanındaki ana eseri olan 5 fasıllık *K. el-Müdhalu ilâ ‘ilmi'n-nücûm* (1. fasıl: *ehvâli feleki'l-bürûci'z-zâtiyye ve'l-‘aradiyyâ*; GAS VII, 170), erken dönem astroloji mirasının en önemli taşıyıcılarından biri olmuştur. Eserin Oxford yazmasında (Bodl., Marsh. 663) erken dönem Arap astronomu el-Fezârî'nin burçlardaki beş gezegenin sınırlarına dair 84 şatrlık *el-Urcûze fi'l-Hudûd* şiiri (s./vr. 5–7) günümüze ulaşmıştır (GAS VI, 123; VII, 102). Ayrıca el-Kabîsî, *K. el-Müdhal*'de İskenderiyeli Dorotheos'u (s. 18, 21, 22, 34; GAS VII, 38), Sâsânî müellifi el-Enderzegar'ın *K. el-Mevâlîd*'ini (s. 13, 14–15, 44; GAS VII, 81) ve GAS VII, 109'daki kaynağı (s. 18–21, 23–24) alıntılamıştır. Sezgin, 11. yüzyıldan başlayarak Latinceye (kısmen İbranice üzerinden) tercüme edilen Arap astrologları arasında el-Kabîsî'yi (*Alcabizio*) de sayar ve bu müelliflerin öngörüsel açıklamaları ile dünya görüşlerinin erken ve yüksek Rönesans dönemindeki Batı 'Latin Aristotelizmi'ne etki ettiğini vurgular (GAS VII, 14, Dizin TR 380).",
+      "dayanak_turu": "Yazma, İktibas & Dizin",
+      "dayanak": "Oxford, Bodleiana, Marsh. 663 (s. 5–7, 13–15, 18–24, 34, 44); İstanbul, Hamidiye yazması (GAS VII Dizin TR 372); GAS V Dizin PDF 478 (`Introductorius minor`, s. 312); GAS VII, 14, 19, 38, 81, 102, 109, 167, 170, Dizin TR 372, 380, 411.",
+      "onculler": "Dorotheos, el-Enderzegar (*K. el-Mevâlîd*), el-Fezârî (*el-Urcûze fi'l-Hudûd*), [[el-kindi|el-Kindî]] ve [[ebu-maser-el-belhi|Ebû Ma‘şer el-Belhî]] (GAS VI, 123; VII, 14, 38, 81, 102).",
+      "ihtiyat_kaydi": "Tarama dosyasında GAS VII, 171 gövde metni (ve GAS V, 312 devamı) yer almadığından *K. el-Müdhal*'in 2.–5. fasıllarının başlıkları, tam yazma envanteri, Hamidiye yazmasının numarası ve *K. Kirânâtü'l-kevâkib fi'l-burûci'l-isnâ ‘aşer* (VII, 171) ile *Introductorius minor* (V, 312) kayıtlarının ayrıntıları tarama metninden doğrulanamamaktadır.",
+      "sonraki_etki": "İbn Berdeveyh / Ebû Nasr Yahyâ b. Cerîr et-Tikrîtî'nin *el-Kitâb el-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye* kaynak indeksinde (GAS VII, 19) ve Tivolili Plato'nun Latinceye çevirdiği *el-İmrânî* maddesindeki iki makalelik eserin kaynakları arasında anılmış (GAS VII, 167); Latince çevirisiyle Batı'da `Alcabizio` adıyla büyük etki yapmıştır (GAS VII, 14, TR 380).",
+      "gas": "GAS V, Dizin PDF 478; VI, 123; VII, 14, 19, 38, 81, 102, 109, 167, 170–171"
+    },
+    {
+      "no": 6,
+      "baslik": "Astroloji Savunusu ve Alî b. Îsâ el-Usturlâbî'ye Reddiye",
+      "alt_baslik": "*K. fî İsbât sınâ‘at ahkâmi'n-nücûm ve nakd risâleti ‘Alî b. ‘Îsâ fî ibtâlihâ*",
+      "alan": "Astroloji & Bilim Polemiği",
+      "metin": "İslam'ın 2./8. yüzyılından başlayarak astrolojinin doğruluğu ve meşruiyeti üzerine yürütülen tartışmalar zincirinde Ebü's-Sakr el-Kabîsî, astrolojinin bilimsel statüsünü savunan tarafta aktif bir polemikçi olarak yer almıştır (GAS VII, 26, 29). Alî b. Îsâ el-Usturlâbî'nin astroloji aleyhinde kaleme aldığı *R. fî İbtâl sınâ‘at ahkâmi'n-nücûm* adlı reddiyeye karşı el-Kabîsî, *K. fî İsbât sınâ‘at ahkâmi'n-nücûm ve nakd risâleti ‘Alî b. ‘Îsâ fî ibtâlihâ* (GAS VII, 29'da *K. İsbâtu sınâ‘ati'l-ahkâmi'n-nücûmiyye ve-nakdi risâleti ‘Alî b. ‘Îsâ ibtâlihâ* biçiminde geçer) başlıklı müstakil bir reddiye yazarak Alî b. Îsâ'nın astrolojiyi çürütme girişimini tenkit etmiştir (GAS VI, 145; VII, 26, 29).",
+      "dayanak_turu": "Bibliyografik Kayıt",
+      "dayanak": "GAS VI, 145 (Dizin TR 473 -> s. 144); GAS VII, 26 (no. 2), 29 (no. 10); D. Pingree, *Abû Ma‘shar: Dict. Sc. Biogr.* 1/1970/38 (GAS VI, 145).",
+      "onculler": "2./8. yüzyıldan itibaren astroloji tartışmaları (*K. et-Tecemmül*), [[ebu-maser-el-belhi|Ebû Ma‘şer el-Belhî]]'nin *K. fî İsbâti sınâ‘at ahkâmi'n-nücûm*'u ve muhatabı Alî b. Îsâ el-Usturlâbî'nin astroloji karşıtı risalesi (GAS VII, 26).",
+      "ihtiyat_kaydi": "Her üç yerde de GAS VII, 171'e gönderme yapılmakta ancak bu sayfa tarama metninde yer almadığından eserin yazma veya fragman olarak korunup korunmadığı taramadan teyit edilememektedir.",
+      "sonraki_etki": "GAS VII'nin 'Astrolojiyi Çürütmeye ya da Savunmaya Yönelik Yazılar' bölümünde (No. 10) İslam bilim tarihinde [[ibn-sina|İbn Sînâ]]'nın astroloji reddiyesinden hemen önceki temel savunma metinlerinden biri olarak konumlandırılır (GAS VII, 29).",
+      "gas": "GAS VI, 145 (Dizin TR 473); VII, 26, 29, 171"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Gök Cisimlerinin Boyut ve Uzaklıkları",
+      "oncul": "Batlamyus yalnızca Güneş ve Ay için geometrik delil (*burhân hendesî*) sunmuş; diğer *ecrâm ve eb‘âd* yazarları kalan gezegenleri delilsiz ve taklit yoluyla aktarmıştır",
+      "kabisi": "*R. fi'l-Eb‘âd ve'l-ecrâm*'da tüm gezegenlerin büyüklük ve uzaklıkları için geometrik kanıtlar getirme ve önceki verilere ilaveler yapma",
+      "sonraki": "[[el-biruni|el-Bîrûnî]] tarafından *el-Kânûnü'l-Mes‘ûdî* (s. 1306, 1311) içinde kaynak olarak alıntılanması",
+      "gas": "GAS VI, 209–210"
+    },
+    {
+      "konu": "Astronomi – Astroloji Sınırı ve Meslekî Sınav",
+      "oncul": "Astronomi ve astrolojinin *sınâ‘atü'n-nücûm* adı altında iç içe görülmesi ve devlet denetiminin bulunmaması",
+      "kabisi": "Astronomiyi astrolojiden bağımsız ve üstün konumlandırma; astronomları 4 sınıfa ayırıp 30 soruluk sınav düzenleme; astrolojiyi 5 kısma bölüp acemilerden koruma",
+      "sonraki": "Hamîsi Seyfüddevle'nin sınav tesis etmekten çekinmesine rağmen meslekî standartları belirleyen nadir metodoloji metni (*R. fî İmtihâni'l-müneccimîn*)",
+      "gas": "GAS V, 312; VI, 210; VII, 170–171"
+    },
+    {
+      "konu": "Batlamyus Eleştirisi & Presesyon Mirası",
+      "oncul": "Batlamyus'un *Almagest* otoritesi ve verileri",
+      "kabisi": "*Almagest* dersleri yanında *Şukûku'l-Mecistî* ve *‘İlelü'z-zîcât*'ı yazması; *Şerhu'l-Fusûl*'de Arap astronomlarının (Benû Mûsâ) 66 yılda 1° presesyon değerini kayda geçirmesi",
+      "sonraki": "Ebü'l-Vefâ' el-Bûzecânî'nin de dâhil olduğu *Almagest* şüpheleri literatürü; ancak Sezgin'e göre eserleri hâlâ büyük ölçüde Batlamyus'a bağımlıdır",
+      "gas": "GAS VI, 91, 208–210"
+    },
+    {
+      "konu": "Astroloji Sentezi ve Latin Dünyasına Aktarım",
+      "oncul": "Dorotheos, el-Enderzegar (*K. el-Mevâlîd*) ve el-Fezârî'nin (*el-Urcûze fi'l-Hudûd*) dağınık öncül metinleri",
+      "kabisi": "5 fasıllık *K. el-Müdhal ilâ ‘ilmi'n-nücûm* ile erken kaynakları derleyip sistemleştirmesi ve Alî b. Îsâ'ya karşı astrolojiyi savunması",
+      "sonraki": "11. yüzyıldan itibaren Latinceye çevrilerek `Alcabizio` adıyla erken ve yüksek Rönesans 'Latin Aristotelizmi' zihniyetini etkilemesi",
+      "gas": "GAS VI, 123; VII, 14, 26, 29, 38, 81, 102, 170"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "seyfuddevle",
+      "ad": "Seyfüddevle (ö. 356/967)",
+      "tur": "Hami & Saray Çevresi",
+      "kategori": "islam-etki",
+      "alan": "Astronomi, Astroloji & Şiir",
+      "ozet": "el-Kabîsî, Seyfüddevle'nin arkadaş/saray çevresinde yaşamış ve faaliyet göstermiştir. Onun için gökkuşağı hakkında bir şiir yazmış, *R. fi'l-Eb‘âd ve'l-ecrâm*'ı ona ithaf etmiş ve *R. fî İmtihâni'l-müneccimîn*'i Seyfüddevle'nin devlet sınavı tesis etmekten çekinmesi üzerine bu alanda gereken seviyeyi göstermek için kaleme almıştır. Ch. Beatty 5254'teki ikinci uzaklık-büyüklük risalesi de hamîsinin (*seyyidunâ*) isteği üzerine yazılmıştır.",
+      "gas": "GAS V, 312; VI, 208–210; VII, 170"
+    },
+    {
+      "hedef": "ali-b-ahmed-el-imrani",
+      "ad": "Alî b. Ahmed el-İmrânî",
+      "tur": "Efendisi / Hocası & Kaynak İlişkisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Matematik & Astroloji",
+      "ozet": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'e göre Ebü's-Sakr el-Kabîsî, Alî b. Ahmed el-İmrânî'nin (GAS V, 311'de OCR: `el-‘İrânî`, bkz. V, 291) uşağı/gulâmı idi. Öte yandan GAS VII, 167'de `el-İmrânî` maddesi altında zikredilen ve Tivolili Plato tarafından Latinceye tercüme edilen iki makalelik eserde alıntılanan kaynaklar arasında el-Kabîsî de yer almaktadır.",
+      "gas": "GAS V, 311; VII, 14, 167"
+    },
+    {
+      "hedef": "batlamyus",
+      "ad": "Batlamyus (Ptolemaios)",
+      "tur": "Temel Otorite & Eleştiri Muhatabı",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "el-Kabîsî *Almagest* üzerine dersler vermiş, Sezgin'in tespitine göre eserlerinde büyük ölçüde Batlamyus'a bağımlı kalmış ve Hiparkhos'un göremediği Güneş-yıldız yılı farkını Batlamyus'un başardığına dair (yanlış) bir görüş savunmuştur. Buna karşın *Almagest*'in eksiklerini kısmen görerek *Şukûku'l-Mecistî*'yi yazmış ve *R. fi'l-Eb‘âd ve'l-ecrâm*'da Batlamyus'un yalnız Güneş ve Ay için geometrik delil vermesini diğer gezegenlere tamamlamaya çalışmıştır.",
+      "gas": "GAS V, 312; VI, 91, 208–210"
+    },
+    {
+      "hedef": "el-fergani",
+      "ad": "el-Fergânî",
+      "tur": "Eseri Şerh Edilen Öncül",
+      "kategori": "oncul",
+      "alan": "Matematiksel Astronomi",
+      "ozet": "el-Kabîsî, el-Fergânî'nin 30 bölümlük *K. el-Fusûl* eserini *Şerh K. el-Fusûl li'l-Fergânî* (Ayasofya 4832/19, vr. 94a–114b) ile sırasıyla ve kısmen yorumlamıştır.",
+      "gas": "GAS V, Dizin TR 319; VI, 151, 208–209"
+    },
+    {
+      "hedef": "el-biruni",
+      "ad": "el-Bîrûnî",
+      "tur": "Eserinden Alıntı Yapan Takipçi",
+      "kategori": "islam-etki",
+      "alan": "Matematiksel Astronomi",
+      "ozet": "el-Bîrûnî, *el-Kânûnü'l-Mes‘ûdî* adlı eserinde (s. 1306, 1311) el-Kabîsî'nin gök cisimlerinin uzaklıkları ve büyüklükleri hakkındaki *R. fi'l-Eb‘âd ve'l-ecrâm* risalesini doğrudan alıntılamıştır.",
+      "gas": "GAS VI, 209"
+    },
+    {
+      "hedef": "ali-b-isa-el-usturlabi",
+      "ad": "Alî b. Îsâ el-Usturlâbî",
+      "tur": "Reddiye Muhatabı",
+      "kategori": "polemik",
+      "alan": "Astroloji Polemiği",
+      "ozet": "Alî b. Îsâ el-Usturlâbî'nin astroloji aleyhinde yazdığı *R. fî İbtâl sınâ‘at ahkâmi'n-nücûm* risalesine karşı el-Kabîsî *K. fî İsbât sınâ‘at ahkâmi'n-nücûm ve nakd risâleti ‘Alî b. ‘Îsâ fî ibtâlihâ* başlıklı karşı-reddiyeyi kaleme almıştır.",
+      "gas": "GAS VI, 145 (Dizin TR 473); VII, 26, 29"
+    },
+    {
+      "hedef": "el-fezari",
+      "ad": "el-Fezârî (İbrâhîm b. Habîb / Muhammed b. İbrâhîm)",
+      "tur": "Şiirini Koruduğu Öncül",
+      "kategori": "oncul",
+      "alan": "Astroloji",
+      "ozet": "el-Fezârî'nin burçlardaki beş gezegenin sınırlarına (hudûd) dair 84 şatrlık *el-Urcûze fi'l-Hudûd* adlı öğretici şiiri, el-Kabîsî'nin *K. el-Müdhal* eseri (Oxford Bodl. Marsh. 663, vr./s. 5–7) sayesinde günümüze ulaşmıştır.",
+      "gas": "GAS VI, 123; VII, 102"
+    },
+    {
+      "hedef": "dorotheos",
+      "ad": "Dorotheos (Dûrûsiyûs)",
+      "tur": "İktibas Edilen Antik Kaynak",
+      "kategori": "oncul",
+      "alan": "Astroloji",
+      "ozet": "el-Kabîsî, *K. el-Müdhal* (Oxford Bodl. yazması, s. 18, 21, 22, 34) adlı eserinde Dorotheos'tan doğrudan alıntılar yapmıştır.",
+      "gas": "GAS VII, 38"
+    },
+    {
+      "hedef": "el-enderzegar",
+      "ad": "el-Enderzegar (b. Zâdânferrûh)",
+      "tur": "İktibas Edilen Orta Farsça Kaynak",
+      "kategori": "oncul",
+      "alan": "Astroloji",
+      "ozet": "el-Kabîsî, *K. el-Müdhal* (Oxford yazması, s. 13, 14–15, 44) içinde Sâsânî astroloji müellifi el-Enderzegar'ın *K. el-Mevâlîd* adlı kitabından alıntılar aktarmıştır.",
+      "gas": "GAS VII, 81"
+    },
+    {
+      "hedef": "benu-musa",
+      "ad": "Benû Mûsâ (ve Erken Arap Astronomları)",
+      "tur": "Rasat Verisi Aktarılan Öncül",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "el-Kabîsî *Şerhu'l-Fusûl*'de (vr. 101a), Batlamyus'un verilerini kontrol eden ve aralarında Benû Mûsâ'nın da bulunduğu Arap astronomlarının ekinoksların devinimi için 66 yılda 1° değerini bulduklarını kaydetmiştir.",
+      "gas": "GAS VI, 209"
+    },
+    {
+      "hedef": "hiparkhos",
+      "ad": "Hiparkhos",
+      "tur": "Eleştirilen Antik Astronom",
+      "kategori": "oncul",
+      "alan": "Astronomi",
+      "ozet": "el-Kabîsî *Şerhu'l-Fusûl*'de (vr. 94b), Sezgin'in doğru bulmadığı bir görüşle, Hiparkhos'un uzun gözlemlerine rağmen Güneş yılı ve yıldız yılı arasındaki farkı fark etmediğini ileri sürmüştür.",
+      "gas": "GAS VI, 208"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "Çağdaş Biyobibliyografi Kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Biyobibliyografi",
+      "ozet": "*el-Fihrist* (s. 265) adlı eserinde el-Kabîsî'nin Alî b. Ahmed el-İmrânî'nin gulâmı olduğunu ve kendi döneminde Batlamyus'un *Almagest*'i hakkında dersler verdiğini kaydetmiştir.",
+      "gas": "GAS V, 311–312; VI, 208; VII, 170"
+    },
+    {
+      "hedef": "ibn-berdeveyh",
+      "ad": "İbn Berdeveyh / Ebû Nasr Yahyâ b. Cerîr et-Tikrîtî",
+      "tur": "Kaynak İndeksinde Yer Veren Takipçi",
+      "kategori": "islam-etki",
+      "alan": "Astroloji",
+      "ozet": "Nuruosmaniye 2804'te İbn Berdeveyh'e (diğer iki yazmada Yahyâ b. Cerîr et-Tikrîtî'ye) atfedilen *el-Kitâb el-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye* adlı eserin kaynak indeksinde Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî de yer alır.",
+      "gas": "GAS VII, 19"
+    },
+    {
+      "hedef": "bati-latin-aktarimi",
+      "ad": "Batı Latin Çevirmenleri & Rönesans Aristotelizmi (`Alcabizio`)",
+      "tur": "Batı Aktarımı & Etki Alanı",
+      "kategori": "bati",
+      "alan": "Astroloji & Doğa Felsefesi",
+      "ozet": "11. yüzyıldan itibaren eserleri (kısmen İbraniceden) Latinceye tercüme edilen önde gelen Arap astrologları arasında yer almış; Batı'da `Alcabizio` adıyla tanınarak öngörüsel açıklamaları ve dünya görüşüyle erken ve yüksek Rönesans 'Latin Aristotelizmi'ni etkilemiştir.",
+      "gas": "GAS VII, 14, Dizin TR 380"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Şerh K. el-Fusûl li'l-Fergânî",
+      "alternatif_ad": "Şerhu'l-Fusûl",
+      "alan": "Matematiksel Astronomi",
+      "statu": "Mevcut",
+      "ozet": "[[el-fergani|el-Fergânî]]'nin 30 bölümlük *K. el-Fusûl* adlı eserinin bölümlerini sırasıyla açıkladığı kısmi yorumdur. Hiparkhos'un Güneş yılı–yıldız yılı farkını göremediğine dair hatalı görüşü (vr. 94b) ile Benû Mûsâ dâhil Arap astronomlarının 66 yılda 1° presesyon değerini buldukları kaydını (vr. 101a) içerir. Başlangıcı: 'el-muste‘ân billâh; ibtede'e fe-zekere (ya‘nî el-Fergânî) şuhûru'l-‘arab fe-kâle şehr 30, şehr 29...'",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832/19 (vr. 94a–114b [GAS VI, 151 OCR: 94°-114°], H. 5. yy., bkz. Krause, s. 463)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, Dizin TR 319 (s. 312); VI, 151, 208–209"
+    },
+    {
+      "no": 2,
+      "ad": "R. fi'l-Eb‘âd ve'l-ecrâm",
+      "alan": "Matematiksel Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Gök cisimlerinin uzaklıkları ve büyüklükleri hakkında Emir Seyfüddevle'ye ithafen yazdığı risaledir. Batlamyus'un yalnız Güneş ve Ay için geometrik delil (*burhân hendesî*) getirip diğer gezegenleri anmadığını, önceki *ecrâm ve eb‘âd* müelliflerinin de diğer gezegenleri delilsiz ve taklit yoluyla aktardığını belirterek hepsi için geometrik kanıt sunar ve ilaveler yapar. Metnin 90b varağında *R. fî İmtihâni'l-müneccimîn*'i, 91b'de *‘İlelü'z-zîcât*'ı zikreder; [[el-biruni|el-Bîrûnî]] tarafından *Kânûn*'da (s. 1306, 1311) alıntılanmıştır.",
+      "nushalar": [
+        "İstanbul, Ayasofya 4832 (vr. 88b–94a [OCR: 88°-94ª], H. 5. yy., bkz. Krause, s. 463)"
+      ],
+      "nesir_tercume": "el-Bîrûnî, el-Kânûnü'l-Mes‘ûdî, s. 1306, 1311'de alıntılar (GAS VI, 209).",
+      "gas": "GAS VI, 209–210"
+    },
+    {
+      "no": 3,
+      "ad": "Gök Cisimlerinin Uzaklık ve Büyüklüklerinin Hesaplanması Hakkında İkinci Makale",
+      "alan": "Matematiksel Astronomi",
+      "statu": "Mevcut",
+      "ozet": "Gök cisimlerinin uzaklık ve büyüklüklerinin hesaplanması üzerine kaleme aldığı, sonu eksik ikinci makalesidir. Girişinde hamîsinin (*seyyidunâ etâle llâh bekâ'ehû*) isteği üzerine yıldızların cisimlerinin büyüklüklerini, Dünya'ya oranlarını ve uzaklıklarını bilme yolunu aktardığını; eskilerin Dünya'nın gök kürenin merkezinde bulunduğunu kanıtladıklarını ve Batlamyus'un bunu *Almagest* V. kitapta açıkladığını belirtir.",
+      "nushalar": [
+        "Dublin, Chester Beatty 5254 (vr. 244a–252b, sonu yok, H. 10. yy.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 209–210"
+    },
+    {
+      "no": 4,
+      "ad": "R. fî İmtihâni'l-müneccimîn",
+      "alan": "Astronomi & Astroloji Metodolojisi",
+      "statu": "Mevcut",
+      "ozet": "Seyfüddevle'nin astronom ve astrologlar için devlet sınavı tesis etmekten çekinmesi üzerine bu alanda gerekli seviyeyi göstermek amacıyla yazdığı risaledir. Astronomiyi astrolojiden üstün ve bağımsız kılar; astronomları (*ashâb sınâ‘ati'l-hisâb*) 4 gruba ayırır (*el-müneccimü't-tâm* dâhil) ve son 3 grubu sınamak için 30 soru ve cevap hazırlar; ayrıca astrolojinin (*sınâ‘atü'l-ahkâm*) beş kısma ayrılmasını ve acemilerden korunmasını savunur (GAS VII, 170). Vr. 67a'da *Şukûku'l-Mecistî* ve *Mesâ'il*'den söz eder; kendisi de *R. fi'l-Eb‘âd ve'l-ecrâm* (vr. 90b) içinde anılır.",
+      "nushalar": [
+        "Şam, Zâhiriyye 4871 (vr. 66b–72a, H. 557)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS V, 312; VI, 210; VII, 170–171 (Dizin TR 403)"
+    },
+    {
+      "no": 5,
+      "ad": "Mesâ'il (el-müneccimîn) / el-Kitâbü'l-Kebîr",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "el-Kabîsî'nin *R. fî İmtihâni'l-müneccimîn* (vr. 67a) adlı risalesinde astronominin problemlerini kapsamlı bir kitapta ortaya koyduğunu belirterek andığı eseridir (*ve ene uhsî mesâ'ilehum fi'l-kitâbi'l-kebîr*). GAS VI, 210'da herhangi bir yazma nüshası kaydedilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 210"
+    },
+    {
+      "no": 6,
+      "ad": "Şukûku'l-Mecistî",
+      "alan": "Astronomi Eleştirisi",
+      "statu": "Kayıp",
+      "ozet": "Batlamyus'un *Almagest*'i hakkındaki şüpheleri konu alan eseridir. el-Kabîsî bizzat *R. fî İmtihâni'l-müneccimîn* (vr. 67a) adlı eserinde bu kitabından söz eder; ayrıca GAS VI, 91'deki *Almagest* şerh ve şüphe kitapları listesinde 14. sırada ('356/967 yıllarında çalışmıştır') yer alır. Günümüze ulaşan bir yazması GAS'ta zikredilmemektedir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 91, 208, 210"
+    },
+    {
+      "no": 7,
+      "ad": "‘İlelü'z-zîcât",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Astronomi cetvellerinin (zîclerin) hataları hakkında kaleme aldığı kitaptır. Müellif bu eserini *R. fi'l-Eb‘âd ve'l-ecrâm* (vr. 91b; OCR: 91°) adlı risalesinde alıntılamıştır; GAS VI, 210'da günümüze ulaşmış müstakil bir nüshası kaydedilmemiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 210"
+    },
+    {
+      "no": 8,
+      "ad": "K. el-Müdhalu ilâ ‘ilmi'n-nücûm",
+      "alternatif_ad": "Introductorius minor (GAS V Dizin PDF 478)",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Astrolojiye giriş niteliğinde 5 fasıllık ana eseridir (1. fasıl: *ehvâli feleki'l-bürûci'z-zâtiyye ve'l-‘aradiyyâ*; GAS VII, 170). İçerisinde el-Fezârî'nin 84 şatrlık *el-Urcûze fi'l-Hudûd* şiirini (Bodl. Marsh. 663, s. 5–7), Dorotheos'u (s. 18, 21, 22, 34), el-Enderzegar'ın *K. el-Mevâlîd*'ini (s. 13, 14–15, 44) ve GAS VII, 109'daki kaynağı (s. 18–21, 23–24) korumuştur. 11. yüzyıldan itibaren Latinceye çevrilerek Batı'da *Alcabizio* adıyla etkili olmuştur. Not: GAS VII, 171 gövde metni tarama kesintisi dışında kaldığından nüsha listesi yalnız taramada anılan yazmalarla sınırlıdır.",
+      "nushalar": [
+        "Oxford, Bodleiana, Marsh. 663 (s. 5–7, 13–15, 18–24, 34, 44 alıntılanır; GAS VI, 123; VII, 38, 81, 102, 109, TR 372)",
+        "İstanbul, Hamidiye (GAS VII Dizin TR 372: `K. el-Müdhal ilâ ‘ilmi'n-nücûm [Hamidiye yazması ve Oxford...]`)"
+      ],
+      "nesir_tercume": "11. yüzyıldan itibaren (kısmen İbraniceden) Latinceye tercüme edilmiştir (GAS VII, 14); GAS V Dizin PDF 478'de `Introductorius minor` (s. 312) olarak anılır.",
+      "gas": "GAS V, Dizin PDF 478 (s. 312); VI, 123; VII, 14, 38, 81, 102, 109, 170–171, Dizin TR 372, 380"
+    },
+    {
+      "no": 9,
+      "ad": "K. fî İsbât sınâ‘at ahkâmi'n-nücûm ve nakd risâleti ‘Alî b. ‘Îsâ fî ibtâlihâ",
+      "alternatif_ad": "K. İsbâtu sınâ‘ati'l-ahkâmi'n-nücûmiyye ve-nakdi risâleti ‘Alî b. ‘Îsâ ibtâlihâ (GAS VII, 29)",
+      "alan": "Astroloji & Bilim Polemiği",
+      "statu": "Kayıp",
+      "ozet": "Alî b. Îsâ el-Usturlâbî'nin astrolojiyi çürütmek için yazdığı *R. fî İbtâl sınâ‘at ahkâmi'n-nücûm* risalesine karşı astrolojiyi savunan ve onun risalesini tenkit eden reddiyesidir. GAS VI, 145 ile VII, 26 ve 29'da VII, 171'e atıf yapılır; ancak VII, 171 gövde metni tarama kesintisi dışında kaldığından olası yazma durumu taramadan doğrulanamamıştır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VI, 145 (Dizin TR 473); VII, 26, 29, 171"
+    },
+    {
+      "no": 10,
+      "ad": "K. Kirânâtü'l-kevâkib fi'l-burûci'l-isnâ ‘aşer",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "On iki burçtaki gezegen kavuşumlarına dair eseridir. Başlığı ve `171` sayfa atfı GAS VII Kitaplar Dizini'nde (PDF 431 / TR 411) `K. el-Kirânâtü'l-kevâkib fi'l-buruci'l-isney ‘aşer (Ebü'ş-Şakr el-Kabîşî) 171` biçiminde kayıtlıdır; ancak GAS VII, 171 gövde metni tarama dosyasında yer almadığından yazma veya içerik ayrıntıları doğrulanamamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 171 (Dizin TR 411)"
+    },
+    {
+      "no": 11,
+      "ad": "Gökkuşağı Hakkında Şiir (Seyfüddevle İçin)",
+      "alan": "Şiir & Doğa Olayları",
+      "statu": "Kayıp",
+      "ozet": "Seyfüddevle (ö. 356/967) için gökkuşağı hakkında kaleme aldığı öğretici/edebî şiirdir (GAS V, 312). Tarama dosyasında nüsha veya beyit kaydı yer almamaktadır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS V, 312"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 3,
+      "kutuphaneler": "Ayasofya 4832/19 (vr. 94a–114b: Şerh K. el-Fusûl), Ayasofya 4832 (vr. 88b–94a: R. fi'l-Eb‘âd ve'l-ecrâm), Hamidiye (K. el-Müdhal; GAS VII Dizin TR 372)",
+      "gas": "GAS VI, 151, 209; VII, Dizin TR 372"
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 1,
+      "kutuphaneler": "Zâhiriyye 4871 (vr. 66b–72a: R. fî İmtihâni'l-müneccimîn, H. 557)",
+      "gas": "GAS VI, 210"
+    },
+    {
+      "sehir": "Dublin",
+      "ulke": "İrlanda",
+      "sayi": 1,
+      "kutuphaneler": "Chester Beatty 5254 (vr. 244a–252b: Gök cisimlerinin uzaklık ve büyüklükleri hakkında ikinci makale, H. 10. yy.)",
+      "gas": "GAS VI, 209–210"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "İngiltere",
+      "sayi": 1,
+      "kutuphaneler": "Bodleiana, Marsh. 663 (K. el-Müdhal: s. 5–7, 13–15, 18–24, 34, 44 iktibasları)",
+      "gas": "GAS VI, 123; VII, 38, 81, 102, 109, Dizin TR 372"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm (ö. 380/990), el-Fihrist, s. 265",
+        "nitelik": "Biyobibliyografi",
+        "bilgi": "el-Kabîsî'nin Alî b. Ahmed el-İmrânî'nin gulâmı/uşağı olduğu ve kendi döneminde Batlamyus'un *Almagest*'i hakkında dersler verdiği kaydı.",
+        "gas": "GAS V, 311–312; VI, 208; VII, 170"
+      },
+      {
+        "eser": "Zahîrüddîn el-Beyhakî (ö. 565/1169), Tetimme, s. 85",
+        "nitelik": "Biyografi",
+        "bilgi": "Ebü's-Sakr el-Kabîsî'nin astroloji ve bilim tarihindeki yerine dair temel klasik biyografi kaynağı.",
+        "gas": "GAS VII, 170"
+      },
+      {
+        "eser": "el-Bîrûnî (ö. 440/1048), el-Kânûnü'l-Mes‘ûdî, s. 1306, 1311",
+        "nitelik": "Astronomi İktibası",
+        "bilgi": "el-Kabîsî'nin gök cisimlerinin uzaklıkları ve büyüklükleri hakkındaki *R. fi'l-Eb‘âd ve'l-ecrâm* risalesinden doğrudan alıntılar.",
+        "gas": "GAS VI, 209"
+      },
+      {
+        "eser": "İbn Berdeveyh / Ebû Nasr Yahyâ b. Cerîr et-Tikrîtî, el-Kitâb el-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye (Nuruosmaniye 2804)",
+        "nitelik": "Astroloji Kaynak İndeksi",
+        "bilgi": "Eserin başında yer verilen kullanılan kaynaklar listesinde `Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî` adı kaydedilir.",
+        "gas": "GAS VII, 19"
+      },
+      {
+        "eser": "Alî b. Ahmed el-İmrânî maddesi altında anılan ve Tivolili Plato tarafından Latinceye tercüme edilen iki makalelik eser",
+        "nitelik": "Latince Astroloji Aktarımı",
+        "bilgi": "İki makaleden oluşan bu eserde alıntılanan isimler arasında Ptolemaios, Mâşâ'allâh, Ömer b. el-Ferruhân, Ebû Alî el-Hayyât, el-Kindî ve Ebû Ma‘şer ile birlikte `el-Kabîsî` yer alır.",
+        "gas": "GAS VII, 167"
+      },
+      {
+        "eser": "Alî b. Îsâ el-Usturlâbî, R. fî İbtâl sınâ‘at ahkâmi'n-nücûm",
+        "nitelik": "Polemik Muhatabı",
+        "bilgi": "el-Kabîsî'nin astrolojiyi savunan reddiyesini (*K. fî İsbât sınâ‘at ahkâmi'n-nücûm ve nakd risâleti ‘Alî b. ‘Îsâ fî ibtâlihâ*) yönelttiği astroloji karşıtı risale.",
+        "gas": "GAS VI, 145; VII, 26, 29"
+      },
+      {
+        "eser": "el-Fergânî, K. el-Fusûl",
+        "nitelik": "Şerh Edilen Metin",
+        "bilgi": "el-Kabîsî'nin 30 bölümünü sırasıyla ve kısmen açıkladığı (*Şerh K. el-Fusûl*) astronomi eseri.",
+        "gas": "GAS VI, 151, 209"
+      },
+      {
+        "eser": "el-Fezârî, el-Urcûze fi'l-Hudûd (84 şatr)",
+        "nitelik": "İktibas Edilen Şiir",
+        "bilgi": "Burçlardaki beş gezegenin sınırlarına dair el-Fezârî şiiri el-Kabîsî'nin *K. el-Müdhal*'inde (Bodl. Marsh. 663, s. 5–7) korunmuştur.",
+        "gas": "GAS VI, 123; VII, 102"
+      },
+      {
+        "eser": "Dorotheos (Dûrûsiyûs) ve el-Enderzegar (*K. el-Mevâlîd*)",
+        "nitelik": "İktibas Edilen Öncüller",
+        "bilgi": "*K. el-Müdhal* (Oxford Bodl. yazması) içinde s. 13–15, 18, 21–22, 34 ve 44'te doğrudan alıntılanan Antik ve Orta Farsça astroloji kaynakları.",
+        "gas": "GAS VII, 38, 81"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "J. M. Millás Vallicrosa, Las traducciones orientales, Madrid 1942, s. 328–339",
+        "dil": "Latince / İspanyolca İnceleme",
+        "konu": "Tivolili Plato (muhtemelen Abraham b. Hiyya ile) tarafından Latinceye tercüme edilen ve alıntılanan kaynakları arasında el-Kabîsî'yi de barındıran iki makalelik eserin bir bölümünün neşri (el-Kabîsî'nin kendi eserleri için GAS taramasında basılı Arapça neşir kaydedilmemiştir).",
+        "gas": "GAS VII, 167"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "C. A. Nallino, ‘İlmü'l-felek, s. 211–212; a.mlf., Raccolta, s. 338",
+        "konu": "Ebü's-Sakr el-Kabîsî'nin astroloji ve astronomi tarihindeki yeri",
+        "gas": "GAS VII, 170"
+      },
+      {
+        "eser": "D. Pingree, Abû Ma‘shar, Dictionary of Scientific Biography (Dict. Sc. Biogr.), 1/1970/38",
+        "konu": "Alî b. Îsâ el-Usturlâbî'nin astroloji karşıtı risalesinin el-Kabîsî tarafından çürütülmesi",
+        "gas": "GAS VI, 145"
+      },
+      {
+        "eser": "P. Duhem, Le Système du monde, II, 369–390; III, 174–176",
+        "konu": "Arap astrolojisinin Hristiyan Batı düşüncesine etkisi",
+        "gas": "GAS VII, 14 dn. 1"
+      },
+      {
+        "eser": "R. Lemay, Abû Ma‘shar and Latin Aristotelianism in the Twelfth Century. The Recovery of Aristotle's Natural Philosophy through Arabic Astrology, Beyrut 1962",
+        "konu": "12. yüzyıl Latin Aristotelizmi ve Arap astrolojisi aktarımı",
+        "gas": "GAS VII, 14 dn. 1"
+      },
+      {
+        "eser": "R. Lemay, Dans l'Espagne du XIIe siècle. Les traductions de l'arabe au latin, Annales. Économies, Sociétés, Civilisations 18/1963/639–665",
+        "konu": "12. yüzyıl İspanya'sında Arapçadan Latinceye astroloji çevirileri",
+        "gas": "GAS VII, 14 dn. 1"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "M. Krause, Stambuler Handschriften islamischer Mathematiker, s. 463, 481",
+        "kapsam": "İstanbul Ayasofya 4832 (*R. fi'l-Eb‘âd ve'l-ecrâm* ve *Şerh K. el-Fusûl*; s. 463) ile Nuruosmaniye 2804 (s. 481)",
+        "gas": "GAS VI, 151, 209; VII, 19"
+      },
+      {
+        "eser": "F. J. Carmody, Arabic Astronomical and Astrological Sciences in Latin Translation, s. 137–138",
+        "kapsam": "el-Kabîsî'yi alıntılayan ve Tivolili Plato tarafından çevrilen Latince yazma geleneği",
+        "gas": "GAS VII, 167"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "H. Suter, Die Mathematiker und Astronomen der Araber und ihre Werke, s. 60; Ek, s. 165",
+        "konu": "Matematikçi ve astronom olarak genel biyobibliyografik kayıt",
+        "gas": "GAS VI, 210"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Modern İnceleme Eksikliği ve Batlamyus'a Bağımlılık Değerlendirmesi",
+      "tur": "Kaynak Tenkidi & İhtiyat Kaydı",
+      "ozet": "Fuat Sezgin, el-Kabîsî'nin eserleri hakkında henüz elde sağlam bir inceleme bulunmadığını belirtir ve günümüze ulaşan eserlerinin yüzeysel incelenmesinde dahi onun büyük ölçüde Batlamyus'a bağımlı olduğunun görüldüğünü kaydeder.",
+      "gas": "GAS VI, 208"
+    },
+    {
+      "baslik": "Hiparkhos ve Güneş–Yıldız Yılı Farkı Hakkındaki Hatalı Görüş",
+      "tur": "Öz-Tashih / Bilimsel Eleştiri",
+      "ozet": "Sezgin, el-Kabîsî'nin *Şerhu'l-Fusûl* (vr. 94b) adlı eserinde Hiparkhos'un uzun gözlemlerine rağmen Güneş yılı ile yıldız yılı arasındaki farkı göremediği hâlde Batlamyus'un bunu başardığını ileri sürmesini 'kendisinin doğru olmayan fikri' olarak açıkça düzeltir.",
+      "gas": "GAS VI, 208"
+    },
+    {
+      "baslik": "*Almagest* Derslerinin Tarihlendirilmesindeki Metin İçi Tutarsızlık",
+      "tur": "Kronolojik İhtiyat Kaydı",
+      "ozet": "İbnü'n-Nedîm'e (s. 265) atıfla el-Kabîsî'nin *Almagest* dersleri verdiği dönem GAS V, 312'de 'İbnü'n-Nedîm'in yaşadığı dönemde (yani 4./10. yüzyılın 2. yarısında)', GAS VI, 91'de '356/967 yıllarında çalışmıştır' şeklinde kaydedilirken, GAS VI, 208'deki Türkçe metinde '4./10. yüzyılın ilk çeyreğinde' şeklinde geçmektedir. Seyfüddevle (ö. 356/967) ve İbnü'n-Nedîm kronolojisiyle birlikte bu ifade farkı dikkatle kaydedilmiştir.",
+      "gas": "GAS V, 312; VI, 91, 208"
+    },
+    {
+      "baslik": "Batlamyus Bağımlılığı ile *Almagest* Eleştirisi Arasındaki Denge",
+      "tur": "Metodolojik Değerlendirme",
+      "ozet": "el-Kabîsî büyük ölçüde Batlamyus'a bağlı olsa da *Almagest*'in eksikliklerinin kısmen farkında olup *Şukûku'l-Mecistî* risalesini yazmış; *R. fi'l-Eb‘âd ve'l-ecrâm*'da ise Batlamyus'un yalnız Güneş ve Ay ile yetinip diğer gezegenlere geometrik kanıt getirmemesini eleştirerek kendisi delillendirmiştir.",
+      "gas": "GAS VI, 208–210"
+    },
+    {
+      "baslik": "GAS VI, 208 Dipnot 1 ve Tarama / OCR Sınırları",
+      "tur": "Tarama & OCR Denetimi",
+      "ozet": "GAS VI, 208'deki 1 numaralı dipnot (`R. fi'stihrâc veteri'l-musebba'`) bir önceki madde olan `el-‘Azîzî`'ye (Nasr b. Abdullâh el-Mühendis) aittir ve el-Kabîsî'ye ait değildir. Ham taramada GAS V, 312 devamı (PDF 298) ile GAS VII, 170–171 devamı (PDF 169) yer almadığından `Introductorius minor` (V, 312), `...li'l-‘ilm` parçalı dizin satırı (V, 312; TR 282), *K. Kirânâtü'l-kevâkib* (VII, 171; TR 411) ve Hamidiye yazması (VII, TR 372) yalnızca dizin ve yan atıflardan tespit edilmiştir. Ayrıca Türkçe OCR metinlerinde ismi sıklıkla `Ebü'ş-Şakr` ve hocası/efendisi `el-‘İrânî` [el-İmrânî] olarak bozuk noktalanmıştır.",
+      "gas": "GAS V, 311–312 (Dizin PDF 456, 478); VI, 208 dn. 1; VII, 170–171 (Dizin TR 372, 411)"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "V, 311–312 (TR 277; İçindekiler TR 341)",
+      "bolum": "Arap Matematikçileri (Ana Madde)",
+      "icerik": "Matematik, astronomi ve astroloji kimliği; nerede ve ne zaman yaşadığına dair bilgi azlığı; İbnü'n-Nedîm'e göre Alî b. Ahmed el-İmrânî'nin gulâmı olması; 4./10. yy. 2. yarısında *Almagest* dersleri; Seyfüddevle (ö. 356/967) çevresi, gökkuşağı şiiri ve sınama makalesi."
+    },
+    {
+      "gas": "V, TR İndeks (PDF 435, 440/TR 420, PDF 455/TR 145, PDF 456/TR 282, PDF 464/TR 319, PDF 478)",
+      "bolum": "Cilt V İndeksler",
+      "icerik": "`Abdül‘azîz b. ‘Usmân el-Kabîsî el-Hâşimî`, `Ebü's-Sakr el-Kabîsî bkz. Abdülazîz b.`, parçalı `...li'l-‘ilm (312)`, `...Fergânî (312)` ve `Introductorius minor (312)` kayıtları."
+    },
+    {
+      "gas": "VI, 91 (TR 78)",
+      "bolum": "Arap Astronomları — Almagest Şârih ve Münekkitleri",
+      "icerik": "14. sırada `Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî (356/967 yıllarında çalışmıştır), Şukûku'l-Mecistî` (bkz. s. 210)."
+    },
+    {
+      "gas": "VI, 123 (TR 107)",
+      "bolum": "Arap Astronomları — el-Fezârî",
+      "icerik": "el-Fezârî'nin *el-Urcûze fi'l-hudûd* (84 şatr) eserinin Ebü's-Sakr el-Kabîsî'nin *K. el-Müdhal*'inden (Yazma Bodl. 663, s. 5–7) ulaşması."
+    },
+    {
+      "gas": "VI, 145 (TR 126; Dizin TR 473 -> s. 144)",
+      "bolum": "Arap Astronomları — Alî b. Îsâ el-Usturlâbî",
+      "icerik": "Alî b. Îsâ'nın *R. fî İbtâl sınâ‘at ahkâmi'n-nücûm* adlı astroloji karşıtı yazısının Ebü's-Sakr el-Kabîsî tarafından *K. fî İsbât sınâ‘at ahkâmi'n-nücûm ve nakd risâleti ‘Alî b. ‘Îsâ ibtâlihâ*'da çürütülmesi (D. Pingree atfı)."
+    },
+    {
+      "gas": "VI, 151 (TR 131)",
+      "bolum": "Arap Astronomları — el-Fergânî",
+      "icerik": "el-Fergânî'nin *K. el-Fusûl* kitabının Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî tarafından kısmen yorumlanması (Ayasofya 4832/19, vr. 94a–114b, h. 5. yy.)."
+    },
+    {
+      "gas": "VI, 208–210 (TR 179–181; İçindekiler TR 186)",
+      "bolum": "Arap Astronomları (Ana Madde)",
+      "icerik": "Ana Astronomi Maddesi: Seyfüddevle çevresi, *Almagest* dersleri, Batlamyus bağımlılığı ve Hiparkhos hatası, 66 yılda 1° presesyon kaydı, 4 sınıflı astronom taksonomisi, 30 soruluk sınav ve 7 eser kaydı (*Şerh K. el-Fusûl*, *R. fi'l-Eb‘âd ve'l-ecrâm*, Ch. Beatty 5254, *R. fî İmtihâni'l-müneccimîn*, *Mesâ'il*, *Şukûku'l-Mecistî*, *‘İlelü'z-zîcât*)."
+    },
+    {
+      "gas": "VI, TR İndeks (TR 302, 449, 471, 473, 182, 476, 479, 480)",
+      "bolum": "Cilt VI İndeksler",
+      "icerik": "`Abdülazîz b. Osmân Ebü's-Sakr el-Kabîsî 208–210, 91...`, `K. fî İsbât sınâ‘at ahkâmi'n-nücûm... 144`, `...Kabîsî 123, 209, 210` kayıtları."
+    },
+    {
+      "gas": "VII, 14 (TR 12)",
+      "bolum": "Astroloji — Giriş",
+      "icerik": "11. yüzyıldan başlayarak eserleri (kısmen İbraniceden) Latinceye tercüme edilen ve Rönesans Latin Aristotelizmini etkileyen Arap astrologları arasında anılması."
+    },
+    {
+      "gas": "VII, 19 (TR —)",
+      "bolum": "Arap Astrolojisi Hakkındaki Bilgilerimizin Kaynakları",
+      "icerik": "İbn Berdeveyh / Yahyâ b. Cerîr et-Tikrîtî'nin *el-Kitâb el-muhtâr min kütübi'l-ihtiyârâti'l-felekiyye* (Nuruosmaniye 2804) eserinin kaynak indeksinde `Ebü's-Sakr Abdülazîz b. Osmân el-Kabîsî` kaydı."
+    },
+    {
+      "gas": "VII, 26, 29 (TR —)",
+      "bolum": "Astrolojiyi Çürütmeye ya da Savunmaya Yönelik Yazılar",
+      "icerik": "Alî b. Îsâ el-Usturlâbî'nin reddiyesine karşı kaleme aldığı *K. İsbâtu sınâ‘ati'l-ahkâmi'n-nücûmiyye ve-nakdi risâleti ‘Alî b. ‘Îsâ ibtâlihâ* (No. 10; bkz. s. 171)."
+    },
+    {
+      "gas": "VII, 38 (TR 34)",
+      "bolum": "Astroloji Kaynakları — Dorotheos",
+      "icerik": "Dorotheos iktibasları için `Kabîsî, Müdhal (Bodl.), s. 18, 21, 22, 34` kaydı."
+    },
+    {
+      "gas": "VII, 81 (TR 71)",
+      "bolum": "Orta Farsça Kaynaklar — el-Enderzegar",
+      "icerik": "el-Enderzegar'ın *K. el-Mevâlîd* eserinden `Ebü's-Sakr el-Kabîsî, Müdhal (Oxford yazması), s. 13, 14–15, 44` alıntıları."
+    },
+    {
+      "gas": "VII, 102 (TR 90)",
+      "bolum": "Arap Astrologları — el-Fezârî",
+      "icerik": "el-Fezârî'nin 84 şatr uzunluğundaki *el-Urcûze fi'l-Hudûd* şiirinin *K. el-Müdhal*'de (Bodl. Marsh. 663, vr. 5–7) günümüze ulaşması."
+    },
+    {
+      "gas": "VII, 109 (TR 96)",
+      "bolum": "Arap Astrologları",
+      "icerik": "Bir öncül/Nümûzâr geleneği kapsamında `Kabîsî (Oxford yazması), 18, 19, 20, 21, 23, 24` iktibas kaydı."
+    },
+    {
+      "gas": "VII, 167 (TR —)",
+      "bolum": "Arap Astrologları — Alî b. Ahmed el-İmrânî",
+      "icerik": "Alî b. Ahmed el-İmrânî maddesinde anılan ve Tivolili Plato tarafından Latinceye tercüme edilen iki makalelik eserde alıntılanan isimler arasında `el-Kabîsî`'nin bulunması."
+    },
+    {
+      "gas": "VII, 170–171 (TR 148; İçindekiler TR IX)",
+      "bolum": "Arap Astrologları (Ana Madde)",
+      "icerik": "Ana Astroloji Maddesi: Seyfüddevle çevresi; İbnü'n-Nedîm (s. 265) ve Beyhakî (Tetimme 85); astrolojinin 5 kısma ayrılıp acemilerden korunması; *K. el-Müdhalu ilâ ‘ilmi'n-nücûm* (5 fasıl, 1. fasıl başlığı) ve s. 171 devamı (taramada kesik)."
+    },
+    {
+      "gas": "VII, TR İndeks (PDF 389, 397; TR 372, 379, 380, 389, 403, 409, 411, 423)",
+      "bolum": "Cilt VII İndeksler",
+      "icerik": "`Alcabizio bkz. Abdülazîz b. Osmân Ebü's-Sakr el-Kabîsî 170–171`; `Kabîsî, Müdhal — K. el-Müdhal ilâ ‘ilmi'n-nücûm (Hamidiye yazması ve Oxford...)`; `R. fî'mtihâni'l-müneccimîn 171`; `K. Kirânâtü'l-kevâkib fi'l-burûci'l-isnâ ‘aşer 171` kayıtları."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": "I",
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "Kayıt yok (taramada eşleşen Ebü'l-Hasan Alî b. Muhammed el-Kâbisî [460, 464, 466, 482–484], İdrîs el-Kâbisî [463] ve Halîfe b. Abdullâh el-Kabîsî [TR 798] adaş olarak ayrıştırıldı)"
+    },
+    {
+      "cilt": "II",
+      "konu": "Şiir",
+      "durum": "yok",
+      "ozet": "Kayıt yok (Seyfüddevle için yazdığı gökkuşağı şiiri Cilt V, 312'de belgelenmiştir)"
+    },
+    {
+      "cilt": "III",
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IV",
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "Kayıt yok (5./11. yy. simyacısı İfrûzîn [?] b. Ma‘mer el-Kâbisî [291, TR 330] adaş olarak ayrıştırıldı)"
+    },
+    {
+      "cilt": "V",
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana Madde (311–312): hayatı, el-İmrânî ilişkisi, Almagest dersleri, gökkuşağı şiiri, imtihan makalesi; dizinde Introductorius minor, Fergânî ve parçalı ...li'l-‘ilm (312)"
+    },
+    {
+      "cilt": "VI",
+      "konu": "Astronomi",
+      "durum": "ana",
+      "ozet": "Ana Madde (208–210) ve yan kayıtlar: Şukûku'l-Mecistî (91), el-Fezârî iktibası (123), Alî b. Îsâ reddiyesi (145), el-Fergânî şerhi (151), 7 astronomi eseri"
+    },
+    {
+      "cilt": "VII",
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "Ana Madde (170–171) ve yan kayıtlar: Batı aktarımı (14), K. el-Muhtâr (19), astroloji savunusu (26, 29), Dorotheos (38), el-Enderzegar (81), el-Fezârî (102), el-İmrânî (167), K. el-Müdhal ve K. Kirânâtü'l-kevâkib (171)"
+    },
+    {
+      "cilt": "VIII",
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "IX",
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": "Kayıt yok (taramada eşleşen Ebü'l-Hasen el-Kâbisî [215–216; Dizin TR 325, 331] adaş olarak ayrıştırıldı)"
+    },
+    {
+      "cilt": "X",
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XI",
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XII",
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIII",
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XIV",
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XV",
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": "XVI",
+      "konu": "Edebiyat I",
+      "durum": "yok",
+      "ozet": "Kayıt yok (İbn Şeref'in hocası Ebü'l-Hasan el-Kâbisî [113] adaş olarak ayrıştırıldı)"
+    },
+    {
+      "cilt": "XVII",
+      "konu": "Edebiyat II",
+      "durum": "yok",
+      "ozet": "Kayıt yok (Nasr b. Sadaka el-Kâbisî en-Nahvî [200] ve Ebü'l-Hasan el-Kâbisî [İndeks TR 301, 313] adaş olarak ayrıştırıldı)"
+    }
+  ]
+}
