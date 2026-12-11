@@ -3,9 +3,10 @@
   "ad": "el-Hârizmî",
   "gemini_durum": "tamamlandi",
   "gemini_guncelleme": "2026-12-10T08:08:36",
-  "claude_durum": "bekliyor",
+  "claude_durum": "incelendi",
   "chatgpt_durum": "bekliyor",
   "eser_sayisi": 14,
-  "katki_sayisi": 8,
-  "notlar": ""
+  "katki_sayisi": 9,
+  "notlar": "",
+  "claude_guncelleme": "2026-12-11T10:23:43"
 }
