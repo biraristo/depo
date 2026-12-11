@@ -1,0 +1,11 @@
+{
+  "id": "omer-hayyam",
+  "ad": "ʿUmer el-Ḫayyâm",
+  "gemini_durum": "bekliyor",
+  "claude_durum": "tamamlandi",
+  "chatgpt_durum": "bekliyor",
+  "claude_guncelleme": "2026-12-11T15:02:27",
+  "notlar": "Claude iş hattı (2026-12-11): betikle 17 ciltten çıkarım → Sonnet yazar ajan → betik denetimi (şema, enum, slug, sayfa-isim doğrulaması) → ana ajan son kontrolü. .md JSON'dan betikle üretildi.",
+  "eser_sayisi": 3,
+  "katki_sayisi": 12
+}

@@ -26,7 +26,7 @@ Bu depo, Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (*Geschichte de
 ---
 
 ## İlerleme Özeti
-- **Tamamlanan Âlim Sayısı:** 59 / 100 (41 âlim kaldı)
+- **Tamamlanan Âlim Sayısı:** 71 / 100 (29 âlim kaldı; `ahmed-b-yusuf` = `ibnud-daye` mükerrer)
 - **Kodlanmış Tekil Eser:** 2.720+
 - **4-Kutulu Epistemik Katkı:** 548+
 - **Âlimler Arası İlişki Bağı:** 1.310+
