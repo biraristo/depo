@@ -124,7 +124,7 @@
   "ilmi_sahsiyet": [
     "el-Fârâbî'nin bütün bilim dallarına yaklaşımını belirleyen temel eksen, onun felsefesinin Aristotelesçi istikameti ve geç dönem İskenderiye şerh geleneğine bağlılığıdır (GAS III, 299; XVI, 59–60). Tıpta münferit klinik meseleler yerine tıbbın tanımını, yedi kısımlı sistematiğini, metotlarını ve sınırlarını belirlemeye yönelmiş; bu teorik vurgusu sebebiyle daha sonra [[ibn-sina|İbn Sînâ]] tarafından *el-Kânûn*'un mukaddimesinde tıbbı yalnızca teoride temellendirdiği gerekçesiyle tenkit edilmiştir (GAS III, 10–11, 298). Aristoteles ile Galen arasındaki meşhur anatomik ve mantıksal karşıtlıkta Aristoteles'in savunuculuğunu üstlenirken, her iki otorite arasındaki çatışmaları terminoloji farkları, anatomik otopsi gerekliliği ve Aristoteles mantığıyla denetleme ölçütleri üzerinden hakemlik anlayışıyla çözümlemeye çalışmıştır (GAS III, 299–300).",
     "Bilimler tasnifinde (*İhsâ'ü'l-‘ulûm*) döneminin entelektüel mimarisini kuran el-Fârâbî, dört ana grupta topladığı ilimlerin başına dilbilimini yerleştirmiş, tıbbı bu listeye almazken zoolojiyi (*el-hayevân*) ve botaniği (*en-nebât*) doğa bilimlerinin (*el-‘ilmü't-tabî‘î*) bağımsız alt dalları olarak tanımlamıştır (GAS I, 384–385; III, 343; IV, 285; IX, 233–234). Fuat Sezgin, el-Fârâbî'nin bilimler tasnifi dizgesinin [[cabir-b-hayyan|Câbir b. Hayyân]]'ınkinden belirgin biçimde ayrıldığına ve İbn Sînâ'dan itibaren bütün İslam felsefî kozmolojilerinin özsel bir parçası hâline gelen On Akıl dizgesine ilk kez el-Fârâbî'de rastlandığına dikkat çeker (GAS IV, 227–228).",
-    "Matematik ve astronomi meselelerini de felsefî ve epistemolojik bir düzlemde ele almıştır. Matematik nesnelerinin maddeden bağımsızlığının özsel değil yalnızca zihnî olduğunu savunmuş, geometride soyutlama sürecini somut cisimden yüzeye, çizgiye ve noktaya doğru kademelendirmiş, *Almagest* şerhinde özellikle trigonometrik problemler üzerinde durmuş ve astrolojinin geçersizliğini ispatlayan iki risale ile astronomiyi astrolojiden ayırmıştır (GAS V, 295–296; VI, 195–196; VII, 27). Buna karşılık simya alanındaki *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* risalesine bakıldığında, Sezgin'in tespitiyle İslam öncesi son yüzyıllardaki ve İslâmî dönemdeki (Câbir sonrası) muazzam kimya gelişiminden fazla haberdar olmadığı ve simyayı daha çok metal dönüşümü olarak anladığı görülür (GAS IV, 30, 322–324).",
+    "Matematik ve astronomi meselelerini de felsefî ve epistemolojik bir düzlemde ele almıştır. Matematik nesnelerinin maddeden bağımsızlığının özsel değil yalnızca zihnî olduğunu savunmuş, geometride soyutlama sürecini somut cisimden yüzeye, çizgiye ve noktaya doğru kademelendirmiş, *Almagest* şerhinde özellikle trigonometrik problemler üzerinde durmuş ve astrolojinin geçersizliğini ispatlayan iki risale ile astronomiyi astrolojiden ayırmıştır (GAS V, 295–296; VI, 195–196; VII, 27). Buna karşılık simya alanındaki *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* risalesine bakıldığında, Sezgin'in tespitiyle İslam öncesi son yüzyıllardaki ve İslâmî dönemdeki (Câbir sonrası) muazzam kimya gelişiminden fazla haberdar olmadığı ve simyayı daha çok metal dönüşümü olarak anladığı görülür (GAS IV, TR 29, 288–289).",
     "Dil felsefesi ve edebiyat kuramında ise, 320/932 sonrası Bağdat'ta Ebû Bişr Mettâ b. Yûnus ile Ebû Sa‘îd es-Sîrâfî arasında alevlenen mantık–dilbilgisi polemiğinde her iki disiplinin gerekliliğini kavrayan uzlaştırıcı ve kurucu bir konum almıştır (GAS IX, 229–230). *K. el-Hurûf* ve *el-Elfâzu'l-müsta‘mele fi'l-mantık*'ta Arapça edatları mantıksal temelde beş grupta tasnif edip farklı halkların (Yunan, Hint, Pers, Suriyeli, Soğd) dil özelliklerini incelemiş; *K. eş-Şi‘r*'de ise Aristoteles'in *Poetika*'sında henüz bulunmayan *muhâkât* ve *tahyîl* kavramlarını birleştirerek Arap-İslam felsefî poetikasının kuramsal çekirdeğini oluşturmuştur (GAS IX, 234–235; XVI, 60–62)."
   ],
   "katkilar": [
@@ -224,13 +224,13 @@
       "baslik": "Simya Savunusu, Zooloji, Meteoroloji ve Siyaset/Tarih Etkisi",
       "alt_baslik": "Simyanın gerekliliğini savunan risale, hayvan organları risalesi ve kayıp Meteoroloji şerhi yazdı; el-Medînetü'l-fâdıla ile el-Mes‘ûdî'ye kaynak oldu.",
       "alan": "Simya, Zooloji, Meteoroloji & Felsefe",
-      "metin": "Simya alanında kaleme aldığı *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* risalesinde, Yunan yorumcuların Aristoteles veya Theophrastos'a izafe ettiği sözde metaller yazısına dayanarak simyanın (özellikle metal dönüşümünün) imkân ve gerekliliğini savunmuştur. Zoolojide *R. fî A‘dâ'i'l-hayevân ve ef‘âlihâ ve kuvvetihâ* adlı hayvanların organları, işlevleri ve güçleri üzerine bir risale bırakmış; meteorolojide ise Aristoteles'in *el-Âsâru'l-‘ulviyye*'sine bir şerh yazmıştır (el-Kıftî, *Hukemâ*, 279). Ayrıca Platon'un *Nomoi* (*Yasalar*) eserinin uzunca bir özet/alıntısını korumuştur. Siyaset felsefesindeki *el-Medînetü'l-fâdıla* eseri ise çağdaşı tarihçi [[el-mesudi|el-Mes‘ûdî]]'nin kaynaklarından biri olmuş; psikoloji alanındaki görüşleri (*Liber de sensu et sensato* dahil) Batı'da Albertus Magnus'u etkilemiştir. Sezgin'in tespitine göre risalenin Berlin 4178 (536b-537a) ve Leiden Or. 1002/8 (69a-70b) nüshaları vardır; İbn Ebî Usaybi'a (II, 139) bu yazıyı bilmektedir ve el-Fârâbî'nin \"şınâ'atü kîmiyâ\" terimiyle özellikle metal dönüşümünü kastettiği izlenimi edinilmektedir (GAS IV, 288–289).",
+      "metin": "Simya alanında kaleme aldığı *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* risalesinde, Yunan yorumcuların Aristoteles veya Theophrastos'a izafe ettiği sözde metaller yazısına dayanarak simyanın (özellikle metal dönüşümünün) imkân ve gerekliliğini savunmuştur. Zoolojide *R. fî A‘dâ'i'l-hayevân ve ef‘âlihâ ve kuvvetihâ* adlı hayvanların organları, işlevleri ve güçleri üzerine bir risale bırakmış; meteorolojide ise Aristoteles'in *el-Âsâru'l-‘ulviyye*'sine bir şerh yazmıştır (el-Kıftî, *Hukemâ*, 279). Ayrıca Platon'un *Nomoi* (*Yasalar*) eserinin uzunca bir özet/alıntısını korumuştur. Siyaset felsefesindeki *el-Medînetü'l-fâdıla* eseri ise çağdaşı tarihçi [[el-mesudi|el-Mes‘ûdî]]'nin kaynaklarından biri olmuş; psikoloji alanındaki görüşleri (*Liber de sensu et sensato* dahil) Batı'da Albertus Magnus'u etkilemiştir.",
       "dayanak_turu": "el-Fârâbî'nin Metni & İkincil İnceleme",
       "dayanak": "*R. fî Vücûbi sınâ‘ati'l-kîmiyâ'* (Berlin 4178; Leiden Or. 1002/8; A. Sayılı neşir ve trc., *Belleten* 15/1951/65–79; E. Wiedemann 1907, 1922); *R. fî A‘dâ'i'l-hayevân* (Taşkent 1913); el-Kıftî (*Hukemâ*, 279); D. M. Dunlop & S. M. Stern (Aligarh 1960); A. Cortabarria (1952) & H. Gätje (1964).",
       "onculler": "Simya risalesi sözde-Aristoteles/Theophrastos metaller yazısına dayanır; ancak [[cabir-b-hayyan|Câbir b. Hayyân]]'ın kurduğu deneysel ve uygulamalı kimya geleneğinin çok gerisinde bir çerçeve çizer. Meteoroloji şerhi ise [[huneyn-b-ishak|Huneyn b. İshâk]]'ın *Cevâmi‘* derlemesinden sonra gelen erken Aristoteles şerhlerindendir.",
       "ihtiyat_kaydi": "Fuat Sezgin, yalnızca *R. fî Vücûbi sınâ‘ati'l-kîmiyâ'*ya bakılacak olursa el-Fârâbî'nin İslam öncesi son yüzyıllardaki ve İslâmî dönemdeki simya gelişimi hakkında fazla bilgiye sahip olmadığı izleniminin edinildiğini vurgular. Haydarabad Âsafiyye'deki iki simya eseri adaş Ebû Abdullâh el-Fârâbî'ye aittir.",
       "sonraki_etki": "*R. fî Vücûbi sınâ‘ati'l-kîmiyâ'*, İbn Bâcce (Hacı Halife II, 1527–1528 aktarımı) ve Abdüllatîf el-Bağdâdî (*R. Mücâdeleti'l-hakîmeyn*, Bursa Hüs. Çelebi 823) tarafından kullanılmıştır. *el-Medînetü'l-fâdıla* [[el-mesudi|el-Mes‘ûdî]]'ye kaynaklık etmiş, psikoloji doktrinleri ise 13. yüzyılda Albertus Magnus'un eserlerine yansımıştır.",
-      "gas": "GAS I, 334; III, 378; IV, 30, 288–289; VI, 49 dn. 2; VII, 60, 214"
+      "gas": "GAS I, 334; III, 378; IV, TR 29, 288–289; VI, 49 dn. 2; VII, 60, 215"
     }
   ],
   "kuramsal_kopus": [
@@ -238,35 +238,35 @@
       "konu": "Tıbbın Epistemolojik Statüsü",
       "oncul": "Antik/İskenderiye geleneği: Tıbbın teorik ve pratik ikiye ayrılması; klinik ağırlık",
       "katki": "Tıbbı yedi sistematik kısma ayırarak kuramsal-felsefî bir bilim tanımı içinde temellendirdi",
-      "modern": "Maimonides üzerinden Batı tıbbını etkiledi; İbn Sînâ (el-Kânûn) teorik abartıyı dengeledi",
+      "sonraki": "Maimonides üzerinden Batı tıbbını etkiledi; İbn Sînâ (el-Kânûn) teorik abartıyı dengeledi",
       "gas": "GAS III, 10–11, 298–300"
     },
     {
       "konu": "Galen – Aristoteles Polemiği",
       "oncul": "Galen'in Aristoteles'i anatomik ve mantıksal konularda sert eleştirisi",
       "katki": "Terminoloji farkı (sebîl/sinir), Hipokrat çifte standardı, otopsi sınırı ve mantık hakemliğiyle Aristoteles savunusu",
-      "modern": "Maimonides ve İbn Rüşd'ün (Averroes contra Galenum) Galen tenkitlerine zemin hazırladı",
+      "sonraki": "Maimonides ve İbn Rüşd'ün (Averroes contra Galenum) Galen tenkitlerine zemin hazırladı",
       "gas": "GAS III, 78, 108, 299–300"
     },
     {
       "konu": "Bilimler Tasnifi & Kozmoloji",
       "oncul": "Câbir b. Hayyân (K. el-Hudûd): Botanik/ziraat bağımsız değil; On Akıl dizgesi yok",
       "katki": "İhsâ'ü'l-‘ulûm'da dilbilimini başa, botanik ve zoolojiyi doğa bilimlerine yerleştirdi; ilk kez On Akıl dizgesini kurdu",
-      "modern": "İhvânü's-Safâ, el-Hârizmî, İbn Fürey‘ûn; İbn Sînâ sonrası bütün Arap-İslam felsefî kozmolojileri",
+      "sonraki": "İhvânü's-Safâ, el-Hârizmî, İbn Fürey‘ûn; İbn Sînâ sonrası bütün Arap-İslam felsefî kozmolojileri",
       "gas": "GAS I, 384–385; III, 343; IV, 227–228, 285"
     },
     {
       "konu": "Dilbilgisi ve Mantık Sentezi",
       "oncul": "Mettâ b. Yûnus – es-Sîrâfî polemiğinde mantık ile nahvin keskin kutuplaşması",
       "katki": "Her iki disiplini uzlaştırdı; Arapça edatları beş grupta sınıflandırıp dilin kökenini ve halkların dillerini inceledi",
-      "modern": "İbnü's-Serrâc (K. el-Usûli'l-kebîr) ile Arap nahvinde yeni dönem; Yahyâ b. Adî ve Ebû Süleymân el-Mantıkî",
+      "sonraki": "İbnü's-Serrâc (K. el-Usûli'l-kebîr) ile Arap nahvinde yeni dönem; Yahyâ b. Adî ve Ebû Süleymân el-Mantıkî",
       "gas": "GAS IX, 31, 83, 229–235"
     },
     {
       "konu": "Poetika ve Hayal Kuramı",
       "oncul": "Aristoteles'in Poetika'sı: Muhâkât (mimesis) var, tahyîl (phantasia) ile birleşimi henüz yok",
       "katki": "K. eş-Şi‘r'de muhâkât ve tahyîl kavramlarını ilk kez bir araya getirerek felsefî şiir kuramını inşa etti",
-      "modern": "İbn Sînâ, İbn Rüşd, Hâzim el-Kartâcennî ve İslam estetiği / mantıksal poetika geleneği",
+      "sonraki": "İbn Sînâ, İbn Rüşd, Hâzim el-Kartâcennî ve İslam estetiği / mantıksal poetika geleneği",
       "gas": "GAS XVI, 60–62"
     }
   ],
@@ -387,7 +387,7 @@
       "kategori": "oncul",
       "alan": "Bilimler Tasnifi & Simya",
       "ozet": "Bilimler tasnifi ve On Akıl kozmolojisinde Câbir'den keskin biçimde ayrılır; simyada Câbir'in kurduğu deneysel geleneğin gerisinde kalarak metal dönüşümüne odaklanmıştır.",
-      "gas": "GAS IV, 30, 252–255, 318–319, 322–324"
+      "gas": "GAS IV, TR 29, 227–228, 285, 288–289"
     },
     {
       "hedef": "el-kindi",
@@ -420,7 +420,7 @@
       "hedef": "metta-b-yunus",
       "ad": "Ebû Bişr Mettâ b. Yûnus",
       "tur": "Çağdaş & Bağlam",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Mantık, Dil & Poetika",
       "ozet": "Aristoteles'in Poetika'sını Arapçaya çevirdi; 320/932 sonrası es-Sîrâfî ile yaptığı münazara el-Fârâbî'nin mantık–dilbilgisi sentezine zemin oluşturdu.",
       "gas": "GAS IX, 229, 235; XVI, XXIII"
@@ -429,7 +429,7 @@
       "hedef": "es-sirafi",
       "ad": "Ebû Sa‘îd es-Sîrâfî",
       "tur": "Çağdaş & Bağlam",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Dilbilgisi & Mantık",
       "ozet": "Mettâ b. Yûnus ile yaptığı ünlü mantık–dilbilgisi münazarası el-Fârâbî'nin iki disiplini uzlaştırma çabasına arka plan teşkil etti.",
       "gas": "GAS IX, 229, 235"
@@ -546,7 +546,7 @@
       "hedef": "arib-b-sad-el-kurtubi",
       "ad": "Arîb b. Sa‘d el-Kurtubî",
       "tur": "Yanlış Atıf Tashihi",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Tıp",
       "ozet": "K. Halku'l-cenîn ve tedbîrü'l-habâlâ eserinden bir kısım Oxford Bodl. Marsh. 215 yazmasında yanlışlıkla el-Fârâbî'ye atfedilmiş, Dr. Ursula Weisser tarafından düzeltilmiştir.",
       "gas": "GAS VII, 386"
@@ -676,7 +676,7 @@
         "Leiden, Or. 1002/8 (vr. 69a–70b; Voorh. 401)"
       ],
       "nesir_tercume": "Türkçe trc. ile nşr. Aydın Sayılı, Belleten 15/1951/65–79; Alm. trc. E. Wiedemann, Journal für praktische Chemie N.F. 76/1907/115–122 ve Abh. z. Gesch. d. Nat.wiss. u. d. Med. 5/1922/27",
-      "gas": "GAS IV, 30, 288–289"
+      "gas": "GAS IV, TR 29, 288–289"
     },
     {
       "no": 10,
@@ -808,7 +808,7 @@
       "ozet": "Aristoteles'in el-Âsâru'l-‘ulviyye (Meteorologica) eseri üzerine yazdığı şerh; İbnü'l-Kıftî (Hukemâ, 279) tarafından zikredilir.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 214"
+      "gas": "GAS VII, 215"
     },
     {
       "no": 19,
@@ -1002,7 +1002,7 @@
         "Oxford, Bodleiana, Marsh. 215 (vr. 2b–33b)"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VII, 385"
+      "gas": "GAS VII, 386"
     }
   ],
   "nusha_dagilimi": [
@@ -1366,7 +1366,7 @@
       "baslik": "el-Fârâbî'nin Simya Bilgisi Üzerine Sezgin Değerlendirmesi",
       "tur": "İhtiyat Kaydı",
       "ozet": "Sezgin, R. fî Vücûbi sınâ‘ati'l-kîmiyâ'ya bakıldığında el-Fârâbî'nin Câbir b. Hayyân ve İslam dönemi kimya gelişiminden fazla haberdar olmadığı ve kimyayı esasen metal dönüşümü olarak anladığı izleniminin doğduğunu belirtir.",
-      "gas": "GAS IV, 30, 322–324"
+      "gas": "GAS IV, TR 29, 288–289"
     },
     {
       "baslik": "İbn Sînâ'nın Teorik Tıp Eleştirisi",
@@ -1455,7 +1455,7 @@
       "icerik": "M. Steinschneider, Al-Farabi (Alpharabius) (St. Petersburg 1869) künyesi."
     },
     {
-      "gas": "IV, 30",
+      "gas": "IV, TR 29",
       "bolum": "Simya Giriş",
       "icerik": "Câbir'den bir asır sonra el-Fârâbî'nin simyadan özellikle metal dönüşümünü anlaması."
     },
@@ -1577,103 +1577,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "İhsâ'ü'l-‘ulûm; el-Mes‘ûdî ve el-Medînetü'l-fâdıla"
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "2 Ana Madde (298–300, 378), 7 kısımlı tıp, Galen tenkidi"
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Botanik",
       "durum": "ana",
       "ozet": "Ana Simya Maddesi (288–289), On Akıl, botanik tasnifi"
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (295–296), Öklid I–V şerhi + Cilt III Eki (413)"
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (195–196), Şerhu'l-Mecistî, astroloji reddiyeleri"
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Astroloji tartışmaları, Platon Nomoi, Meteoroloji şerhi, Arîb tashihi"
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok (yalnızca adaş el-Fârâbî el-Luğavî & Yahyâ b. Ahmed)"
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
       "durum": "ana",
       "ozet": "Ana Dil Felsefesi Maddesi (233–235), İbnü's-Serrâc, Yahyâ b. Adî"
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
       "durum": "var",
       "ozet": "ez-Zerkâlî maddesinde Steinschneider Al-Farabi atfı (310)"
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana Edebiyat Kuramı Maddesi (59–64) + Cilt III, V, VI, IX Ekleri"
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "Ebû Hayyân et-Tevhîdî (175) & XVI–XVII dizinleri"

@@ -418,7 +418,7 @@
     "ad": "Benû Mûsâ (Muhammed, Ahmed, Hasan b. Mûsâ)",
     "alan": "Matematik & Mekanik",
     "sorgu": "benu musa|banu musa|evladu musa|muhammed b\\. musa b\\. sakir|ahmed b\\. musa b\\. sakir",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 61,
@@ -426,7 +426,7 @@
     "ad": "Ebü'l-Vefâ el-Bûzcânî",
     "alan": "Matematik & Trigonometri",
     "sorgu": "buzcani|ebu.?l-vefa|abul-wafa",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 62,
@@ -434,7 +434,7 @@
     "ad": "el-Kerecî (Ebû Bekr Muhammed b. el-Hasan)",
     "alan": "Matematik & Cebir",
     "sorgu": "kereci|karaji|kerhi",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 63,
@@ -442,7 +442,7 @@
     "ad": "Ebû Kâmil Şücâ‘ b. Eslem",
     "alan": "Matematik & Cebir",
     "sorgu": "ebu kamil|abu kamil|suca b\\. eslem",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 64,
@@ -450,7 +450,7 @@
     "ad": "İbrâhîm b. Sinân b. Sâbit",
     "alan": "Matematik & Geometri",
     "sorgu": "ibrahim b\\. sinan",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 65,
@@ -458,7 +458,7 @@
     "ad": "Ebû Sehl Veycen b. Rüstem el-Kûhî",
     "alan": "Matematik & Geometri",
     "sorgu": "el-kuhi|el-quhi|veycen b\\. rustem",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 66,
@@ -466,7 +466,7 @@
     "ad": "el-Mâhânî (Ebû Abdillâh Muhammed b. Îsâ)",
     "alan": "Matematik & Astronomi",
     "sorgu": "mahani",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 67,
@@ -474,7 +474,7 @@
     "ad": "en-Neyrîzî (Ebü'l-Abbâs el-Fadl b. Hâtim)",
     "alan": "Matematik & Astronomi",
     "sorgu": "neyrizi|nairizi|anarit",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 68,
@@ -482,7 +482,7 @@
     "ad": "Ebû Ca‘fer el-Hâzin",
     "alan": "Matematik & Astronomi",
     "sorgu": "ebu cafer el-hazin|el-hazin",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 69,
@@ -490,7 +490,7 @@
     "ad": "Ebû Nasr Mansûr b. Alî b. Irâk",
     "alan": "Matematik & Trigonometri",
     "sorgu": "ibn irak|mansur b\\. ali b\\. irak|ebu nasr mansur",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 70,
@@ -498,7 +498,7 @@
     "ad": "Ebû Mahmûd Hâmid b. el-Hıdr el-Hucendî",
     "alan": "Astronomi & Trigonometri",
     "sorgu": "hucendi|khujandi",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 71,
@@ -506,7 +506,7 @@
     "ad": "Ömer Hayyâm",
     "alan": "Matematik & Cebir",
     "sorgu": "hayyam|khayyam|omer b\\. ibrahim el-hayyam",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 72,
@@ -522,7 +522,7 @@
     "ad": "el-Battânî",
     "alan": "Astronomi & Trigonometri",
     "sorgu": "battani|bettani|albategnius",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 74,
@@ -530,7 +530,7 @@
     "ad": "Ebû Ma‘şer el-Belhî",
     "alan": "Astroloji & Astronomi",
     "sorgu": "ebu maser|albumasar",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 75,
@@ -538,7 +538,7 @@
     "ad": "Muhammed b. Ömer b. el-Ferruhân",
     "alan": "Astronomi & Astroloji",
     "sorgu": "muhammed b\\. (?:omer|umer) b\\. el-ferruhan|ferruhan",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 76,
@@ -546,7 +546,7 @@
     "ad": "Abdurrahmân es-Sûfî",
     "alan": "Astronomi & Yıldız Katalogları",
     "sorgu": "abdurrahman es-sufi|es-sufi|azophi",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 77,
@@ -554,7 +554,7 @@
     "ad": "İbn Yûnus (Ebü'l-Hasen Alî b. Abdirrahmân)",
     "alan": "Astronomi & Trigonometri",
     "sorgu": "ibn yunus",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 78,
@@ -562,7 +562,7 @@
     "ad": "İbnü'z-Zerkâlî (ez-Zerkâlî)",
     "alan": "Astronomi & Aletler",
     "sorgu": "zerkali|zarqali|arzachel",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 79,
@@ -570,7 +570,7 @@
     "ad": "Mâşâallâh b. Eserî",
     "alan": "Astronomi & Astroloji",
     "sorgu": "masaallah|messahala",
-    "durum": "bekliyor"
+    "durum": "tamamlandi"
   },
   {
     "sira": 80,
@@ -682,7 +682,7 @@
     "ad": "el-Ceyhânî",
     "alan": "Coğrafya",
     "sorgu": "ceyhani",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 94,
@@ -690,7 +690,7 @@
     "ad": "Ebû İshâk el-İstahrî",
     "alan": "Coğrafya & Haritacılık",
     "sorgu": "istahri",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 95,
@@ -698,7 +698,7 @@
     "ad": "İbn Havkal",
     "alan": "Coğrafya & Haritacılık",
     "sorgu": "ibn havkal|havkal",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 96,
@@ -706,7 +706,7 @@
     "ad": "el-Makdisî (el-Mukaddesî)",
     "alan": "Coğrafya & Beşerî Coğrafya",
     "sorgu": "el-makdisi|mukaddesi",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 97,
@@ -714,7 +714,7 @@
     "ad": "eş-Şerîf el-İdrîsî",
     "alan": "Coğrafya & Haritacılık",
     "sorgu": "el-idrisi|idrisi",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 98,
@@ -722,7 +722,7 @@
     "ad": "İbn Rüste",
     "alan": "Matematiksel & Beşerî Coğrafya",
     "sorgu": "ibn ruste|ruste",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 99,
@@ -730,7 +730,7 @@
     "ad": "el-Ya‘kûbî",
     "alan": "Coğrafya & Tarih",
     "sorgu": "el-yakubi|yakubi",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   },
   {
     "sira": 100,
@@ -738,6 +738,6 @@
     "ad": "Sührâb (İbn Serâbiyûn)",
     "alan": "Matematiksel Coğrafya & Haritacılık",
     "sorgu": "suhrab|ibn serabiyun",
-    "durum": "tamamlandi"
+    "durum": "bekliyor"
   }
 ]

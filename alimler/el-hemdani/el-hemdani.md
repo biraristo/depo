@@ -34,11 +34,11 @@ Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulunduktan sonra memleketine döndü. Yemen’in yer adları, dağları ve yerleşimleri onun metinlerinde hem coğrafya hem de soy bilgisi için tanıktır. Kaynaklar kendisini İbnü’l-Hâik ve İbn Ebi’d-Dümeyne adlarıyla da anar. (GAS XIV, 197–198)
+San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulunduktan sonra memleketine döndü. Yemen’in yer adları, dağları ve yerleşimleri onun metinlerinde hem coğrafya hem de soy bilgisi için tanıktır. Kaynaklar kendisini İbnü’l-Hâik ve İbn Ebi’d-Dümeyne adlarıyla da anar. (GAS XIV, TR s. 180, PDF s. 196)
 
 ## Coğrafya ve seyahatler
 
@@ -48,7 +48,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Bölge** Yemen
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Not** Biyografik kayıtta belirtilir.
 
@@ -58,7 +58,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Bölge** Yemen
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Not** Biyografik kayıtta belirtilir.
 
@@ -72,7 +72,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Dönem** 4./10. yüzyıl
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Şehir** Reyde
 
@@ -82,7 +82,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Dönem** 4./10. yüzyıl
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Şehir** Mekke
 
@@ -92,7 +92,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Dönem** 4./10. yüzyıl
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 ### Seyahat rotası
 
@@ -104,7 +104,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Sıra** 2
 
@@ -114,7 +114,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Sıra** 3
 
@@ -124,7 +124,7 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 **Sıra** 4
 
@@ -134,21 +134,21 @@ San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulu
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS VII, 163–164 / GAS XIV, 197–198
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196
 
 ## İlmî şahsiyeti
 
-Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir. Yarımadanın her bölgesi aynı yoğunlukta belgelenmez. (GAS XIV, 198–199)
+Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir. Yarımadanın her bölgesi aynı yoğunlukta belgelenmez. (GAS XIV, TR s. 181, PDF s. 197)
 
-On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler. On cildin her biri günümüze ulaşmış değildir. (GAS XIV, 202–203)
+On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler. On cildin her biri günümüze ulaşmış değildir. (GAS XIV, TR s. 184, PDF s. 200)
 
-Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır. Bölge tasviri takvimdeki mevsim adlarına körü körüne bağlı kalmaz. Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir. (GAS VII, 271–273)
+Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır. Bölge tasviri takvimdeki mevsim adlarına körü körüne bağlı kalmaz. Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir. (GAS VII, TR s. 237, PDF s. 257)
 
-Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler. Yunan, Hint ve Arap cetvellerinin adlarını kaydetmesi metni hesap tarihi için de kaynak yapar. Eksik yazma bütün kitabın kapsamını göstermeye yetmez. (GAS VII, 163–164)
+Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler. Yunan, Hint ve Arap cetvellerinin adlarını kaydetmesi metni hesap tarihi için de kaynak yapar. Eksik yazma bütün kitabın kapsamını göstermeye yetmez. (GAS VII, TR s. 143, PDF s. 163)
 
-Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir. Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir. (GAS X, 150–152)
+Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir. Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir. (GAS X, PDF s. 168)
 
-Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı. Yarımadanın kuzeyindeki kabilelerin dağılımı ve hareketleri hakkında da bilgi aktardı. Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır. (GAS XIV, 198–199)
+Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı. Yarımadanın kuzeyindeki kabilelerin dağılımı ve hareketleri hakkında da bilgi aktardı. Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır. (GAS XIV, TR s. 181, PDF s. 197)
 
 ## Öne çıkan katkılar
 
@@ -158,7 +158,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.
 
-**GAS atfı** GAS XIV, 198–199
+**GAS atfı** GAS XIV, TR s. 181, PDF s. 197
 
 ### Güney Arabistan tarihi ve soy bilgisi
 
@@ -166,7 +166,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.
 
-**GAS atfı** GAS XIV, 202–203
+**GAS atfı** GAS XIV, TR s. 184, PDF s. 200
 
 ## Bilim tarihine katkıları
 
@@ -180,7 +180,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, 198–199 — Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.
+**Dayanak** GAS XIV, TR s. 181, PDF s. 197 — Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.
 
 **Öncüller** Matematiksel coğrafya ve yerel yer adı geleneği.
 
@@ -188,7 +188,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Sonraki etki ve tanıklar** Sprenger ve Forrer eserin coğrafî malzemesini incelemiştir.
 
-**GAS atfı** GAS XIV, 198–199
+**GAS atfı** GAS XIV, TR s. 181, PDF s. 197
 
 ### 2. Güney Arabistan tarihi ve soy bilgisi
 
@@ -200,7 +200,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, 202–203 — On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.
+**Dayanak** GAS XIV, TR s. 184, PDF s. 200 — On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.
 
 **Öncüller** Yemen’in yerel tarih ve nesep gelenekleri.
 
@@ -208,7 +208,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Sonraki etki ve tanıklar** Berlin yazması ilk iki kitap için belirleyici bir tanıktır.
 
-**GAS atfı** GAS XIV, 202–203
+**GAS atfı** GAS XIV, TR s. 184, PDF s. 200
 
 ### 3. Yemen dağlarında yerel hava gözlemleri
 
@@ -220,7 +220,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, 271–273 — Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır.
+**Dayanak** GAS VII, TR s. 237, PDF s. 257 — Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır.
 
 **Öncüller** Envâ takvimleri ve yerel hava bilgisi.
 
@@ -228,7 +228,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Sonraki etki ve tanıklar** Wiedemann bu tabiat tasvirlerini çevirmiştir.
 
-**GAS atfı** GAS VII, 271–273
+**GAS atfı** GAS VII, TR s. 237, PDF s. 257
 
 ### 4. Astronomi ve astroloji kaynaklarının karşılaştırılması
 
@@ -240,7 +240,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VII, 163–164 — Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler.
+**Dayanak** GAS VII, TR s. 143, PDF s. 163 — Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler.
 
 **Öncüller** Dorotheos, Batlamyus, Hint ve Şâh zîcleri.
 
@@ -248,7 +248,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Sonraki etki ve tanıklar** Ebü Mervân el-İsticcî eseri kaynak olarak kullanır.
 
-**GAS atfı** GAS VII, 163–164
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163
 
 ### 5. Boylamların başlangıcında doğu geleneği
 
@@ -260,7 +260,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS X, 150–152 — Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir.
+**Dayanak** GAS X, PDF s. 168 — Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir.
 
 **Öncüller** Doğu ve batı başlangıçlarına dayanan koordinat sistemleri.
 
@@ -268,7 +268,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Sonraki etki ve tanıklar** Sezgin aynı dönemde Kummî’nin de doğu geleneğine uyduğunu gösterir.
 
-**GAS atfı** GAS X, 150–152
+**GAS atfı** GAS X, PDF s. 168
 
 ### 6. Yemen etnografyası ve kabilelerin dağılımı
 
@@ -280,7 +280,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, 198–199 — Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı.
+**Dayanak** GAS XIV, TR s. 181, PDF s. 197 — Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı.
 
 **Öncüller** Arabistan üzerine çalışan filologların yer adı ve kabile rivayetleri.
 
@@ -288,7 +288,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Sonraki etki ve tanıklar** Sprenger’in 1864’teki değerlendirmesiyle başlayan incelemelerde kitabın Yemen’e dair bölümleri öne çıkmıştır.
 
-**GAS atfı** GAS XIV, 198–199
+**GAS atfı** GAS XIV, TR s. 181, PDF s. 197
 
 ## Haritalar ve belgeler
 
@@ -300,7 +300,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS XIV, 203–204
+**GAS atfı** GAS XIV, TR s. 185, PDF s. 201
 
 ## İlmî ilişkiler
 
@@ -316,7 +316,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Hemdânî, [[habes-el-hasib|Habeş]]’in yer tayinleri hakkında iki iktibas aktarır.
 
-**GAS atfı** GAS XIII, 245–246
+**GAS atfı** GAS XIII, TR s. 235, PDF s. 249
 
 ## Eserler
 
@@ -332,7 +332,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Nüshalar** İstanbul, Köprülü 1067 · Ankara, Saip 473 · Berlin 6059 · Paris 5822 · Leiden 1968
 
-**GAS atfı** GAS XIV, 203–204
+**GAS atfı** GAS XIV, TR s. 185, PDF s. 201
 
 ### 2. el-İklîl
 
@@ -346,7 +346,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Nüshalar** İstanbul, Ali Emiri 2384 · İstanbul Univ. Ktp., A.Y. 3488 · Berlin 6061 · Londra, Brit. Libr., Or. 1382 · Paris 6056 · Berlin 9377 · Paris 6057
 
-**GAS atfı** GAS XIV, 203–204
+**GAS atfı** GAS XIV, TR s. 185, PDF s. 201
 
 ### 3. el-Mesâlik ve’l-memâlik
 
@@ -358,7 +358,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** [^1] Coğrafya konulu baş eseri K. el-Mesâlik ve'l-memâlik ne yazık ki henüz gün yüzüne çıkmadı.
 
-**GAS atfı** GAS VII, 271–273
+**GAS atfı** GAS VII, TR s. 237, PDF s. 257
 
 ### 4. el-Cevhereteyn
 
@@ -370,7 +370,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** i'l-'atîkateyni'l-mâ'iyeteyn min'eş-şafrâ' ve'l-beydâ' kitabı için bkz. Mineraloji - Jeoloji bölümü
 
-**GAS atfı** GAS XIV, 204–206
+**GAS atfı** GAS XIV, TR s. 186, PDF s. 202
 
 ### 5. Serâirü’l-hikme
 
@@ -382,7 +382,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** 1. - Serâ'irü'l-hikme muhtemelen hem astronomiyi hem astrolojiyi konu ediyor. K. el-Cevhereteyn'in altıncı bölümünde müellif tarafından (ed. Chr. Toll, Uppsala 1968, 106 vr.) Aristoteles'in nesnelerin var oluşuna ve yok oluşuna ilişkin görüşüne reddiye bağlamında alıntılanıyor; Ebû Mervân el-Isticcî'nin K. et-Tesyîrât adlı eserinin kaynakları arasında bulunuyor (bkz. aş., s. 196). Müellif Dorotheos'a, Ptolemaios'a, Valens'e, Hermes'e, Hipparchus'a, Siddhanta'ya, ez-Zîcü'-mümtehan'e, Zîc Ercebhed' e (Âryabhaṭa), Zîc Şehriyâr'a, Sim'ân b. Seyyâr el-Kâbuli'ye, Ḫâlid b. ʿAbdülmelik el-Merverrûzî'ye, Ebû Maʿşer'e, Zîcü'ş-Şâh'a, Mâşâ'llâh'a, el-Ḫârizmî'ye, Süleymân b. ʿIşme'ye (GAS VI, 170) göndermede bulunuyor. Bazı yerleri eksik olan yazma el-Hemdânî'nin İklîl adlı eserinin iki cildini neşretmiş olan Muḥammed el-Hivâlî tarafi ndan Şan'a'da keşfedildi (bkz. onun I. cilt için yazdığı önsöz, Kahire, 1963, s. 61-62; O. Löfgren, EI, III, 124, 125). Bunun bir fotoğrafi Kahire, Ma hedü'l-Mahṭûṭât (65 vr., h. 1071); yazı şu bölümlerden oluşuyor:
 
-**GAS atfı** GAS VII, 163–164
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163
 
 ### 6. Kitâbü’l-Kuvâ
 
@@ -394,7 +394,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** 2. - Bizzat verdiği bilgiye göre K. el-Kuvâ başlıklı eserinde gezegenlerin dünyadaki sıcaklığa nasıl etki ettiğini açıklıyor (bkz. yk., s. 165).
 
-**GAS atfı** GAS VII, 273–274
+**GAS atfı** GAS VII, TR s. 238, PDF s. 258
 
 ### 7. el-Kasîdetü’d-dâmiga fî fazli Kahtân
 
@@ -406,7 +406,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS II, 649–650
+**GAS atfı** GAS II, TR s. 637, PDF s. 653
 
 ### 8. Kasîdetü’l-câr
 
@@ -418,7 +418,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS II, 649–650
+**GAS atfı** GAS II, TR s. 637, PDF s. 653
 
 ### 9. ez-Zîc
 
@@ -430,7 +430,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS VII, 163–164
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163
 
 ## Yazma nüshaların dağılımı
 
@@ -466,7 +466,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Yarımadanın her bölgesi aynı yoğunlukta belgelenmez.
 
-**GAS atfı** GAS XIV, 198–199
+**GAS atfı** GAS XIV, TR s. 181, PDF s. 197
 
 ### Güney Arabistan tarihi ve soy bilgisi
 
@@ -474,7 +474,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** On cildin her biri günümüze ulaşmış değildir.
 
-**GAS atfı** GAS XIV, 202–203
+**GAS atfı** GAS XIV, TR s. 184, PDF s. 200
 
 ### Yemen dağlarında yerel hava gözlemleri
 
@@ -482,7 +482,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir.
 
-**GAS atfı** GAS VII, 271–273
+**GAS atfı** GAS VII, TR s. 237, PDF s. 257
 
 ### Astronomi ve astroloji kaynaklarının karşılaştırılması
 
@@ -490,7 +490,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Eksik yazma bütün kitabın kapsamını göstermeye yetmez.
 
-**GAS atfı** GAS VII, 163–164
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163
 
 ### Boylamların başlangıcında doğu geleneği
 
@@ -498,7 +498,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir.
 
-**GAS atfı** GAS X, 150–152
+**GAS atfı** GAS X, PDF s. 168
 
 ### Yemen etnografyası ve kabilelerin dağılımı
 
@@ -506,7 +506,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Açıklama** Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır.
 
-**GAS atfı** GAS XIV, 198–199
+**GAS atfı** GAS XIV, TR s. 181, PDF s. 197
 
 ## GAS’ta anılan kaynaklar
 
@@ -518,7 +518,7 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Bilgi** 2. - Bizzat verdiği bilgiye göre K. el-Kuvâ başlıklı eserinde gezegenlerin dünyadaki sıcaklığa nasıl etki ettiğini açıklıyor (bkz. yk., s. 165).
 
-**GAS atfı** GAS VII, 273–274
+**GAS atfı** GAS VII, TR s. 238, PDF s. 258
 
 **Eser** ez-Zîc
 
@@ -526,65 +526,65 @@ Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kulland
 
 **Bilgi** GAS bu başlığı müellifin eserleri arasında kaydeder.
 
-**GAS atfı** GAS VII, 163–164
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS XIV, 203–204
+**GAS atfı** GAS XIV, TR s. 185, PDF s. 201
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Sıfatü Cezîreti’l-Arab · el-İklîl
 
-**GAS atfı** GAS VII, 271–273
+**GAS atfı** GAS VII, TR s. 237, PDF s. 257
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-Mesâlik ve’l-memâlik · Yemen dağlarında yerel hava gözlemleri
 
-**GAS atfı** GAS XIV, 204–206
+**GAS atfı** GAS XIV, TR s. 186, PDF s. 202
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-Cevhereteyn
 
-**GAS atfı** GAS VII, 163–164
+**GAS atfı** GAS VII, TR s. 143, PDF s. 163
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Serâirü’l-hikme · ez-Zîc · Astronomi ve astroloji kaynaklarının karşılaştırılması
 
-**GAS atfı** GAS VII, 273–274
+**GAS atfı** GAS VII, TR s. 238, PDF s. 258
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Kitâbü’l-Kuvâ
 
-**GAS atfı** GAS II, 649–650
+**GAS atfı** GAS II, TR s. 637, PDF s. 653
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-Kasîdetü’d-dâmiga fî fazli Kahtân · Kasîdetü’l-câr
 
-**GAS atfı** GAS XIV, 198–199
+**GAS atfı** GAS XIV, TR s. 181, PDF s. 197
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Arabistan’ın bölgesel coğrafyası · Yemen etnografyası ve kabilelerin dağılımı
 
-**GAS atfı** GAS XIV, 202–203
+**GAS atfı** GAS XIV, TR s. 184, PDF s. 200
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Güney Arabistan tarihi ve soy bilgisi
 
-**GAS atfı** GAS X, 150–152
+**GAS atfı** GAS X, PDF s. 168
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Boylamların başlangıcında doğu geleneği
 
-**GAS atfı** GAS XIV, 197–198
+**GAS atfı** GAS XIV, TR s. 180, PDF s. 196
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

@@ -72,7 +72,7 @@
     "Matematiksel Coğrafya"
   ],
   "epigraf_ozet": "[[mesleme-el-mecriti|Ebü'l-Kâsım el-Mecrîtî]]'nin öğrencisi (GAS V, 335, 357; VI, 250), Endülüs'ün önde gelen hesap, geometri ve astronomi âlimi (GAS V, 356–357; VI, 250); Sindhind tarzındaki *ez-Zîcü'l-muhtasar*'ı (*Muhtasaru'z-Zîc*), en az iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye çevrilerek Batı'ya aktarılan *K. el-‘Amel bi'l-asturlâb*'ı ile tanınır ve *Me'mûn Coğrafyası* ile Batlamyus'un *Geographie*'sinin karıştırılmasına dair Endülüs'ten bilinen en eski tanıklığı sunar (GAS VI, 250; X, 133–134).",
-  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `ibnus-saffar` tarama dosyalarındaki metin ve dizin verilerine dayanmaktadır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında üç önemli kaynak ve temizlik hususu gözetilmiştir: (1) GAS II'de (s. 688–689 ve dizin satırları TR 729, 749, 757, 767, 773) geçen **Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr** ile zühd ve ibadete dair eserleri (*K. (Fedâ'il) el-müteheccidîn*, *[...] li'l-belâ'*, *K. et-Teselli ‘ani'd-dünyâ bi-te'mîli hayri'l-âhire*) asıl âlimimizle ilgisi olmayan bir adaş (homonim) olarak ayıklanıp `adas_uyarisi` bölümüne alınmıştır. (2) GAS V, 335'te hocası [[mesleme-el-mecriti|Ebü'l-Kâsım el-Mecrîtî]]'nin eserleri, GAS V, 356 ve GAS VI, 250'de ise aynı sayfada yer alan çağdaşı [[ibnus-semh|İbnü's-Semh]]'in eserleri ve dipnotları (*K. et-Tıbb* dâhil) geçmekte olup bunlar asıl âlime karıştırılmamıştır. (3) Ham tarama dosyasında `cilt_05 PDF=337` (GAS V, 357) metni *'ve orada 426/1035'te öldü'* cümlesiyle, `cilt_06 PDF=231` (GAS VI, 250) metni ise *'`Abdullâh b. Muḥammed b. Sa`d b. Muḥammed et-Tucîbî tarafından çıkarılmış bir özet,'* ibaresiyle sayfa sonunda kesilmekte ve sonraki PDF sayfaları (`GAS V, 357` devamı ile `GAS VI, 251`) tarama dosyasında yer almamaktadır. Bu kesintiler için dışarıdan tamamlama yapılmamış; yalnızca GAS V Dizin'deki (`TR 447 / PDF 467`) *Muhtasaru'z-Zîc (İbnü's-Saffâr) 357, 200* kaydı ile GAS X, 133 ve XI, 451'deki bilgiler özgün atıflarıyla aktarılmıştır.",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatının `ibnus-saffar` tarama dosyalarındaki metin ve dizin verilerine dayanmaktadır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. Külliyat taramasında üç önemli kaynak ve temizlik hususu gözetilmiştir: (1) GAS II'de (s. 688–689 [TR 673] ve dizin satırları TR 729, 749, 757, 767, 773) geçen **Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr** ile zühd ve ibadete dair eserleri (*K. (Fedâ'il) el-müteheccidîn*, *[...] li'l-belâ'*, *K. et-Teselli ‘ani'd-dünyâ bi-te'mîli hayri'l-âhire*) asıl âlimimizle ilgisi olmayan bir adaş (homonim) olarak ayıklanıp `adas_uyarisi` bölümüne alınmıştır. (2) GAS V, 335'te hocası [[mesleme-el-mecriti|Ebü'l-Kâsım el-Mecrîtî]]'nin eserleri, GAS V, 356 ve GAS VI, 250'de ise aynı sayfada yer alan çağdaşı [[ibnus-semh|İbnü's-Semh]]'in eserleri ve dipnotları (*K. et-Tıbb* dâhil) geçmekte olup bunlar asıl âlime karıştırılmamıştır. (3) Ham tarama dosyasında `cilt_05 PDF=337` (GAS V, 357) metni *'ve orada 426/1035'te öldü'* cümlesiyle, `cilt_06 PDF=231` (GAS VI, 250) metni ise *'`Abdullâh b. Muḥammed b. Sa`d b. Muḥammed et-Tucîbî tarafından çıkarılmış bir özet,'* ibaresiyle sayfa sonunda kesilmekte ve sonraki PDF sayfaları (`GAS V, 357` devamı ile `GAS VI, 251`) tarama dosyasında yer almamaktadır. Bu kesintiler için dışarıdan tamamlama yapılmamış; yalnızca GAS V Dizin'deki (`TR 447 / PDF 467`) *Muhtasaru'z-Zîc (İbnü's-Saffâr) 357, 200* kaydı ile GAS X, 133 ve XI, 451 [TR]'deki bilgiler özgün atıflarıyla aktarılmıştır.",
   "adas_uyarisi": [
     {
       "id": "yunus-b-abdullah-ibnus-saffar",
@@ -86,7 +86,7 @@
       "baslik": "Usturlap Yapımı ve Kullanımı Risalesi",
       "deger": "11 Yazma & 4 Dil (Ar./Lat./İsp./İbr.)",
       "ozet": "Sâ‘id el-Endelüsî tarafından özellikle övülen K. el-‘Amel bi'l-asturlâb, 25–53 bölüm arası farklı teliflerle 11 yazmada günümüze ulaşmış; en az iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye çevrilmiştir.",
-      "gas": "GAS VI, 250; X, 133; XI, 2"
+      "gas": "GAS VI, 250; X, 133; XI, TR 451"
     },
     {
       "baslik": "Sindhind Tarzında Muhtasar Zîc",
@@ -123,13 +123,13 @@
       "baslik": "Usturlap Yapımı ve Kullanımı: K. el-‘Amel bi'l-asturlâb",
       "alt_baslik": "Çoklu Telifleri, Arapça Yazma Geleneği ve Üç Dile Tercümesi",
       "alan": "Astronomi & Alet Yapımı (Usturlap)",
-      "metin": "İbnü's-Saffâr'ın en meşhur ve [[said-el-endelusi|Sâ‘id el-Endelüsî]] (*Tabakât*, s. 70) tarafından özellikle çok övülen eseri, usturlap yapımına ve kullanımına dair *K. el-‘Amel bi'l-asṭurlâb ve zikr âlâtihî ve eczâʾihî* (kısaca *K. el-‘Amel bi'l-usturlâb*) adlı kitaptır (GAS VI, 250; X, 133; XI, 2). GAS VI, 250'de kaydedildiği üzere eserin günümüze farklı telifleri ulaşmış olup bu teliflerin bölüm sayıları **25, 30, 42 ve 53** arasında değişmektedir. Kardeşi [[muhammed-ibnus-saffar|Muhammed]]'in tüm Endülüs'ün en iyi usturlap yapımcısı olması da (GAS VI, 250), aile ve çevre düzeyindeki bu ileri alet yapımı uzmanlığını teyit eder. Eser en az **iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye** tercüme edilmiştir (GAS X, 133).",
+      "metin": "İbnü's-Saffâr'ın en meşhur ve [[said-el-endelusi|Sâ‘id el-Endelüsî]] (*Tabakât*, s. 70) tarafından özellikle çok övülen eseri, usturlap yapımına ve kullanımına dair *K. el-‘Amel bi'l-asṭurlâb ve zikr âlâtihî ve eczâʾihî* (kısaca *K. el-‘Amel bi'l-usturlâb*) adlı kitaptır (GAS VI, 250; X, 133; XI, TR 451). GAS VI, 250'de kaydedildiği üzere eserin günümüze farklı telifleri ulaşmış olup bu teliflerin bölüm sayıları **25, 30, 42 ve 53** arasında değişmektedir. Kardeşi [[muhammed-ibnus-saffar|Muhammed]]'in tüm Endülüs'ün en iyi usturlap yapımcısı olması da (GAS VI, 250), aile ve çevre düzeyindeki bu ileri alet yapımı uzmanlığını teyit eder. Eser en az **iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye** tercüme edilmiştir (GAS X, 133).",
       "dayanak_turu": "Yazma Geleneği, Tercüme & Neşir",
-      "dayanak": "GAS VI, 250'de sayılan 11 yazma: Escurial 964/1 (3°–20°); Londra Br. Libr. Add. 9600/8 (vr. 263–281, h. 12. yy., Kat. No. 408, s. 195) ve Add. 22.672 (24 vr., h. 12. yy., Kat. No. 976, s. 444); Kahire (Kairo), mîkât 175 (2 vr., eksik, Fihr. maht. III, 1, 39); Rabat, Kettânî 991/5 (s. 287–321), Rabat 358/4 (vr. 76–85, Provençal No. 455) ve Rabat 138/2 (12 vr., h. 1078, Provençal No. 502; Renaud, Isis 18/1932/171); Tunus, Sâdikiyye 2843 (47 vr., J. Samsó Moya, Andalus 31/1966/387), Sâdikiyye 7810 (50 vr., a.g.e., s. 385) ve Ahmediyye 5547 (J. Samsó Moya, Madrid 1972, s. 175); muhtemelen İskenderiye, Beled. 2008d (Kat. II, mîkât, s. 12). Neşir: J. Millás Vallicrosa, Revista del Instituto Egipcio de Estudios Islámicos (Madrid) 3/1955/47–76 (GAS X, 133 dn. 2; XI, 2 / PDF 465).",
+      "dayanak": "GAS VI, 250'de sayılan 11 yazma: Escurial 964/1 (3°–20°); Londra Br. Libr. Add. 9600/8 (vr. 263–281, h. 12. yy., Kat. No. 408, s. 195) ve Add. 22.672 (24 vr., h. 12. yy., Kat. No. 976, s. 444); Kahire (Kairo), mîkât 175 (2 vr., eksik, Fihr. maht. III, 1, 39); Rabat, Kettânî 991/5 (s. 287–321), Rabat 358/4 (vr. 76–85, Provençal No. 455) ve Rabat 138/2 (12 vr., h. 1078, Provençal No. 502; Renaud, Isis 18/1932/171); Tunus, Sâdikiyye 2843 (47 vr., J. Samsó Moya, Andalus 31/1966/387), Sâdikiyye 7810 (50 vr., a.g.e., s. 385) ve Ahmediyye 5547 (J. Samsó Moya, Madrid 1972, s. 175); muhtemelen İskenderiye, Beled. 2008d (Kat. II, mîkât, s. 12). Neşir: J. Millás Vallicrosa, Revista del Instituto Egipcio de Estudios Islámicos (Madrid) 3/1955/47–76 (GAS X, 133 dn. 2; XI, TR 451 / PDF 465).",
       "onculler": "Hocası [[mesleme-el-mecriti|Ebü'l-Kâsım el-Mecrîtî]]'nin usturlap alanındaki çalışmaları (GAS V, 335'te anılan *Ebvâb lâ yestagnî men yerûmü ‘amele'l-asturlâb ‘anhâ* ve *Ta‘lîk ‘alâ K. Batlamiyûs fî Tastîhi basîti'l-küre*) ve Endülüs usturlap geleneği (GAS V, 335, 356–357; VI, 250).",
       "ihtiyat_kaydi": "GAS VI, 250'de İskenderiye, Beled. 2008d nüshası 'muhtemelen' ihtiyat kaydıyla listelenir. Ayrıca GAS VI, 250'nin sonunda yer alan '[[abdullah-b-muhammed-et-tucibi|‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî]] tarafından çıkarılmış bir özet,' kaydı tarama dosyasında (`PDF=231`) cümle ortasında kesilmekte olup sonraki sayfa (`GAS VI, 251`) taramada yer almamaktadır.",
-      "sonraki_etki": "[[said-el-endelusi|Sâ‘id el-Endelüsî]] (*Tabakât*, s. 70) tarafından çok övülmüş; [[abdullah-b-muhammed-et-tucibi|‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî]] tarafından özeti çıkarılmış (GAS VI, 250); en az iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye çevrilerek İspanya üzerinden Batı Avrupa'ya aktarılmıştır (GAS X, 133; XI, 2).",
-      "gas": "GAS VI, 250–251; X, 133; XI, 2, PDF 545"
+      "sonraki_etki": "[[said-el-endelusi|Sâ‘id el-Endelüsî]] (*Tabakât*, s. 70) tarafından çok övülmüş; [[abdullah-b-muhammed-et-tucibi|‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî]] tarafından özeti çıkarılmış (GAS VI, 250); en az iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye çevrilerek İspanya üzerinden Batı Avrupa'ya aktarılmıştır (GAS X, 133; XI, TR 451).",
+      "gas": "GAS VI, 250–251; X, 133; XI, TR 451, PDF 545"
     },
     {
       "no": 2,
@@ -142,7 +142,7 @@
       "onculler": "[[el-harizmi|Muhammed b. Mûsâ el-Hârizmî]]'nin Sindhind geleneği ve hocası [[mesleme-el-mecriti|Ebü'l-Kâsım el-Mecrîtî]]'nin el-Hârizmî tabloları üzerine yaptığı düzenleme çalışması (GAS V, 335; VI, 250).",
       "ihtiyat_kaydi": "GAS V, 357'de yer alan *Muhtasaru'z-Zîc* maddesi tarama dosyasında (`PDF=337`) yer almayıp yalnızca GAS V Dizin'de (`357, 200`) görülmektedir; ayrıca GAS VI, 250'de eserin yalnızca İbrani alfabesiyle yazılmış bir kısmının günümüze ulaştığı belirtilir.",
       "sonraki_etki": "İbrani harfli aktarımıyla Paris'te korunmuş; modern dönemde M. Steinschneider (ZDMG 47/1893/363), H. Suter (*Nachtr.*, s. 169), E. S. Kennedy (*Isl. Astron. Tables*, No. 17) ve B. R. Goldstein (*EI²* III, 924) tarafından incelenmiştir (GAS VI, 250).",
-      "gas": "GAS V, 335, 357; VI, 250"
+      "gas": "GAS V, 335, 357 [Dizin TR 447]; VI, 250"
     },
     {
       "no": 3,
@@ -176,21 +176,21 @@
       "konu": "el-Mecrîtî Matematik-Astronomi Okulunun Endülüs'te Kurumsallaşması",
       "oncul": "Ebü'l-Kâsım el-Mecrîtî'nin (ö. 398/1007 civ.) el-Hârizmî tabloları, Ptolemaios düzlemküresi ve usturlap üzerindeki kurucu çalışmaları",
       "katki": "İbnü's-Saffâr'ın Kurtuba'da hesap sanatı, geometri ve astronomiyi Sindhind tarzı muhtasar zîc ve çok sayıda öğrenci yetiştirerek sistemleştirmesi",
-      "modern": "Endülüs'te usturlap ve zîc çalışmalarının Denia'ya ve öğrencileriyle sonraki nesillere aktarılması",
+      "sonraki": "Endülüs'te usturlap ve zîc çalışmalarının Denia'ya ve öğrencileriyle sonraki nesillere aktarılması",
       "gas": "GAS V, 335, 356–357; VI, 250"
     },
     {
       "konu": "Usturlap Literatürünün Çoklu Redaksiyonları ve Çok Dilli Avrupa Aktarımı",
       "oncul": "Endülüs'te alet yapımı geleneği (kardeşi Muhammed'in usturlap ustalığı ve el-Mecrîtî'nin usturlap bölümleri)",
       "katki": "25, 30, 42 ve 53 bölümlü farklı telifler halinde yayılan K. el-‘Amel bi'l-asturlâb'ın kaleme alınması ve et-Tucîbî tarafından özetlenmesi",
-      "modern": "En az iki Latince, bir İspanyolca ve bir İbranice tercüme ile Avrupa astronomi ve alet literatürüne geçmesi",
-      "gas": "GAS VI, 250; X, 133; XI, 2"
+      "sonraki": "En az iki Latince, bir İspanyolca ve bir İbranice tercüme ile Avrupa astronomi ve alet literatürüne geçmesi",
+      "gas": "GAS VI, 250; X, 133; XI, TR 451"
     },
     {
       "konu": "Batlamyus Geographie'si ile Me'mûn Coğrafyası Arasındaki Kaynak Ayrımı",
       "oncul": "İspanya üzerinden Batı Avrupa'ya geçen Arap-İslâmî coğrafi-astronomi literatüründe *K. el-Cuğrâfiyâ* adının dolaşımı",
       "katki": "K. el-‘Amel bi'l-usturlâb'da *K. el-Cuğrâfiyâ*'nın bir kez anonim, bir kez Batlamyus'a nispet edilmesine karşın içeriğin Me'mûn Coğrafyası izlerini taşımasının en eski örneğini sunması",
-      "modern": "İshâk b. el-Hasan ez-Zeyyât'ın *Zikrü'l-ekâlîm*'i ve 410/1029 Toledo usturlabı ile teyit edilen Endülüs matematiksel coğrafya çizgisi",
+      "sonraki": "İshâk b. el-Hasan ez-Zeyyât'ın *Zikrü'l-ekâlîm*'i ve 410/1029 Toledo usturlabı ile teyit edilen Endülüs matematiksel coğrafya çizgisi",
       "gas": "GAS X, 133–134"
     }
   ],
@@ -200,7 +200,7 @@
       "hedef": "mesleme-el-mecriti",
       "ad": "Ebü'l-Kâsım Mesleme b. Ahmed el-Mecrîtî",
       "tur": "Hocası",
-      "kategori": "aile-ogrenci",
+      "kategori": "hoca-ogrenci",
       "alan": "Matematik & Astronomi",
       "ozet": "II. el-Hakem ve II. Hişâm devri Cordovalı matematikçi ve astronom (ö. 398/1007 civ.); İbnü's-Saffâr matematik ve astronomi bilgilerini onun yanında edinmiştir.",
       "gas": "GAS V, 335, 356–357; VI, 250"
@@ -209,7 +209,7 @@
       "hedef": "muhammed-ibnus-saffar",
       "ad": "Muhammed (İbnü's-Saffâr'ın Kardeşi)",
       "tur": "Kardeşi & Usturlap Yapımcısı",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Astronomi & Alet Yapımı",
       "ozet": "Sâ‘id el-Endelüsî'nin ifadelerine göre İbnü's-Saffâr'ın kardeşi Muhammed tüm Endülüs'ün en iyi usturlap yapımcısıdır.",
       "gas": "GAS VI, 250"
@@ -218,7 +218,7 @@
       "hedef": "ibnus-semh",
       "ad": "İbnü's-Semh (Ebü'l-Kâsım Asbağ b. Muhammed)",
       "tur": "Aynı Hocanın Öğrencisi / Çağdaşı",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Matematik & Astronomi",
       "ozet": "el-Mecrîtî'nin çok sayıdaki öğrencileri arasında İbnü's-Saffâr ile birlikte anılır (GAS V, 335); aynı yıl (426/1035) Gırnata'da vefat etmiş olup GAS V, 356 ve VI, 250'de maddesi İbnü's-Saffâr'ın hemen önünde yer alır.",
       "gas": "GAS V, 335, 356; VI, 250"
@@ -227,7 +227,7 @@
       "hedef": "ez-zehravi-ali-b-suleyman",
       "ad": "‘Alî b. Süleymân ez-Zehrâvî",
       "tur": "Aynı Hocanın Öğrencisi",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Matematik",
       "ozet": "GAS V, 335'te (ve İçindekiler PDF 10'da) Ebü'l-Kâsım el-Mecrîtî'nin çok sayıdaki öğrencileri arasında İbnü's-Saffâr ve İbnü's-Semh ile birlikte anılır.",
       "gas": "GAS V, 335, PDF 10"
@@ -236,7 +236,7 @@
       "hedef": "ebul-hakem-el-kirmani",
       "ad": "Ebü'l-Hakem ‘Amr b. ‘Abdurrahmân el-Kirmânî",
       "tur": "Aynı Hocanın Öğrencisi",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Matematik & Felsefe",
       "ozet": "ö. 458/1066; GAS V, 335'te Ebü'l-Kâsım el-Mecrîtî'nin çok sayıdaki öğrencileri arasında İbnü's-Saffâr ile birlikte zikredilir.",
       "gas": "GAS V, 335"
@@ -245,7 +245,7 @@
       "hedef": "ebu-muslim-b-haldun",
       "ad": "Ebû Müslim ‘Umer b. Ahmed b. Haldûn",
       "tur": "Aynı Hocanın Öğrencisi",
-      "kategori": "aile-ogrenci",
+      "kategori": "cagdas",
       "alan": "Matematik & Astronomi",
       "ozet": "ö. 449/1057; GAS V, 335'te Ebü'l-Kâsım el-Mecrîtî'nin çok sayıdaki öğrencileri arasında İbnü's-Saffâr ile birlikte zikredilir.",
       "gas": "GAS V, 335"
@@ -254,7 +254,7 @@
       "hedef": "abdullah-b-muhammed-et-tucibi",
       "ad": "‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî",
       "tur": "Eserinin Özetleyicisi",
-      "kategori": "islam-etki",
+      "kategori": "etki",
       "alan": "Astronomi & Alet Yapımı",
       "ozet": "GAS VI, 250'nin sonunda İbnü's-Saffâr'ın K. el-‘Amel bi'l-asturlâb eserinden bir özet çıkardığı kaydedilir (PDF 231 metni bu satırda kesilir).",
       "gas": "GAS VI, 250"
@@ -263,7 +263,7 @@
       "hedef": "said-el-endelusi",
       "ad": "Sâ‘id el-Endelüsî",
       "tur": "Temel Klasik Kaynak",
-      "kategori": "islam-etki",
+      "kategori": "etki",
       "alan": "Bilim Tarihi & Biyobibliyografi",
       "ozet": "Tabakâtü'l-ümem'de (s. 69–70) İbnü's-Saffâr'ı el-Mecrîtî'nin öğrencisi olarak kaydeder, özellikle usturlap yapımına dair kitabını çok över ve kardeşi Muhammed'in tüm Endülüs'ün en iyi usturlap yapımcısı olduğunu bildirir.",
       "gas": "GAS V, 335; VI, 250"
@@ -272,7 +272,7 @@
       "hedef": "ibn-ebi-usaybia",
       "ad": "İbn Ebî Usaybi‘a",
       "tur": "Klasik Kaynak",
-      "kategori": "islam-etki",
+      "kategori": "etki",
       "alan": "Biyobibliyografi",
       "ozet": "‘Uyûnü'l-enbâ’ fî tabakâti'l-etibbâ’ (II, 40) adlı eserinde İbnü's-Saffâr hakkında temel klasik biyografik bilgileri aktarır.",
       "gas": "GAS VI, 250"
@@ -281,7 +281,7 @@
       "hedef": "el-harizmi",
       "ad": "Muhammed b. Mûsâ el-Hârizmî",
       "tur": "Dolaylı Öncül (Sindhind & Me'mûn Coğrafyası)",
-      "kategori": "oncul",
+      "kategori": "etki",
       "alan": "Astronomi & Matematiksel Coğrafya",
       "ozet": "Hocası el-Mecrîtî'nin düzenlediği Sindhind tablolarının (GAS V, 335) ve İbnü's-Saffâr'ın Sindhind tarzındaki ez-Zîcü'l-muhtasar'ının arka planındaki öncü isim; ayrıca Me'mûn Coğrafyası geleneğiyle bağlantılıdır.",
       "gas": "GAS V, 335; VI, 250; X, 133"
@@ -290,7 +290,7 @@
       "hedef": "batlamyus",
       "ad": "Batlamyus (Ptolemaios)",
       "tur": "Kaynak Atfı & Tenkit Konusu",
-      "kategori": "polemik",
+      "kategori": "tenkit",
       "alan": "Matematiksel Coğrafya",
       "ozet": "İbnü's-Saffâr, K. el-‘Amel bi'l-usturlâb'da K. el-Cuğrâfiyâ'yı bir kez anonim ve bir kez Batlamyus'un eseri olarak anar; ancak Sezgin, eser içeriğinin onun Batlamyus'un Geographie'sini doğrudan tanımadığını gösterdiğini ortaya koyar.",
       "gas": "GAS X, 133"
@@ -299,7 +299,7 @@
       "hedef": "ishak-b-el-hasan-ez-zeyyat",
       "ad": "İshâk b. el-Hasan ez-Zeyyât",
       "tur": "Endülüs Coğrafya Geleneğinde Ardıl / Paralel",
-      "kategori": "islam-etki",
+      "kategori": "etki",
       "alan": "Matematiksel Coğrafya",
       "ozet": "ö. 450/1050; Endülüs'ten günümüze gelen en eski coğrafya kitabı Zikrü'l-ekâlîm'in müellifi. Sezgin, Batlamyus'un Geographie'si ile Me'mûn Coğrafyası'nın karıştırılmasının en eski örneğini İbnü's-Saffâr'da, en bariz örneğini ise ez-Zeyyât'ta tespit eder.",
       "gas": "GAS X, 133–134"
@@ -309,7 +309,7 @@
     {
       "no": 1,
       "ad": "K. el-‘Amel bi'l-asṭurlâb ve zikr âlâtihî ve eczâʾihî",
-      "alternatif_ad": "K. el-‘Amel bi'l-usturlâb (GAS X, 133; XI, 2)",
+      "alternatif_ad": "K. el-‘Amel bi'l-usturlâb (GAS X, 133; XI, TR 451)",
       "alan": "Astronomi, Alet Yapımı (Usturlap) & Matematiksel Coğrafya",
       "statu": "Mevcut",
       "ozet": "Usturlap yapımına ve kullanımına dair kitaptır; Sâ‘id el-Endelüsî (*Tabakât*, s. 70) bu eseri özellikle çok övmektedir (GAS VI, 250). Günümüze farklı telifleri ulaşmış olup teliflerin bölüm sayıları 25, 30, 42 ve 53 arasında değişmektedir (GAS VI, 250). Eser içinde *K. el-Cuğrâfiyâ* bir kez anonim olarak ve bir kez de Batlamyus'un eseri olarak anılmaktadır; ancak Sezgin'in tespitine göre içeriği İbnü's-Saffâr'ın Batlamyus'un *Geographie*'sini doğrudan tanımadığını göstermektedir (GAS X, 133). ‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî tarafından çıkarılmış bir özeti bulunmaktadır (GAS VI, 250; PDF 231 metni bu kayıtta kesilmektedir).",
@@ -327,8 +327,8 @@
         "İskenderiye, Beled. 2008d ('muhtemelen, İskenderiye'de de Beled. 2008d', bkz. Kat. II, mîkât, s. 12; GAS VI, 250)",
         "Özet kaydı: ‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî tarafından çıkarılmış bir özet (GAS VI, 250; tarama PDF 231 sonu kesintisi)"
       ],
-      "nesir_tercume": "Arapça metin neşri: J. Millás Vallicrosa, K. el-‘Amel bi'l-asṭurlâb, Revista del Instituto Egipcio de Estudios Islámicos (Madrid) 3 (1955), s. 47–76 (GAS X, 133 dn. 2'de s. 64–65; GAS XI, 2 / PDF 465). Tarihi tercümeler: En az iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye tercümesi yapılmıştır (GAS X, 133).",
-      "gas": "GAS VI, 250–251; X, 133; XI, 2, PDF 545"
+      "nesir_tercume": "Arapça metin neşri: J. Millás Vallicrosa, K. el-‘Amel bi'l-asṭurlâb, Revista del Instituto Egipcio de Estudios Islámicos (Madrid) 3 (1955), s. 47–76 (GAS X, 133 dn. 2'de s. 64–65; GAS XI, TR 451 / PDF 465). Tarihi tercümeler: En az iki kez Latinceye, bir kez İspanyolcaya ve bir kez İbraniceye tercümesi yapılmıştır (GAS X, 133).",
+      "gas": "GAS VI, 250–251; X, 133; XI, TR 451 [PDF 465], PDF 545"
     },
     {
       "no": 2,
@@ -341,7 +341,7 @@
         "Paris, Bibliothèque nationale, hébr. 1102 [metinde `Paris, her. 1102`] (İbrani alfabesiyle yazılmış kısmı; bkz. Steinschneider: ZDMG 47/1893/363; Suter, Nachtr., s. 169; Goldstein, EI² III, 924; GAS VI, 250)"
       ],
       "nesir_tercume": "",
-      "gas": "GAS V, 357, 200; VI, 250"
+      "gas": "GAS V, 357, 200 [Dizin TR 447 / PDF 467]; VI, 250"
     }
   ],
   "nusha_dagilimi": [
@@ -421,7 +421,7 @@
         "eser": "J. Millás Vallicrosa (yayımlayan), Aḥmed b. ʿAbdullâh İbnü'ṣ-Ṣaffâr, K. el-ʿAmel bi'l-asṭurlâb, Revista del Instituto Egipcio de Estudios Islámicos (Madrid) 3 (1955), s. 47–76 (özellikle s. 64–65)",
         "dil": "Arapça (Neşir)",
         "konu": "K. el-‘Amel bi'l-asturlâb eserinin yayımlanan Arapça metni; s. 64–65'te K. el-Cuğrâfiyâ atıfları yer alır.",
-        "gas": "GAS X, 133 dn. 2; XI, 2"
+        "gas": "GAS X, 133 dn. 2; XI, TR 451 [PDF 465]"
       },
       {
         "eser": "Latince Tercümeler (en az iki kez Latinceye tercüme edilmiştir)",
@@ -535,7 +535,7 @@
       "baslik": "GAS V (s. 357) ve GAS VI (s. 250–251) Tarama Kesintileri Hakkında İhtiyat Kaydı",
       "tur": "Filolojik & Metinsel İhtiyat",
       "ozet": "Tarama dosyasında `cilt_05 PDF=337` (GAS V, 357) metni 've orada 426/1035'te öldü' cümlesiyle, `cilt_06 PDF=231` (GAS VI, 250) metni ise '‘Abdullâh b. Muhammed b. Sa‘d b. Muhammed et-Tucîbî tarafından çıkarılmış bir özet,' ibaresiyle sayfa sonunda kesilmektedir (GAS V, 357'nin devamı ile GAS X, 133 dn. 1'de atıf yapılan GAS VI, 251 sayfası tarama dosyasında bulunmamaktadır). Dışarıdan bilgi eklenmemesi ilkesi gereği eksik kalan devam satırları tahmin edilmemiş, yalnızca GAS V Dizin'deki (`TR 447`) *Muhtasaru'z-Zîc (İbnü's-Saffâr) 357, 200* kaydı aktarılmıştır.",
-      "gas": "GAS V, 357; VI, 250–251; X, 133 dn. 1"
+      "gas": "GAS V, 357 [TR 447]; VI, 250–251; X, 133 dn. 1"
     },
     {
       "baslik": "İskenderiye Nüshası (Beled. 2008d) Aidiyet İhtiyatı",
@@ -546,7 +546,7 @@
     {
       "baslik": "Adaş Ayırımı: Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr (GAS II, 688–689)",
       "tur": "Homonim Temizliği",
-      "ozet": "GAS II'de (s. 688–689 ve dizin TR 729, 749, 757, 767, 773) *K. (Fedâ'il) el-müteheccidîn*, *[...] li'l-belâ'* ve *K. et-Teselli ‘ani'd-dünyâ bi-te'mîli hayri'l-âhire* eserlerinin müellifi olarak geçen Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr tamamen ayrı bir şahsiyettir ve Kurtubalı astronom/matematikçi İbnü's-Saffâr'a karıştırılmamıştır.",
+      "ozet": "GAS II'de (s. 688–689 [TR 673] ve dizin TR 729, 749, 757, 767, 773) *K. (Fedâ'il) el-müteheccidîn*, *[...] li'l-belâ'* ve *K. et-Teselli ‘ani'd-dünyâ bi-te'mîli hayri'l-âhire* eserlerinin müellifi olarak geçen Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr tamamen ayrı bir şahsiyettir ve Kurtubalı astronom/matematikçi İbnü's-Saffâr'a karıştırılmamıştır.",
       "gas": "GAS II, 688–689 [TR 673, 729, 749, 757, 767, 773]"
     },
     {
@@ -558,32 +558,32 @@
   ],
   "gas_dizin": [
     {
-      "gas": "II, 688–689 (Adaş)",
+      "gas": "II, 688–689 [TR 673; PDF 689] (Adaş)",
       "bolum": "Şiir — Adaş Madde (Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr)",
       "icerik": "DİKKAT (ADAŞ KAYDI): 'İBNÜ'Ş-ŞAFFÂR' başlığı altında yer alan şair/zâhid Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr'a aittir; astronom İbnü's-Saffâr ile ilgili değildir."
     },
     {
-      "gas": "II, TR 729, 749, 757, 767, 773 (Adaş)",
+      "gas": "II, TR 729, 749, 757, 767, 773 [PDF 745, 765, 773, 783, 789] (Adaş)",
       "bolum": "Şiir — Adaş Şahıs ve Eser Dizinleri",
       "icerik": "DİKKAT (ADAŞ KAYDI): 'İbnü'ṣ-Ṣaffâr bkz. Yûnus b. ʿAbdullâh b. Muḥammed 688' (TR 729), 'İbnü'ṣ-Ṣaffâr 688' (TR 749), 'K. (Fedâ'il) el-müteheccidîn (Ibnü'ṣ-Ṣaffâr) 688 n.' (TR 757), 'li'l-belâ' (İbnü'ṣ-Ṣaffâr) 688 n.' (TR 767) ve 'K. et-Teselli ʿani'd-dünyâ bi-te'mîli hayri'l-âhire (İbnü'ṣ-Ṣaffâr) 688 n.' (TR 773) kayıtları GAS II'deki adaş şahsiyete aittir."
     },
     {
       "gas": "V, İçindekiler [TR 341 / 317; PDF 10]",
       "bolum": "Matematik — İçindekiler",
-      "icerik": "Arap Matematikçileri bölümünde İbnü's-Semh ile Ebû Nasr el-Ca‘dî arasında 'İbnü'ṣ-Ṣaffâr ... 317' sırasıyla yer alışı."
+      "icerik": "Arap Matematikçileri bölümünde İbnü's-Semh ile Ebû Nasr el-Ca‘dî arasında 'İbnü'ṣ-Ṣaffâr ... 317 [TR]' sırasıyla yer alışı."
     },
     {
-      "gas": "V, 335",
+      "gas": "V, 335 [TR 298; PDF 318]",
       "bolum": "Matematik — Arap Matematikçileri (Ebü'l-Kâsım el-Mecrîtî Maddesi)",
       "icerik": "Ebü'l-Kâsım el-Mecrîtî'nin çok sayıdaki öğrencileri arasında İbnü's-Semh, ez-Zehrâvî, el-Kirmânî ve Ebû Müslim b. Haldûn ile birlikte İbnü's-Saffâr'ın ('bkz. aş., s. 356') anılması."
     },
     {
-      "gas": "V, 356–357",
+      "gas": "V, 356–357 [TR 317; PDF 337]",
       "bolum": "Matematik — Arap Matematikçileri (Ana Madde)",
       "icerik": "Cordovalı Ebü'l-Kâsım Ahmed b. ‘Abdullâh b. ‘Umer b. es-Saffâr'ın hesap sanatı ve geometrideki ustalığı, el-Mecrîtî'nin yanında eğitim alması, Denia'ya yerleşmesi ve 426/1035'te ölümü (PDF 337 sonunda metin kesilir)."
     },
     {
-      "gas": "V, TR 422, 447",
+      "gas": "V, TR 422, 447 [PDF 442, 467]",
       "bolum": "Matematik — Şahıs ve Eser Dizinleri",
       "icerik": "Şahıs dizini: 'İbnü'ṣ-Ṣaffâr bkz. Aḥmed b. ʿAbdullâh b. ʿUmer 356-357' (TR 422 / PDF 442); Eser dizini: 'Muḫtaṣaru'z-Zic (Ibnü'ṣ-Ṣaffâr) 357, 200' (TR 447 / PDF 467)."
     },
@@ -593,17 +593,17 @@
       "icerik": "Arap Astronomlar bölümünde İbnü's-Semh (214) ile İbnü'l-Heysem (216) arasında 'İbnü'ṣ-Ṣaffâr .. .215' olarak yer alışı."
     },
     {
-      "gas": "VI, 250–251",
+      "gas": "VI, 250–251 [TR 215; PDF 231]",
       "bolum": "Astronomi — Arap Astronomlar (Ana Madde)",
       "icerik": "Kurtubalı matematikçi ve astronom; el-Mecrîtî'nin öğrencisi, çok sayıda öğrenci yetiştirmesi; Sâ‘id el-Endelüsî'nin usturlap kitabını övmesi ve kardeşi Muhammed'in tüm Endülüs'ün en iyi usturlap yapımcısı olması; 426/1035'te Denia'da vefatı; kaynaklar (Sâ‘id, İbn Ebî Usaybi‘a, Brock., Suter, Kennedy, Goldstein, Mayer); 2 eser (*ez-Zîcü'l-muhtasar* ve *K. el-‘Amel bi'l-asturlâb* — 11 yazma + et-Tucîbî özeti başlangıcı)."
     },
     {
-      "gas": "VI, 476–477 [GAS 477; PDF 472]",
+      "gas": "VI, TR 456 [GAS 477; PDF 472]",
       "bolum": "Astronomi — Şahıs Dizini",
       "icerik": "'İbnü'ṣ-Ṣaffâr bkz. Aḥmed b.' dizin yönlendirmesi."
     },
     {
-      "gas": "X, 133–134",
+      "gas": "X, 133–134 [TR 120; PDF 152]",
       "bolum": "Matematiksel Coğrafya I — Yunan-Arap Geçiş Döneminde Matematiksel Coğrafya",
       "icerik": "*Me'mûn Coğrafyası* ile Batlamyus'un *Geographie*'sinin karıştırıldığına dair bilinen en eski bilginin İbnü's-Saffâr'ın (ö. 426/1035) *K. el-‘Amel bi'l-usturlâb* eserinde (en az 2 Latince, 1 İspanyolca, 1 İbranice tercüme; Millás Vallicrosa 1955, s. 64–65) bulunduğu; eserde *K. el-Cuğrâfiyâ*'nın bir kez anonim ve bir kez Batlamyus'un eseri olarak anıldığı ancak içeriğinin Batlamyus'u doğrudan tanımadığını gösterdiği tespiti."
     },
@@ -620,103 +620,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
       "durum": "yok",
       "ozet": "Asıl âlim için kayıt yok; taramadaki 688–689 ve dizin kayıtları (TR 673, 729, 749, 757, 767, 773) adaşı Yûnus b. ‘Abdullâh b. Muhammed İbnü's-Saffâr'a aittir"
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (356–357): hesap sanatı ve geometri, el-Mecrîtî öğrenciliği, Denia ve vefatı (426/1035); el-Mecrîtî maddesi (335) & dizinlerde Muhtasaru'z-Zîc (357, 200)"
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
       "durum": "ana",
       "ozet": "Ana Madde (250–251): ez-Zîcü'l-muhtasar (Paris, hébr. 1102), K. el-‘Amel bi'l-asturlâb (11 yazma + et-Tucîbî özeti), kardeşi Muhammed & dizin (477)"
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
-      "durum": "var",
+      "durum": "atif",
       "ozet": "Matematiksel Coğrafya (133–134): K. el-‘Amel bi'l-usturlâb'ın çoklu tercümeleri (2 Lat., 1 İsp., 1 İbr.) ve Batlamyus Geographie'si ile Me'mûn Coğrafyası'nın karıştırılmasına dair en eski tanıklık"
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
-      "durum": "var",
+      "durum": "atif",
       "ozet": "Kaynakça (PDF 435, TR 451 / PDF 465: Millás Vallicrosa 1955 neşri) ve Şahıs/Eser İndeksleri (TR 492, 507; PDF 545)"
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
       "durum": "yok",
       "ozet": "Kayıt yok"

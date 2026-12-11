@@ -26,7 +26,7 @@
     "olum_yeri": null,
     "faaliyet_merkezleri": [],
     "seyahat_rotasi": [],
-    "not": "GAS taramalarındaki gövde ve dizin metinlerinde İbn Miskeveyh'in doğum yeri, ölüm yeri veya ikamet ettiği belirli bir şehir adı zikredilmemektedir. Külliyatta yalnızca Cilt XVII'deki ana edebiyat maddesi 'EĞİTİCİ VE EĞLENDİRİCİ EDEBİYAT - İRAN' üst başlığı altında yer almaktadır (GAS XVII, 180). GAS dışından şehir veya seyahat bilgisi eklenmemesi kuralı gereğince doğum ve ölüm yerleri null, faaliyet merkezleri ve seyahat rotası ise boş bırakılmıştır."
+    "not": "GAS taramalarındaki gövde ve dizin metinlerinde İbn Miskeveyh'in doğum yeri, ölüm yeri veya ikamet ettiği belirli bir şehir adı zikredilmemektedir. Külliyatta yalnızca Cilt XVII'deki ana edebiyat maddesi 'EĞİTİCİ VE EĞLENDİRİCİ EDEBİYAT - İRAN' üst başlığı altında yer almaktadır (GAS XVII, 180 [PDF 184 / TR 170]). GAS dışından şehir veya seyahat bilgisi eklenmemesi kuralı gereğince doğum ve ölüm yerleri null, faaliyet merkezleri ve seyahat rotası ise boş bırakılmıştır."
   },
   "disiplinler": [
     "Tıp & Eczacılık (Beslenme)",
@@ -41,9 +41,9 @@
   "adas_uyarisi": [
     {
       "id": "k-el-uns-vel-urs-ve-k-uns-el-vahid",
-      "ad": "K. el-Üns ve'l-‘urs (GAS II, 77) ve K. Üns el-vaḥîd (GAS XVII, 247–248)",
+      "ad": "K. el-Üns ve'l-‘urs (GAS II, 77) ve K. Üns el-vaḥîd (GAS XVII, TR 235)",
       "not": "GAS II, 77'de (No. 14) yer alan *K. el-Üns ve'l-ʿurs* (dostluk ve muhabbet konulu şiir ve nesir derlemesi; Paris 3304, 198 vr., H. 8. yy.), Sezgin tarafından belki [[es-sealibi|es-Se‘âlibî]]'ye (ö. 429/1038), daha muhtemel olarak [[es-sahib-b-abbad|es-Sâhib b. Abbâd]]'ın çevresindeki müelliflerden birine nispet edilir. Ayrıca GAS XVII Dizininde (PDF 450 / TR 235) İbn Miskeveyh'in *K. Üns el-ferîd* (XVII, 180) eserinin hemen altında anonim ve muhtemelen 5./11. yüzyıla ait *K. Üns el-vaḥîd* kaydedilmiştir. Her iki eser de İbn Miskeveyh'in kayıp *K. Ünsi'l-ferîd* (GAS II, 83; XVII, 180) eseriyle karıştırılmamalıdır.",
-      "gas": "GAS II, 77; XVII, 247–248"
+      "gas": "GAS II, 77; XVII, TR 235"
     },
     {
       "id": "yetimetus-sultan-ve-huseng-cavidan-hired",
@@ -107,7 +107,7 @@
       "onculler": "Klasik Arap tıp, şerbet/içecek (eşribe) ve müfred ilaçlar (edviye müfrede) geleneği (GAS III, 336).",
       "ihtiyat_kaydi": "Sezgin iki önemli ihtiyat kaydı düşer: (1) *K. eṭ-Ṭabîḫ / K. fî Terkîbi'l-bâcât mine'l-eṭ‘ime*'nin Ahmet III 2125/1 yazmasında günümüze ulaşmasını 'büyük ihtimalle' kaydıyla verir; (2) el-Bîrûnî'nin *K. eş-Şaydene* (50a–59b) iktibaslarının *K. el-Edviyeti'l-müfrede*'ye dayandığını da 'büyük ihtimalle' diyerek belirtir (GAS III, 336).",
       "sonraki_etki": "[[el-biruni|el-Bîrûnî]] tarafından *K. eş-Şaydene*'de hem 31a'da yemek/terkip kitabı hem de 50a–59b'de müfred ilaçlar otoritesi olarak doğrudan iktibas edilmiş; *K. el-Eşribe*'sinin ise ihtisar edilmiş bir *İḫtiyârât* metni çıkarılarak tedavi/diyet yazmalarında tedavülde tutulmuştur (GAS III, 336).",
-      "gas": "GAS III, 336"
+      "gas": "GAS III, 336 [TR 294]"
     },
     {
       "no": 2,
@@ -120,20 +120,20 @@
       "onculler": "Tıp ve felsefenin kesişimindeki ruhsal hastalıklar ve hüzün/ölüm korkusu tedavisi literatürü (GAS III, 336).",
       "ihtiyat_kaydi": "GAS III, 336'da Tahran Dânişgâh 2114/14 yazmasının varak numarası taramada OCR nedeniyle `74°-75%` biçiminde görünmektedir; Cilt III metninde risalenin içeriğine dair ek analiz verilmemiştir.",
       "sonraki_etki": "Beş ayrı mecmua yazmasıyla H. 8. yüzyıldan 13./19. yüzyıl ortasına (H. 1261) kadar Osmanlı ve İran ilim çevrelerinde en çok kopyalanan kısa risalelerinden biri olmuştur (GAS III, 336).",
-      "gas": "GAS III, 336"
+      "gas": "GAS III, 336 [TR 294]"
     },
     {
       "no": 3,
       "baslik": "Simya ve Kimya Araştırmaları: Câbir–Râzî Etkisi ve Hacer Risalesi",
       "alt_baslik": "el-Kenzü'l-kebîr ile İki Tahran Yazmasının Tek Metin Olarak Teşhisi",
       "alan": "Simya & Kimya",
-      "metin": "İbn Miskeveyh yalnızca felsefe, tarih ve tıpla değil simyayla da yoğun biçimde meşgul olmuştur (GAS IV, 291). Yâkût'un (*İrşâd* II, 89) aktardığına göre Ebü't-Tayyib el-Kîmiyâ’î er-Râzî adlı biriyle simya faaliyetinde bulunmuş; [[cabir-b-hayyan|Câbir b. Hayyân]] ve [[ebubekir-er-razi|Ebû Bekr er-Râzî]]'nin simya kitaplarından büyülenmiştir. Bu alanda *el-Kenzü'l-kebîr* (Beşirağa 505, vr. 126a–158a, H. 756; ikinci yazma Tunus, H. Husnî, Bibl. Nat. 18341, 77 vr.) adlı büyük eseri ile *R. fî Ẕikri'l-ḥaceri'l-aʿẓam* (Tahran Dânişgâh 941, vr. 47a–49a) ve *R. fi'l-Kîmiyâ' (?)* (Tahran Asğar Mehdevî 280) risalelerini kaleme almıştır (GAS IV, 291; VII, 398). Sezgin, GAS V Eklemeler bölümünde (s. 425) Tahran'daki 2 ve 3 no.'lu iki yazmanın karşılaştırılması sonucunda bunların tek bir makalenin kopyaları olduğunun anlaşıldığını tespit etmiştir (GAS V, 425).",
+      "metin": "İbn Miskeveyh yalnızca felsefe, tarih ve tıpla değil simyayla da yoğun biçimde meşgul olmuştur (GAS IV, 291). Yâkût'un (*İrşâd* II, 89) aktardığına göre Ebü't-Tayyib el-Kîmiyâ’î er-Râzî adlı biriyle simya faaliyetinde bulunmuş; [[cabir-b-hayyan|Câbir b. Hayyân]] ve [[ebubekir-er-razi|Ebû Bekr er-Râzî]]'nin simya kitaplarından büyülenmiştir. Bu alanda *el-Kenzü'l-kebîr* (Beşirağa 505, vr. 126a–158a, H. 756; ikinci yazma Tunus, H. Husnî, Bibl. Nat. 18341, 77 vr.) adlı büyük eseri ile *R. fî Ẕikri'l-ḥaceri'l-aʿẓam* (Tahran Dânişgâh 941, vr. 47a–49a) ve *R. fi'l-Kîmiyâ' (?)* (Tahran Asğar Mehdevî 280) risalelerini kaleme almıştır (GAS IV, 291; VII, 398). Sezgin, GAS V Eklemeler bölümünde (s. 425 [TR 383]) Tahran'daki 2 ve 3 no.'lu iki yazmanın karşılaştırılması sonucunda bunların tek bir makalenin kopyaları olduğunun anlaşıldığını tespit etmiştir (GAS V, 425).",
       "dayanak_turu": "Yazma & Biyobibliyografik Kayıt",
       "dayanak": "İstanbul Beşirağa 505 (126a–158a, H. 756, İsl. Tetk. Enst. D. II, 2–4/1960/241–242); Tunus H. Husnî Bibl. Nat. 18341 (77 vr., Kat. Mansûr, s. 403); Tahran Asğar Mehdevî Ktp. 280 (Neşriyye II, 153); Tahran Dânişgâh 941 (47a–49a, Kat. IV, 983); Yâkût, İrşâd II, 89; et-Tevhîdî, İmtâ‘ II, 39; İbnü'l-Kıftî, Hukemâ’ 331–332 (GAS IV, 291; V, 425; VII, 398).",
       "onculler": "[[cabir-b-hayyan|Câbir b. Hayyân]] ve [[ebubekir-er-razi|Ebû Bekr er-Râzî]]'nin simya kitapları; Ebü't-Tayyib el-Kîmiyâ’î er-Râzî ile ortak çalışmalar (GAS IV, 291).",
       "ihtiyat_kaydi": "Çağdaşı [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]], İbn Miskeveyh'in hayatının büyük kısmını simyayla uğraşarak boşa harcadığını belirterek keskin bir eleştiri yöneltir (*İmtâ‘* II, 39). Ayrıca Sezgin, GAS IV, 291'de *R. fi'l-Kîmiyâ'* başlığını `(?)` işaretiyle şüpheli vermiş, GAS V, 425'te ise 2 ve 3 no.'lu yazmaların tek bir makalenin kopyaları olduğunu ortaya koymuştur.",
       "sonraki_etki": "*el-Kenzü'l-kebîr* eseri H. 8. yüzyılda İstanbul'da (Beşirağa 505, H. 756) ve Tunus'ta (H. Husnî 18341) istinsah edilerek İslam simya literatüründe korunmuştur (GAS IV, 291; VII, 398).",
-      "gas": "GAS IV, 291; V, 425; VII, 398"
+      "gas": "GAS IV, 291 [TR 260]; V, 425 [TR 383]; VII, 398 [TR 351]"
     },
     {
       "no": 4,
@@ -172,7 +172,7 @@
       "onculler": "[[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]]'nin 4./10. yüzyıl İran–Irak kültür çevresinde formüle ettiği felsefî, dinî ve psikolojik soru geleneği (GAS XVII, 179–180).",
       "ihtiyat_kaydi": "GAS XVII, 179'da eser [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]] maddesinin 6 numaralı kalemi olarak listelenmekle birlikte, Kaynakça (TR 284) ve Dizin (TR 437) kayıtlarında İbn Miskeveyh ortak müellif ve cevaplayıcı olarak tescil edilmiştir.",
       "sonraki_etki": "H. 5. yüzyıl gibi erken bir dönemde istinsah edilen Ayasofya 2476 yazmasıyla korunmuş; modern dönemde Kahire neşri (1951) ve M. Arkoun'un 4./10. yüzyıl Arap hümanizması üzerine çalışmalarına esas teşkil etmiştir (GAS XVII, 179).",
-      "gas": "GAS XVII, 179, 284, İndeks 437"
+      "gas": "GAS XVII, 179 [TR 170], 284, İndeks 437"
     },
     {
       "no": 7,
@@ -206,21 +206,21 @@
       "konu": "Tıp & Beslenme / Ruh Sağlığı",
       "oncul": "Klasik müfred ilaçlar, şerbetler (eşribe) ve felsefî teselli literatürü",
       "katki": "İçecekler (*K. el-Eşribe*), yemek terkipleri (*K. eṭ-Ṭabîḫ / Terkîbü'l-bâcât*), müfred ilaçlar (*K. el-Edviyeti'l-müfrede*) ve ölüm üzüntüsünün giderilmesi (*R. fî Defʿi'l-ġamm mine'l-mevt*) ile tıbbı beslenme, farmakoloji ve ruhsal/ahlâkî tedaviyle bütünleştirme",
-      "modern": "[[el-biruni|el-Bîrûnî]]'nin *K. eş-Şaydene*'de (31a, 50a–59b) doğrudan iktibasları ve H. 8.–13. yüzyıllar arası İstanbul–Tahran–Ankara yazma geleneği",
+      "sonraki": "[[el-biruni|el-Bîrûnî]]'nin *K. eş-Şaydene*'de (31a, 50a–59b) doğrudan iktibasları ve H. 8.–13. yüzyıllar arası İstanbul–Tahran–Ankara yazma geleneği",
       "gas": "GAS III, 336"
     },
     {
       "konu": "Hikemiyât & Felsefî Diyalog",
       "oncul": "[[ibnul-mukaffa|İbnü'l-Mukaffa‘]]'ın âdâb metinleri ve [[el-cahiz|el-Câhiz]]'in *İstiṭâletü'l-fehm* eseri",
       "katki": "*Câvîdân ḫired* (*el-Ḥikmetü'l-ḫâlide*) içinde İran ve Arap hikmet mirasını bir araya getirme ve [[ebu-hayyan-et-tevhidi|Ebû Hayyân et-Tevhîdî]]'nin 175 sorusunu yanıtlayan *el-Hevâmil ve'ş-şevâmil* ile sistematik felsefî-psikolojik soru-cevap yöntemi",
-      "modern": "M. Arkoun'un 4./10. yüzyıl Arap hümanizması çözümlemeleri ve İ. ‘Abbâs'ın İran–Arap hikmet edebiyatı paralellik incelemeleri",
+      "sonraki": "M. Arkoun'un 4./10. yüzyıl Arap hümanizması çözümlemeleri ve İ. ‘Abbâs'ın İran–Arap hikmet edebiyatı paralellik incelemeleri",
       "gas": "GAS XVI, 161–162; XVII, 14–15, 18, 179"
     },
     {
       "konu": "Simya Literatürü & Bilimler Tasnifi",
       "oncul": "[[cabir-b-hayyan|Câbir b. Hayyân]] ve [[ebubekir-er-razi|Ebû Bekr er-Râzî]]'nin simya külliyatı; ilimler mertebesi ve astroloji rivayetleri",
       "katki": "*el-Kenzü'l-kebîr* ve *R. fî Ẕikri'l-ḥaceri'l-aʿẓam* ile simya incelemeleri; *K. Merâtibu'l-ʿulûm ve tertîbü's-seʿâdât* ile ilimler tasnifinde astronom ve astrologlara dair tarihî rivayetleri derleme",
-      "modern": "[[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin simya eleştirisi (*İmtâ‘* II, 39) ile [[ibn-tavus|İbn Tâvûs]]'un *Ferecü'l-mehmûm*'da (s. 206, 208) fragman aktarımı ve astroloji inancı yorumu",
+      "sonraki": "[[ebu-hayyan-et-tevhidi|et-Tevhîdî]]'nin simya eleştirisi (*İmtâ‘* II, 39) ile [[ibn-tavus|İbn Tâvûs]]'un *Ferecü'l-mehmûm*'da (s. 206, 208) fragman aktarımı ve astroloji inancı yorumu",
       "gas": "GAS IV, 291; V, 425; VII, 16–17, 398"
     }
   ],
@@ -539,7 +539,7 @@
         }
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 291 (Dizin TR 341); V, 425"
+      "gas": "GAS IV, 291 (Dizin TR 341); V, 425 [TR 383]"
     },
     {
       "no": 10,
@@ -557,7 +557,7 @@
         }
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 291; V, 425"
+      "gas": "GAS IV, 291; V, 425 [TR 383]"
     },
     {
       "no": 11,
@@ -596,7 +596,7 @@
         }
       ],
       "nesir_tercume": "nşr. Ahmed Emîn ve es-Seyyid Ahmed Şakr, Kahire 1951; inceleme: M. Arkoun, L'humanisme arabe au IVe/Xe siècle d'après le Kitāb al-Hawāmil wa-l-Šawāmil, Studia Islamica (Paris) 14/1961/73–108, 15/1961/63–87.",
-      "gas": "GAS XVII, 179, 284, İndeks 437"
+      "gas": "GAS XVII, 179 [TR 170], 284, İndeks 437"
     }
   ],
   "nusha_dagilimi": [
@@ -801,7 +801,7 @@
       "baslik": "Simya Yazmaları No. 2 ve No. 3'ün Tek Bir Makalenin Kopyaları Olması (Tashih)",
       "tur": "Yazma Teşhisi & Tashih",
       "ozet": "GAS IV, 291'de *R. fi'l-Kîmiyâ' (?)* (Tahran Asğar Mehdevî Ktp. 280) ve *R. fî Ẕikri'l-ḥaceri'l-aʿẓam* (Tahran Dânişgâh 941) ayrı iki eser (no. 2 ve 3) olarak listelenmiştir. Fuat Sezgin, GAS V, 425'te (IV. Cilt Eklemeleri) bu iki yazmanın karşılaştırılması sonunda bunların tek bir makalenin kopyaları olduğunun anlaşıldığını tespit ederek kendi kaydını tashih etmiştir.",
-      "gas": "GAS IV, 291; V, 425"
+      "gas": "GAS IV, 291; V, 425 [TR 383]"
     },
     {
       "baslik": "Ebû Hayyân et-Tevhîdî'nin Simya Eleştirisi (*el-İmtâ‘* II, 39)",
@@ -835,7 +835,7 @@
       "icerik": "el-Mutavvik'in (320/932'de hayatta) *K. el-Vüzerâ’* adlı eserinin İbn Miskeveyh tarafından *Tecâribü'l-ümem*'de kullanılması (D. Sourdel, *Vizirat* I, 8); İbn Zencî el-Kâtib'in (ö. 334/946) *K. el-Küttâb ve'ş-şınâ‘a*'sı bağlamında *Tecâribü'l-ümem* I, 10 atfı."
     },
     {
-      "gas": "I, 567",
+      "gas": "I, 567 (TR 542)",
       "bolum": "Şiî Fıkıh / Zeydîlik — en-Nâsır el-Utrûş",
       "icerik": "Nâsıriyye mezhebinin kurucusu en-Nâsır li'l-Hak el-Utrûş (230/844–304/917) hakkındaki kaynaklar arasında *İbn Miskeveyh, Tecârib V, 102* kaydı."
     },
@@ -850,7 +850,7 @@
       "icerik": "15 numaralı derleme: *K. Ünsi'l-ferîd*, Ahmed b. Muhammed Miskeveyh (ö. 421/1030) tarafından kaleme alındı; ahbâr, şiirler, aforizmalar ve deyimler içeriyordu (Yâkût, *İrşâd* II, 91)."
     },
     {
-      "gas": "II, 623",
+      "gas": "II, 623 (TR 610)",
       "bolum": "Şiir — Bağdat / İbnü'l-Furât Çevresi",
       "icerik": "Ebü'l-Hüseyn Sa‘îd b. İbrâhîm et-Tüsterî en-Nasrânî (ö. 312/924'ten sonra) maddesinde kaynak olarak *Miskeveyh, Tecârib IV, 52, 58, 128* atfı."
     },
@@ -880,9 +880,9 @@
       "icerik": "`İbn Miskeveyh bkz. Aḥmed b. Muham-` (TR 329); `R. fi'l-Kîmiyâ' (İbn Miskeveyh) 291` ve `el-Kenzü'l-kebîr (İbn Miskeveyh) 291` (TR 341)."
     },
     {
-      "gas": "V, 415, 425",
+      "gas": "V, 415, 425 (TR 373, 383, 416, 422)",
       "bolum": "V. Cilt Eklemeler (III. ve IV. Ciltler için) & İndeks",
-      "icerik": "s. 415: `İbn Miskeveyh, Aḥmed b. Muḥammed, onun R.` (kesik satır); s. 425: IV, 291'deki 2 ve 3 no.'lu eser yazmalarının tek bir makalenin kopyaları olduğunun tespiti; İndeks (TR 416, 422): `Aḥmed b. Muḥammed b. Ya'küb İbn Miskeveyh 415, 425`."
+      "icerik": "s. 415 [TR 373]: `İbn Miskeveyh, Aḥmed b. Muḥammed, onun R.` (kesik satır); s. 425 [TR 383]: IV, 291'deki 2 ve 3 no.'lu eser yazmalarının tek bir makalenin kopyaları olduğunun tespiti; İndeks (TR 416, 422): `Aḥmed b. Muḥammed b. Ya'küb İbn Miskeveyh 415, 425`."
     },
     {
       "gas": "VII, 16–17",
@@ -895,12 +895,12 @@
       "icerik": "IV, 291 No. 1 *el-Kenzü'l-kebîr* için ikinci yazma eki: Tunus, H. Husnî, Bibl. Nat. 18341 (77 vr., Kat. Mansûr, s. 403); İndeks (TR 380, 385, 405)."
     },
     {
-      "gas": "XVI, 161–162",
+      "gas": "XVI, 161–162 (TR 146)",
       "bolum": "Edebiyat I — Şiir Kitapları (Basra / el-Câhiz)",
       "icerik": "el-Câhiz'in 3 no.'lu eseri *İstiṭâletü'l-fehm*'in *Câvîdân ḫired* (*el-Ḥikme el-ḫâlide*, Kahire 1952, s. 5, 18, 19, 167, 186, 372) içinde alıntılanması."
     },
     {
-      "gas": "XVII, 14–15, 18",
+      "gas": "XVII, 14–15, 18 (TR 14, 18)",
       "bolum": "Edebiyat II — Eğitici Edebiyat (Basra / İbnü'l-Mukaffa‘)",
       "icerik": "*el-Ḥikmetü'l-ḫâlide* (Kahire 1952, s. 293–327) içinde İbnü'l-Mukaffa‘'a ait *Reddu Âdâbi İbni'l-Muḳaffaʿ ve vaṣâyâhu* bölümü (XVII, 14–15) ve sözde *el-Edebü'ş-ṣaġîr* ile paralel İran kaynakları (XVII, 18; İ. ‘Abbâs, 1977)."
     },
@@ -917,103 +917,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
       "durum": "var",
       "ozet": "el-Mutavvik'in *K. el-Vüzerâ’* eserini *Tecâribü'l-ümem*'de kullanması (376–377), İbn Zencî bağlamında *Tecârib* I, 10 (377) & el-Utrûş maddesinde *Tecârib* V, 102 (567)"
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
       "durum": "var",
       "ozet": "Kayıp şiir derlemesi *K. el-Müstevfâ* (77; Dizin TR 767), edebî derleme *K. Ünsi'l-ferîd* (83) & et-Tüsterî maddesinde *Tecârib* IV, 52, 58, 128 (623)"
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
       "durum": "ana",
       "ozet": "Ana Tıp Maddesi (336): 421/1030 vefatı; *K. el-Eşribe*, *K. eṭ-Ṭabîḫ*, *R. fî Defʿi'l-ġamm* (5 yazma) & *K. el-Edviyeti'l-müfrede* (el-Bîrûnî iktibasları)"
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Kimya",
       "durum": "ana",
       "ozet": "Ana Simya Maddesi (291): Câbir ve er-Râzî etkisi, et-Tevhîdî'nin tenkidi, *el-Kenzü'l-kebîr*, *R. fi'l-Kîmiyâ' (?)* & *R. fî Ẕikri'l-ḥaceri'l-aʿẓam*"
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Eklemeler (415, 425): IV, 291'deki 2 ve 3 no.'lu simya yazmalarının tek makalenin kopyaları olduğunun tespiti (425); 415 satırı taramada kesiktir"
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "*K. Merâtibu'l-‘ulûm ve tertîbü's-se‘âdât* & İbn Tâvûs'un astroloji fragmanı (16–17); Eklemeler'de *el-Kenzü'l-kebîr* Tunus yazması (398)"
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
       "durum": "var",
       "ozet": "el-Câhiz'in *İstiṭâletü'l-fehm* eserinin *Câvîdân ḫired* (*el-Ḥikme el-ḫâlide*, Kahire 1952) içinde alıntılanması (161–162)"
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
       "durum": "ana",
       "ozet": "Ana Edebiyat Maddesi (180 — girişten sonra taramada kesik): es-Se‘âlibî'nin övgüsü; *el-Hevâmil ve'ş-şevâmil* (179, 284); *el-Ḥikmetü'l-ḫâlide* (14–15, 18); Dizin (TR 235, 336, 346, 412, 437)"

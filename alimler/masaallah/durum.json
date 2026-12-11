@@ -1,10 +1,11 @@
 {
   "id": "masaallah",
-  "ad": "Mâşâallâh",
+  "ad": "Mâşâ'allâh",
   "gemini_durum": "bekliyor",
-  "claude_durum": "devam_ediyor",
+  "claude_durum": "tamamlandi",
   "chatgpt_durum": "bekliyor",
-  "eser_sayisi": 0,
-  "katki_sayisi": 0,
-  "notlar": "Claude iş hattı başladı (2026-12-11)."
+  "eser_sayisi": 50,
+  "katki_sayisi": 22,
+  "notlar": "Claude iş hattı v2: betik taraması + Haiku eser çıkarımı + Sonnet yazar + Opus bağımsız denetçi + otomatik kontroller. Ayrıntı claude_inceleme.md'de.",
+  "claude_guncelleme": "2026-12-12T00:12:21+03:00"
 }

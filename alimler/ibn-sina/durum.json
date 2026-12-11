@@ -2,11 +2,10 @@
   "id": "ibn-sina",
   "ad": "İbn Sînâ",
   "gemini_durum": "bekliyor",
-  "claude_durum": "incelendi",
+  "claude_durum": "bekliyor",
   "chatgpt_durum": "tamamlandi",
   "chatgpt_guncelleme": "2026-12-10",
   "eser_sayisi": 33,
-  "katki_sayisi": 28,
-  "notlar": "Katkı başlıkları kaynak pasajlarıyla yeniden karşılaştırıldı. Sayı, maddede kullanılan konu gruplarını gösterir.",
-  "claude_guncelleme": "2026-12-11T10:42:00"
+  "katki_sayisi": 26,
+  "notlar": "Katkı başlıkları kaynak pasajlarıyla yeniden karşılaştırıldı. Sayı, maddede kullanılan konu gruplarını gösterir."
 }

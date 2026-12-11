@@ -2,9 +2,6 @@
   "id": "ebu-zeyd-el-belhi",
   "ad": "Ebû Zeyd el-Belhî",
   "chatgpt_durum": "tamamlandi",
-  "claude_durum": "incelendi",
-  "gemini_durum": "atandi_chatgpt",
-  "eser_sayisi": 35,
-  "katki_sayisi": 12,
-  "claude_guncelleme": "2026-12-11T12:35:17"
+  "claude_durum": "bekliyor",
+  "gemini_durum": "atandi_chatgpt"
 }

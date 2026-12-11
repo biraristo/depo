@@ -32,11 +32,11 @@
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğrencisiydi. Yaz ortalarında Münestîr ribâtına gittiği anlatılır. Sezgin’in ölüm tarihini değerlendirirken kullandığı tanıklardan biri İbn Cülcül’dür. Yazılarının önemli bir kısmı Latinceye aktarılmış, bunların bazılarında müellifin adı silinmiştir. (GAS III, 303–304)
+Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğrencisiydi. Yaz ortalarında Münestîr ribâtına gittiği anlatılır. Sezgin’in ölüm tarihini değerlendirirken kullandığı tanıklardan biri İbn Cülcül’dür. Yazılarının önemli bir kısmı Latinceye aktarılmış, bunların bazılarında müellifin adı silinmiştir. (GAS III, PDF s. 287)
 
 ## Coğrafya ve seyahatler
 
@@ -46,7 +46,7 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -56,7 +56,7 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -70,7 +70,7 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Dönem** 4./10. yüzyıl
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 **Şehir** Münestîr
 
@@ -80,7 +80,7 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Dönem** 4./10. yüzyıl
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 ### Seyahat rotası
 
@@ -92,7 +92,7 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 **Sıra** 2
 
@@ -102,7 +102,7 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 **Sıra** 3
 
@@ -112,21 +112,21 @@ Kayrevanlı İbnü’l-Cezzâr, İshâk b. Süleyman el-İsrâîlî’nin öğre
 
 **Açıklama** Biyografide bildirilen güzergâh.
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 ## İlmî şahsiyeti
 
-İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir. Tercümelerdeki başlıklar ayrıca birer telif sayılmaz. (GAS III, 304–305)
+İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir. Tercümelerdeki başlıklar ayrıca birer telif sayılmaz. (GAS III, TR s. 266, PDF s. 288)
 
-Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi. Tıp bilgisinin düzeni genel bir hastalık listesinden okuyucunun imkânları ve yaşına doğru değişir. Seyahat kitabıyla Rufus’un metni arasındaki ilişkinin derecesi ihtiyatla değerlendirilir. (GAS III, 305–306)
+Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi. Tıp bilgisinin düzeni genel bir hastalık listesinden okuyucunun imkânları ve yaşına doğru değişir. Seyahat kitabıyla Rufus’un metni arasındaki ilişkinin derecesi ihtiyatla değerlendirilir. (GAS III, TR s. 267, PDF s. 289)
 
-Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı. Böylece tıp ile bölge tasviri aynı soruda buluşur. Sonraki eleştirmenin doğrudan gözlemleri ile müellifin açıklamaları ayrı tanıklardır. (GAS XIV, 373–374)
+Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı. Böylece tıp ile bölge tasviri aynı soruda buluşur. Sonraki eleştirmenin doğrudan gözlemleri ile müellifin açıklamaları ayrı tanıklardır. (GAS XIV, TR s. 331, PDF s. 347)
 
-Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı. Eserin kapsamı, tüm vakalara uygulanabilen bir tanı kuralı olarak genişletilemez. (GAS XIV, 374–375)
+Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı. Eserin kapsamı, tüm vakalara uygulanabilen bir tanı kuralı olarak genişletilemez. (GAS XIV, TR s. 332, PDF s. 348)
 
-On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi. Böylece hekimlik çevresini aşan bir tarih malzemesi topladı. Eserin sonraki kullanımı on cildin tamamının korunduğu anlamına gelmez. (GAS III, 306–307)
+On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi. Böylece hekimlik çevresini aşan bir tarih malzemesi topladı. Eserin sonraki kullanımı on cildin tamamının korunduğu anlamına gelmez. (GAS III, TR s. 268, PDF s. 290)
 
-Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı. Sezgin tıp kataloğuna Rabat’ta korunan bir nüsha daha ekler. İlave yazmanın tarihi eserin telif tarihi değildir. (GAS XIV, 374–375)
+Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı. Sezgin tıp kataloğuna Rabat’ta korunan bir nüsha daha ekler. İlave yazmanın tarihi eserin telif tarihi değildir. (GAS XIV, TR s. 332, PDF s. 348)
 
 ## Öne çıkan katkılar
 
@@ -136,7 +136,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar. Botanik cildi eserin bitki tasvirleri de içerdiğini belirtir.
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 ### Farklı okuyucular için tıp kitapları
 
@@ -144,7 +144,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi. Tıp bilgisinin düzeni genel bir hastalık listesinden okuyucunun imkânları ve yaşına doğru değişir.
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ## Bilim tarihine katkıları
 
@@ -158,7 +158,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, 304–305 — İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar.
+**Dayanak** GAS III, TR s. 266, PDF s. 288 — İ‘timâd, tekil ilaç maddelerini bir başvuru kitabında toplar.
 
 **Öncüller** Basit ilaç ve madde bilgisi geleneği.
 
@@ -166,7 +166,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Sonraki etki ve tanıklar** Stephanus’un Latince çevirisi Liber fiduciae adıyla bilinir.
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 ### 2. Farklı okuyucular için tıp kitapları
 
@@ -178,7 +178,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, 305–306 — Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi.
+**Dayanak** GAS III, TR s. 267, PDF s. 289 — Yolcular, yoksullar, çocuklar ve yaşlılar için farklı metinler düzenledi.
 
 **Öncüller** Tedbîr ve sağlığın korunması literatürü.
 
@@ -186,7 +186,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Sonraki etki ve tanıklar** Zâdü’l-müsâfir’in Latince dolaşımı Viaticum adıyla izlenir.
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 3. Mısır’daki salgınların bölgesel açıklaması
 
@@ -198,7 +198,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, 373–374 — Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı.
+**Dayanak** GAS XIV, TR s. 331, PDF s. 347 — Mısır’a özgü koşullar üzerinden hastalıkların ortaya çıkışını ele alan bir eser yazdı.
 
 **Öncüller** Coğrafî tıp ve çevre gözlemi.
 
@@ -206,7 +206,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Sonraki etki ve tanıklar** Ali b. Rıdvân karşı görüşleriyle birlikte bu malzemeyi korur.
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 ### 4. Benzer nedenli hastalıklarda ayırıcı tanı
 
@@ -218,7 +218,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, 374–375 — Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı.
+**Dayanak** GAS XIV, TR s. 332, PDF s. 348 — Nedenleri birbirine benzeyen, belirtileri ise ayrılan hastalıkları müstakil bir kitapta ele aldı.
 
 **Öncüller** Tıbbî belirti ve hastalık tasnifi.
 
@@ -226,7 +226,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Sonraki etki ve tanıklar** Bağdat ve Patna tanıkları daha sonraki katalog bilgilerinde belirtilir.
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### 5. Afrika tarihine biyografik kaynak sağlaması
 
@@ -238,7 +238,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, 306–307 — On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi.
+**Dayanak** GAS III, TR s. 268, PDF s. 290 — On ciltlik et-Ta‘rîf’te çağdaşlarının biyografilerini derledi.
 
 **Öncüller** Muasırların biyografilerinin derlenmesi.
 
@@ -246,7 +246,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Sonraki etki ve tanıklar** Anonim el-Uyûn ve’l-hadâik, Afrika için bu çalışmayı başlıca kaynak olarak kullanır.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 6. Çocuk sağlığı üzerine müstakil eser
 
@@ -258,7 +258,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIV, 374–375 — Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı.
+**Dayanak** GAS XIV, TR s. 332, PDF s. 348 — Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın konusu yaptı.
 
 **Öncüller** Tedbîr literatürü.
 
@@ -266,7 +266,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Sonraki etki ve tanıklar** Eser Muhammed el-Habîb el-Hîle tarafından 1968’de Tunus’ta yayımlandı ve Almancaya çevrildi.
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ## Haritalar ve belgeler
 
@@ -278,7 +278,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 ## Eserler
 
@@ -296,7 +296,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Neşir ve tercüme** Latinceye tercüme edilmiş, tekrar tekrar istinsah edilmiş ve Yunanca ve İbraniceye tercüme edilmiştir. Bu kitabın Batı tıbbı için önemi, ilk kez Steinschneider'ın keşf
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 ### 2. Zâdü’l-müsâfir ve kūtü’l-hâdır
 
@@ -306,11 +306,11 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Statü** Mevcut
 
-**Açıklama** Yolculukta karşılaşılan tıbbî meseleleri ele alır. XIV. cilt, ilk katalogda bu esere bağlanan üç nüshanın Tıbbü’l-fukarâ’ya ait olduğunu bildirir. İzmir ve Dresden yazmalarının tıpkıbasımı 1996’da iki cilt hâlinde yayımlanmıştır. GAS XIV, 374–375
+**Açıklama** Yolculukta karşılaşılan tıbbî meseleleri ele alır. XIV. cilt, ilk katalogda bu esere bağlanan üç nüshanın Tıbbü’l-fukarâ’ya ait olduğunu bildirir. İzmir ve Dresden yazmalarının tıpkıbasımı 1996’da iki cilt hâlinde yayımlanmıştır. GAS XIV, TR s. 332, PDF s. 348
 
 **Nüshalar** Paris 2884 · Kahire VI, 37 · Tahran, Melik 4486
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 ### 3. Ṭıbbü'l-fukarâ' ve'l-mesâkîn
 
@@ -320,11 +320,11 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Statü** Mevcut
 
-**Açıklama** Gotha 2034 (vr. 1-26), Escurial 857/2 (vr. 61-101, h. 907), Bursa, Haraçç1 1126/1 (1ª-48ᵇ, h. 805), Cambridge, Or. 1021/12 (vr. 1-26, h. 1121, bkz. Arberry 29a), Paris 3038 (vr. 1-54, Vajda 699), Bağdat, Methaf 2103 (14 vr., h. 12. yy., bkz. G. Awad, Sumer 15/1959/15), Rabâṭ, Kettânî 938 (bkz. 82-134, h. 1128) XIV. ciltte düzeltilen üç nüsha bu esere aittir. GAS XIV, 374–375
+**Açıklama** Gotha 2034 (vr. 1-26), Escurial 857/2 (vr. 61-101, h. 907), Bursa, Haraçç1 1126/1 (1ª-48ᵇ, h. 805), Cambridge, Or. 1021/12 (vr. 1-26, h. 1121, bkz. Arberry 29a), Paris 3038 (vr. 1-54, Vajda 699), Bağdat, Methaf 2103 (14 vr., h. 12. yy., bkz. G. Awad, Sumer 15/1959/15), Rabâṭ, Kettânî 938 (bkz. 82-134, h. 1128) XIV. ciltte düzeltilen üç nüsha bu esere aittir. GAS XIV, TR s. 332, PDF s. 348
 
 **Nüshalar** Gotha 2034 · Escurial 857/2 · Cambridge, Or. 1021/12 · Paris 3038 · Dublin, Chester Beatty 5224 · Washington, Army Med. Libr. 92/1 · Kahire, tıbb, maš 37 m
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 4. Kitâb Ebdâli'l-'akākir
 
@@ -338,7 +338,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Escurial 896/5
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 5. Kitâb el-Mi de
 
@@ -352,7 +352,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Escurial 852/4
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 6. Risâle fî Siyâseti'ş-şıbyân ve tedbîrihim
 
@@ -366,7 +366,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Venedik, Naniana II, 240
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 7. Ṭıbbü l-meşâyih ve hıfzu şıhhatihim
 
@@ -380,7 +380,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Riyad, M. b. Suûd Üniversitesi 1123/3
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### 8. Kitâb fi Fünûni ṭ-ṭîb ve'l-'ttr
 
@@ -394,7 +394,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Ankara, Saib 5143
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 9. Kitâbü’l-Havâs
 
@@ -406,7 +406,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** K. el-Havâşs, İbn Ebî Uşaybi a tarafından zikredilen bu eserin Latince ve İbranice tercümeleri günümüze ulaşmıştır, bkz. Steinschneider, Hebr: Übers. No. 452. "Bu yazı, ʿspecifica' diye adlandırılan, bizim ise ʿberaber tesir eden (sympathetisch)' dediğimiz ilaçlarla meşgul olur, çünkü bu ilaçların tesirine, hastalıkların ve onlara tekabül eden ilaçların niteliklerine dair genel teoriden çıkmayan hususî bir özellik atfedilir" (Steinschneider, a.e.).
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### 10. Risâle fi’n-nisyân
 
@@ -418,7 +418,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Unutkanlık ve hafizayı besleyen şeyler üzerine bir sultana hitaben yazdığı risâle, İbranice tercümesiyle günümüze ulaşmıştır; kitabın asıl ismini tespit etmek zordur. "Müellifin melankoli hakkındaki meçhul yazıyı iktibas ettiği bu küçük incelemenin, Constantinus Africanus'un de Oblivione adıyla kendi eseri diye umûma yaydığı Latince tercümeyle olan rabıtası mühimdir" (Steinschneider, a.g.e.), krş. Schipperges, Assimilation, s. 46. Constantinus'un intihal ettiği De coitu büyük ihtimalle buraya aittir, ki muhtemel kaynağı Trallesli Alexander idi. Bu yazı, Zâdü'l-müsâfir'in Liber sextus'uyla büyük benzerlik taşır, ki onun ilgili bölümü Constantinus'un tercümesinde bulunmaz (bkz. B. Ben Yahia, Constantin l'Africain et l'école de Solerne, Cahiers de Tunisie 3/1955/57). Constantinus'un elindeki örneğin, İbnü'l-Cezzâr'ın müstakil bir yazısı olup olmadığı ya da bu örneğin Zâdü'l-müsâfir'in eksik olan bölümlerini ihtiva edip etmediği araştırılması gereken bir meseledir, krş. yine Schipperges, Assimiltion, s. 44.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 11. el-Bugye
 
@@ -430,7 +430,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** ya da K. fi'l-Edviyeti'l-mürekkebe, Halep, el-Cezzâr (bkz. Sbath, Fihris I, 76, No. 618)
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 12. Kitâbü’l-Ahcâr
 
@@ -442,7 +442,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** K. el-Aḥcâr'dan et-Temîmî'nin el-Mürşid'inde kaynak olarak istifade edilir (bkz. aş., s. 317).
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 13. Kitâb el-ʿUdde li-ṭûli'l-müdde
 
@@ -454,7 +454,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** bu eser, İbnü'l-Cezzâr'ın [307] en mühim tip kitabıdır ki İbn Ebî Uşaybi' a bunu görmüştür. Bu kitap, ʿAlî b. İbrâhîm b. Buhtîşûiun Teşrîhu'l-'ayn'ında zikredilir, bkz. Meyerhof, Arch. f. Gesch. d. Med. 20/1928/75. (bkz. yine aş., s. 413 vd.)
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 14. Kūtü’l-mukīm
 
@@ -466,7 +466,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 15. Risâle fi’n-nefs ve zikri ihtilâfi’l-evâil fîhâ
 
@@ -478,7 +478,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 16. et-Tehazzür min ihrâci’d-dem min gayri hâcet
 
@@ -490,7 +490,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 17. Risâle fi’z-zükâm
 
@@ -502,7 +502,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 18. Risâle fi’n-nevm ve’l-yakaza
 
@@ -514,7 +514,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 19. Mücerrebât fi’t-tıbb
 
@@ -526,7 +526,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 20. Nasâihu’l-ebrâr
 
@@ -538,7 +538,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 21. el-Muhteberât
 
@@ -550,7 +550,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 22. İstihâne bi’l-mevt
 
@@ -562,7 +562,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 23. Fi’l-mak‘ade ve evcâihâ
 
@@ -574,7 +574,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 24. el-Mükellel fi’l-edeb
 
@@ -586,7 +586,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 25. el-Bülga fî hıfzı’s-sıhha
 
@@ -598,7 +598,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 26. Makāle fi’l-hammâmât
 
@@ -610,7 +610,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 27. et-Ta‘rîf bi-sahîhi’t-târîh
 
@@ -622,7 +622,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 28. Ahbârü’d-devle
 
@@ -634,7 +634,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 29. el-Fusûl fî sâiri’l-ulûm ve’l-belâgāt
 
@@ -646,7 +646,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### 30. Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr
 
@@ -658,7 +658,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** ve-'ilâci mâ yutehavvefu minhu, Mısır' da salgın hastalıkların ortaya çıkmasının nedenlerine dair kitap. İbn Ebî Uşaybi ʿa tarafından tanıtılmıştır II, 39; ʿAlî b. Riḍvân tarafından Risale
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 ### 31. Acâibü’l-büldân
 
@@ -670,7 +670,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** 2. - K. ʿAcâ'ibü'l-büldân (ya da ʿAcâ'ibü'l-ard), alıntılar: Ebû ʿAbdullâh ez-Zührî, K. el-Cuğrâfiyâ, Şam 1968, s. 194, 233, 259, 260, 276, 279, 289; İbnü 1-Bayṭâr, el-Câmiʿ li-müfredâti'l-edviye ve'l-ecziye II, Bûlâḳ Hicri 1291, s. 167; Aḥmed b. ʿAlî b. Zünbül el-Mahalli'nin (960/1553civarı, bkz. Brockelmann G II, 298) Tuḥfetü'l-mülük ve'r-rağâ'ib li-mâ fi'l-berri ve'l-bahri min el-'acâ'ibi ve'l-ğarâ'ib adlı eserinin kaynakları arasında yer alır. Yazmalar Oxford, Bodl., Hunt. 189 (281 vd., 1023 H., bkz. Cat. Uri, s. 193, bkz. Nicoll, s. 124).
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 ### 32. Maḳâle fi'ṭ-Ṭuhâl
 
@@ -684,7 +684,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Oxford, Bodl., Marsh. 215/4
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### 33. Kitâb fî Ekâvîli Câlînûs fi'l-haṣâi'l-mütevellid ve'l-mesâne
 
@@ -698,7 +698,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Oxford, Bodl., Marsh. 215/3
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### 34. Kitâb ʿAlâ re'yi İbukrâṭ ve-Câlînûs fi's-su'âl ve-esbâbihî ve-ṭarâ' iki ʿilâcihî
 
@@ -712,7 +712,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Nüshalar** Oxford, Marsh. 215/2
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### 35. Kitâb el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ
 
@@ -728,7 +728,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Neşir ve tercüme** yayımlanmıştır, Halep 1978.
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### 36. Kitâbü’l-Cüzâm
 
@@ -740,7 +740,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 18, K. el-Cuzâm, Elephantiasis hakkında (eserin Latince tercümesinin, fakat müellif olarak onstantinus Africanus ismi altında günümüze ulaştığı anlaşılıyor) müellif tarafından K. aṭ-Ṭihal' de (okz. yk., no. 17) alıntılanıyor. Sezgin, Constantinus Africanus adı altında bir Latince tercümenin de korunduğu ihtimalini verir.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 37. Kitâbü’l-Yerekān
 
@@ -752,7 +752,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 19, K. el-Yerekân sarılık hakkında, müellif tarafından K. eṭ-Ṭihâl' de (bkz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 38. el-Fusûl fî usûli’t-tıb
 
@@ -764,7 +764,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 20, K. el-Fuṣûl fî uşûli'ṭ-ṭib, tıbbın yöntemleri hakkında, müellif tarafından K. et-Tihal' de (bkz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 39. Kitâbü’l-İstiskā
 
@@ -776,7 +776,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 21, K. el-Istiskâ', ödem hakkında, müellif tarafından K. eṭ-Ṭihâl de (bkz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 40. Kitâbü’s-Semâim
 
@@ -788,7 +788,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 22, K. es-Semâ'im (ya da K. es-Sumûm), zehirler kitabı, İbn Semecûn tarafından II, 4ª, 74", 116ª, 118ª, 176ª, 198h, 206ª, 266ª, II (Brit. Libr.) 8", 10", 25ª, 35", 36ª, 36 de; Mervân b. Cenâḥ tarafından Telhiş 8ª, 15h, 19ª, 38ª, 44ª, 64ª, 78ª, 79%, 80%, 83''de alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 41. Kitâbü’l-Edhân
 
@@ -800,7 +800,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 23, K. el-Edhân, yağlar kitabı, İbn Semecûn tarafından II, 19° de alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 42. Kitâbü’l-Bedî‘
 
@@ -812,7 +812,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 24, K. el-Bedí', ilaçlar hakkında, İbn Semecûn tarafından II, 102ª, 108ª' da; Mervân b. Cenâḥ tarafından Telhiş 24%, 25ª, 71ª, 71"'de alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### 43. Kitâbü’l-Et‘ime
 
@@ -824,7 +824,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** No. 25, K. el-Et ʿime, İbn Semecûn tarafından II, 143ª' da alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ## Yazma nüshaların dağılımı
 
@@ -860,7 +860,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Tercümelerdeki başlıklar ayrıca birer telif sayılmaz.
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 ### Farklı okuyucular için tıp kitapları
 
@@ -868,7 +868,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Seyahat kitabıyla Rufus’un metni arasındaki ilişkinin derecesi ihtiyatla değerlendirilir.
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 ### Mısır’daki salgınların bölgesel açıklaması
 
@@ -876,7 +876,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Sonraki eleştirmenin doğrudan gözlemleri ile müellifin açıklamaları ayrı tanıklardır.
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 ### Benzer nedenli hastalıklarda ayırıcı tanı
 
@@ -884,7 +884,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eserin kapsamı, tüm vakalara uygulanabilen bir tanı kuralı olarak genişletilemez.
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ### Afrika tarihine biyografik kaynak sağlaması
 
@@ -892,7 +892,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** Eserin sonraki kullanımı on cildin tamamının korunduğu anlamına gelmez.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 ### Çocuk sağlığı üzerine müstakil eser
 
@@ -900,7 +900,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Açıklama** İlave yazmanın tarihi eserin telif tarihi değildir.
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ## GAS’ta anılan kaynaklar
 
@@ -912,7 +912,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** K. el-Aḥcâr'dan et-Temîmî'nin el-Mürşid'inde kaynak olarak istifade edilir (bkz. aş., s. 317).
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 **Eser** et-Ta‘rîf bi-sahîhi’t-târîh
 
@@ -920,7 +920,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 **Eser** Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr
 
@@ -928,7 +928,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** ve-'ilâci mâ yutehavvefu minhu, Mısır' da salgın hastalıkların ortaya çıkmasının nedenlerine dair kitap. İbn Ebî Uşaybi ʿa tarafından tanıtılmıştır II, 39; ʿAlî b. Riḍvân tarafından Risale
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 **Eser** Acâibü’l-büldân
 
@@ -936,7 +936,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** 2. - K. ʿAcâ'ibü'l-büldân (ya da ʿAcâ'ibü'l-ard), alıntılar: Ebû ʿAbdullâh ez-Zührî, K. el-Cuğrâfiyâ, Şam 1968, s. 194, 233, 259, 260, 276, 279, 289; İbnü 1-Bayṭâr, el-Câmiʿ li-müfredâti'l-edviye ve'l-ecziye II, Bûlâḳ Hicri 1291, s. 167; Aḥmed b. ʿAlî b. Zünbül el-Mahalli'nin (960/1553civarı, bkz. Brockelmann G II, 298) Tuḥfetü'l-mülük ve'r-rağâ'ib li-mâ fi'l-berri ve'l-bahri min el-'acâ'ibi ve'l-ğarâ'ib adlı eserinin kaynakları arasında yer alır. Yazmalar Oxford, Bodl., Hunt. 189 (281 vd., 1023 H., bkz. Cat. Uri, s. 193, bkz. Nicoll, s. 124).
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 **Eser** Kitâbü’l-Cüzâm
 
@@ -944,7 +944,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 18, K. el-Cuzâm, Elephantiasis hakkında (eserin Latince tercümesinin, fakat müellif olarak onstantinus Africanus ismi altında günümüze ulaştığı anlaşılıyor) müellif tarafından K. aṭ-Ṭihal' de (okz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** Kitâbü’l-Yerekān
 
@@ -952,7 +952,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 19, K. el-Yerekân sarılık hakkında, müellif tarafından K. eṭ-Ṭihâl' de (bkz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** el-Fusûl fî usûli’t-tıb
 
@@ -960,7 +960,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 20, K. el-Fuṣûl fî uşûli'ṭ-ṭib, tıbbın yöntemleri hakkında, müellif tarafından K. et-Tihal' de (bkz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** Kitâbü’l-İstiskā
 
@@ -968,7 +968,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 21, K. el-Istiskâ', ödem hakkında, müellif tarafından K. eṭ-Ṭihâl de (bkz. yk., no. 17) alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** Kitâbü’s-Semâim
 
@@ -976,7 +976,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 22, K. es-Semâ'im (ya da K. es-Sumûm), zehirler kitabı, İbn Semecûn tarafından II, 4ª, 74", 116ª, 118ª, 176ª, 198h, 206ª, 266ª, II (Brit. Libr.) 8", 10", 25ª, 35", 36ª, 36 de; Mervân b. Cenâḥ tarafından Telhiş 8ª, 15h, 19ª, 38ª, 44ª, 64ª, 78ª, 79%, 80%, 83''de alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** Kitâbü’l-Edhân
 
@@ -984,7 +984,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 23, K. el-Edhân, yağlar kitabı, İbn Semecûn tarafından II, 19° de alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** Kitâbü’l-Bedî‘
 
@@ -992,7 +992,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 24, K. el-Bedí', ilaçlar hakkında, İbn Semecûn tarafından II, 102ª, 108ª' da; Mervân b. Cenâḥ tarafından Telhiş 24%, 25ª, 71ª, 71"'de alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Eser** Kitâbü’l-Et‘ime
 
@@ -1000,7 +1000,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Bilgi** No. 25, K. el-Et ʿime, İbn Semecûn tarafından II, 143ª' da alıntılanıyor.
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 ### Neşir ve tercüme
 
@@ -1010,7 +1010,7 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Konu** Latinceye tercüme edilmiş, tekrar tekrar istinsah edilmiş ve Yunanca ve İbraniceye tercüme edilmiştir. Bu kitabın Batı tıbbı için önemi, ilk kez Steinschneider'ın keşf
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 **Eser** K. el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ
 
@@ -1018,47 +1018,47 @@ Siyâsetü’s-sıbyân ve tedbîrihim çocuk bakımını ayrı bir kitabın kon
 
 **Konu** yayımlanmıştır, Halep 1978.
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS III, 304–305
+**GAS atfı** GAS III, TR s. 266, PDF s. 288
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** el-İ‘timâd fi’l-edviyeti’l-müfrede · Zâdü’l-müsâfir ve kūtü’l-hâdır · Basit ilaç bilgisinin düzenlenmesi
 
-**GAS atfı** GAS III, 305–306
+**GAS atfı** GAS III, TR s. 267, PDF s. 289
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Ṭıbbü'l-fukarâ' ve'l-mesâkîn · K. Ebdâli'l-'akākir · K. el-Mi de · R. fî Siyâseti'ş-şıbyân ve tedbîrihim · K. fi Fünûni ṭ-ṭîb ve'l-'ttr · Kitâbü’l-Havâs · Farklı okuyucular için tıp kitapları
 
-**GAS atfı** GAS XIV, 374–375
+**GAS atfı** GAS XIV, TR s. 332, PDF s. 348
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Ṭıbbü l-meşâyih ve hıfzu şıhhatihim · Maḳâle fi'ṭ-Ṭuhâl · K. fî Ekâvîli Câlînûs fi'l-haṣâi'l-mütevellid ve'l-mesâne · K. ʿAlâ re'yi İbukrâṭ ve-Câlînûs fi's-su'âl ve-esbâbihî ve-ṭarâ' iki ʿilâcihî · K. el-Fark beyne'l- ilel elletî teştebihu esbâbuhâ ve-tehtelifu a'râduhâ · Benzer nedenli hastalıklarda ayırıcı tanı · Çocuk sağlığı üzerine müstakil eser
 
-**GAS atfı** GAS III, 306–307
+**GAS atfı** GAS III, TR s. 268, PDF s. 290
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Risâle fi’n-nisyân · el-Bugye · Kitâbü’l-Ahcâr · K. el-ʿUdde li-ṭûli'l-müdde · Kūtü’l-mukīm · Risâle fi’n-nefs ve zikri ihtilâfi’l-evâil fîhâ · et-Tehazzür min ihrâci’d-dem min gayri hâcet · Risâle fi’z-zükâm · Risâle fi’n-nevm ve’l-yakaza · Mücerrebât fi’t-tıbb · Nasâihu’l-ebrâr · el-Muhteberât · İstihâne bi’l-mevt · Fi’l-mak‘ade ve evcâihâ · el-Mükellel fi’l-edeb · el-Bülga fî hıfzı’s-sıhha · Makāle fi’l-hammâmât · et-Ta‘rîf bi-sahîhi’t-târîh · Ahbârü’d-devle · el-Fusûl fî sâiri’l-ulûm ve’l-belâgāt · Afrika tarihine biyografik kaynak sağlaması
 
-**GAS atfı** GAS XIV, 373–374
+**GAS atfı** GAS XIV, TR s. 331, PDF s. 347
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Na‘tü’l-esbâbi’l-müvellide li’l-vebâ bi-Mısr · Acâibü’l-büldân · Mısır’daki salgınların bölgesel açıklaması
 
-**GAS atfı** GAS VII, 386–387
+**GAS atfı** GAS VII, TR s. 340, PDF s. 360
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Kitâbü’l-Cüzâm · Kitâbü’l-Yerekān · el-Fusûl fî usûli’t-tıb · Kitâbü’l-İstiskā · Kitâbü’s-Semâim · Kitâbü’l-Edhân · Kitâbü’l-Bedî‘ · Kitâbü’l-Et‘ime
 
-**GAS atfı** GAS III, 303–304
+**GAS atfı** GAS III, PDF s. 287
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

@@ -16,13 +16,13 @@
     "dogum_yeri": {
       "sehir": "Belirlenemedi",
       "bolge": "Belirlenemedi",
-      "gas": "GAS IV, 281–282",
+      "gas": "GAS IV, TR s. 252, PDF s. 266",
       "not": "Başvurulan biyografik pasajda şehir adı verilmez."
     },
     "olum_yeri": {
       "sehir": "Belirlenemedi",
       "bolge": "Belirlenemedi",
-      "gas": "GAS IV, 281–282",
+      "gas": "GAS IV, TR s. 252, PDF s. 266",
       "not": "Başvurulan biyografik pasajda şehir adı verilmez."
     },
     "faaliyet_merkezleri": [
@@ -31,7 +31,7 @@
         "bolge": "Belirlenemedi",
         "rol": "Başvurulan pasaj bir faaliyet şehrini belirlemeye elvermez.",
         "donem": "3./9. yüzyılın ikinci yarısı ve 4./10. yüzyıl başı",
-        "gas": "GAS IV, 281–282"
+        "gas": "GAS IV, TR s. 252, PDF s. 266"
       }
     ],
     "seyahat_rotasi": [
@@ -40,7 +40,7 @@
         "sehir": "Belirlenemedi",
         "bolge": "Belirlenemedi",
         "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
-        "gas": "GAS IV, 281–282"
+        "gas": "GAS IV, TR s. 252, PDF s. 266"
       }
     ]
   },
@@ -52,31 +52,31 @@
     "Tıp"
   ],
   "epigraf_ozet": "Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar.",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
   "adas_uyarisi": [],
   "one_cikan_katkilar": [
     {
       "baslik": "Nabatî ziraat bilgisinin Arapçaya aktarımı",
       "deger": "Ziraat",
       "ozet": "Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar.",
-      "gas": "GAS IV, 318–319"
+      "gas": "GAS IV, TR s. 285, PDF s. 299"
     },
     {
       "baslik": "Eski astroloji kaynaklarının seçilmesi ve notlandırılması",
       "deger": "Ziraat",
       "ozet": "Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar.",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     }
   ],
   "biyografi": [
-    "Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinlerin Arapça tercümesini ayırır. Tıp cildinde ilk ad için Muhammed ve Ahmed biçimleri kaydedilir. Astroloji cildi, İbn Vahşiyye’nin tercümenin yanı sıra kaynaklarını kısaltıp kendi notlarını eklediğini gösterir. (GAS IV, 281–282)"
+    "Sezgin, eski Kaldelilere nispet edilen metinlerin müellifliği ile bu metinlerin Arapça tercümesini ayırır. Tıp cildinde ilk ad için Muhammed ve Ahmed biçimleri kaydedilir. Astroloji cildi, İbn Vahşiyye’nin tercümenin yanı sıra kaynaklarını kısaltıp kendi notlarını eklediğini gösterir. (GAS IV, TR s. 252, PDF s. 266)"
   ],
   "ilmi_sahsiyet": [
-    "Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar. Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır. (GAS IV, 318–319)",
-    "Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar. Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez. (GAS VII, 161–162)",
-    "Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir. Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez. (GAS IV, 282–283)",
-    "Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder. Mukaddime bu yönüyle bir kaynak tarihi tanığıdır. Müelliflik ile çevirmenlik ayrı değerlendirilir. (GAS III, 293–295)",
-    "Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir. Metnin renklendirmeye dair tanımı modern katalogda verilmiştir. F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler. (GAS V, 424–425)"
+    "Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar. Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır. (GAS IV, TR s. 285, PDF s. 299)",
+    "Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar. Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez. (GAS VII, TR s. 141, PDF s. 161)",
+    "Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir. Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez. (GAS IV, TR s. 253, PDF s. 267)",
+    "Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder. Mukaddime bu yönüyle bir kaynak tarihi tanığıdır. Müelliflik ile çevirmenlik ayrı değerlendirilir. (GAS III, TR s. 257, PDF s. 279)",
+    "Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir. Metnin renklendirmeye dair tanımı modern katalogda verilmiştir. F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler. (GAS V, TR s. 382, PDF s. 402)"
   ],
   "katkilar": [
     {
@@ -86,11 +86,11 @@
       "alan": "Ziraat",
       "metin": "Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır. Çevirmen kaynak dili eski Süryanice ve Nabat dili ifadeleriyle tanımlar.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS IV, 318–319 — Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır.",
+      "dayanak": "GAS IV, TR s. 285, PDF s. 299 — Toprağın işlenmesi, ekinlerin ve ağaçların bakımı ile ürünlere gelen zararlar ortak bir külliyatta toplanır.",
       "onculler": "Nabatî ve Süryanice ziraat geleneği.",
       "ihtiyat_kaydi": "Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır.",
       "sonraki_etki": "Çeviri, sonraki ziraat tarihçilerine bu külliyatı inceleme imkânı vermiştir.",
-      "gas": "GAS IV, 318–319"
+      "gas": "GAS IV, TR s. 285, PDF s. 299"
     },
     {
       "no": 2,
@@ -99,11 +99,11 @@
       "alan": "Astroloji",
       "metin": "Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler. Yer yer kendi açıklamalarını eklemesi, tercüman ile önceki metnin sesini ayırmayı mümkün kılar.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VII, 161–162 — Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler.",
+      "dayanak": "GAS VII, TR s. 141, PDF s. 161 — Esrârü’l-felek’i geniş bir Babil eserinden kısalttığını söyler.",
       "onculler": "Babil’e nispet edilen astroloji metinleri.",
       "ihtiyat_kaydi": "Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez.",
       "sonraki_etki": "Öğrencisi İbnü’z-Zeyyât aktarımda anılır.",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "no": 3,
@@ -112,11 +112,11 @@
       "alan": "Simya",
       "metin": "Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS IV, 282–283 — Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir.",
+      "dayanak": "GAS IV, TR s. 253, PDF s. 267 — Usûl, Kenz ve Keşfü’r-rumûz başlıklarının yazmaları ile yalnız iktibas halinde korunan parçalar farklı aktarım yollarını gösterir.",
       "onculler": "Eski Kaldelilere nispet edilen gelenek.",
       "ihtiyat_kaydi": "Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez.",
       "sonraki_etki": "Nüveyrî’nin alıntıları, bağımsız nüshadan farklı bir tanıklık sağlar.",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 4,
@@ -125,11 +125,11 @@
       "alan": "Tıp tarihi",
       "metin": "Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder. Mukaddime bu yönüyle bir kaynak tarihi tanığıdır.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS III, 293–295 — Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder.",
+      "dayanak": "GAS III, TR s. 257, PDF s. 279 — Zehirler hakkındaki tercümenin mukaddimesinde konuyu daha önce Arapça işlemiş kitaplardan söz eder.",
       "onculler": "Süryani çevrelerde oluşmuş olması muhtemel eski metin.",
       "ihtiyat_kaydi": "Müelliflik ile çevirmenlik ayrı değerlendirilir.",
       "sonraki_etki": "Levey eserin başka toksikoloji literatürüyle ilişkisini incelemiştir.",
-      "gas": "GAS III, 293–295"
+      "gas": "GAS III, TR s. 257, PDF s. 279"
     },
     {
       "no": 5,
@@ -138,11 +138,11 @@
       "alan": "Simya",
       "metin": "Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir. Metnin renklendirmeye dair tanımı modern katalogda verilmiştir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS V, 424–425 — Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir.",
+      "dayanak": "GAS V, TR s. 382, PDF s. 402 — Başlıksız bir metin İbn Vahşiyye’nin simya yazıları arasında kaydedilir.",
       "onculler": "İbn Vahşiyye adıyla dolaşan simya metinleri.",
       "ihtiyat_kaydi": "F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler.",
       "sonraki_etki": "Kahire Dâr, tab. 731, vr. 9–10 tanığı iki değerlendirmeyi karşılaştırmaya imkân verir.",
-      "gas": "GAS V, 424–425"
+      "gas": "GAS V, TR s. 382, PDF s. 402"
     }
   ],
   "kuramsal_kopus": [],
@@ -152,7 +152,7 @@
       "kod": "Ragıp 963/4",
       "yazma": "Ragıp 963/4",
       "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     }
   ],
   "iliskiler": [],
@@ -171,7 +171,7 @@
         "Viyana 1498/5"
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 2,
@@ -184,7 +184,7 @@
         "Meşhed, Cevherşâd 591/1"
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 3,
@@ -196,7 +196,7 @@
         "Konya, Yusufağa 5486"
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 4,
@@ -208,7 +208,7 @@
         "Ankara, Saib 3116"
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 5,
@@ -220,7 +220,7 @@
         "Carullah 1086"
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 6,
@@ -230,7 +230,7 @@
       "ozet": "yapay yaratım hakkındadır. en-Nüveyrî'nin Nihâyetü'l-ereb adlı eserinde bundan alıntılar korunmuştur, XI, 1935, s. 43 vd., bkz. Chwolson, Uberreste der altbabylonischen Literatur s. 11, 164; Kraus II, 121",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 7,
@@ -242,7 +242,7 @@
         "Ankara, Saib 3334"
       ],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 8,
@@ -252,7 +252,7 @@
       "ozet": "Bodl., Hunt. 75/1 (131 vr., h. 971, bkz. Uri s. 206, No. 951), Cambridge'de fotoğrafi vardır, Or. 1665 (bkz. Arberry s. 69)",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "no": 9,
@@ -262,7 +262,7 @@
       "ozet": "Çevirmenin K. İflâhi'l-ard ve Iṣlâhi'z-zer' ve'ş-şecer ve's-simâr ve def'i'l-âfât ʿanhâ' başlığını verdiği Kitâbü'l-Filâhati'n-nebaṭıyye adıyla bilinen kitap, Arap literatüründe Ebû Bekr İBN VAHŞİYYE'nin (ö. 4./10. yüzyılın başı) tercümesi olarak bilinen yazılar arasındadır. Çevirmen özgün eserin dilini \"eski Süryanice\" (es-Süryâniyyetü'l-kadîme) olarak, ancak bir yerde \"lüğatü'n-Nebaṭ\" olarak daha ayrıntılı şekilde tanımlar. Bu şekilde [319] bu dilden tercümenin Arapçayla akraba olduğundan dolayı kolay olduğu görüşene karşı çalışmasını savunur'. Sözde müellifin adı Kuşâmî'dir, ama o kendisini tek müellif olarak göstermez, aksine kendisinden öncekilerin eserlerini tamamladığını iddia eder: \"Hiçbir müellif, konusunu tamamen tüketmez, aksine yalnızca bazı şeyleri verip birçoğunu atlar ve konu hakkında ayrıca düşünmeyi ve verilenden gerekli sonuçları çıkarmayı okuruna bırakır. Kuşâmî ayrıca gelecekte kendisinden daha icatçı ve akıllı, bunun yanı sıra ziraat bilimini onun (Kûs'âmî) yapabileceğinden daha ileri götürecek bir müellifin ortaya çıkacağını söyler, (örneğin) Dağîş'in kendi döneminde çeşitli ziraat konuları hakkında yazmış olduğu gibi, uzun süre sonra ziraat hakkında çok da önemli bir eser vermemiş olan, ancak yine de Dağrîş'i takip etmiş ve onun sözlerine kendi bulduğu şeylerden eklemeler yapan Yanbûşâd ortaya çıkmıştır\"; nihayet bu ikisinden sonra, kendisini onlarla eşit görmek istemeden, Kuşâmî'nin kendisi ortaya çıkar, ….. bu ikisinin söylediklerini yazıp düzeltir, onların yazdıklarını okur ve kendı bulduğu çeşıtli şeyleri eklers ›. Kusâmî nin, Dağrîs' in tüm eserlerini ve bunların arasında tarım konusundaki eserini de zor anlaşılır dizeler halinde yazdığını ve bu nedenle kendisinin (yani Kuşâmî) onun eserlerinden bazı şeyleri ona anlaşılır gelmediği için aktarmadığını açıkça söylemesi özellikle ilginçtir\"4. Çevirmen İbn Vaḥşiyye, her müellifin katkılarına ilişkin, üç müelliften ilki olan Dağîs'in bölümlere ayrılmış eksiksiz bir eser yazdığını ve ondan sonra gelen diğer ikisinin",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS IV, 318–319"
+      "gas": "GAS IV, TR s. 285, PDF s. 299"
     },
     {
       "no": 10,
@@ -272,7 +272,7 @@
       "ozet": "Ebû Bekr Muḥammed (ya da Aḥmed) b. ʿAlî b. Vaḥşiyye (bkz. GAS IV, 282), büyük ihtimalle İslam öncesi devirde Süryanilerin bulunduğu çevrelerde ortaya çıkmış olan zehirler hakkındaki \"Nabatça sözde epigrafi tercüme ederek Arap tıbbına katkıda bulunmuştur (krş. GAS IV, 317 vd.). İbn Vaḥşiyye, tercümesine yazdığı mukaddimede zehirler hakkında daha önce yazılmış Arapça kitapları zıkreder.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS III, 293–295"
+      "gas": "GAS III, TR s. 257, PDF s. 279"
     },
     {
       "no": 11,
@@ -282,7 +282,7 @@
       "ozet": "Esrâru'l-felek flakâmi'n-nücûm, bizzat verdiği bilgiye göre bu kitabı çok geniş kapsamlı bir \"Babil\" eserinden özet çıkartarak yazdı (bkz. yk., s. 77). İbn Vaḥşiyye sık sık kendi notlarını düşüyor ve bunların her birini açıkça işaretliyor.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "no": 12,
@@ -292,7 +292,7 @@
       "ozet": "Tankalüşâ' nın (takma adı Teukros) K. Şuveri dereci l-felek'inin tercümesi, bkz. yk., s. 71 vd. - k. Tk na nın tercimesi, bk. yk. s. 78. N /S/",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "no": 13,
@@ -302,7 +302,7 @@
       "ozet": "K. el-Edvâr'ın tercümesi, bkz. yk., s. 79.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "no": 14,
@@ -312,7 +312,7 @@
       "ozet": "Esrâru ʿUṭârid, Merkür'ün gizemleri hakkında, Gâyetü'l-ḥakîm 356'da (Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü tutmak için tercümenin tamamlanmasının ardından bu çalışmaya girişeceğini hatırlatıyor'.",
       "nushalar": [],
       "nesir_tercume": "Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "no": 15,
@@ -322,7 +322,7 @@
       "ozet": "- k. Tk na nın tercimesi, bk. yk. s. 78. N /S/",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "no": 16,
@@ -334,7 +334,7 @@
         "Kahire, Dâr, tab. 731"
       ],
       "nesir_tercume": "",
-      "gas": "GAS V, 424–425"
+      "gas": "GAS V, TR s. 382, PDF s. 402"
     }
   ],
   "nusha_dagilimi": [
@@ -369,13 +369,13 @@
         "eser": "K. et-Ta fin veya K. Esrâri'ş-şems ve'l-kamer",
         "nitelik": "İktibas tanığı",
         "bilgi": "yapay yaratım hakkındadır. en-Nüveyrî'nin Nihâyetü'l-ereb adlı eserinde bundan alıntılar korunmuştur, XI, 1935, s. 43 vd., bkz. Chwolson, Uberreste der altbabylonischen Literatur s. 11, 164; Kraus II, 121",
-        "gas": "GAS IV, 282–283"
+        "gas": "GAS IV, TR s. 253, PDF s. 267"
       },
       {
         "eser": "Esrâru Utârid",
         "nitelik": "İktibas tanığı",
         "bilgi": "Esrâru ʿUṭârid, Merkür'ün gizemleri hakkında, Gâyetü'l-ḥakîm 356'da (Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü tutmak için tercümenin tamamlanmasının ardından bu çalışmaya girişeceğini hatırlatıyor'.",
-        "gas": "GAS VII, 161–162"
+        "gas": "GAS VII, TR s. 141, PDF s. 161"
       }
     ],
     "nesir_tercume": [
@@ -383,7 +383,7 @@
         "eser": "Esrâru Utârid",
         "dil": "GAS kaydına göre",
         "konu": "Almanca trc., 371) alıntılanıyor. Esrâru'l-felek'te İbn Vaḥşiyye öğrencisi İbnü'z-Zeyyât'a Serâ'iru ʿUṭârid başlıklı bir kitap yazacağına söz verdiğini ve sözünü",
-        "gas": "GAS VII, 161–162"
+        "gas": "GAS VII, TR s. 141, PDF s. 161"
       }
     ],
     "incelemeler": [],
@@ -395,166 +395,166 @@
       "baslik": "Nabatî ziraat bilgisinin Arapçaya aktarımı",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Özgün metnin tarihi ve katmanları araştırmacılar arasında tartışmalıdır.",
-      "gas": "GAS IV, 318–319"
+      "gas": "GAS IV, TR s. 285, PDF s. 299"
     },
     {
       "baslik": "Eski astroloji kaynaklarının seçilmesi ve notlandırılması",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Kaynakta bulunan anakronizmlerin tamamını çevirmene yüklemek gerekmez.",
-      "gas": "GAS VII, 161–162"
+      "gas": "GAS VII, TR s. 141, PDF s. 161"
     },
     {
       "baslik": "Simya metinlerinin aktarımını belgeleyen külliyat",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Kaydın İbn Vahşiyye adıyla aktarılması her metinde özgün müellifliği ispat etmez.",
-      "gas": "GAS IV, 282–283"
+      "gas": "GAS IV, TR s. 253, PDF s. 267"
     },
     {
       "baslik": "Tıp literatüründe kaynakların tanıtılması",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Müelliflik ile çevirmenlik ayrı değerlendirilir.",
-      "gas": "GAS III, 293–295"
+      "gas": "GAS III, TR s. 257, PDF s. 279"
     },
     {
       "baslik": "Simya literatüründe renklendirme metninin aktarılması",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "F. Seyyid müstakil makale olarak betimlerken Kraus simya eserlerinden alıntılar olarak niteler.",
-      "gas": "GAS V, 424–425"
+      "gas": "GAS V, TR s. 382, PDF s. 402"
     }
   ],
   "gas_dizin": [
     {
-      "gas": "GAS IV, 282–283",
+      "gas": "GAS IV, TR s. 253, PDF s. 267",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "K. el-Uşûli'l-kebîr veya Uşûlü'l-hikme · Kenzü'l-esrâr veya Kenzü'l-hikme · Keşfü'r-rumûz ve işâretü'l-hükemâ' ile'l-haceri'l-aʿẓam · K. el-Vâdıh fitertibi'l-ʿamel ve'l-vâdıh · R. fî ma'rifetil-hacer · K. et-Ta fin veya K. Esrâri'ş-şems ve'l-kamer · Nüzhetü'l-ahdâk tertîbi'l-evfâk · K. eṭ-Ṭilesmât · Simya metinlerinin aktarımını belgeleyen külliyat"
     },
     {
-      "gas": "GAS IV, 318–319",
+      "gas": "GAS IV, TR s. 285, PDF s. 299",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "el-Filâhatü’n-Nebatiyye · Nabatî ziraat bilgisinin Arapçaya aktarımı"
     },
     {
-      "gas": "GAS III, 293–295",
+      "gas": "GAS III, TR s. 257, PDF s. 279",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Kitâbü’s-Sümûm · Tıp literatüründe kaynakların tanıtılması"
     },
     {
-      "gas": "GAS VII, 161–162",
+      "gas": "GAS VII, TR s. 141, PDF s. 161",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Esrârü’l-felek fî ahkâmi’n-nücûm · Tankalûşâ’nın Suverü dereci’l-felek’inin tercümesi · Kitâbü’l-Edvâr tercümesi · Esrâru Utârid · Kitâbü Tıbkânâ tercümesi · Eski astroloji kaynaklarının seçilmesi ve notlandırılması"
     },
     {
-      "gas": "GAS V, 424–425",
+      "gas": "GAS V, TR s. 382, PDF s. 402",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Renklendirme hakkında başlıksız makale · Simya literatüründe renklendirme metninin aktarılması"
     },
     {
-      "gas": "GAS IV, 281–282",
+      "gas": "GAS IV, TR s. 252, PDF s. 266",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Biyografi"
     }
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
       "durum": "var",
       "ozet": "Kitâbü’s-Sümûm, Tıp literatüründe kaynakların tanıtılması"
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Kimya",
       "durum": "var",
       "ozet": "K. el-Uşûli'l-kebîr veya Uşûlü'l-hikme, Kenzü'l-esrâr veya Kenzü'l-hikme, Keşfü'r-rumûz ve işâretü'l-hükemâ' ile'l-haceri'l-aʿẓam, K. el-Vâdıh fitertibi'l-ʿamel ve'l-vâdıh, R. fî ma'rifetil-hacer, K. et-Ta fin veya K. Esrâri'ş-şems ve'l-kamer, Nüzhetü'l-ahdâk tertîbi'l-evfâk, K. eṭ-Ṭilesmât, Simya metinlerinin aktarımını belgeleyen külliyat, el-Filâhatü’n-Nebatiyye, Nabatî ziraat bilgisinin Arapçaya aktarımı, Biyografi"
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Renklendirme hakkında başlıksız makale, Simya literatüründe renklendirme metninin aktarılması"
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Esrârü’l-felek fî ahkâmi’n-nücûm, Tankalûşâ’nın Suverü dereci’l-felek’inin tercümesi, Kitâbü’l-Edvâr tercümesi, Esrâru Utârid, Kitâbü Tıbkânâ tercümesi, Eski astroloji kaynaklarının seçilmesi ve notlandırılması"
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

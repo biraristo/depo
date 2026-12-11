@@ -36,7 +36,7 @@
 - **Ebû Sehl Bişr b. Ya‘kûb b. İshâk el-Müteṭabbib es-Siczî (4./10. yy.)** (`ebu-sehl-es-siczi`): GAS III, 325–326'da hemen Ebû Sehl el-Mesîhî maddesinin üstünde yer alır (üstbilgi: EBÛ SEHL ES-SİCZÎ - EBÛ SEHL EL-MESÎHÎ). Prens Ebû Ahmed Halef b. Ahmed'e (ö. 399/1009 Cürcân'da) ithaf edilen dört makâlelik 'er-Resâ'ilü't-tıbbiyye ya da el-Künnâş' (Saray Ahmet III 2704, Nuruosmaniye 3578, Beyazıt 4213, Konya Yusufağa 4984, Râmpûr I 477 tıbb 88) Ebû Sehl es-Siczî'ye aittir; Ebû Sehl el-Mesîhî'ye karıştırılmamalıdır. (GAS III, 325–326)
 - **Ehû Ebî Sehl el-Mesîhî = Ebû Nasr Sa‘îd b. Ebi'l-Hayr el-Mesîhî (ö. 589/1193)** (`ehu-ebi-sehl-el-mesihi`): Cilt III İçindekiler listesinde (s. XI) Ebû Sehl el-Mesîhî'nin hemen altında 'Ehû Ebî Sehl el-Mesîhî' adıyla anılan hekimdir. Fuat Sezgin, VII. Cilt Eklemelerinde (s. 389–390, S. 327 kaydı) bu kişinin Ebû Nasr Sa‘îd b. Ebi'l-Hayr el-Mesîhî (ö. 589/1193, bkz. Br. S I, 892) ile aynı kişi olduğunu düzeltir. 401/1010'da vefat eden Ebû Sehl el-Mesîhî ile karıştırılmamalıdır. (GAS III, XI; VII, 389–390)
 - **Îsâ b. Yahyâ b. İbrâhîm (GAS III, 257)** (`isa-b-yahya-b-ibrahim`): Cilt III Dizininde (TR 388 / PDF 410) 'Îsâ b. Yahyâ bkz. Îsâ b. Yahyâ b. İbrâhîm 257' kaydı hemen 'Îsâ b. Yahyâ Ebû Sehl el-Mesîhî el-Cürcânî'nin üstünde yer alır; farklı şahıstır. (GAS III, 257, TR 388)
-- **Ebû Sehl Veycen b. Rüstem el-Kûhî (4./10. yy.)** (`el-kuhi`): Matematik ve astronomi ciltlerinde (Cilt V, s. 280; Cilt VI, s. 188) ve Cilt VII Dizininde (TR 379 / PDF 399) 'Ebû Sehl el-Mesîhî' ile aynı künye ('Ebû Sehl') başlığı altında ardışık listelenen büyük matematikçi ve astronomdur; karıştırılmamalıdır. (GAS V, 280 (İçindekiler); VI, 188 (İçindekiler); VII, TR 379)
+- **Ebû Sehl Veycen b. Rüstem el-Kûhî (4./10. yy.)** (`ebu-sehl-el-kuhi`): Matematik ve astronomi ciltlerinde (Cilt V, s. 280; Cilt VI, s. 188) ve Cilt VII Dizininde (TR 379 / PDF 399) 'Ebû Sehl el-Mesîhî' ile aynı künye ('Ebû Sehl') başlığı altında ardışık listelenen büyük matematikçi ve astronomdur; karıştırılmamalıdır. (GAS V, 280 (İçindekiler); VI, 188 (İçindekiler); VII, TR 379)
 - **Ebû Sehl b. Nevbaht (el-Fadl b. Nevbaht)** (`el-fadl-b-nevbaht`): Cilt VII Dizininde (TR 379 / PDF 399) hemen 'Ebû Sehl el-Mesîhî'nin altında yer alan erken dönem astronom ve mütercimdir. (GAS VII, TR 379)
 - **Ebû Sehl Îsâ b. Yahyâ et-Taberî (el-Bîrûnî'nin İstî‘âbu'l-vücûh muhatabı)** (`isa-b-yahya-et-taberi`): el-Bîrûnî, usturlap yapımı üzerine kapsamlı eseri İstî‘âbu'l-vücûhi'l-mümkine fî san‘ati'l-usturlâb'ı H. 390'dan önce 'Ebû Sehl Îsâ b. Yahyâ et-Taberî' için kaleme aldığını bildirir (GAS VI, 268–269). GAS VI, 268–269 metninde Sezgin s. 241'e açık çapraz atıf koymazken, aynı listedeki No. 14 Teshîlü't-testîh (GAS VI, 269–270) için açıkça 'Ebû Sehl Îsâ b. Yahyâ el-Mesîhî (bkz. yk., s. 241)' ifadesini kullanır; bu nedenle et-Taberî nisbesi bir kimlik/nisbe varyantı veya ayrım noktası olarak ihtiyatla kaydedilmelidir. (GAS VI, 268–270)
 
@@ -79,7 +79,7 @@ Ebû Sehl el-Mesîhî, GAS III, 327'de 5 numaralı eser olarak kayıtlı bulunan
 - **Öncüllerle Karşılaştırma:** Risalede bizzat alıntıladığı Galen, Hipokrat, Rufus, Cûrcis, et-Taberî, Oribasios, el-Mesîhî [?], Paulos, bir *K. el-Ehcâr* ve [[ebubekir-er-razi|er-Râzî]] (GAS VII, 390).
 - **Sezgin'in İhtiyat Kaydı:** GAS VII, 390'da eserin alıntıladığı isimler arasında 'el-Mesîhî' de zikredilmiştir; bunun müellifin kendi başka bir eserine mi yoksa başka bir Mesîhî'ye mi işaret ettiği metinde ayrıca açıklanmamıştır. GAS V, 416'daki *R. fî Tahkîki'l-vebâ'* kaydı ile Şehit Ali yazmasındaki *Tahkîku emri'l-vebâ'* aynı eserin başlık varyantları olarak görünmektedir.
 - **Sonraki Etkisi:** H. 1255 tarihli Leknev nüshasına kadar Hindistan'da dahi istinsah edilmeye devam etmiş, Sezgin tarafından III. Cilt Ekleri içinde ayrıntılı kaynak ve bölüm analiziyle belgelenmiştir (GAS V, 416; VII, 389–390).
-- **GAS Atfı:** GAS III, 327; V, 416; VII, 389–390
+- **GAS Atfı:** GAS III, 327; V, 416 (PDF 393); VII, 389–390
 
 ### 7.3 Tıp, Nabız, Anatomi ve Mizâc Monografileri (GAS III, 327 Külliyatı) — *Genel Tıp, Nabız Biliminin İlkeleri, İnsan Yaratılışı, Organların Faydaları ve Kötü Mizâc Risaleleri* (`Tıp`)
 GAS III Dizin kayıtlarının gösterdiği üzere Ebû Sehl el-Mesîhî, *el-Kitâb el-mi'e* ve *Tahkîku emri'l-vebâ'* dışında tıp ve insan fizyolojisi-anatomisi alanında altı ayrı eser daha telif etmiştir (GAS III, 327): Genel tıp üzerine *et-Tıbbü'l-küllî*, nabız bilgisi üzerine *K. Usûli ilmi'n-nabd*, insanın yaratılışı ve yapısı üzerine *Halku'l-insân*, organların işlevleri üzerine *Menâfi‘u'l-a‘dâ'*, tıbbî-teolojik hikmet perspektifiyle *K. İzhâri hikmetillâh* ve mizâc bozukluğunun mahiyeti ile sınıfları üzerine *R. fî Tahkîki su'âli'l-mizâc [sû'i'l-mizâc] mâ hüve ve kem esnâfuhû* (GAS III, 327 ve Cilt III Dizin).
@@ -123,9 +123,9 @@ Ebû Sehl el-Mesîhî, doğa bilimleri ve tıbbın yanı sıra teoloji ve felsef
 - **konu:** Matematik, Geometri ve Astronomide Karşılıklı Etkileşim | **oncul:** Batlamyus'un Almagest'i ve klasik geometri ilkeleri | **mesihi:** İhtisâr K. el-Mecistî, K. fî Mebâdi'i'l-hendese, kavuşum risalesi, Babilce ay adları şiiri ve el-Bîrûnî için 12 fizik-matematik incelemesi | **sonraki:** el-Bîrûnî'nin Tahdîd (170) ve Chronologie (Önsöz 47, metin 63) alıntıları; el-Bîrûnî'nin Teshîlü't-testîh'i Mesîhî için yazması | **gas:** GAS III, 326; V, 337; VI, 241, 269–270
 
 ## 10. İlişkiler Ağı (12 Bağlantı)
-- **Ebû Alî İbn Sînâ** (`ibn-sina`) — [aile-ogrenci / Öğrencisi & Yol Arkadaşı | Tıp, Felsefe & Astronomi]: Ebû Sehl el-Mesîhî, İbn Sînâ'nın hocalarından biridir. Heretiklik suçlaması yüzünden talebesi İbn Sînâ ile birlikte Mâzenderân'a kaçarken yolda yakalandığı bir kum fırtınasında 40 yaşında hayatını kaybetmiştir. (GAS III, 326; VI, 241)
-- **Ebü'r-Reyhân el-Bîrûnî** (`el-biruni`) — [aile-ogrenci / İlmî Muhatap & Eser İthaf Ettiği/Aldığı Çağdaş | Matematik, Fizik & Astronomi]: Mesîhî, el-Bîrûnî için fizik ve matematik sahalarında 12 inceleme yazmış; *K. fî Mebâdi'i'l-hendese* eseri el-Bîrûnî (*Chronologie* önsözü, 47) tarafından anılmış, risalesi *Tahdîd*'de (170) ve Babilce ay adlarına dair astronomi şiiri *Chronologie*'de (63) iktibas edilmiştir. el-Bîrûnî de *Makâle fî Teshîli't-testîh el-asturlâbî*'yi onun için yazmıştır. (GAS III, 326; V, 337; VI, 241, 269–270)
-- **Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn** (`harizmsah-memun-b-memun`) — [aile-ogrenci / Hami & Eser İsteyen | Tıp]: Ebû Sehl el-Mesîhî, dört kısımlı *Tahkîku emri'l-vebâ'* adlı eserini Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn'un emriyle telif etmiştir. (GAS VII, 389–390)
+- **Ebû Alî İbn Sînâ** (`ibn-sina`) — [hoca-ogrenci / Öğrencisi & Yol Arkadaşı | Tıp, Felsefe & Astronomi]: Ebû Sehl el-Mesîhî, İbn Sînâ'nın hocalarından biridir. Heretiklik suçlaması yüzünden talebesi İbn Sînâ ile birlikte Mâzenderân'a kaçarken yolda yakalandığı bir kum fırtınasında 40 yaşında hayatını kaybetmiştir. (GAS III, 326; VI, 241)
+- **Ebü'r-Reyhân el-Bîrûnî** (`el-biruni`) — [etki / İlmî Muhatap & Eser İthaf Ettiği/Aldığı Çağdaş | Matematik, Fizik & Astronomi]: Mesîhî, el-Bîrûnî için fizik ve matematik sahalarında 12 inceleme yazmış; *K. fî Mebâdi'i'l-hendese* eseri el-Bîrûnî (*Chronologie* önsözü, 47) tarafından anılmış, risalesi *Tahdîd*'de (170) ve Babilce ay adlarına dair astronomi şiiri *Chronologie*'de (63) iktibas edilmiştir. el-Bîrûnî de *Makâle fî Teshîli't-testîh el-asturlâbî*'yi onun için yazmıştır. (GAS III, 326; V, 337; VI, 241, 269–270)
+- **Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn** (`harizmsah-memun-b-memun`) — [saray-hami / Hami & Eser İsteyen | Tıp]: Ebû Sehl el-Mesîhî, dört kısımlı *Tahkîku emri'l-vebâ'* adlı eserini Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn'un emriyle telif etmiştir. (GAS VII, 389–390)
 - **Batlamyus (Ptolemaios)** (`batlamyus`) — [oncul / Özetlediği Öncül | Astronomi]: Mesîhî, Batlamyus'un *Almagest* (*el-Mecistî*) adlı eserinin özeti olan *İhtisâr K. el-Mecistî*'yi kaleme almıştır. (GAS VI, 241)
 - **Galen (Câlînûs)** (`galen`) — [oncul / Alıntıladığı Öncül | Tıp]: *Tahkîku emri'l-vebâ'* (Şehit Ali 2095, 88–97a) adlı eserinde alıntıladığı antik tıp otoritelerinin başında gelir. (GAS VII, 389–390)
 - **Hipokrat** (`hipokrat`) — [oncul / Alıntıladığı Öncül | Tıp]: *Tahkîku emri'l-vebâ'* adlı eserinde alıntıladığı antik tıp otoritelerindendir. (GAS VII, 389–390)
@@ -163,7 +163,7 @@ Ebû Sehl el-Mesîhî, doğa bilimleri ve tıbbın yanı sıra teoloji ve felsef
   - Meşhed, tıbb 109 (287... vr. — tarama çıktısı PDF=307 sonunda metin kesilmiştir)
 
 ### 2. Tahkîku emri'l-vebâ' [ve-ıslâhuhû izâ veka‘a] *(Alt: R. fî Tahkîki'l-vebâ')*
-- **Alan:** Tıp | **Statü:** Mevcut | **GAS:** GAS III, 327; V, 416; VII, 389–390
+- **Alan:** Tıp | **Statü:** Mevcut | **GAS:** GAS III, 327; V, 416 (PDF 393); VII, 389–390
 - **İçerik:** GAS III, 327'de No. 5 olarak kayıtlı veba risalesidir (Cilt III Dizininde '... ıslâhihî izâ veka‘a' sonuyla, GAS V, 416'da ise 'R. fî Tahkîki'l-vebâ'' adıyla geçer). Emîr Hârizmşâh b. Ebi'l-Abbâs Me'mûn b. Me'mûn'un emriyle dört kısım (cümel) hâlinde yazılmıştır: (1) İnsanın havaya ihtiyacı ve havanın gerekliliği, (2) Havaların çeşitliliği ve değişim türleri, (3) Her türün bilinmesi ve ayrıştırılması, (4) Vebanın tüm sınıflarının tedavisi. Galen, Hipokrat, Rufus, Cûrcis, et-Taberî, Oribasios, el-Mesîhî, Paulos, bir K. el-Ehcâr ve er-Râzî alıntılanır.
 - **Neşir / Tercüme:** GAS'ta neşri kaydedilmemiştir.
 - **Yazma Nüshalar (2):**
@@ -227,7 +227,7 @@ Ebû Sehl el-Mesîhî, doğa bilimleri ve tıbbın yanı sıra teoloji ve felsef
 - **sehir:** Petersburg | **ulke:** Rusya | **sayi:** 1 | **kutuphaneler:** Or. Inst. (No. 56) | **gas:** GAS III, 326
 - **sehir:** Londra | **ulke:** Birleşik Krallık | **sayi:** 1 | **kutuphaneler:** British Museum, Or. (6489) | **gas:** GAS III, 326
 - **sehir:** Meşhed | **ulke:** İran | **sayi:** 1 | **kutuphaneler:** Meşhed (tıbb 109) | **gas:** GAS III, 327
-- **sehir:** Leknev | **ulke:** Hindistan | **sayi:** 1 | **kutuphaneler:** University Library (133 610 siir) | **gas:** GAS V, 416
+- **sehir:** Leknev | **ulke:** Hindistan | **sayi:** 1 | **kutuphaneler:** University Library (133 610 siir) | **gas:** GAS V, 416 (PDF 393)
 
 ## 13. Beş Katmanlı Kaynakça
 ### 13.1 Klasik Kaynaklar (8)
@@ -255,7 +255,7 @@ Ebû Sehl el-Mesîhî, doğa bilimleri ve tıbbın yanı sıra teoloji ve felsef
 - A. Dietrich, Medicinalia Arabica (1966), s. 70–71 — el-Kitâb el-mi'e Nuruosmaniye 3557 ve Manisa 1796 yazma tavsifleri — GAS III, 326
 - Fihristü'l-mahtûtâti'l-musavvere III, 2, No. 10 & Kahire Suppl. III, 2 & Topkapı Kat. III, 811 — Ahmet III 2053 ve Kahire tıbb 1868 yazma kayıtları — GAS III, 326–327
 - J. Uri (s. 138, No. 582), G. Vajda (s. 429), V. Rosen (No. 165), Descr. L. (s. 45), Tahran Kat. IV (806–808), VIII (627), Neşriyye III (382) & Med. Fac. Kat. (371) — Oxford Hunt. 202, Paris 2882, Petersburg Or. Inst. 56, British Museum Or. 6489 ve Tahran el-Kitâb el-mi'e yazma katalogları — GAS III, 326–327
-- Leknev University Library Kataloğu, s. 9 — R. fî Tahkîki'l-vebâ' (Leknev 133 610 siir) yazması kaydı — GAS V, 416
+- Leknev University Library Kataloğu, s. 9 — R. fî Tahkîki'l-vebâ' (Leknev 133 610 siir) yazması kaydı — GAS V, 416 (PDF 393)
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (3)
 - F. Wüstenfeld, Geschichte der arabischen Aerzte und Naturforscher, No. 118 — Arap hekimler ve doğa bilimciler tarihinde Ebû Sehl el-Mesîhî — GAS III, 326
@@ -271,15 +271,15 @@ Ebû Sehl el-Mesîhî, doğa bilimleri ve tıbbın yanı sıra teoloji ve felsef
 
 ## 15. GAS 17 Cilt Dizin ve Sayfa Dökümü (11 Kayıt)
 - **gas:** III, XI (TR) | **bolum:** İçindekiler | **icerik:** Ebû Sehl el-Mesîhî (TR 285) ve hemen altında Ehû Ebî Sehl el-Mesîhî (TR 286) başlıkları.
-- **gas:** III, 326–327 | **bolum:** Arap Hekimler ve Eczacılar | **icerik:** Ana Tıp maddesi: Cürcân doğumu, Bağdat tahsili, Horasan yaşamı, İbn Sînâ'nın hocalığı, el-Bîrûnî için 12 fizik-matematik incelemesi, Mâzenderân kaçışında 40 yaşında ölümü, kaynakça ve No. 1 el-Kitâb el-mi'e (19 yazma).
+- **gas:** III, 326–327 (TR 285) | **bolum:** Arap Hekimler ve Eczacılar | **icerik:** Ana Tıp maddesi: Cürcân doğumu, Bağdat tahsili, Horasan yaşamı, İbn Sînâ'nın hocalığı, el-Bîrûnî için 12 fizik-matematik incelemesi, Mâzenderân kaçışında 40 yaşında ölümü, kaynakça ve No. 1 el-Kitâb el-mi'e (19 yazma).
 - **gas:** III, 327 (Dizin TR 383, 388) | **bolum:** Cilt III Şahıs Dizini | **icerik:** 'Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ el-' ve 'Îsâ b. Yahyâ Ebû Sehl el-Mesîhî el-Cürcânî' (ayrıca adaşı Îsâ b. Yahyâ b. İbrâhîm 257).
 - **gas:** III, 327 (Dizin TR 409, 413, 414, 418, 425, 429, 440, 443) | **bolum:** Cilt III Eser & Konu Dizini | **icerik:** Halku'l-insân (327), K. İzhâri hikmetillâh (327), el-Kitâb el-mi'e (326), Menâfi‘u'l-a‘dâ' (327), ... ıslâhihî izâ veka‘a (327), R. fî Tahkîki su'âli'l-mizâc mâ hüve ve kem esnâfuhû (327), et-Tıbbü'l-küllî (327), K. Usûli ilmi'n-nabd (327).
-- **gas:** V, 336–337 | **bolum:** Arap Matematikçileri | **icerik:** Ana Matematik maddesi: ö. 401/1010, K. fî Mebâdi'i'l-hendese (el-Bîrûnî / Sachau Chronologie Vorwort 47) ve Astronomi bölümüne atıf.
-- **gas:** V, 416 | **bolum:** Cilt V Eklemeler (III. Cilde Ek) | **icerik:** R. fî Tahkîki'l-vebâ', Leknev, Un. Libr. 133 610 siir (27 vr., h. 1255, bkz. kat., s. 9).
-- **gas:** V, TR 420 | **bolum:** Cilt V Dizin | **icerik:** Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ 336–337.
-- **gas:** VI, 241 | **bolum:** Arap Astronomlar | **icerik:** Ana Astronomi maddesi: İhtisâr K. el-Mecistî (İbn Ebî Usaybi‘a I, 328), el-Bîrûnî'ye risale (Tahdîd 170) ve astronomi şiiri (Chronologie 63); ayrıca Almagest özetleyicileri listesi No. 16 ve el-Bîrûnî'nin Teshîlü't-testîh ithafı (269–270).
-- **gas:** VI, 471, 496 | **bolum:** Cilt VI Dizinleri | **icerik:** Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ (471) ve Risâle (Ebû Sehl el-Mesîhî) 241 (496).
-- **gas:** VII, 389–390 | **bolum:** III. Cilt İçin Eklemeler | **icerik:** S. 327 No. 5 Tahkîku emri'l-vebâ' (Şehit Ali 2095, 88–97a): Hârizmşâh Me'mûn b. Me'mûn'un emri, 4 cümel ve 10 alıntılanan kaynak; ayrıca Ehû Ebî Sehl el-Mesîhî kimlik tashihi.
+- **gas:** V, 336–337 (TR 299) | **bolum:** Arap Matematikçileri | **icerik:** Ana Matematik maddesi: ö. 401/1010, K. fî Mebâdi'i'l-hendese (el-Bîrûnî / Sachau Chronologie Vorwort 47) ve Astronomi bölümüne atıf.
+- **gas:** V, 416 (PDF 393 / TR 373) | **bolum:** Cilt V Eklemeler (III. Cilde Ek) | **icerik:** R. fî Tahkîki'l-vebâ', Leknev, Un. Libr. 133 610 siir (27 vr., h. 1255, bkz. kat., s. 9).
+- **gas:** V, TR 420 (PDF 440) | **bolum:** Cilt V Dizin | **icerik:** Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ 336–337.
+- **gas:** VI, 241 (TR 207) | **bolum:** Arap Astronomlar | **icerik:** Ana Astronomi maddesi: İhtisâr K. el-Mecistî (İbn Ebî Usaybi‘a I, 328), el-Bîrûnî'ye risale (Tahdîd 170) ve astronomi şiiri (Chronologie 63); ayrıca Almagest özetleyicileri listesi No. 16 ve el-Bîrûnî'nin Teshîlü't-testîh ithafı (269–270).
+- **gas:** VI, 471, 496 (TR 449, 478) | **bolum:** Cilt VI Dizinleri | **icerik:** Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ (471) ve Risâle (Ebû Sehl el-Mesîhî) 241 (496).
+- **gas:** VII, 389–390 (TR 343) | **bolum:** III. Cilt İçin Eklemeler | **icerik:** S. 327 No. 5 Tahkîku emri'l-vebâ' (Şehit Ali 2095, 88–97a): Hârizmşâh Me'mûn b. Me'mûn'un emri, 4 cümel ve 10 alıntılanan kaynak; ayrıca Ehû Ebî Sehl el-Mesîhî kimlik tashihi.
 - **gas:** VII, TR 379, 386, 415 | **bolum:** Cilt VII Dizinleri | **icerik:** Ebû Sehl el-Mesîhî bkz. Îsâ b. Yahyâ (379); Îsâ b. Yahyâ Ebû Sehl el-Mesîhî 389 (386); Tahkîku emri'l-vebâ' 389 (415).
 
 ## 16. 17 Ciltlik Varlık Matrisi

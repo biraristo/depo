@@ -170,28 +170,28 @@
     {
       "konu": "Resmî İnşâ & Fennî Nesir (*et-Taṣnî‘*)",
       "oncul": "4./10. yüzyıl ortasına kadar geleneksel devlet yazışmaları ve mütevazı nesir dili",
-      "katki": "[[ibnul-amid|İbnü'l-‘Amîd]] ile birlikte Bağdat kaleminde dil figürleri ve kafiyeli nesre (seci) dayalı fennî nesir (*et-taṣnî‘*) ekolünün ilk temsili ve 7 dosyalı kurumsal Dîvânü'l-inşâ külliyatı",
+      "ebu_ishak": "[[ibnul-amid|İbnü'l-‘Amîd]] ile birlikte Bağdat kaleminde dil figürleri ve kafiyeli nesre (seci) dayalı fennî nesir (*et-taṣnî‘*) ekolünün ilk temsili ve 7 dosyalı kurumsal Dîvânü'l-inşâ külliyatı",
       "modern": "İran saraylarına yayılan inşâ geleneği; [[es-sealibi|es-Se‘âlibî]]'nin cinas ve belâgat örneklemeleri; Ş. Dayf'ın *taṣannu‘* tahlili",
       "gas": "GAS XVI, 106–107, 397–399, 447–448"
     },
     {
       "konu": "Tarih Yazıcılığında Üslup (*K. et-Tâcî*)",
       "oncul": "Kafiyeli ve figürlü süsleme kaygısı taşımayan erken dönem tarih anlatımı",
-      "katki": "Büveyhî tarihi *K. et-Tâcî* ile yeni fennî nesir üslubunu tarih yazıcılığına taşıyan belki de ilk tarihçi",
+      "ebu_ishak": "Büveyhî tarihi *K. et-Tâcî* ile yeni fennî nesir üslubunu tarih yazıcılığına taşıyan belki de ilk tarihçi",
       "modern": "Gazneli tarihçi el-‘Utbî'nin Harezm'de makâmâta tercih edilen *K. el-Yemenî* adlı tarih eseri",
       "gas": "GAS XVI, 397–398"
     },
     {
       "konu": "Yüksek Geometri & Bilimsel Yazışma",
       "oncul": "Arşimet ve Pergeli Apollonius'un konik ve geometrik analiz geleneği",
-      "katki": "Kendi geometrik çıkarımlarında beliren şüpheleri (*şükûk*) Ebû Sehl el-Kûhî'ye yönelterek aktif problem sorgulaması ve üçgenlerin çeşitli biçimleri üzerine kitap",
+      "ebu_ishak": "Kendi geometrik çıkarımlarında beliren şüpheleri (*şükûk*) Ebû Sehl el-Kûhî'ye yönelterek aktif problem sorgulaması ve üçgenlerin çeşitli biçimleri üzerine kitap",
       "modern": "el-Kûhî'nin ağırlık merkezi (infinitesimal yöntemlerin başlangıcı) ve kareleştirme tartışmalarını içeren yanıtlarıyla ortak mecmua geleneği",
       "gas": "GAS V, 314–315, 320, 402"
     },
     {
       "konu": "Gözlemsel Astronomi Pratiği",
       "oncul": "Halife el-Me’mûn dönemindeki kurumsal rasathane gözlemleri",
-      "katki": "378/988 yılında Bağdat'ta Şerefüddevle gözlemevinde Ebû Sehl el-Kûhî ve Ebü'l-Vefâ’ ile birlikte güneşin yengeç ve terazi burcuna giriş gözlemlerine katılım",
+      "ebu_ishak": "378/988 yılında Bağdat'ta Şerefüddevle gözlemevinde Ebû Sehl el-Kûhî ve Ebü'l-Vefâ’ ile birlikte güneşin yengeç ve terazi burcuna giriş gözlemlerine katılım",
       "modern": "İbnü'l-Kıftî'nin (*Hukemâ’*, s. 351–353) aktardığı 378/988 tarihli gözlem tutanağı",
       "gas": "GAS V, 314–315"
     }
@@ -199,7 +199,7 @@
   "harita_belge": [],
   "iliskiler": [
     {
-      "hedef": "el-kuhi",
+      "hedef": "ebu-sehl-el-kuhi",
       "ad": "Ebû Sehl Veycen b. Rüstem el-Kûhî",
       "tur": "Matematik Muhatabı & Gözlemevi Meslektaşı",
       "kategori": "polemik",
@@ -626,7 +626,7 @@
       "ozet": "Büveyhî tarihi hakkında kaleme aldığı eserdir. Sezgin, es-Sâbi’'in bu eserle yeni kafiyeli/figürlü nesir üslubunu tarih kitaplarına sokan belki de ilk tarihçi olduğunu belirtir (GAS XVI, 397); ayrıca W. Madelung (1967) eserdeki Taberistan ve Gîlân Alîlerine dair kayıtları incelemiştir (GAS XVI, 446).",
       "nushalar": [],
       "nesir_tercume": "W. Madelung, Abû Isḥâq eṣ-Ṣâbiʾ on the Alids of Ṭabaristân and Gîlân, JNES 26 (1967), s. 17–57.",
-      "gas": "GAS XVI, 397, 446"
+      "gas": "GAS XVI, 397 (TR 358), 446"
     },
     {
       "no": 11,
@@ -1071,12 +1071,12 @@
       "icerik": "378/988 yılında Bağdat'ta Şerefüddevle'nin talimatıyla güneş gözlemleri yürüten 9 kişilik gözlemevi heyeti içinde yer alması (dn. 1–2)."
     },
     {
-      "gas": "V, 320–321",
+      "gas": "V, 320–321 (TR 285)",
       "bolum": "Arap Matematikçileri — Ebû Sehl el-Kûhî (No. 23–24)",
       "icerik": "el-Kûhî'nin Ebû İshâk es-Sâbi’'in geometri sorularına verdiği iki yanıt (ağırlık merkezi / infinitesimal yöntemler ve başarısız kareleştirme; Ayasofya 4832, Kahire riyâd. 40 m)."
     },
     {
-      "gas": "V, 402",
+      "gas": "V, 402 (TR 361)",
       "bolum": "V. Cilt İçin Eklemeler (S. 314)",
       "icerik": "Ebû Sehl el-Kûhî'ye gönderdiği iki yazının bir diğer kopyası: Şam, Zâhiriyye 5648 (vr. 196–214, H. 1305)."
     },
@@ -1091,12 +1091,12 @@
       "icerik": "`Ebû İsḥâḳ eş-Şâbî' bkz. İbrâhîm b. Hilâl` (TR 378) ve `İbrâhîm b. Hilâl Ebû İsḥâḳ eş-Şâbî' 331` (TR 386) — taramada gövde metni bulunmamaktadır."
     },
     {
-      "gas": "XVI, 106–107",
+      "gas": "XVI, 106–107 (TR 97)",
       "bolum": "Edebiyat I — es-Se‘âlibî",
       "icerik": "es-Se‘âlibî'nin *K. el-Ecnâs ve't-tecnîs* eserinde cinas türleri için Ebû İshâk es-Sâbi’'in kitaplarından örnekler vermesi."
     },
     {
-      "gas": "XVI, 356",
+      "gas": "XVI, 356 (TR 322)",
       "bolum": "Edebiyat I — Antolojiler / İbn Cinnî",
       "icerik": "İbn Cinnî'nin *K. Tefsîr el-‘Aleviyyât* / *merâsî's-selâse* eserinde eş-Şerîf er-Radî'nin Ebû İshâk es-Sâbi’'ye yazdığı ağıtı yorumlaması."
     },
@@ -1118,103 +1118,103 @@
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
       "durum": "yok",
       "ozet": "Kayıt yok (dizinde eşleşen Ebû İshâk İbrâhîm b. Ebî Sâbit [I, 184] adaş olarak ayrıştırıldı)"
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
       "durum": "ana",
       "ozet": "Ana Şiir Maddesi (592): Dîvân, 313–384; eş-Şerîf er-Radî (597) & es-Serî er-Reffâ’ (627)"
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Kimya",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
       "durum": "ana",
       "ozet": "Ana Madde (314): el-Kûhî'ye 2 mektup, üçgenler kitabı, 378/988 gözlemevi (315), el-Kûhî yanıtları (320) & Zâhiriyye eki (402)"
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
       "durum": "yok",
       "ozet": "Tarama kaydı yok (gözlem faaliyetleri V, 314–315'te belgelenmiştir)"
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "Dizinde s. 331 kaydı (TR 378, 386); gövde metni taramada yer almamaktadır"
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
       "durum": "yok",
       "ozet": "Kayıt yok"
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
       "durum": "ana",
       "ozet": "Ana İnşâ Maddesi (446–448): Resâ'il yazmaları, K. et-Tâcî & fennî nesir (397–399), Se‘âlibî (106–107), İbn Cinnî (356)"
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
       "durum": "var",
       "ozet": "İndeksler: eş-Şa‘bî [es-Sâbi’] (TR 310), XVI, 448 atfı (TR 137) & K. İḫtiyâr şi‘ri'l-Mühellebî (TR 426)"

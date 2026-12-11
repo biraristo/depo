@@ -32,11 +32,11 @@ Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı 
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır. Onu tarihlemek için daha sağlam bir dayanak, Abbâsî rasatlarıyla ilişkisi ve gözlem kayıtlarıdır. Sezgin astronomi cetvellerinin iki, belki üç farklı eserde toplandığını belirtir. (GAS VI, 172–173)
+Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır. Onu tarihlemek için daha sağlam bir dayanak, Abbâsî rasatlarıyla ilişkisi ve gözlem kayıtlarıdır. Sezgin astronomi cetvellerinin iki, belki üç farklı eserde toplandığını belirtir. (GAS VI, TR s. 149, PDF s. 165)
 
 ## Coğrafya ve seyahatler
 
@@ -46,7 +46,7 @@ Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır.
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS VI, 172–173
+**GAS atfı** GAS VI, TR s. 149, PDF s. 165
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -56,7 +56,7 @@ Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır.
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS VI, 172–173
+**GAS atfı** GAS VI, TR s. 149, PDF s. 165
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -70,7 +70,7 @@ Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır.
 
 **Dönem** Me’mûn ve Mu‘tasım dönemleri
 
-**GAS atfı** GAS VI, 172–173
+**GAS atfı** GAS VI, TR s. 149, PDF s. 165
 
 ### Seyahat rotası
 
@@ -82,31 +82,31 @@ Bağdat’ta yaşayan Habeş’in yüz yıl yaşadığına dair rivayet vardır.
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS VI, 172–173
+**GAS atfı** GAS VI, TR s. 149, PDF s. 165
 
 ## İlmî şahsiyeti
 
-Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı. Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır. (GAS V, 274–276)
+Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı. Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır. (GAS V, TR s. 245, PDF s. 265)
 
-Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır. Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz. (GAS V, 276–277)
+Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır. Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz. (GAS V, TR s. 246, PDF s. 266)
 
-Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı. Eserin dikte yoluyla kaydedilmiş bir tanığı bildirilir. Dikte nüshası sonraki okuyucunun tanıklığından bilinir. (GAS VI, 174–175)
+Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı. Eserin dikte yoluyla kaydedilmiş bir tanığı bildirilir. Dikte nüshası sonraki okuyucunun tanıklığından bilinir. (GAS VI, TR s. 151, PDF s. 167)
 
-Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı. Bazı kayıtlarda yalnız tam dereceler verilir. Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir. (GAS XIII, 245–246)
+Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı. Bazı kayıtlarda yalnız tam dereceler verilir. Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir. (GAS XIII, TR s. 235, PDF s. 249)
 
-Kıble yönüne ayrı bir çalışma ayırdı. Yöntemi hakkında bilgiyi sağlayan tanık, Habeş’ten sonraki bir matematikçidir. Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez. (GAS VI, 174–175)
+Kıble yönüne ayrı bir çalışma ayırdı. Yöntemi hakkında bilgiyi sağlayan tanık, Habeş’ten sonraki bir matematikçidir. Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez. (GAS VI, TR s. 151, PDF s. 167)
 
-Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)
+Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)
 
-Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)
+Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)
 
-Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)
+Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)
 
-Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, 173–174)
+Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi. İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır. (GAS VI, TR s. 150, PDF s. 166)
 
-Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı. Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır. (GAS V, 276–277)
+Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı. Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır. (GAS V, TR s. 246, PDF s. 266)
 
-Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır. Eser kendi devrinin astronomi faaliyetlerine de tanıklık eder. Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular. (GAS XIII, 245–246)
+Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır. Eser kendi devrinin astronomi faaliyetlerine de tanıklık eder. Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular. (GAS XIII, TR s. 235, PDF s. 249)
 
 ## Öne çıkan katkılar
 
@@ -116,7 +116,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.
 
-**GAS atfı** GAS V, 274–276
+**GAS atfı** GAS V, TR s. 245, PDF s. 265
 
 ### Ardışık yaklaşık değerler
 
@@ -124,7 +124,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ## Bilim tarihine katkıları
 
@@ -138,7 +138,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, 274–276 — Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.
+**Dayanak** GAS V, TR s. 245, PDF s. 265 — Sinüs ve gölge değerlerini tablolaştırma, farklı gök konumlarında aynı geometrik bağıntının yeniden kullanılmasını sağladı.
 
 **Öncüller** Gnomon gölgesi ve zîc geleneği.
 
@@ -146,7 +146,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Schoy ve von Braunmühl tabloların matematiksel yapısını inceledi.
 
-**GAS atfı** GAS V, 274–276
+**GAS atfı** GAS V, TR s. 245, PDF s. 265
 
 ### 2. Ardışık yaklaşık değerler
 
@@ -158,7 +158,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, 276–277 — Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.
+**Dayanak** GAS V, TR s. 246, PDF s. 266 — Zîc’de bir değerin art arda yapılan işlemlerle düzeltilmesi yöntemine rastlanır.
 
 **Öncüller** Gezegen konumlarını hesaplama problemi.
 
@@ -166,7 +166,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Kennedy ve Transue, hesap işlemini matematik tarihi açısından çözümledi.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ### 3. Hilalin görünürlüğünün tahkiki
 
@@ -178,7 +178,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 174–175 — Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı.
+**Dayanak** GAS VI, TR s. 151, PDF s. 167 — Gözlenebilir hilal için kullandığı usulü ayrı bir risaleye ayırdı.
 
 **Öncüller** Rasat ve astronomik takvim.
 
@@ -186,7 +186,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Ebû Nasr İbn Irâk, Habeş’in hesabına dair burhanında bu metinden yararlandı.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 4. Şehirlerin yedi iklime göre tablosu
 
@@ -198,7 +198,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIII, 245–246 — Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı.
+**Dayanak** GAS XIII, TR s. 235, PDF s. 249 — Enlem ve boylamlar muhtemelen 110 şehri kapsayan bir düzende toplandı.
 
 **Öncüller** Me’mûn coğrafyacılarının koordinatları.
 
@@ -206,7 +206,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** İbn Hibintâ’nın Muğnî’sindeki aktarım tablonun kapsamını aydınlatır.
 
-**GAS atfı** GAS XIII, 245–246
+**GAS atfı** GAS XIII, TR s. 235, PDF s. 249
 
 ### 5. Kıble yönünün geometrik tayini
 
@@ -218,7 +218,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 174–175 — Kıble yönüne ayrı bir çalışma ayırdı.
+**Dayanak** GAS VI, TR s. 151, PDF s. 167 — Kıble yönüne ayrı bir çalışma ayırdı.
 
 **Öncüller** Astronomik yön tayini.
 
@@ -226,7 +226,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** [[el-biruni|Bîrûnî]] yöntemi bir makalesinde inceler.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 6. Enlem tayini
 
@@ -238,7 +238,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 173–174 — Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti.
+**Dayanak** GAS VI, TR s. 150, PDF s. 166 — Takvim cetvelinden gözlem ikliminin enlemini çıkarmaya yönelik bir usul tarif etti.
 
 **Öncüller** Zîcin takvim cetvelleri.
 
@@ -246,7 +246,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### 7. Gezegenin günlük hareket yayının belirlenmesi
 
@@ -258,7 +258,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 173–174 — Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı.
+**Dayanak** GAS VI, TR s. 150, PDF s. 166 — Takvim cetvelinden bir gezegenin günlük hareket yayının çıkarılmasını ele aldı.
 
 **Öncüller** Zîcin takvim cetvelleri.
 
@@ -266,7 +266,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### 8. Meridyen yüksekliğinin denetlenmesi
 
@@ -278,7 +278,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 173–174 — Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı.
+**Dayanak** GAS VI, TR s. 150, PDF s. 166 — Bir gezegenin meridyen dairesindeki yüksekliğini cetvel sütunlarından denetleyen bir yöntem kullandı.
 
 **Öncüller** Zîcin takvim cetvelleri.
 
@@ -286,7 +286,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### 9. Gezegenle birlikte meridyenden geçen derecenin bulunması
 
@@ -298,7 +298,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 173–174 — Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi.
+**Dayanak** GAS VI, TR s. 150, PDF s. 166 — Gezegenle birlikte göğün ortasına ulaşan derecenin takvim cetvelinden elde edilmesini inceledi.
 
 **Öncüller** Zîcin takvim cetvelleri.
 
@@ -306,7 +306,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Ebû Nasr İbn Irâk, Habeş’in işlemlerinin burhanlarını konu alan risalesinde yöntemi inceler.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### 10. Güneş boylamından deklinasyon hesabı
 
@@ -318,7 +318,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, 276–277 — Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı.
+**Dayanak** GAS V, TR s. 246, PDF s. 266 — Güneş deklinasyonunun sinüsünü, ekliptik boylamının sinüsü ile ekliptik eğikliğinin sinüsünün çarpımına bağladı.
 
 **Öncüller** Güneş’in ekliptik üzerindeki hareketi ve sinüs hesapları.
 
@@ -326,7 +326,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Schoy cetvelleri bu bağıntı açısından inceler.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ### 11. Gök cisimlerinin uzaklık ve büyüklüklerinin araştırılması
 
@@ -338,7 +338,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS XIII, 245–246 — Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır.
+**Dayanak** GAS XIII, TR s. 235, PDF s. 249 — Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyüklüğü ve uzaklığını konu alır.
 
 **Öncüller** Me’mûn dönemindeki rasatlar ve yer ölçümleri.
 
@@ -346,7 +346,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Sonraki etki ve tanıklar** Bîrûnî Tahdîdü nihâyâti’l-emâkin’de bu eserden birçok kez yararlanır.
 
-**GAS atfı** GAS XIII, 245–246
+**GAS atfı** GAS XIII, TR s. 235, PDF s. 249
 
 ## Haritalar ve belgeler
 
@@ -358,7 +358,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ## İlmî ilişkiler
 
@@ -374,7 +374,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** [[el-biruni|Bîrûnî]] yöntemi bir makalesinde inceler.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ## Eserler
 
@@ -390,7 +390,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Nüshalar** Yeni Cami, 784/2
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### 2. ez-Zîc (Berlin 5750)
 
@@ -404,7 +404,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Nüshalar** Berlin, 5750
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### 3. Kitâb fî Ma'rifeti'l-kure ve'l-ʿamel bihâ
 
@@ -418,7 +418,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Nüshalar** Londra, Univ. Libr. 45806/3
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 4. el-ʿAmel bi'l-asṭurlâb el-kurî ve-ʿacâʾibuhû
 
@@ -432,7 +432,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Nüshalar** Ayasofya, 1654 · Tahran, Aşğar Mehdevî, 503/3
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 5. Maʿrifet keyfiyeti'l-erşâd ve'l-ʿamel bi-ẕâti'l-halak
 
@@ -446,7 +446,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Nüshalar** Ayasofya, 1654
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 6. Kitâb Şan'atu'l-asṭurlâbi'l-musaṭtah
 
@@ -460,7 +460,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Nüshalar** Tahran, Meclis XIX, 342
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 7. Şan ʿatu'l-asṭurlâbi 'ş-şimâlî ve'l-cenûbi
 
@@ -472,7 +472,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** "kuzey ve güney usturlabının yapımı", Ebû Naṣr İbn ʿİrâk tarafından Devâi ʿru's-sümût' ta alıntılanmıştır, s. 13
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 8. er-Risâletü’l-kâmile fî rü’yeti’l-hilâl
 
@@ -484,7 +484,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** er-Risâle el-kâmile firu'yeti'l-hilâl, Ebû Naṣr İbn ʿİrâk R. fi'l-Burhân ʿalâ ʿameli Ḥabeş maṭâli i's-semt'inde kullanmıştır (s. 3). Söylediğine göre kendisi bu makaleyi içeriği kendisine Ḥabeş tarafından dikte edilmiş olan Caʿfer el-Varrâḳ el-Kindî'nin elyazısıyla görmüştür.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 9. Kitâb el-Erşâd fi Bağdâd
 
@@ -496,7 +496,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Bağdat'ta gözlem kitabı, İbn Yûnus tarafından alıntılanmiştır, Zîc, 161, 163
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 10. er-R. fi Raşad Dimeşḳ
 
@@ -508,7 +508,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Şam'da gözlem kitabı, İbn Yûnus tarafından alıntılanmıştır, Zîc, 161
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 11. el-Eb‘âd ve’l-ecrâm
 
@@ -520,7 +520,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** K. el-Eb ʿâd ve'l-ecrâm, bkz. GAS V, 276.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 12. Risâle fî semti’l-kıble
 
@@ -532,7 +532,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** R. Semti l-kıble, kıblenin yönü hakkında. Küçük bir makalede Leiden, Or. 168 (136ª-137ª, bkz. Voorh., 432) Biruni Ḥabeş'in bu yazıda ortaya koyduğu yöntemi ele almaktadır, bkz. E. S. Kennedy, Y. ʿId, A Letter of Al-Bîrûni. Habash Al-Ḥâsib's Analemma for the Qibla: Historia Mathematica 1/1974/3-11.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 13. Risâle er-Rehâ im ve'l-mekâyis
 
@@ -544,7 +544,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Güneş saatleri hakkında, İbnü'n-Nedîm tarafından bahsedilmiş
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 14. A‘mâlü’l-kamer
 
@@ -556,7 +556,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Belki T. A ʿmâlu'l-kamer başlığı altında Biruni tarafından kullanılmış bir makale, Temhidü'l-mustekarr, s. 63.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 15. Fî ersâdi’l-Mümtehan bi-Dımaşk
 
@@ -568,7 +568,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** K. fî Erşâdi'l-Mumtehan bi Dimeşḳ, (ez-) Zîcü'l-mumtehan'daki Şam'daki gözlemler hakkında, İbn Yûnus tarafından alıntılanmıştır (Leiden yazmaları), s. 81-82; bu No. 10 ile aynı midır?
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### 16. ed-Devâirü’s-selâsi’l-mümâsse ve keyfiyyetü’l-evsâl
 
@@ -580,7 +580,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ### 17. Amelü’s-sutûhi’l-mebsûta ve’l-kāime ve’l-mâile ve’l-münharife
 
@@ -592,7 +592,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ## Yazma nüshaların dağılımı
 
@@ -622,7 +622,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Bugünkü trigonometrik adlandırmalar tarihçinin karşılaştırmasıdır.
 
-**GAS atfı** GAS V, 274–276
+**GAS atfı** GAS V, TR s. 245, PDF s. 265
 
 ### Ardışık yaklaşık değerler
 
@@ -630,7 +630,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Kepler denklemiyle benzerlik tarihsel bir aktarım kanıtı oluşturmaz.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ### Hilalin görünürlüğünün tahkiki
 
@@ -638,7 +638,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Dikte nüshası sonraki okuyucunun tanıklığından bilinir.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### Şehirlerin yedi iklime göre tablosu
 
@@ -646,7 +646,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Üçüncü ve beşinci iklim kısmen, dördüncü iklim bütünüyle eksiktir.
 
-**GAS atfı** GAS XIII, 245–246
+**GAS atfı** GAS XIII, TR s. 235, PDF s. 249
 
 ### Kıble yönünün geometrik tayini
 
@@ -654,7 +654,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Leiden’deki yazma, Habeş’in kendi nüshası olarak gösterilemez.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ### Enlem tayini
 
@@ -662,7 +662,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### Gezegenin günlük hareket yayının belirlenmesi
 
@@ -670,7 +670,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### Meridyen yüksekliğinin denetlenmesi
 
@@ -678,7 +678,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### Gezegenle birlikte meridyenden geçen derecenin bulunması
 
@@ -686,7 +686,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** İbn Irâk kendi ilavelerini Habeş’e atfettiği işlemlerden ayırır.
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 ### Güneş boylamından deklinasyon hesabı
 
@@ -694,7 +694,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Bağıntının modern simgelerle yazımı ile cetvelin tarihsel gösterimi ayrılır.
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 ### Gök cisimlerinin uzaklık ve büyüklüklerinin araştırılması
 
@@ -702,7 +702,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Açıklama** Sezgin, metnin Habeş’i meridyen derecesini ölçmekle görevlendirilen heyetin üyesi saymaya dayanak vermediğini vurgular.
 
-**GAS atfı** GAS XIII, 245–246
+**GAS atfı** GAS XIII, TR s. 235, PDF s. 249
 
 ## GAS’ta anılan kaynaklar
 
@@ -714,7 +714,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Bilgi** "kuzey ve güney usturlabının yapımı", Ebû Naṣr İbn ʿİrâk tarafından Devâi ʿru's-sümût' ta alıntılanmıştır, s. 13
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 **Eser** er-Risâletü’l-kâmile fî rü’yeti’l-hilâl
 
@@ -722,7 +722,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Bilgi** er-Risâle el-kâmile firu'yeti'l-hilâl, Ebû Naṣr İbn ʿİrâk R. fi'l-Burhân ʿalâ ʿameli Ḥabeş maṭâli i's-semt'inde kullanmıştır (s. 3). Söylediğine göre kendisi bu makaleyi içeriği kendisine Ḥabeş tarafından dikte edilmiş olan Caʿfer el-Varrâḳ el-Kindî'nin elyazısıyla görmüştür.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 **Eser** K. el-Erşâd fi Bağdâd
 
@@ -730,7 +730,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Bilgi** Bağdat'ta gözlem kitabı, İbn Yûnus tarafından alıntılanmiştır, Zîc, 161, 163
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 **Eser** er-R. fi Raşad Dimeşḳ
 
@@ -738,7 +738,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Bilgi** Şam'da gözlem kitabı, İbn Yûnus tarafından alıntılanmıştır, Zîc, 161
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 **Eser** Risâle fî semti’l-kıble
 
@@ -746,7 +746,7 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Bilgi** R. Semti l-kıble, kıblenin yönü hakkında. Küçük bir makalede Leiden, Or. 168 (136ª-137ª, bkz. Voorh., 432) Biruni Ḥabeş'in bu yazıda ortaya koyduğu yöntemi ele almaktadır, bkz. E. S. Kennedy, Y. ʿId, A Letter of Al-Bîrûni. Habash Al-Ḥâsib's Analemma for the Qibla: Historia Mathematica 1/1974/3-11.
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 **Eser** Fî ersâdi’l-Mümtehan bi-Dımaşk
 
@@ -754,41 +754,41 @@ Habeş’in el-Eb‘âd ve’l-ecrâm’ı görünür gök cisimlerinin büyükl
 
 **Bilgi** K. fî Erşâdi'l-Mumtehan bi Dimeşḳ, (ez-) Zîcü'l-mumtehan'daki Şam'daki gözlemler hakkında, İbn Yûnus tarafından alıntılanmıştır (Leiden yazmaları), s. 81-82; bu No. 10 ile aynı midır?
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS VI, 173–174
+**GAS atfı** GAS VI, TR s. 150, PDF s. 166
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** ez-Zîcü’l-ma‘rûf bi’d-Dımaşkī · ez-Zîc (Berlin 5750) · Enlem tayini · Gezegenin günlük hareket yayının belirlenmesi · Meridyen yüksekliğinin denetlenmesi · Gezegenle birlikte meridyenden geçen derecenin bulunması
 
-**GAS atfı** GAS VI, 174–175
+**GAS atfı** GAS VI, TR s. 151, PDF s. 167
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. fî Ma'rifeti'l-kure ve'l-ʿamel bihâ · el-ʿAmel bi'l-asṭurlâb el-kurî ve-ʿacâʾibuhû · Maʿrifet keyfiyeti'l-erşâd ve'l-ʿamel bi-ẕâti'l-halak · K. Şan'atu'l-asṭurlâbi'l-musaṭtah · Şan ʿatu'l-asṭurlâbi 'ş-şimâlî ve'l-cenûbi · er-Risâletü’l-kâmile fî rü’yeti’l-hilâl · K. el-Erşâd fi Bağdâd · er-R. fi Raşad Dimeşḳ · el-Eb‘âd ve’l-ecrâm · Risâle fî semti’l-kıble · R. er-Rehâ im ve'l-mekâyis · A‘mâlü’l-kamer · Fî ersâdi’l-Mümtehan bi-Dımaşk · Hilalin görünürlüğünün tahkiki · Kıble yönünün geometrik tayini
 
-**GAS atfı** GAS V, 276–277
+**GAS atfı** GAS V, TR s. 246, PDF s. 266
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** ed-Devâirü’s-selâsi’l-mümâsse ve keyfiyyetü’l-evsâl · Amelü’s-sutûhi’l-mebsûta ve’l-kāime ve’l-mâile ve’l-münharife · Ardışık yaklaşık değerler · Güneş boylamından deklinasyon hesabı
 
-**GAS atfı** GAS V, 274–276
+**GAS atfı** GAS V, TR s. 245, PDF s. 265
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Gölge ve trigonometrik cetveller
 
-**GAS atfı** GAS XIII, 245–246
+**GAS atfı** GAS XIII, TR s. 235, PDF s. 249
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Şehirlerin yedi iklime göre tablosu · Gök cisimlerinin uzaklık ve büyüklüklerinin araştırılması
 
-**GAS atfı** GAS VI, 172–173
+**GAS atfı** GAS VI, TR s. 149, PDF s. 165
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

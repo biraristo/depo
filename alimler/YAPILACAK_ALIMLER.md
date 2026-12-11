@@ -1,26 +1,25 @@
-# GAS Dijital Bilim Tarihi — Pozitif Bilimler Öncelikli Kalan 18 Âlim
+# GAS Dijital Bilim Tarihi — Pozitif Bilimler Öncelikli Kalan 31 Âlim
 
-- **Tamamlanan Toplam Âlim:** **85 âlim** (Coğrafya & Haritacılık 8/8 ve Matematik 12/12 TAMAMLANDI!)
-- **Kalan Öncelikli Pozitif Bilim Devi:** **18 âlim** (10 Astronomi + 8 Tıp/Botanik)
-- **Not:** Matematik listesindeki `ahmed-b-yusuf` (Ahmed b. Yûsuf b. ed-Dâye el-Mısrî), depoda zaten bulunan `ibnud-daye` maddesiyle aynı kişidir; ayrıca yazılmadı.
+- **Tamamlanan Toplam Âlim:** **73 âlim** (Coğrafya & Haritacılık 8/8 TAMAMLANDI!)
+- **Kalan Öncelikli Pozitif Bilim Devi:** **31 âlim** (13 Matematik + 10 Astronomi + 8 Tıp/Botanik)
 - **Zorunlu Kurallar:** Başlamadan önce mutlaka [ALIM_YAZMA_KURALLARI.md](ALIM_YAZMA_KURALLARI.md) dosyasını okuyun (**bilimsel katkılarda üst sınır YOK**, yalnızca GAS I–XVII).
 
-## 1. Matematik, Cebir & Geometri (12/12 TAMAMLANDI — Claude, 11 Aralık 2026)
+## 1. Matematik, Cebir & Geometri (13 Âlim)
 | # | Slug | Âlim Adı | Alan | Ham Dosya | Cilt |
 |---:|---|---|---|---:|---:|
-| 1 | benu-musa ✅ | **Benû Mûsâ (Muhammed, Ahmed, Hasan b. Mûsâ)** | Matematik & Mekanik | 130.0 KB | 5 |
-| 2 | ebul-vefa-el-buzcani ✅ | **Ebü'l-Vefâ el-Bûzcânî** | Matematik & Trigonometri | 207.9 KB | 11 |
-| 3 | el-kereci ✅ | **el-Kerecî (Ebû Bekr Muhammed b. el-Hasan)** | Matematik & Cebir | 107.2 KB | 11 |
-| 4 | ebu-kamil ✅ | **Ebû Kâmil Şücâ‘ b. Eslem** | Matematik & Cebir | 38.4 KB | 4 |
-| 5 | ibrahim-b-sinan ✅ | **İbrâhîm b. Sinân b. Sâbit** | Matematik & Geometri | 113.6 KB | 3 |
-| 6 | el-kuhi ✅ | **Ebû Sehl Veycen b. Rüstem el-Kûhî** | Matematik & Geometri | 131.4 KB | 5 |
-| 7 | el-mahani ✅ | **el-Mâhânî (Ebû Abdillâh Muhammed b. Îsâ)** | Matematik & Astronomi | 76.9 KB | 7 |
-| 8 | en-neyrizi ✅ | **en-Neyrîzî (Ebü'l-Abbâs el-Fadl b. Hâtim)** | Matematik & Astronomi | 140.5 KB | 5 |
-| 9 | ebu-cafer-el-hazin ✅ | **Ebû Ca‘fer el-Hâzin** | Matematik & Astronomi | 147.7 KB | 10 |
-| 10 | ibn-irak ✅ | **Ebû Nasr Mansûr b. Alî b. Irâk** | Matematik & Trigonometri | 118.5 KB | 6 |
-| 11 | el-hucendi ✅ | **Ebû Mahmûd Hâmid b. el-Hıdr el-Hucendî** | Astronomi & Trigonometri | 97.7 KB | 8 |
-| 12 | omer-hayyam ✅ | **Ömer Hayyâm** | Matematik & Cebir | 97.9 KB | 8 |
-| 13 | ahmed-b-yusuf ↪ ibnud-daye | **Ahmed b. Yûsuf b. ed-Dâye (el-Mısrî)** | Matematik & Geometri | 311.6 KB | 16 |
+| 1 | benu-musa | **Benû Mûsâ (Muhammed, Ahmed, Hasan b. Mûsâ)** | Matematik & Mekanik | 130.0 KB | 5 |
+| 2 | ebul-vefa-el-buzcani | **Ebü'l-Vefâ el-Bûzcânî** | Matematik & Trigonometri | 207.9 KB | 11 |
+| 3 | el-kereci | **el-Kerecî (Ebû Bekr Muhammed b. el-Hasan)** | Matematik & Cebir | 107.2 KB | 11 |
+| 4 | ebu-kamil | **Ebû Kâmil Şücâ‘ b. Eslem** | Matematik & Cebir | 38.4 KB | 4 |
+| 5 | ibrahim-b-sinan | **İbrâhîm b. Sinân b. Sâbit** | Matematik & Geometri | 113.6 KB | 3 |
+| 6 | el-kuhi | **Ebû Sehl Veycen b. Rüstem el-Kûhî** | Matematik & Geometri | 131.4 KB | 5 |
+| 7 | el-mahani | **el-Mâhânî (Ebû Abdillâh Muhammed b. Îsâ)** | Matematik & Astronomi | 76.9 KB | 7 |
+| 8 | en-neyrizi | **en-Neyrîzî (Ebü'l-Abbâs el-Fadl b. Hâtim)** | Matematik & Astronomi | 140.5 KB | 5 |
+| 9 | ebu-cafer-el-hazin | **Ebû Ca‘fer el-Hâzin** | Matematik & Astronomi | 147.7 KB | 10 |
+| 10 | ibn-irak | **Ebû Nasr Mansûr b. Alî b. Irâk** | Matematik & Trigonometri | 118.5 KB | 6 |
+| 11 | el-hucendi | **Ebû Mahmûd Hâmid b. el-Hıdr el-Hucendî** | Astronomi & Trigonometri | 97.7 KB | 8 |
+| 12 | omer-hayyam | **Ömer Hayyâm** | Matematik & Cebir | 97.9 KB | 8 |
+| 13 | ahmed-b-yusuf | **Ahmed b. Yûsuf b. ed-Dâye (el-Mısrî)** | Matematik & Geometri | 311.6 KB | 16 |
 
 ## 2. Astronomi, Astroloji & Aletler (10 Âlim)
 | # | Slug | Âlim Adı | Alan | Ham Dosya | Cilt |

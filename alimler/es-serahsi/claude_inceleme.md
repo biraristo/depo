@@ -23,9 +23,3 @@ Yöntem: `es-serahsi.md` ve `es-serahsi.json` baştan sona okundu; 17 cildin met
 
 ## Atıf düzeltmesi (10 Aralık 2026)
 es-Serahsî'nin GAS III'teki maddesi tamamen s. 259'dadır (dizin: "es-Serahsî 259"; s. 260 Sâbit b. Kurre maddesiyle başlar). Dosyadaki 22 "III, 259–260" ve "III, 260" atfı "III, 259" olarak düzeltildi (JSON ve MD).
-
-## Bilimsel katkı taraması (2026-12-11)
-
-17 cildin tamamında âlimin adının geçtiği ve maddede atıf verilmemiş paragraflar tarandı. Katkı sayısı 8 → 8 (yeni 0), mevcut katkılara ekleme 0, atıf düzeltmesi 4.
-
-Notlar: yeni.txt'deki bloklar ya adaşlara (Şemsü'l-eimme es-Serahsî, Abdurrahmân b. Muhammed, el-Karrâb vb.), ya indeks satırlarına ya da mevcut katkılarca zaten işlenen paragraflara (GAS III, 258-259 tıp; IV, 155 Stoacılar; IX, 233 alfabe ve nahiv-mantık) aittir; yeni ayrı katkı çıkmadı. GAS III, 258/259 sayfa ayrımı belirsiz olduğundan III, 259 atıfları (Sezgin'in kendi atfı) olduğu gibi bırakıldı.

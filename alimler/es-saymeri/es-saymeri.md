@@ -16,7 +16,7 @@
 
 > Kûfe doğumlu, Saymera kadılığı yapmış ve Bağdat'ta Halife el-Mütevekkil ile el-Mu‘temid'in sarayında yaşamış 3./9. yüzyıl edibi, şairi, matematikçisi ve astroloğu (ö. 275/888); 22 nüshası bilinen ve Yunan, Hint, İran ile erken İslam astrolojisinin pek çok kayıp kaynağını (özellikle Mâşâ’allâh'ın K. fî Kıyâmi'l-hulefâ’sını) koruyan K. Aslu'l-usûl ile ez-Zîc'in, çok sayıda reddiyenin ve zengin bir hiciv–nükte edebiyatı külliyatının müellifi.
 
-**Metodoloji Notu:** Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatında Ebü'l-‘Anbes Muhammed b. İshâk b. İbrâhîm es-Saymerî hakkında verilen bilgilere dayanmaktadır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. GAS'ta ölüm yeri açıkça belirtilmediğinden `cografya_ve_rota.olum_yeri` alanı null bırakılmış, Suter'in kolofondan tespit ettiği 213/828 doğum tarihi ise GAS VII, 152 dn. 2'deki Sezgin ihtiyatıyla kaydedilmiştir. Külliyatta aynı nisbeyi taşıyan dört farklı şahıs (Hüseyn b. Alî es-Saymerî, Muhammed b. Umer es-Saymerî, Ebü'l-Hasan es-Saymerî el-mütekellim ve Ebü'l-Feth el-Hasan b. İbrâhîm es-Saymerî) ana metinden ayıklanarak `adas_uyarisi` bölümüne alınmıştır. Ayrıca tarama dosyasında GAS XVII, 93 metni 1. eser olan K. Târîhu'l-ma‘rife'de kesilmekte ve GAS XVII, 94 gövde sayfası bulunmamaktadır; XVII, 93–94'e ait diğer eser başlıkları yalnızca mevcut GAS XVII eserler dizini (PDF 406–451) verilerinden aktarılmış, dizinde başı/sonu kesik kalan iki satır ise tahminle tamamlanmayıp tenkitler bölümünde belgelenmiştir.
+**Metodoloji Notu:** Bu madde yalnızca Fuat Sezgin'in 17 ciltlik Arap-İslam Bilimler Tarihi (GAS) külliyatında Ebü'l-‘Anbes Muhammed b. İshâk b. İbrâhîm es-Saymerî hakkında verilen bilgilere dayanmaktadır; dışarıdan hiçbir bilgi, tarih, eser adı veya yorum eklenmemiştir. GAS'ta ölüm yeri açıkça belirtilmediğinden `cografya_ve_rota.olum_yeri` alanı null bırakılmış, Suter'in kolofondan tespit ettiği 213/828 doğum tarihi ise GAS VII, 152 dn. 2'deki Sezgin ihtiyatıyla kaydedilmiştir. Külliyatta aynı nisbeyi taşıyan dört farklı şahıs (Hüseyn b. Alî es-Saymerî, Muhammed b. Umer es-Saymerî, Ebü'l-Hasan es-Saymerî el-mütekellim ve Ebü'l-Feth el-Hasan b. İbrâhîm es-Saymerî) ana metinden ayıklanarak `adas_uyarisi` bölümüne alınmıştır. Ayrıca tarama dosyasında GAS XVII, 93 [PDF=102] metni 1. eser olan K. Târîhu'l-ma‘rife'de kesilmekte ve GAS XVII, 94 gövde sayfası bulunmamaktadır; XVII, 93–94'e ait diğer eser başlıkları yalnızca mevcut GAS XVII eserler dizini (PDF 406–451) verilerinden aktarılmış, dizinde başı/sonu kesik kalan iki satır ise tahminle tamamlanmayıp tenkitler bölümünde belgelenmiştir.
 
 ## 2. Coğrafya, Şehirler ve Hareket Rotası (Harita Verisi)
 - **Doğum Yeri:** Kûfe (Irak) — GAS VII, 152 ve XVII, 93'te 'Kûfe'de doğdu' / 'Kûfeli' olarak kaydedilir. Doğum tarihi olarak Suter'in (s. 30) K. el-Asl kolofonuna dayanarak saptadığı 213/828 yılı için Fuat Sezgin, bildiği kaynakların hiçbirinde doğrulanmadığına dair ihtiyat kaydı düşer (GAS VII, 152 dn. 2). (GAS VII, 152; XVII, 93)
@@ -33,10 +33,10 @@
 3. **Bağdat** (Irak): Saymera'daki kadılığın ardından Halife el-Mütevekkil ve Halife el-Mu‘temid'in sarayında yaşaması; zamanının şairleri, hekimleri, astrologları ve eczacısı Ebû Mîhâ’îl eş-Şaydenânî ile edebî/ilmî polemikler yürütmesi (GAS VII, 152; XVII, 93). Vefat yeri GAS'ta açıkça belirtilmemiştir. (GAS VII, 152; XVII, 93)
 
 ## 3. Adaş (Homonim) Uyarıları — Karıştırılmaması Gereken Kişiler
-- **Ebû Abdullâh Hüseyn b. Alî b. Muhammed es-Saymerî (ö. 436/1044)** (`huseyn-b-ali-es-saymeri`): Hanefî fakihi ve tarihçi (Brockelmann G I, 372). Ebû Hanîfe hakkında *Menâkıbu Ebî Hanîfe* (yazmalar: Fatih 4494/1, Atıf 1784, Şehid Ali 1867, Kahire² V, 318 / tarîh 310, Manisa 1342/1) adlı monografinin müellifidir; ayrıca el-Hasan b. Ziyâd el-Lü’lü’î bağlamında da anılır. Ebü'l-‘Anbes es-Saymerî ile karıştırılmamalıdır. (GAS I, 411, 433)
-- **Muhammed b. ‘Umer es-Saymerî (ö. 315/927)** (`muhammed-b-umer-es-saymeri`): GAS I, 624'te Basralı Mu‘tezilî kelâmcı Ebû ‘Umer Ahmed b. Muhammed b. Hafs el-Hallâl el-Basrî (no. 18) maddesinde zikredilen âlimdir; Ebü'l-‘Anbes Muhammed b. İshâk es-Saymerî'den farklı bir şahsiyettir. (GAS I, 624)
-- **Ebü'l-Hasan es-Saymerî el-mütekellim (3./9.–4./10. yy.)** (`ebul-hasan-es-saymeri-el-mutekellim`): [[ibn-dureyd|İbn Düreyd]]'in eserleri arasında 5. sırada yer alan *Ruk‘atu Ebi'l-Hasen es-Saymerî el-mütekellim ilâ Ebî Bekr Muhammed b. el-Hasen b. Düreyd ... ve cevâbuhû* (etimolojik sorular üzerine, Süyûtî, *Eşbâh* III, 57–61) risalesinin muhatabı ve yazarıdır. Künyesi ve kelâmcı kimliğiyle Ebü'l-‘Anbes es-Saymerî'den ayrıdır. (GAS VIII, 104–105)
-- **Ebü'l-Feth el-Hasan b. İbrâhîm es-Saymerî (5./11. yy.)** (`ebul-feth-el-hasan-b-ibrahim-es-saymeri`): GAS XVII, 191'de (GAS VIII, 233 Sözlükçülük Bölümüne ilaveler) [[es-sealibi|es-Se‘âlibî]]'nin *Fıkhu'l-luğa* adlı eserinden *Hasâ’işu'l-luğa* başlığı altında kendisi için bir özet çıkardığı söylenen şahsiyettir (krş. GAS VIII, 276). (GAS XVII, 191)
+- **Ebû Abdullâh Hüseyn b. Alî b. Muhammed es-Saymerî (ö. 436/1044)** (`huseyn-b-ali-es-saymeri`): Hanefî fakihi ve tarihçi (Brockelmann G I, 372). Ebû Hanîfe hakkında *Menâkıbu Ebî Hanîfe* (yazmalar: Fatih 4494/1, Atıf 1784, Şehid Ali 1867, Kahire² V, 318 / tarîh 310, Manisa 1342/1) adlı monografinin müellifidir; ayrıca el-Hasan b. Ziyâd el-Lü’lü’î bağlamında da anılır. Ebü'l-‘Anbes es-Saymerî ile karıştırılmamalıdır. (GAS I, 411, 433 [Dizin PDF 788, 821, 860])
+- **Muhammed b. ‘Umer es-Saymerî (ö. 315/927)** (`muhammed-b-umer-es-saymeri`): GAS I, 624'te Basralı Mu‘tezilî kelâmcı Ebû ‘Umer Ahmed b. Muhammed b. Hafs el-Hallâl el-Basrî (no. 18) maddesinde zikredilen âlimdir; Ebü'l-‘Anbes Muhammed b. İshâk es-Saymerî'den farklı bir şahsiyettir. (GAS I, 624 [Dizin PDF 812, 821])
+- **Ebü'l-Hasan es-Saymerî el-mütekellim (3./9.–4./10. yy.)** (`ebul-hasan-es-saymeri-el-mutekellim`): [[ibn-dureyd|İbn Düreyd]]'in eserleri arasında 5. sırada yer alan *Ruk‘atu Ebi'l-Hasen es-Saymerî el-mütekellim ilâ Ebî Bekr Muhammed b. el-Hasen b. Düreyd ... ve cevâbuhû* (etimolojik sorular üzerine, Süyûtî, *Eşbâh* III, 57–61) risalesinin muhatabı ve yazarıdır. Künyesi ve kelâmcı kimliğiyle Ebü'l-‘Anbes es-Saymerî'den ayrıdır. (GAS VIII, 104–105 [Dizin PDF 357 / TR 339])
+- **Ebü'l-Feth el-Hasan b. İbrâhîm es-Saymerî (5./11. yy.)** (`ebul-feth-el-hasan-b-ibrahim-es-saymeri`): GAS XVII, 191'de (GAS VIII, 233 Sözlükçülük Bölümüne ilaveler) [[es-sealibi|es-Se‘âlibî]]'nin *Fıkhu'l-luğa* adlı eserinden *Hasâ’işu'l-luğa* başlığı altında kendisi için bir özet çıkardığı söylenen şahsiyettir (krş. GAS VIII, 276). (GAS XVII, 191 [PDF 195 / TR 181])
 
 ## 4. Öne Çıkan Bilimsel / İlmî Katkılar
 - **K. Aslu'l-usûl ve Doksografik Miras** [22 Yazma · 11+ Kaynak]: Ağırlıklı olarak matematiksel astrolojiyi işleyen eseri; Dorotheos, Valens, Teukros, Antiochos, Hint-İran otoriteleri ve Mâşâ’allâh'ın K. fî Kıyâmi'l-hulefâ’sının tamamını günümüze ulaştırdı. (GAS VII, 18, 104, 152–153)
@@ -93,11 +93,11 @@ es-Saymerî, astroloji ve kehanet alanında *K. Aslu'l-usûl* dışında da öne
 ### 7.4 Astrologlara, Hekimlere ve Simya/Eczacılık Çevrelerine Yönelik Reddiyeler — *er-Reddü ‘ale'l-müneccimîn, er-Reddü ‘ale'l-mütetabbibîn ve Ebû Mîhâ’îl eş-Şaydenânî Reddiyesi* (`Bilimsel Polemik (Astroloji, Tıp & Simya)`)
 es-Saymerî, bizzat yıldızbilimle uğraşmasına rağmen dönemindeki belli astrologları eleştiren **er-Reddü ‘ale'l-müneccimîn** ile belli hekimleri eleştiren **er-Reddü ‘ale'l-mütetabbibîn** başlıklı iki eleştirel risale kaleme almıştır (GAS VII, 152; XVII Dizin PDF 431 / TR 417). Buna ek olarak döneminin eczacısı **Ebû Mîhâ’îl eş-Şaydenânî** aleyhinde simya/kimya sahasında **K. er-Reddü ‘alâ Ebî Mîhâ’îl eş-Şaydenânî fi'l-kîmiyâ’** adlı müstakil bir reddiye yazmıştır (GAS VII, 152; XVII Dizin PDF 430 / TR 416). Bu üç reddiye, es-Saymerî'nin yalnızca edebî hicivle değil, dönemin doğa bilimleri, tıp ve simya pratiklerindeki ehliyetsizlik veya tartışmalı iddialarla da polemik yürüttüğünü ortaya koyar.
 
-- **Dayanak (Biyobibliyografik Kayıt):** GAS VII, 152 (ana Astroloji maddesi) ve GAS XVII, 93; klasik bibliyografya İbnü'n-Nedîm s. 151–152 ve Yâkût, İrşâd VI, 402–403 (GAS VII, 152; XVII, 93).
+- **Dayanak (Biyobibliyografik Kayıt):** GAS VII, 152 (ana Astroloji maddesi) ve GAS XVII, 93 [Dizin PDF 430, 431 / TR 416, 417]; klasik bibliyografya İbnü'n-Nedîm s. 151–152 ve Yâkût, İrşâd VI, 402–403 (GAS VII, 152; XVII, 93).
 - **Öncüllerle Karşılaştırma:** 3./9. yüzyıl Bağdat saray ve bilim çevrelerindeki astroloji, hekimlik (mütetabbibîn) ve simya-eczacılık tartışmaları (GAS VII, 152).
 - **Sezgin'in İhtiyat Kaydı:** Bu üç reddiyenin hiçbiri günümüze ulaşmamıştır; Sezgin, *er-Reddü ‘ale'l-müneccimîn* ve *er-Reddü ‘ale'l-mütetabbibîn*'de "belli astrologları ya da hekimleri eleştirdiği anlaşılıyor" ifadesiyle içeriğin yalnızca başlıktan çıkarılabildiğini ihtiyatlı biçimde belirtir. *er-Reddü ‘ale'l-mütetabbibîn* ve *K. er-Red ‘alâ Mîhâ’îl eş-Şaydenânî fi'l-kîmiyâ’* başlıkları GAS XVII Dizininde (XVII, 93 atfıyla) de edebî/polemik kitaplar arasında dizinlenmiştir (GAS VII, 152; XVII Dizin PDF 430–431).
 - **Sonraki Etkisi:** İbnü'n-Nedîm ve Yâkût'un listeleri aracılığıyla 3./9. yüzyıl Bağdat'ında sahte/tartışmalı astroloji, tıp ve kimya uygulamalarına yönelik eleştirel literatürün erken örnekleri olarak belgelenmiştir (GAS VII, 152; XVII, 93).
-- **GAS Atfı:** GAS VII, 152; XVII, 93
+- **GAS Atfı:** GAS VII, 152; XVII, 93 [Dizin PDF 430–431 / TR 416–417]
 
 ### 7.5 Abbâsî Saray Edebiyatı, Hiciv Şiirleri ve Nükte Külliyatı — *el-Buhturî Hicivleri, İbnü'n-Nedîm–Yâkût Edebiyat Listesi ve Hemedânî/Tâhirî Yankıları* (`Edebiyat & Şiir & Hiciv`)
 Saymera kadılığının ardından Bağdat'ta Halife el-Mütevekkil ve el-Mu‘temid'in sarayında yaşayan es-Saymerî, GAS XVII, 93'te **“zamanının en nükteci yazarlarından”** biri olarak tanımlanır. Döneminin çok sayıda şairi —aralarında **el-Buhturî** de bulunmak üzere— aleyhinde karalama (hiciv) şiirleri kaleme almıştır (GAS VII, 152). [[ibnu-n-nedim|İbnü'n-Nedîm]] (Flügel 151–152, Tahran 169) ve onu izleyen Yâkût (*İrşâd* VI, 402–403), onun edebiyat alanında çok sayıda kitabına yer verir (GAS XVII, 93–94): Gövde metninde ilk sırada **K. Târîhu'l-ma‘rife** görülürken, GAS XVII eserler dizini (PDF 406–451) XVII, 93–94 sayfalarından *K. Acâ’ib el-bahr*, *K. ‘Ankâ’ muğrib*, *K. Da‘vetü'l-‘âmme*, *K. el-‘Âşık ve'l-ma‘şûk*, *K. el-Cevâbât el-müskite*, *K. el-Cevâriş ve'd-deryâkât*, *K. el-Ehâdîs eş-şezze*, *K. el-Fe's b. el-Hâlik*, *K. el-Hil‘ateyn*, *K. el-İhvân ve'l-esdikâ’*, *K. es-Sahhakât ve'l-bağğâ’în*, *K. es-Sukalâ’*, *K. et-Tabelbenb (?)*, *K. Fadl es-süllem ‘ale'd-derece*, *K. Fadl es-sürm ‘ale'l-fem*, *K. Hendesetü'l-‘akl*, *K. Kurzâbelâ (veya Kuriblâ’)*, *K. Künâ ed-devâb (Keyyü'd-devâb)*, *K. Menâfi‘ halki'r-re’s*, *K. Nevâdir el-kûvâd*, *K. Sâhib ez-zamân*, *K. Te’hîr el-ma‘rife*, *K. Tezkiyet el-‘ukûl*, *K. Tivâl el-lihâ* ve *K. Tefsîr er-ru’yâ* başlıklarını belgeler.
@@ -106,7 +106,7 @@ Saymera kadılığının ardından Bağdat'ta Halife el-Mütevekkil ve el-Mu‘t
 - **Öncüllerle Karşılaştırma:** 3./9. yüzyıl Bağdat saray münâdeme kültürü ve erken Abbâsî hiciv-mizah edebiyatı (GAS VII, 152; XVII, 93).
 - **Sezgin'in İhtiyat Kaydı:** GAS XVII, 94 gövde sayfası tarama dosyasında bulunmadığından, bu sayfaya ait eserler yalnızca GAS XVII eserler dizininden (PDF 406–451) tespit edilmiştir; ayrıca dizinde iki kayıt (`(eṣ-Ṣaymerî) XVII, 94` ve `ağtâm (eṣ-Ṣaymerî) XVII, 93`) sütun/OCR kesikliği sebebiyle eksiktir ve dışarıdan tamamlanmamıştır. Ch. Pellat makalesinde ve XVII Dizininde künye *Ebü'l-‘Abbâs* / *Ebü'l-‘Anbes* ikiliğiyle geçer.
 - **Sonraki Etkisi:** 4./10. yüzyılda zarif üslupta hiciv kitapları yazarı **Alî b. Muhammed b. eş-Şâh et-Tâhirî** (ö. 325/936 dolayları) yazılarında (ör. *K. Acâ’ibü'l-bahr* vb.) doğrudan Ebü'l-‘Anbes es-Saymerî'yi taklit etmiştir (GAS XVII, 127). Ayrıca **Bedîüzzamân el-Hemedânî**'nin *Makâmât*'ında kendisinden geçmişten bir sahnede söz edilmiş (GAS XVI, 466), modern dönemde ise Ch. Pellat tarafından müstakil bir monografik makaleyle incelenmiştir (GAS XVII, 93).
-- **GAS Atfı:** GAS VII, 152; XVI, 466; XVII, 93–94, 127
+- **GAS Atfı:** GAS VII, 152; XVI, 466; XVII, 93–94, 127 [Dizin PDF 406–451]
 
 ## 8. Kuramsal Kopuş Tablosu
 - **konu:** Doksografik Astroloji Sentezi | **oncul:** Ayrı ayrı dolaşan Yunanca (Dorotheos, Valens, Teukros, Antiochos), Orta İran (Büzürcmihr), Hintçe (Arsâ, Cünnah) ve erken Arapça (Mâşâ’allâh, el-Hasan b. Sehl) risale ve fragmanlar | **katki:** K. Aslu'l-usûl'de bu çokkültürlü mirası matematiksel astroloji çerçevesinde derleyerek Mâşâ’allâh'ın K. fî Kıyâmi'l-hulefâ’sını bütünüyle ve çok sayıda kayıp kaynağı fragmanlarıyla muhafaza etmesi | **sonraki:** 22 yazma nüshayla geniş bir coğrafyada korunması ve modern bilim tarihinde (Kennedy & Pingree 1971) İslam astroloji tarihinin ana kaynaklarından biri hâline gelmesi | **gas:** GAS VII, 18, 31, 38, 93–94, 104, 123, 137, 152–153
@@ -117,9 +117,9 @@ Saymera kadılığının ardından Bağdat'ta Halife el-Mütevekkil ve el-Mu‘t
 ## 10. İlişkiler Ağı (27 Bağlantı)
 - **Halife el-Mütevekkil** (`halife-el-mutevekkil`) — [aile-ogrenci / Hâmî / Saray Çevresi | Siyaset & Saray Edebiyatı]: Saymera kadılığının ardından Bağdat'ta sarayında yaşadığı Abbâsî halifesidir. (GAS VII, 152; XVII, 93)
 - **Halife el-Mu‘temid** (`halife-el-mutemid`) — [aile-ogrenci / Hâmî / Saray Çevresi | Siyaset & Saray Edebiyatı]: Bağdat'ta sarayında yaşadığı ikinci Abbâsî halifesidir. (GAS VII, 152; XVII, 93)
-- **İbnü'l-Hasîb (Ebû Bekr el-Hasan b. Ebî el-Hasîb el-Kûfî)** (`ibnul-hasib`) — [islam-etki / Çağdaşı & İlmî Muhatabı / Alıntılayıcısı | Astroloji (Mevâlîd)]: Kûfeli astrologdur. es-Saymerî H. 230 (844–845) yılında kendisini ziyaret etmiş ('Kâle hadara ‘indî Ebü'l-‘Anbes seneti 230', Hamidiye 856, 60a; Fatih 5411, 137a; ayrıca Bâri‘ 210b); İbnü'l-Hasîb de K. el-Mevâlîd'inde (Hamidiye 856, vr. 16b, 55b, 61b) es-Saymerî'yi alıntılamıştır. (GAS VII, 122–124, 152 dn. 2)
+- **İbnü'l-Hasîb (Ebû Bekr el-Hasan b. Ebî el-Hasîb el-Kûfî)** (`ibnul-hasib`) — [cagdas / Çağdaşı & İlmî Muhatabı / Alıntılayıcısı | Astroloji (Mevâlîd)]: Kûfeli astrologdur. es-Saymerî H. 230 (844–845) yılında kendisini ziyaret etmiş ('Kâle hadara ‘indî Ebü'l-‘Anbes seneti 230', Hamidiye 856, 60a; Fatih 5411, 137a; ayrıca Bâri‘ 210b); İbnü'l-Hasîb de K. el-Mevâlîd'inde (Hamidiye 856, vr. 16b, 55b, 61b) es-Saymerî'yi alıntılamıştır. (GAS VII, 122–124, 152 dn. 2)
 - **Ebû Ma‘şer el-Belhî** (`ebu-maser-el-belhi`) — [polemik / Çağdaşı & Eser Aidiyeti Tartışması | Astroloji]: İbnü'n-Nedîm'e (s. 277) göre K. Aslu'l-usûl (K. el-Usûl) aslında Ebû Ma‘şer'in bir eseriydi, fakat kendisinden genç çağdaşı es-Saymerî bunun kendisine ait olduğunu ileri sürdü. Günümüze ulaşan nüshaların bir kısmı Ebû Ma‘şer'in, bir kısmı es-Saymerî'nin adını taşır; Sezgin iki müellifin eserleri arasındaki ilişkinin incelenmesi gerektiğini belirtir. (GAS VII, 142, 147, 152–153)
-- **İbnü'l-Bâzyâr** (`ibnul-bazyar`) — [aile-ogrenci / Çağdaş Çevre (Karşılaştırmalı Astroloji) | Astroloji]: Ebû Ma‘şer'in öğrencisidir; Sezgin, Ebû Ma‘şer'in bazı yazılarının kendisinden genç çağdaşı es-Saymerî, öğrencisi İbnü'l-Bâzyâr ve başka haleflerinin yazılarıyla ilişkisinin incelenmesi gerektiğini vurgular. (GAS VII, 142)
+- **İbnü'l-Bâzyâr** (`ibnul-bazyar`) — [cagdas / Çağdaş Çevre (Karşılaştırmalı Astroloji) | Astroloji]: Ebû Ma‘şer'in öğrencisidir; Sezgin, Ebû Ma‘şer'in bazı yazılarının kendisinden genç çağdaşı es-Saymerî, öğrencisi İbnü'l-Bâzyâr ve başka haleflerinin yazılarıyla ilişkisinin incelenmesi gerektiğini vurgular. (GAS VII, 142)
 - **el-Buhturî** (`el-buhturi`) — [polemik / Çağdaşı & Hiciv Muhatabı | Şiir & Hiciv]: es-Saymerî'nin aleyhinde karalama (hiciv) şiirleri yazdığı döneminin çok sayıda şairi arasında yer alır. (GAS VII, 152)
 - **Ebû Mîhâ’îl eş-Şaydenânî** (`ebu-mihail-es-saydenani`) — [polemik / Çağdaşı & Reddiye Muhatabı | Simya & Eczacılık]: Döneminin eczacısıdır; es-Saymerî onun aleyhinde *K. er-Reddü ‘alâ Ebî Mîhâ’îl eş-Şaydenânî fi'l-kîmiyâ’* başlıklı bir reddiye kaleme almıştır. (GAS VII, 152; XVII Dizin PDF 430)
 - **Mâşâ’allâh** (`masaallah`) — [oncul / Öncülü & Eserini Koruduğu Kaynak | Astroloji Tarihi]: Mâşâ’allâh'ın *K. fî Kıyâmi'l-hulefâ’ ve ma‘rifeti kıyâmi külli melik* adlı eseri bütünüyle es-Saymerî'nin *K. Aslu'l-usûl* kitabında günümüze ulaşmıştır (İng. trc. Kennedy & Pingree, 1971, s. 129–143). (GAS VII, 18, 104)
@@ -204,7 +204,7 @@ Saymera kadılığının ardından Bağdat'ta Halife el-Mütevekkil ve el-Mu‘t
 - **İçerik:** Fuat Sezgin'in tespitine göre belli hekimleri eleştirdiği anlaşılan reddiyesidir; GAS XVII Dizininde (PDF 431) de kaydedilir.
 
 ### 9. K. er-Reddü ‘alâ Ebî Mîhâ’îl eş-Şaydenânî fi'l-kîmiyâ’ *(Alt: K. er-Red ‘alâ Mîhâ’îl eş-Şaydenânî fi'l-kîmiyâ’)*
-- **Alan:** Bilimsel Polemik & Simya/Kimya | **Statü:** Kayıp | **GAS:** GAS VII, 152; XVII, 93
+- **Alan:** Bilimsel Polemik & Simya/Kimya | **Statü:** Kayıp | **GAS:** GAS VII, 152; XVII, 93 [Dizin PDF 430]
 - **İçerik:** Döneminin eczacısı Ebû Mîhâ’îl eş-Şaydenânî aleyhinde simya/kimya alanında yazdığı reddiyesidir; GAS VII, 152 ve GAS XVII, 93 (Dizin PDF 430) kayıtlarında yer alır.
 
 ### 10. K. Târîhu'l-ma‘rife
@@ -212,103 +212,103 @@ Saymera kadılığının ardından Bağdat'ta Halife el-Mütevekkil ve el-Mu‘t
 - **İçerik:** İbnü'n-Nedîm (Flügel 151–152, Tahran 169) ve onu takiben Yâkût (İrşâd VI, 402–403) tarafından edebiyat alanında zikredilen eserlerinin 1. maddesidir.
 
 ### 11. K. Acâ’ib el-bahr
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93 [Dizin PDF 406 / TR 178]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 93 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 12. K. ‘Ankâ’ muğrib
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93 [Dizin PDF 409 / TR 435]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 93 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 13. K. Da‘vetü'l-‘âmme
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 410 / TR 396]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 14. K. el-‘Âşık ve'l-ma‘şûk
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 412 / TR 145]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 412 / TR 145) `K. el-'Aşık ve'l-ma şûk (eṣ-Ṣaymerî) XVII,` biçiminde es-Saymerî'ye nispetle kaydedilen edebiyat eseridir (sayfa numarası dizin satırında kesiktir).
 
 ### 15. K. el-Cevâbât el-müskite
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 413 / TR 93]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 413 / TR 93) `K. el-Cevâbât el-müskite (eṣ-Ṣaymerî) XVII,` biçiminde kaydedilen eseridir (susturucu/hazırcevap yanıtlar konulu edebî eser).
 
 ### 16. K. el-Cevâriş ve'd-deryâkât
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 414 / TR 400]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 414 / TR 400) `K. el-Cevâriş ve'd-deryâkât (eṣ-Ṣaymerî)` biçiminde kaydedilen eseridir.
 
 ### 17. K. el-Ehâdîs eş-şezze
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 415 / TR 352]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 415 / TR 352) `K. el-Ehâdis eş-şezze (eş-Şaymeri) XVII,` biçiminde kaydedilen eseridir.
 
 ### 18. K. el-Fe's b. el-Hâlik
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 417 / TR 166]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 417 / TR 166) `K. el-Fe's b. el-Hâlik (eṣ-Ṣaymerî) XVII,` biçiminde kaydedilen eseridir.
 
 ### 19. K. el-Hil‘ateyn
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 419 / TR 56]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 20. K. el-İhvân ve'l-esdikâ’
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 420 / TR 288]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 420 / TR 288) `K. el-İhvân ve'l-eşdikâ' (eṣ-Ṣaymerî) XVII,` biçiminde kaydedilen eseridir.
 
 ### 21. K. es-Sahhakât ve'l-bağğâ’în
-- **Alan:** Edebiyat & Hiciv | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat & Hiciv | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 432 / TR 418]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 432 / TR 418) `K. es-Sahhakât ve l-bağga in (eş-Şaymeri)` biçiminde kaydedilen eseridir.
 
 ### 22. K. es-Sukalâ’
-- **Alan:** Edebiyat & Hiciv | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat & Hiciv | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 432 / TR 418]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 23. K. et-Tabelbenb (?)
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93 [Dizin PDF 434 / TR 137]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 434 / TR 137) `K. et-Tabelbenb (?) (eş-Şaymeri) XVII, 93` biçiminde (Sezgin'in soru işareti ihtiyatıyla) kaydedilen eseridir.
 
 ### 24. K. Fadl es-süllem ‘ale'd-derece
-- **Alan:** Edebiyat & Nükte | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat & Nükte | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 437 / TR 96]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 437 / TR 96) `K. Faḍl es-süllem ʿale'd-derece (eṣ-Ṣaymerî)` biçiminde kaydedilen parodik/nükteli eseridir.
 
 ### 25. K. Fadl es-sürm ‘ale'l-fem
-- **Alan:** Edebiyat & Nükte | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat & Nükte | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 437 / TR 96]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 437 / TR 96) `K. Faḍl es-sürm ʿale'l-fem (eṣ-Ṣaymerî)` biçiminde kaydedilen parodik/hicvî eseridir.
 
 ### 26. K. Hendesetü'l-‘akl
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93 [Dizin PDF 439 / TR 178]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 93 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 27. K. Kurzâbelâ (veya Kuriblâ’)
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 441 / TR 105]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 441 / TR 105) `K. Kurzâbelâ (veya Kuriblâ') (eṣ-Ṣaymerî)` biçiminde kaydedilen eseridir.
 
 ### 28. K. Künâ ed-devâb (Keyyü'd-devâb) *(Alt: Key ed-devâb)*
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 441, 451 / TR 105, 437]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla kaydedilen ve PDF 451'de `Key ed-devâb (eṣ-Ṣaymerî) bkz. K. Künâ` şeklinde çapraz atıf yapılan eseridir.
 
 ### 29. K. Menâfi‘ halki'r-re’s
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93–94 [Dizin PDF 444 / TR 430]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 444 / TR 430) `K. Menâfiʿ halki'r-re's (eṣ-Ṣaymerî) XVII,` biçiminde kaydedilen eseridir.
 
 ### 30. K. Nevâdir el-kûvâd
-- **Alan:** Edebiyat & Nükte | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat & Nükte | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 446 / TR 432]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 31. K. Sâhib ez-zamân
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 446 / TR 432]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 32. K. Te’hîr el-ma‘rife
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 93 [Dizin PDF 449 / TR 435]
 - **İçerik:** GAS XVII Eserler Dizininde (PDF 449 / TR 435) `K. Te hir el-maʿrife (eṣ-Ṣaymerî) XVII, 93` biçiminde kaydedilmiştir (gövde metni XVII, 93'te 1. sırada yer alan *K. Târîhu'l-ma‘rife* başlığıyla ilişkili/farklı okuma olması muhtemel olmakla birlikte ayrı dizin kaydı olarak korunmuştur).
 
 ### 33. K. Tezkiyet el-‘ukûl
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 449 / TR 435]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen eseridir.
 
 ### 34. K. Tivâl el-lihâ
-- **Alan:** Edebiyat & Hiciv | **Statü:** Kayıp | **GAS:** GAS XVII, 93
+- **Alan:** Edebiyat & Hiciv | **Statü:** Kayıp | **GAS:** GAS XVII, 93 [Dizin PDF 449 / TR 435]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 93 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen (uzun sakallılar hakkında nükte/hiciv konulu) eseridir.
 
 ### 35. K. Tefsîr er-ru’yâ
-- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94
+- **Alan:** Edebiyat | **Statü:** Kayıp | **GAS:** GAS XVII, 94 [Dizin PDF 449 / TR 435]
 - **İçerik:** GAS XVII Eserler Dizininde XVII, 94 referansıyla es-Saymerî'nin edebiyat kitapları arasında kaydedilen (rüya tabiri konulu) eseridir.
 
 ## 12. Yazma Nüsha Şehir / Ülke Dağılımı
@@ -369,25 +369,25 @@ Saymera kadılığının ardından Bağdat'ta Halife el-Mütevekkil ve el-Mu‘t
 - **baslik:** Doğum Tarihine (213/828) Yönelik İhtiyat Kaydı ve H. 230 Ziyareti | **tur:** Kronolojik İhtiyat | **ozet:** Fuat Sezgin, H. Suter'in (s. 30) *K. el-Asl* yazmasının kolofonuna dayanarak tespit ettiği 213/828 doğum yılının kendi bildiği kaynakların hiçbirinde doğrulanmadığını özellikle vurgular. Buna karşılık hem *K. el-Asl*'dan ve İbn Ebi'r-Ricâl'in *Bâri‘* (210b) nüshasından hem de İbnü'l-Hasîb'in *K. el-Mevâlîd*'inden (Hamidiye 856, 60a; Fatih 5411, 137a) es-Saymerî'nin H. 230 (844–845) yılında el-Hasan b. el-Hasîb'i ziyaret ettiği kesinleşir. | **gas:** GAS VII, 122 dn. 1, 152 dn. 2
 - **baslik:** Bursa Genel 2102/2 ile 2012/4 Kayıtları ve K. fi'l-Hisâbi'n-nücûmî Özdeşliği | **tur:** Öz-Tashih / Katalog Notu | **ozet:** GAS V, 262'de *K. fi'l-Hisâbi'n-nücûmî* (Bursa, Genel 2102/2, 66a–118b, H. 1127) ile *ez-Zîc* (bölüm 43–45, Bursa, Genel 2012/4, 172b–174a, H. 1127) iki ayrı madde olarak verilmiştir. GAS VII, 152–153'te ise *K. fi'l-Hisâbi'n-nücûmî*'nin müstakil bir kitap olmayıp *K. Aslu'l-usûl*'ün bir başka başlığı olduğu belirtilir ve Bursa Genel 2102/2 nüshasının varak aralığı `66b–174a` (H. 1127) şeklinde verilir; aynı mecmua numarası/bitiş varağı kesişimi metin karşılaştırmasında dikkat gerektirir. | **gas:** GAS V, 262; VII, 152–153
 - **baslik:** K. Fedâ’ilü'z-zark ve İbn Sînâ Baskısındaki İmlâ Bozulmaları | **tur:** Metin Tenkidi | **ozet:** İbnü'n-Nedîm'in Tahran edisyonunda (s. 169) *ez-zik*, Flügel edisyonunda (s. 152) *er-rizk* olarak geçen başlığın doğrusu *K. Fedâ’ilü'z-zark*'tır (Nallino, RSO 8, s. 731). İbn Sînâ'nın *R. İbtâli ahkâmi'n-nücûm* (İstanbul 1953, s. 62) baskısında ise *Ebü'l-‘Anbes* künyesi yanlışlıkla *ey el-‘ayneyn* biçiminde basılmıştır. | **gas:** GAS VII, 153
-- **baslik:** Künye Çiftliği (Ebü'l-‘Anbes / Ebü'l-‘Abbâs) ve GAS XVI, 466 Vefat Tarihi Baskı Hatası | **tur:** Metin & Künye Notu | **ozet:** GAS külliyatında esas künyesi **Ebü'l-‘Anbes** iken, Ch. Pellat'nın makalesinde (GAS XVII, 93) *Abu l-‘Abbas aṣ-Ṣaymari* biçiminde geçer ve GAS XVII Şahıs Dizini (TR 350) iki biçimi `Ebü'l-ʿAbbâs veya Ebü'l-'Anbes` olarak birlikte verir. Ayrıca GAS XVI, 466'da Bedîüzzamân el-Hemedânî bahsinde es-Saymerî'nin vefat tarihi matbaa/OCR hatasıyla `ö. 275/388` (doğrusu 275/888) şeklinde basılmıştır. | **gas:** GAS XVI, 466; XVII, 93
+- **baslik:** Künye Çiftliği (Ebü'l-‘Anbes / Ebü'l-‘Abbâs) ve GAS XVI, 466 Vefat Tarihi Baskı Hatası | **tur:** Metin & Künye Notu | **ozet:** GAS külliyatında esas künyesi **Ebü'l-‘Anbes** iken, Ch. Pellat'nın makalesinde (GAS XVII, 93) *Abu l-‘Abbas aṣ-Ṣaymari* biçiminde geçer ve GAS XVII Şahıs Dizini (TR 350) iki biçimi `Ebü'l-ʿAbbâs veya Ebü'l-'Anbes` olarak birlikte verir. Ayrıca GAS XVI, 466'da Bedîüzzamân el-Hemedânî bahsinde es-Saymerî'nin vefat tarihi matbaa/OCR hatasıyla `ö. 275/388` (doğrusu 275/888) şeklinde basılmıştır. | **gas:** GAS XVI, 466; XVII, 93 [Dizin PDF 364 / TR 350]
 - **baslik:** Tahran Meclis 6452 Yazmasındaki Okunaklı Olmayan Alıntı İhtiyatı | **tur:** İhtiyat Kaydı | **ozet:** GAS VII, 18 dipnot 1'de `Bir başka, fakat okunaklı olmayan alıntı (*kâle Sayhm"?) a.e., 100b.` notu düşülerek yazmadaki silik/bozuk ibarenin es-Saymerî'ye işaret etme ihtimali ihtiyatla belirtilmiştir. | **gas:** GAS VII, 18 dn. 1
-- **baslik:** Tarama Eksikliği (GAS XVII, 94) ve Dizin Kesik Satırları | **tur:** Tarama & Dizin İhtiyatı | **ozet:** Tarama dosyasında GAS XVII, 93 metni *1. - K. Târîhu'l-ma‘rife* maddesiyle sona ermekte ve GAS XVII, 94 gövde sayfası yer almamaktadır. İlgili edebî eser başlıkları GAS XVII Eserler Dizininden (PDF 406–451) aktarılmış; dizinde sütun/OCR sebebiyle eksik kalan `(eṣ-Ṣaymerî) XVII, 94` (PDF 406) ve `ağtâm (eṣ-Ṣaymerî) XVII, 93` (PDF 445) satırları dışarıdan tamamlanmadan olduğu gibi belgelenmiştir. | **gas:** GAS XVII, 93–94
+- **baslik:** Tarama Eksikliği (GAS XVII, 94) ve Dizin Kesik Satırları | **tur:** Tarama & Dizin İhtiyatı | **ozet:** Tarama dosyasında GAS XVII, 93 [PDF=102] metni *1. - K. Târîhu'l-ma‘rife* maddesiyle sona ermekte ve GAS XVII, 94 gövde sayfası yer almamaktadır. İlgili edebî eser başlıkları GAS XVII Eserler Dizininden (PDF 406–451) aktarılmış; dizinde sütun/OCR sebebiyle eksik kalan `(eṣ-Ṣaymerî) XVII, 94` (PDF 406) ve `ağtâm (eṣ-Ṣaymerî) XVII, 93` (PDF 445) satırları dışarıdan tamamlanmadan olduğu gibi belgelenmiştir. | **gas:** GAS XVII, 93–94 [PDF 102, 406, 445]
 
 ## 15. GAS 17 Cilt Dizin ve Sayfa Dökümü (15 Kayıt)
-- **gas:** V, 262 | **bolum:** Matematik — Arap Matematikçileri (Ana Madde) | **icerik:** Ebü'l-‘Anbes Muhammed b. İshâk es-Saymerî (213/828–275/888): astrolog, yazar, şair ve matematikle derinlemesine ilgilenen âlim; 1. K. fi'l-Hisâbi'n-nücûmî (Bursa Genel 2102/2, Vatikan 957), 2. ez-Zîc (bölüm 43–45, Bursa Genel 2012/4); İçindekiler (PDF 8).
+- **gas:** V, 262 [PDF 8, 253 / TR 233] | **bolum:** Matematik — Arap Matematikçileri (Ana Madde) | **icerik:** Ebü'l-‘Anbes Muhammed b. İshâk es-Saymerî (213/828–275/888): astrolog, yazar, şair ve matematikle derinlemesine ilgilenen âlim; 1. K. fi'l-Hisâbi'n-nücûmî (Bursa Genel 2102/2, Vatikan 957), 2. ez-Zîc (bölüm 43–45, Bursa Genel 2012/4); İçindekiler (PDF 8).
 - **gas:** V, Dizin [PDF 445, 448, 458, 475 / TR 415, 428, 333, 455] | **bolum:** Matematik — Şahıs ve Eser Dizinleri | **icerik:** 'eş-Şaymerî bkz. Muhammed b. İshâk' (445, 448), 'eş-Şaymerî 262' (448), 'K. fi'l-Hisâbi'n-nücûmî (eş-Şaymerî) 262' (458), 'ez-Zîc (eş-Şaymerî) 262' (475).
-- **gas:** VII, 18 | **bolum:** Astroloji — Doksografik Kaynaklar | **icerik:** K. Aslu'l-usûl'ün 2. büyük doksografik kaynak olarak tanıtımı ve alıntıladığı 11+ kaynak (Dorotheos, Valens, Teukros, Ptolemaios, Büzürcmihr, Antiochos, Arsâ el-Hindî, Cünnah el-Hindî, Dâvûd el-Yehûdî, Kardeveyh, Mâşâ’allâh K. fî Kıyâmi'l-hulefâ’, el-Hasan b. Sehl); dn. 1'de '*kâle Sayhm"?' alıntısı.
-- **gas:** VII, 31, 32, 38 | **bolum:** Astroloji Kaynakları — Antiochos ve Dorotheos | **icerik:** Atinalı Antiochos alıntıları: es-Saymerî (Bursa), 87b, 88a (s. 31); Sidonlu Dorotheos alıntıları: es-Saymerî (Bursa), 76a, 89a, 89b ('ve-kad vecednâ fî kitâb Dûrusiyûs fî bâbi'l-es‘âr', s. 38).
-- **gas:** VII, 93, 94 | **bolum:** Astroloji Kaynakları — Hintli Astrologlar (Arsâ & Cünnah) | **icerik:** Arsâ el-Hindî'nin başlıksız astroloji eserinin es-Saymerî 87b'de (s. 93), Cünnah el-Hindî'nin K. fî Ahkâmi'n-nücûm eserinin es-Saymerî 99a ve 112b'de (s. 94) alıntılanması.
-- **gas:** VII, 104 | **bolum:** Arap Astrologları — Mâşâ’allâh | **icerik:** Mâşâ’allâh'ın K. fî Kıyâmi'l-hulefâ’ ve ma‘rifeti kıyâmi külli melik adlı eserinin es-Saymerî'nin K. Aslu'l-usûl kitabında günümüze ulaşması (İng. trc. Kennedy & Pingree, 1971, s. 129–143).
-- **gas:** VII, 122–124 | **bolum:** Arap Astrologları — el-Hasan b. Sehl & İbnü'l-Hasîb | **icerik:** el-Hasan b. Sehl b. Nevbaht'ın ışın atımı açıklamalarının es-Saymerî K. el-Asl (Berlin 5898, 83b)'de korunması (s. 123); İbnü'l-Hasîb'in H. 230'da es-Saymerî ile görüşmesi (s. 122 dn. 1) ve K. el-Mevâlîd'de 16b, 55b, 61b'de es-Saymerî'yi alıntılaması (s. 124).
-- **gas:** VII, 137 | **bolum:** Arap Astrologları — Utârid b. Muhammed | **icerik:** Utârid'in K. fi'n-Nazar yekûnu fi'l-‘âlem yevmen bi-yevmin kitabının es-Saymerî K. Aslu'l-usûl (Berlin 5898, 91b)'de alıntılanması.
-- **gas:** VII, 142, 147–148 | **bolum:** Arap Astrologları — Ebû Ma‘şer | **icerik:** Ebû Ma‘şer yazılarının es-Saymerî ve İbnü'l-Bâzyâr'ın yazılarıyla ilişkisinin incelenmesi gereği (s. 142); K. el-Usûl'ün Ebû Ma‘şer vs. es-Saymerî aidiyeti tartışması (s. 147).
+- **gas:** VII, 18 [PDF 36 / TR 16] | **bolum:** Astroloji — Doksografik Kaynaklar | **icerik:** K. Aslu'l-usûl'ün 2. büyük doksografik kaynak olarak tanıtımı ve alıntıladığı 11+ kaynak (Dorotheos, Valens, Teukros, Ptolemaios, Büzürcmihr, Antiochos, Arsâ el-Hindî, Cünnah el-Hindî, Dâvûd el-Yehûdî, Kardeveyh, Mâşâ’allâh K. fî Kıyâmi'l-hulefâ’, el-Hasan b. Sehl); dn. 1'de '*kâle Sayhm"?' alıntısı.
+- **gas:** VII, 31, 32, 38 [PDF 48, 54 / TR 28, 34] | **bolum:** Astroloji Kaynakları — Antiochos ve Dorotheos | **icerik:** Atinalı Antiochos alıntıları: es-Saymerî (Bursa), 87b, 88a (s. 31); Sidonlu Dorotheos alıntıları: es-Saymerî (Bursa), 76a, 89a, 89b ('ve-kad vecednâ fî kitâb Dûrusiyûs fî bâbi'l-es‘âr', s. 38).
+- **gas:** VII, 93, 94 [PDF 102, 103 / TR 82, 83] | **bolum:** Astroloji Kaynakları — Hintli Astrologlar (Arsâ & Cünnah) | **icerik:** Arsâ el-Hindî'nin başlıksız astroloji eserinin es-Saymerî 87b'de (s. 93), Cünnah el-Hindî'nin K. fî Ahkâmi'n-nücûm eserinin es-Saymerî 99a ve 112b'de (s. 94) alıntılanması.
+- **gas:** VII, 104 [PDF 112 / TR 92] | **bolum:** Arap Astrologları — Mâşâ’allâh | **icerik:** Mâşâ’allâh'ın K. fî Kıyâmi'l-hulefâ’ ve ma‘rifeti kıyâmi külli melik adlı eserinin es-Saymerî'nin K. Aslu'l-usûl kitabında günümüze ulaşması (İng. trc. Kennedy & Pingree, 1971, s. 129–143).
+- **gas:** VII, 122–124 [PDF 128, 129 / TR 108, 109] | **bolum:** Arap Astrologları — el-Hasan b. Sehl & İbnü'l-Hasîb | **icerik:** el-Hasan b. Sehl b. Nevbaht'ın ışın atımı açıklamalarının es-Saymerî K. el-Asl (Berlin 5898, 83b)'de korunması (s. 123); İbnü'l-Hasîb'in H. 230'da es-Saymerî ile görüşmesi (s. 122 dn. 1) ve K. el-Mevâlîd'de 16b, 55b, 61b'de es-Saymerî'yi alıntılaması (s. 124).
+- **gas:** VII, 137 [PDF 140 / TR 120] | **bolum:** Arap Astrologları — Utârid b. Muhammed | **icerik:** Utârid'in K. fi'n-Nazar yekûnu fi'l-‘âlem yevmen bi-yevmin kitabının es-Saymerî K. Aslu'l-usûl (Berlin 5898, 91b)'de alıntılanması.
+- **gas:** VII, 142, 147–148 [PDF 144, 149 / TR 124, 129] | **bolum:** Arap Astrologları — Ebû Ma‘şer | **icerik:** Ebû Ma‘şer yazılarının es-Saymerî ve İbnü'l-Bâzyâr'ın yazılarıyla ilişkisinin incelenmesi gereği (s. 142); K. el-Usûl'ün Ebû Ma‘şer vs. es-Saymerî aidiyeti tartışması (s. 147).
 - **gas:** VII, 152–153 [PDF 9, 153, 154 / TR IX, 133, 134] | **bolum:** Arap Astrologları — Ana Madde | **icerik:** Doğum (213/828, Kûfe — dn. 2'de Suter ihtiyatı ve H. 230 İbnü'l-Hasîb ziyareti), Saymera kadılığı, el-Mütevekkil ve el-Mu‘temid sarayı, el-Buhturî dâhil şairlere hicivler, 3 reddiye, 275/888 vefatı; K. Aslu'l-usûl (22 yazma), K. Fedâ’ilü'z-zark (İbn Sînâ atfı), K. el-Müdhal, K. Ahkâmu'n-nücûm, K. el-Mevâlîd; İçindekiler (PDF 9).
 - **gas:** VII, Dizinler [PDF 393, 398, 408, 411, 414, 417, 419, 422, 423, 432, 437, 438] | **bolum:** Astroloji — Yazmalar, Şahıslar ve Eserler Dizinleri | **icerik:** Bursa Aslu'l-usûl yazması (393); Ebü'l-‘Anbes es-Saymerî bkz. Muhammed (398); Muhammed b. İshâk b. İbrâhîm eş-Şaymerî 152–153, 18, 122, 123, 147 (408); es-Saymerî bkz. Muhammed b. İshâk (411); K. Ahkâmu'n-nücûm 153 (414); K. Aslu'l-usûl / K. et-Tabâ’i‘ / Bâb fi's-selâtîn 132, 18 (417); K. Fedâ’ilü'z-zerk 153 (419); K. fi'l-Hisâbi'n-nücûmî 152–153 (422); ‘İlmü'n-nücûm ve keşfü'l-esrâr 153 (423); 3 Reddiye 152 (432); K. et-Tabâ’i‘ 153 (437); K. Zerku Ebi'l-‘Anbes 153 (438).
-- **gas:** XVI, 466 | **bolum:** Edebiyat I — Bedîüzzamân el-Hemedânî | **icerik:** el-Hemedânî'nin Makâmât'ında geçmişten sahneler arasında 'Muhammed b. İshâk es-Saymerî (ö. 275/388 [matbaa hatası: 275/888]) hakkında başka bir sahne' kaydı.
-- **gas:** XVII, 93 | **bolum:** Edebiyat II — Ana Madde | **icerik:** Kûfeli edip, şair ve gökbilimci (213/828–275/888), Şaymere kadılığı, Bağdat'ta el-Mütevekkil ve el-Mu‘temid sarayı, 'zamanının en nükteci yazarlarından', Eğânî/İbn Abdürabbih/Mes‘ûdî/Ch. Pellat kaynakçası, İbnü'n-Nedîm ve Yâkût eser listesinden 1. K. Târîhu'l-ma‘rife; İçindekiler (PDF 8, s. 88/93).
-- **gas:** XVII, 127 | **bolum:** Edebiyat II — Alî b. Muhammed b. eş-Şâh et-Tâhirî | **icerik:** Zarif üslupta hiciv kitapları yazarı et-Tâhirî'nin (ö. ~325/936) yazılarında Ebü'l-‘Anbes es-Saymerî'yi taklit etmesi.
+- **gas:** XVI, 466 [PDF 445 / TR 421] | **bolum:** Edebiyat I — Bedîüzzamân el-Hemedânî | **icerik:** el-Hemedânî'nin Makâmât'ında geçmişten sahneler arasında 'Muhammed b. İshâk es-Saymerî (ö. 275/388 [matbaa hatası: 275/888]) hakkında başka bir sahne' kaydı.
+- **gas:** XVII, 93 [PDF 8, 102 / TR 137, 88] | **bolum:** Edebiyat II — Ana Madde | **icerik:** Kûfeli edip, şair ve gökbilimci (213/828–275/888), Şaymere kadılığı, Bağdat'ta el-Mütevekkil ve el-Mu‘temid sarayı, 'zamanının en nükteci yazarlarından', Eğânî/İbn Abdürabbih/Mes‘ûdî/Ch. Pellat kaynakçası, İbnü'n-Nedîm ve Yâkût eser listesinden 1. K. Târîhu'l-ma‘rife; İçindekiler (PDF 8, s. 88/93).
+- **gas:** XVII, 127 [PDF 134 / TR 120] | **bolum:** Edebiyat II — Alî b. Muhammed b. eş-Şâh et-Tâhirî | **icerik:** Zarif üslupta hiciv kitapları yazarı et-Tâhirî'nin (ö. ~325/936) yazılarında Ebü'l-‘Anbes es-Saymerî'yi taklit etmesi.
 - **gas:** XVII, Dizinler [PDF 364, 406–451] | **bolum:** Edebiyat II — Şahıs ve Eser Dizinleri (22 Eser Kaydı) | **icerik:** Şahıs Dizini (PDF 364 / TR 350): 'Muhammed b. İshâk b. İbrâhîm es-Saymerî Ebü'l-‘Abbâs veya Ebü'l-‘Anbes XVI, 466; XVII, 93–94' ve 'Muhammed b. İshâk es-Saymerî XVI, 466'; ayrıca Eserler Dizininde (PDF 406–451) XVII, 93–94 referanslı 25 tekil kitap kaydı (K. Acâ’ib el-bahr'dan K. Tefsîr er-ru’yâ'ya kadar; 2 kesik satır dâhil).
 
 ## 16. 17 Ciltlik Varlık Matrisi

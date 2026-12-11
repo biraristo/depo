@@ -30,11 +30,11 @@ Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme 
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
+Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.
 
 ## Hayatı
 
-İbn Cülcül ile İbn Ebî Usaybia’nın mahir bir hekim olarak anlattığı Kustâ, astronomi ve matematikte hem tercüman hem müellif olarak karşımıza çıkar. Günümüze gelen metinleri içinde tıp risalelerinin ağırlığı ile matematik çevirilerinin sonraki düzenlemeler içinde yaşaması, mirasının iki farklı aktarım yoludur. (GAS III, 269–271)
+İbn Cülcül ile İbn Ebî Usaybia’nın mahir bir hekim olarak anlattığı Kustâ, astronomi ve matematikte hem tercüman hem müellif olarak karşımıza çıkar. Günümüze gelen metinleri içinde tıp risalelerinin ağırlığı ile matematik çevirilerinin sonraki düzenlemeler içinde yaşaması, mirasının iki farklı aktarım yoludur. (GAS III, TR s. 236, PDF s. 258)
 
 ## Coğrafya ve seyahatler
 
@@ -44,7 +44,7 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GA
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -54,7 +54,7 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GA
 
 **Bölge** Belirlenemedi
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 **Not** Başvurulan biyografik pasajda şehir adı verilmez.
 
@@ -68,7 +68,7 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GA
 
 **Dönem** 3./9. yüzyıl ve 4./10. yüzyıl başı
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ### Seyahat rotası
 
@@ -80,21 +80,21 @@ Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GA
 
 **Açıklama** Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ## İlmî şahsiyeti
 
-Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi. İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir. (GAS V, 285–286)
+Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi. İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir. (GAS V, TR s. 254, PDF s. 274)
 
-Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir. Farklı başlıklar her zaman bağımsız telifler göstermez. (GAS VI, 180–181)
+Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir. Farklı başlıklar her zaman bağımsız telifler göstermez. (GAS VI, TR s. 156, PDF s. 172)
 
-Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Kusṭâ'nın Mecisṭî öncesi okunacak ara metinler hakkındaki risalesine, bir zîcin eleştiri bölümünde atıf yapıldığı görülür; Hypsikles'in doğuşlar kitabını eleştiren metinde risale 43ª'da anılır (GAS VI, 66; krş. VI, 89). Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, 181–183)
+Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, TR s. 157, PDF s. 173)
 
-Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir. Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez. (GAS III, 271–272)
+Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir. Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez. (GAS III, TR s. 237, PDF s. 259)
 
-Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Kitap, Ebü'l-Abbâs Aḥmed b. el-Mu'taṣım'ın talimatıyla tercüme edilmiştir; Arapça tercüme, Pappos'un Collectio'sunun VIII. bölümünde bazı kısımları bulunan ve Yunancası büyük ölçüde kayıp metnin okunmasını sağlar. Eserin Saray, III. Ahmet 3466/1 (h. 693), Ayasofya 2755/1, Londra Add. 23,390 ve Leiden Or. 51/1 gibi yazmaları vardır; Carra de Vaux Fransızca çevirisiyle, Nix ve Schmidt ise Leipzig 1900'de yayımlamıştır (GAS V, 153–154). Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, 153–154)
+Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, TR s. 137, PDF s. 157)
 
-Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir. Yazmayı istinsah eden kişi eserin müellifinden ayrılır. (GAS III, 272–273)
+Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir. Yazmayı istinsah eden kişi eserin müellifinden ayrılır. (GAS III, TR s. 238, PDF s. 260)
 
 ## Öne çıkan katkılar
 
@@ -104,7 +104,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
 
-**GAS atfı** GAS V, 285–286
+**GAS atfı** GAS V, TR s. 254, PDF s. 274
 
 ### Küresel usturlap öğretimi
 
@@ -112,7 +112,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Açıklama** Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.
 
-**GAS atfı** GAS VI, 180–181
+**GAS atfı** GAS VI, TR s. 156, PDF s. 172
 
 ## Bilim tarihine katkıları
 
@@ -126,7 +126,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, 285–286 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
+**Dayanak** GAS V, TR s. 254, PDF s. 274 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
 
 **Öncüller** Geometrik cebir ve hesap geleneği.
 
@@ -134,7 +134,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Aynı risalenin ilave yazmaları VII. ciltte belirtilir.
 
-**GAS atfı** GAS V, 285–286
+**GAS atfı** GAS V, TR s. 254, PDF s. 274
 
 ### 2. Küresel usturlap öğretimi
 
@@ -146,7 +146,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 180–181 — Küresel usturlabın kullanımını ayrı bir metinde işledi.
+**Dayanak** GAS VI, TR s. 156, PDF s. 172 — Küresel usturlabın kullanımını ayrı bir metinde işledi.
 
 **Öncüller** Gök küresi ve usturlap geleneği.
 
@@ -154,7 +154,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Sezgin astronomi cildinde yazmaları bir araya getirir.
 
-**GAS atfı** GAS VI, 180–181
+**GAS atfı** GAS VI, TR s. 156, PDF s. 172
 
 ### 3. Mecistî öncesi astronomi öğretimi
 
@@ -166,7 +166,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS VI, 181–183 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
+**Dayanak** GAS VI, TR s. 157, PDF s. 173 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
 
 **Öncüller** Autolykos, Hypsikles, Aristarkhos ve Theodosios.
 
@@ -174,7 +174,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Çevirilerin bir kısmı sonraki düzenlemeler içinde korunmuştur.
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 4. Belirli koşullar için koruyucu hekimlik
 
@@ -186,7 +186,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, 271–272 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
+**Dayanak** GAS III, TR s. 237, PDF s. 259 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
 
 **Öncüller** Antik tıp ve tedbîr literatürü.
 
@@ -194,7 +194,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Meşhed ve İstanbul’daki tanıklar eserlerin bağımsız dolaşımını belgeler.
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 5. Heron’un mekaniğinin Arapça aktarımı
 
@@ -206,7 +206,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS V, 153–154 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
+**Dayanak** GAS V, TR s. 137, PDF s. 157 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
 
 **Öncüller** Heron’un mekanik eseri, Pappos’taki Yunanca parçalar.
 
@@ -214,7 +214,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** İstanbul, Londra, Leiden ve başka koleksiyonlardaki nüshalar çevirinin dolaşımını belgeler.
 
-**GAS atfı** GAS V, 153–154
+**GAS atfı** GAS V, TR s. 137, PDF s. 157
 
 ### 6. Tıbbî ölçü ve ağırlıkların kaydı
 
@@ -226,7 +226,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Dayanak türü** GAS metni ve eser tanıklığı
 
-**Dayanak** GAS III, 272–273 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
+**Dayanak** GAS III, TR s. 238, PDF s. 260 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
 
 **Öncüller** Hekimlerin kullandığı ölçü ve tartı birimleri.
 
@@ -234,147 +234,7 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **Sonraki etki ve tanıklar** Ayasofya 3711’deki nüshayı İbnü’l-Baytâr istinsah etmiştir.
 
-**GAS atfı** GAS III, 272–273
-
-### 7. Galen tercümelerinde bağımsız tıp terminolojisi — *Huneyn ekolünden ayrışan Arapça kavram dağarcığı* (`Tıp terminolojisi`)
-
-Sezgin, Arapça bilim terminolojisinin Huneyn'i izleyen dönemde ne ölçüde ona bağlı kaldığının henüz belirlenemediğini belirtir. Bu bağlamda Meyerhof'un, Huneyn ekolünün mensubu sayılan [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın bile tıpta ondan oldukça bağımsız bir terminoloji kullandığını bir örnekle zaten gösterdiğini aktarır (GAS III, 16–17). Sezgin'e göre bu bağımsızlık, Galen'in eserlerinin okunma sırasını sistematik biçimde düzenleyen kişinin bizzat Kusṭâ olması nedeniyle daha da önem kazanır. Aynı bağımsızlık, Kusṭâ'nın verdiği Galen kitap adlarının Arapça karşılıklarının zaman zaman [[huneyn-b-ishak|Huneyn]]'dekilerden farklı olmasında görülür; Sezgin bunu, genç mütercimlerin yaşlı olanlardan kesin biçimde bağımsız olduğunun göstergesi sayar (GAS III, 79). Böylece Kusṭâ, Arapça tıp dilinin tek bir tercüme okulunun üslubuna indirgenemeyeceğini gösteren somut bir örnek olarak değerlendirilir; terminoloji tarihinde tarihlendirme için bir ölçüt kurulurken onun kullanımı ayrıca gözetilmelidir. Sezgin'in bu gözlemi, Arapça terminolojinin Huneyn'i takip eden döneme bağımlılığını belirleyecek kadar araştırmanın ilerlemediği uyarısıyla birlikte verilir.
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Meyerhof'un tespiti ve Kusṭâ'nın Galen listesindeki kitap adları (GAS III, 16–17; 79).
-- **Öncüller:** Huneyn b. İshâk ve onun ekolünün terminolojisi; Kusṭâ bunlara bağlı sayılmasına rağmen farklı karşılıklar kullanır.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin, Arapça terminolojinin Huneyn'e ne ölçüde bağlı olduğunu belirleyecek kadar araştırmanın ilerlemediğini kaydeder.
-- **Sonraki Etki:** Kusṭâ örneği, Arap bilim tarihi vakalarının terminolojiye dayalı tarihlendirilmesinde Huneyn'i terminus a quo almanın sınırlarını gösterir (GAS III, 16–17).
-- **GAS:** GAS III, 16–17; 79
-
-### 8. Galen'in eserlerinin okunma sırası ve Galen listesi — *Tıp eğitimi için kitap sıralaması* (`Tıp öğretimi`)
-
-[[kusta-b-luka|Kusṭâ b. Lûḳâ]], Galen'in eserlerinin okunması gereken sistematik sıralamayı yapan kişi olarak anılır (GAS III, 16–17). Aynı adlı yazısı, Galen'in yazılarının yalnızca bir listesini içerir; [[galenos|Galen]]'in kendi kitaplarının sırası hakkındaki yazısının düzenini izlemez. Sezgin'e göre yazının ilmî tıp eğitimi için pratik bir talimat olduğu rivayet edilir ve yalnızca o sırada Arapların elinde bulunan yazıları kapsar. Yazmaları Tahran, Melik 6188 (derleme içinde, 4 vr.) ve Ayasofya 3593'tür (GAS III, 79). Listede Meyerhof'un 29 numarayla gösterdiği, tanınmayan bir Galenik yazı da geçer: tedavisi zor hastalıklara ilişkin Risâle fi'l-Emrâdi'l-'asîre; bu yazıdan günümüze kalan bir fragman İbn Ebî Uṣaybiʿa'da bulunur (GAS III, 129–130). Dolayısıyla liste, Arapça Galen külliyatının o dönemdeki kapsamını gösteren bir belge işlevi de görür. Sezgin ayrıca Meyerhof'un listedeki yazılara dair incelemesine (s. 545–548) gönderme yapar.
-
-- **Dayanak (Mevcut Yazma):** Tahran, Melik 6188; Ayasofya 3593; Meyerhof'un çalışması (GAS III, 79; 129–130).
-- **Öncüller:** Galen'in kendi eserlerinin sırasını anlatan yazısı; Kusṭâ bunu birebir izlemez.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin yazının ilmî tıp eğitimi için pratik bir talimat olduğunun 'rivayet edildiğini' belirtir; Galen'in diğer yazılarının hepsini kapsamaz.
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS III, 16–17; 79; 129–130
-
-### 9. Plutarkhos'un Placita philosophorum'unun Arapça tercümesi — *Sözde Plutarkhos'un doksografik eserinin aktarımı* (`Felsefe tercümesi`)
-
-İbnü'n-Nedîm'e göre Sözde [[plutarkhos|Plutarkhos]]'un Placita philosophorum adlı kitabını [[kusta-b-luka|Kusṭâ b. Lûḳâ]] Arapçaya çevirmiştir. Sezgin, [[cabir-b-hayyan|Câbir]]'in bu eserden kitabın adını anmadan aktardığı metinlerin günümüze ulaşan tercümeyle harfiyen aynı olduğunu, dolayısıyla Câbir'in bu tercümeyi kullandığının kabul edilmesi gerektiğini belirtir. Mevcut tercüme çevirmenin adını vermez; Kusṭâ'nın adı yalnızca [[ibnu-n-nedim|İbnü'n-Nedîm]]'den öğrenilir. Sezgin, İbnü'n-Nedîm'in çevirmen adında yanıldığını kabul etmek için önemli bir neden bulunmadığını söyler (GAS IV, 186–187). Ancak Kraus'un, Câbir külliyatının Kusṭâ'nın 3./9. yüzyılın ikinci yarısındaki çevirisini kullandığı ve bunun külliyatın geç yazıldığına kanıt olabileceği yönündeki görüşüne katılmaz; ayrıca Kusṭâ'nın tercümesinin ilk veya tek tercüme olduğunun söylenmediğini vurgular. Daiber'in neşrinde yazmalardaki tercümenin Kusṭâ'ya ait olduğu argümanına da, söz konusu olanın daha eski bir tercüme olduğunu düşünerek itiraz eder (GAS IV, 189). Kusṭâ'nın tercümesi bu nedenle hem Câbir külliyatının tarihlendirilmesi hem de Placita'nın Arapça aktarım tarihi bakımından tartışmanın merkezindedir.
-
-- **Dayanak (İktibas):** İbnü'n-Nedîm'in kaydı ve Câbir'in aktarmaları (GAS IV, 186–187; 189).
-- **Öncüller:** Câbir b. Hayyân'ın aynı tercümeyi kullanması; Kraus'un Kusṭâ tercümesini Câbir külliyatının geç tarihine kanıt sayan görüşü.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin, günümüze ulaşan tercümenin Kusṭâ'ya ait olmayıp daha eski bir tercüme olabileceğini düşünür; tartışmayı GAS V'te ayrıntılı ele alacağını belirtir.
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS IV, 186–187; 189
-
-### 10. Sözde Platon'un 'Geometrinin Elementleri' yazısının tercümesi — *Kayıp Platon adlı geometri metni* (`Geometri tercümesi`)
-
-Sezgin, sayıların ya da sayı simgesi olarak harflerin büyülü güçleri hakkındaki Arapça yazılarda sık sık [[platon|Platon]]'a gönderme yapıldığını, bunun için büyük olasılıkla sözde Platon yazısı el-Hâfiye'den yararlanıldığını belirtir. Bu bağlamda, Platon'a atfedilen ve tercümesini [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın yaptığı 'geometrinin elementleri' başlıklı yazıyı kayıp olarak anar (GAS V, 79). Sezgin, bu yazının Arap geometri literatüründe iz bırakıp bırakmadığının henüz belirlenemediğini kaydeder. Bu kayıt, Kusṭâ'nın tercüme faaliyetinin Öklid ve Arşimet'in yanı sıra Platon'a nispet edilen geometri metnini de kapsadığını gösterir. Metin kayıp olduğundan içeriği, hacmi ve yazma nüshaları hakkında GAS'ta bilgi verilmez; Sezgin yalnızca bu yazının Arapça geometri yazınındaki etkisinin belirsiz kaldığını söyler. Sezgin, Platon'un adının sayı ve harf büyüsüne dair yazılarda sık geçmesini aynı bağlamda anar. Dolayısıyla bu kayıt, Kusṭâ'nın tercüme listesine Platon adına dolaşan bir geometri metnini ekler; ancak GAS bu metnin başlığının Arapça aslını, tercüme tarihini veya içeriğini vermez.
-
-- **Dayanak (Sezgin'in değerlendirmesi):** GAS'ta kaynak olarak yalnızca eserin kayıp olduğu ve tercümenin Kusṭâ'ya ait olduğu kaydı bulunur (GAS V, 79).
-- **Öncüller:** Platon'a nispet edilen sözde yazı el-Hâfiye.
-- **Sezgin'in İhtiyat Kaydı:** Eserin Arap geometri literatüründe iz bırakıp bırakmadığı 'şu anda henüz belirlenemiyor'.
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS V, 79
-
-### 11. Öklid'in Elementler'ine eklenen XIV. ve XV. kitabın tercümesi — *Elementler'in 13 kitaplık redaksiyonunun genişletilmesi* (`Geometri tercümesi`)
-
-el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 kitaptan oluşuyordu. Sonradan eklenen 14. ve 15. kitabı [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tercüme etmiş, tercümeyi [[sabit-b-kurre|Sâbit b. Ḳurre]] düzeltmiştir (GAS V, 96). Sezgin, bu iki kitabın [[oklid|Öklid]]'e ait olmadığını Arap âlimlerinin bildiğini belirtir; [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]] bunları kendi redaksiyonuna dahil etmiş, ancak Öklid'e ait olmadıklarını şerhte not etmiştir. Böylece Kusṭâ'nın tercümesi, Elementler'in 13 kitaplık redaksiyonuna eklenen iki kitabın Arapçaya aktarılmasını sağlamıştır. Eser envanterinde bu kitaplar Elementler'e eklenen XIV. ve XV. kitap olarak ayrı kayıtlıdır; Kusṭâ'nın Öklid'in zor yerleriyle ilgili diğer çalışmalarından bağımsız bir tercüme faaliyetidir. Düzeltmeyi yapan kişinin Sâbit olması, tercümenin Kusṭâ-Sâbit çevresindeki ortak bir çalışma ürünü olduğunu da gösterir. Sezgin'in kaydına göre Öklid'e ait olmayan bu kitapların niteliği Arap âlimlerince bilindiği için Ṭûsî de bunu şerhte belirtme gereği duymuştur.
-
-- **Dayanak (İktibas):** Elementler redaksiyonlarına ilişkin kayıt ve Ṭûsî'nin şerh notu (GAS V, 96).
-- **Öncüller:** el-Haccâc ve İshâk'ın 13 kitaplık redaksiyonları; Sâbit b. Ḳurre'nin tercüme düzeltmesi.
-- **Sezgin'in İhtiyat Kaydı:** Arap âlimleri bu iki kitabın Öklid'e ait olmadığını biliyordu.
-- **Sonraki Etki:** Ṭûsî bu kitapları kendi redaksiyonuna aldı ve Öklid'e ait olmadığını belirtti (GAS V, 96).
-- **GAS:** GAS V, 96
-
-### 12. Arşimet'in 'Küre ve Silindir' kitabının tercümesi — *Aynı eserin ikinci Arapça tercümesi* (`Geometri tercümesi`)
-
-[[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]]'nin ifadesine göre [[arsimet|Arşimet]]'in küre ve silindir hakkındaki kitabı iki kez tercüme edilmiştir: bir kez adı verilmeyen bir âlim tarafından, ikinci kez de [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından (GAS V, 121–122). Sezgin, Arşimet'in kitaplarının çoğunun [[sabit-b-kurre|Sâbit b. Ḳurre]] tarafından tercüme edildiğini ve Sâbit'in düzelttiği ilk tercümenin, el-Ya'kûbî ya da Câbir tarafından zikredilmediği için 3./9. yüzyılın ilk yarısından önce yapılamayacağını belirtir. Kusṭâ'nın tercümesi Kalonymus b. Kalonymus'un İbranice tercümesi aracılığıyla günümüze ulaşmıştır (GAS V, 130). Bu kayıtlara göre Kusṭâ'nın metni, eserin Arapça aktarımında ikinci tercüme olarak anılır; GAS bu İbranice aktarımın ayrıntısını vermez ve iki tercüme arasındaki içerik farkını tartışmaz. Eserin Hypsikles'e ait olduğu GAS'ta Yunanca adı ve doğuşlar konusuyla kaydedilir; Kusṭâ'nın payı bu Arapça aktarımın ilk basamağıdır. Sezgin'in kayıtları arasında Köprülü 930/10 (vr. 186–188) ve 931/10 (vr. 112–113, h. 725) nüshaları da Krause'ye atıfla gösterilir.
-
-- **Dayanak (İktibas):** Ṭûsî'nin kaydı ve Steinschneider'e gönderme (GAS V, 121–122; 130).
-- **Öncüller:** Sâbit'in düzelttiği, adı verilmeyen âlimin ilk tercümesi.
-- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
-- **Sonraki Etki:** Tercüme Kalonymus b. Kalonymus'un İbranice tercümesiyle günümüze ulaştı (GAS V, 130).
-- **GAS:** GAS V, 121–122; 130
-
-### 13. Hypsikles'in 'el-Metâli'' kitabının tercümesi — *Doğuşlar hakkındaki kitabın aktarımı ve sonraki düzeltmeler* (`Astronomi tercümesi`)
-
-[[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın [[hypsikles|Hypsikles]]'in doğuşlar hakkındaki kitabı olan el-Metâli'in tercümesi, [[el-kindi|el-Kindî]] tarafından düzenlenmiş; bu hâliyle h. 654 yılında [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]] tarafından Tahrîru K. el-Metâli' başlığıyla yeniden gözden geçirilmiştir (GAS V, 144). Eserin yazmaları arasında, Krause'ye atıfla kaydedilen Saray III. Ahmet 3453/10 (h. 677), 3456/12 (h. 720), Askeri Müze 769, Köprülü 930/10 ve 931/10, Ayasofya 2760/15 sayılır. Astronomi literatüründe bir zîcin eleştiri bölümünde Hypsikles'in kitabının eleştirildiği ve Kusṭâ'nın Mecisṭî öncesi okunacak metinlere ilişkin risalesine atıf yapıldığı görülür (GAS VI, 66). Ayrıca İslâh K. İsiklâvus fi'l-metâli' adlı eser, bu kitabın Kusṭâ tercümesinin düzeltmesi olarak kaydedilir (GAS VI, 154). Böylece Kusṭâ'nın tercümesi, el-Kindî ve Ṭûsî'ye uzanan bir redaksiyon zincirinin başlangıcında yer alır; Sezgin yazmaların sayfa aralıklarını ve tarihlerini ayrıntılı biçimde kaydeder (Ayasofya 2760/15, vr. 167ª–168ª, h. 845). Bu sayede metnin 13. yüzyıldan 15. yüzyıla kadar okunduğu anlaşılır.
-
-- **Dayanak (Mevcut Yazma):** Tahrîru K. el-Metâli' yazmaları (GAS V, 144; VI, 66; 154).
-- **Öncüller:** el-Kindî'nin düzenlemesi ve Ṭûsî'nin Tahrîr'i.
-- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
-- **Sonraki Etki:** Ṭûsî'nin h. 654'teki redaksiyonu üzerinden çok sayıda yazmada dolaşıma girdi (GAS V, 144).
-- **GAS:** GAS V, 144; VI, 66; 154
-
-### 14. Heron'a atfedilen 'Elementler'in zor yerlerinin çözümü' yazısının tercümesi — *Öklid'in kuşkulu bölümleri üzerine Heron metni* (`Geometri tercümesi`)
-
-İbnü'n-Nedîm ve diğer Arap biyograflar, [[heron|Heron]]'a atfedilen 'Elementler'in zor yerlerinin çözümü' konulu yazının tercüme dönemi hakkında suskundur; Sezgin ise mekanik konulu eserin yazması aracılığıyla bunu [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın Arapçaya aktardığını açık biçimde öğrendiğini belirtir (GAS V, 150). Kuşkular hakkındaki bu yazı, Arap Öklid şârihleri tarafından, özellikle en-Neyrîzî tarafından kullanılan yazıyla aynıdır. Sezgin ayrıca bunun Proklos'un şerhinde başlık vermeden alıntıladığı yazıyla da aynı olduğunu anlar. Böylece Kusṭâ'nın tercümesi, Arap Öklid şerh literatüründe Elementler'in problemli yerlerinin tartışılmasında kullanılan metni sağlamıştır. Sezgin yazının tercüme tarihinin kaynaklarda verilmediğini, Kusṭâ'ya nispetin yalnızca yazma kaydından çıktığını vurgular; metnin Heron'a ait olup olmadığı ise ayrı bir tartışma konusudur. Eser envanterinde Şükûkü Kitâbi Uklîdis olarak ayrı kayıtlıdır. Sezgin, tercümenin Ebü'l-Abbâs Aḥmed b. el-Mu'taṣım'ın girişimiyle başladığını ve Kusṭâ'nın yarıda bıraktığı kısmı bir başkasının tamamladığını belirterek tercümenin ortak bir çalışma olduğunu gösterir.
-
-- **Dayanak (Mevcut Yazma):** Heron'un mekanik eserinin yazması (GAS V, 150).
-- **Öncüller:** Proklos'un şerhinde başlıksız alıntılanan yazı; en-Neyrîzî'nin kullandığı metin.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin, Proklos'un alıntısının bunun Heron'un hakiki bir eseri olduğunu kabul etmeyi gerektirecek yeterli bir argüman oluşturmadığını belirtir.
-- **Sonraki Etki:** Arap Öklid şârihleri, özellikle en-Neyrîzî, tarafından kullanıldı (GAS V, 150).
-- **GAS:** GAS V, 150
-
-### 15. Theodosios'un 'el-Üker' kitabının tercümesi — *Küre geometrisi öğretim kitabının yarım kalan tercümesi* (`Geometri tercümesi`)
-
-[[theodosios|Theodosios]]'un el-Üker adlı eseri, küre geometrisinin temel bir öğretim kitabıdır; Sezgin'e göre çoktan bulunmuş matematik bilgilerini özetler ve müellifin kendine özgü bilimsel katkısı yoktur (GAS V, 154–155). [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]]'nin Tahrîr'inde bildirdiğine göre Ebü'l-Abbâs Aḥmed b. Muḥammed b. el-Mu'taṣım (ö. 252/866), yani sonraki halife el-Müsta'în-Billâh, kitabın tercüme edilmesine ön ayak olmuştur. [[kusta-b-luka|Kusṭâ b. Lûḳâ]] kitabı üçüncü makalenin beşinci önermesine kadar tercüme etmiş, bir başkası tercümeyi tamamlamış, tercümenin tamamı [[sabit-b-kurre|Sâbit b. Ḳurre]] tarafından düzeltilmiştir. Yazmalar arasında Saray III. Ahmet 3464/2 (h. 625), İst. Ünv. Ktp. A. 78/2 (yalnız ikinci makale), Murat Molla 1415/3 ve Ankara, Saib 5092 bulunur. Leiden, Or. 1031/2 (vr. 22–72) yazmasına göre tercümeyi Huneyn b. İshâk yapmıştır; Sezgin bunu ünlem işaretiyle kaydeder. Ayrıca Esat 2023/7 ve Cezayir 1446/6'da seçkiler, ayrıca Kraus'un New York'taki kütüphanesinde h. 7. yüzyıl nüshası kayıtlıdır.
-
-- **Dayanak (Mevcut Yazma):** Ṭûsî'nin Tahrîr'inde verdiği bilgi ve yazmalar (GAS V, 154–155).
-- **Öncüller:** Tercümeyi tamamlayan adı verilmeyen kişi; Sâbit b. Ḳurre'nin düzeltmesi.
-- **Sezgin'in İhtiyat Kaydı:** Leiden yazması tercümeyi Huneyn'e atfeder; Sezgin bu atfı tereddütle (ünlemle) kaydeder.
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS V, 154–155
-
-### 16. Theodosios'un 'el-Mesâkin' kitabının tercümesi — *İkamet edilen yerler ve matematiksel coğrafya* (`Matematiksel coğrafya tercümesi`)
-
-[[theodosios|Theodosios]]'un el-Mesâkin kitabı, dünyanın çeşitli zonları için matematiksel coğrafyanın elementlerini, güneşin ve yıldızların doğuşunu ve batışını, zodyak burçlarının dönüşümünü ele alır; ikamet edilen yerler hakkındaki bu kitabı [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tercüme etmiştir (GAS V, 155–156). Yazmalar arasında Saray III. Ahmet 3464/7 (h. 625) ve New York'ta H. P. Kraus'un kişisel kütüphanesindeki nüsha vardır; Latinceye Gerhard von Cremona çevirmiştir. GAS VI'da eser matematiksel coğrafya ve astronomi hakkında olarak tanıtılır; 3./9. yüzyılda Kusṭâ tarafından Arapçaya tercüme edilmiş ve [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]] tarafından düzenlenmiştir (GAS VI, 81). Böylece Kusṭâ'nın tercümesi, bu Yunanca eserin Arapça astronomi ve coğrafya yazınına girişini sağlamış; Sezgin Yunanca metnin Recht tarafından Göttingen 1927'de neşredildiğini ve Ziegler'in eseri tanıtımını da kaydeder. Bu çeviri, Sezgin'in GAS VI'da verdiği eser tanıtımında Kusṭâ'nın Theodosios tercümelerinden biri olarak sayılır.
-
-- **Dayanak (Mevcut Yazma):** Saray, III. Ahmet 3464/7; Kraus nüshası (GAS V, 155–156; VI, 81).
-- **Öncüller:** Yunanca metin; Gerhard von Cremona'nın Latince tercümesi.
-- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
-- **Sonraki Etki:** Latinceye Gerhard von Cremona tarafından tercüme edildi (GAS V, 156).
-- **GAS:** GAS V, 155–156; VI, 81
-
-### 17. Theodosios'un 'el-Eyyâm ve'l-leyâlî' kitabının tercümesi — *Günler ve geceler hakkında astronomi metni* (`Astronomi tercümesi`)
-
-[[theodosios|Theodosios]]'un günler ve geceler hakkındaki K. el-Eyyâm ve'l-leyâlî adlı eseri 3./9. yüzyılda [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından Arapçaya tercüme edilmiş ve 7./13. yüzyılda [[nasiruddin-et-tusi|Naṣîreddin eṭ-Ṭûsî]] tarafından düzenlenmiştir (GAS VI, 81). Sezgin, bu eserin astronomi tarihindeki yerinin, özel olarak Arap astronomisindeki yeri hariç, henüz araştırılmadığını kaydeder. Yazmalar için GAS V, 156'ya gönderme yapar. Aynı eserin Mesâkin ile birlikte aynı tercüman ve aynı düzenleyici tarafından ele alınması, Kusṭâ'nın Theodosios'un astronomi metinlerini birlikte aktardığını gösterir; ancak tercümenin içeriği veya eksiksizliği hakkında GAS ayrıntı vermez ve yazmalar GAS V, 156'ya bırakılır. Kusṭâ'nın tercümesi 3./9. yüzyıla yerleştirilir; Sezgin eserin Arap astronomisindeki yerinin araştırılmasını bir eksiklik olarak gösterir. Eserin yazmaları GAS V, 156'da toplandığından burada ayrıca sıralanmaz; GAS VI, 81'deki kayıt yalnızca tercüme ve düzenleme bilgisini verir.
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Eserin Kusṭâ tarafından tercümesi ve Ṭûsî'nin düzenlemesi (GAS VI, 81).
-- **Öncüller:** Theodosios'un Yunanca metni.
-- **Sezgin'in İhtiyat Kaydı:** Eserin astronomi tarihindeki yeri 'henüz araştırılmamıştır'.
-- **Sonraki Etki:** Ṭûsî'nin 7./13. yüzyıldaki düzenlemesi (GAS VI, 81).
-- **GAS:** GAS VI, 81
-
-### 18. Autolykos'un 'et-Tulû' ve'l-gurûb' kitabının tercümesi — *Yıldızların doğuşu ve batışı* (`Astronomi tercümesi`)
-
-[[autolykos|Autolykos]]'un yıldızların doğuşu ve batışı hakkındaki iki makaleden oluşan K. et-Tulû' ve'l-gurûb adlı eseri 36 önerme içerir. Leiden, Or. 1031/1 yazmasından, metnin [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından Arapçaya çevrildiği anlaşılır (GAS VI, 73). [[nasiruddin-et-tusi|Naṣîreddin eṭ-Ṭûsî]] Tahrîr'inde [[sabit-b-kurre|Sâbit b. Ḳurre]]'nin tercümeyi düzelttiğini belirtmiş ama tercümanın kim olduğunu söylememiştir; bu nedenle Kusṭâ'nın adı Leiden yazmasına dayanır. Diğer yazmalar arasında Saray, Ahmet III 3464/10 (h. 625) ve H. P. Kraus'un New York'taki kütüphanesindeki nüsha vardır. Yunanca metni Hultsch Latince tercümesiyle yayımlamıştır. Sezgin ayrıca Ṭûsî'nin Tahrîr'inde tercümeyi düzeltenin Sâbit olduğunu söylediğini, fakat çevirmeni adlandırmadığını vurgular; bu yüzden tercümanın Kusṭâ olduğu bilgisi yalnızca Leiden yazmasından edinilir. Yazmalardan Leiden nüshası eserin ilk 21 varağını kaplar ve Hultsch'un yayımladığı Yunanca metinle karşılaştırılabilir. Dolayısıyla Autolykos'un doğuş ve batış önermelerinin Arapçadaki ilk aktarıcısı olarak Kusṭâ gösterilirken, düzeltmenin Sâbit'e atfı ayrı bir iş olarak kaydedilir.
-
-- **Dayanak (Mevcut Yazma):** Leiden, Or. 1031/1 (GAS VI, 73).
-- **Öncüller:** Yunanca metin; Sâbit b. Ḳurre'nin düzeltmesi.
-- **Sezgin'in İhtiyat Kaydı:** Ṭûsî tercümanın adını vermez; Kusṭâ'ya atıf Leiden yazmasına dayanır.
-- **Sonraki Etki:** Ṭûsî'nin Tahrîr'i üzerinden dolaşımı (GAS VI, 73).
-- **GAS:** GAS VI, 73
-
-### 19. Aristarkhos'un 'Güneşin ve Ayın büyüklükleri ve uzaklıkları' kitabının olası tercümesi — *Cirmü'n-neyyireyn* (`Astronomi tercümesi`)
-
-[[aristarkhos|Aristarkhos]]'un Güneş ve Ayın büyüklükleri ve uzaklıkları hakkındaki kitabı, Sezgin'e göre muhtemelen [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından tercüme edilmiştir; tercümenin temel metninin saklanıp saklanamadığı henüz belli değildir (GAS VI, 75). Eser, [[nasiruddin-et-tusi|Naṣîreddîn eṭ-Ṭûsî]]'nin gözden geçirmesiyle (Tahrîr) Saray, Ahmet III 3453/11 (h. 677), Askeri Müze 769/10 (h. 716), Köprülü 930/11 ve 931/11 (h. 725), Ayasofya 2760/16 (h. 845) ve Carullah 1502/19 yazmalarında günümüze ulaşmıştır. Bu nedenle Kusṭâ'ya nispet, kesin bir kayıttan çok Sezgin'in temkinli değerlendirmesidir. Eser envanterinde Aristarkhos, Cirmü'n-neyyireyn olarak yer alır; Sezgin Yunanca metnin Heath tarafından Oxford 1913'te yeni Yunanca metin, çeviri ve notlarla yayımlandığını ve 1959'da yeniden basıldığını bildirir. Yazmaların bir kısmı Krause'nin kataloguna gönderme yapılarak tarihlendirilir. Bu nedenle eserin Arapça aktarım tarihi, Kusṭâ'ya yapılan nispete rağmen kesin bir tercüme kaydıyla belgelenmiş sayılmaz.
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Ṭûsî Tahrîr'i yazmaları (GAS VI, 75).
-- **Öncüller:** Aristarkhos'un Yunanca metni (Heath neşri).
-- **Sezgin'in İhtiyat Kaydı:** Sezgin 'muhtemelen' der; tercümenin temel metninin saklanıp saklanmadığı belli değildir.
-- **Sonraki Etki:** Ṭûsî'nin Tahrîr'i yoluyla yazmalarda dolaşıma girdi (GAS VI, 75).
-- **GAS:** GAS VI, 75
-
-### 20. Diophantos'un 'Aritmetika'sının Arapçaya tercümesi — *Cebirsel problemler kitabının aktarımı* (`Matematik tercümesi`)
-
-İbn Ebî Uṣaybiʿa'nın rivayetine göre [[kusta-b-luka|Kusṭâ b. Lûḳâ]], [[diophantos|Diophantos]]'un kitabını K. Diyûfanṭis fi'l-Mesâ'ili'l-'adediyye başlığı altında tercüme etmiştir (GAS V, 178). Meşhed, Rıḍâ 5466 yazması dördüncü kitapla başlar ve 'el-makâletü'r-râbi'a min K. Diyûfanṭis fi'l-murabba'ât ve'l-mukaabât' başlığıyla Yunancadan Arapçaya Kusṭâ'nın naklettiğini belirtir; V.–VII. kısımlar sayıl problemlere dair makalelerdir. Bu nedenle Arapça kodekste esas metinde kaybolmuş olan 7. makale bulunmaktadır. Sezgin, kitabın 13 problematadan ya da 7 makaleden oluştuğunu kaydeder; bu tartışmanın ayrıntısı verilen bölümde nihai olarak çözülmüş görünür. Ebü'l-Vefâ'nın aynı kitaba yazdığı şerh ve İbnü'l-Heysem'in Diophantos'un cebir problemleri üzerine çalışması ise Kusṭâ'nın değil, başkalarının çalışmasıdır; tercümeden ayrı tutulmuştur (GAS V, 178). Meşhed yazmasının h. 595 tarihli olması, tercümenin en geç bu tarihe kadar dolaşımda olduğunu gösterir. Sezgin İbn Ebî Uṣaybiʿa'nın II, 98'deki İbnü'l-Heysem kaydını ayrıca zikrederek Diophantos metninin sonraki çalışmalarla birlikte izlenmesi gerektiğini gösterir.
-
-- **Dayanak (Mevcut Yazma):** Meşhed, Rıḍâ 5466 (79 vr., h. 595) ve İbn Ebî Uṣaybiʿa'nın kaydı (GAS V, 178).
-- **Öncüller:** Yunanca Diophantos metni; sonraki şerhler Ebü'l-Vefâ ve İbnü'l-Heysem'e aittir.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin'in verdiği 13 problemata ve 7 makale ayrımı kesin bir birleşme olarak sunulmaz; yazma dördüncü kitapla başlar.
-- **Sonraki Etki:** Ebü'l-Vefâ ve [[ibnul-heysem|İbnü'l-Heysem]] gibi sonraki âlimler eser üzerine çalıştı (GAS V, 178).
-- **GAS:** GAS V, 178
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ## Haritalar ve belgeler
 
@@ -386,7 +246,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Eserin GAS kataloğunda kaydedilen yazma tanığı.
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ## İlmî ilişkiler
 
@@ -402,7 +262,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** [[el-kindi|Kindî]], Kustâ’nın Hypsikles tercümesini düzenledi. Tûsî bu metni yeniden ele aldı.
 
-**GAS atfı** GAS V, 145–146
+**GAS atfı** GAS V, TR s. 130, PDF s. 150
 
 ## Eserler
 
@@ -418,7 +278,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ### 2. Risâle fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ'
 
@@ -432,7 +292,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3724 · Tahran, Melik 4573/18
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ### 3. Kitâb fi'l-I'dâ'
 
@@ -446,7 +306,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ### 4. Fî illeti tûli’l-umr ve kısarihî
 
@@ -460,7 +320,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Berlin 6232
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 ### 5. Risâle fi'd-Dares
 
@@ -474,7 +334,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 6. Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ
 
@@ -488,7 +348,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 7. Risâle fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ
 
@@ -502,7 +362,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3724
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 8. Maḳāle fi'l-Vebâ
 
@@ -514,7 +374,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Şehid Ali 2103/1 (22 vr., h. 749) = ? K. fi'l-Vebâ' ve es- bâbihi, ya başkasına ait bazı kısımlar içerir ya da hatalı bir şekilde Kusṭâ'ya atfedilir; yazmadaki beyana göre bu yazı, Ḫârizm-Şâh Ebü'l-ʿAbbâs Meʾmûn b. Me' mûn'a ithaf edilmiştir, Bankipore IV, 15-17, No. 6 (14 vr., h. 1053), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 486)
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 9. Risâle Ji Hifzı ṣ-şıhha fis-sefer
 
@@ -526,7 +386,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Meşhed 5189 =? K. fi Hıfzı'ṣ-ṣıhha ve izâleti ʿl-marad, Bankipore IV, 17-18, No. 7 (19 vr., h. 11. yy.), K. fi Hızı'ṣ-ṣıhha ve izâleti'l-emrâd başlığıyla, Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 482)
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 10. Risâle fî tedbîri’l-beden
 
@@ -540,7 +400,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Tahran, Dânişgâh I, s. 12
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 11. Risâle fi's-Seher
 
@@ -554,7 +414,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Berlin 6357 · Tahran, Melik 6188
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 12. Kitâb fi'İleli'ş-şa'r
 
@@ -568,7 +428,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Tahran, Melik 6188
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 13. Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben
 
@@ -582,7 +442,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Tahran, Dânişgâh 5469
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 14. Kitâb fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi
 
@@ -594,7 +454,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Bıṭrîk el-Beṭârika'nın kâtibi Muḥammed b. Muḥammed için yazılmıştır, İst. Üniv. Ktp. A. 242/3 (vr. 40ª-62ᵇ, h. 1072, krş. Fihr: maht. III,2,31), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 459)
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### 15. Kitâb fi'l-Bâh
 
@@ -608,7 +468,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** İstanbul Üniversite Kütüphanesi A. 242/2
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 16. Kelâm fi'l-'aṭaş
 
@@ -622,7 +482,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Kahire, Dâr, ṭıbb 1781
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 17. Kitâb fi'l-Balgam ve ʿilelihi ve müdâvâtihî
 
@@ -634,7 +494,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** (bkz. İbn Ebî Uşaybi a I, 245), toplamda 70 bölümden oluşan 6 makālâtından ilki Ebü'l-Gıṭrîf el-Bıṭrîk için kaleme alınmıştır, München 805/1 (vr. 1-35, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 465); bundan iktibaslar, el-Hâvi I, 51, 53-54, V, 97-98, VIII, 60, 202, IX, 28, XI, 252- 253, 294, XVI, 96, 150'de
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 18. Maḳāle fi'd-Dem
 
@@ -646,7 +506,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** 40 bölüm halinde, Münih (vr. 35-53, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 466), ʿIlelü'd-dem başlığıyla el-Ḥâvî IV, 24, 45, 59, VI, 36, VII, 26, 76, XII, 77, 79, XV, 92, XVI, 231, XXI, 96' da zikredilir
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 19. Maḳāle fi'l-Mirrati'ş-şafrâ'
 
@@ -658,7 +518,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** 20 bölüm halinde, München 805 (vr. 53-76, h. 12. yy.), Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 59, No. 468), el-Ḥâvî I, 213-215'te zikredilir
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 20. Maḳāle fi'l-Mirrati's-sevdâ'
 
@@ -672,7 +532,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Münih 805
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 21. Maḳāle fi'ştirâki t-ṭabâ'i'
 
@@ -686,7 +546,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Münih 805
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 22. Mürevvehât bi'l-edhân
 
@@ -700,7 +560,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Münih 805
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 23. Kitâb fi'l-Vezn ve'l-keyl
 
@@ -714,7 +574,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya 3711
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 24. Kitâb ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim
 
@@ -726,7 +586,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** kısmen fizyolojik meseleleri inceler, bkz. c. V
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 25. Kitâb fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi
 
@@ -740,7 +600,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Tahran, Melik 6188
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 26. Kitâb fi'l-Foşd
 
@@ -752,7 +612,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** 91 bölüm halinde, Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 472); el-Hâvi II, 77, XVI, 232 de zikredilir
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 27. Kitâb fî ʿIlleti'l-mevt füc'eten
 
@@ -764,7 +624,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, (bkz. Sbath, Fihris I, 58, No. 457); el-Hâvi VII, 21'de zikredilir
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 28. Risâle fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha
 
@@ -776,7 +636,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 449). [273]
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 29. Kitâb fî Terkîbi'l-'ayn ve ʿilelihâ
 
@@ -788,7 +648,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris 1,58, No.450)
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 30. Kitâb fi'l-Ağziye
 
@@ -800,7 +660,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 451), başlık İbn Ebî Uşaybi a I, 245'te şöyle geçiyor: K. fi'l-Agziye ʿalâ ṭarîḳi'l-kavânîni'l-külliyye, Bıṭrîk el-Beṭârika Ebû Gānim el-ʿAbbâs b. Sinbâṭ için yazılmıştır
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 31. Kitâb en-Nebiz ve şürbihi fil-velâ im
 
@@ -812,7 +672,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 452)
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 32. Kitâb el-Hammâm
 
@@ -824,7 +684,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 453), İbnü'l-Muṭrân Bustânü'l-eṭıbbâ" da bu eserden istifade etmiştir, bkz. RAAD 3/1923/7
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 33. Kitâb fi'l-Kuvve ve'd-da'f
 
@@ -836,7 +696,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 454)
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 34. Kitâb fi Da 'şâb
 
@@ -848,7 +708,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 455). Da fi'l-kalb, Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 58, No. 456)
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 35. Fî da‘fi’l-kalb
 
@@ -860,7 +720,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ### 36. Fi’n-nabz
 
@@ -872,7 +732,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 37. Fi’n-nevm ve’r-rü’yâ
 
@@ -884,7 +744,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 38. Fi’l-hummeyât
 
@@ -896,7 +756,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 39. Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl
 
@@ -908,7 +768,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 40. Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd
 
@@ -920,7 +780,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 473)
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 41. Kitâb Ji Def i darari's-sümüm
 
@@ -932,7 +792,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 474)
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 42. Fî evcâi’l-mi‘de
 
@@ -944,7 +804,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 43. Fî evcâi’n-nikris
 
@@ -956,7 +816,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 44. Fî evcâi’l-üzün
 
@@ -968,7 +828,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 45. Fî evcâi’l-enf
 
@@ -980,7 +840,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep yazmaları arasında Sbath’ın Fihris’ine dayanılarak kaydedilir.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 46. Kitâb fî Maradi ʿl-istiskä'
 
@@ -992,7 +852,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, el-Cerrâh (bkz. Sbath, Fihris I, 59, No. 480)
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 47. Kitâb fi'ş-Şudü'
 
@@ -1004,7 +864,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Halep, Ḥakîm N. (bkz. Sbath, Fihris I, 60, No. 483)
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 48. Risâle fi Tertîbi kırâ'eti kütübi Câlînûs
 
@@ -1016,7 +876,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** bkz. yk., s. 79
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 49. Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde
 
@@ -1030,7 +890,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Tahran, Melik 6188
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 50. et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ
 
@@ -1044,7 +904,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Tahran, Senâ 3190/37
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 51. el-Müdhal ilâ ʿilmi'ṭ-ṭıbb
 
@@ -1058,7 +918,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Bursa, Haraççı 1120
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 52. Başlıksız tıp kitabı (Rampur)
 
@@ -1072,7 +932,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Râmpûr I, 493
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 53. Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân
 
@@ -1084,7 +944,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** K. fi'l-Cüzʾ ellezi la yetecezze fi hareketi ş-şiryân.
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 ### 54. Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn
 
@@ -1098,7 +958,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Meşhed, Riḍâ 5288/4 · Londra, Ind. Off. 824/12
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 ### 55. el-Müdhal ile'l-hendese
 
@@ -1112,7 +972,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Rabat, Melik 5829
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 ### 56. Diophantos’un Arithmetika tercümesi
 
@@ -1124,7 +984,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Diophantus'un apıuntıyá eserinin tercümesi, bkz. yk., s. 179.
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 ### 57. Şükûkü Kitâbi Uklîdis
 
@@ -1136,7 +996,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 ### 58. İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis
 
@@ -1148,7 +1008,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 ### 59. Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis
 
@@ -1160,7 +1020,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Eser adı GAS’ın bu sayfasındaki fihrist kaydında geçer.
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 ### 60. Küresel usturlap üzerine risale
 
@@ -1174,7 +1034,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Ayasofya, 2633 · Saray, III. Ahmet, 3475/1 · Saray, III. Ahmet, 3505/5 · Ayasofya, 2635/1 · Hamidiye, 1453/5 · Manisa, 6983 · Konya, Yusufağa, 6394/29 · Berlin, 5836 · Londra, Brit. Libr., Add., 9598/10 · Leiden, Or. 591/2 · Tahran, Dânişgâh 1971 · Tahran, A. Mehdevî, 503 · Kahire, Ḥalîm, mîkât 7 · Şam, Ẓâhiriyye, 4494 · Princeton, Un. Libr., 2789
 
-**GAS atfı** GAS VI, 180–181
+**GAS atfı** GAS VI, TR s. 156, PDF s. 172
 
 ### 61. Kitâb el-Mudhal ilâ ʿilmi'n-nücûm
 
@@ -1188,7 +1048,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Nüshalar** Oxford, Bodl., Seld., 3144/2
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 62. Risâle fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî
 
@@ -1200,7 +1060,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** "Ortalar" olarak adlandırılan Almagest'ten önce üzerinde çalışılması gereken kitaplar hakkında, es-Samav'el b. Yaḥyâ tarafından Keşf ʿavâri'l-müneccimîn' de 43ª alıntılanmaktadır
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 63. Aristarkhos, Cirmü’n-neyyireyn
 
@@ -1212,7 +1072,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** K. Cirmü'n-neyyireyn li-Aristarhis (bkz. yk., s. 75).
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 64. Autolykos, et-Tulû‘ ve’l-gurûb
 
@@ -1224,7 +1084,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** K.fi'ṭ-Ṭulü' ve'l-ğurûb li-Uṭûliküs (bkz. yk., s. 13).
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 65. Hypsikles, el-Metâli‘
 
@@ -1236,7 +1096,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** K. el-Maṭali ' li-Ibsiklevûs (bkz. yk., s. 80).
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 66. Theodosios, el-Eyyâm ve’l-leyâlî
 
@@ -1248,7 +1108,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** K. el-Eyyâm ve'l-leyâlî li-Sâûdusiyûs (bkz. yk., s. 81).
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 67. Theodosios, el-Mesâkin
 
@@ -1260,7 +1120,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** K. el-Mesâkin li-Sâûdusiyûs (bkz. yk., s. 81).
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### 68. Usûlü’l-hendese
 
@@ -1272,7 +1132,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** İbnü’n-Nedîm tercümanı Kustâ olarak kaydeder.
 
-**GAS atfı** GAS V, 78–80
+**GAS atfı** GAS V, TR s. 71, PDF s. 91
 
 ### 69. Elementler’e eklenen XIV. kitap
 
@@ -1284,7 +1144,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Kustâ’nın çevirisini Sâbit düzeltti. Arap matematikçileri kitabın Öklid’e aidiyetini kabul etmiyordu.
 
-**GAS atfı** GAS V, 95–96
+**GAS atfı** GAS V, TR s. 86, PDF s. 106
 
 ### 70. Elementler’e eklenen XV. kitap
 
@@ -1296,7 +1156,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** XIV. kitapla birlikte Sâbit’in tashihinden geçti. Tûsî iki kitabı aidiyet kaydıyla düzenlemesine aldı.
 
-**GAS atfı** GAS V, 95–96
+**GAS atfı** GAS V, TR s. 86, PDF s. 106
 
 ### 71. Heron, Ref‘ü’l-eskāl
 
@@ -1308,7 +1168,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Ağır yüklerin kaldırılması üzerine eseri Ebü’l-Abbâs Ahmed için çevirdi. Arapça metin, Yunancası büyük ölçüde kaybolan kitabın aktarımında başlıca tanıktır.
 
-**GAS atfı** GAS V, 153–154
+**GAS atfı** GAS V, TR s. 137, PDF s. 157
 
 ### 72. Theodosios, el-Üker
 
@@ -1320,7 +1180,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Kustâ üçüncü makalenin beşinci önermesine kadar çevirdi. Bir başka mütercim çalışmayı tamamladı, Sâbit bütün tercümeyi düzeltti.
 
-**GAS atfı** GAS V, 154–155
+**GAS atfı** GAS V, TR s. 138, PDF s. 158
 
 ### 73. Arşimet, el-Küre ve’l-üstuvâne
 
@@ -1332,7 +1192,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Kustâ’nın çevirisi Kalonymus b. Kalonymus’un İbranice tercümesiyle aktarılmıştır.
 
-**GAS atfı** GAS V, 129–130
+**GAS atfı** GAS V, TR s. 116, PDF s. 136
 
 ### 74. Sözde Plutarkhos, Placita philosophorum
 
@@ -1344,7 +1204,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** İbnü’n-Nedîm Kustâ’nın eseri çevirdiğini bildirir. Sezgin terim incelemesine dayanarak eldeki anonim tercümeyi Kustâ ile özdeşleştirmeye itiraz eder.
 
-**GAS atfı** GAS IV, 187–189
+**GAS atfı** GAS IV, TR s. 170, PDF s. 184
 
 ## Yazma nüshaların dağılımı
 
@@ -1398,7 +1258,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir.
 
-**GAS atfı** GAS V, 285–286
+**GAS atfı** GAS V, TR s. 254, PDF s. 274
 
 ### Küresel usturlap öğretimi
 
@@ -1406,7 +1266,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Farklı başlıklar her zaman bağımsız telifler göstermez.
 
-**GAS atfı** GAS VI, 180–181
+**GAS atfı** GAS VI, TR s. 156, PDF s. 172
 
 ### Mecistî öncesi astronomi öğretimi
 
@@ -1414,7 +1274,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır.
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ### Belirli koşullar için koruyucu hekimlik
 
@@ -1422,7 +1282,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez.
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 ### Heron’un mekaniğinin Arapça aktarımı
 
@@ -1430,7 +1290,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir.
 
-**GAS atfı** GAS V, 153–154
+**GAS atfı** GAS V, TR s. 137, PDF s. 157
 
 ### Tıbbî ölçü ve ağırlıkların kaydı
 
@@ -1438,7 +1298,7 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Açıklama** Yazmayı istinsah eden kişi eserin müellifinden ayrılır.
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 ## GAS’ta anılan kaynaklar
 
@@ -1450,89 +1310,89 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 
 **Bilgi** "Ortalar" olarak adlandırılan Almagest'ten önce üzerinde çalışılması gereken kitaplar hakkında, es-Samav'el b. Yaḥyâ tarafından Keşf ʿavâri'l-müneccimîn' de 43ª alıntılanmaktadır
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 ## Cilt ve sayfa dizini
 
-**GAS atfı** GAS III, 269–271
+**GAS atfı** GAS III, TR s. 236, PDF s. 258
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi'l-Edviyeti'-müshile ve'l-ilâc bi'l-ishâl · R. fi't-Teharruz mine'z-zükâm ve'n-nezelât elletî ta'ridu fi'ş-şitâ' · K. fi'l-I'dâ' · Fî illeti tûli’l-umr ve kısarihî · Biyografi
 
-**GAS atfı** GAS III, 271–272
+**GAS atfı** GAS III, TR s. 237, PDF s. 259
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** R. fi'd-Dares · Risâle fî zikri ıslâhi’l-edviyeti’l-müshile ve nefyi durûrihâ ve mikdâri’ş-şerbe minhâ ve durûbi isti‘mâlihâ · R. fiṢıfati'l-hader ve envâ ihî ve esbâbihî ve ʿilâcihîialâ re ʿyi Câlînûs ve Bukrâṭ · Maḳāle fi'l-Vebâ · R. Ji Hifzı ṣ-şıhha fis-sefer · Risâle fî tedbîri’l-beden · R. fi's-Seher · K. fi'İleli'ş-şa'r · Maḳāle fi'l-Usṭukusât elletî ʿanhâ kânet edânü'n-nâs ve hiye erkânühâ ve uşûlühâ ebvâben · K. fi'l-Bâh ve mâ yuhtâcu ileyhi min tedbîri'l-beden fi'sti mâlihi · Belirli koşullar için koruyucu hekimlik
 
-**GAS atfı** GAS III, 272–273
+**GAS atfı** GAS III, TR s. 238, PDF s. 260
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. fi'l-Bâh · Kelâm fi'l-'aṭaş · K. fi'l-Balgam ve ʿilelihi ve müdâvâtihî · Maḳāle fi'd-Dem · Maḳāle fi'l-Mirrati'ş-şafrâ' · Maḳāle fi'l-Mirrati's-sevdâ' · Maḳāle fi'ştirâki t-ṭabâ'i' · Mürevvehât bi'l-edhân · K. fi'l-Vezn ve'l-keyl · K. ilâ Ebî Alî b. el-Ḥâris̱ fimâ se ʿele ʿanhü min ileli ihtilâfi'n-nâs ve siyerihim ve şehevâtihim ve ʿhtiyârihim · K. fi'l-Ahlâṭi'l-erba ʿa ve mâ teşterikü fihi · K. fi'l-Foşd · K. fî ʿIlleti'l-mevt füc'eten · R. fî Terkîbi'l-'ayn ve izhâri hikmetillâh fiha · K. fî Terkîbi'l-'ayn ve ʿilelihâ · K. fi'l-Ağziye · K. en-Nebiz ve şürbihi fil-velâ im · K. el-Hammâm · K. fi'l-Kuvve ve'd-da'f · K. fi Da 'şâb · Fî da‘fi’l-kalb · Tıbbî ölçü ve ağırlıkların kaydı
 
-**GAS atfı** GAS III, 273–274
+**GAS atfı** GAS III, TR s. 239, PDF s. 261
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Fi’n-nabz · Fi’n-nevm ve’r-rü’yâ · Fi’l-hummeyât · Fi’l-istidlâl bi’n-nazar ilâ esnâfi’l-bevl · Muḫtaṣar fi'l-kebid ve hilkatihâ ve mâ ya'ridu lehâ mine'l-emrâd · K. Ji Def i darari's-sümüm · Fî evcâi’l-mi‘de · Fî evcâi’n-nikris · Fî evcâi’l-üzün · Fî evcâi’l-enf · K. fî Maradi ʿl-istiskä' · K. fi'ş-Şudü' · R. fi Tertîbi kırâ'eti kütübi Câlînûs · Mesâʾil fî Eyyâmi'l-buhrân fi'l-emrâdi ʿl-ḥâdde · et-Teharruz ʿani's-sümûmi'l-hayvâniyye ve'n-nebâtiyye ve'l-ma'diniyyeti'l-meşrübe evi'l-meldüğa ev gayrihâ · el-Müdhal ilâ ʿilmi'ṭ-ṭıbb · Başlıksız tıp kitabı (Rampur) · Fi’l-cüz’ ellezî lâ yetec ezze’ fî hareketi’ş-şiryân
 
-**GAS atfı** GAS V, 286–287
+**GAS atfı** GAS V, TR s. 255, PDF s. 275
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Burhân ʿalâ ʿameli hisâbi'l-haṭâeyn · el-Müdhal ile'l-hendese · Diophantos’un Arithmetika tercümesi · Şükûkü Kitâbi Uklîdis · İstihrâcü mesâil adediyye mine’l-makāleti’s-sâlise min Uklîdis · Tefsîr li-selâsi makālât ve nısf min Kitâbi Diyûfantis
 
-**GAS atfı** GAS VI, 180–181
+**GAS atfı** GAS VI, TR s. 156, PDF s. 172
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Küresel usturlap üzerine risale · Küresel usturlap öğretimi
 
-**GAS atfı** GAS VI, 181–183
+**GAS atfı** GAS VI, TR s. 157, PDF s. 173
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** K. el-Mudhal ilâ ʿilmi'n-nücûm · R. fimâ yecibu en yukrâa mine'l-mutevassiṭât kable'l-Mecistî · Aristarkhos, Cirmü’n-neyyireyn · Autolykos, et-Tulû‘ ve’l-gurûb · Hypsikles, el-Metâli‘ · Theodosios, el-Eyyâm ve’l-leyâlî · Theodosios, el-Mesâkin · Mecistî öncesi astronomi öğretimi
 
-**GAS atfı** GAS V, 78–80
+**GAS atfı** GAS V, TR s. 71, PDF s. 91
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Usûlü’l-hendese
 
-**GAS atfı** GAS V, 95–96
+**GAS atfı** GAS V, TR s. 86, PDF s. 106
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Elementler’e eklenen XIV. kitap · Elementler’e eklenen XV. kitap
 
-**GAS atfı** GAS V, 153–154
+**GAS atfı** GAS V, TR s. 137, PDF s. 157
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Heron, Ref‘ü’l-eskāl · Heron’un mekaniğinin Arapça aktarımı
 
-**GAS atfı** GAS V, 154–155
+**GAS atfı** GAS V, TR s. 138, PDF s. 158
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Theodosios, el-Üker
 
-**GAS atfı** GAS V, 129–130
+**GAS atfı** GAS V, TR s. 116, PDF s. 136
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Arşimet, el-Küre ve’l-üstuvâne
 
-**GAS atfı** GAS IV, 187–189
+**GAS atfı** GAS IV, TR s. 170, PDF s. 184
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 
 **İçerik** Sözde Plutarkhos, Placita philosophorum
 
-**GAS atfı** GAS V, 285–286
+**GAS atfı** GAS V, TR s. 254, PDF s. 274
 
 **Bölüm** Biyografi, eser ve katkı tanıkları
 

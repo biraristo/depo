@@ -2,9 +2,10 @@
   "id": "abdurrahman-es-sufi",
   "ad": "Abdurrahmân es-Sûfî",
   "gemini_durum": "bekliyor",
-  "claude_durum": "devam_ediyor",
+  "claude_durum": "tamamlandi",
   "chatgpt_durum": "bekliyor",
-  "eser_sayisi": 0,
-  "katki_sayisi": 0,
-  "notlar": "Claude iş hattı başladı (2026-12-11)."
+  "eser_sayisi": 11,
+  "katki_sayisi": 20,
+  "notlar": "Claude iş hattı v2: betik taraması + Haiku eser çıkarımı + Sonnet yazar + Opus bağımsız denetçi + otomatik kontroller. Ayrıntı claude_inceleme.md'de.",
+  "claude_guncelleme": "2026-12-11T20:23:59"
 }

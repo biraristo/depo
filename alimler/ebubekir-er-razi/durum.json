@@ -3,9 +3,9 @@
   "ad": "Ebû Bekr er-Râzî",
   "gemini_durum": "bekliyor",
   "claude_durum": "tamamlandi",
-  "claude_guncelleme": "2026-12-11T12:40:16",
+  "claude_guncelleme": "2026-12-11T05:51:13",
   "chatgpt_durum": "bekliyor",
   "eser_sayisi": 192,
-  "katki_sayisi": 36,
+  "katki_sayisi": 33,
   "notlar": "Claude iş hattı: yazar ajan + bağımsız denetçi ajan + ana ajan son kontrolü. Ayrıntı claude_inceleme.md'de."
 }

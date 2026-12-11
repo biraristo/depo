@@ -23,13 +23,13 @@
     "dogum_yeri": {
       "sehir": "San‘a",
       "bolge": "Yemen",
-      "gas": "GAS VII, 163–164 / GAS XIV, 197–198",
+      "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196",
       "not": "Biyografik kayıtta belirtilir."
     },
     "olum_yeri": {
       "sehir": "San‘a",
       "bolge": "Yemen",
-      "gas": "GAS VII, 163–164 / GAS XIV, 197–198",
+      "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196",
       "not": "Biyografik kayıtta belirtilir."
     },
     "faaliyet_merkezleri": [
@@ -38,21 +38,21 @@
         "bolge": "Yemen",
         "rol": "Biyografide belirtilen faaliyet merkezi.",
         "donem": "4./10. yüzyıl",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       },
       {
         "sehir": "Reyde",
         "bolge": "Yemen",
         "rol": "Biyografide belirtilen faaliyet merkezi.",
         "donem": "4./10. yüzyıl",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       },
       {
         "sehir": "Mekke",
         "bolge": "Hicaz",
         "rol": "Biyografide belirtilen faaliyet merkezi.",
         "donem": "4./10. yüzyıl",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       }
     ],
     "seyahat_rotasi": [
@@ -61,28 +61,28 @@
         "sehir": "San‘a",
         "bolge": "Yemen",
         "aciklama": "Biyografide bildirilen güzergâh.",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       },
       {
         "sira": 2,
         "sehir": "Reyde",
         "bolge": "Yemen",
         "aciklama": "Biyografide bildirilen güzergâh.",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       },
       {
         "sira": 3,
         "sehir": "Mekke",
         "bolge": "Hicaz",
         "aciklama": "Biyografide bildirilen güzergâh.",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       },
       {
         "sira": 4,
         "sehir": "San‘a",
         "bolge": "Yemen",
         "aciklama": "Biyografide bildirilen güzergâh.",
-        "gas": "GAS VII, 163–164 / GAS XIV, 197–198"
+        "gas": "GAS VII, TR s. 143, PDF s. 163 / GAS XIV, TR s. 180, PDF s. 196"
       }
     ]
   },
@@ -95,32 +95,32 @@
     "Astronomi"
   ],
   "epigraf_ozet": "Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
   "adas_uyarisi": [],
   "one_cikan_katkilar": [
     {
       "baslik": "Arabistan’ın bölgesel coğrafyası",
       "deger": "Coğrafya",
       "ozet": "Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.",
-      "gas": "GAS XIV, 198–199"
+      "gas": "GAS XIV, TR s. 181, PDF s. 197"
     },
     {
       "baslik": "Güney Arabistan tarihi ve soy bilgisi",
       "deger": "Coğrafya",
       "ozet": "On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.",
-      "gas": "GAS XIV, 202–203"
+      "gas": "GAS XIV, TR s. 184, PDF s. 200"
     }
   ],
   "biyografi": [
-    "San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulunduktan sonra memleketine döndü. Yemen’in yer adları, dağları ve yerleşimleri onun metinlerinde hem coğrafya hem de soy bilgisi için tanıktır. Kaynaklar kendisini İbnü’l-Hâik ve İbn Ebi’d-Dümeyne adlarıyla da anar. (GAS XIV, 197–198)"
+    "San‘a’da yetişen Hemdânî, Reyde’ye yerleşti, bir süre Mekke’de bulunduktan sonra memleketine döndü. Yemen’in yer adları, dağları ve yerleşimleri onun metinlerinde hem coğrafya hem de soy bilgisi için tanıktır. Kaynaklar kendisini İbnü’l-Hâik ve İbn Ebi’d-Dümeyne adlarıyla da anar. (GAS XIV, TR s. 180, PDF s. 196)"
   ],
   "ilmi_sahsiyet": [
-    "Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir. Yarımadanın her bölgesi aynı yoğunlukta belgelenmez. (GAS XIV, 198–199)",
-    "On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler. On cildin her biri günümüze ulaşmış değildir. (GAS XIV, 202–203)",
-    "Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır. Bölge tasviri takvimdeki mevsim adlarına körü körüne bağlı kalmaz. Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir. (GAS VII, 271–273)",
-    "Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler. Yunan, Hint ve Arap cetvellerinin adlarını kaydetmesi metni hesap tarihi için de kaynak yapar. Eksik yazma bütün kitabın kapsamını göstermeye yetmez. (GAS VII, 163–164)",
-    "Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir. Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir. (GAS X, 150–152)",
-    "Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı. Yarımadanın kuzeyindeki kabilelerin dağılımı ve hareketleri hakkında da bilgi aktardı. Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır. (GAS XIV, 198–199)"
+    "Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir. Yarımadanın her bölgesi aynı yoğunlukta belgelenmez. (GAS XIV, TR s. 181, PDF s. 197)",
+    "On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler. On cildin her biri günümüze ulaşmış değildir. (GAS XIV, TR s. 184, PDF s. 200)",
+    "Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır. Bölge tasviri takvimdeki mevsim adlarına körü körüne bağlı kalmaz. Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir. (GAS VII, TR s. 237, PDF s. 257)",
+    "Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler. Yunan, Hint ve Arap cetvellerinin adlarını kaydetmesi metni hesap tarihi için de kaynak yapar. Eksik yazma bütün kitabın kapsamını göstermeye yetmez. (GAS VII, TR s. 143, PDF s. 163)",
+    "Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir. Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir. (GAS X, PDF s. 168)",
+    "Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı. Yarımadanın kuzeyindeki kabilelerin dağılımı ve hareketleri hakkında da bilgi aktardı. Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır. (GAS XIV, TR s. 181, PDF s. 197)"
   ],
   "katkilar": [
     {
@@ -130,11 +130,11 @@
       "alan": "Coğrafya",
       "metin": "Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XIV, 198–199 — Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.",
+      "dayanak": "GAS XIV, TR s. 181, PDF s. 197 — Yedi iklim çerçevesi ve yerleşimlerin koordinatları, yarımadanın bölgeler ve yol güzergâhları üzerinden anlatılmasıyla birleştirilir.",
       "onculler": "Matematiksel coğrafya ve yerel yer adı geleneği.",
       "ihtiyat_kaydi": "Yarımadanın her bölgesi aynı yoğunlukta belgelenmez.",
       "sonraki_etki": "Sprenger ve Forrer eserin coğrafî malzemesini incelemiştir.",
-      "gas": "GAS XIV, 198–199"
+      "gas": "GAS XIV, TR s. 181, PDF s. 197"
     },
     {
       "no": 2,
@@ -143,11 +143,11 @@
       "alan": "Tarih ve nesep",
       "metin": "On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XIV, 202–203 — On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.",
+      "dayanak": "GAS XIV, TR s. 184, PDF s. 200 — On ciltlik İklîl, Güney Arabistan’ın geçmişine ilişkin haberleri, soyları ve anıtlar hakkındaki bilgileri bir arada işler.",
       "onculler": "Yemen’in yerel tarih ve nesep gelenekleri.",
       "ihtiyat_kaydi": "On cildin her biri günümüze ulaşmış değildir.",
       "sonraki_etki": "Berlin yazması ilk iki kitap için belirleyici bir tanıktır.",
-      "gas": "GAS XIV, 202–203"
+      "gas": "GAS XIV, TR s. 184, PDF s. 200"
     },
     {
       "no": 3,
@@ -156,11 +156,11 @@
       "alan": "Meteoroloji",
       "metin": "Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır. Bölge tasviri takvimdeki mevsim adlarına körü körüne bağlı kalmaz.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VII, 271–273 — Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır.",
+      "dayanak": "GAS VII, TR s. 237, PDF s. 257 — Tuhlâ Dağı’nda kışın hava açıklığı, yağmur dönemleri ve rüzgârlar yerel koşullarla birlikte anlatılır.",
       "onculler": "Envâ takvimleri ve yerel hava bilgisi.",
       "ihtiyat_kaydi": "Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir.",
       "sonraki_etki": "Wiedemann bu tabiat tasvirlerini çevirmiştir.",
-      "gas": "GAS VII, 271–273"
+      "gas": "GAS VII, TR s. 237, PDF s. 257"
     },
     {
       "no": 4,
@@ -169,11 +169,11 @@
       "alan": "Astronomi ve astroloji",
       "metin": "Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler. Yunan, Hint ve Arap cetvellerinin adlarını kaydetmesi metni hesap tarihi için de kaynak yapar.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VII, 163–164 — Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler.",
+      "dayanak": "GAS VII, TR s. 143, PDF s. 163 — Serâirü’l-hikme, tesyîr hesaplarını ve tartışmalı ibareleri inceler.",
       "onculler": "Dorotheos, Batlamyus, Hint ve Şâh zîcleri.",
       "ihtiyat_kaydi": "Eksik yazma bütün kitabın kapsamını göstermeye yetmez.",
       "sonraki_etki": "Ebü Mervân el-İsticcî eseri kaynak olarak kullanır.",
-      "gas": "GAS VII, 163–164"
+      "gas": "GAS VII, TR s. 143, PDF s. 163"
     },
     {
       "no": 5,
@@ -182,11 +182,11 @@
       "alan": "Matematiksel coğrafya",
       "metin": "Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS X, 150–152 — Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir.",
+      "dayanak": "GAS X, PDF s. 168 — Hemdânî’nin boylamları verirken doğu başlangıcını benimsemesi, farklı coğrafya cetvellerini karşılaştırırken başlangıç meridyeninin ayrıca belirlenmesini gerektirir.",
       "onculler": "Doğu ve batı başlangıçlarına dayanan koordinat sistemleri.",
       "ihtiyat_kaydi": "Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir.",
       "sonraki_etki": "Sezgin aynı dönemde Kummî’nin de doğu geleneğine uyduğunu gösterir.",
-      "gas": "GAS X, 150–152"
+      "gas": "GAS X, PDF s. 168"
     },
     {
       "no": 6,
@@ -195,11 +195,11 @@
       "alan": "Etnografya",
       "metin": "Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı. Yarımadanın kuzeyindeki kabilelerin dağılımı ve hareketleri hakkında da bilgi aktardı.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XIV, 198–199 — Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı.",
+      "dayanak": "GAS XIV, TR s. 181, PDF s. 197 — Yemen’deki uzun süreli gözlemlerini tabiat ve topluluk tasvirlerinde kullandı.",
       "onculler": "Arabistan üzerine çalışan filologların yer adı ve kabile rivayetleri.",
       "ihtiyat_kaydi": "Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır.",
       "sonraki_etki": "Sprenger’in 1864’teki değerlendirmesiyle başlayan incelemelerde kitabın Yemen’e dair bölümleri öne çıkmıştır.",
-      "gas": "GAS XIV, 198–199"
+      "gas": "GAS XIV, TR s. 181, PDF s. 197"
     }
   ],
   "kuramsal_kopus": [],
@@ -209,7 +209,7 @@
       "kod": "İstanbul, Köprülü 1067",
       "yazma": "İstanbul, Köprülü 1067",
       "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
-      "gas": "GAS XIV, 203–204"
+      "gas": "GAS XIV, TR s. 185, PDF s. 201"
     }
   ],
   "iliskiler": [
@@ -217,10 +217,10 @@
       "hedef": "habes-el-hasib",
       "ad": "Habeş el-Hâsib",
       "tur": "İktibas",
-      "kategori": "oncul",
+      "kategori": "ilmi",
       "alan": "Coğrafya",
       "ozet": "Hemdânî, [[habes-el-hasib|Habeş]]’in yer tayinleri hakkında iki iktibas aktarır.",
-      "gas": "GAS XIII, 245–246"
+      "gas": "GAS XIII, TR s. 235, PDF s. 249"
     }
   ],
   "eserler": [
@@ -238,7 +238,7 @@
         "Leiden 1968"
       ],
       "nesir_tercume": "",
-      "gas": "GAS XIV, 203–204"
+      "gas": "GAS XIV, TR s. 185, PDF s. 201"
     },
     {
       "no": 2,
@@ -256,7 +256,7 @@
         "Paris 6057"
       ],
       "nesir_tercume": "",
-      "gas": "GAS XIV, 203–204"
+      "gas": "GAS XIV, TR s. 185, PDF s. 201"
     },
     {
       "no": 3,
@@ -266,7 +266,7 @@
       "ozet": "[^1] Coğrafya konulu baş eseri K. el-Mesâlik ve'l-memâlik ne yazık ki henüz gün yüzüne çıkmadı.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 271–273"
+      "gas": "GAS VII, TR s. 237, PDF s. 257"
     },
     {
       "no": 4,
@@ -276,7 +276,7 @@
       "ozet": "i'l-'atîkateyni'l-mâ'iyeteyn min'eş-şafrâ' ve'l-beydâ' kitabı için bkz. Mineraloji - Jeoloji bölümü",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS XIV, 204–206"
+      "gas": "GAS XIV, TR s. 186, PDF s. 202"
     },
     {
       "no": 5,
@@ -286,7 +286,7 @@
       "ozet": "1. - Serâ'irü'l-hikme muhtemelen hem astronomiyi hem astrolojiyi konu ediyor. K. el-Cevhereteyn'in altıncı bölümünde müellif tarafından (ed. Chr. Toll, Uppsala 1968, 106 vr.) Aristoteles'in nesnelerin var oluşuna ve yok oluşuna ilişkin görüşüne reddiye bağlamında alıntılanıyor; Ebû Mervân el-Isticcî'nin K. et-Tesyîrât adlı eserinin kaynakları arasında bulunuyor (bkz. aş., s. 196). Müellif Dorotheos'a, Ptolemaios'a, Valens'e, Hermes'e, Hipparchus'a, Siddhanta'ya, ez-Zîcü'-mümtehan'e, Zîc Ercebhed' e (Âryabhaṭa), Zîc Şehriyâr'a, Sim'ân b. Seyyâr el-Kâbuli'ye, Ḫâlid b. ʿAbdülmelik el-Merverrûzî'ye, Ebû Maʿşer'e, Zîcü'ş-Şâh'a, Mâşâ'llâh'a, el-Ḫârizmî'ye, Süleymân b. ʿIşme'ye (GAS VI, 170) göndermede bulunuyor. Bazı yerleri eksik olan yazma el-Hemdânî'nin İklîl adlı eserinin iki cildini neşretmiş olan Muḥammed el-Hivâlî tarafi ndan Şan'a'da keşfedildi (bkz. onun I. cilt için yazdığı önsöz, Kahire, 1963, s. 61-62; O. Löfgren, EI, III, 124, 125). Bunun bir fotoğrafi Kahire, Ma hedü'l-Mahṭûṭât (65 vr., h. 1071); yazı şu bölümlerden oluşuyor:",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 163–164"
+      "gas": "GAS VII, TR s. 143, PDF s. 163"
     },
     {
       "no": 6,
@@ -296,7 +296,7 @@
       "ozet": "2. - Bizzat verdiği bilgiye göre K. el-Kuvâ başlıklı eserinde gezegenlerin dünyadaki sıcaklığa nasıl etki ettiğini açıklıyor (bkz. yk., s. 165).",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 273–274"
+      "gas": "GAS VII, TR s. 238, PDF s. 258"
     },
     {
       "no": 7,
@@ -306,7 +306,7 @@
       "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS II, 649–650"
+      "gas": "GAS II, TR s. 637, PDF s. 653"
     },
     {
       "no": 8,
@@ -316,7 +316,7 @@
       "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS II, 649–650"
+      "gas": "GAS II, TR s. 637, PDF s. 653"
     },
     {
       "no": 9,
@@ -326,7 +326,7 @@
       "ozet": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VII, 163–164"
+      "gas": "GAS VII, TR s. 143, PDF s. 163"
     }
   ],
   "nusha_dagilimi": [
@@ -361,13 +361,13 @@
         "eser": "Kitâbü’l-Kuvâ",
         "nitelik": "İktibas tanığı",
         "bilgi": "2. - Bizzat verdiği bilgiye göre K. el-Kuvâ başlıklı eserinde gezegenlerin dünyadaki sıcaklığa nasıl etki ettiğini açıklıyor (bkz. yk., s. 165).",
-        "gas": "GAS VII, 273–274"
+        "gas": "GAS VII, TR s. 238, PDF s. 258"
       },
       {
         "eser": "ez-Zîc",
         "nitelik": "İktibas tanığı",
         "bilgi": "GAS bu başlığı müellifin eserleri arasında kaydeder.",
-        "gas": "GAS VII, 163–164"
+        "gas": "GAS VII, TR s. 143, PDF s. 163"
       }
     ],
     "nesir_tercume": [],
@@ -380,192 +380,192 @@
       "baslik": "Arabistan’ın bölgesel coğrafyası",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Yarımadanın her bölgesi aynı yoğunlukta belgelenmez.",
-      "gas": "GAS XIV, 198–199"
+      "gas": "GAS XIV, TR s. 181, PDF s. 197"
     },
     {
       "baslik": "Güney Arabistan tarihi ve soy bilgisi",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "On cildin her biri günümüze ulaşmış değildir.",
-      "gas": "GAS XIV, 202–203"
+      "gas": "GAS XIV, TR s. 184, PDF s. 200"
     },
     {
       "baslik": "Yemen dağlarında yerel hava gözlemleri",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Yerel gözlemler ile bunlara getirilen göksel açıklama ayırt edilmelidir.",
-      "gas": "GAS VII, 271–273"
+      "gas": "GAS VII, TR s. 237, PDF s. 257"
     },
     {
       "baslik": "Astronomi ve astroloji kaynaklarının karşılaştırılması",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Eksik yazma bütün kitabın kapsamını göstermeye yetmez.",
-      "gas": "GAS VII, 163–164"
+      "gas": "GAS VII, TR s. 143, PDF s. 163"
     },
     {
       "baslik": "Boylamların başlangıcında doğu geleneği",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Seçilen başlangıç noktası yeni bir meridyen ölçümünün kanıtı değildir.",
-      "gas": "GAS X, 150–152"
+      "gas": "GAS X, PDF s. 168"
     },
     {
       "baslik": "Yemen etnografyası ve kabilelerin dağılımı",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Yemen ile kuzey bölgeleri için anlatımın yoğunluğu ve gözlem zemini farklıdır.",
-      "gas": "GAS XIV, 198–199"
+      "gas": "GAS XIV, TR s. 181, PDF s. 197"
     }
   ],
   "gas_dizin": [
     {
-      "gas": "GAS XIV, 203–204",
+      "gas": "GAS XIV, TR s. 185, PDF s. 201",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Sıfatü Cezîreti’l-Arab · el-İklîl"
     },
     {
-      "gas": "GAS VII, 271–273",
+      "gas": "GAS VII, TR s. 237, PDF s. 257",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "el-Mesâlik ve’l-memâlik · Yemen dağlarında yerel hava gözlemleri"
     },
     {
-      "gas": "GAS XIV, 204–206",
+      "gas": "GAS XIV, TR s. 186, PDF s. 202",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "el-Cevhereteyn"
     },
     {
-      "gas": "GAS VII, 163–164",
+      "gas": "GAS VII, TR s. 143, PDF s. 163",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Serâirü’l-hikme · ez-Zîc · Astronomi ve astroloji kaynaklarının karşılaştırılması"
     },
     {
-      "gas": "GAS VII, 273–274",
+      "gas": "GAS VII, TR s. 238, PDF s. 258",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Kitâbü’l-Kuvâ"
     },
     {
-      "gas": "GAS II, 649–650",
+      "gas": "GAS II, TR s. 637, PDF s. 653",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "el-Kasîdetü’d-dâmiga fî fazli Kahtân · Kasîdetü’l-câr"
     },
     {
-      "gas": "GAS XIV, 198–199",
+      "gas": "GAS XIV, TR s. 181, PDF s. 197",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Arabistan’ın bölgesel coğrafyası · Yemen etnografyası ve kabilelerin dağılımı"
     },
     {
-      "gas": "GAS XIV, 202–203",
+      "gas": "GAS XIV, TR s. 184, PDF s. 200",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Güney Arabistan tarihi ve soy bilgisi"
     },
     {
-      "gas": "GAS X, 150–152",
+      "gas": "GAS X, PDF s. 168",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Boylamların başlangıcında doğu geleneği"
     },
     {
-      "gas": "GAS XIV, 197–198",
+      "gas": "GAS XIV, TR s. 180, PDF s. 196",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Biyografi"
     }
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
       "durum": "var",
       "ozet": "el-Kasîdetü’d-dâmiga fî fazli Kahtân, Kasîdetü’l-câr"
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Kimya",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
       "durum": "var",
       "ozet": "el-Mesâlik ve’l-memâlik, Yemen dağlarında yerel hava gözlemleri, Serâirü’l-hikme, ez-Zîc, Astronomi ve astroloji kaynaklarının karşılaştırılması, Kitâbü’l-Kuvâ"
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
       "durum": "var",
       "ozet": "Boylamların başlangıcında doğu geleneği"
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
       "durum": "var",
       "ozet": "Sıfatü Cezîreti’l-Arab, el-İklîl, el-Cevhereteyn, Arabistan’ın bölgesel coğrafyası, Yemen etnografyası ve kabilelerin dağılımı, Güney Arabistan tarihi ve soy bilgisi, Biyografi"
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]

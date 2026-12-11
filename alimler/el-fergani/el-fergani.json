@@ -18,13 +18,13 @@
     "dogum_yeri": {
       "sehir": "Belirlenemedi",
       "bolge": "Belirlenemedi",
-      "gas": "GAS VI, 148–149",
+      "gas": "GAS VI, TR s. 129, PDF s. 145",
       "not": "Başvurulan biyografik pasajda şehir adı verilmez."
     },
     "olum_yeri": {
       "sehir": "Belirlenemedi",
       "bolge": "Belirlenemedi",
-      "gas": "GAS VI, 148–149",
+      "gas": "GAS VI, TR s. 129, PDF s. 145",
       "not": "Başvurulan biyografik pasajda şehir adı verilmez."
     },
     "faaliyet_merkezleri": [
@@ -33,7 +33,7 @@
         "bolge": "Belirlenemedi",
         "rol": "Başvurulan pasaj bir faaliyet şehrini belirlemeye elvermez.",
         "donem": "Me’mûn ve halefleri dönemi",
-        "gas": "GAS VI, 148–149"
+        "gas": "GAS VI, TR s. 129, PDF s. 145"
       }
     ],
     "seyahat_rotasi": [
@@ -42,7 +42,7 @@
         "sehir": "Belirlenemedi",
         "bolge": "Belirlenemedi",
         "aciklama": "Kişisel yolculuğun hareket ve varış noktaları tayin edilemiyor.",
-        "gas": "GAS VI, 148–149"
+        "gas": "GAS VI, TR s. 129, PDF s. 145"
       }
     ]
   },
@@ -52,13 +52,13 @@
     "Matematiksel coğrafya"
   ],
   "epigraf_ozet": "Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar özgün GAS (Almanca baskı) sayfa numaralarını gösterir; Türkçe baskı ve tarama (PDF) sayfaları metindeki [N] işaretlerinden özgün numaralara çevrilmiştir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
+  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII metinleri esas alınmıştır. Atıflar Türkçe baskının ve taramadaki PDF’nin sayfalarını gösterir. Eser fişinde Kayıp, yalnız başlığın bildirildiği ve burada bağımsız nüshası belirlenemeyen kayıtları da kapsar. Katkılar, kaynağın dayanağı ve nispet hakkındaki kayıtla birlikte okunmalıdır. Nüsha dağılımındaki sayı, şehirle açıkça eşleştirilen farklı yer numaralarını gösterir.",
   "adas_uyarisi": [
     {
       "id": "",
       "ad": "Tarihçi Muhammed b. Abdullah el-Fergânî",
       "not": "XIV. ciltte başka bir müellif olarak geçen tarihçi, astronom Ahmed b. Muhammed’den ayrılır.",
-      "gas": "GAS XIV, 441–442"
+      "gas": "GAS XIV, TR s. 391, PDF s. 407"
     }
   ],
   "one_cikan_katkilar": [
@@ -66,27 +66,27 @@
       "baslik": "Astronomi öğretiminin düzenlenmesi",
       "deger": "Astronomi",
       "ozet": "Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     },
     {
       "baslik": "Usturlabın geometrik temeli",
       "deger": "Astronomi",
       "ozet": "Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     }
   ],
   "biyografi": [
-    "Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini açıklar. Eserin tarihini saptamak için Honigmann’ın kullandığı 218/833 ve 247/861 sınırları kitabın yazılışına aittir. Usturlap üzerine ayrı eseri, astronomi öğretiminde kullandığı geometrinin alet yapımında nasıl işlediğini gösterir. (GAS VI, 148–149)"
+    "Fergânî’nin astronomi kitabı otuz bölümde gök hareketlerinin ilkelerini açıklar. Eserin tarihini saptamak için Honigmann’ın kullandığı 218/833 ve 247/861 sınırları kitabın yazılışına aittir. Usturlap üzerine ayrı eseri, astronomi öğretiminde kullandığı geometrinin alet yapımında nasıl işlediğini gösterir. (GAS VI, TR s. 129, PDF s. 145)"
   ],
   "ilmi_sahsiyet": [
-    "Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar. Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir. (GAS VI, 149–150)",
-    "Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür. Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır. (GAS V, 259–260)",
-    "Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar. İklimler, yer adları ve en uzun gün süreleri aynı astronomik çerçeveye yerleştirilir. Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır. (GAS XIII, 241–242)",
-    "Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı. Farklı görünümlerde Güneş’in yüksekliğinin değiştiğini hesaba kattı. Öncelik değerlendirmesi Wiedemann ile Frank’a aittir. (GAS VI, 149–150)",
-    "Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir. Eserin tamamı ile iktibasın kapsamı farklıdır. (GAS V, 259–260)",
-    "Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı. Sezgin eseri Kahire ve Halep’teki nüshalarıyla tanıtır. Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez. (GAS VI, 150–151)",
-    "Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir. Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez. (GAS XI, 299–300)",
-    "Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir. Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır. (GAS VI, 150–151)"
+    "Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar. Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir. (GAS VI, TR s. 130, PDF s. 146)",
+    "Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür. Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır. (GAS V, TR s. 231, PDF s. 251)",
+    "Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar. İklimler, yer adları ve en uzun gün süreleri aynı astronomik çerçeveye yerleştirilir. Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır. (GAS XIII, TR s. 231, PDF s. 245)",
+    "Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı. Farklı görünümlerde Güneş’in yüksekliğinin değiştiğini hesaba kattı. Öncelik değerlendirmesi Wiedemann ile Frank’a aittir. (GAS VI, TR s. 130, PDF s. 146)",
+    "Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir. Eserin tamamı ile iktibasın kapsamı farklıdır. (GAS V, TR s. 231, PDF s. 251)",
+    "Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı. Sezgin eseri Kahire ve Halep’teki nüshalarıyla tanıtır. Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez. (GAS VI, TR s. 131, PDF s. 147)",
+    "Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir. Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez. (GAS XI, TR s. 278, PDF s. 292)",
+    "Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir. Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır. (GAS VI, TR s. 131, PDF s. 147)"
   ],
   "katkilar": [
     {
@@ -96,11 +96,11 @@
       "alan": "Astronomi öğretimi",
       "metin": "Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, 149–150 — Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.",
+      "dayanak": "GAS VI, TR s. 130, PDF s. 146 — Otuz bölümlük Cevâmiʿ, gök hareketlerini matematiksel ve coğrafi bilgilerle birlikte sunar.",
       "onculler": "Batlamyus’un Mecistî’si ve astronomi cetvelleri.",
       "ihtiyat_kaydi": "Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir.",
       "sonraki_etki": "Arapça şerhlerin yanı sıra iki Latince çeviri ve Regiomontanus’un Padua dersi bilinir.",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     },
     {
       "no": 2,
@@ -109,11 +109,11 @@
       "alan": "Geometri ve alet yapımı",
       "metin": "Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS V, 259–260 — Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.",
+      "dayanak": "GAS V, TR s. 231, PDF s. 251 — Düzlemde çizilen ağ ile aletin ölçüleri arasındaki bağı kuramsal olarak açıklamak, usturlabın imalini denetlenebilir bir geometrik işleme dönüştürür.",
       "onculler": "Usturlap ve halkalı kürenin geometrik kuruluşu.",
       "ihtiyat_kaydi": "Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır.",
       "sonraki_etki": "Wiedemann ve Frank usturlap çalışmasını incelemiştir.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     },
     {
       "no": 3,
@@ -122,11 +122,11 @@
       "alan": "Matematiksel coğrafya",
       "metin": "Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar. İklimler, yer adları ve en uzun gün süreleri aynı astronomik çerçeveye yerleştirilir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XIII, 241–242 — Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar.",
+      "dayanak": "GAS XIII, TR s. 231, PDF s. 245 — Yaklaşık elli şehrin yer aldığı düzenleme doğudan başlar.",
       "onculler": "Batlamyus’un şehirleri ve Me’mûn coğrafyasının ölçüleri.",
       "ihtiyat_kaydi": "Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır.",
       "sonraki_etki": "Hermann von Reichenau aynı biçimi farklı yer adlarıyla kullanmıştır.",
-      "gas": "GAS XIII, 241–242"
+      "gas": "GAS XIII, TR s. 231, PDF s. 245"
     },
     {
       "no": 4,
@@ -135,11 +135,11 @@
       "alan": "Gözlem astronomisi",
       "metin": "Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı. Farklı görünümlerde Güneş’in yüksekliğinin değiştiğini hesaba kattı.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, 149–150 — Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı.",
+      "dayanak": "GAS VI, TR s. 130, PDF s. 146 — Alaca karanlık görünümlerinin atmosfer koşulları ve Ay’ın evreleriyle ilişkisini ele aldı.",
       "onculler": "Astronomik zaman tayini.",
       "ihtiyat_kaydi": "Öncelik değerlendirmesi Wiedemann ile Frank’a aittir.",
       "sonraki_etki": "Usturlap metninin modern incelemesi bu gözlemi görünür kılmıştır.",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     },
     {
       "no": 5,
@@ -148,11 +148,11 @@
       "alan": "Zîcler",
       "metin": "Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS V, 259–260 — Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir.",
+      "dayanak": "GAS V, TR s. 231, PDF s. 251 — Güneş hesabıyla ilişkili bir zîc eleştirisi Bîrûnî’nin aktardığı pasajdan izlenir.",
       "onculler": "[[el-harizmi|Hârizmî]]’nin cetvelleri.",
       "ihtiyat_kaydi": "Eserin tamamı ile iktibasın kapsamı farklıdır.",
       "sonraki_etki": "[[el-biruni|Bîrûnî]] İstihrâcü’l-evtâr’da alıntı yapar.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     },
     {
       "no": 6,
@@ -161,11 +161,11 @@
       "alan": "Gnomonik",
       "metin": "Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı. Sezgin eseri Kahire ve Halep’teki nüshalarıyla tanıtır.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, 150–151 — Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı.",
+      "dayanak": "GAS VI, TR s. 131, PDF s. 147 — Amelü’r-ruhâmât’ta yatay güneş saatlerinin yapımını ele aldı.",
       "onculler": "Gnomonik ve astronomik zaman tayini.",
       "ihtiyat_kaydi": "Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez.",
       "sonraki_etki": "[[ibnu-n-nedim|İbnü’n-Nedîm]] eserin adını kaydeder.",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     },
     {
       "no": 7,
@@ -174,11 +174,11 @@
       "alan": "Denizcilik ve jeodezi",
       "metin": "Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS XI, 299–300 — Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir.",
+      "dayanak": "GAS XI, TR s. 278, PDF s. 292 — Bir meridyen derecesinin 56⅔ mil olarak ifade edilmesi, Fergânî’nin kitabı aracılığıyla denizcilerin hesaplarında izlenebilir.",
       "onculler": "Me’mûn dönemi yer ölçümleri.",
       "ihtiyat_kaydi": "Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez.",
       "sonraki_etki": "Kolomb, Lizbon’un güneyinden Gine’ye uzanan yolculuğunda elde ettiğini bildirdiği sonucu Fergânî ile karşılaştırır.",
-      "gas": "GAS XI, 299–300"
+      "gas": "GAS XI, TR s. 278, PDF s. 292"
     },
     {
       "no": 8,
@@ -187,11 +187,11 @@
       "alan": "Astronomik aletler",
       "metin": "Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir.",
       "dayanak_turu": "GAS metni ve eser tanıklığı",
-      "dayanak": "GAS VI, 150–151 — Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir.",
+      "dayanak": "GAS VI, TR s. 131, PDF s. 147 — Bîrûnî, düzlemküre usturlabının mübattak denen çeşidinin mucidi olarak Fergânî’yi gösterir.",
       "onculler": "Düzlemküre usturlabının geometrisi.",
       "ihtiyat_kaydi": "Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır.",
       "sonraki_etki": "[[el-biruni|Bîrûnî]] aleti İstîâbü’l-vücûh’ta tartışır. Wiedemann bu pasajı kısmen tercüme etmiştir.",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     }
   ],
   "kuramsal_kopus": [],
@@ -201,7 +201,7 @@
       "kod": "Cârullah, 1279/33",
       "yazma": "Cârullah, 1279/33",
       "aciklama": "Eserin GAS kataloğunda kaydedilen yazma tanığı.",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     }
   ],
   "iliskiler": [
@@ -209,28 +209,28 @@
       "hedef": "el-harizmi",
       "ad": "Hârizmî",
       "tur": "Metinler arası ilişki",
-      "kategori": "oncul",
+      "kategori": "ilmi",
       "alan": "Astronomi",
       "ozet": "[[el-harizmi|Hârizmî]]’nin cetvelleri.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     },
     {
       "hedef": "el-biruni",
       "ad": "Bîrûnî",
       "tur": "Metinler arası ilişki",
-      "kategori": "islam-etki",
+      "kategori": "ilmi",
       "alan": "Astronomi",
       "ozet": "[[el-biruni|Bîrûnî]] İstihrâcü’l-evtâr’da alıntı yapar.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     },
     {
       "hedef": "ibnu-n-nedim",
       "ad": "İbnü’n-Nedîm",
       "tur": "Metinler arası ilişki",
-      "kategori": "islam-etki",
+      "kategori": "ilmi",
       "alan": "Astronomi",
       "ozet": "[[ibnu-n-nedim|İbnü’n-Nedîm]] eserin adını kaydeder.",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     }
   ],
   "eserler": [
@@ -252,7 +252,7 @@
         "Ayasofya, 4832/19"
       ],
       "nesir_tercume": "Arapça metnin düzenlenmesi, tam olmayan Latince tercümesi ve açıklamaları Jacob Golius tarafından yapılmıştır, Muhammedis fil. Ketiri Ferganensis qui vulgo Alfraganus dicitur,",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     },
     {
       "no": 2,
@@ -268,7 +268,7 @@
         "Meşhed, Riḍâ 5593"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     },
     {
       "no": 3,
@@ -280,7 +280,7 @@
         "Halep, Kaddûr, bkz. Sbath, Suppl. 42"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     },
     {
       "no": 4,
@@ -290,7 +290,7 @@
       "ozet": "4. - ʿTelü'-eflâk', buradan bir parça İbn Rüste'nin el-A ʿlâku'n-nefise'sinde mevcuttur, s. 9-11.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     },
     {
       "no": 5,
@@ -300,7 +300,7 @@
       "ozet": "5. - Bağımsız bir kitap Ta ʿlil li-Zîci'l-Hârizmi, Biruni tarafından İstihrâcu'l-evtâr' da alıntılanmıştır, 128-129, 168; el-Hâşimî tarafından K. ʿTelü'z-zîcât' ında alıntılanmıştır, 99ª-100\", 101h, 102ª.",
       "nushalar": [],
       "nesir_tercume": "",
-      "gas": "GAS VI, 151–152"
+      "gas": "GAS VI, TR s. 132, PDF s. 148"
     },
     {
       "no": 6,
@@ -312,7 +312,7 @@
         "Bağdat, Evkaf 5497"
       ],
       "nesir_tercume": "",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     }
   ],
   "nusha_dagilimi": [
@@ -371,13 +371,13 @@
         "eser": "İlelü’l-eflâk",
         "nitelik": "İktibas tanığı",
         "bilgi": "4. - ʿTelü'-eflâk', buradan bir parça İbn Rüste'nin el-A ʿlâku'n-nefise'sinde mevcuttur, s. 9-11.",
-        "gas": "GAS VI, 150–151"
+        "gas": "GAS VI, TR s. 131, PDF s. 147"
       },
       {
         "eser": "Ta‘lîl li-Zîci’l-Hârizmî",
         "nitelik": "İktibas tanığı",
         "bilgi": "5. - Bağımsız bir kitap Ta ʿlil li-Zîci'l-Hârizmi, Biruni tarafından İstihrâcu'l-evtâr' da alıntılanmıştır, 128-129, 168; el-Hâşimî tarafından K. ʿTelü'z-zîcât' ında alıntılanmıştır, 99ª-100\", 101h, 102ª.",
-        "gas": "GAS VI, 151–152"
+        "gas": "GAS VI, TR s. 132, PDF s. 148"
       }
     ],
     "nesir_tercume": [
@@ -385,7 +385,7 @@
         "eser": "Cevâmiʿu ilmi’n-nücûm ve usûlü’l-harekâti’s-semâviyye",
         "dil": "GAS kaydına göre",
         "konu": "Arapça metnin düzenlenmesi, tam olmayan Latince tercümesi ve açıklamaları Jacob Golius tarafından yapılmıştır, Muhammedis fil. Ketiri Ferganensis qui vulgo Alfraganus dicitur,",
-        "gas": "GAS VI, 149–150"
+        "gas": "GAS VI, TR s. 130, PDF s. 146"
       }
     ],
     "incelemeler": [],
@@ -397,189 +397,189 @@
       "baslik": "Astronomi öğretiminin düzenlenmesi",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Honigmann kitabın bütün içeriğini yalnız Mecistî’den türetmenin mümkün olmadığını belirtir.",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     },
     {
       "baslik": "Usturlabın geometrik temeli",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Kuram ile her bir aletin imalât doğruluğu ayrı sorulardır.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     },
     {
       "baslik": "Yedi iklimin doğudan başlayarak tasviri",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Şehir seçimine ilişkin açıklama Sezgin’in karşılaştırmasına dayanır.",
-      "gas": "GAS XIII, 241–242"
+      "gas": "GAS XIII, TR s. 231, PDF s. 245"
     },
     {
       "baslik": "Tan ile Güneş yüksekliği",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Öncelik değerlendirmesi Wiedemann ile Frank’a aittir.",
-      "gas": "GAS VI, 149–150"
+      "gas": "GAS VI, TR s. 130, PDF s. 146"
     },
     {
       "baslik": "Hârizmî’nin zîcinin eleştirisi",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Eserin tamamı ile iktibasın kapsamı farklıdır.",
-      "gas": "GAS V, 259–260"
+      "gas": "GAS V, TR s. 231, PDF s. 251"
     },
     {
       "baslik": "Yatay güneş saatlerinin yapımı",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Bu katalog kaydı belirli bir saatin bizzat müellif tarafından yapıldığını göstermez.",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     },
     {
       "baslik": "Meridyen derecesi bilgisinin denizcilikte kullanımı",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Kolomb’un kendi ölçümüne dair beyanı tarihsel bir tanıklıktır. Ölçümü Fergânî’nin yaptığı anlamına gelmez.",
-      "gas": "GAS XI, 299–300"
+      "gas": "GAS XI, TR s. 278, PDF s. 292"
     },
     {
       "baslik": "Mübattak usturlabın tasarımı",
       "tur": "Kaynak ve nispet değerlendirmesi",
       "ozet": "Mucitlik nispetinin dayanağı Bîrûnî’nin sonraki tarihli tanıklığıdır.",
-      "gas": "GAS VI, 150–151"
+      "gas": "GAS VI, TR s. 131, PDF s. 147"
     }
   ],
   "gas_dizin": [
     {
-      "gas": "GAS VI, 149–150",
+      "gas": "GAS VI, TR s. 130, PDF s. 146",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Cevâmiʿu ilmi’n-nücûm ve usûlü’l-harekâti’s-semâviyye · Astronomi öğretiminin düzenlenmesi · Tan ile Güneş yüksekliği"
     },
     {
-      "gas": "GAS VI, 150–151",
+      "gas": "GAS VI, TR s. 131, PDF s. 147",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "el-Kâmil fî sınâati’l-usturlâb · Amelü’r-ruhâmât · İlelü’l-eflâk · Terkîbü’l-eflâk · Yatay güneş saatlerinin yapımı · Mübattak usturlabın tasarımı"
     },
     {
-      "gas": "GAS VI, 151–152",
+      "gas": "GAS VI, TR s. 132, PDF s. 148",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Ta‘lîl li-Zîci’l-Hârizmî"
     },
     {
-      "gas": "GAS V, 259–260",
+      "gas": "GAS V, TR s. 231, PDF s. 251",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Usturlabın geometrik temeli · Hârizmî’nin zîcinin eleştirisi"
     },
     {
-      "gas": "GAS XIII, 241–242",
+      "gas": "GAS XIII, TR s. 231, PDF s. 245",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Yedi iklimin doğudan başlayarak tasviri"
     },
     {
-      "gas": "GAS XI, 299–300",
+      "gas": "GAS XI, TR s. 278, PDF s. 292",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Meridyen derecesi bilgisinin denizcilikte kullanımı"
     },
     {
-      "gas": "GAS VI, 148–149",
+      "gas": "GAS VI, TR s. 129, PDF s. 145",
       "bolum": "Biyografi, eser ve katkı tanıkları",
       "icerik": "Biyografi"
     }
   ],
   "cilt_matrisi": [
     {
-      "cilt": 1,
+      "cilt": "I",
       "konu": "İslami İlimler",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 2,
+      "cilt": "II",
       "konu": "Şiir",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 3,
+      "cilt": "III",
       "konu": "Tıp & Zooloji",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 4,
+      "cilt": "IV",
       "konu": "Simya & Kimya",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 5,
+      "cilt": "V",
       "konu": "Matematik",
       "durum": "var",
       "ozet": "Usturlabın geometrik temeli, Hârizmî’nin zîcinin eleştirisi"
     },
     {
-      "cilt": 6,
+      "cilt": "VI",
       "konu": "Astronomi",
       "durum": "var",
       "ozet": "Cevâmiʿu ilmi’n-nücûm ve usûlü’l-harekâti’s-semâviyye, Astronomi öğretiminin düzenlenmesi, Tan ile Güneş yüksekliği, el-Kâmil fî sınâati’l-usturlâb, Amelü’r-ruhâmât, İlelü’l-eflâk, Terkîbü’l-eflâk, Yatay güneş saatlerinin yapımı, Mübattak usturlabın tasarımı, Ta‘lîl li-Zîci’l-Hârizmî, Biyografi"
     },
     {
-      "cilt": 7,
+      "cilt": "VII",
       "konu": "Astroloji & Met.",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 8,
+      "cilt": "VIII",
       "konu": "Sözlükbilim",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 9,
+      "cilt": "IX",
       "konu": "Dilbilgisi",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 10,
+      "cilt": "X",
       "konu": "Mat. Coğrafya I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 11,
+      "cilt": "XI",
       "konu": "Mat. Coğrafya II",
       "durum": "var",
       "ozet": "Meridyen derecesi bilgisinin denizcilikte kullanımı"
     },
     {
-      "cilt": 12,
+      "cilt": "XII",
       "konu": "Haritalar",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 13,
+      "cilt": "XIII",
       "konu": "Coğrafya Müellif.",
       "durum": "var",
       "ozet": "Yedi iklimin doğudan başlayarak tasviri"
     },
     {
-      "cilt": 14,
+      "cilt": "XIV",
       "konu": "Beşeri Coğ. I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 15,
+      "cilt": "XV",
       "konu": "Beşeri Coğ. II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 16,
+      "cilt": "XVI",
       "konu": "Edebiyat I",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     },
     {
-      "cilt": 17,
+      "cilt": "XVII",
       "konu": "Edebiyat II",
-      "durum": "yok",
+      "durum": "—",
       "ozet": "Bu maddede bu ciltten bağımsız bir tanık kullanılmadı."
     }
   ]
