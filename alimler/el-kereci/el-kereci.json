@@ -1,0 +1,1134 @@
+{
+  "id": "el-kereci",
+  "ad_kisa": "el-Kerecî",
+  "ad_tam": "Ebû Bekr Muḥammed b. el-Ḥasen (aynı zamanda el-Ḥüseyn) el-Kerecî (GAS V, 325)",
+  "arapca_ad": "أبو بكر محمد بن الحسن (الحسين) الكرجي",
+  "lakaplar": [],
+  "bati_adlari": [
+    "al-Karaji",
+    "al-Karkhi",
+    "al-Kargi"
+  ],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "doga-mat",
+  "donem": "Büveyhî dönemi; Fahrülmülk'e (ö. 407/1016) ithaf eden bir matematikçi (GAS V, 325)",
+  "yuzyil_hicri": 4,
+  "dogum": "GAS'ta açıkça belirtilmiyor.",
+  "vefat": "GAS'ta açıkça belirtilmiyor (ithaf edilen vezir Fahrülmülk ö. 407/1016; GAS V, 325).",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "GAS'ta açıkça belirtilmiyor",
+      "bolge": "GAS'ta açıkça belirtilmiyor",
+      "gas": "GAS V, 325",
+      "not": "OCR'da eksik başlık bölümü bulunmakla birlikte, anlaşıldığı kadarıyla doğum yeri belirtilmez."
+    },
+    "olum_yeri": {
+      "sehir": "GAS'ta açıkça belirtilmiyor",
+      "bolge": "GAS'ta açıkça belirtilmiyor",
+      "gas": "GAS V, 325",
+      "not": "Ölüm yeri verilmez."
+    },
+    "faaliyet_merkezleri": [],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Matematik",
+    "Cebir",
+    "Hesap",
+    "Sayılar Kuramı"
+  ],
+  "epigraf_ozet": "el-Kerecî, GAS'a göre ağırlıklı olarak matematikçi olup K. el-Fahrî ve K. el-Kâfî adlı eserleriyle Diophantos'un Aritmetika'sından yararlanırken onu aşan cebirsel hesap, belirsiz denklem ve kuvvet silsilesi öğretileri geliştirmiştir. Dokuzlu ve on birli sağlama, küplerin toplamı için geometrik-cebirsel kanıt ve denklemlerin çifte çözümü GAS'ın öne çıkardığı noktalardır. Fizik-jeoloji içerikli İnbâtü'l-miyâhi'l-hafiyye adlı yazısı da günümüze ulaşmıştır (GAS V, 325–329).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in GAS külliyatına (esas olarak GAS V, 325–329; ek olarak GAS V, 42–43, 165, 177–178, 403 ve GAS VII, 408–409) dayanır. Ana madde metnindeki ilk paragrafın bir bölümü ile Cantor/Juschkewitsch alıntılarının sonları OCR'da eksiktir; doğum ve ölüm bilgisi bu nedenle GAS metninde okunamamıştır ve uydurulmamıştır. Matematiksel formüllerde OCR bozulmaları vardır. Ebû Caʿfer el-Kerḫî ve diğer el-Kerḫî nisbeliler ayrı kişilerdir ve ana metne alınmamıştır.",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-cafer-el-kerhi",
+      "ad": "Ebû Caʿfer Muḥammed b. el-Ḳâsım b. Muḥammed b. el-Faḍl el-Kerḫî",
+      "not": "Danışman (müsteşar), şair ve nesir yazarı; 324/936'da kısa süreliğine halife er-Râdî'nin vezirliğini yapmış, 343/954'te ölmüştür (GAS XVI, 441). Matematikçi el-Kerecî'den ayrı bir kişidir; künyesi, ölüm tarihi ve eserleri (Dîvânü'r-Resâʾil, Dîvânü'ş-şiʿr) farklıdır. GAS bu madde için ayrı başlık açmıştır. Nisbe, GAS'ta Kerḫî (خ) ve Kerecî (ج) biçimlerinde ayrı yazılır; GAS V, 325'te Levi della Vida'nın başlığında \"al-Kargi (al-Karhi)\" biçimi geçer, fakat GAS ayrıca bir nisbe tartışması yapmaz.",
+      "gas": "GAS XVI, 441"
+    },
+    {
+      "id": "maruf-el-kerhi",
+      "ad": "Maʿrûf b. Fîrûz el-Kerḫî (Ebû Maḥfûẓ)",
+      "not": "Münzevî ve mutasavvıf; 200/815'te Bağdat'ta ölmüştür. Nisbesinin Irak'ın doğusunda bir kasabaya mı yoksa Bağdat'taki bir semte mi dayandığı tartışmalıdır (GAS I, 637). el-Kerecî ile ilgisi yoktur.",
+      "gas": "GAS I, 637"
+    },
+    {
+      "id": "ubeydullah-b-dellal-el-kerhi",
+      "ad": "Ebü'l-Ḥasan ʿUbeydullâh b. el-Ḥüseyn b. Dellâl el-Kerḫî",
+      "not": "Hanefî fakih; 260/873'te Kerh Cüddân'da doğmuş, Bağdat'ta yaşamıştır (GAS I, 444). Matematikçi el-Kerecî ile ilgisi yoktur; el-Muhtasar ve el-Usûl adlı eserleri bu kişiye aittir.",
+      "gas": "GAS I, 444"
+    },
+    {
+      "id": "ibnul-merzuban-el-kerhi",
+      "ad": "Ebû Manṣûr Muḥammed b. Sehl İbnü'l-Merzübân el-Kerḫî",
+      "not": "Edip; el-Müntehâ fi'l-kemâl adlı antolojinin yazarı, 330/942 dolaylarında hayatta (GAS II, 76; XVI, 344). Matematikçi el-Kerecî ile ilgisi yoktur.",
+      "gas": "GAS II, 76; XVI, 344"
+    },
+    {
+      "id": "el-kasim-el-kerhi",
+      "ad": "Ebû Muḥammed el-Ḳāsım (b. ʿAlî) b. Muḥammed el-Kerḫî",
+      "not": "Radikal Şiî, devlet memuru ve edîb (GAS II, 622). Farklı bir kişidir.",
+      "gas": "GAS II, 622"
+    },
+    {
+      "id": "ibn-sehda-el-kerhi",
+      "ad": "İbn Şehdâ el-Kerḫî",
+      "not": "Hipokrat'ın embriyo kitabının (K. el-Ecinne) mütercimi olarak anılır (GAS III, 26, 38). Farklı bir kişidir.",
+      "gas": "GAS III, 26; 38"
+    },
+    {
+      "id": "bundar-el-kerhi",
+      "ad": "Bündâr b. ʿAbdülḥamîd b. Lerre el-Kerḫî el-İṣfahânî",
+      "not": "İsfahanlı edip ve eski şiir uzmanı; 280/893 dolaylarında öldüğü düşünülür (GAS XVI, 324). Farklı bir kişidir.",
+      "gas": "GAS XVI, 324"
+    },
+    {
+      "id": "said-b-cabir-el-kerhi",
+      "ad": "Saʿîd b. Câbir el-Kerḫî",
+      "not": "K. el-Eğânî'nin kaynaklarından birini aktaran râvîlerden biri olarak geçer (GAS XVI, 186). Farklı bir kişidir.",
+      "gas": "GAS XVI, 186"
+    },
+    {
+      "id": "ebu-ishak-el-kerhi",
+      "ad": "Ebû İsḥâḳ el-Kerḫî",
+      "not": "Dizinlerde anılan, GAS XI, XV ve XVII'de farklı yerlerde geçen bir el-Kerḫî'dir; GAS bu kişi hakkında burada ek bilgi vermez. Matematikçi el-Kerecî'den ayrıdır.",
+      "gas": "GAS XVII, 272"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Sağlama yöntemleri",
+      "deger": "Dokuzlu ve on birli sağlama",
+      "ozet": "Dokuzları atma yöntemi, anlaşılan el-Kerecî'nin buluşudur; on birli sağlama belki de ona aittir.",
+      "gas": "GAS V, 42; 326"
+    },
+    {
+      "baslik": "Cebirsel hesap",
+      "deger": "Genel büyüklüklerle sistemli hesap",
+      "ozet": "Kuvvet paydalı kesirler ve irrasyonellikler dahil cebirsel işlemleri açıkça öğretir.",
+      "gas": "GAS V, 177–178; 326"
+    },
+    {
+      "baslik": "Kuvvet silsilesi",
+      "deger": "Bilinmeyenin sonsuz kuvvetleri",
+      "ozet": "Mâl ve ka'b adlarının birleşimiyle kuvvetlerin sonsuza uzatıldığı bir adlandırma ve orantılar zinciri.",
+      "gas": "GAS V, 177–178; 327"
+    },
+    {
+      "baslik": "Küplerin toplamı",
+      "deger": "Geometrik-cebirsel kanıt",
+      "ozet": "Küplerin toplamı için yalın ve zarif bir kanıt; karelerin toplamı için kanıt bulamadığını bizzat belirtir.",
+      "gas": "GAS V, 42; 327"
+    },
+    {
+      "baslik": "Çifte çözüm",
+      "deger": "x² + 21 = 10x için iki kök",
+      "ozet": "Cantor'a göre Diophantos'un bilmediği iki farklı kök değeri elde edilir.",
+      "gas": "GAS V, 327"
+    }
+  ],
+  "biyografi": [
+    "Ebû Bekr Muḥammed b. el-Ḥasen, aynı zamanda el-Ḥüseyn olarak da geçen el-Kerecî, GAS V, 325'te, Büveyhî hükümdarı Bahâüddevle'nin veziri Fahrülmülk'e (ö. 407/1016) ithaf ettiği el-Fahrî adlı kitabıyla tanıtılır. Bu ithaf, eserin tarihlenmesi için GAS'ın verdiği tek somut kronolojik dayanaktır; doğum ve ölüm tarihleri ile doğum yeri GAS'ın okunabilen metninde belirtilmiyor (GAS V, 325).",
+    "GAS'a göre el-Kerecî ağırlıklı olarak bir matematikçidir; fakat fizik-jeoloji içerikli bir yazısı da günümüze ulaşmıştır (GAS V, 325), bu da İnbâtü'l-miyâhi'l-hafiyye'dir (GAS V, 328). Kaynak olarak İbn Ḫallikân II, 86 (Fahrülmülk Muḥammed b. ʿAlî ile bağlantılı olarak) ve İbnü'l-ʿİmâd, Şeẕerât III, 186 anılır (GAS V, 325). Ana maddenin başındaki biyografik paragrafın devamı OCR'da kesildiğinden, hoca, öğrenci ve hami ilişkilerine dair daha fazla bilgi okunamamıştır; bunlar uydurulmamıştır.",
+    "Genel matematik tarihinde el-Kerecî, 4./10. yüzyılın ikinci yarısında Arap matematikçilerin sağladığı ilerlemeler içinde sayı kuramı bölümünde anılır; Diophantos'un Aritmetika'sının etkisi onda belirgin biçimde görülür, fakat kitabında bunun çok ötesine geçilir (GAS V, 42). Çağdaşı olarak Ebü'l-Vefâʾ el-Bûzecânî ile birlikte anılması, iki yazarın ağırlıklı olarak Yunanca kaynaklara dayanıp Hint öğretisine az yer vermesi bağlamında yapılır (GAS V, 325–326).",
+    "Eserlerinin yazmaları İstanbul, Bursa, Ankara, Diyarbakır, Medine, Kahire, İskenderiye, Paris, Gotha, Oxford, Vatikan, Tunus ve Hindistan'da bulunur (GAS V, 327–329). Bir şerhini eş-Şakkâk'ın (ö. 511/1117) ve bir başkasını eş-Şehrezûrî'nin yazması (GAS V, 328)."
+  ],
+  "ilmi_sahsiyet": [
+    "GAS, el-Kerecî'nin yazılarının karakteristik özelliğini, Ebü'l-Vefâʾ gibi ağırlıklı olarak Yunanca kaynakları esas alması ve Hint öğretisine pek az yer vermesi olarak belirler. Cantor bunun teolojik kavgaların bir yansıması olabileceğini düşünür; Juschkewitsch bunu haklı olarak sağlam temelden yoksun bir hipotez sayar (GAS V, 325–326). Sezgin, el-Kerecî'nin doğrudan Yunanca kaynakları ve özellikle Diophantos'u esas aldığı fikrini Cantor'un kendisinin de açık biçimde kanıtlayamadığını belirtir ve üçüncü bir kaynak etkisine, yani Helenleştirilmiş Doğulu âlimlerin Babillilerden, Yunanlılardan, Hintlilerden, İranlılardan ve Süryanilerden alıp geliştirdiği birikime daha yatkın olduğunu söyler (GAS V, 326).",
+    "El-Fahrî'nin ilk makalesi cebirsel hesaplama öğretisi ile belirli ve belirsiz denklemlerin çözümünü, ikinci makalesi ise Diophantos'un geniş kapsamlı kullandığı türden problemlerin derlemesini içerir; Cantor'a göre iki bölümde de Diophantos'un ötesine geçen şeyler bulunur (GAS V, 177). El-Kerecî Diophantos'tan yararlandığını gizlemez; fakat genel büyüklüklerle hesabı ayrıntılı ve açık biçimde öğretmesi, kuvvetleri sonsuza uzatması ve irrasyonelliklere yer vermesi Cantor'un \"Diophantos'u aşan\" dediği noktalardır (GAS V, 177–178; 326–327).",
+    "Karelerin toplamı için bir kanıt bulamadığını bizzat belirtmesi, GAS'ın kaydettiği bir sınırdır; küpler için ise yalın ve zarif bir geometrik-cebirsel kanıt verir (GAS V, 327). GAS, ayrıca belirsiz denklemlerin çözümünde Diophantos'un bilmediği yöntemlerin el-Kerecî'de görüldüğünü kaydeder (GAS V, 42).",
+    "el-Kerecî'nin yazıları yalnızca cebir ve hesapla sınırlı değildir: ölçme ve su bulma konulu İnbâtü'l-miyâhi'l-hafiyye (GAS V, 325; 328), çift yanlış yaklaşımı risalesi ve başka başlıklar eser envanterinde görülür. İçerik özeti verilmeyen bu eserler katkı olarak değil, yalnızca eser kayıtları olarak işlenmiştir (GAS V, 328–329)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Dokuzlu ve on birli sağlama yöntemleri",
+      "alt_baslik": "Aritmetik işlemlerin denetiminde dokuzları ve on birleri atma",
+      "alan": "Matematik (Hesap)",
+      "metin": "GAS V, 326'da Cantor'dan (I, 766) aktarılan görüşe göre el-Kerecî, dokuzlu sağlamanın yanı sıra on birli sağlama yöntemini de kullanmaktadır ve bu belki de onun kendi icadıdır. Sezgin aynı hususu, 4./10. yüzyılın ikinci yarısındaki ilerlemeleri özetlediği genel bölümde kendi cümlesiyle de dile getirir: el-Kerecî'nin on birleri atma yöntemine ilave olarak kullandığı dokuzları atma yöntemi, anlaşılan onun kendi buluşudur (GAS V, 42). Böylece GAS iki ayrı yerde, hem Cantor'a dayanarak hem de kendi değerlendirmesiyle, bu tekniğin el-Kerecî'ye bağlanabileceğini ileri sürmektedir; her iki yerde de ifade kesin hüküm değil, \"belki\" ve \"anlaşılan\" gibi temkinli kayıtlarla verilmiştir. Yöntemin ayrıntıları, örnek işlemleri ya da hangi eserinde geçtiği GAS'ta açılmaz; bilgi, el-Kerecî'nin hesap ve cebir yazılarını değerlendiren Cantor aktarımının içinde yer alır. Sezgin'in tablosunda bu teknik, el-Kerecî'nin ağırlıklı olarak Yunanca kaynaklara dayanan, Hint öğretisine ise pek az yer veren matematik anlayışı içinde, hesap sanatına özgü pratik bir katkı olarak görünür (GAS V, 325–326; 42).",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "Cantor I, 766 aktarımı (GAS V, 326) ile Sezgin'in genel değerlendirmesi (GAS V, 42). Yöntemin geçtiği eser GAS'ta ayrıca belirtilmez ve örnek işlem verilmez; bilgi ikincil literatür aktarımına dayanır. Bu nedenle dayanak, bir yazma varağı değil, Cantor ve Sezgin'in değerlendirme cümleleridir.",
+      "onculler": "GAS V, 42'de el-Kerecî'nin dokuzları atma yönteminden \"on birleri atma yöntemine ilave olarak\" söz edilir; yani on birli sağlama el-Kerecî'den önce de bilinen bir uygulama olarak düşünülmüş görünür. GAS V, 326'da ise Cantor, on birli sağlamanın el-Kerecî'ye ait olabileceğini söyler. Sezgin iki sağlama arasındaki öncelik sorununu çözmez; Yunan ya da Hint öncülleri de bu bağlamda ayrıca gösterilmez.",
+      "ihtiyat_kaydi": "Sezgin, hükmü tereddütle verir: dokuzlu sağlama için \"anlaşılan kendi buluşudur\", on birli sağlama için ise Cantor'un \"belki\" kaydı aktarılır. Yazmalara dayanan bir doğrulama, yani yöntemin hangi yazmanın hangi varağında geçtiği, GAS'ta gösterilmez. Dolayısıyla icat nispeti ikincil literatüre ve genel değerlendirmeye dayanan bir ihtimal olarak okunmalıdır; iki GAS ifadesi arasındaki küçük farkı da bu yüzden korumak gerekir.",
+      "sonraki_etki": "GAS'ta bu yöntemin sonraki İslam âlimlerine ya da Latince veya İbranice tercümeler yoluyla Batı'ya geçişine dair bir bilgi verilmez. GAS V, 326'da yalnızca Cantor'un tespiti aktarılır; el-Kerecî sonrası kullanım zinciri belirtilmiyor. Bu nedenle etki hakkında GAS'a dayanarak hüküm vermek mümkün değildir ve yöntemin yayılışı konusunda tahmin yürütülmemiştir.",
+      "gas": "GAS V, 42; 326"
+    },
+    {
+      "no": 2,
+      "baslik": "Yaklaştırılmış karekök hesabı",
+      "alt_baslik": "Bir sonraki kare sayı ile kalan r üzerinden yaklaşık kök",
+      "alan": "Matematik (Aritmetik)",
+      "metin": "Cantor'a dayanan GAS aktarımında (GAS V, 326) el-Kerecî yaklaştırılmış karekök için a² + r biçiminde bir sayıyı esas almaktadır; burada bir sonraki kare sayı çıkarıldıktan sonra r artmakta ve r en azından 2a + 1'den küçük olmaktadır. Aktarılan formülün sonuç kısmı (a + ... değeri) OCR'da bozulmuştur; bu yüzden yaklaşık değerin kesin yazılışı bu metinden güvenle okunamaz, yalnızca yöntemin ana çizgisi, yani kalan r'nin 2a + 1 ile ilişkilendirilmesi anlaşılır. GAS bu yöntemi ayrıca bir icat olarak övmez; Cantor'un bir tespiti olarak, el-Kerecî'nin hesap sanatı kapsamındaki uygulamaları arasında verir. Aynı sayfadaki sağlama yöntemleriyle birlikte düşünüldüğünde, el-Kerecî'nin hesap tekniklerinin genişliği, onun özellikle el-Kâfî ve el-Fahrî adlı eserlerinde işlenen aritmetik ve cebir malzemesine işaret eder. Sezgin bu yaklaştırımın hangi yazmada bulunduğunu belirtmez; tespit Cantor'un (I, 766) el-Kerecî değerlendirmesine aittir (GAS V, 326).",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "Cantor I, 766'dan aktarılan formül (GAS V, 326). OCR metni formülü kısmen bozuk verir ve yöntemin hangi eserde geçtiği GAS'ta belirtilmez; bu yüzden dayanak ikincil literatürdür. Bu nedenle dayanak, bir yazma varağı değil, Cantor'un yaklaşım formülünü aktaran cümledir.",
+      "onculler": "GAS bu kök yaklaştırımı için Yunan, Hint ya da İran öncülü göstermez. Başka bir bölümde (GAS V, 43), el-Kerecî'nin çağdaşları arasında dördüncü kuvvet formülünü bildiği ve Ebü'l-Vefâʾ'nın yedinci dereceye kadar kök hesapları yaptığı kaydedilir; ancak bu iki verinin karekök yaklaştırımıyla doğrudan ilişkisi GAS'ta açıklanmıyor.",
+      "ihtiyat_kaydi": "Sezgin yöntemi Cantor'un satırlarından aktarır ve kendisi ayrıca tahkik ya da yazma doğrulaması yapmaz. Formülün yazılışında OCR bozulması vardır; \"en azından r < 2a + 1\" koşulu Cantor'dan nakledilmiştir. Bu nedenle yöntemin kesin biçimi için Cantor I, 766'ya dönülmesi gerekir; GAS'ta ek bir temkin ya da itiraz notu ise ayrıca bulunmuyor.",
+      "sonraki_etki": "GAS'ta bu yaklaştırım yönteminin sonraki İslam âlimlerinde ya da Batı literatüründe devam ettirilmesine dair bir kayıt bulunmuyor. Yalnızca el-Kerecî'nin hesap tekniğinin Cantor tarafından değerlendirildiği belirtilir (GAS V, 326); sonraki etki hakkında bundan fazlası söylenemez.",
+      "gas": "GAS V, 326"
+    },
+    {
+      "no": 3,
+      "baslik": "Genel büyüklüklerle cebirsel hesap",
+      "alt_baslik": "Bilinmeyenin kuvvetleri, kuvvet paydalı kesirler ve irrasyonellikler",
+      "alan": "Matematik (Cebir)",
+      "metin": "el-Kerecî'nin K. el-Fahrî'sinin ilk makalesi cebirsel hesaplama öğretisini, belirli ve belirsiz denklemlerin çözümünü içerir. Cantor'a göre el-Kerecî \"genel büyüklüklerle hesap yapmayı ayrıntılı ve en açık biçimiyle öğretiyor\"; bu büyüklükler arasında, tıpkı Diophantos'ta olduğu gibi, paydasında bilinmeyenin 2., 3. vb. kuvveti bulunan kesirler de vardır. Cantor'a göre Diophantos bu tür hesabı öğretmekten çok, bilindiğini varsayarak hareket etmiştir; el-Kerecî ise hesap yöntemlerine göre bilinmeyenlerin kuvvetlerinde ya da onların tersi ifadelerde irrasyonellikleri de ele alır (GAS V, 177–178; 326). Böylece el-Kerecî, yalnızca Diophantos'un yöntemini sürdüren biri olarak değil, cebirsel işlemleri sistemli ve açıkça öğreten bir yazar olarak görünür. Sezgin, Diophantos Aritmetik'inin K. el-Fahrî'ye etkisine Cantor'un daha önce dikkat çektiğini ve el-Kerecî'nin Diophantos'tan yararlandığını gizlemediğini kaydeder; aynı yerde her iki bölümde de Cantor'a göre \"Diophantos'un ötesine geçen\" şeylerin bulunduğu söylenir (GAS V, 177).",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî (Köprülü 950; Laleli 2714/2; Esat 3157; Paris 2459 vb.; Woepcke tercümesi, Paris 1853); değerlendirme Cantor I, 767–768 ve Juschkewitsch 230–231 üzerinden (GAS V, 177–178; 326–327). Kitabın yazma nüshaları eserler bölümünde ayrıca sıralanmıştır.",
+      "onculler": "Öncül Diophantos'tur; el-Kerecî onun kitabından yararlandığını gizlemez (GAS V, 177). Fakat Cantor'un aktardığı görüşe göre Diophantos bilinmeyenin kuvvetli paydalı kesirleriyle hesabı öğretmekten çok bunu bilinen sayar; el-Kerecî ise öğretici bir sunuş yapar. Hint ve Süryani öncüller bu bağlamda GAS'ta ayrıca belirtilmiyor.",
+      "ihtiyat_kaydi": "Sezgin bu değerlendirmeleri Cantor ve Juschkewitsch'ten aktarır. Aynı sayfalarda Cantor'un Yunan kaynakları ve özellikle Diophantos'u esas aldığı fikrini açık biçimde kanıtlayamadığı da belirtilir; Sezgin üçüncü bir kaynağın, Helenleştirilmiş Doğulu âlimlerin aktardığı çok kültürlü birikimin etkisine daha yatkındır (GAS V, 326).",
+      "sonraki_etki": "GAS, bu cebirsel hesap sisteminin sonraki İslam âlimlerine veya Batı'ya geçişini bu maddede ayrıntılı vermez. Yalnızca Woepcke'nin Fahrî tercümesinin varlığı ve Vogel'in belirsiz bir problemi Batı hesap kitaplarında izlemesi kaydedilir (GAS V, 328; VII, 408); bunun ötesinde etki zinciri belirtilmiyor.",
+      "gas": "GAS V, 177–178; 326–327"
+    },
+    {
+      "no": 4,
+      "baslik": "Bilinmeyenin kuvvetlerinin adlandırılması ve sonsuz kuvvet silsilesi",
+      "alt_baslik": "Mâl, ka'b ve birleşik adlarla kuvvetlerin düzenli üretimi; orantılar zinciri",
+      "alan": "Matematik (Cebir)",
+      "metin": "Cantor'un (I, 767–768) tespitini aktaran Sezgin'e göre Diophantos, bilinmeyenin 2. den 6.'ya kadarki kuvvetlerinin adlarını Yunanca dynamis ve kybos sözcüklerini birleştirerek oluşturmuştur. el-Kerecî çok benzer bir yol izler: mâl ile bilinmeyenin karesini, fakat bazen de herhangi bir büyüklüğü, ka'b ile küpünü anlatır; ardından düzenli olarak tekrarlanan birleştirmeyle mâl mâl, mâl ka'b, ka'b ka'b, mâl mâl ka'b, mâl ka'b ka'b, ka'b ka'b ka'b gibi adlarla bilinmeyenin sonsuza giden kuvvetlerini ifade eder (GAS V, 177–178). Cantor'a göre el-Kerecî küpün küpünün küpüne kadar ulaştıktan sonra kuvvetler silsilesinin sonsuza kadar uzatılabileceğine ve kuvvetlerin bir orantılar zinciri oluşturduğuna işaret eder; Juschkewitsch'in aktardığı biçimiyle bu zincir bugün 1 : x = x : x² = x² : x³ ... diye yazılırdı (GAS V, 326–327). Bu, adlandırmayı kapalı bir listeden çıkarıp yinelemeli bir kurala bağlayan bir yöntemdir.",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî'nin cebir kuralları; Cantor I, 767–768 ve Juschkewitsch 230 aktarımları (GAS V, 177–178; 326–327). Aktarılan terim dizisi, eserdeki kuvvet adlarının GAS'taki özetidir; yazma varağı gösterilmez ve dayanak ikincil kaynaktır.",
+      "onculler": "Yöntemin öncülü, kuvvetleri birleşik sözcüklerle adlandıran Diophantos'tur; GAS el-Kerecî'nin \"çok benzer bir yolu\" izlediğini söyler (GAS V, 177–178). Diophantos'un kuvvet adları 2. den 6.'ya kadardır; el-Kerecî'de ise kuvvetler sınırsız devam ettirilir. Hint ya da Süryani karşılığı GAS'ta gösterilmez.",
+      "ihtiyat_kaydi": "Sezgin bu bilgiyi Cantor ve Juschkewitsch'ten aktarır; mâl ve ka'b adlarının tarihsel gelişimine ilişkin ek bir kaynak tenkidi vermez. Orantılar zinciri el-Kerecî'nin kendi sözüyle değil, Juschkewitsch'in modern gösterimiyle sunulur; bu yüzden modern yazım, el-Kerecî'nin özgün terimlerinin birebir karşılığı olarak okunmamalıdır.",
+      "sonraki_etki": "GAS bu terminolojinin sonraki Arap cebir geleneğine ya da Latin dünyasına aktarımını bu maddede ayrıca anlatmıyor. Yalnızca Woepcke'nin Fahrî çevirisinin varlığı belirtilir (GAS V, 328); terminolojinin etkisi konusunda GAS'a dayanan başka bilgi yoktur.",
+      "gas": "GAS V, 177–178; 326–327"
+    },
+    {
+      "no": 5,
+      "baslik": "Kareler ve küplerin ardışık toplamı",
+      "alt_baslik": "Küplerin toplamı için geometrik-cebirsel kanıt",
+      "alan": "Matematik (Sayılar Kuramı)",
+      "metin": "GAS V, 42'de el-Kerecî'de karelerin ve küplerin ardışık toplama işlemlerinin görüldüğü, kendisinin de belirttiği üzere karelerin toplamı için bir kanıt bulmayı başaramadığı, küpleri toplama işlemini ise geometrik-cebirsel yoldan kanıtladığı kaydedilir. GAS V, 327'de aynı hüküm Juschkewitsch'ten alıntıyla yinelenir: el-Kerecî'nin kendi sözleriyle karelerin toplamı için bir kanıt bulması mümkün olmamış, küplerin toplamı için ise yalın ve zarif bir geometri-cebir kanıtı gösterilmiştir (Juschkewitsch, 230; krş. Cantor I, 768–769). Dolayısıyla bu katkının iki yüzü vardır: ardışık kare ve küp toplamlarının ele alınması ve küpler için verilen kanıtın yöntemi. Karelerde ise bir kanıtın bulunamadığını bizzat müellifin kabul etmesi, Sezgin'in aktardığı önemli bir ihtiyat kaydıdır. GAS kanıtın adımlarını ayrıntılandırmaz; kanıtın niteliğini \"yalın ve zarif\" olarak, yöntemin türünü ise geometri ile cebiri birleştiren bir yol olarak belirtir.",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî'ye ilişkin Juschkewitsch 230 ve Cantor I, 768–769 aktarımları (GAS V, 42; 327). Kanıtın adımları GAS'ta tarif edilmez; yalnızca niteliği ve türü bildirilir. Kanıtın kendisi yazma varağı gösterilerek aktarılmaz; dayanak ikincil literatürün özetidir ve Sezgin bunu kabul eder.",
+      "onculler": "GAS V, 165'te Nikomakhos'un aritmetiğinin Arap matematiğine etkisinin henüz incelenmediği ve el-Kerecî'nin geometrik dizilerin kombinasyonu ve toplanması öğretisi bakımından bu bağlamda anıldığı görülür; ancak cümle OCR'da yarım kalmıştır. Karelerin ve küplerin toplamı için Yunan ya da Hint bir öncül GAS'ta açıkça gösterilmiyor.",
+      "ihtiyat_kaydi": "Karelerin toplamı için kanıt bulunamadığı müellifin kendi itirafıdır ve GAS bunu açıkça kaydeder. Küp toplamının kanıtı Juschkewitsch'in değerlendirmesine dayanır; Sezgin kanıtı ayrıca yeniden kurmaz. GAS V, 165'teki Nikomakhos bağlantısı yarım kalmış bir cümleye dayandığından kesin bir hüküm için kullanılmamıştır.",
+      "sonraki_etki": "GAS bu kanıtların sonraki İslam âlimlerinde veya Batı'da devam ettirilmesi hakkında burada bilgi vermez. Matematiksel tümevarımın tarihindeki rolüne ilişkin Rashed makalesi (el-Kerecî ve es-Semev'el) yalnızca bibliyografik olarak anılır (GAS VII, 409); makalenin sonuçları aktarılmaz.",
+      "gas": "GAS V, 42; 327; VII, 409"
+    },
+    {
+      "no": 6,
+      "baslik": "İkinci dereceden denklemlerin çifte çözümü",
+      "alt_baslik": "x² + 21 = 10x için geometrik ve \"Diophantos tarzı\" çözüm",
+      "alan": "Matematik (Cebir)",
+      "metin": "Altı denklem tipinin çözüm kuralını ele alırken el-Kerecî, x² + 21 = 10x denklemi için çifte çözüme yer verir. Bunlardan biri geometrik tarzdadır; diğeri ise kendi ifadesiyle \"Diophantos tarzındadır\" ve karenin tamamlayıcısı üzerinden, yani bilinmeyenli ifadeyi tam kareye tamamlayan bir gösterimle yürür; metindeki OCR bozulması sayısal ayrıntıyı kesin okumaya elvermez. Denklemde bilinmeyen için iki farklı değer elde edilir (x₁ = 7, x₂ = 3); Cantor'a göre bu, el-Kerecî'nin ifadesine rağmen Diophantos tarafından bilinmiyordu (GAS V, 327). Böylece el-Kerecî'nin \"Diophantos tarzı\" dediği çözüm yolunun ve iki kökün elde edilmesinin Diophantos'ta bulunmadığı Cantor'un aktarımıyla anlaşılır. Çifte çözüm, altı denklem tipinin kurallarının sistematik biçimde ele alındığı bir bölümde verildiği için, el-Kerecî'nin cebiri çözüm kuralları düzeyinde öğrettiğini gösteren somut bir örnek olarak GAS'ta yer alır (GAS V, 327).",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî'nin denklem kuralları; Cantor I, 770–771 ve Juschkewitsch 230–231 (GAS V, 327). Denklemin sayısal ayrıntıları OCR nedeniyle kısmen bozuktur. Çözüm, kitaptaki altı denklem tipinin işlendiği bölümden alınmıştır; sayfa ve varak numarası GAS'ta verilmez.",
+      "onculler": "el-Kerecî çözümlerinden birini açıkça \"Diophantos tarzında\" diye niteler; fakat Cantor'a göre iki farklı kök değerinin elde edilmesi Diophantos'ta bilinmiyordu (GAS V, 327). Geometrik tarz için GAS bir öncül adı vermez. Hint ya da Süryani karşılığı da belirtilmiyor.",
+      "ihtiyat_kaydi": "Sezgin, \"Diophantos tarzı\" ifadesini ve Cantor'un bu konudaki itirazını yan yana verir; bunlar arasında hakemlik yapmaz. Metindeki denklemler OCR ile bozulmuştur (örneğin 52 = 39 + 5 benzeri yazılışlar); bu nedenle sayısal tamamlama ancak ana kaynaktan doğrulanabilir ve burada kesin bir formül iddia edilmez.",
+      "sonraki_etki": "GAS bu denklem çözümünün sonraki Arap cebircilerinde ya da Batı'da izini sürmez; yalnızca Woepcke'nin K. el-Fahrî çevirisinin 1853 tarihli basımını kaydeder (GAS V, 328). Çifte çözümün etkisi hakkında GAS'a dayanarak başka bir şey söylenemez.",
+      "gas": "GAS V, 327"
+    },
+    {
+      "no": 7,
+      "baslik": "x² + 10x = 39 denkleminin ardışık iki geometrik çözümü",
+      "alt_baslik": "Yunan kaynaklı olmayan geometrik gösterimler",
+      "alan": "Matematik (Cebir)",
+      "metin": "el-Kerecî, x² + 10x = 39 denkleminin çözümü için ardı ardına iki geometrik şekil verir. Cantor'a göre bu geometrik çözüm Yunan kaynaklı değildir (Cantor I, 770); daha dikkatli bir ifadeyle, bunlar en azından klasik dönemden bir Yunanlıya dayanmaz (Cantor I, 771; krş. Juschkewitsch, 230–231) (GAS V, 327). Böylece el-Kerecî'nin geometrik tarzı, klasik Yunan geometrik cebirinin basit bir tekrarı olarak görülmez. Sezgin'in bu bağlamda geliştirdiği genel çerçeve, Arap matematiğinin ortaya çıkışının yalnızca Yunan etkisiyle açıklanamayacağı, Babillilerden, Yunanlılardan, Hintlilerden, İranlılardan ve Süryanilerden alınan, aktarılan ve geliştirilen yazı ve öğretilerin üçüncü bir kaynak oluşturduğu yönündedir (GAS V, 326). Bu geometrik çözümün el-Kerecî'ye ait bir buluş olduğu GAS'ta kesin biçimde söylenmez; yalnızca iki geometrik gösterimin klasik Yunan kaynaklarında saptanamadığı belirtilir ve çözümün tarihsel kaynağı açık bırakılır.",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî; Cantor I, 770–771 ve Juschkewitsch 230–231 (GAS V, 327). Geometrik şekillerin kendisi GAS'ta tarif edilmez. Bu bilgi de K. el-Fahrî'nin denklem kurallarını anlatan bölümden alınmıştır; yazma varağı GAS'ta verilmez.",
+      "onculler": "Cantor, geometrik çözümü Yunan kaynaklı saymaz; en azından klasik dönemden bir Yunanlıya dayanmadığını belirtir. Sezgin'e göre Arap matematiğinin ortaya çıkışı, Babillilerden, Hintlilerden, İranlılardan ve Süryanilerden alınan malzemeyi içeren üçüncü bir kaynak olmadan açıklanamaz (GAS V, 326).",
+      "ihtiyat_kaydi": "Cantor'un görüşü kesin bir kanıta değil, Yunan eserlerinde bu çözümün saptanamamasına dayanır; Sezgin üçüncü bir kaynağa \"daha çok eğilimli\" olduğunu söyler, yani hüküm olasılık düzeyindedir. Hangi kaynağın etkili olduğu belirtilmez ve geometrik şekillerin ayrıntısı GAS'ta tarif edilmez, bu nedenle tarihsel köken açık bir sorudur.",
+      "sonraki_etki": "GAS, bu geometrik çözümlerin sonraki dönemlere aktarımı hakkında bilgi vermiyor. Yalnızca A. R. Amir-Moez'in İbn Ezra ve el-Kerecî yöntemlerini karşılaştıran bir makalesi bibliyografik olarak anılır (GAS V, 325); makalenin sonuçları GAS'ta aktarılmaz.",
+      "gas": "GAS V, 326–327"
+    },
+    {
+      "no": 8,
+      "baslik": "Üç terimli denklemlerin ikinci dereceye indirgenmesi",
+      "alt_baslik": "Üç öğeli denklem türleri ve çözüm nispeti",
+      "alan": "Matematik (Cebir)",
+      "metin": "GAS V, 327'de Cantor'un (I, 771) ve Juschkewitsch'in (231) ifadesine dayanarak, ikinci dereceden denklemlere geri götürülebilecek biçimde gösterilen ax^m + bx^n = c, ax^m + c = bx^n ve bx^n + c = ax^m türündeki üç öğeli denklemlerin çözümünün de muhtemelen el-Kerecî'ye ait olduğu kaydedilir; metindeki üs işaretleri OCR nedeniyle okunamadığından burada genel biçim gösterilmiştir. Buradaki fikir, bilinmeyenin kuvvetlerinden oluşan üç terimli bir denklemi ikinci dereceden bir denkleme geri götürmektir. Bu katkı, el-Kerecî'nin bilinmeyenin sınırsız kuvvetlerini adlandıran sistemiyle (GAS V, 177–178) konu bakımından bağlantılı görünür; ancak GAS aradaki bağı açıkça kurmaz. Cantor'a göre bu çözüm \"muhtemelen\" ona aittir; yani nispet kesin değil, ihtimal düzeyindedir. GAS bu denklemlerin çözümü için örnek vermez, çözümün hangi eserde yer aldığını da belirtmez; bilgi Cantor ve Juschkewitsch'e yapılan atıfla sınırlıdır.",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî; Cantor I, 771 ve Juschkewitsch 231 aktarımı (GAS V, 327). Denklemlerin üsleri OCR'da bozuk olduğundan genel biçim verilmiştir. Yazmalarda hangi varakta bulunduğu GAS'ta gösterilmez; yalnızca aktarım ve değerlendirme sayfaları bilinir.",
+      "onculler": "GAS bu denklem türleri için Yunan, Hint veya İran kökenli bir öncül göstermez. Cantor'un ifadesi, çözümün el-Kerecî'ye ait olabileceği yönündedir; bu da öncülün saptanamadığı anlamına gelir. Diophantos bağlantısı yalnızca genel bir çerçeve olarak anılır (GAS V, 327).",
+      "ihtiyat_kaydi": "Nispet açıkça \"muhtemelen\" kaydıyla yapılmıştır. Sezgin denklem biçimlerini yazmadaki özgün formülasyon olarak göstermez; OCR kaybı yüzünden üslerin kesin okunuşu ancak Cantor veya Juschkewitsch'ten doğrulanabilir. Çözüm yönteminin ayrıntısı GAS'ta verilmez, dolayısıyla burada kesin bir yöntem betimi yapılmamıştır.",
+      "sonraki_etki": "GAS bu denklem çözümlerinin sonraki Arap cebircilerine ya da Batı'ya aktarılışına dair bir kayıt vermiyor. Bu yüzden etki alanı hakkında yorum yapılmamıştır ve konu, el-Kerecî'nin cebir kitaplarındaki diğer denklem kurallarıyla birlikte değerlendirilmelidir.",
+      "gas": "GAS V, 327"
+    },
+    {
+      "no": 9,
+      "baslik": "Belirsiz denklemlerin çözümünde Diophantos'u aşan yöntemler",
+      "alt_baslik": "Sayı kuramı ve belirsiz analiz",
+      "alan": "Matematik (Sayılar Kuramı)",
+      "metin": "GAS V, 42'de, Diophantos'un Aritmetika'sının muhtemelen ancak 3./9. yüzyılın sonlarına doğru Arapçaya tercüme edildiği, etkisinin belli bir süre sonra kendini gösterdiği ve belirgin izlere el-Kerecî'de rastlandığı belirtilir. Sezgin, el-Kerecî'nin kitabında bunun çok ötesine geçildiğini kaydeder: belirsiz denklemlerin çözümüne ilişkin çok sayıda yöntem arasında Diophantos'un bazılarını bilmediği anlaşılmakta, bunları daha sonra el-Kerecî'de görmekteyiz. K. el-Fahrî'nin ilk makalesi hem belirli hem belirsiz denklemlerin çözümünü içerir (GAS V, 177). Bu iki ifade birlikte okunduğunda, el-Kerecî'nin belirsiz analizde Diophantos'tan öğrenen ama onu aşan bir konumda gösterildiği anlaşılır. Vogel'in, el-Kerecî'nin belirsiz bir probleminin Batı hesap kitaplarında yer aldığını inceleyen makalesi de bu alandaki sonraki bilgi akışına işaret eder (GAS VII, 408). GAS, belirsiz denklem yöntemlerinin neler olduğunu bu maddede tek tek göstermez; yalnızca yöntem çeşitliliği ve Diophantos'a göre fazlalığı vurgulanır.",
+      "dayanak_turu": "Neşir / İkincil Literatür",
+      "dayanak": "K. el-Fahrî'nin ilk makalesi; Sezgin'in genel değerlendirmesi (GAS V, 42; 177); Vogel makalesi (GAS VII, 408). Yöntemlerin tek tek içeriği GAS'ta sıralanmaz. Yöntemlerin kendisi yazma varağı verilerek tek tek sıralanmaz; dayanak bu nedenle genel bir değerlendirmedir.",
+      "onculler": "Öncül Diophantos'un Aritmetika'sıdır; GAS V, 42'ye göre onun muhtemelen 3./9. yüzyılın sonlarında Arapçaya çevrilmesinden sonra etkisi görülür. Ancak el-Kerecî'de, Diophantos'un bilmediği anlaşılan çözüm yöntemleri bulunur; bunların ayrıntıları GAS'ta sıralanmaz ve başka bir öncül de gösterilmez.",
+      "ihtiyat_kaydi": "Sezgin yöntemlerin tek tek tespitini yapmaz; \"anlaşılan\" kaydıyla genel bir değerlendirme sunar. Diophantos'un bu yöntemleri bilmediği hükmü Cantor'un ve Sezgin'in çıkarımıdır ve GAS bunu yazmalar üzerinde ayrıca doğrulamaz. Vogel makalesinin içeriği de GAS'ta açılmadığından, Batı'daki izleri hakkında hüküm kurulmamıştır.",
+      "sonraki_etki": "GAS VII, 408'e göre Vogel, el-Kerecî'nin belirsiz bir probleminin Batı hesap kitaplarında yer aldığını incelemiştir (Sudhoffs Archiv 61/1977/66–74). Makalenin ayrıntısı GAS'ta verilmez; İslam sonrası zincir de anlatılmıyor.",
+      "gas": "GAS V, 42; 177; VII, 408"
+    },
+    {
+      "no": 10,
+      "baslik": "Cebirsel hesap öğretisi ve problem derlemesi olarak K. el-Fahrî",
+      "alt_baslik": "İki makalelik cebir kitabının yapısı ve kaynak tartışması",
+      "alan": "Matematik (Cebir)",
+      "metin": "K. el-Fahrî, Büveyhî Bahâüddevle'nin veziri Fahrülmülk'e (ö. 407/1016) ithaf edilmiştir (GAS V, 325). İki makaleden oluşur: ilki cebirsel hesaplama öğretisini ve hem belirli hem belirsiz denklemlerin çözümünü içerir, ikincisi ise Diophantos'un geniş kapsamlı biçimde kullandığı türden problemlerin derlemesidir (GAS V, 177). Cantor'a göre el-Kerecî'nin iki yazısı, K. el-Kâfî ve K. el-Fahrî, arasından özellikle ikincisi onun önemi bakımından karakteristiktir (GAS V, 326). Sezgin, Cantor'un Yunan kaynaklara dayanma görüşünü ve Juschkewitsch'in Hint ve Yunan kaynaklı çok sayıda öğenin yanında eski geleneklerin ya da bilimin geleneksel öğesi hâline gelmiş görüşlerin de bulunduğu yönündeki değerlendirmesini aktarır (GAS V, 326, dn. 1). K. el-Fahrî'nin Köprülü, Laleli, Esat, Bursa, Paris, Kahire, Bağdat ve Tunus'ta yazmaları kayıtlıdır; Woepcke 1853'te kitabın bir bölümünü Fransızcaya çevirmiş, bir Farsça özeti de Kurbânî'de yayımlanmıştır (GAS V, 328).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "K. el-Fahrî yazmaları: Köprülü 950, Laleli 2714/2, Esat 3157, Bursa Haraççı 1169/2, Paris 2459, Kahire Dâr riyâd. 23, Bağdat Evkāf 5440, Tunis Ahmediyye 5464; Woepcke çevirisi (GAS V, 328).",
+      "onculler": "GAS, kitabın ikinci makalesini Diophantos'un kullandığı tür problemlerle ilişkilendirir ve Cantor'a göre ilk makalede de Diophantos'un ötesine geçen şeylerin bulunduğunu söyler (GAS V, 177). Ebü'l-Vefâʾ ile ortak olarak ağırlıklı Yunanca kaynaklara dayanma ve Hint öğretisine az yer verme ise el-Kerecî'nin yazılarının karakteristik özelliği olarak görülür (GAS V, 325–326).",
+      "ihtiyat_kaydi": "Cantor'un Yunan kaynakları ve özellikle Diophantos'u esas alma görüşünü Cantor'un kendisi de açık biçimde kanıtlayamamıştır; Sezgin üçüncü bir kaynak etkisine daha yatkındır (GAS V, 326). Cantor'un teolojik tartışmalar hipotezini Juschkewitsch dayanaksız bulur. Vernet–Catalá makalesi ise Sezgin tarafından değerlendirilmemiştir (GAS V, 325).",
+      "sonraki_etki": "Woepcke'nin Fahrî çevirisi (Paris 1853) ve Farsça bir özeti (Kurbânî, 284–310) kayda geçmiştir (GAS V, 328). Batı'ya dair ayrıca Vogel'in Batı hesap kitaplarındaki belirsiz problem makalesi anılır (GAS VII, 408); sonraki İslam âlimlerine etkisi GAS'ta ayrıntılandırılmıyor.",
+      "gas": "GAS V, 177; 325–326; 328; VII, 408"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Bilinmeyenin kuvvetleri",
+      "oncul": "Diophantos: 2. den 6. kuvvete kadar, dynamis/kybos birleşimleriyle",
+      "katki": "Mâl ve ka'b birleşimleriyle sonsuza uzayan kuvvet adlandırması ve orantılar zinciri",
+      "modern": "1 : x = x : x² = x² : x³ ... (Juschkewitsch'in modern gösterimi)",
+      "gas": "GAS V, 177–178; 326–327"
+    },
+    {
+      "konu": "Genel büyüklüklerle hesap",
+      "oncul": "Diophantos hesabın bilindiğini varsayar",
+      "katki": "Kuvvet paydalı kesirler ve irrasyonellikleri de öğretici biçimde ele alır",
+      "modern": "Cebirsel ifadelerle sistemli hesap (Cantor'un değerlendirmesi)",
+      "gas": "GAS V, 177–178"
+    },
+    {
+      "konu": "Belirsiz denklemler",
+      "oncul": "Diophantos'un Aritmetika'sı",
+      "katki": "Diophantos'un bilmediği anlaşılan çözüm yöntemleri",
+      "modern": "Belirsiz analiz (Vogel: Batı hesap kitaplarında)",
+      "gas": "GAS V, 42; VII, 408"
+    },
+    {
+      "konu": "İkinci dereceden denklemler",
+      "oncul": "Diophantos tarzı çözüm",
+      "katki": "x² + 21 = 10x için iki kök; x² + 10x = 39 için Yunan kaynaklı olmayan geometrik çözüm",
+      "modern": "İkinci dereceden denklemin iki kökü",
+      "gas": "GAS V, 327"
+    },
+    {
+      "konu": "Sağlama",
+      "oncul": "On birli sağlama (daha önce bilinen)",
+      "katki": "Dokuzlu sağlamanın, belki de on birli sağlamanın kullanımı",
+      "modern": "Modüler sağlama",
+      "gas": "GAS V, 42; 326"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "diophantos",
+      "ad": "Diophantos",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Cebir",
+      "ozet": "el-Kerecî, K. el-Fahrî'de Diophantos'un Aritmetika'sından yararlandığını gizlemez; kuvvetlerin adlandırmasında çok benzer bir yol izler, fakat birçok noktada onu aşar.",
+      "gas": "GAS V, 177–178; 327"
+    },
+    {
+      "hedef": "nikomakhos",
+      "ad": "Nikomakhos",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Aritmetik",
+      "ozet": "Nikomakhos'un aritmetiğinin Arap matematiğine etkisi henüz incelenmemiştir; el-Kerecî'nin geometrik dizilerin kombinasyonu ve toplanması öğretisi bağlamında anılır, cümle OCR'da yarım kalmıştır.",
+      "gas": "GAS V, 165"
+    },
+    {
+      "hedef": "ebul-vefa-el-buzcani",
+      "ad": "Ebü'l-Vefâʾ el-Bûzecânî",
+      "tur": "Çağdaş",
+      "kategori": "islam-etki",
+      "alan": "Matematik",
+      "ozet": "İkisinin yazıları da ağırlıklı olarak Yunanca kaynaklara dayanır ve Hint öğretisine az yer verir; el-Kerecî dördüncü kuvvetin formülünü, Ebü'l-Vefâʾ yedinci dereceye kadar kök hesaplarını bilir.",
+      "gas": "GAS V, 43; 325–326"
+    },
+    {
+      "hedef": "fahrulmulk",
+      "ad": "Fahrülmülk (ö. 407/1016)",
+      "tur": "Hami",
+      "kategori": "aile-ogrenci",
+      "alan": "Cebir",
+      "ozet": "el-Fahrî, Büveyhî Bahâüddevle'nin veziri Fahrülmülk'e ithaf edilmiştir; İbn Ḫallikân'da bu ad Fahrülmülk Muḥammed b. ʿAlî ile ilişkilendirilir.",
+      "gas": "GAS V, 325"
+    },
+    {
+      "hedef": "es-sakkak-el-bagdadi",
+      "ad": "Ebû ʿAbdullâh el-Ḥüseyn b. Aḥmed eş-Şakkâk el-Bağdâdî",
+      "tur": "Şârih",
+      "kategori": "islam-etki",
+      "alan": "Hesap",
+      "ozet": "el-Kâfî'nin şerhini yazmıştır (ö. 511/1117).",
+      "gas": "GAS V, 328"
+    },
+    {
+      "hedef": "es-sehrezuri",
+      "ad": "Muḥammed b. ʿAlî eş-Şeh(re?)zûrî",
+      "tur": "Şârih",
+      "kategori": "islam-etki",
+      "alan": "Hesap",
+      "ozet": "el-Kâfî'nin şerhini yazmıştır (h. 5. ya da 6. yy.).",
+      "gas": "GAS V, 328"
+    },
+    {
+      "hedef": "es-semevel",
+      "ad": "es-Semevʾel",
+      "tur": "Takipçi",
+      "kategori": "islam-etki",
+      "alan": "Matematik",
+      "ozet": "Rashed'in matematiksel tümevarımın tarihindeki rol üzerine makalesi el-Kerecî ile es-Semevʾel'i birlikte ele alır; GAS yalnızca makale künyesini verir.",
+      "gas": "GAS VII, 409"
+    },
+    {
+      "hedef": "fr-woepcke",
+      "ad": "Fr. Woepcke",
+      "tur": "Mütercim",
+      "kategori": "bati",
+      "alan": "Cebir",
+      "ozet": "K. el-Fahrî'nin bir bölümünü Fransızcaya çevirmiş ve belirsiz cebir üzerine bir inceleme eklemiştir (Paris 1853).",
+      "gas": "GAS V, 328"
+    },
+    {
+      "hedef": "a-hochheim",
+      "ad": "A. Hochheim",
+      "tur": "Mütercim",
+      "kategori": "bati",
+      "alan": "Hesap",
+      "ozet": "el-Kâfî'nin tercümesini yapmıştır (Halle 1878–1880).",
+      "gas": "GAS V, 328"
+    },
+    {
+      "hedef": "fr-bruin",
+      "ad": "Fr. Bruin",
+      "tur": "Neşreden",
+      "kategori": "bati",
+      "alan": "Ölçme",
+      "ozet": "İnbâtü'l-miyâhi'l-hafiyye'nin 26–30. bölümlerini İngilizce neşretmiştir (Beyrut 1970).",
+      "gas": "GAS V, 328"
+    },
+    {
+      "hedef": "k-vogel",
+      "ad": "K. Vogel",
+      "tur": "Araştırmacı",
+      "kategori": "bati",
+      "alan": "Belirsiz denklemler",
+      "ozet": "el-Kerecî'nin belirsiz bir probleminin Batı hesap kitaplarında yer aldığını incelemiştir.",
+      "gas": "GAS VII, 408"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-Kâfî fi'l-hisâb",
+      "alan": "Matematik (Hesap)",
+      "statu": "Mevcut",
+      "ozet": "Hesap sanatı hakkında kitap. Cantor'un el-Kerecî'nin en sık incelenen iki yazısı arasında andığı eserdir (GAS V, 326). Başlık OCR'da \"el-Kâ…ʿl-ḥisâb\" olarak kesilmiştir. Şerhleri ayrı kayıtlarda verilmiştir.",
+      "nushalar": [
+        "İstanbul, Saray, III. Ahmet 3135/1 (vr. 1–68a, h. 7. yy., Krause 473)",
+        "İstanbul, Saray, III. Ahmet 3464/16 (vr. 243b–263b, h. 689, Krause 473)",
+        "İstanbul, Fatih 3439/21 (vr. 162b–179a, h. 587, Krause 473)",
+        "İstanbul, Damat İbrahim 855 (88 vr., h. 8. yy., Krause 473)",
+        "Gotha 1474 (69 vr., h. 1167)",
+        "Kahire, Sbath 111 (110 vr., h. 608; Sbath kat. I, 63)",
+        "Medine, ʿArif Hikmet, hisâb 20 (86 vr., h. 602; Dâniş Pejûh, Neşriyye V, 554)",
+        "İskenderiye, Belediye, fünûn mütenevvia 21 (h. 1035)"
+      ],
+      "nesir_tercume": "A. Hochheim tercümesi, Halle 1878–1880. Nşr. Aḥmed Saʿîdân, ʿİlmü'l-hisâbi'l-ʿarabî, Amman 1971, s. 368–466. Bkz. Eklemeler, GAS V, 403 (GAS metninin kendi göndermesi).",
+      "gas": "GAS V, 327–328"
+    },
+    {
+      "no": 2,
+      "ad": "el-Kâfî fi'l-hisâb'ın Şakkâk şerhi",
+      "alan": "Matematik (Hesap)",
+      "statu": "Mevcut",
+      "ozet": "Ebû ʿAbdullâh el-Ḥüseyn b. Aḥmed b. ʿAlî eş-Şakkâk el-Bağdâdî'nin (ö. 511/1117) el-Kâfî şerhi; el-Kerecî'nin değil, şârihin eseridir ve el-Kâfî'nin etkisini gösteren kayıt olarak buraya alınmıştır.",
+      "nushalar": [
+        "İstanbul, Saray, III. Ahmet 3155/2 (vr. 69b–182b, Krause 516)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328"
+    },
+    {
+      "no": 3,
+      "ad": "el-Kâfî fi'l-hisâb'ın eş-Şehrezûrî şerhi",
+      "alan": "Matematik (Hesap)",
+      "statu": "Mevcut",
+      "ozet": "Muḥammed b. ʿAlî b. el-Ḥasan b. Aḥmed eş-Şeh(re?)zûrî'nin (h. 5. ya da 6. yy.'da yaşadı) şerhi; şârihe ait olup el-Kâfî'nin etkisini gösteren kayıt olarak buraya alınmıştır.",
+      "nushalar": [
+        "İstanbul, Yeni Cami 801 (250 vr., h. 591, Krause 518)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328"
+    },
+    {
+      "no": 4,
+      "ad": "el-Fahrî fî (sınâʿat) el-cebr ve'l-mukābele",
+      "alan": "Matematik (Cebir)",
+      "statu": "Mevcut",
+      "ozet": "Cebir üzerine kitap; Büveyhî Bahâüddevle'nin veziri Fahrülmülk'e (ö. 407/1016) ithaf edilmiştir. İki makaledir: birincisi cebirsel hesaplama öğretisi ile belirli ve belirsiz denklemlerin çözümü, ikincisi Diophantos tarzı problemlerin derlemesidir (GAS V, 177; 325).",
+      "nushalar": [
+        "İstanbul, Köprülü 950 (131 vr., h. 8. yy., Krause 473)",
+        "İstanbul, Laleli 2714/2 (vr. 30b–113a, h. 9. yy.)",
+        "İstanbul, Esat 3157 (100 vr., h. 10. yy.)",
+        "Bursa, Haraççı 1169/2 (vr. 63a–160b, h. 638; Ritter, Oriens 3/1950/106)",
+        "Paris 2459 (108 vr., h. 8. yy.; Vajda 325)",
+        "Kahire, Dâr, riyâd. 23 (h. 1111; kat. V', 213)",
+        "Bağdat, Evkāf 5440 (derleme bir kitapta; kat. no. 3535)",
+        "Tunus, Ahmediyye 5464 (takriben 150 vr., h. 629)"
+      ],
+      "nesir_tercume": "Fr. Woepcke, Extrait du Fakhri, traité d'algèbre par Abou Bekr ... précédé d'un mémoire sur l'algèbre indéterminée chez les Arabes, Paris 1853; Farsça bir özeti Kurbânî, 284–310. Bkz. ayrıca K. Vogel, Sudhoffs Archiv 61/1977/66–74 (GAS VII, 408).",
+      "gas": "GAS V, 328; VII, 408",
+      "alternatif_ad": "el-Fahrî; Fakhri"
+    },
+    {
+      "no": 5,
+      "ad": "el-Bedîʿ fi'l-hisâb",
+      "alan": "Matematik (Hesap)",
+      "statu": "Mevcut",
+      "ozet": "Hesap kitabı. GAS'ta içerik özeti verilmez; Enbûbe neşrinde başka başlıkların da zikredildiği kaydedilir.",
+      "nushalar": [
+        "Vatikan, Barb. 36 (vr. 3–130, h. 591; Levi della Vida I, 242; RSO 14/1934/254–262)"
+      ],
+      "nesir_tercume": "Nşr. ʿA. Enbûbe, Beyrut 1964.",
+      "gas": "GAS V, 328"
+    },
+    {
+      "no": 6,
+      "ad": "ʿİlel/ʿİllet (OCR: ʿTelü'l-cebr ve'l-mukābele)",
+      "alan": "Matematik (Cebir)",
+      "statu": "Mevcut",
+      "ozet": "Cebir ve mukābele konulu risale. Başlığın ilk sözcüğü OCR'da bozuktur (\"ʿTelü'l-\"). GAS VII, 409'a göre Hüsrev Paşa'daki başlıksız kitap (no. 7) bu eserle aynıdır.",
+      "nushalar": [
+        "Ankara, Saib 5311/6 (vr. 64a–72b, h. 7. yy.)",
+        "Diyarbakır, A. 2213 (vr. 64–70a, h. 726)",
+        "Oxford, Seld. 3234,22/3 (12 vr., h. 639; Levi della Vida, RSO 14/1934/263–264)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328; VII, 409"
+    },
+    {
+      "no": 7,
+      "ad": "K. el-Eczâr (nışfi'l-eczâr)",
+      "alan": "Matematik (Hesap)",
+      "statu": "Mevcut",
+      "ozet": "Başlığı GAS'ta bu biçimde verilir; içerik özeti yoktur.",
+      "nushalar": [
+        "Bursa, Haraççı 1169/3 (vr. 160b–161a, h. 638; Ritter, Oriens 3/1950/106)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328"
+    },
+    {
+      "no": 8,
+      "ad": "el-Mesâʾil ve'l-ecvibe fi'l-hisâb",
+      "alan": "Matematik (Hesap)",
+      "statu": "Reddedilen",
+      "ozet": "GAS VII, 408'de bu kaydın silinmesi gerektiği, Paris 4441 yazmasının (42a) el-Kerecî'nin bir kitabından alıntı olduğu bildirilir. GAS V, 328'deki ilk nispet bu nedenle düzeltilmiştir.",
+      "nushalar": [
+        "Paris 4441 (vr. 42a–66b, h. 979; Vajda 465) — GAS V, 328'deki özgün kayıt; sonradan düzeltildi"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328; VII, 408"
+    },
+    {
+      "no": 9,
+      "ad": "Köklerin ikiye bölünmesi hakkında kitap",
+      "alan": "Matematik (Cebir)",
+      "statu": "Mevcut",
+      "ozet": "GAS V, 328'de no. 5 ile aynı olmadığı belirtilir; GAS VII, 408–409'da ise Hüsrev Paşa'daki bu başlıksız kitabın no. 4 (ʿİlel/ʿTelü'l-cebr ve'l-mukābele) ile aynı olduğu bildirilir.",
+      "nushalar": [
+        "İstanbul, Hüsrev Paşa 257/7 (vr. 23b–32a, h. 12. yy.)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328; VII, 408–409"
+    },
+    {
+      "no": 10,
+      "ad": "K. fî Hisâbi'l-Hind",
+      "alan": "Matematik (Hesap)",
+      "statu": "Kayıp",
+      "ozet": "Müellifin kendisi tarafından K. el-Bedîʿ'de zikredilir (Levi della Vida, RSO 14/1934/262); nüsha bildirilmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328"
+    },
+    {
+      "no": 11,
+      "ad": "İnbâtü'l-miyâhi'l-hafiyye",
+      "alan": "Coğrafya / Jeoloji / Mühendislik",
+      "statu": "Mevcut",
+      "ozet": "\"Gizli akarsuların ortaya çıkartılması\"; GAS V, 325'te fizik-jeoloji içerikli yazı olarak anılır. İçerik özeti GAS'ta verilmez; Bruin'in İngilizce neşri 26–30. bölümleri (ölçme ve ölçme aletleri) kapsar.",
+      "nushalar": [
+        "Haydarabat, Aşaf. I, 197, riyâd. 128 (40 vr., h. 1033)",
+        "Bankipore 2468/32 (vr. 169–188, h. 631; kat. XII, 81–84; Fihr. maht. III, I11, 20)"
+      ],
+      "nesir_tercume": "Basım Haydarabat h. 1359; Fr. Bruin, Surveying and Surveying Instruments being Chapters 26, 27, 28, 29 and 30 of the Book On Finding Hidden Water by Abu Bakr Muhammad al-Karaji (1029 A.D.), İngilizce neşir, Beyrut 1970 (hektografisi çıkarılmış).",
+      "gas": "GAS V, 325; 328"
+    },
+    {
+      "no": 12,
+      "ad": "K. ʿUkûdi'l-ebniye",
+      "alan": "Mimari / Mühendislik",
+      "statu": "Kayıp",
+      "ozet": "\"Temeller ve yapılar hakkında\"; yalnızca İbnü'l-Ekfânî (ö. 749/1348), Ṭâşköprîzâde ve Ḳalḳaşendî tarafından zikredilir (İrşâdü'l-kāşıd, Beyrut 1322, s. 108; Miftâhu's-saʿâde I, 312; Ṣubḥu'l-aʿşâ I, 475; Enbûbe 80–82). Nüsha bildirilmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 328–329"
+    },
+    {
+      "no": 13,
+      "ad": "R. fi'l-Hatâeyn / Lümʿa fî hisâbi'l-hatâeyn",
+      "alan": "Matematik (Hesap)",
+      "statu": "Mevcut",
+      "ozet": "Çift yanlış yaklaşımı hakkında risale. GAS V, 329'a göre Tahran, Meclis 6430'daki derleme kitapta daha önce mevcuttu, şimdi aradan düşüp çıkmıştır; GAS VII, 409'da Diyarbakır nüshası eklenmiştir.",
+      "nushalar": [
+        "Diyarbakır, İl Halk 2213/6 (vr. 70a–71b, h. 726)",
+        "Tahran, Meclis 6430 (derleme kitapta; sonradan kayıp)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 329; VII, 409",
+      "alternatif_ad": "Lümʿa fî hisâbi'l-hatâeyn"
+    },
+    {
+      "no": 14,
+      "ad": "K. el-Muhît fi'l-hisâb",
+      "alan": "Matematik (Hesap)",
+      "statu": "Şüpheli",
+      "ozet": "GAS VII, 409'a göre Buhara'da bir K. el-Muhît fi'l-hisâb'ın günümüze ulaştığı belirtilir (M. Ebrarova). Eserin el-Kerecî'ye nispeti GAS'ta yalnızca dizin düzeyindedir ve ayrıntı verilmez.",
+      "nushalar": [
+        "Buhara, Oblastnaya Biblioteka 24 (208 vr., h. 9. yy.)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS VII, 409"
+    },
+    {
+      "no": 15,
+      "ad": "Leningrad'daki başlıksız hesap kitabı (Beljaev'e göre K. el-Kâfî)",
+      "alan": "Matematik (Hesap)",
+      "statu": "Şüpheli",
+      "ozet": "Beljaev tarafından K. el-Kâfî olduğu teşhis edilen başlıksız kitap; GAS'a göre el-Kerecî'nin günümüze ulaşan kitaplarından farklılık gösterir. Nispet şüphelidir.",
+      "nushalar": [
+        "Leningrad, As. Mus., B 2139 (vr. 140a–201, h. 11. yy.; Beljaev, Bucharskoj kollekcija Nr. 863)"
+      ],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS VII, 409"
+    },
+    {
+      "no": 16,
+      "ad": "R. fi'l-İstikrâʾ",
+      "alan": "Matematik",
+      "statu": "Kayıp",
+      "ozet": "Enbûbe tarafından K. el-Bedîʿ'in neşri sırasında zikredilen başlık; nüsha ve içerik GAS'ta bildirilmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 329"
+    },
+    {
+      "no": 17,
+      "ad": "K. Nevâdiri'l-eşkâl",
+      "alan": "Matematik (Geometri)",
+      "statu": "Kayıp",
+      "ozet": "Enbûbe tarafından zikredilen başlık; nüsha ve içerik GAS'ta bildirilmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 329"
+    },
+    {
+      "no": 18,
+      "ad": "K. ed-Devr ve'l-veşâyâ",
+      "alan": "Matematik",
+      "statu": "Kayıp",
+      "ozet": "Enbûbe tarafından zikredilen başlık; nüsha ve içerik GAS'ta bildirilmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 329"
+    },
+    {
+      "no": 19,
+      "ad": "el-Müdhal fî ilmi'n-nücûm",
+      "alan": "Astronomi",
+      "statu": "Kayıp",
+      "ozet": "Enbûbe tarafından zikredilen başlık; nüsha ve içerik GAS'ta bildirilmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta belirtilmiyor.",
+      "gas": "GAS V, 329"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 10,
+      "kutuphaneler": "Saray (III. Ahmet), Fatih, Damat İbrahim, Köprülü, Laleli, Esat, Yeni Cami, Hüsrev Paşa"
+    },
+    {
+      "sehir": "Bursa",
+      "ulke": "Türkiye",
+      "sayi": 2,
+      "kutuphaneler": "Haraççı"
+    },
+    {
+      "sehir": "Ankara",
+      "ulke": "Türkiye",
+      "sayi": 1,
+      "kutuphaneler": "Saib"
+    },
+    {
+      "sehir": "Diyarbakır",
+      "ulke": "Türkiye",
+      "sayi": 3,
+      "kutuphaneler": "A. 2213, İl Halk 2213/6 (Diyarbakır'da iki kayıt)"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "Suudi Arabistan",
+      "sayi": 1,
+      "kutuphaneler": "ʿArif Hikmet"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 2,
+      "kutuphaneler": "Sbath, Dâr (riyâd. 23)"
+    },
+    {
+      "sehir": "İskenderiye",
+      "ulke": "Mısır",
+      "sayi": 1,
+      "kutuphaneler": "Belediye"
+    },
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 1,
+      "kutuphaneler": "Evkāf"
+    },
+    {
+      "sehir": "Tunus",
+      "ulke": "Tunus",
+      "sayi": 1,
+      "kutuphaneler": "Ahmediyye"
+    },
+    {
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "sayi": 2,
+      "kutuphaneler": "Paris 2459, 4441"
+    },
+    {
+      "sehir": "Gotha",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Gotha 1474"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "Seld. 3234"
+    },
+    {
+      "sehir": "Vatikan",
+      "ulke": "Vatikan",
+      "sayi": 1,
+      "kutuphaneler": "Barb. 36"
+    },
+    {
+      "sehir": "Haydarabat",
+      "ulke": "Hindistan",
+      "sayi": 1,
+      "kutuphaneler": "Aşaf. I, 197"
+    },
+    {
+      "sehir": "Bankipore",
+      "ulke": "Hindistan",
+      "sayi": 1,
+      "kutuphaneler": "Bankipore 2468/32"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 1,
+      "kutuphaneler": "Meclis 6430 (sonradan kayıp)"
+    },
+    {
+      "sehir": "Buhara",
+      "ulke": "Özbekistan",
+      "sayi": 1,
+      "kutuphaneler": "Oblastnaya Biblioteka 24 (nispet şüpheli)"
+    },
+    {
+      "sehir": "Leningrad",
+      "ulke": "Rusya",
+      "sayi": 1,
+      "kutuphaneler": "As. Mus. B 2139 (nispet şüpheli)"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbn Ḫallikân, Vefeyât II, 86",
+        "nitelik": "Biyografi",
+        "bilgi": "Fahrülmülk Muḥammed b. ʿAlî ile bağlantılı olarak anılır.",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "İbnü'l-ʿİmâd, Şeẕerât III, 186",
+        "nitelik": "Biyografi",
+        "bilgi": "Kısa biyografik kayıt.",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "İbnü'l-Ekfânî, İrşâdü'l-kāşıd, s. 108",
+        "nitelik": "Bilimler sınıflaması",
+        "bilgi": "K. ʿUkûdi'l-ebniye'yi zikreder.",
+        "gas": "GAS V, 328–329"
+      },
+      {
+        "eser": "Ṭâşköprîzâde, Miftâhu's-saʿâde I, 312",
+        "nitelik": "Bilimler sınıflaması",
+        "bilgi": "K. ʿUkûdi'l-ebniye'yi zikreder.",
+        "gas": "GAS V, 329"
+      },
+      {
+        "eser": "Ḳalḳaşendî, Ṣubḥu'l-aʿşâ I, 475",
+        "nitelik": "Ansiklopedi",
+        "bilgi": "K. ʿUkûdi'l-ebniye'yi zikreder.",
+        "gas": "GAS V, 329"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Hochheim, el-Kâfî tercümesi, Halle 1878–1880",
+        "dil": "Almanca",
+        "bilgi": "el-Kâfî'nin tercümesi.",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "Aḥmed Saʿîdân, ʿİlmü'l-hisâbi'l-ʿarabî, Amman 1971, s. 368–466",
+        "dil": "Arapça",
+        "bilgi": "el-Kâfî neşri.",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "Woepcke, Extrait du Fakhri, Paris 1853",
+        "dil": "Fransızca",
+        "bilgi": "el-Fahrî'nin tercümesi ve belirsiz cebir üzerine inceleme.",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "Kurbânî, s. 284–310",
+        "dil": "Farsça",
+        "bilgi": "el-Fahrî'nin Farsça özeti.",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "ʿA. Enbûbe, el-Bedîʿ fi'l-hisâb, Beyrut 1964",
+        "dil": "Arapça",
+        "bilgi": "el-Bedîʿ neşri.",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "İnbâtü'l-miyâhi'l-hafiyye, Haydarabat h. 1359",
+        "dil": "Arapça",
+        "bilgi": "Basım.",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "Fr. Bruin, Surveying and Surveying Instruments, Beyrut 1970",
+        "dil": "İngilizce",
+        "bilgi": "26–30. bölümlerin neşri (hektografisi çıkarılmış).",
+        "gas": "GAS V, 328"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "Cantor I, 762 vd., 798, 808, 906",
+        "nitelik": "Monografi",
+        "konu": "el-Kerecî değerlendirmesi",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "Levi della Vida, Due nuove opere del matematico al-Kargi (al-Karhi), RSO 14/1933/249–264",
+        "nitelik": "Makale",
+        "konu": "Yeni iki eser",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "Juschkewitsch, s. 196, 203, 228–232, 234, 248, 250, 256, 273",
+        "nitelik": "Monografi",
+        "konu": "Arap matematiği içinde el-Kerecî",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "A. R. Amir-Moez, Scripta mathematica 23/1957/173–178",
+        "nitelik": "Makale",
+        "konu": "İbn Ezra ve el-Kerecî yöntemleri karşılaştırması",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "ʿÂ. Enbûbe, el-Kerecî, ed-Dirâsâtü'l-edebiyye 2–3/1959/73–105",
+        "nitelik": "Makale",
+        "konu": "el-Kerecî",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "Kurbânî, s. 269–283",
+        "nitelik": "İnceleme",
+        "konu": "el-Kerecî",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "J. Vernet, A. Catalá, Al-Karaýi, Andalus 35/1970/69–91",
+        "nitelik": "Makale",
+        "konu": "Sezgin tarafından değerlendirilmemiştir",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "K. Vogel, Sudhoffs Archiv 61/1977/66–74",
+        "nitelik": "Makale",
+        "konu": "Belirsiz problem, Batı hesap kitapları",
+        "gas": "GAS VII, 408"
+      },
+      {
+        "eser": "R. Rashed, Archive for History of Exact Sciences 9/1972/1–21",
+        "nitelik": "Makale",
+        "konu": "Matematiksel tümevarım",
+        "gas": "GAS VII, 409"
+      },
+      {
+        "eser": "M. Ebrarova, Matematika na srednevekovom vostoke, Taşkent 1978, s. 104",
+        "nitelik": "Makale",
+        "konu": "Buhara'daki K. el-Muhît",
+        "gas": "GAS VII, 409"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Krause, s. 473, 516, 518",
+        "nitelik": "Yazma Kataloğu",
+        "kapsam": "İstanbul yazmaları",
+        "gas": "GAS V, 327–328"
+      },
+      {
+        "eser": "Vajda, 325, 465",
+        "nitelik": "Yazma Kataloğu",
+        "kapsam": "Paris yazmaları",
+        "gas": "GAS V, 328"
+      },
+      {
+        "eser": "Dâniş Pejûh, Neşriyye V, 554",
+        "nitelik": "Yazma Kataloğu",
+        "kapsam": "Medine, ʿArif Hikmet",
+        "gas": "GAS V, 327"
+      },
+      {
+        "eser": "Sbath kat. I, 63; Dâr kat. V', 213; Bağdat Evkāf kat. no. 3535; Bankipore kat. XII, 81–84",
+        "nitelik": "Yazma Kataloğu",
+        "kapsam": "Kahire, Bağdat, Bankipore",
+        "gas": "GAS V, 327–328"
+      },
+      {
+        "eser": "Ritter, Oriens 3/1950/106",
+        "nitelik": "Yazma Kataloğu",
+        "kapsam": "Bursa, Haraççı",
+        "gas": "GAS V, 328"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Suter, s. 84–85",
+        "nitelik": "Matematikçiler tarihi",
+        "kapsam": "el-Kerecî",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "Brockelmann I, 219",
+        "nitelik": "Arap edebiyatı tarihi",
+        "kapsam": "el-Kerecî",
+        "gas": "GAS V, 325"
+      },
+      {
+        "eser": "Sarton I, 718–719",
+        "nitelik": "Bilim tarihi",
+        "kapsam": "el-Kerecî",
+        "gas": "GAS V, 325"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Cantor'un teolojik kavga hipotezi",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Cantor, Hint öğretisine az yer verilmesini teolojik kavgaların yansıması sayar; Juschkewitsch bunu sağlam temelden yoksun bir hipotez olarak niteler.",
+      "gas": "GAS V, 325–326"
+    },
+    {
+      "baslik": "Doğrudan Yunanca kaynak ve Diophantos varsayımı",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Cantor, el-Kerecî'nin doğrudan Yunanca kaynakları ve Diophantos'u esas aldığını açık biçimde kanıtlayamamıştır; Sezgin üçüncü bir kaynak etkisine eğilimlidir.",
+      "gas": "GAS V, 326"
+    },
+    {
+      "baslik": "el-Mesâʾil ve'l-ecvibe nispetinin silinmesi",
+      "tur": "Nispet Tashihi",
+      "ozet": "GAS V, 328'deki no. 6 silinmelidir; Paris 4441 yazması el-Kerecî'nin bir kitabından alıntıdır.",
+      "gas": "GAS VII, 408"
+    },
+    {
+      "baslik": "Hüsrev Paşa kitabının no. 4 ile özdeşliği",
+      "tur": "Nispet Tashihi",
+      "ozet": "GAS V, 328'de no. 5'ten ayrı sayılan Hüsrev Paşa'daki başlıksız kitap, no. 4 ile aynıdır.",
+      "gas": "GAS V, 328; VII, 408–409"
+    },
+    {
+      "baslik": "Leningrad'daki başlıksız kitabın K. el-Kâfî teşhisi",
+      "tur": "Nispet Tashihi",
+      "ozet": "Beljaev bu kitabı el-Kâfî olarak teşhis eder; ancak kitap el-Kerecî'nin günümüze ulaşan kitaplarından farklıdır.",
+      "gas": "GAS VII, 409"
+    },
+    {
+      "baslik": "Meşhed, Rıdâ 5325 cebir kitabı",
+      "tur": "Nispet Tashihi",
+      "ozet": "Başı eksik, 395/1004'te yazılmış cebir kitabı el-Kerecî, Ebü'l-Vefâʾ gibi müelliflerin döneminden kalmadır; ayrıntılı inceleme sonrası teşhis edilebileceği düşünülür. El-Kerecî'ye nispeti yapılmaz.",
+      "gas": "GAS V, 403"
+    },
+    {
+      "baslik": "Vernet–Catalá makalesinin değerlendirilmemesi",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Makalenin varlığı cilt baskıya girdikten sonra öğrenildiğinden değerlendirilmemiştir.",
+      "gas": "GAS V, 325"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS V, 42–43",
+      "bolum": "Matematik: genel gelişim",
+      "icerik": "Diophantos etkisi, dokuzlu sağlama, kareler ve küplerin toplamı; dördüncü kuvvet formülü"
+    },
+    {
+      "gas": "GAS V, 165",
+      "bolum": "Matematik",
+      "icerik": "Nikomakhos'un aritmetiği ve geometrik diziler bağlamında anılış"
+    },
+    {
+      "gas": "GAS V, 177–178",
+      "bolum": "Cebir",
+      "icerik": "K. el-Fahrî'nin Diophantos'la ilişkisi; kuvvet adlandırması; genel büyüklüklerle hesap"
+    },
+    {
+      "gas": "GAS V, 325–329",
+      "bolum": "Ana madde",
+      "icerik": "Biyografik kayıt, değerlendirme (Cantor, Juschkewitsch), eserler ve yazmalar"
+    },
+    {
+      "gas": "GAS V, 403",
+      "bolum": "Eklemeler/Cebir",
+      "icerik": "el-Kerecî dönemine ait başı eksik cebir kitabı"
+    },
+    {
+      "gas": "GAS VII, 408–409",
+      "bolum": "Eklemeler",
+      "icerik": "K. el-Fahrî için Vogel; el-Mesâʾil nispetinin silinmesi; Leningrad ve Buhara kayıtları; Lümʿa; Rashed"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana madde: GAS V, 325–329; ayrıca V, 42–43, 165, 177–178, 403"
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "var",
+      "ozet": "Eklemeler: GAS VII, 408–409"
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "yok",
+      "ozet": "el-Kerecî için kayıt yok (yalnızca adaş el-Kerḫî nisbeliler geçebilir)."
+    }
+  ]
+}
