@@ -48,8 +48,8 @@
     "Matematiksel Coğrafya",
     "Haritacılık"
   ],
-  "epigraf_ozet": "Şehirleri yedi iklime göre düzenledi. Cetvelin kullanıcısı, şehrin koordinatından haritadaki yerine geçebiliyordu. Sezgin önsözden yeni ölçümler yapma iddiası çıkarmıyor. Cetvellerin karşılaştırılması Me’mûn haritasının aktarımını incelemeye imkân verdi. (GAS XIII, 250 (PDF 253, § 1))",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII külliyatının yerel metni esas alınmıştır. Dizin bölümünde ana maddenin kaynak pasajları, dipnotları ve bibliyografik kayıtları verilmiştir. PDF sayfası ve paragraf numarası metnin yerel kopyasında denetime imkân verir. Diğer ciltlerdeki ad eşleşmelerinin içerik denetimi sürmektedir.",
+  "epigraf_ozet": "Sührâb coğrafî cetvelleri haritaya dönüştürmek isteyen okuyucu için bir çizim kılavuzu hazırladı. Kıyı noktalarının birleştirilmesi, enlemlerin işaretlenmesi ve şehirlerin iklimlere dağıtılması bu kılavuzun birbirini tamamlayan işlemleridir. (GAS XIII, 250 (PDF 253, § 1) / GAS XIII, PDF s. 253, § 2)",
+  "metodoloji_notu": "Çalışmanın kaynağı GAS I–XVII’dir. PDF sayfası ve paragraf numarası yerel cilt metnindeki konumu gösterir. Ana maddeyle birlikte diğer ciltlerden kimliği belirlenebilen tanıklıklar kullanılmıştır. Dizin eşleşmeleri şahıs özdeşliği için tek başına yeterli sayılmamıştır.",
   "adas_uyarisi": [
     {
       "id": "ibn-serabiyun",
@@ -73,13 +73,16 @@
     }
   ],
   "biyografi": [
-    "Eserindeki vezirlik kaydı faaliyetini IV./X. yüzyılın başına yerleştirmeye imkân verir. Londra yazmasındaki not, katalogda eserin İbn Serâbiyûn’a verilmesine yol açtı. Bir başka yorumda Hasan b. Behlûl müellif sayıldı. A. R. Guest’in ilk sayfadaki kaydı incelemesiyle Sezgin’in benimsediği Sührâb nispeti ortaya çıktı. (GAS XIII, 248–249 (PDF 252, § 2))"
+    "Eserindeki vezirlik kaydı faaliyetini IV./X. yüzyılın başına yerleştirmeye imkân verir. Londra yazmasındaki not, katalogda eserin İbn Serâbiyûn’a verilmesine yol açtı. Bir başka yorumda Hasan b. Behlûl müellif sayıldı. A. R. Guest’in ilk sayfadaki kaydı incelemesiyle Sezgin’in benimsediği Sührâb nispeti ortaya çıktı. (GAS XIII, 248–249 (PDF 252, § 2))",
+    "Eserinde Ali b. Muhammed b. el-Furât’ın vezir olarak anılması tarihlendirme için dayanak sağlar. İbnü’l-Furât 296/909 ile 312/924 arasında üç defa bu makama geldiği için tek bir telif yılı belirlenemez. Londra nüshasının notları da aktarım tarihini aydınlatır. Rieu’nün 1871 kataloğunda eseri İbn Serâbiyûn adına kaydetmesi, uzun süre müellifin kimliğinin yanlış okunmasına yol açmıştır. (GAS XIII, PDF s. 252, § 2)",
+    "Eldeki yazma Acâib başlığını taşır. Von Mžik, yazarın önsözde açıkladığı amaçla içeriği karşılaştırarak asıl başlığın el-Ekālîmü’s-seb‘a olabileceğini ileri sürer. Sezgin bu ihtimali benimser. İki başlık tek yazmanın ve tek eserin tarihine aittir. (GAS XIII, PDF s. 252, § 3)"
   ],
   "ilmi_sahsiyet": [
     "Şehirleri yedi iklime göre düzenledi. Cetvelin kullanıcısı, şehrin koordinatından haritadaki yerine geçebiliyordu. Sezgin önsözden yeni ölçümler yapma iddiası çıkarmıyor. Cetvellerin karşılaştırılması Me’mûn haritasının aktarımını incelemeye imkân verdi. (GAS XIII, 250 (PDF 253, § 1))",
     "Harita çizecek kişiye koordinatların düz, kareli bir ağa geçirilmesini tarif etti. Küre üzerindeki koordinatların düz ağa taşınması biçim bozulmasına yol açar. Von Mžik’in projeksiyonu Hârizmî’ninkiyle özdeşleştirmesini Sezgin tartışır. (GAS XIII, 251 (PDF 254, § 2))",
     "Kuzeyden ekvatora ve güney enlemlerine inen ölçekte karışıklığı önleyecek bir gösterim tarif etti. Kuzeye yönelmiş harita tasarımı metindeki tariften çıkarılır. Haritanın yönünü belirlemek için çizim talimatı kullanılabilir. (GAS XIII, 250–251 (PDF 254, § 1))",
-    "Irak’ın akarsu ve kanal sistemine ilişkin malzemeyi ayrı bir bölümde korudu. Bu kayıtlar yazarın kişisel bir arazi araştırması yaptığını kanıtlamaz. Le Strange Bağdat ve Mezopotamya’nın tarihî topografyasını incelerken bu bölümden yararlandı. (GAS XIII, 251–252 (PDF 255, § 2))"
+    "Irak’ın akarsu ve kanal sistemine ilişkin malzemeyi ayrı bir bölümde korudu. Bu kayıtlar yazarın kişisel bir arazi araştırması yaptığını kanıtlamaz. Le Strange Bağdat ve Mezopotamya’nın tarihî topografyasını incelerken bu bölümden yararlandı. (GAS XIII, 251–252 (PDF 255, § 2))",
+    "Sührâb’ın tarifinden okuyucunun cetvelleri kullanarak bir dünya haritası çizebilmesi amaçlandığı açıkça anlaşılır. Buna karşılık kendi kitabına çizilmiş bir harita ekleyip eklemediğini söylemez. Bu yüzden çizim talimatı eserinin belgelenmiş bir parçası olarak anlatılabilirken bir müellif haritasının varlığı açık kalır. (GAS X, Türkçe s. 131, PDF s. 163, § 2)"
   ],
   "katkilar": [
     {
@@ -100,13 +103,13 @@
       "baslik": "Dikdörtgen ağla dünya haritası çizim kılavuzu",
       "alt_baslik": "Harita çizecek kişiye koordinatların düz, kareli bir ağa geçirilmesini tarif etti.",
       "alan": "Coğrafya ve bilim tarihi",
-      "metin": "Harita çizecek kişiye koordinatların düz, kareli bir ağa geçirilmesini tarif etti.",
+      "metin": "Harita çizecek kişiye koordinatların düz, kareli bir ağa geçirilmesini tarif etti. Çizer önce boylamda 180°, enlemde 110° tutan bir dikdörtgen kurar ve çerçeveyi beşer derecelik aralıklarla işaretler. Ekvator kuzey kenarından 90° aşağıdadır. Yedi iklimin sınırları kuzey bölümünde eşit olmayan aralıklarla çizilir.",
       "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
       "dayanak": "Yukarıda da belirtildiği gibi Sührâb'ın çalışmaları büyük ölçüde Ḫârizmî'ye dayansa da Arap coğrafya tarihi bakımından onun konusuyla ilgili çok sayıda eserden söz etmiş olması oldukça önemlidir (s. 5). Büyük bir olasılıkla Meʾmûn coğrafyası hakkında bilgisi yoktu, bununla hiç karşılaşmamış ve stereografik projeksiyonuyla ilgili bir şey duymamıştı. Harita çizene karesel düz harita projeksiyonunu önermesinin Marinos'un Coğrafya yöntemiyle bir bağlantısı olabilir. Onun metodunun dezavantajlı sonucu, mevcut tablolardan eğri çizgili enlem ve boylam daireleri prensibine göre kaydedilmiş koordinatların burada düşük ölçüde genişleyen haritaların tasarımı için alınmadıkları; tersine bütün yeryüzünün çizimi için dünyanın küre şeklini dikkate almadan bir Arap düz haritasına taşınmalarıdır. Ancak anlaşılan bu durum Sührâb'ı rahatsız etmemiştir. H. von Mžik, Sührâb tarafından kullanılan bu projeksiyon şeklini Ḫârizmî'nin kullandığı ile bir tutmaya eğilimli olsa da",
       "onculler": "Me’mûn geleneğine dayanan veriler ve Marinos yöntemiyle muhtemel bağ.",
       "ihtiyat_kaydi": "Küre üzerindeki koordinatların düz ağa taşınması biçim bozulmasına yol açar.",
       "sonraki_etki": "Von Mžik’in projeksiyonu Hârizmî’ninkiyle özdeşleştirmesini Sezgin tartışır.",
-      "gas": "GAS XIII, 251 (PDF 254, § 2)"
+      "gas": "GAS XIII, 251 (PDF 254, § 2) / GAS XIII, PDF s. 253, § 1"
     },
     {
       "no": 3,
@@ -133,6 +136,58 @@
       "ihtiyat_kaydi": "Bu kayıtlar yazarın kişisel bir arazi araştırması yaptığını kanıtlamaz.",
       "sonraki_etki": "Le Strange Bağdat ve Mezopotamya’nın tarihî topografyasını incelerken bu bölümden yararlandı.",
       "gas": "GAS XIII, 251–252 (PDF 255, § 2)"
+    },
+    {
+      "no": 5,
+      "baslik": "Kıyı çizgisinin noktalar birleştirilerek kurulması",
+      "alt_baslik": "Kara ile denizin sınırı cetveldeki noktaların harita üzerinde birleştirilmesiyle çizilir.",
+      "alan": "Matematiksel Coğrafya",
+      "metin": "Kara ile denizin sınırı cetveldeki noktaların harita üzerinde birleştirilmesiyle çizilir. Şehirlerin nokta olarak kaydı ile kıyının kesintisiz bir çizgi olarak kurulması iki ayrı işlemdir.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "[250] Sührâb el kitabında bir dünya haritasının çizimiyle ilgili bir kılavuz sunmakta, yedi iklim sınıflandırmasına göre düzenlenmiş 552 şehrin tablosunu, ülkelerin ve denizlerin koordinatlarını ve birbirleriyle olan bağlantı çizgilerini; adaların, dağların ve nehirlerin koordinatlarını vermektedir. Sührâb'ın kitabının \"el-Ḫârizmî'nin\" Meʾmûn'un dünya haritasından aldığı tablolarla karşılaştırılması onun en çok bu dünya haritasına dayandığı konusunda bir şüpheye yer bırakmamakta, ayrıca ülkeleri ve dağları değiştirilmiş hatta daha mantıklı bir bağlamda düzenlediğini göstermektedir. Buna ve çok sayıda daha iyi veya daha kötü ve bazı ek koordinatlara rağmen Sührâb'ın Ḫârizmî'nin tablolarını ve bunların açıklamalarını büyük ölçüde kelimesi kelimesine aynen yansıttığı saklı kalamaz. Ḫârizmî'nin harita eserinin bir giriş kısmı dolayısıyla kartografik bir kılavuz içermediği gerçeği bakımından -belki bu nedenle- anlaşılan bunun temel kitapta, yani Meʾmûn coğrafyasında bulunmasından dolayı, Sührâb' da tablolarından önce bir kılavuz yer almaktadır. Sührâb karesel bir düz harita projeksiyonu önerir. Buna göre kartograf boylamda 180°, enlemde 110° dereceye bölünmüş dikdörtgen bir çerçeveyi belgesine çizmeli ve bunu 0° dereceden başlayarak 5°, 10°, 15° vd., yani aralarda 5° mesafe bırakarak işaretlemelidir. Ekvator kuzeyden başlayarak 90° uzak çizgiyi oluşturacak, oradan itibaren kuzeye doğru yedi iklimin eşit aralıklı olmayan çizgileri çekilecektir. Geriye kalan 20° derecelik güney kısmı (beytü'l-'işrîn, bkz. s. 7) Ekvator'un' güneyinde kalan kuşağa (halfe hatt i'l-istivä, bkz. s. 6, 11) ait olacaktır. Sührâb'ın tanımlamalarından haritanın üzerine bir enlem-boylam ağı çekmeyi değil; bilakis tablodan alınan koordinatları birer kırmızı noktayla belirlemeyi istediği anlaşılmaktadır. Haritadaki pozisyonları iki ipin kesişme noktası olarak çerçevede tespit edilmiş derece sayılarına göre belirlenmekte, bu sırada her ip yeteri kadar ağır iki kurşun cisimle çerçeve üzerinde gerilmektedir. Bir nottan dolaylı olarak anla-",
+      "onculler": "Hârizmî yoluyla gelen coğrafî cetveller.",
+      "ihtiyat_kaydi": "Yeni bir kıyı ölçümü yaptığına ilişkin tanıklık yoktur.",
+      "sonraki_etki": "Talimat, sayısal cetvelden çizime geçişin yeniden izlenmesini sağlar.",
+      "gas": "GAS XIII, PDF s. 253, § 1"
+    },
+    {
+      "no": 6,
+      "baslik": "Ekvator’un güneyindeki yerlerin ayrı düzenlenmesi",
+      "alt_baslik": "Şehirler cetveline alınmayan güney yerlerinin bir bölümü Hint Okyanusu ve karanlık deniz anlatısı içinde verilir.",
+      "alan": "Matematiksel Coğrafya",
+      "metin": "Şehirler cetveline alınmayan güney yerlerinin bir bölümü Hint Okyanusu ve karanlık deniz anlatısı içinde verilir. Kuzeyde 90’dan ekvatorda sıfıra ve güneyde eksi 20’ye uzanan ölçekle bu yerler de çizim alanına girebilir.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "şıldığına göre Sührâb'ın düşüncesinde kuzeye dönük bir harita tasarısı vardı. \"Haritayı çizen dikdörtgenin güney çerçevesini göz önünde bulundurursa sağ tarafta bulunan enlem dereceleri skalası doğu skalasını ve karşı kenarda bulunan ise batı kalasını oluşturmalıdır\" (s. 6). Sayıların çerçevede bulunan enlem dereceleri kalasına kaydı sırasındaki prensip [251] kuzeyde 90 sayısıyla başlayarak Ekvator'da 0 ve daha güneyde -20 sayısına ulaşmaktır (s. 6-7). Sührâb anlaşılan bir karışıklığı önlemek için kuzeydeki skalaya sayı harflerinin (hurüfü'l-cümel) ve Ekvator'un güneyindeki sayılar için de rakamların (hurüfü'l-ḥisâb) yazılmasını şart koşmuştur (s. 7). Boylam dereceleri kaydedilirken batıdan başlanır, enlem dereceleri ise Ekvator'dan hem kuzeye hem de güneye doğru kaydedilirler, Sührâb'ın, kartografik kural ve verilerinde dört nokta daha göze batmaktadır: 1) Enlem ve boylam derecelerini bir haritadan okumak veya ölçmek imkânından değil, sadece coğrafi tablolarda zaten mevcut olan enlem ve boylam derecelerinin kaydından söz etmektedir. 2) Sührâb, niyetinin haritalar çizmek için talimatlar ve araçlar sunmak olduğunu el-Ḫârizmî'den daha açık bir şekilde ifade etmektedir. 3) Anlaşılan Ekvator'un güneyindeki yerlerin koordinatlarını kasten şehirler tablosuna almamakta; ancak bunları Hint Okyanusu ve el-Bahrü l-muzlim bağlamında düzenlemektedir. 4) Sührâb, Me'mün coğrafyasının yedi iklim sınıflandırmasını Ḫârizmî'nin özetinden almıştır.",
+      "onculler": "Yedi iklim tasnifi ve cetvellere dayalı harita çizimi.",
+      "ihtiyat_kaydi": "Güneydeki kayıtların cetvel dışında tutulmasının kasıtlı olduğu Sezgin’in yorumudur.",
+      "sonraki_etki": "Coğrafî veriyi yeniden kurarken okyanus bölümlerinin de hesaba katılmasını sağlar.",
+      "gas": "GAS XIII, PDF s. 254, § 1"
+    },
+    {
+      "no": 7,
+      "baslik": "Yol bilgisi ile harita çiziminin aynı kılavuzda sunulması",
+      "alt_baslik": "Sührâb önsözünde bilinen yolların yanı sıra güç fark edilen güzergâhları, vadileri ve çölleri de anar.",
+      "alan": "Matematiksel Coğrafya",
+      "metin": "Sührâb önsözünde bilinen yolların yanı sıra güç fark edilen güzergâhları, vadileri ve çölleri de anar. Bunlar harita çizecek kişinin tanıması gereken yeryüzü unsurları arasında sayılır.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "bihâr ve'l-'uyûn ve'l-enhâr ve'l-cibâl ve'l-evdiye ma'a ṣahîhi mâ zekerû minel-mesâliki'l-meṣhûra ve'ṭ-ṭuruk'l-ğâmida ve'l-bikâ' ve'l-bevâdi'-ma'rûfe li yefhem eyyedeke'l-lâhu'n-nâzir fihâze'l-kitâb mâ fuhime min ʿameli'ṣ-ṣüra\" (K. ʿAcâibü'l-ekâlimi's-seb'a, s. 5): \"Böylece bütün kitaplarından yeryüzünün bir haritasını yapmak, üzerinde oturulan dünyayı çizmek, denizleri, dağları ve vadileri belirlemek isteyen herkes için anlaşılabilir pratik bir kitap özetlemeyi arzu ettim. Bu arada o, kitapların bilinen yollar ve karanlık sokaklar, aynı zamanda belli bölge ve çöllerle ilgili verdikleri doğru bilgileri dikkate alsın ki bu kitaba bakan -Tanrı seni gözetsin- haritayla ilgili işten anlaşılanı anlasınaẠỊî",
+      "onculler": "Müellif önceden yazılmış eserlerden yararlandığını bildirir.",
+      "ihtiyat_kaydi": "Önsözdeki program müellifin bütün güzergâhları şahsen gördüğüne delil değildir.",
+      "sonraki_etki": "Kılavuzun kullanıcıya ne sağlamayı amaçladığı kendi önsözünden izlenebilir.",
+      "gas": "GAS XIII, PDF s. 253, § 2"
+    },
+    {
+      "no": 8,
+      "baslik": "Urmiye Gölü’nün adı ve konumu",
+      "alt_baslik": "Urmiye Gölü’nün adı ve konumu",
+      "metin": "Sührâb gölü Kebûzân adıyla anar ve Merâga, Urmiye, Salmas ile Tebriz arasında konumlandırır. Dört şehre birden yapılan gönderme, gölü yalnızca adına dayanarak teşhis etmenin ötesinde bir yer tarifi verir.",
+      "alan": "Matematiksel Coğrafya",
+      "dayanak_turu": "GAS’ta incelenen metin",
+      "dayanak": "İlk portolanlarda ortaya çıkan (ve bildiğimiz) Mare de Marga adlandırmasının Arap coğrafyacılarca bilinmediğine dikkat edilmelidir. Batlamyus (Geographie V, II, 5) bu gölü Martiane (veya Mantiane) olarak adlandırmıştır. Herhalde bunun enlemini 3° daha yukarıda tasavvur etmiştir. Bu gölün kabaca tasviri [510] Batlamyus'un Geographie adlı eserinin en eski Latince baskısındaki haritalarda Martiana Lacus olarak adlandırılmaktadır*. Anlaşıldığı kadarıyla uzun süredir kartografik olarak tespit edilen göl, bölgesel haritaları bir araya getiren Avrupalı haritacılarca o zamanlar yüksek itibara sahip Merâġa şehri ile irtibatlandırılmıştır. el-İşṭahrî (4./10. yy) bu gölü Urmiye şehri adı ile bilmekteydi. Onun halefi İbn Ḥavḳal, bunu Buhayretü Kebûzân adı ile el-Merâġa ve Urmiye' arasında bir göl olarak belirtmekte olup haritasında? (bkz. harita no: 11 a) gölün, Hazar Denizi ile Van Gölü arasında oldukça düzgün bir şekilde konumlandırdığı gerçeğe çok yakın bir tasvirini çizmiştir. Sührâb® da bunu Kebûzân olarak bilmekte ve onu Merâġa, Urmiye, Salmas ve Tebriz arasına konumlandırmaktadır. Ebü'l-Fidâ da bu gölü Buhayretü Telâ (Altın Göl) ve Buhayretü Urmiya olarak bilmektedir.",
+      "onculler": "Batlamyus’un göl için kullandığı ad ile Arap coğrafyacılarının kayıtları GAS’ta karşılaştırılır.",
+      "ihtiyat_kaydi": "Portolanlardaki Mare de Marga adlandırmasını bu coğrafyacının kendisinin kullandığı sonucuna varılamaz.",
+      "sonraki_etki": "Sezgin bu tanıklığı Urmiye Gölü’nün Arap ve Avrupa haritalarındaki teşhisinde kullanır.",
+      "gas": "GAS X, 509–510 (PDF 499, § 2)"
     }
   ],
   "kuramsal_kopus": [],
@@ -154,17 +209,31 @@
       "ad": "Acâibü’l-ekālîmi’s-seb‘a",
       "alan": "Coğrafya ve ilgili eserler",
       "statu": "Mevcut",
-      "ozet": "K. ʿAcâibü'l-ekâlîmi's-seb'a, Londra, Br. Mus., Add. 23.379 (68 vr., h. 709, bkz. Kat., s. 603); H. von Mžik tarafından yayımlanmıştır, Leipzig 1930 (tekrar basımı: İslamic Geography 11. cilt); E. Honigmann'in yorumu: OLZ 34/1931/455-460.",
+      "ozet": "Şehirler ve yeryüzü şekillerine ait cetvelleri harita çizim talimatıyla birlikte veren eserdir. Başlığın ilk biçimi ve Londra yazmasında görülen müellif nispeti tartışmalıdır.",
       "nushalar": [
-        "Londra, British Museum, Add. 23.379, 68 varak, H. 709."
+        "Londra, British Museum Add. 23.379 (68 varak, H. 709) · GAS XIII, PDF s. 255, § 4"
       ],
-      "nesir_tercume": "tarafından yayımlanmıştır, Leipzig 1930 (tekrar basımı: İslamic Geography 11. cilt); E. Honigmann'in yorumu: OLZ 34/1931/455-460.",
+      "nesir_tercume": "H. von Mžik, Leipzig 1930. Yeniden basım Islamic Geography, cilt 11. E. Honigmann’ın değerlendirmesi OLZ 34 (1931), 455–460. GAS XIII, PDF s. 255, § 4",
       "gas": "GAS XIII, 252 (PDF 255, § 4)"
     }
   ],
-  "nusha_dagilimi": [],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Londra",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Londra, British Museum Add. 23.379 (68 varak, H. 709) · GAS XIII, PDF s. 255, § 4"
+    }
+  ],
   "kaynakca": {
-    "klasik": [],
+    "klasik": [
+      {
+        "eser": "Sührâb’ın önsözü",
+        "nitelik": "Metin tanıklığı",
+        "bilgi": "bihâr ve'l-'uyûn ve'l-enhâr ve'l-cibâl ve'l-evdiye ma'a ṣahîhi mâ zekerû minel-mesâliki'l-meṣhûra ve'ṭ-ṭuruk'l-ğâmida ve'l-bikâ' ve'l-bevâdi'-ma'rûfe li yefhem eyyedeke'l-lâhu'n-nâzir fihâze'l-kitâb mâ fuhime min ʿameli'ṣ-ṣüra\" (K. ʿAcâibü'l-ekâlimi's-seb'a, s. 5): \"Böylece bütün kitaplarından yeryüzünün bir haritasını yapmak, üzerinde oturulan dünyayı çizmek, denizleri, dağları ve vadileri belirlemek isteyen herkes için anlaşılabilir pratik bir kitap özetlemeyi arzu ettim. Bu arada o, kitapların bilinen yollar ve karanlık sokaklar, aynı zamanda belli bölge ve çöllerle ilgili verdikleri doğru bilgileri dikkate alsın ki bu kitaba bakan -Tanrı seni gözetsin- haritayla ilgili işten anlaşılanı anlasınaẠỊî",
+        "gas": "GAS XIII, PDF s. 253, § 2"
+      }
+    ],
     "nesir_tercume": [
       {
         "eser": "Acâibü’l-ekālîmi’s-seb‘a",
@@ -180,8 +249,28 @@
         "gas": "GAS XIII, 252 (PDF 255, § 3)"
       }
     ],
-    "kataloglar": [],
-    "genel_tarihler": []
+    "kataloglar": [
+      {
+        "eser": "Acâibü’l-ekālîmi’s-seb‘a",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "K. ʿAcâibü'l-ekâlîmi's-seb'a, Londra, Br. Mus., Add. 23.379 (68 vr., h. 709, bkz. Kat., s. 603); H. von Mžik tarafından yayımlanmıştır, Leipzig 1930 (tekrar basımı: İslamic Geography 11. cilt); E. Honigmann'in yorumu: OLZ 34/1931/455-460.",
+        "gas": "GAS XIII, PDF s. 255, § 4"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Brockelmann, G, I, 227, s I, 406",
+        "nitelik": "GAS’ta anılan genel başvuru eseri",
+        "kapsam": "Âlimin GAS bibliyografyasındaki kayıt.",
+        "gas": "GAS XIII, 252 (PDF 255, § 3)"
+      },
+      {
+        "eser": "Sarton, I, 635",
+        "nitelik": "GAS’ta anılan genel başvuru eseri",
+        "kapsam": "Âlimin GAS bibliyografyasındaki kayıt.",
+        "gas": "GAS XIII, 252 (PDF 255, § 3)"
+      }
+    ]
   },
   "tenkitler": [
     {
@@ -207,6 +296,24 @@
       "tur": "Kaynağın değerlendirilmesi",
       "ozet": "Bu kayıtlar yazarın kişisel bir arazi araştırması yaptığını kanıtlamaz.",
       "gas": "GAS XIII, 251–252 (PDF 255, § 2)"
+    },
+    {
+      "baslik": "Deniz tarifi ile koordinatların uyuşmazlığı",
+      "tur": "Kaynak tenkidi",
+      "ozet": "GAS, ekvatorun ötesinde ayrı bir deniz bulunduğu ifadesini Sührâb’ın kendi koordinatlarıyla karşılaştırır ve aralarında çelişki belirler.",
+      "gas": "GAS X, PDF s. 145, § 7"
+    },
+    {
+      "baslik": "Irak kanalları anlatısının muhtemel harita kaynağı",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Tomaschek, hidrografya bölümünün gerisinde Bağdat’ta resmî olarak hazırlanmış bir harita taslağı bulunabileceğini ileri sürer. Sınır sahasındaki topografik ve stratejik tecrübelerin buraya girdiği de aynı araştırmacının yorumudur.",
+      "gas": "GAS XIII, 251–252 (PDF 255, § 2)"
+    },
+    {
+      "baslik": "Sührâb’ın çizim usulünü Hârizmî’ye geri götüren yorum",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Von Mžik’in iki projeksiyonu özdeşleştirme önerisine karşı Sezgin’in gösterdiği tanık yeniden bulunan Me’mûn dünya haritasıdır. Aynı koordinatlardan yararlanılması aynı projeksiyonun kullanıldığını göstermez. GAS XIII, 251 (PDF 254, § 2)",
+      "gas": "GAS XIII, 251 (PDF 255, § 1)"
     }
   ],
   "gas_dizin": [
@@ -314,80 +421,120 @@
       "gas": "GAS XIII, 252 (PDF 255, § 4)",
       "bolum": "Ana madde · metin ve bibliyografya",
       "icerik": "K. ʿAcâibü'l-ekâlîmi's-seb'a, Londra, Br. Mus., Add. 23.379 (68 vr., h. 709, bkz. Kat., s. 603); H. von Mžik tarafından yayımlanmıştır, Leipzig 1930 (tekrar basımı: İslamic Geography 11. cilt); E. Honigmann'in yorumu: OLZ 34/1931/455-460."
+    },
+    {
+      "gas": "GAS X, 31 (PDF 60, § 1)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "ne zaman edildiği bilgisine sahip değiliz. el-Mes'ûdî'nin' Marinos'un kitabı ile ilgili olarak belirttiği diğer hususları Batlamyus'tan aldığı görülmektedir. el-Mesʿûdî'nin (bkz. aş., s. 145) bir çağdaṣı olan Sührâb'ın Marinos'un haritasına benzeyen silindir projeksiyonlu izdüşümü haritası çizmesi dikkate şayandır. Batlamyus'un kitabındaki bilgiler dışında bu kitap ile ilgili olarak coğrafifi literatürde bilinen tek bilgi bunlardır. Ancak coğrafya biliminin gelişmesindeki rolü büyüktür. Batlamyus'un TEwy@aıkn -úçńynoıç adlı eserinin ortaya çıkması ve de Arap-İslam dünyasında matematiksel coğrafyanın gelişmesi onsuz düşünülememektedir. Yüzyılımızın başında H. Berger tarafından varılan \"Tyros'lu Marinos'un Geographie'sinin ufak kısıntıları ile birlikte Batlamyus'a tek örnek olduğui yargısı geçerliliğini sürdürmektedir?."
+    },
+    {
+      "gas": "GAS XI (PDF 493, § 10)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "Sührâb, K. ʿAcâ'ibü'l-ekâlîmi's-seb'a = Das Kitāb ʿAğā'ib al-agālim as-sa-"
+    },
+    {
+      "gas": "GAS XIV, 304 (PDF 286, § 4)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "[^2] Buradaki tek istisna İskenderiye'nin 31° olan enlemidir, modern ölçümlere (31°13') bu değer pek çok Arap coğrafyacı tarafından verilir, örneğin Suhrâb, İbn Yûnis, İbnü'z-Zeyyât, el-Merrâkuşî ve diğerleri. Öte yandan halife Meʾmûn dönemindeki cetvel ise 31°05' ile çok daha yakın bir değer sunar (bkz. Kennedy, s. 17-18)."
+    },
+    {
+      "gas": "GAS X, PDF s. 145, § 7",
+      "bolum": "Deniz tarifi ile koordinatların uyuşmazlığı",
+      "icerik": "2 K. Ṣûretü'l-ard, s. 82-83; krş. Sührâb, K. ʿAcâ'ibü'l-ekâlîmi's-seb'a, Leipzig 1930, s. 65-66; bu kısmın ayrı bir deniz olarak ekvatorun arkasında kaldığı ifadesi (s. 65) doğru değildir ve onun tarafından verilen koordinatlar ile çelişmektedir."
+    },
+    {
+      "gas": "GAS X, 509–510 (PDF 499, § 2)",
+      "bolum": "Urmiye Gölü’nün adı ve konumu",
+      "icerik": "İlk portolanlarda ortaya çıkan (ve bildiğimiz) Mare de Marga adlandırmasının Arap coğrafyacılarca bilinmediğine dikkat edilmelidir. Batlamyus (Geographie V, II, 5) bu gölü Martiane (veya Mantiane) olarak adlandırmıştır. Herhalde bunun enlemini 3° daha yukarıda tasavvur etmiştir. Bu gölün kabaca tasviri [510] Batlamyus'un Geographie adlı eserinin en eski Latince baskısındaki haritalarda Martiana Lacus olarak adlandırılmaktadır*. Anlaşıldığı kadarıyla uzun süredir kartografik olarak tespit edilen göl, bölgesel haritaları bir araya getiren Avrupalı haritacılarca o zamanlar yüksek itibara sahip Merâġa şehri ile irtibatlandırılmıştır. el-İşṭahrî (4./10. yy) bu gölü Urmiye şehri adı ile bilmekteydi. Onun halefi İbn Ḥavḳal, bunu Buhayretü Kebûzân adı ile el-Merâġa ve Urmiye' arasında bir göl olarak belirtmekte olup haritasında? (bkz. harita no: 11 a) gölün, Hazar Denizi ile Van Gölü arasında oldukça düzgün bir şekilde konumlandırdığı gerçeğe çok yakın bir tasvirini çizmiştir. Sührâb® da bunu Kebûzân olarak bilmekte ve onu Merâġa, Urmiye, Salmas ve Tebriz arasına konumlandırmaktadır. Ebü'l-Fidâ da bu gölü Buhayretü Telâ (Altın Göl) ve Buhayretü Urmiya olarak bilmektedir."
+    },
+    {
+      "gas": "GAS X, 510 (PDF 499, § 8)",
+      "bolum": "Diğer ciltlerde ad ve eserle yapılan atıf",
+      "icerik": "[^6] A.e., s. 332; K. Miller, Mappae Arabicae, III, Tablo 36b (Tipkıbasım, İslamic Geography 240). & Sührâb, ʿAcâ'ibü'l-ekâlîmi's-seb'a, s. 80-81."
+    },
+    {
+      "gas": "GAS X, 515 (PDF 504, § 4)",
+      "bolum": "Diğer ciltlerde ad ve eserle yapılan atıf",
+      "icerik": "[^2] Sührâb, ʿAcâ'ibü'l-ekâlîmi's-seb'a, s. 80; kitabın bu kısmı Londra'da Brit. Museum'da bulunan yazmaya dayanılarak 1873 yılında B. Dorn tarafından Almanca'ya çevrilmiştir: Auszüge dus vierzehn morgenländischen Schriftstellern, betreffend das Kaspische Meer und angränzende Länder; Mélanges Asiatiques (St. Petersburg), VI, s. 659-661 (Tipkibasım, İslamic Geography, Cilt 99, s. 92-94)."
+    },
+    {
+      "gas": "GAS XIII (PDF 495, § 3)",
+      "bolum": "Diğer ciltlerde ad ve eserle yapılan atıf",
+      "icerik": "Sührâb, K. ʿAcâ'ibü'l-ekâlîmi's-seb'a = Das Kitāb ʿAgâ'ib al-agālim as-sab'a des Suhrāb. Londra Br. Musum'daki tek yazmaya göre neşredilmiştir. Kodeks 23379 ADD Hans v. Mžik tarafından Leipzig 1926 ve 1930; tekrar b. İslamic Geography 11. cilt."
     }
   ],
   "cilt_matrisi": [
     {
       "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 401, 407, 800, 850"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 2,
       "konu": "Şiir",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 3,
       "konu": "Tıp & Zooloji",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 9, 79, 163, 181, 182, 183, 221, 222, 231, 232, 233, 299, 307, 403, 409, 410, 414, 416, 421, 426, 436, 437, 453"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 4,
       "konu": "Simya & Kimya",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 108, 344"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 5,
       "konu": "Matematik",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 386, 442"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 7,
       "konu": "Astroloji & Met.",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 353, 354, 356, 357, 361, 405"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 60, 124, 125, 138, 140, 145, 162, 163, 165, 265, 312, 315, 499, 504"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi. Deniz tarifi ile koordinatların uyuşmazlığı (GAS X, PDF s. 145, § 7)."
     },
     {
       "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 493, 539, 545, 558, 572, 576, 606, 621"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi."
     },
     {
       "cilt": 12,
       "konu": "Haritalar",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 13,
@@ -399,25 +546,25 @@
       "cilt": 14,
       "konu": "Beşeri Coğ. I",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 286, 481"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi."
     },
     {
       "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 301"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 17,
       "konu": "Edebiyat II",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     }
   ]
 }

@@ -9,8 +9,9 @@ Bu depo, Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (*Geschichte de
 | Bölüm | Açıklama | Link |
 |---|---|---|
 | **⚠️ Âlim Yazma Kuralları (Zorunlu)** | **Gemini, Claude ve ChatGPT için ortak V5 üretim anayasası (üst sınırsız katkılar dahil)** | [`ALIM_YAZMA_KURALLARI.md`](https://github.com/biraristo/depo/blob/main/ALIM_YAZMA_KURALLARI.md) |
-| **📋 Kalan 31 Pozitif Bilim Âlimi** | **Matematik (13), Astronomi (10) ve Tıp/Botanik (8) — Coğrafya 8/8 tamamlandı!** | [`YAPILACAK_ALIMLER.md`](https://github.com/biraristo/depo/blob/main/YAPILACAK_ALIMLER.md) |
-| **73 Hazır Âlim Maddesi** | Her âlim için `.json`, `.md`, `durum.json` ve Claude/ChatGPT inceleme raporları | [`alimler/`](https://github.com/biraristo/depo/tree/main/alimler) |
+| **🌐 Canlı Web Sitesi (V6)** | **Cloudflare Pages uyumlu 5 görünümlü portal: Katalog, Bilimsel Gelişme Süreçleri, Küresel Ağ, Atlas & Eser Arama** | [`index.html`](https://github.com/biraristo/depo/blob/main/index.html) |
+| **📋 Kalan 30 Pozitif Bilim Âlimi** | **Matematik (13), Astronomi (9) ve Tıp/Botanik (8) — Coğrafya 8/8 tamamlandı!** | [`YAPILACAK_ALIMLER.md`](https://github.com/biraristo/depo/blob/main/YAPILACAK_ALIMLER.md) |
+| **86 Hazır Âlim Maddesi** | Her âlim için `.json`, `.md`, `durum.json` ve Claude/ChatGPT inceleme raporları | [`alimler/`](https://github.com/biraristo/depo/tree/main/alimler) |
 | **Etkileşimli V5 Görüntüleyici** | 57 âlim, harita, bilgi grafiği ve 2.720+ eserin tek dosyalık HTML arayüzü | [`index.html`](https://github.com/biraristo/depo/blob/main/index.html) / [`GAS_Alimler_Goruntuleyici.html`](https://github.com/biraristo/depo/blob/main/GAS_Alimler_Goruntuleyici.html) |
 | **17 Cilt Tam OCR Metin** | 17 cildin tamamının aranabilir `.md` ve `.json` metinleri | [`metin/`](https://github.com/biraristo/depo/tree/main/metin) |
 | **17 Cilt PDF Arşivi (~11 GB)** | Tüm 17 cildin orijinal PDF dosyaları (GitHub Releases) | [Releases — `gas-pdf-ciltler`](https://github.com/biraristo/depo/releases/tag/gas-pdf-ciltler) |
@@ -26,7 +27,7 @@ Bu depo, Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (*Geschichte de
 ---
 
 ## İlerleme Özeti
-- **Tamamlanan Âlim Sayısı:** 85 âlim (kalan öncelikli pozitif bilim: 18 âlim; `ahmed-b-yusuf` = `ibnud-daye` mükerrer)
+- **Tamamlanan Âlim Sayısı:** 86 âlim · **3.450+** tekil eser · **452** canlı iç bağlantı · **33** seyahat rotası
 - **Kodlanmış Tekil Eser:** 2.720+
 - **4-Kutulu Epistemik Katkı:** 548+
 - **Âlimler Arası İlişki Bağı:** 1.310+

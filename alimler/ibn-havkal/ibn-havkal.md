@@ -1,6 +1,6 @@
 # İbn Havkal
 
-İstahrî’nin atlasını ve kendi seyahat bilgisini karşılaştırarak metin ve haritaları yeniden ele aldı. Üç yazma grubunun içerikleri farklılık gösterir. Kramers farklı telif safhalarını yazmalardan ayırdı. (GAS XIV, 223 (PDF 217, § 3))
+İbn Havkal seyahatlerde edindiği bilgileri İstahrî’nin haritalarıyla karşılaştırdı. Mağrib, Sicilya ve Mezopotamya hakkındaki haberleri, haritalarda hangi değişiklikleri yaptığını açıklayan kendi tanıklığıyla birlikte okunabilir. (GAS XIV, 223 (PDF 217, § 3) / GAS XIV, PDF s. 218, § 6)
 
 ## Kimlik
 
@@ -28,15 +28,19 @@
 
 **Disiplinler** Coğrafya · Haritacılık
 
-**Genel çerçeve** İstahrî’nin atlasını ve kendi seyahat bilgisini karşılaştırarak metin ve haritaları yeniden ele aldı. Üç yazma grubunun içerikleri farklılık gösterir. Kramers farklı telif safhalarını yazmalardan ayırdı. (GAS XIV, 223 (PDF 217, § 3))
-
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII külliyatının yerel metni esas alınmıştır. Dizin bölümünde ana maddenin kaynak pasajları, dipnotları ve bibliyografik kayıtları verilmiştir. PDF sayfası ve paragraf numarası metnin yerel kopyasında denetime imkân verir. Diğer ciltlerdeki ad eşleşmelerinin içerik denetimi sürmektedir.
+Çalışmanın kaynağı GAS I–XVII’dir. PDF sayfası ve paragraf numarası yerel cilt metnindeki konumu gösterir. Ana maddeyle birlikte diğer ciltlerden kimliği belirlenebilen tanıklıklar kullanılmıştır. Dizin eşleşmeleri şahıs özdeşliği için tek başına yeterli sayılmamıştır.
 
 ## Hayatı
 
 Gençliğini muhtemelen Mezopotamya’da geçirdi. 320/932’de Tizpon’da bulunduğunu, 7 Ramazan 331’de Bağdat’tan yola çıktığını bildirir. Kuzey Afrika ve Endülüs seyahatlerini Mısır, Ermenistan ve Azerbaycan takip etti. 350/961’de Basra’da tüccar Ahmed es-Sîrâfî ile görüştü. (GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4))
+
+[[el-istahri|İstahrî]] ile karşılaşmadan önce kitabının bir bölümünü yazmış, Azerbaycan ve Arabistan haritalarını çizmişti. Görüşmenin tarihi verilmez. [[el-istahri|İstahrî]]’nin kitabını gözden geçirmesini istemesi, iki coğrafyacı arasındaki ilişkinin tek yönlü bir öğrencilikten daha karmaşık olduğunu gösterir. (GAS XIV, PDF s. 217, § 3)
+
+Palermo’ya ilişkin anlatısında 10 Receb 362 tarihini verir. Sicilyalıların ahlâk ve kültürleri üzerine on bölümlük bir kitap yazma kararını burada bildirir. Bu kayıt tasarının varlığını belgeler. (GAS XIV, PDF s. 217, § 1)
+
+Ticaret seyahatlerini finanse ediyordu. Miquel onu siyasî bir misyonla dolaşan bir tüccar olarak yorumlamıştır. Sezgin bu portreyi fazla şematik bulur ve Fâtımî sempatizanı olabileceği yönündeki daha sınırlı yorumu tercih eder. (GAS XIV, PDF s. 217, § 2)
 
 ## Coğrafya ve seyahatler
 
@@ -138,11 +142,9 @@ Gençliğini muhtemelen Mezopotamya’da geçirdi. 320/932’de Tizpon’da bulu
 
 **Şehir** Tizpon
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** 320/932 yılında burada yaşadığını bildirir.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
 
 **Sıra** 2
 
@@ -150,69 +152,89 @@ Gençliğini muhtemelen Mezopotamya’da geçirdi. 320/932’de Tizpon’da bulu
 
 **Bölge** Irak
 
-**Açıklama** Biyografide belgelenen durak.
+**Açıklama** 7 Ramazan 331’de yola çıktı.
 
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
 
 **Sıra** 3
 
 **Şehir** Mehdiye
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** 337/947 olaylarını aktarış biçimi birinci elden tanıklığa işaret eder.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
 
 **Sıra** 4
 
 **Şehir** Endülüs
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** III. Abdurrahman döneminde burada bulundu.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
 
 **Sıra** 5
 
 **Şehir** Sicilmâse
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** 340/951 sonrasına ait işaretler burada bulunduğunu düşündürür.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
 
 **Sıra** 6
 
 **Şehir** Mısır
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** Ermenistan ve Azerbaycan yolunda geçti.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
 
 **Sıra** 7
+
+**Şehir** Ermenistan ve Azerbaycan
+
+**Açıklama** 344/955 olaylarını kendi gözlemleriyle anlattı.
+
+**GAS atfı** GAS XIV, PDF s. 216, § 3
+
+**Sıra** 8
 
 **Şehir** Basra
 
 **Bölge** Irak
 
-**Açıklama** Biyografide belgelenen durak.
+**Açıklama** 350/961’de tüccar Ahmed es-Sîrâfî ile görüştü.
 
-**GAS atfı** GAS XIV, 222 (PDF 216, § 3) / GAS XIV, 222 (PDF 216, § 4)
+**GAS atfı** GAS XIV, PDF s. 216, § 3
+
+**Sıra** 9
+
+**Şehir** Nusaybin, Musul, Basra ve Vâsıt
+
+**Açıklama** 358/969 yılı için saydığı Irak durakları. Kendi aralarındaki sıra kesin değildir.
+
+**GAS atfı** GAS XIV, PDF s. 216, § 4
+
+**Sıra** 10
+
+**Şehir** Palermo
+
+**Açıklama** 10 Receb 362 tarihli Sicilya tanıklığı.
+
+**GAS atfı** GAS XIV, PDF s. 217, § 1
 
 ## İlmî şahsiyeti
 
-İstahrî’nin atlasını ve kendi seyahat bilgisini karşılaştırarak metin ve haritaları yeniden ele aldı. Üç yazma grubunun içerikleri farklılık gösterir. Kramers farklı telif safhalarını yazmalardan ayırdı. (GAS XIV, 223 (PDF 217, § 3))
+Bir coğrafya kitabının okuyucuya ne sağladığı konusunda İbn Havkal ile [[el-makdisi|Makdisî]] farklı hükümler verir. İbn Havkal, Câhiz’in kitabını yararlı bulur. Makdisî ise aynı kitabı kısalığı yüzünden yetersiz görür. Bu karşılaştırma, önceki bir eserin coğrafyacılar tarafından nasıl okunduğunu doğrudan gösterir. (GAS XIV, PDF s. 155, § 4)
+
+[[el-istahri|İstahrî]]’nin atlasını ve kendi seyahat bilgisini karşılaştırarak metin ve haritaları yeniden ele aldı. Üç yazma grubunun içerikleri farklılık gösterir. Kramers farklı telif safhalarını yazmalardan ayırdı. (GAS XIV, 223 (PDF 217, § 3))
 
 Hazar’ı Karadeniz’e bağlı gösteren birden çok Batlamyus nüshasını karşılaştırdı. Hatanın kaynağını metnin aktarımında aradı. İncelediği nüshalardaki çizimi Batlamyus’un kendi görüşü kabul etmez. Bu karşılaştırma GAS’ta haritaların aktarımı için kullanılır. (GAS XIV, 226 (PDF 220, § 2))
 
 Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anlatısının içine yerleştirdi. Verilerin hepsi kişisel ölçüme dayanmaz. Eserin farklı redaksiyonlarında bu bölgenin tasviri izlenebilir. (GAS XIV, 224–225 (PDF 218, § 4))
 
 İslâm ülkeleri dışına taşan ekonomik ve kültürel bilgiler kaydetti. Ziyaret ettiği yerlerde ticari hareketleri izleyebilmesi tasvirin kapsamını genişletti. İslâm dünyası dışındaki bilgilerinin kaynakları her yerde saptanamıyor. Eritre ve Batı Avrupa’ya ilişkin kayıtlar müstakil incelemelere konu oldu. (GAS XIV, 227–228 (PDF 220, § 4))
+
+Sezgin, bu coğrafya geleneğinin haritalarını metinleriyle birlikte okur. Yolun uzunluğu mil, fersah veya yolculuk günü olarak yazıda verilebildiği için çizimin şematik görünüşü eserdeki mesafe bilgisinin sınırlı olduğu anlamına gelmez. (GAS X, PDF s. 350, § 3)
 
 ## Öne çıkan katkılar
 
@@ -240,7 +262,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Alan** Coğrafya ve bilim tarihi
 
-**Değerlendirme** İstahrî’nin atlasını ve kendi seyahat bilgisini karşılaştırarak metin ve haritaları yeniden ele aldı.
+**Değerlendirme** [[el-istahri|İstahrî]]’nin atlasını ve kendi seyahat bilgisini karşılaştırarak metin ve haritaları yeniden ele aldı.
 
 **Dayanak türü** GAS metni ve orada aktarılan tanıklık
 
@@ -306,13 +328,165 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Dayanak** İbn Ḥavḳal'ın sunduğu bilgiler sadece coğrafya tarihi açısından değil aynı zamanda kültür tarihi açısından ziyadesiyle kıymetli ve ilginçtir. İbn Ḥavḳal bu konuda el-Iştahî'yi aşmış seleflerinin ayak basmadığı ülkeleri tasvir etme imkanı bulmuştur. Her ne kadar İbn Ḥavḳal İslam dünyasının coğrafyasını yazmak gibi bir hedefle yola çıkmış da olsa İslam dışı dünyadan da öncekilerden daha az kıymetli olmayan bilgiler vermiştir. Büyük bir olasılıkla İslam ülkeleri dışında başka bir ülkeyi ziyaret etmemiş olan İbn Ḥavḳal'ın bu konuda kaynaklarının ne olduğu sorusu ise halen cevaplanabilmiş değildir. Ivan Hrbek'e göre İbn Ḥavḳal, Hazarlar ve Bulgarlar konusunda aktardıkları için el-İşṭahrî' de ispatlanamadığı gibi, kendine has kaynaklara sahip değildir? [228] Öte
 
-**Öncüller** İstahrî’nin bölge anlatıları.
+**Öncüller** [[el-istahri|İstahrî]]’nin bölge anlatıları.
 
 **İhtiyat kaydı** İslâm dünyası dışındaki bilgilerinin kaynakları her yerde saptanamıyor.
 
 **Sonraki etki ve tanıklar** Eritre ve Batı Avrupa’ya ilişkin kayıtlar müstakil incelemelere konu oldu.
 
 **GAS atfı** GAS XIV, 227–228 (PDF 220, § 4)
+
+### 5. İki yüzden fazla Berberî topluluğunun kaydı
+
+**Alt başlık** Mağrib anlatısında iki yüzden fazla Berberî topluluğunun adını kaydetti.
+
+**Alan** Coğrafya
+
+**Değerlendirme** Mağrib anlatısında iki yüzden fazla Berberî topluluğunun adını kaydetti. Bunların sayısı ve ayırt edilme biçimi, yolculuk anlatısının ötesinde bir bölge tasvirine işaret eder.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** el-İşṭahî'den bağımsız olan bölümler için İbn Ḥavḳal bizce malum olmayan kaynaklar kullanmış olmalıdır. Örneğin Mağrip'teki Berberi kabilelerinin 200 tanesinden fazlasının adını* ihtiva eden liste için şüphesiz bir veya daha fazla kaynak kullanmış ya da idari kayıtlardan veya defterlerden faydalanmış olmalıdır. Son olarak da, Michele Amari'nin geçtiğimiz yüzyılda işaret ettiği gibi İbn Ḥavḳal'ın Sicilya ziyareti sırasında yaptığı gözlemlerden hareketle kaleme aldığı coğrafya ve kültür tarihine dair tasvirlerin önemini de vurgulamak gerekir.S
+
+**Öncüller** Mağrib’deki temaslar ve muhtemel yerel bilgi kaynakları.
+
+**İhtiyat kaydı** Yazılı idare kayıtları ile sözlü haberlerin payını belirlemek mümkün değildir.
+
+**Sonraki etki ve tanıklar** Sezgin bu dökümü Mağrib hakkındaki malzemenin özgünlüğünü tartışırken kullanır.
+
+**GAS atfı** GAS XIV, PDF s. 221, § 3
+
+### 6. Suriye’nin askerî bölgeleri ve su ağı
+
+**Alt başlık** Sahil şehirlerini, gölleri, suları ve tahkim edilmiş yerleri Suriye’nin askerî-idarî bölgeleriyle ilişkilendirdi.
+
+**Alan** Coğrafya
+
+**Değerlendirme** Sahil şehirlerini, gölleri, suları ve tahkim edilmiş yerleri Suriye’nin askerî-idarî bölgeleriyle ilişkilendirdi. Metin ve harita birlikte okunduğunda bir bölgenin hem ulaşım hem savunma düzeni izlenebilir.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** "Bundan sonra Suriye ve ordugahlarını (ecnâd), dağları, suları yani nehirleri ve denizi, sahil kentlerini, Taberiye gölü, Zuğar gölü (Tsoar?), Suriye'nin arkasında kalan İsrail çöllerini kaydettim. Sonra doğu Akdeniz'i, özelliklerini ve yapısını, doğusundaki memleketlerin karşısında yer alan Batı tarafındaki şehirleri ve beldeleri anlattım. Calabria, Lombardiya ve Mora yarımadası olarak da bilinen Zana'daki hangi şehirlerin Bizans'a ait olduğuna ayrıca Akdeniz'in doğusundan çıkıp İstanbul'u saran dar körfeze, Bizans'ın sularına, en büyük nehirlerine ve şehirlerine değindim. İspanya'nın tasvirini ise Mağrip'le birlikte ele aldım, bir daha o konuya dönmeyeceğimîa
+
+**Öncüller** [[el-istahri|İstahrî]]’nin bölgesel tasviri ve müellifin ona getirdiği düzeltmeler.
+
+**İhtiyat kaydı** Yazarın eklediğini söylediği her unsurun bağımsız ölçümle elde edildiği söylenemez.
+
+**Sonraki etki ve tanıklar** İki coğrafyacının tasvirleri arasında hangi ayrıntıların değiştiği karşılaştırılabilir.
+
+**GAS atfı** GAS XIV, PDF s. 218, § 5
+
+### 7. Yukarı Mezopotamya’nın iç sınırları
+
+**Alt başlık** Diyârımudar, Diyârırebîa ve Diyârıbekir’i ayırarak akarsuların ve yerleşimlerin bu bölümlere göre konumunu anlattı..
+
+**Alan** Coğrafya
+
+**Değerlendirme** Diyârımudar, Diyârırebîa ve Diyârıbekir’i ayırarak akarsuların ve yerleşimlerin bu bölümlere göre konumunu anlattı.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** "Bu denizde bilinen ve üzerinde yaşam olan adalar ile üzerinde yaşanan ve meşhur olan ve bahsedilmesi gereken sair adaları kaydettim. Akabinde Diyar Muḍar, Diyar Rabi'a ve Diyar Bekr olarak bilinen Mezopotamya'yı, Fırat ve Dicle'nin özellikleriyle bu iki nehrin Mezopotamya'nın sınırlarını oluşturmasını, dağların listesini, yolları ve özelliklerini kaydettim. Ayrıca Irak'ın sularını, bataklıklarını, denize
+
+**Öncüller** Bölgesel harita ve yol bilgisi.
+
+**İhtiyat kaydı** Ortaçağ idarî adları kendi dönemlerindeki anlamlarıyla okunmalıdır.
+
+**Sonraki etki ve tanıklar** Bu kayıt [[el-istahri|İstahrî]] metniyle yapılan karşılaştırmada İbn Havkal’ın müdahalesini gösterir.
+
+**GAS atfı** GAS XIV, PDF s. 218, § 6
+
+### 8. Mihrân’ın Multan’dan itibaren güzergâhı
+
+**Alt başlık** Mihrân’ın Multan’dan itibaren güzergâhı
+
+**Değerlendirme** İbn Havkal, Hindistan tasvirinde Mihrân’ın (İndus) Multan’dan sonra hangi ülkelerden geçtiğini saptadığını bildirir. Nehrin güzergâhını şehirler, yollar ve kıyı kentleriyle birlikte verir.
+
+**Alan** Coğrafya
+
+**Dayanak türü** GAS’ta incelenen metin
+
+**Dayanak** ulaşan nehirlerini, akarsuların nasıl kollara ayrıldığını ve sularını hangi bölgelerden aldığını tasvir ettim. Huzistan'ı, sınırlarını, nehirlerini başka türlü bahsedilmesi gerekli olanları anlattım. Akabinde bütün Fars ülkesini nehirleri, gölleri, şehirlerinin konumu ve sahil kentleriyle birlikte anlattım, üzerine Kirman'ının karasını, gölünü, dağını, ovasını ve yolları ile güzergâhları aktardım. Bundan sonra Hindistan'ı şehirleri, yolları, güzergâhları, deniz ve sahil kentleriyle birlikte anlattım. Mihran (İndus) nehrinin Multan'dan itibaren güzergâhı ile Hindistan ve İslam ülkelerinden hangisinden geçtiğini titizlikle saptadım. Sonra Azerbaycan haritasını tamamladım, dağları, yolları, Aras ve Kura gibi tatlı su nehirlerini, denizle bağlantısı olmayan Van ve Urmiye (Hilâṭ ve Kâbüzân) gölünü çizdim. Ayrıca Kabk (Kafkasya) dağını da çizdim."
+
+**Öncüller** Bölge haritaları ve güzergâh tasvirleri.
+
+**İhtiyat kaydı** Bizzat ölçtüğü noktalar pasajda açıklanmaz.
+
+**Sonraki etki ve tanıklar** GAS müellifin önceki haritalar üzerinde yaptığını söylediği çalışmayı bu tarifle örneklendirir.
+
+**GAS atfı** GAS XIV, 225 (PDF 219, § 1)
+
+### 9. Mağrib’in kıyı ve yol ağına göre iki kesimde anlatılması
+
+**Alt başlık** Mağrib’in kıyı ve yol ağına göre iki kesimde anlatılması
+
+**Değerlendirme** Mısır’dan Mehdiye ve Kayrevan’a uzanan alanı, bu merkezlerden batıya devam eden alandan ayırır. Kıyı şehirlerinden çıkan yolların yönlerini ayrıca kaydeder.
+
+**Alan** Coğrafya
+
+**Dayanak türü** GAS’ta incelenen metin
+
+**Dayanak** "Akabinde Mağrip'i iki kısıma ayırarak kaydettim. Önce Mısırdan başlayıp, Mehdiye ve Kayrevan'a kadar, az da olsalar şehirleri ve ovaları anlattım. Sonra da Mağrip'in kalan kısmını Kayrevan ve Mehdiye'den Azilal'a kadar olan yerleri anlattım. Deniz'deki sahil şehirlerini kaydettim, tüm yönlere doğru olan yolları, özelliklerini, devamında batıya veya doğuya doğru mu gittiklerini belirttimîai
+
+**Öncüller** Mesâlik geleneği ve Mağrib hakkındaki kendi çalışması.
+
+**İhtiyat kaydı** Bu bölümleme seyahatlerinin birebir kronolojisini vermez.
+
+**Sonraki etki ve tanıklar** Blachère’in karşılaştırmasında Mağrib anlatısı İbn Havkal’ın kendi çalışmasının belirgin olduğu kısımlardandır (GAS XIV, 226 (PDF 219, § 3)).
+
+**GAS atfı** GAS XIV, 224 (PDF 218, § 3)
+
+### 10. Urmiye Gölü’nün adı ve konumu
+
+**Alt başlık** Urmiye Gölü’nün adı ve konumu
+
+**Değerlendirme** İbn Havkal gölü Kebûzân adıyla Merâga ile Urmiye arasına yerleştirir. Sezgin haritada gölün Hazar Denizi ile Van Gölü arasındaki konumunu gerçeğe yakın bulur.
+
+**Alan** Coğrafya
+
+**Dayanak türü** GAS’ta incelenen metin
+
+**Dayanak** İlk portolanlarda ortaya çıkan (ve bildiğimiz) Mare de Marga adlandırmasının Arap coğrafyacılarca bilinmediğine dikkat edilmelidir. Batlamyus (Geographie V, II, 5) bu gölü Martiane (veya Mantiane) olarak adlandırmıştır. Herhalde bunun enlemini 3° daha yukarıda tasavvur etmiştir. Bu gölün kabaca tasviri [510] Batlamyus'un Geographie adlı eserinin en eski Latince baskısındaki haritalarda Martiana Lacus olarak adlandırılmaktadır*. Anlaşıldığı kadarıyla uzun süredir kartografik olarak tespit edilen göl, bölgesel haritaları bir araya getiren Avrupalı haritacılarca o zamanlar yüksek itibara sahip Merâġa şehri ile irtibatlandırılmıştır. el-İşṭahrî (4./10. yy) bu gölü Urmiye şehri adı ile bilmekteydi. Onun halefi İbn Ḥavḳal, bunu Buhayretü Kebûzân adı ile el-Merâġa ve Urmiye' arasında bir göl olarak belirtmekte olup haritasında? (bkz. harita no: 11 a) gölün, Hazar Denizi ile Van Gölü arasında oldukça düzgün bir şekilde konumlandırdığı gerçeğe çok yakın bir tasvirini çizmiştir. Sührâb® da bunu Kebûzân olarak bilmekte ve onu Merâġa, Urmiye, Salmas ve Tebriz arasına konumlandırmaktadır. Ebü'l-Fidâ da bu gölü Buhayretü Telâ (Altın Göl) ve Buhayretü Urmiya olarak bilmektedir.
+
+**Öncüller** Batlamyus’un göl için kullandığı ad ile Arap coğrafyacılarının kayıtları GAS’ta karşılaştırılır.
+
+**İhtiyat kaydı** Portolanlardaki Mare de Marga adlandırmasını bu coğrafyacının kendisinin kullandığı sonucuna varılamaz.
+
+**Sonraki etki ve tanıklar** Sezgin bu tanıklığı Urmiye Gölü’nün Arap ve Avrupa haritalarındaki teşhisinde kullanır.
+
+**GAS atfı** GAS X, 509–510 (PDF 499, § 2)
+
+## Haritalar ve belgeler
+
+### Arabistan haritası
+
+**Kod** Sûretü’l-ard · müellif tanıklığı
+
+**Yazma** Müellifin toplantıdan önce çizdiğini bildirdiği harita
+
+**Açıklama** İstahrî ile karşılaştığı sırada bu bölge haritasının hazır olduğunu bildirir.
+
+**GAS atfı** GAS XIV, PDF s. 217, § 3
+
+### Azerbaycan haritası
+
+**Kod** Sûretü’l-ard · müellif tanıklığı
+
+**Yazma** Müellifin toplantıdan önce çizdiğini bildirdiği harita
+
+**Açıklama** İstahrî ile karşılaştığı sırada bu bölge haritasının hazır olduğunu bildirir.
+
+**GAS atfı** GAS XIV, PDF s. 217, § 3
+
+### Dünya haritası
+
+**Kod** GAS XII · 11
+
+**Yazma** İstanbul, Topkapı, III. Ahmed 3346, vr. 3b–4a
+
+**Açıklama** 479/1086 tarihli kopyada muhafaza edilen dünya haritası.
+
+**GAS atfı** GAS XII, PDF s. 354, § 81
 
 ## İlmî ilişkiler
 
@@ -354,9 +528,9 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Statü** Mevcut
 
-**Açıklama** K. el-Mesâlik ve'l-memâlik veya K. Şuretü'l-ard, Ulkeler ve Yollar Kitabı veya Dünyanın Sureti; Kramers'in 1931 ve 1932 yılında tanıdığı elyazmaları üç ayrı tür oluşturuyor. Tür I, büyük ihtimalle el-İşṭahî'nin kitabının üzerinde yapılmış ilk çalışma neticesinde ortaya çıkmıştır, de Goeje yayınının temelini oluşturmuştur: Leiden, Or. 314 (100 vd., bkz. Voorhoeve, s. 347), Oxford, Bodl., Hunt. 538 (150 vd., bkz. Uri No. 963, s. 209). Tür II, büyük ihtimalle İslam dünyası coğrafyasının tek başına ele alındığı bir çalışmadan oluşmaktadır, İstanbul, Saray, Ahmet III, 3346 (139 vd., 479 H., bkz. Kat. III, 581; ayrıca bkz. H. Ritter, Der İslam 19/1931/55), Ayasofya 2577 (175 vd., 8. yy. H., bkz. H. Ritter, a.g.y., s. 55). Tür III, muhtemelen tür Il'ye dayanan daha ileri bir dönemden 6./12. yy.'da yapılmış bir reaksiyondur, daha kısadır, 6./12. yy.'dan bazı öğeler içerir;' Yazmalar: İstanbul, Saray, Ahmet III, 3347 (158 vd., 8. yy. H., bkz. Kat. III, 581, bkz. H. Ritter, a.g.y., s. 55), Ayasofya 2934, Paris 2214 (53 vd., 858 H.), kime ait olduğu tespit edilememiş diğer elyazmaları: İst. Arkeol. Müzesi 527 (7. yy. H., eksik). Yayıncı (Leiden yazması temel alınarak) P.J. Uylenbroek tarandan Specimen geographico-historicum exhibens dissertationem de İbn Haukalo ... başlığıyla, [231] Leiden 1822; Chr. M. Fraehn tarafından yayımlanan başka özetler, De Chazaris excerpta ex scriptoribus arabicis ..., St. Petersburg 1822; J. Gildemeister tarafından yayımlanan özet, Scriptorum arabum de rebus Indicis loci et opuscula inedita ..., Bonn 1838; M. Amari'nin Fransızca tercümesinin bir kısmı, Description de Palerme à la moitié du Xe siècle de l'ère vulgaire par Ebn-Haucal, Journal Asiatique (Paris) 4e série, 5/1845/73-114 (Tekrar basım, İslamic Geography, Cilt 31, s. 101-142); M. J. de Goeje yayını (Leiden, Oxford, Paris elyazmaları temel alınarak), Leiden 1870; tamamının yayını (Saray 3346 yazması temel alınarak) J. H. Kramers ve diğerleri tarandan, Leiden 1939 (Tekrar basım İslamic Geography Cilt 35); baskı Beyrut tarihsiz; Frans. tercü.: J. H. Kramers ve G. Wiet, Paris 1964, Kitap tenkidi, A. Miquel, Arabica (Leiden) 12/1965/326-327; B. Spuler, Der İslam 42/1966/269; Fars. tercü.: von Caʿfer
+**Açıklama** İstahrî’nin atlasından hareketle hazırlanmış, seyyahın gözlemleriyle yeniden düzenlenmiş coğrafya kitabıdır. Üç yazma grubu, yapılan eklemeleri ve kısaltmaları izlemeye imkân verir.
 
-**Nüshalar** İstanbul, Saray, Ahmet III, 3347 (158 vd., 8. yy. H., bkz. Kat. III, 581, bkz. H. Ritter, a.g.y., s. 55), Ayasofya 2934, Paris 2214 (53 vd., 858 H.), kime ait olduğu tespit edilememiş diğer elyazmaları: İst. Arkeol. Müzesi 527 (7. yy. H., eksik). Yayıncı (Leiden yazması temel alınarak) P.J. Uylenbroek tarandan Specimen geographico-historicum exhibens dissertationem de İbn Haukalo ... başlığıyla, [231] Leiden 1822; Chr. M. Fraehn tarafından yayımlanan başka özetler, De Chazaris excerpta ex scriptoribus arabicis ..., St. Petersburg 1822; J. Gildemeister tarafından yayımlanan özet, Scriptorum arabum de rebus Indicis loci et opuscula inedita ..., Bonn 1838; M. Amari'nin Fransızca tercümesinin bir kısmı, Description de Palerme à la moitié du Xe siècle de l'ère vulgaire par Ebn-Haucal, Journal Asiatique (Paris) 4e série, 5/1845/73-114 (Tekrar basım, İslamic Geography, Cilt 31, s. 101-142); M. J. de Goeje yayını (Leiden, Oxford, Paris elyazmaları temel alınarak), Leiden 1870; tamamının yayını (Saray 3346 yazması temel alınarak) J. H. Kramers ve diğerleri tarandan, Leiden 1939 (Tekrar basım İslamic Geography Cilt 35); baskı Beyrut tarihsiz; Frans. tercü.: J. H. Kramers ve G. Wiet, Paris 1964, Kitap tenkidi, A. Miquel, Arabica (Leiden) 12/1965/326-327; B. Spuler, Der İslam 42/1966/269; Fars. tercü.: von Caʿfer Şe'âr, Tahran 1345; VI. Minorsky, Caucasia IV ... § 3. Passages on Armenia and the Caucasus from İbn Ḥavḳal's Kitab al-masālik wa-l-mamālik, Bulletin of the School of Oriental and African Studies (London) 15/1953/504-529 (ekrar basim, İslamic Geography Cilt 312, s. 288-313, özel., s. 301-310).
+**Nüshalar** Leiden, Or. 314 (100 vd., bkz. Voorhoeve, s. 347) · GAS XIV, PDF s. 223, § 2 · Oxford, Bodleian, Hunt. 538 (150 vd., bkz. Uri No. 963, s. 209) · GAS XIV, PDF s. 223, § 2 · İstanbul, III. Ahmed 3346 (139 vd., 479 H., bkz. Kat. III, 581; ayrıca bkz. H. Ritter, Der İslam 19/1931/55) · GAS XIV, PDF s. 223, § 2 · İstanbul, Ayasofya 2577 (175 vd., 8. yy. H., bkz. H. Ritter, a.g.y., s. 55) · GAS XIV, PDF s. 223, § 2 · İstanbul, III. Ahmed 3347 (158 vd., 8. yy. H., bkz. Kat. III, 581, bkz. H. Ritter, a.g.y., s. 55) · GAS XIV, PDF s. 223, § 2 · İstanbul, Ayasofya 2934 · GAS XIV, PDF s. 223, § 2 · Paris, 2214 (53 vd., 858 H.) · GAS XIV, PDF s. 223, § 2 · İstanbul, Arkeoloji Müzesi 527 (7. yy. H., eksik) · GAS XIV, PDF s. 223, § 2
 
 **Neşir ve tercüme** Yayıncı (Leiden yazması temel alınarak) P.J. Uylenbroek tarandan Specimen geographico-historicum exhibens dissertationem de İbn Haukalo ... başlığıyla, [231] Leiden 1822; Chr. M. Fraehn tarafından yayımlanan başka özetler, De Chazaris excerpta ex scriptoribus arabicis ..., St. Petersburg 1822; J. Gildemeister tarafından yayımlanan özet, Scriptorum arabum de rebus Indicis loci et opuscula inedita ..., Bonn 1838; M. Amari'nin Fransızca tercümesinin bir kısmı, Description de Palerme à la moitié du Xe siècle de l'ère vulgaire par Ebn-Haucal, Journal Asiatique (Paris) 4e série, 5/1845/73-114 (Tekrar basım, İslamic Geography, Cilt 31, s. 101-142); M. J. de Goeje yayını (Leiden, Oxford, Paris elyazmaları temel alınarak), Leiden 1870; tamamının yayını (Saray 3346 yazması temel alınarak) J. H. Kramers ve diğerleri tarandan, Leiden 1939 (Tekrar basım İslamic Geography Cilt 35); baskı Beyrut tarihsiz; Frans. tercü.: J. H. Kramers ve G. Wiet, Paris 1964, Kitap tenkidi, A. Miquel, Arabica (Leiden) 12/1965/326-327; B. Spuler, Der İslam 42/1966/269; Fars. tercü.: von Caʿfer Şe'âr, Tahran 1345; VI. Minorsky, Caucasia IV ... § 3. Passages on Armenia and the Caucasus from İbn Ḥavḳal's Kitab al-masālik wa-l-mamālik, Bulletin of the School of Oriental and African Studies (London) 15/1953/504-529 (ekrar basim, İslamic Geography Cilt 312, s. 288-313, özel., s. 301-310). Şe'âr, Tahran 1345; VI. Minorsky, Caucasia IV ... § 3. Passages on Armenia and the Caucasus from İbn Ḥavḳal's Kitab al-masālik wa-l-mamālik, Bulletin of the School of Oriental and African Studies (London) 15/1953/504-529 (ekrar basim, İslamic Geography Cilt 312, s. 288-313, özel., s. 301-310).
 
@@ -366,13 +540,39 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Eser adı** Sicilyalıların ahlâk ve kültürü üzerine tasarlanan kitap
 
-**Alan** Coğrafya ve ilgili eserler
+**Alan** Sicilya’nın toplumsal ve kültürel tarihi
 
 **Statü** Şüpheli
 
 **Açıklama** sırasında Sicilyalıların ahlak ve kültürlerine dair 10 bölümlük bir kitap yazmaya karar verir.' Sicilya'da bulunuş tarihi olarak Palermo'dan bahsettiği 10 Recep 362 (16 Nisan 973) Cuma günü bir ipucu verebilir.?
 
 **GAS atfı** GAS XIV, 223 (PDF 217, § 1)
+
+## Yazma nüshaların dağılımı
+
+**Şehir** Leiden
+
+**Sayi** 1
+
+**Kutuphaneler** Leiden, Or. 314 (100 vd., bkz. Voorhoeve, s. 347) · GAS XIV, PDF s. 223, § 2
+
+**Şehir** Oxford
+
+**Sayi** 1
+
+**Kutuphaneler** Oxford, Bodleian, Hunt. 538 (150 vd., bkz. Uri No. 963, s. 209) · GAS XIV, PDF s. 223, § 2
+
+**Şehir** İstanbul
+
+**Sayi** 5
+
+**Kutuphaneler** İstanbul, III. Ahmed 3346 (139 vd., 479 H., bkz. Kat. III, 581; ayrıca bkz. H. Ritter, Der İslam 19/1931/55) · GAS XIV, PDF s. 223, § 2 • İstanbul, Ayasofya 2577 (175 vd., 8. yy. H., bkz. H. Ritter, a.g.y., s. 55) · GAS XIV, PDF s. 223, § 2 • İstanbul, III. Ahmed 3347 (158 vd., 8. yy. H., bkz. Kat. III, 581, bkz. H. Ritter, a.g.y., s. 55) · GAS XIV, PDF s. 223, § 2 • İstanbul, Ayasofya 2934 · GAS XIV, PDF s. 223, § 2 • İstanbul, Arkeoloji Müzesi 527 (7. yy. H., eksik) · GAS XIV, PDF s. 223, § 2
+
+**Şehir** Paris
+
+**Sayi** 1
+
+**Kutuphaneler** Paris, 2214 (53 vd., 858 H.) · GAS XIV, PDF s. 223, § 2
 
 ## Kaynak tenkidi
 
@@ -408,7 +608,49 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **GAS atfı** GAS XIV, 227–228 (PDF 220, § 4)
 
+### Atlasın kökeni hakkında iki açıklama
+
+**Tür** Kaynak tenkidi
+
+**Açıklama** Miller haritaları Batlamyus etkisinden uzaklaşma olarak yorumlar. Sezgin bu açıklamaya karşı çıkar. Eski İran atlaslarıyla ilişkiyi kuvvetli bir ihtimal sayarken beşerî coğrafyadaki ilerlemeyi ayrıca vurgular.
+
+**GAS atfı** GAS X, PDF s. 149, § 3
+
+### İstahrî’den alınan bölümler ile bağımsız tasvirler
+
+**Tür** Kaynak tenkidi
+
+**Açıklama** Blachère’in karşılaştırmasına göre Arabistan’dan Sistan’a kadar birçok bölüm önceki metni yakından izler. Mısır, Suriye, Irak ve Mezopotamya’da önceki tertip korunmuş, Mağrib, Endülüs ve Sicilya’da İbn Havkal’ın kendi çalışması belirleyici olmuştur. Sezgin bu ayırımın bütün ayrıntılarıyla kesinleşmediğini belirtir.
+
+**GAS atfı** GAS XIV, PDF s. 219, § 3
+
+### Eritre haberlerinin kaynağı
+
+**Tür** Kaynak tenkidi
+
+**Açıklama** Kramers, Eritre’nin kültür ve iktisat coğrafyası hakkındaki malzemeyi III./IX. yüzyıl Arap kaynaklarına bağlar. Sezgin’in aktardığı bu değerlendirme, her tasvirin şahsî seyahate bağlanmasını önler.
+
+**GAS atfı** GAS XIV, 228 (PDF 221, § 1)
+
+### Kazvînî’nin Âsârü’l-bilâd’ına dolaylı aktarım
+
+**Tür** Kaynak tenkidi
+
+**Açıklama** Sezgin, Kazvînî’nin bu müellife kadar giden malzemeyi Yâkūt’un Mu‘cemü’l-büldân’ı aracılığıyla almış olabileceğini belirtir. Bu ayrım Âsârü’l-bilâd’ın doğrudan kaynaklarının sayısını etkiler.
+
+**GAS atfı** GAS XV, 57–58 (PDF 65, § 1)
+
 ## GAS’ta anılan kaynaklar
+
+### Klasik
+
+**Eser** İbn Havkal’ın İstahrî ile görüşmesine ilişkin tanıklığı
+
+**Nitelik** Metin tanıklığı
+
+**Bilgi** İbn Ḥavḳal daha gençliğinde coğrafyayla uğraşmak eğilimine sahip olduğunu belirtir. Yaşlı meslektaşı el-İşṭahrî ile karşılaştığında - tarihi tam olarak vermemiştir - kitabının bir bölümünü tamamlamış ve en azından Azerbaycan ve Arabistan haritalarını hali hazırda çizmiş bulunuyordu. Daha o dönemde coğrafya bilgisi o kadar ileriydi ki el-İşṭahrî kitabını elden geçirerek ona bir iyilik yapmasını istemişti.'
+
+**GAS atfı** GAS XIV, PDF s. 217, § 3
 
 ### Neşir ve tercüme
 
@@ -420,7 +662,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **GAS atfı** GAS XIV, 230–231 (PDF 223, § 2) / GAS XIV, 231 (PDF 224, § 1)
 
-### Incelemeler
+### İncelemeler
 
 **Eser** GAS’ın verdiği kaynak ve araştırma künyeleri
 
@@ -433,6 +675,42 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 **Konu** Turks, İran and the Caucasus in the Middle Ages, London 1978, III, 132, VII, 517-520; F. Ş. Esved, Harâ iṭu İbn Ḥavḳal fî kitâbihi Ṣûretü'l-ard, Mecelletü Külliyâti'l-Âdâb (Bagdat) 26/1979/621-677; J. Vemet, Dictionary of Scientific Biography VI, 186.
 
 **GAS atfı** GAS XIV, 230 (PDF 223, § 1)
+
+### Kataloglar
+
+**Eser** Sûretü’l-ard (el-Mesâlik ve’l-memâlik)
+
+**Nitelik** GAS yazma ve katalog kaydı
+
+**Kapsam** K. el-Mesâlik ve'l-memâlik veya K. Şuretü'l-ard, Ulkeler ve Yollar Kitabı veya Dünyanın Sureti; Kramers'in 1931 ve 1932 yılında tanıdığı elyazmaları üç ayrı tür oluşturuyor. Tür I, büyük ihtimalle el-İşṭahî'nin kitabının üzerinde yapılmış ilk çalışma neticesinde ortaya çıkmıştır, de Goeje yayınının temelini oluşturmuştur: Leiden, Or. 314 (100 vd., bkz. Voorhoeve, s. 347), Oxford, Bodl., Hunt. 538 (150 vd., bkz. Uri No. 963, s. 209). Tür II, büyük ihtimalle İslam dünyası coğrafyasının tek başına ele alındığı bir çalışmadan oluşmaktadır, İstanbul, Saray, Ahmet III, 3346 (139 vd., 479 H., bkz. Kat. III, 581; ayrıca bkz. H. Ritter, Der İslam 19/1931/55), Ayasofya 2577 (175 vd., 8. yy. H., bkz. H. Ritter, a.g.y., s. 55). Tür III, muhtemelen tür Il'ye dayanan daha ileri bir dönemden 6./12. yy.'da yapılmış bir reaksiyondur, daha kısadır, 6./12. yy.'dan bazı öğeler içerir;' Yazmalar: İstanbul, Saray, Ahmet III, 3347 (158 vd., 8. yy. H., bkz. Kat. III, 581, bkz. H. Ritter, a.g.y., s. 55), Ayasofya 2934, Paris 2214 (53 vd., 858 H.), kime ait olduğu tespit edilememiş diğer elyazmaları: İst. Arkeol. Müzesi 527 (7. yy. H., eksik). Yayıncı (Leiden yazması temel alınarak) P.J. Uylenbroek tarandan Specimen geographico-historicum exhibens dissertationem de İbn Haukalo ... başlığıyla, [231] Leiden 1822; Chr. M. Fraehn tarafından yayımlanan başka özetler, De Chazaris excerpta ex scriptoribus arabicis ..., St. Petersburg 1822; J. Gildemeister tarafından yayımlanan özet, Scriptorum arabum de rebus Indicis loci et opuscula inedita ..., Bonn 1838; M. Amari'nin Fransızca tercümesinin bir kısmı, Description de Palerme à la moitié du Xe siècle de l'ère vulgaire par Ebn-Haucal, Journal Asiatique (Paris) 4e série, 5/1845/73-114 (Tekrar basım, İslamic Geography, Cilt 31, s. 101-142); M. J. de Goeje yayını (Leiden, Oxford, Paris elyazmaları temel alınarak), Leiden 1870; tamamının yayını (Saray 3346 yazması temel alınarak) J. H. Kramers ve diğerleri tarandan, Leiden 1939 (Tekrar basım İslamic Geography Cilt 35); baskı Beyrut tarihsiz; Frans. tercü.: J. H. Kramers ve G. Wiet, Paris 1964, Kitap tenkidi, A. Miquel, Arabica (Leiden) 12/1965/326-327; B. Spuler, Der İslam 42/1966/269; Fars. tercü.: von Caʿfer
+
+**GAS atfı** GAS XIV, PDF s. 223, § 2
+
+### Genel tarihler
+
+**Eser** Reinaud, Introduction, s. LXXXII-LXXXVIII
+
+**Nitelik** GAS’ta anılan genel başvuru eseri
+
+**Kapsam** Âlimin GAS bibliyografyasındaki kayıt.
+
+**GAS atfı** GAS XIV, 229–230 (PDF 222, § 2)
+
+**Eser** Brockelmann SI, 408
+
+**Nitelik** GAS’ta anılan genel başvuru eseri
+
+**Kapsam** Âlimin GAS bibliyografyasındaki kayıt.
+
+**GAS atfı** GAS XIV, 229–230 (PDF 222, § 2)
+
+**Eser** Kračkovskij, s. 199-204
+
+**Nitelik** GAS’ta anılan genel başvuru eseri
+
+**Kapsam** Âlimin GAS bibliyografyasındaki kayıt.
+
+**GAS atfı** GAS XIV, 229–230 (PDF 222, § 2)
 
 ## Cilt ve sayfa dizini
 
@@ -796,6 +1074,54 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **İçerik** Şe'âr, Tahran 1345; VI. Minorsky, Caucasia IV ... § 3. Passages on Armenia and the Caucasus from İbn Ḥavḳal's Kitab al-masālik wa-l-mamālik, Bulletin of the School of Oriental and African Studies (London) 15/1953/504-529 (ekrar basim, İslamic Geography Cilt 312, s. 288-313, özel., s. 301-310).
 
+**GAS atfı** GAS X, 7 (PDF 39, § 2)
+
+**Bölüm** Diğer cilt ve maddelerden tanıklık
+
+**İçerik** Arap coğrafyacılığının araştırıldığı bu verimli döneminde bitmek tükenmek bilmeyen bir azimle çalışan Leidenli oryantalist M.J. de Goeje, birçok Bibliotheca Geographorum Arabicorum eseri kaleme alarak büyük bir katkı sağlayıp 1870 ile 1894 yılları arasında Arap coğrafyası ile ilgili dokuz klasik eser yayımlamıştır. Bunlar el-İşṭahrî, İbn Ḥavḳal, el-Maḳdisî (Mukaddesî), Ḳudâme b. Caʿfer, İbn Faḳîh, İbn Ḫurredâẕbih, İbn Rüsteh, Yaʿḳûbî'nin K. el-büldân ve Mesʿûdî'nin et-Tenbîh ve'l-işrâf adlı eserleri idi.
+
+**GAS atfı** GAS XI, 10 (PDF 23, § 3)
+
+**Bölüm** Diğer cilt ve maddelerden tanıklık
+
+**İçerik** Doğu Akdeniz'de bir deniz yolu Suriye ve Anadolu'yu Kobstantinopolis ile birleştirmektedir. Bu rota Arap coğrafyacı İbn Ḥavḳal (10. yüzyılın ilk yarısı) tarafından açıklanmaktadır. Bu rotanın istasyonları arasında Attalia (Antalya)+ bulunmaktadır. Doğu sahil yolunun Yunan adalarını İskenderiye ile bağladığını belirtmek gerekir. Bu güzergâh Mısır, Suriye ve Güneydoğu Anadolu'nun limanları üzerinden Ege adalarına (el-Ceza'irü'l-mü ellefe) gitmektedir. el-Bekrî, bu yolu 17 istasyonuyla birlikte tarif etmektedir.
+
+**GAS atfı** GAS XIII, 322 (PDF 322, § 2)
+
+**Bölüm** Diğer cilt ve maddelerden tanıklık
+
+**İçerik** el-İdrîsî, elinde mevcut kaynakları şöyle sıralamaktadır: el-Mesʿûdî'nin K. el-'Acâ ib'i, K. Ebî Naṣr el-Ceyhânî, K. ʿUbeydullah b. Ḫurredâẕbih, K. Aḥmed b. ʿUmer el-ʿUẕrî, K. İbn Ḥavḳal, K. Hânâh, b. Hakân el-Kîmâki, K. Mûsâ b. Ḳâsım el-Karedî (?), Yâkûbî'nin K. (el-Büldân'1), K. İsḥâḳ b. el-Ḥasan (b. ez-Zeyyât), Ḳudâme b. Ca'fer' in K. (el-Harâc'1), K. Baṭlamyûs el-Eklîdî ve Orosius'un kitabı.
+
+**GAS atfı** GAS X, PDF s. 350, § 3
+
+**Bölüm** Yol ölçüleri ve şematik harita
+
+**İçerik** Bu coğrafî literatürün başlıca temsilcileri olan Ebû Zeyd el-Belḫî, el-Ceyhânî, el-İşṭahrî, İbn Ḥavḳal ve el-Maḳdisî uzaklıkların mil, parasang ve günlük seyahat olarak verildiği ve metinlere eşlik eden haritalar olarak düşünülmediğinde basit kartografik tasvir diye bugünkü okuyucular tarafından haksız bir şekilde damgalayacakları şematik bir tür olan haritalar (bkz. yk., s. 130 vd.) kullanmışlardır. İslam dünyasını doğudan batıya, güneyden kuzeye kat eden metinlerin yazarları, kendi gözlemlerine dayanarak çok gelişmiş yazılı eserler bırakmışlarıdr. Bu
+
+**GAS atfı** GAS X, PDF s. 149, § 3
+
+**Bölüm** Atlasın kökeni hakkında iki açıklama
+
+**İçerik** ʿAbbâsî İmparatorluğu'nun doğusunda 4./10. yüzyılda matematiksel coğrafya kurallarını ve Meʾmûn coğrafyacıları tarafından oluşturulan haritalardaki kuralları tamamıyla göz ardı eden ve okyanusları ile ülkeleri kaba hatlarıyla şablon şeklinde ortaya koyan harita türüyle İslamî haritacılıkta tuhaf bir durum oluşmuştur. K. Miller'in bu haritaların "Arap haritacılığının Yunan geleneğinden ve ilk başlarda ilahlaştırılmış Batlamyus'tan kurtulma ve uzaklaşma" olarak açıkladığı görüşünün aksine' ben bunun Meʾmûn haritalarından habersiz olarak oluşturulduğunu düşünmekteyim. Bu haritalar büyük ihtimalle J. H. Kramers' in tabiriyle "İslamî şartlara göre düzeltilmiş ve oluşturulmuş" eski İran atlaslarının geleneğine dayanmaktadır.? Bu haritacılık akımının ana temsilcileri Ebû Zeyd el-Belḫî, el-İşṭahrî (bkz. harita no: 10), İbn Ḥavḳal (bkz. harita no: 11) ve el-akdisî'dir (el-Mukaddesî bkz. harita no: 12). Onların eserlerinde beşerî coğrafya bariz bir ilerleme kaydetmiştir.
+
+**GAS atfı** GAS XIV, PDF s. 219, § 3
+
+**Bölüm** İstahrî’den alınan bölümler ile bağımsız tasvirler
+
+**İçerik** İbn Ḥavḳal'ın selefi el-İşṭahî'nin kitabı üzerinde yaptığı çalışmalarla, el-İşṭahî'nin kitaplarına ne kadar katkıda bulunmuş olduğu meselesi tam olarak aydınlığa kavuşmamıştır. Bununla birlikte Regis Blachère her iki kitabı fazla detaya girmeden ana hatlarıyla karşılaştırmıştır. Blachère'e göre İbn Ḥavḳal, el-İşṭahî'nin kitabından söylediğinden çok daha fazla yararlanmıştır. İbn Ḥavḳal, kitabın planının yanı sıra, Arabistan, Hint Okyanusu, Huzistan, Fars, Kirman, Deylem, Hazar Denizi, Horasan ve Sistan ile ilgili bölümleri olduğu gibi almıştır. İbn Ḥavḳal bu bölümlere ilginç ama çok kısa bazı notlar eklemekle yetinmiştir. İbn Ḥavḳal ayrıca Mısır, Suriye, Irak ve Mezopotomya ile ilgili bölümleri de genel hatlarıyla el-İşṭahrî' den almıştır. Sadece Mağrip, İspanya, Sicilya bölümleri İbn Ḥavḳal'ın kendi çalışmaları neticesinde ortaya çıkmıştır.'
+
+**GAS atfı** GAS XV, 57–58 (PDF 65, § 1)
+
+**Bölüm** Kazvînî’nin Âsârü’l-bilâd’ına dolaylı aktarım
+
+**İçerik** el-Ḳazvînî'nin K. Asâri'l-bilâd adlı eserinde hangi kaynaklardan istifade ettiği meselesi bugüne kadar tam bir aydınlığa kavuşturulamamıştır. Fakat [58] her halükarda Ferdinand Wüstenfeld' tarafından 50 kadar olduğu iddia edilen kaynak sayısının, bir kısmı Yâküt'un Muʿcemü'l-büldân eseri üzerinden dolaylı olarak Âşâru'l-bilâd'a girdiği için, azaltılması gerekmektedir. Bunlar arasında el-Ya'kübî, İbnü'l-Fakih, İbn Faḍlân, Ebû Dülef, İbn Ḥavḳal, el-Maḳdisî'nin kitapları sayılabilir? Ayrıca Yâküt'un kitabının As̱âru'l-bilâd'ın doğrudan kaynakları arasında açık arayla birinci sırada bulunduğu da kesin gibidir. Eserin diğer dolaylı kaynakları arasında da şunlar sayılabilir: İbn Rüste'nin K. el-A ʿlâki'n-nefise adlı eseri, Mesʿûdî'nin Mürücü'z-zeheb adlı kitabı, S̱eʿâlibî'nin K. el-Me ʿârif' i, Bîrûnî'nin K. el-Ásâri'l-bâkıye adlı yapitı, Ebû Hâmid el-Gırnâṭi'nin Tuḥfetü'l-elbâb ve el-Mu'rib ʿan ba di ʿacâ'ibi'l-mağrib aslı eserleri, İbrâhîm b. Ya'küb'un seyahatnamesi, Ebü'l-ʿAbbâs el-ʿUẕrî'nin Nizâmü'l-mercân adlı kitabı, Ceyhânî' nin K. el-Mesâlik' i, Muḥammed b. Zekeriyyâ er-Râzî' nin şimdiye kadar bilinmeyen bir risalesi ve günümüze pek çok nüshası ulaşmış olan anonim Tuḥfetü'l- ʿacâ ib adhı yapıt (bkz. aş. 69).
+
+**GAS atfı** GAS X, 509–510 (PDF 499, § 2)
+
+**Bölüm** Urmiye Gölü’nün adı ve konumu
+
+**İçerik** İlk portolanlarda ortaya çıkan (ve bildiğimiz) Mare de Marga adlandırmasının Arap coğrafyacılarca bilinmediğine dikkat edilmelidir. Batlamyus (Geographie V, II, 5) bu gölü Martiane (veya Mantiane) olarak adlandırmıştır. Herhalde bunun enlemini 3° daha yukarıda tasavvur etmiştir. Bu gölün kabaca tasviri [510] Batlamyus'un Geographie adlı eserinin en eski Latince baskısındaki haritalarda Martiana Lacus olarak adlandırılmaktadır*. Anlaşıldığı kadarıyla uzun süredir kartografik olarak tespit edilen göl, bölgesel haritaları bir araya getiren Avrupalı haritacılarca o zamanlar yüksek itibara sahip Merâġa şehri ile irtibatlandırılmıştır. el-İşṭahrî (4./10. yy) bu gölü Urmiye şehri adı ile bilmekteydi. Onun halefi İbn Ḥavḳal, bunu Buhayretü Kebûzân adı ile el-Merâġa ve Urmiye' arasında bir göl olarak belirtmekte olup haritasında? (bkz. harita no: 11 a) gölün, Hazar Denizi ile Van Gölü arasında oldukça düzgün bir şekilde konumlandırdığı gerçeğe çok yakın bir tasvirini çizmiştir. Sührâb® da bunu Kebûzân olarak bilmekte ve onu Merâġa, Urmiye, Salmas ve Tebriz arasına konumlandırmaktadır. Ebü'l-Fidâ da bu gölü Buhayretü Telâ (Altın Göl) ve Buhayretü Urmiya olarak bilmektedir.
+
 ## On yedi ciltte kullanılan tanıklar
 
 **Cilt** 1
@@ -804,7 +1130,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 2
 
@@ -812,7 +1138,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 3
 
@@ -820,7 +1146,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 4
 
@@ -828,7 +1154,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 5
 
@@ -836,7 +1162,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 6
 
@@ -844,7 +1170,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 7
 
@@ -852,7 +1178,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 8
 
@@ -860,7 +1186,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 9
 
@@ -868,7 +1194,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 10
 
@@ -876,7 +1202,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 39, 41, 42, 149, 350, 499, 504, 579
+**Açıklama** Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi. Yol ölçüleri ve şematik harita (GAS X, PDF s. 350, § 3). Atlasın kökeni hakkında iki açıklama (GAS X, PDF s. 149, § 3).
 
 **Cilt** 11
 
@@ -884,7 +1210,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 23, 24, 26, 464, 521, 530, 554, 564, 570, 576, 583
+**Açıklama** Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi.
 
 **Cilt** 12
 
@@ -892,7 +1218,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 354
+**Açıklama** Dünya haritası, levha 11.
 
 **Cilt** 13
 
@@ -900,7 +1226,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 322, 338, 394, 509, 513, 525
+**Açıklama** Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi.
 
 **Cilt** 14
 
@@ -916,7 +1242,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 65, 73, 75, 81, 229, 272, 287, 329, 337, 350, 353, 355, 356, 357, 359, 362, 363, 366, 367, 369, 372, 373, 374, 375, 376, 378, 380, 381, 383, 384, 385, 387, 389, 391, 392, 395, 396, 397, 400, 401, 402, 404, 405, 406, 407, 408, 409, 410, 412, 413, 416
+**Açıklama** Denetim cetvelinde gösterilen atıflar. PDF sayfaları 65.
 
 **Cilt** 16
 
@@ -924,7 +1250,7 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 17
 
@@ -932,4 +1258,4 @@ Mısır’ı iki kısım hâlinde inceleyerek su ve iskân düzenini bölge anla
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.

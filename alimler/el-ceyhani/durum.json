@@ -1,10 +1,10 @@
 {
   "id": "el-ceyhani",
   "ad": "el-Ceyhânî",
-  "chatgpt_durum": "devam_ediyor",
+  "chatgpt_durum": "incelendi",
   "gemini_durum": "atandi_chatgpt",
   "claude_durum": "bekliyor",
-  "eser_sayisi": 5,
-  "katki_sayisi": 4,
-  "notlar": "Ana madde ve bibliyografya işlendi. Çapraz cilt tanıkları, nüsha dağılımı ve tamlık denetimi açık."
+  "eser_sayisi": 8,
+  "katki_sayisi": 7,
+  "notlar": "Açık bağlam kaydı: 32. Pasaj cetvelindeki gerekçeler geçerlidir."
 }

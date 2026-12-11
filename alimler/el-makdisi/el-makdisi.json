@@ -4,13 +4,15 @@
   "ad_tam": "Şemsüddin Ebû Abdullah Muhammed b. Ahmed b. Ebî Bekr el-Bennâ el-Beşşârî",
   "arapca_ad": "شمس الدين أبو عبد الله محمد بن أحمد بن أبي بكر البناء البشاري",
   "lakaplar": [],
-  "bati_adlari": [],
+  "bati_adlari": [
+    "el-Mukaddesî (GAS XIV, PDF s. 226, § 6)"
+  ],
   "madde_seviyesi": "A",
   "sablon_tipi": "cografya",
   "donem": "4. hicrî yüzyıl çevresi",
   "yuzyil_hicri": 4,
   "dogum": "Muhtemelen 335/946 (GAS XIV, 234 (PDF 226, § 6) / GAS XIV, 235 (PDF 227, § 2))",
-  "vefat": "GAS’ta açıkça belirtilmiyor (GAS XIV, 234 (PDF 226, § 6) / GAS XIV, 235 (PDF 227, § 2))",
+  "vefat": "Kesin tarih bilinmiyor. Sezgin muhtemelen 390/1000 yılına kadar yaşadığını belirtir (GAS XIV, PDF s. 228, § 1).",
   "sehirler": [
     "Kudüs",
     "Mekke",
@@ -55,10 +57,24 @@
     "seyahat_rotasi": [
       {
         "sira": 1,
-        "sehir": "GAS’ta açıkça belirtilmiyor",
-        "bolge": "GAS’ta açıkça belirtilmiyor",
-        "aciklama": "Kesin güzergâh eldeki biyografik kayıttan çıkarılamıyor.",
-        "gas": "GAS XIV, 234 (PDF 226, § 6) / GAS XIV, 235 (PDF 227, § 2)"
+        "sehir": "Mekke",
+        "bolge": "Hicaz",
+        "aciklama": "356/966 tarihli ziyaret.",
+        "gas": "GAS XIV, PDF s. 227, § 2"
+      },
+      {
+        "sira": 2,
+        "sehir": "Mekke",
+        "bolge": "Hicaz",
+        "aciklama": "367/977 tarihli ziyaret.",
+        "gas": "GAS XIV, PDF s. 227, § 2"
+      },
+      {
+        "sira": 3,
+        "sehir": "Mekke",
+        "bolge": "Hicaz",
+        "aciklama": "377/987 tarihli ziyaret.",
+        "gas": "GAS XIV, PDF s. 227, § 2"
       }
     ]
   },
@@ -66,14 +82,20 @@
     "Coğrafya",
     "Beşerî Coğrafya"
   ],
-  "epigraf_ozet": "Gördüklerini, güvenilir kişilerden duyduklarını ve kitaplarda bulduklarını ayrı tanıklık türleri olarak açıkladı. Her kaydın doğrudan gözlem sayılması bu ayrımı ortadan kaldırır. Sprenger ve Miquel yöntemini tartışırken önsözden yararlandı. (GAS XIV, 239–240 (PDF 231, § 1))",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII külliyatının yerel metni esas alınmıştır. Dizin bölümünde ana maddenin kaynak pasajları, dipnotları ve bibliyografik kayıtları verilmiştir. PDF sayfası ve paragraf numarası metnin yerel kopyasında denetime imkân verir. Diğer ciltlerdeki ad eşleşmelerinin içerik denetimi sürmektedir.",
+  "epigraf_ozet": "Makdisî bölgeler arasında karşılaştırma yaparken gördüklerini, başkasından dinlediklerini ve kitaplarda okuduklarını ayırdı. Şehirlerin kademelerinden para ve ölçülere kadar aynı soruları farklı bölgelere yöneltmesi bu yöntemin sonucudur. (GAS XIV, 239–240 (PDF 231, § 1) / GAS XIV, PDF s. 227, § 3)",
+  "metodoloji_notu": "Çalışmanın kaynağı GAS I–XVII’dir. PDF sayfası ve paragraf numarası yerel cilt metnindeki konumu gösterir. Ana maddeyle birlikte diğer ciltlerden kimliği belirlenebilen tanıklıklar kullanılmıştır. Dizin eşleşmeleri şahıs özdeşliği için tek başına yeterli sayılmamıştır.",
   "adas_uyarisi": [
     {
       "id": "el-mutahhar-el-makdisi",
       "ad": "EL-MUṬAHHAR EL-MAKDİSÎ",
       "not": "Ayrı GAS maddesi bulunan aynı nisbeli müellif.",
       "gas": "GAS XV, 51 (PDF 59, § 5)"
+    },
+    {
+      "id": "ziyaeddin-el-makdisi",
+      "ad": "Ziyâeddin Muhammed b. Abdülvâhid el-Makdisî",
+      "gas": "GAS XIV, PDF s. 395, § 4",
+      "not": "569/1173’te Şam’da doğan muhaddisin Fezâilü’ş-Şâm’ı, Ahsenü’t-tekāsîm müellifine ait değildir."
     }
   ],
   "one_cikan_katkilar": [
@@ -91,14 +113,18 @@
     }
   ],
   "biyografi": [
-    "Hayatına ilişkin bilgiler esas olarak kendi anlatısına dayanır. Dedesi, Ahmed b. Tolun için Akkâ surlarını yapan mimardı. Mekke’ye 356/966, 367/977 ve 377/987’de gitti. İlk telifini yaklaşık yirmi yıllık seyahatin ardından 375/985’te tamamladı ve daha sonra metne eklemeler yaptı. (GAS XIV, 234 (PDF 226, § 6) / GAS XIV, 235 (PDF 227, § 2))"
+    "Hayatına ilişkin bilgiler esas olarak kendi anlatısına dayanır. Dedesi, Ahmed b. Tolun için Akkâ surlarını yapan mimardı. Mekke’ye 356/966, 367/977 ve 377/987’de gitti. İlk telifini yaklaşık yirmi yıllık seyahatin ardından 375/985’te tamamladı ve daha sonra metne eklemeler yaptı. (GAS XIV, 234 (PDF 226, § 6) / GAS XIV, 235 (PDF 227, § 2))",
+    "Fıkıh hocasını Kādî Ebü’l-Hüseyin el-Kazvînî adıyla anar. Öğrenimini Kudüs’te görmüş olması muhtemeldir. Sezgin, tabiat bilimleri, fıkıh, kelâm ve edebiyatla ilişkisini kitabındaki açıklamalardan çıkarır. Mimarlığa olan yakınlığı için gösterdiği tanık, dedesinin inşaatı hakkında verdiği teknik ayrıntılardır. (GAS XIV, PDF s. 227, § 1)",
+    "İstanbul ve Berlin yazmalarının telif tarihlerini ayırmaya yarayan ipuçlarından biri, Fâtımî halifesi Azîz-Billâh’ın görevdeki veya geçmiş bir hükümdar şeklinde anılmasıdır. Kahire ile Bağdat arasında yaptığı siyasî karşılaştırmadan Makdisî’nin Fâtımîler adına çalıştığı sonucu da çıkarılmıştır. Sezgin bu çıkarımı yetersiz bulur. (GAS XIV, PDF s. 228, § 1)"
   ],
   "ilmi_sahsiyet": [
     "Gördüklerini, güvenilir kişilerden duyduklarını ve kitaplarda bulduklarını ayrı tanıklık türleri olarak açıkladı. Her kaydın doğrudan gözlem sayılması bu ayrımı ortadan kaldırır. Sprenger ve Miquel yöntemini tartışırken önsözden yararlandı. (GAS XIV, 239–240 (PDF 231, § 1))",
     "Önceki atlasın yirmi bölgesini on dört bölgede yeniden düzenledi. Fiziksel nitelikleri birbirine benzemeyen alanları tek bölgeye koymaktan kaçındı. İklim sözcüğü burada bölge anlamında kullanılır. Sezgin bunu atlas geleneği içindeki yöntem değişikliklerinden biri sayar. (GAS XIV, 241–242 (PDF 233, § 3))",
     "Köyden metropole uzanan yerleşimleri üstlendikleri merkezî işleve göre sıraladı. Askerî teşkilata benzetmesi, yerleşimler arasındaki bağı açıklıyordu. Benzetme nüfus büyüklüğünün nicel ölçümü değildir. Sprenger ve Miquel bu tasnifi şehir coğrafyası bakımından değerlendirdi. (GAS XIV, 242 (PDF 233, § 4))",
     "Bölgeleri tanıtırken ekinoks günü öğle gölgesinin uzunluğunu verdi. Pasaj her değerin bizzat ölçüldüğünü söylemez. Sezgin önceki bölge tasvirlerine getirilen bir yenilik olarak kaydeder. (GAS XIV, 242 (PDF 234, § 3))",
-    "Atlasının haritalarını içerik, sıra ve sayı bakımından yeniden düzenledi. Dünya, Hazar ve Sistan haritaları günümüze ulaşmamıştır. Kramers metin ile haritalardaki gelişmeyi ayrı değerlendirdi. (GAS XIV, 242–243 (PDF 234, § 4))"
+    "Atlasının haritalarını içerik, sıra ve sayı bakımından yeniden düzenledi. Dünya, Hazar ve Sistan haritaları günümüze ulaşmamıştır. Kramers metin ile haritalardaki gelişmeyi ayrı değerlendirdi. (GAS XIV, 242–243 (PDF 234, § 4))",
+    "Sezgin, bu coğrafya geleneğinin haritalarını metinleriyle birlikte okur. Yolun uzunluğu mil, fersah veya yolculuk günü olarak yazıda verilebildiği için çizimin şematik görünüşü eserdeki mesafe bilgisinin sınırlı olduğu anlamına gelmez. (GAS X, PDF s. 350, § 3)",
+    "Makdisî, Câhiz ile [[ibn-hurdazbih|İbn Hurdâzbih]]’in coğrafya kitaplarını kısalıkları sebebiyle yetersiz bulur. İbnü’l-Fakīh’in kitabını da Câhiz’in eserinin taklidi sayar. Bu son hüküm Makdisî’ye aittir. Karşılaştırmanın diğer tanığı [[ibn-havkal|İbn Havkal]], Câhiz’in kitabından yararlandığını söyler. (GAS XIV, PDF s. 155, § 4)"
   ],
   "katkilar": [
     {
@@ -119,10 +145,10 @@
       "baslik": "On dört bölgelik coğrafi bölümleme",
       "alt_baslik": "Önceki atlasın yirmi bölgesini on dört bölgede yeniden düzenledi. Fiziksel nitelikleri birbirine benzemeyen alanları tek bölgeye koymaktan kaçındı.",
       "alan": "Coğrafya ve bilim tarihi",
-      "metin": "Önceki atlasın yirmi bölgesini on dört bölgede yeniden düzenledi. Fiziksel nitelikleri birbirine benzemeyen alanları tek bölgeye koymaktan kaçındı.",
+      "metin": "Önceki atlasın yirmi bölgesini on dört bölgede yeniden düzenledi. Fiziksel nitelikleri birbirine benzemeyen alanları tek bölgeye koymaktan kaçındı. Metnin isim isim saydığı ilk grup Arabistan, Irak, Akūr, Şam, Mısır ve Endülüs’ü de kapsayan Mağrib’dir. İkinci grup Meşrik, Deylem, Rihâb, Cibâl, Hûzistan, Fars, Kirman ve Sind’dir. Basılı alt toplamlarla ilgili sorun için kaynak tenkidi kaydına bakınız.",
       "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
       "dayanak": "Dünyayı bölümlendirme konusunda el-Maḳdisî bağlı bulunduğu ekolden bağımsız davranmıştır. Daha önceki politik bölümlemeyi terk ederek coğrafi- fiziksel bölümlenmeye geçmiş, 20 olan bölge (ıklîm, ekâlîm) sayısını 14'e düşürmüştür. Bunları da kitabında temel olarak Arap olan ve Arap olmayan iki grup altında toplamıştır. [242] Arap grubu sekiz iklim (bölge) içerir, bunlar Arabistan yarımadası, Irak, kuzey Mezopotamya (Akür), Surıye (eş-şam), Mısır, Magrip (İspanya ıle bırlikte). Arap olmayan grup ise 18 bölgeden oluşur; el-Meşrık (doguda \"Samaniler devleti\", bölünmeden sonra Horasan, Sistan ve Maveraünnehir), Deylem, er-Rihâb, Cibal (eski Med bölgesi), Huzistan, Fâris, Kirman, Sind.",
-      "onculler": "İstahrî ve İbn Havkal’ın bölge düzeni.",
+      "onculler": "[[el-istahri|İstahrî]] ve [[ibn-havkal|İbn Havkal]]’ın bölge düzeni.",
       "ihtiyat_kaydi": "İklim sözcüğü burada bölge anlamında kullanılır.",
       "sonraki_etki": "Sezgin bunu atlas geleneği içindeki yöntem değişikliklerinden biri sayar.",
       "gas": "GAS XIV, 241–242 (PDF 233, § 3)"
@@ -132,13 +158,13 @@
       "baslik": "Yerleşim merkezlerinin kademelendirilmesi",
       "alt_baslik": "Köyden metropole uzanan yerleşimleri üstlendikleri merkezî işleve göre sıraladı. Askerî teşkilata benzetmesi, yerleşimler arasındaki bağı açıklıyordu.",
       "alan": "Coğrafya ve bilim tarihi",
-      "metin": "Köyden metropole uzanan yerleşimleri üstlendikleri merkezî işleve göre sıraladı. Askerî teşkilata benzetmesi, yerleşimler arasındaki bağı açıklıyordu.",
+      "metin": "Köyden metropole uzanan yerleşimleri üstlendikleri merkezî işleve göre sıraladı. Askerî teşkilata benzetmesi, yerleşimler arasındaki bağı açıklıyordu. Makdisî bölge merkezlerinin, bunlara bağlı şehirlerin ve daha küçük yerleşimlerin yerini ayrı terimlerle belirler. Bir şehrin önemini içinde bulunduğu idarî ve iktisadî çevreyle birlikte anlatır.",
       "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
       "dayanak": "el-Maḳdisî yeryüzünü bölgelere ayırırkenôabambaşka fizyonomilere sahip toprak parçalarının aynı bölge içinde ele alınmamasına dikkat etti. Bir ülkenin orduya benzediği düsturundan hareket etti. Köyleri er olarak kabul etti, köylerin medeniyet merkezini oluşturan kazaları astsubaylara, eyalet başkentlerini tümen komutanlarına, metropolleri (misr çoğulu emṣâr) ise generallere benzetti, çünkü burada değişik bölgelerden gelen farklı karakterdeki medeniyetler karşılaşır\" (Sprenger, a.g.y., s. XX; bkz. Miquel, a.g.y., s. 324-325). Bu bölgelerdeki metropoller ise şunlardır: Mekke, Şam, Erdebil, Musul, Bağdat, Zabid, Kahire, Kayre-",
       "onculler": "Önceki atlasların şehir listeleri.",
       "ihtiyat_kaydi": "Benzetme nüfus büyüklüğünün nicel ölçümü değildir.",
-      "sonraki_etki": "Sprenger ve Miquel bu tasnifi şehir coğrafyası bakımından değerlendirdi.",
-      "gas": "GAS XIV, 242 (PDF 233, § 4)"
+      "sonraki_etki": "Yerleşmelerin birbirleriyle ilişkileri metnin içinden izlenebilir.",
+      "gas": "GAS XIV, 242 (PDF 233, § 4) / GAS XIV, PDF s. 233, § 4"
     },
     {
       "no": 4,
@@ -165,10 +191,91 @@
       "ihtiyat_kaydi": "Dünya, Hazar ve Sistan haritaları günümüze ulaşmamıştır.",
       "sonraki_etki": "Kramers metin ile haritalardaki gelişmeyi ayrı değerlendirdi.",
       "gas": "GAS XIV, 242–243 (PDF 234, § 4)"
+    },
+    {
+      "no": 6,
+      "baslik": "Bölge monografisinin üç parçalı düzeni",
+      "alt_baslik": "Şehirleri tanıttıktan sonra tarım, madenler, para, ölçü, vergi, dil, âdet, idare ve yapıları birlikte ele alır.",
+      "alan": "Coğrafya",
+      "metin": "Şehirleri tanıttıktan sonra tarım, madenler, para, ölçü, vergi, dil, âdet, idare ve yapıları birlikte ele alır. Yollarla mesafeleri ayrı bir bölümde verir. Okuyucu böylece iki bölgeyi aynı sorular üzerinden karşılaştırabilir.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "Bu bölgeleri üç grup altında toplayarak anlatır. Birincisinde bölgelerden ve şehirlerden bahseder ve farklı bölgelerin şehirlerini kendi aralarında farklı açılardan karşılaştırır, bu kıyaslamalar kültür tarihi açısından büyük öneme sahiptir. İkinci grupta ise iklim, tarım, ticaret, madenler, para birimleri, ağırlık ölçüleri, vergiler, lisanlar, adetler, siyaset, anıtlar ve mabedlerden bahseder ki bu tasvirler el-Makisî'nin beşeri coğrafya sahasına en önemli katkılarından biri sayılsa gerektir. Üçüncü grupta ise mesafeler ve seyahat güzergâhlarını aktarır (bkz. Kračkovskij, s. 217, Arap. tercü., s. 213-214).",
+      "onculler": "Mesâlik ve memâlik literatürünün şehir ve yol kayıtları.",
+      "ihtiyat_kaydi": "Tertibin ortak olması, her bölge için aynı miktarda bilgi toplandığını göstermez.",
+      "sonraki_etki": "Eserin bölümleri arasında iktisadî ve toplumsal karşılaştırma yapılmasını sağlar.",
+      "gas": "GAS XIV, PDF s. 234, § 2"
+    },
+    {
+      "no": 7,
+      "baslik": "Akkâ limanının inşası hakkında teknik tanıklık",
+      "alt_baslik": "Dedesinin Akkâ’da yürüttüğü inşaatı anlatırken su içindeki temele ağaçların nasıl yerleştirildiğini ve parçaların nasıl sabitlendiğini açıklar.",
+      "alan": "Coğrafya",
+      "metin": "Dedesinin Akkâ’da yürüttüğü inşaatı anlatırken su içindeki temele ağaçların nasıl yerleştirildiğini ve parçaların nasıl sabitlendiğini açıklar. Makdisî’nin katkısı yapım bilgisini kayda geçirmesidir.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "larla müzakere etmiştir. O zaman O'na dendi ki suya inşaat yapmayı bilenimiz yoktur; bunun üzerine Ahmet bin Tolun'a dedemiz hakkında (yani bunu haber veren Ebû ʿAbdullâh'ın dedesi) Ebû Bekr el-Bennâ' adı verilerek bu işi bilen varsa O'dur denmiştir. Bunun üzerine Ahmet bin Tolun Kudüs valisi aracılığıyla dedemizi çağırmış meseleyi ona açmıştır. O da meselenin kolay halledilebileceğini görmüş ve bana tropikal incir ağacından (Ficus sycomorus) büyük kalaslar getırın demiştır. Bu olunca kalasları su yüzeyine bırakmış, kara surları genişliğinde olacak şekilde birbiriyle alttan tutturmuştur), batı tarafında ise büyük bir menfez bırakmıştır. Kalasların üzerine ise taş ve harçla inşaata başlamıştır. İnşaat sırasında, sabitlemek için birbiriyle kalın kalaslar vasıtasıyla bağlı olan beş ayrı yapıyı aynı anda inşa etmiştir. Bu yapılar ağırlaştıkça suda batmıştır. Yapıların kuma oturduklarını fark ettiğinde yerlerinin sabitlemesi için bir yıl boyunca kendi hallerine bırakmıştır. Sonra kaldığı yerden inşaata devam etmiştir; yapı daha önce yapılmış duvara geldiğinde bu ikisini bağlamıştır (birleştirmiştir). Sonra da bıraktığı menfezin üzerine geniş bir köprü yapmıştır. Gemiler her gece limana (yapı) girerlerdi. Limanla açık deniz arasında Sur'da olduğu gibi bir zincir gerilmiştir. Ahmet bin Tolun dedeme 1000 Dinar (yaklaşık 15000 M) ödedi, ayrıca hilat ve binek hayvanları hediye etti, ayrıca adı da bugüne kadar inşaatın üzerinde yazılıdır.\" E. Wiedemann, Technisches bei den Arabern, Geschichtsblätter für Technik, Industrie und Gewerbe (Berlin) 6/1919/24-30, özel., s. 25 (Gesammelte Schriften II, 898-904, özel., s. 898-899).",
+      "onculler": "Ailesinden gelen mimarlık bilgisi ve Ahmed b. Tolun dönemine ait inşa anlatısı.",
+      "ihtiyat_kaydi": "Yapıyı gerçekleştiren kişi dedesidir.",
+      "sonraki_etki": "Akkâ limanının yapım tekniği coğrafya eserinde korunmuştur.",
+      "gas": "GAS XIV, PDF s. 227, § 3"
+    },
+    {
+      "no": 8,
+      "baslik": "Hint Okyanusu ile Nil’in bağlantısı",
+      "alt_baslik": "Hint Okyanusu’nu açık bir deniz sayar.",
+      "alan": "Coğrafya",
+      "metin": "Hint Okyanusu’nu açık bir deniz sayar. Nil suyunun Habeş Denizi’nden geçerek tuzlu suyun üzerinde yol aldığını düşünür.",
+      "dayanak_turu": "GAS’ta incelenen eser",
+      "dayanak": "el-Maḳdisî (okulunun diğer temsilcileri gibi) Hint Okyanusu'nun (Bahru'ş-Şûs) iç deniz olmadığını düşünüyor ve Nil nehrinin önce Ḥabeş Denizi'ne oradan da tatlı suyun tuzlu suyun üzerinden akmasıyla Hint Okyanusuna ulaştığını savunuyordu (s. 18). el-Makisî'nin konuyla ilgili aktardıklarının önemini Wiedemann fark etmişti. Wiedemann'a göre el-akdisî'nin aktardıkları doğuda yapılmış en iyi deniz vb. tasvirleridir. Öte yandan el-Makdisî' de fiziksel coğrafya biraz zayıf kalmıştır, fakat bu noksanlık Kračkovskij'in iddia ettiği kadar da çok değildir (s. 217, Arap. tercü., s. 214). Diğer taraftan Miquel, kitabının ikinci ve üçüncü cildinde el-Makisî'nin fiziksel ve bitkiler coğrafyasına ve jeolojiye olan ilgisini göstermiştir.",
+      "onculler": "İslâm atlasları geleneğindeki deniz tasavvuru.",
+      "ihtiyat_kaydi": "Tatlı suyun izlediği bu yol Makdisî’nin açıklamasıdır.",
+      "sonraki_etki": "Wiedemann bu bölümü doğudaki deniz tasvirleri arasında değerlendirdi.",
+      "gas": "GAS XIV, PDF s. 234, § 5"
+    },
+    {
+      "no": 9,
+      "baslik": "Karşılaştırma için sabit bir coğrafya sözlüğü",
+      "alt_baslik": "Lâ nazîre lehû, gāye ve ceyyid ifadelerine farklı karşılaştırma dereceleri verir.",
+      "alan": "Coğrafya",
+      "metin": "Lâ nazîre lehû, gāye ve ceyyid ifadelerine farklı karşılaştırma dereceleri verir. Bir ülkeyi tanıtırken orada kullanılan dile uyduğunu da söyler.",
+      "dayanak_turu": "GAS’ta incelenen eser",
+      "dayanak": "lehû\" dediği zaman bahsettiği şeyin başka hiçbir yerde olmadığını ifade etmiş oluyor. Eğer \"ğâye\" ifadesini kullanırsa \"bir nesnenin bilinen türleri veya çeşitleri arasında en iyisidir\" demek istiyor. Eğer \"ceyyid\" ifadesini kullanırsa söz konusu nesne o kadar kalitelidir ki daha iyisi bi- inmemektedir demiş oluyor. Eğer bir beldeyi tasvir ederken dişil zamir kullanırsa o beldeyi \"kaşaba\", \"medine\" vb. olarak nitelemiş oluyor (s. 6-8). Dil kullanımında o kadar titiz davranıyor ki her bir ülkeyi anlatırken dilini orada muteber olan teamüle uyduruyor (s. 32). Kračkovskij'nin (s. 218, Arap. tercü., s. 214) görüşüne göre el-Maḳdisî bunu söylerken konuşma dilinden ziyade eğitimli kesimin kullandığı yazı dilini kastediyor.",
+      "onculler": "Yerel söz varlığı ve tasvir geleneği.",
+      "ihtiyat_kaydi": "Kračkovskij bu dilin eğitimli kesimin yazı dili olabileceğini belirtir.",
+      "sonraki_etki": "Kitabın uzak bölgelerdeki ürün ve şehirler için kullandığı nitelemeler birbiriyle karşılaştırılabilir.",
+      "gas": "GAS XIV, PDF s. 235, § 1"
     }
   ],
   "kuramsal_kopus": [],
-  "harita_belge": [],
+  "harita_belge": [
+    {
+      "baslik": "Arabistan haritası",
+      "kod": "GAS XII · 12",
+      "yazma": "İstanbul, Ayasofya 2971, vr. 50a",
+      "aciklama": "658/1260 tarihli Ahsenü’t-tekāsîm nüshasında yer alır.",
+      "gas": "GAS XII, PDF s. 354, § 6 / GAS XII, PDF s. 354, § 10"
+    },
+    {
+      "baslik": "Dünya haritası",
+      "kod": "Ahsenü’t-tekāsîm",
+      "yazma": "Kayıp",
+      "aciklama": "GAS, eserde bulunduğu bildirilen bu haritanın günümüze ulaşmadığını belirtir.",
+      "gas": "GAS XIV, PDF s. 234, § 4"
+    },
+    {
+      "baslik": "Hazar Denizi haritası",
+      "kod": "Ahsenü’t-tekāsîm",
+      "yazma": "Kayıp",
+      "aciklama": "GAS, eserde bulunduğu bildirilen bu haritanın günümüze ulaşmadığını belirtir.",
+      "gas": "GAS XIV, PDF s. 234, § 4"
+    },
+    {
+      "baslik": "Sistan haritası",
+      "kod": "Ahsenü’t-tekāsîm",
+      "yazma": "Kayıp",
+      "aciklama": "GAS, eserde bulunduğu bildirilen bu haritanın günümüze ulaşmadığını belirtir.",
+      "gas": "GAS XIV, PDF s. 234, § 4"
+    }
+  ],
   "iliskiler": [
     {
       "hedef": "ibn-havkal",
@@ -195,15 +302,39 @@
       "ad": "Ahsenü’t-tekāsîm fî ma‘rifeti’l-ekālîm",
       "alan": "Coğrafya ve ilgili eserler",
       "statu": "Mevcut",
-      "ozet": "K. Ahsenü't-tekâsîm fima'rifeti'l-ekâlîm, iki farklı telif olarak günümüze ulaşmıştır: 1. Telif. Ayasofya 2971 (255 vd., 658 H.)'a kadar, 2. Telif. Berlin 6033 (206 vd.,",
-      "nushalar": [],
+      "ozet": "Bölgeleri şehirler, iktisadî ve toplumsal özellikler ile güzergâhlar üzerinden karşılaştıran eserdir. İstanbul ve Berlin tanıkları farklı telif evrelerini temsil eder.",
+      "nushalar": [
+        "İstanbul, Ayasofya 2971 (255 vd., 658 H.) · GAS XIV, PDF s. 237, § 3",
+        "Berlin, 6033 (206 varak, yaklaşık H. 1270) · GAS XIV, PDF s. 237, § 3 / GAS XIV, PDF s. 238, § 1",
+        "Berlin, 6034 (118 vd., 9. Jh. H.) · GAS XIV, PDF s. 238, § 1"
+      ],
       "nesir_tercume": "yayımlayan M.J. de Goeje, Leiden 1877, [247] 1907, Dizin, Bibl. Geogr. Arab. IV, Leiden 1879; Kısmi yayın, M.J. de Goeje, Selections from Arabic Geographical Literature, Leiden 1907; R. Blachère, H. Darmaun, Extraits, Paris 1957, s. 148-183; Ch. Pellat, Description de l'Occident Musulman au IVe-Xe siècle, texte arabe et traduction française avec une introduction, des notes et quatre index, Alger 1950. Kısmi tercümeler: J. Gildemeister, Beiträge zur Palästinakunde aus arabischen Quellen, Zeitschrift des Deutschen Palästina-Vereins (Leipzig) 7/1884/143-172, 215-226, 310 (Tekrar baskı, İslamic Geography, Cilt 32, s. 110-156); G. Le Strange, Description of Syria and the Holy Land, Le Strange, Palestine under the Moslems, Cambridge 1890 (Tekrar baskı İslamic Geography 70-71. Ciltler), s. 84-88, 98-102, 117-118; G.S. Ranking, R.F. Azoo, Bibliotheca Indica'da yayımlandı, Calcutta 1897-1910, vol. I-IV (Tekrar baskı, Frankfurt, Institut für Geschichte der Arabisch-Islamischen Wissenschaften 1989); A.S. Marmardji, Textes géographiques arabes sur la Palestine, Paris 1951; A. Miquel La meilleure repartition pour la connaissance des provinces başligıyla (kitabın üçte birinden fazlası), Şam 1963 (Kitap tenkidi, M. Talbi, Cahiers de Tunisie, Tunis 11/1963/124-125; T. Fahd, Revue d'Histoire et de Philosophie Religieuse, Strasbourg, Paris 45/1965/286-289); T. Lewicki, A propos d'un traité géographique d'al-Mugaddasî, Cahiers de Civilisation Médiévale (Poitiers) 12/1969/35-42; A. Miquel, L'Egypte vue par un geographe arabe du IVe/Xe siècle: al-Mugaddasî, Annales Islamologiques (Kahire) 11/1972/109-139; aynı yazar, Quelques textes de Mugaddasi sur la représentation des provinces de l'Islam, géographie et paysage mental, Études arabes. Analyses, théorie. Numéro spécial (Paris) 1979, 277-303 (görmedim). Ayrıca bakınız E. Wiedemann, Gesammelte Schriften I, 275 (değerli keten kıyafetlerin üretimine dair eş-şerb, bkz. Maḳdisî, s. 203); a.g.e., 1, 320 (madenler hakkında, Maḳdisî, s. 490), a.g.e., 1, 333 (yeryüzünün kainattaki yerine dair, Maḳdisî, s. 58), a.g.e., I, 512 (Bulgaristan'dan ithal edilen balık dişlerine dair, Maḳdisî, s. 324-325), a.g.e., III, 1232 (Maḳdisî, s. 357, Errecân'da su saati tarcehâre marifetiyle suyun ücreti mukabilinde taksim edilmesine dair), a.g.e., II, 903 (mimariyle alâkalı, Maḳdisî, s. 380), a.g.e., II, 1167 (Harrân'da astronomik saatlerin üretilmesine dair, bkz. Maḳdisî, s. 141); ayrıca E. Wiedemann, Aufsätze I, 71 (su çarklarının adları, Maḳdisî, s. 31), a.g.e., I, 287 (su bendlerine dair, Maḳdisî, s. 411), a.g.e., I, 305 (kurşundan yapılmış bir su yoluna dair, Maḳdisî, s. 289), a.g.e., 375 (Akka'nın surlarına dair, Maḳdisî, 162-163), a.g.e., 1, 697 (tâbûn firınlarına dair, Maḳdisî, s. 183), I, 705-706 (Erdebil'deki bir taş hakkında, Maḳdisî, s. 380), a.g.e., I, 712 (nafta tuzuna dair, Maḳdisî), a.g.e., 1, 714 (Kahire yakınlarındaki bakır sülfata dair, Maḳdisî, s. 209), a.g.e., 1, 722 (Maḳdisî'nin, s. 443, Neyriz' de çocukların kara [248] tahtaya yazmak için kullandıkları beyaz toprakla mühürlemek için kullanılan siyah toprak bulunduğuna dair haberi), a.g.e., I, 770 (Beyrut'taki demir madenlerine dair, Maḳdisî, s. 184), a.g.e., I, 786 (ekinoksda öğle vakti her bir bölge için gölge uzunlukları), a.g.e., I, 814 (denizlerin anlatılmasına dair, Maḳdisî, s. 25), a.g.e., 1, 861 (inci avıcılığı hakkında, Maḳdisî, s. 101-102), a.g.e., I, 872 (akik taşı çıkarılmasına dair, Maḳdisî, s. 101), a.g.e., I, 876 (doğu iklimindeki maden yatakları, Maḳdisî, s. 326 ve Zercâvân ile Kuhistan bölgelerindeki madenlere dair, Maḳdisî, s. 397, 443), a.g.e., 1, 877 (Arabistan'in ticaret malları, Maḳdisî, s. 97, 101), a.g.e., 1, 878 (Endülüs amberine dair, Maḳdisî, s. 236), a.g.e., II, 294 (Sind limonlarına dair, Maḳdisî, s. 482), a.g.e., 306 (Huzistan'daki şeker plantasyonlarına dair, eczanelerin malzemelerine dair, Maḳdisî, s. 97); a.g.e., II, 310 (Basra'nın hurma çeşitlerine dair, Maḳdisî, s. 130), a.g.e., II, 396 (karabiber hasadı ve tartımına dair, Maḳdisî, s. 24), a.g.e., II, 401 (yenebilir toprak hakkında, Maḳdisî, s. 326), a.g.e., II, 417 (amber hakkında, Maḳdisî, s. 101); ayrıca el-Maḳdisî'nin İran'a dair aktardıklarının büyük bir kısmı P. Schwarz tarafından tercüme edilmiştir, İran im Mittelalter nach den arabischen Geographen (Leipzig 1896-1936, 9 parça halinde); Tekrar basım Stuttgart - Berlin 1934-1936, Hildesheim - New York 1969 ve Frankfurt a.M. 1993, İslamic Geography 108-111. ciltler. yaklaşık 1270 H.), 6034 (118 vd., 9. Jh. H.); yayımlayan M.J. de Goeje, Leiden 1877, [247] 1907, Dizin, Bibl. Geogr. Arab. IV, Leiden 1879; Kısmi yayın, M.J. de Goeje, Selections from Arabic Geographical Literature, Leiden 1907; R. Blachère, H. Darmaun, Extraits, Paris 1957, s. 148-183; Ch. Pellat, Description de l'Occident Musulman au IVe-Xe siècle, texte arabe et traduction française avec une introduction, des notes et quatre index, Alger 1950. Kısmi tercümeler: J. Gildemeister, Beiträge zur Palästinakunde aus arabischen Quellen, Zeitschrift des Deutschen Palästina-Vereins (Leipzig) 7/1884/143-172, 215-226, 310 (Tekrar baskı, İslamic Geography, Cilt 32, s. 110-156); G. Le Strange, Description of Syria and the Holy Land, Le Strange, Palestine under the Moslems, Cambridge 1890 (Tekrar baskı İslamic Geography 70-71. Ciltler), s. 84-88, 98-102, 117-118; G.S. Ranking, R.F. Azoo, Bibliotheca Indica'da yayımlandı, Calcutta 1897-1910, vol. I-IV (Tekrar baskı, Frankfurt, Institut für Geschichte der Arabisch-Islamischen Wissenschaften 1989); A.S. Marmardji, Textes géographiques arabes sur la Palestine, Paris 1951; A. Miquel La meilleure repartition pour la connaissance des provinces başligıyla (kitabın üçte birinden fazlası), Şam 1963 (Kitap tenkidi, M. Talbi, Cahiers de Tunisie, Tunis 11/1963/124-125; T. Fahd, Revue d'Histoire et de Philosophie Religieuse, Strasbourg, Paris 45/1965/286-289); T. Lewicki, A propos d'un traité géographique d'al-Mugaddasî, Cahiers de Civilisation Médiévale (Poitiers) 12/1969/35-42; A. Miquel, L'Egypte vue par un geographe arabe du IVe/Xe siècle: al-Mugaddasî, Annales Islamologiques (Kahire) 11/1972/109-139; aynı yazar, Quelques textes de Mugaddasi sur la représentation des provinces de l'Islam, géographie et paysage mental, Études arabes. Analyses, théorie. Numéro spécial (Paris) 1979, 277-303 (görmedim). Ayrıca bakınız E. Wiedemann, Gesammelte Schriften I, 275 (değerli keten kıyafetlerin üretimine dair eş-şerb, bkz. Maḳdisî, s. 203); a.g.e., 1, 320 (madenler hakkında, Maḳdisî, s. 490), a.g.e., 1, 333 (yeryüzünün kainattaki yerine dair, Maḳdisî, s. 58), a.g.e., I, 512 (Bulgaristan'dan ithal edilen balık dişlerine dair, Maḳdisî, s. 324-325), a.g.e., III, 1232 (Maḳdisî, s. 357, Errecân'da su saati tarcehâre marifetiyle suyun ücreti mukabilinde taksim edilmesine dair), a.g.e., II, 903 (mimariyle alâkalı, Maḳdisî, s. 380), a.g.e., II, 1167 (Harrân'da astronomik saatlerin üretilmesine dair, bkz. Maḳdisî, s. 141); ayrıca E. Wiedemann, Aufsätze I, 71 (su çarklarının adları, Maḳdisî, s. 31), a.g.e., I, 287 (su bendlerine dair, Maḳdisî, s. 411), a.g.e., I, 305 (kurşundan yapılmış bir su yoluna dair, Maḳdisî, s. 289), a.g.e., 375 (Akka'nın surlarına dair, Maḳdisî, 162-163), a.g.e., 1, 697 (tâbûn firınlarına dair, Maḳdisî, s. 183), I, 705-706 (Erdebil'deki bir taş hakkında, Maḳdisî, s. 380), a.g.e., I, 712 (nafta tuzuna dair, Maḳdisî), a.g.e., 1, 714 (Kahire yakınlarındaki bakır sülfata dair, Maḳdisî, s. 209), a.g.e., 1, 722 (Maḳdisî'nin, s. 443, Neyriz' de çocukların kara [248] tahtaya yazmak için kullandıkları beyaz toprakla mühürlemek için kullanılan siyah toprak bulunduğuna dair haberi), a.g.e., I, 770 (Beyrut'taki demir madenlerine dair, Maḳdisî, s. 184), a.g.e., I, 786 (ekinoksda öğle vakti her bir bölge için gölge uzunlukları), a.g.e., I, 814 (denizlerin anlatılmasına dair, Maḳdisî, s. 25), a.g.e., 1, 861 (inci avıcılığı hakkında, Maḳdisî, s. 101-102), a.g.e., I, 872 (akik taşı çıkarılmasına dair, Maḳdisî, s. 101), a.g.e., I, 876 (doğu iklimindeki maden yatakları, Maḳdisî, s. 326 ve Zercâvân ile Kuhistan bölgelerindeki madenlere dair, Maḳdisî, s. 397, 443), a.g.e., 1, 877 (Arabistan'in ticaret malları, Maḳdisî, s. 97, 101), a.g.e., 1, 878 (Endülüs amberine dair, Maḳdisî, s. 236), a.g.e., II, 294 (Sind limonlarına dair, Maḳdisî, s. 482), a.g.e., 306 (Huzistan'daki şeker plantasyonlarına dair, eczanelerin malzemelerine dair, Maḳdisî, s. 97); a.g.e., II, 310 (Basra'nın hurma çeşitlerine dair, Maḳdisî, s. 130), a.g.e., II, 396 (karabiber hasadı ve tartımına dair, Maḳdisî, s. 24), a.g.e., II, 401 (yenebilir toprak hakkında, Maḳdisî, s. 326), a.g.e., II, 417 (amber hakkında, Maḳdisî, s. 101); ayrıca el-Maḳdisî'nin İran'a dair aktardıklarının büyük bir kısmı P. Schwarz tarafından tercüme edilmiştir, İran im Mittelalter nach den arabischen Geographen (Leipzig 1896-1936, 9 parça halinde); Tekrar basım Stuttgart - Berlin 1934-1936, Hildesheim - New York 1969 ve Frankfurt a.M. 1993, İslamic Geography 108-111. ciltler.",
       "gas": "GAS XIV, 246 (PDF 237, § 3) / GAS XIV, 246–247 (PDF 238, § 1) / GAS XIV, 247 (PDF 238, § 2) / GAS XIV, 247–248 (PDF 238, § 3) / GAS XIV, 248 (PDF 239, § 1)"
     }
   ],
-  "nusha_dagilimi": [],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "İstanbul, Ayasofya 2971 (255 vd., 658 H.) · GAS XIV, PDF s. 237, § 3"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Berlin, 6033 (206 varak, yaklaşık H. 1270) · GAS XIV, PDF s. 237, § 3 / GAS XIV, PDF s. 238, § 1 • Berlin, 6034 (118 vd., 9. Jh. H.) · GAS XIV, PDF s. 238, § 1"
+    }
+  ],
   "kaynakca": {
-    "klasik": [],
+    "klasik": [
+      {
+        "eser": "Makdisî, Ahsenü’t-tekāsîm",
+        "nitelik": "Metin tanıklığı",
+        "bilgi": "Görünüşe göre dedesi [235] mimari bilgisini torununa da aktarmıştır, bu durum kitabın birçok yerinde fark edilir. Memleketinde eğitim almış olduğunu varsayabiliriz. Bir vesileyle fıkıh eğitimi aldığı hocasının adının el-Ḳâḍî Ebü'l-Ḥüseyn el-Ḳazvînî olduğunu öğreniyoruz (a.g.e., s. 32). Kitabında yapılan okumalar döneminin tabii bilimlerine olan yatkınlığını, ilahiyat ve fıkıh sahasındaki engin bilgisini ve bunlara ek olarak çok kabiliyetli bir edebiyatçı olduğunu ortaya koyuyor.",
+        "gas": "GAS XIV, PDF s. 227, § 1"
+      }
+    ],
     "nesir_tercume": [
       {
         "eser": "Ahsenü’t-tekāsîm fî ma‘rifeti’l-ekālîm",
@@ -219,8 +350,34 @@
         "gas": "GAS XIV, 245–246 (PDF 237, § 2)"
       }
     ],
-    "kataloglar": [],
-    "genel_tarihler": []
+    "kataloglar": [
+      {
+        "eser": "Ahsenü’t-tekāsîm fî ma‘rifeti’l-ekālîm",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "K. Ahsenü't-tekâsîm fima'rifeti'l-ekâlîm, iki farklı telif olarak günümüze ulaşmıştır: 1. Telif. Ayasofya 2971 (255 vd., 658 H.)'a kadar, 2. Telif. Berlin 6033 (206 vd.,",
+        "gas": "GAS XIV, PDF s. 237, § 3"
+      },
+      {
+        "eser": "Ahsenü’t-tekāsîm fî ma‘rifeti’l-ekālîm",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "yaklaşık 1270 H.), 6034 (118 vd., 9. Jh. H.); yayımlayan M.J. de Goeje, Leiden 1877, [247] 1907, Dizin, Bibl. Geogr. Arab. IV, Leiden 1879; Kısmi yayın, M.J. de Goeje, Selections from Arabic Geographical Literature, Leiden 1907; R. Blachère, H. Darmaun, Extraits, Paris 1957, s. 148-183; Ch. Pellat, Description de l'Occident Musulman au IVe-Xe siècle, texte arabe et traduction française avec une introduction, des notes et quatre index, Alger 1950.",
+        "gas": "GAS XIV, PDF s. 238, § 1"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Sarton I, 675",
+        "nitelik": "GAS’ta anılan genel başvuru eseri",
+        "kapsam": "Âlimin GAS bibliyografyasındaki kayıt.",
+        "gas": "GAS XIV, 245–246 (PDF 237, § 2)"
+      },
+      {
+        "eser": "Brockelmann S I, 230",
+        "nitelik": "GAS’ta anılan genel başvuru eseri",
+        "kapsam": "Âlimin GAS bibliyografyasındaki kayıt.",
+        "gas": "GAS XIV, 245–246 (PDF 237, § 2)"
+      }
+    ]
   },
   "tenkitler": [
     {
@@ -252,6 +409,24 @@
       "tur": "Kaynağın değerlendirilmesi",
       "ozet": "Dünya, Hazar ve Sistan haritaları günümüze ulaşmamıştır.",
       "gas": "GAS XIV, 242–243 (PDF 234, § 4)"
+    },
+    {
+      "baslik": "Atlasın kökeni hakkında iki açıklama",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Miller haritaları Batlamyus etkisinden uzaklaşma olarak yorumlar. Sezgin bu açıklamaya karşı çıkar. Eski İran atlaslarıyla ilişkiyi kuvvetli bir ihtimal sayarken beşerî coğrafyadaki ilerlemeyi ayrıca vurgular.",
+      "gas": "GAS X, PDF s. 149, § 3"
+    },
+    {
+      "baslik": "On dört iklimin alt toplamlarında basılı metnin iç çelişkisi",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Asıl sayfa görüntüsünde toplam on dört denmektedir. Türkçe baskı, alt gruplar için “sekiz” ve “18” yazar. Aynı cümlede tek tek sayılan bölgeler ise altı ve sekizdir. Sayım ile basılı ifadenin ayrımı korunmuştur (Türkçe s. 217).",
+      "gas": "GAS XIV, 241–242 (PDF 233, § 3)"
+    },
+    {
+      "baslik": "Kazvînî’nin Âsârü’l-bilâd’ına dolaylı aktarım",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Sezgin, Kazvînî’nin bu müellife kadar giden malzemeyi Yâkūt’un Mu‘cemü’l-büldân’ı aracılığıyla almış olabileceğini belirtir. Bu ayrım Âsârü’l-bilâd’ın doğrudan kaynaklarının sayısını etkiler.",
+      "gas": "GAS XV, 57–58 (PDF 65, § 1)"
     }
   ],
   "gas_dizin": [
@@ -524,86 +699,126 @@
       "gas": "GAS XIV, 248 (PDF 239, § 1)",
       "bolum": "Ana madde · metin ve bibliyografya",
       "icerik": "şeker plantasyonlarına dair, eczanelerin malzemelerine dair, Maḳdisî, s. 97); a.g.e., II, 310 (Basra'nın hurma çeşitlerine dair, Maḳdisî, s. 130), a.g.e., II, 396 (karabiber hasadı ve tartımına dair, Maḳdisî, s. 24), a.g.e., II, 401 (yenebilir toprak hakkında, Maḳdisî, s. 326), a.g.e., II, 417 (amber hakkında, Maḳdisî, s. 101); ayrıca el-Maḳdisî'nin İran'a dair aktardıklarının büyük bir kısmı P. Schwarz tarafından tercüme edilmiştir, İran im Mittelalter nach den arabischen Geographen (Leipzig 1896-1936, 9 parça halinde); Tekrar basım Stuttgart - Berlin 1934-1936, Hildesheim - New York 1969 ve Frankfurt a.M. 1993, İslamic Geography 108-111. ciltler."
+    },
+    {
+      "gas": "GAS X, 7 (PDF 39, § 2)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "Arap coğrafyacılığının araştırıldığı bu verimli döneminde bitmek tükenmek bilmeyen bir azimle çalışan Leidenli oryantalist M.J. de Goeje, birçok Bibliotheca Geographorum Arabicorum eseri kaleme alarak büyük bir katkı sağlayıp 1870 ile 1894 yılları arasında Arap coğrafyası ile ilgili dokuz klasik eser yayımlamıştır. Bunlar el-İşṭahrî, İbn Ḥavḳal, el-Maḳdisî (Mukaddesî), Ḳudâme b. Caʿfer, İbn Faḳîh, İbn Ḫurredâẕbih, İbn Rüsteh, Yaʿḳûbî'nin K. el-büldân ve Mesʿûdî'nin et-Tenbîh ve'l-işrâf adlı eserleri idi."
+    },
+    {
+      "gas": "GAS XII (PDF 49, § 1)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "12. El-Makdisî' ye t Ah nü ā m r b 12. Map of Ar i m hs n l-t gä by d ( e"
+    },
+    {
+      "gas": "GAS XIII, 244 (PDF 247, § 7)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "[244] el-Maḳdisî'nin? anlattığı gibi halife el-Vâsik'ın Hazarların kralına gönderdiği Muḥammed b. Mûsâ el-Ḫârizmî adındaki elçinin aynı Muḥammed b. Mûsâ olduğu kesindir, ʿel-Hârizmi\" sıfatının bir yanılgı olması gerekır."
+    },
+    {
+      "gas": "GAS X, PDF s. 350, § 3",
+      "bolum": "Yol ölçüleri ve şematik harita",
+      "icerik": "Bu coğrafî literatürün başlıca temsilcileri olan Ebû Zeyd el-Belḫî, el-Ceyhânî, el-İşṭahrî, İbn Ḥavḳal ve el-Maḳdisî uzaklıkların mil, parasang ve günlük seyahat olarak verildiği ve metinlere eşlik eden haritalar olarak düşünülmediğinde basit kartografik tasvir diye bugünkü okuyucular tarafından haksız bir şekilde damgalayacakları şematik bir tür olan haritalar (bkz. yk., s. 130 vd.) kullanmışlardır. İslam dünyasını doğudan batıya, güneyden kuzeye kat eden metinlerin yazarları, kendi gözlemlerine dayanarak çok gelişmiş yazılı eserler bırakmışlarıdr. Bu"
+    },
+    {
+      "gas": "GAS X, PDF s. 149, § 3",
+      "bolum": "Atlasın kökeni hakkında iki açıklama",
+      "icerik": "ʿAbbâsî İmparatorluğu'nun doğusunda 4./10. yüzyılda matematiksel coğrafya kurallarını ve Meʾmûn coğrafyacıları tarafından oluşturulan haritalardaki kuralları tamamıyla göz ardı eden ve okyanusları ile ülkeleri kaba hatlarıyla şablon şeklinde ortaya koyan harita türüyle İslamî haritacılıkta tuhaf bir durum oluşmuştur. K. Miller'in bu haritaların \"Arap haritacılığının Yunan geleneğinden ve ilk başlarda ilahlaştırılmış Batlamyus'tan kurtulma ve uzaklaşma\" olarak açıkladığı görüşünün aksine' ben bunun Meʾmûn haritalarından habersiz olarak oluşturulduğunu düşünmekteyim. Bu haritalar büyük ihtimalle J. H. Kramers' in tabiriyle \"İslamî şartlara göre düzeltilmiş ve oluşturulmuş\" eski İran atlaslarının geleneğine dayanmaktadır.? Bu haritacılık akımının ana temsilcileri Ebû Zeyd el-Belḫî, el-İşṭahrî (bkz. harita no: 10), İbn Ḥavḳal (bkz. harita no: 11) ve el-akdisî'dir (el-Mukaddesî bkz. harita no: 12). Onların eserlerinde beşerî coğrafya bariz bir ilerleme kaydetmiştir."
+    },
+    {
+      "gas": "GAS XV, 57–58 (PDF 65, § 1)",
+      "bolum": "Kazvînî’nin Âsârü’l-bilâd’ına dolaylı aktarım",
+      "icerik": "el-Ḳazvînî'nin K. Asâri'l-bilâd adlı eserinde hangi kaynaklardan istifade ettiği meselesi bugüne kadar tam bir aydınlığa kavuşturulamamıştır. Fakat [58] her halükarda Ferdinand Wüstenfeld' tarafından 50 kadar olduğu iddia edilen kaynak sayısının, bir kısmı Yâküt'un Muʿcemü'l-büldân eseri üzerinden dolaylı olarak Âşâru'l-bilâd'a girdiği için, azaltılması gerekmektedir. Bunlar arasında el-Ya'kübî, İbnü'l-Fakih, İbn Faḍlân, Ebû Dülef, İbn Ḥavḳal, el-Maḳdisî'nin kitapları sayılabilir? Ayrıca Yâküt'un kitabının As̱âru'l-bilâd'ın doğrudan kaynakları arasında açık arayla birinci sırada bulunduğu da kesin gibidir. Eserin diğer dolaylı kaynakları arasında da şunlar sayılabilir: İbn Rüste'nin K. el-A ʿlâki'n-nefise adlı eseri, Mesʿûdî'nin Mürücü'z-zeheb adlı kitabı, S̱eʿâlibî'nin K. el-Me ʿârif' i, Bîrûnî'nin K. el-Ásâri'l-bâkıye adlı yapitı, Ebû Hâmid el-Gırnâṭi'nin Tuḥfetü'l-elbâb ve el-Mu'rib ʿan ba di ʿacâ'ibi'l-mağrib aslı eserleri, İbrâhîm b. Ya'küb'un seyahatnamesi, Ebü'l-ʿAbbâs el-ʿUẕrî'nin Nizâmü'l-mercân adlı kitabı, Ceyhânî' nin K. el-Mesâlik' i, Muḥammed b. Zekeriyyâ er-Râzî' nin şimdiye kadar bilinmeyen bir risalesi ve günümüze pek çok nüshası ulaşmış olan anonim Tuḥfetü'l- ʿacâ ib adhı yapıt (bkz. aş. 69)."
+    },
+    {
+      "gas": "GAS XI, 10 (PDF 23, § 11)",
+      "bolum": "Diğer ciltlerde ad ve eserle yapılan atıf",
+      "icerik": "[^7] İbn Ḫurredâẕbih, Mesâlikü'l-memâlik, ed. M.J. de Goeje, Leiden 1889, s. 154; Fr. terc. s. 115 (Tipkıbasım, İslamic Geography, Cilt 39); T. Lewicki, Les voies maritimes, a.g.e., s. 452-453. Krş. el-Maḳdisî, Ahsenü't-tekâsim fima'rifeti'l-ekâlîm, ed. M.J. de Goeje, Leiden 1906 (Tipkibasım, İslamic Geography, Cilt 36); s. 195; T. Lewicki, a.g.c., s. 453."
+    },
+    {
+      "gas": "GAS XIII (PDF 487, § 6)",
+      "bolum": "Diğer ciltlerde ad ve eserle yapılan atıf",
+      "icerik": "el-Mukaddesî/ el-Maḳdisî, Ahsenüt-tekâsîm"
     }
   ],
   "cilt_matrisi": [
     {
       "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 125, 144, 151, 152, 154, 198, 218, 225, 235, 342, 503, 511, 584, 608, 669, 756, 771, 782, 794, 801, 802, 803, 804, 812, 814, 816, 824, 855, 897"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 2,
       "konu": "Şiir",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 504, 540, 558, 566, 591, 748, 756, 797"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 3,
       "konu": "Tıp & Zooloji",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 366, 411, 421"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 4,
       "konu": "Simya & Kimya",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 116, 350"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 5,
       "konu": "Matematik",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 196"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 7,
       "konu": "Astroloji & Met.",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 11, 261, 407, 409, 417"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 8,
       "konu": "Sözlükbilim",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 274"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 9,
       "konu": "Dilbilgisi",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 161, 293, 406"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 39, 40, 42, 45, 149, 350, 504"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi. Yol ölçüleri ve şematik harita (GAS X, PDF s. 350, § 3). Atlasın kökeni hakkında iki açıklama (GAS X, PDF s. 149, § 3)."
     },
     {
       "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 23, 527, 529, 531, 545, 565"
+      "ozet": "Denetim cetvelinde gösterilen atıflar. PDF sayfaları 23."
     },
     {
       "cilt": 12,
       "konu": "Haritalar",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 49"
+      "ozet": "Arabistan haritası, levha 12."
     },
     {
       "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 247, 486, 487, 511, 513, 521"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi."
     },
     {
       "cilt": 14,
@@ -615,19 +830,19 @@
       "cilt": 15,
       "konu": "Beşeri Coğ. II",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 8, 59, 65, 98, 99, 234, 235, 250, 260, 261, 274, 281, 285, 286, 288, 292, 293, 302, 312, 314, 315, 319, 320, 332, 336, 347, 350, 353, 355, 356, 357, 359, 360, 362, 363, 366, 367, 368, 372, 373, 374, 375, 376, 378, 383, 384, 385, 386, 387, 389, 390, 391, 392, 394, 395, 397, 398, 399, 401, 403, 404, 405, 406, 407, 408, 409, 413, 415, 416"
+      "ozet": "Denetim cetvelinde gösterilen atıflar. PDF sayfaları 59, 65."
     },
     {
       "cilt": 16,
       "konu": "Edebiyat I",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 77, 92, 109, 117, 184, 191, 222, 255, 310, 313, 337, 350, 359, 361, 369"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     }
   ]
 }

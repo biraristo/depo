@@ -1,6 +1,6 @@
 # eş-Şerîf el-İdrîsî
 
-Roger’in sarayındaki coğrafya çalışmasında kitapların yetersiz kaldığı konular hakkında tanıklıklara başvuruldu. Sarayın kolektif çalışması ile İdrîsî’nin kişisel gözlemleri ayrılmalıdır. Nüzhetü’l-müştâk bu araştırmanın yazılı sonucudur. (GAS XIII, 315 (PDF 315, § 4))
+İdrîsî’nin II. Roger için hazırladığı coğrafyada dünya haritası, bölgesel paftalar ve güzergâh tarifleri birbirini tamamlar. İlaçlar hakkındaki kitabının iki redaksiyonu ise Kuzey Afrika bitkilerine ve drog adlarının farklı dillerdeki karşılıklarına uzanan ikinci bir araştırma alanını belgeler. (GAS XIII, 315 (PDF 315, § 4) / GAS XIII, PDF s. 349, § 3)
 
 ## Kimlik
 
@@ -22,21 +22,23 @@ Roger’in sarayındaki coğrafya çalışmasında kitapların yetersiz kaldığ
 
 **Doğum** Tahminen V./XI. yüzyıl (GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3))
 
-**Vefat** GAS’ta açıkça belirtilmiyor (GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3))
+**Vefat** 560/1166 (GAS IV, PDF s. 334, § 6). Botanik cildinde verilen tarih.
 
 **Şehirler** Kurtuba · Lizbon · Efes · Palermo
 
-**Disiplinler** Coğrafya · Haritacılık
-
-**Genel çerçeve** Roger’in sarayındaki coğrafya çalışmasında kitapların yetersiz kaldığı konular hakkında tanıklıklara başvuruldu. Sarayın kolektif çalışması ile İdrîsî’nin kişisel gözlemleri ayrılmalıdır. Nüzhetü’l-müştâk bu araştırmanın yazılı sonucudur. (GAS XIII, 315 (PDF 315, § 4))
+**Disiplinler** Coğrafya · Haritacılık · Botanik · Eczacılık
 
 ## Kaynak ve yöntem
 
-Fuat Sezgin’in GAS I–XVII külliyatının yerel metni esas alınmıştır. Dizin bölümünde ana maddenin kaynak pasajları, dipnotları ve bibliyografik kayıtları verilmiştir. PDF sayfası ve paragraf numarası metnin yerel kopyasında denetime imkân verir. Diğer ciltlerdeki ad eşleşmelerinin içerik denetimi sürmektedir.
+Çalışmanın kaynağı GAS I–XVII’dir. PDF sayfası ve paragraf numarası yerel cilt metnindeki konumu gösterir. Ana maddeyle birlikte diğer ciltlerden kimliği belirlenebilen tanıklıklar kullanılmıştır. Dizin eşleşmeleri şahıs özdeşliği için tek başına yeterli sayılmamıştır.
 
 ## Hayatı
 
 Málaga’nın Hammûdî hükümdarı II. İdrîs’in soyundan geliyordu. Sezgin, Sebte’de doğmuş ve Kurtuba’da öğrenim görmüş olmasını ihtimal olarak verir. Lizbon’da bulunduğunu, 510/1116’da Efes’i ziyaret ettiğini kendi ifadelerinden biliyoruz. Coğrafya kitabı Sicilya’da II. Roger’in himayesinde biçimlendi. (GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3))
+
+Sicilya sarayıyla ilişkisinin birden fazla anlatıcısı vardır. İbn Bişrûn’a dayanan haber, II. Roger için bir coğrafya kitabı yazdığını bildirir. Safedî’ye ulaşan daha ayrıntılı rivayette hükümdarın onu Kuzey Afrika’dan çağırdığı ve bir dünya haritası yapmasını istediği anlatılır. Görevlendirme ile gümüş miktarı hakkındaki ayrıntı aynı tanıklık düzeyinde değildir. (GAS XIII, PDF s. 315, § 1)
+
+Bitki ve ilaç bilgisi, Sicilya’daki saray çalışmasının gölgesinde kalmıştır. İbn Ebî Usaybia onun basit ilaçların yetiştiği yerleri ve özelliklerini bildiğini yazar. Tahran ile İstanbul nüshalarının farklı içeriği, farmakoloji kitabının birden fazla yazım evresi bulunduğuna işaret eder. (GAS XIII, PDF s. 349, § 4)
 
 ## Coğrafya ve seyahatler
 
@@ -110,39 +112,33 @@ Málaga’nın Hammûdî hükümdarı II. İdrîs’in soyundan geliyordu. Sezgi
 
 **Bölge** Endülüs
 
-**Açıklama** Biyografide belgelenen durak.
+**Açıklama** Muhtemel öğrenim yeri.
 
-**GAS atfı** GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3)
+**GAS atfı** GAS XIII, PDF s. 314, § 6
 
 **Sıra** 2
 
 **Şehir** Lizbon
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** Kendi ifadesiyle ziyaret ettiği şehir.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3)
+**GAS atfı** GAS XIII, PDF s. 314, § 6
 
 **Sıra** 3
 
 **Şehir** Efes
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** 510/1116 tarihli ziyaret.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3)
+**GAS atfı** GAS XIII, PDF s. 314, § 6
 
 **Sıra** 4
 
-**Şehir** Palermo
+**Şehir** Sicilya
 
-**Bölge** GAS’ta açıkça belirtilmiyor
+**Açıklama** II. Roger’in sarayındaki coğrafya çalışması.
 
-**Açıklama** Biyografide belgelenen durak.
-
-**GAS atfı** GAS XIII, 314 (PDF 314, § 6) / GAS XIII, 317 (PDF 317, § 3)
+**GAS atfı** GAS XIII, PDF s. 315, § 1
 
 ## Adaşlar
 
@@ -155,6 +151,8 @@ Málaga’nın Hammûdî hükümdarı II. İdrîs’in soyundan geliyordu. Sezgi
 **GAS atfı** GAS XIV, 428 (PDF 395, § 7)
 
 ## İlmî şahsiyeti
+
+İdrîsî’nin kaynak listesinde Ebû Nasr Saîd el-Ceyhânî adı geçer ve metinde üç alıntı saptanır. Sezgin, adın bu biçimde aktarılmasının araya başka bir kaynağın girmiş olabileceğini düşündürdüğünü belirtir. Bu nedenle İdrîsî’nin Asya’ya dair anlatısını bütünüyle [[el-ceyhani|Ceyhânî]]’ye bağlayan yorumun dayanağı yetersizdir. (GAS XIV, Türkçe s. 171, PDF s. 187, § 4)
 
 Roger’in sarayındaki coğrafya çalışmasında kitapların yetersiz kaldığı konular hakkında tanıklıklara başvuruldu. Sarayın kolektif çalışması ile İdrîsî’nin kişisel gözlemleri ayrılmalıdır. Nüzhetü’l-müştâk bu araştırmanın yazılı sonucudur. (GAS XIII, 315 (PDF 315, § 4))
 
@@ -308,6 +306,460 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **GAS atfı** GAS XIII, 350 (PDF 350, § 1)
 
+### 7. Koordinatların kaynaklarını ayırt etme
+
+**Alt başlık** İdrîsî’nin seyrek olarak verdiği koordinatlar, daha eski cetvellerle karşılaştırılabilir.
+
+**Alan** Coğrafya
+
+**Değerlendirme** İdrîsî’nin seyrek olarak verdiği koordinatlar, daha eski cetvellerle karşılaştırılabilir. Sezgin karşılaştırmada Me’mûn geleneğinin izlerini bulur. Böylece harita üzerinde bir yerin gösterilmesiyle orada yeni ölçüm yapılması birbirinden ayrılır.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** el-İdrîsî'nin nadiren verdiği koordinatları seleflerininkilerle karşılaştırdığımızda verilerinin dolaylı veya dolaysız şekilde Meʾmûn tabloları ve kısmen İsḥâḳ el-Ḥasan ez-Zeyyât (bkz. yk., s. 301) ve Toledo ekolüne bağlı olduğu görmekteyiz. Bu da öncellerinin matematiksel coğrafya alanında gösterdiği çabaları bilmiyor olmadığı anlamına gelir. Tabii ki ne onun ne de çağının başka bir coğrafyacısı için bu koordinatların isabetliliğini yargılamak, bunları matematiksel coğrafyanın kurallarına göre düzeltmek ve bundan sonra yeni bir dünya haritası meydana getirmek mümkündü.
+
+**Öncüller** Me’mûn coğrafyasının cetvelleri ve kısmen İshak’ın verileri.
+
+**İhtiyat kaydı** Her koordinat için doğrudan bir aktarım zinciri kurulamamaktadır.
+
+**Sonraki etki ve tanıklar** Kaynak karşılaştırması İdrîsî’ye hangi ölçümlerin nispet edilebileceğini sınırlar.
+
+**GAS atfı** GAS XIII, PDF s. 333, § 2
+
+### 8. Bölüm haritalarını düzenleyen çizgiler
+
+**Alt başlık** Bölüm haritalarındaki eşit aralıklı yatay ve dikey çizgiler yerlerin çizim alanına nasıl dağıtıldığını gösterir.
+
+**Alan** Coğrafya
+
+**Değerlendirme** Bölüm haritalarındaki eşit aralıklı yatay ve dikey çizgiler yerlerin çizim alanına nasıl dağıtıldığını gösterir. Ekvator’a paralel çizgilerle iklim bölümleri arasındaki ilişki, haritanın okunması bakımından belirleyicidir.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** Detay haritaları, enlem-boylam ağı birbirini kesen, eşit aralıklı yatay ve dikey çizgilerden oluşmaktadır. Enlem dairelerinin yerini Ekvator'a paralel uzanan eşit aralıklı, kendine özgü bir yedi iklim sistemi oluşturan çizgiler almaktadır ki burada yeryüzünün, en uzun gününün gölge uzunluğu prensibine dayalı astronomik sınıflandırılmasının anlam ve amacı kaybolmaktadır.
+
+**Öncüller** Yedi iklim tasnifi ve bölüm haritaları.
+
+**İhtiyat kaydı** Şemadaki eşit aralık gerçek enlemlerin eşit aralıklarla ölçüldüğü anlamına gelmez.
+
+**Sonraki etki ve tanıklar** Sonraki araştırmacılar genel harita ile bölgesel paftalar arasındaki farkları bu düzen üzerinden tartışmıştır.
+
+**GAS atfı** GAS XIII, PDF s. 333, § 3
+
+### 9. Dağların haritada yandan gösterimi
+
+**Alt başlık** Dağlar basitleştirilmiş düşey kesitlerle gösterilir.
+
+**Alan** Coğrafya
+
+**Değerlendirme** Dağlar basitleştirilmiş düşey kesitlerle gösterilir. Von Mžik bu çizim biçimini İdrîsî’nin dağları perspektif içinde sunabildiğine kanıt saymıştır.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** Ayrıca H. von Mžik", İdrîsî haritalarında "aslında dağların basitleştirilmiş biçimde dikey kesitte çizildiğini" yani İrîsî'nin dağların perspektif sunumunu bildiğini söylemekte, bunu da sözde el-Ḫârizmî'ye dayandırmaktadır. Onun bu tahmini, Meʾmûn Atlası'nın günümüze ulaşan kısımları, özellikle iklim haritaları perspektif sunumun bağımsız bir kullanımını ortaya koyduklarından dolayı kusursuz olarak onaylanmıştır (bkz. GAS, X, 121).
+
+**Öncüller** Dağları şekil ve profil ile anlatan haritacılık geleneği.
+
+**İhtiyat kaydı** Perspektif yorumu von Mžik’e aittir.
+
+**Sonraki etki ve tanıklar** Bu gözlem İdrîsî’nin harita işaretlerinin yorumlanmasında kullanılmıştır.
+
+**GAS atfı** GAS XIII, PDF s. 336, § 3
+
+### 10. Basit ilaçların çok dilli adlarının kaydı
+
+**Alt başlık** Bitkilerin yetiştiği yerleri ve ilaç olarak kullanımlarını, farklı dillerde karşılık bulan adlarla birlikte ele aldı.
+
+**Alan** Botanik ve eczacılık
+
+**Değerlendirme** Bitkilerin yetiştiği yerleri ve ilaç olarak kullanımlarını, farklı dillerde karşılık bulan adlarla birlikte ele aldı. Tahran tanığı kimi drog adlarını on iki dile kadar izleme imkânı verir. İstanbul nüshasında bu karşılıklar eksiktir.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** İbn Ebî Uşaybi a, İdrîsî'yi "şifa veren basit ilaçların gücünü, yaarlarını, yetiştikleri yerleri ve özellikleriniaiçok iyi bilen birisi olarak nitelendirmiştir.' Onun bitki ilmine ve özellikle kuzey Afrika'nın bitkilerine olan ilgisi coğrafya kitabının birçok yerinde belirlidir. L. Leclerc, 19. yüzyılda Câmiʿ li-müfredâti'l-edviye ve'l-ağziye'de (İbnü'l-Beyṭâr'ın eseri ö. 646/1248) Şerîfü'l- İdrîsî'nin adı bilinmeyen bir kitabından alınan 200'den fazla alıntı tespit etmiştir.' Yirmili yılların sonuna doğru H. [350] Ritter'in İstanbul'daki Fatih Kütüphanesi'nde bulduğu el-İdrîsî'nin K. el-Câmiʿ li-ṣıfâti eştâti'n-nebât ve durûbi enva i'l-müfredât adlı ilaç kitabının yazmasının içeriğini M. Meyerhof, birçok fırsatta tanıtmıştır. Ne yazık ki İstanbul yazmasının son bölümü eksiktir. Kitabın diğer bir yazması son yıllarda Tahran'da bulunmuştur. Her iki kitabın yüzeysel bir karşılaştırması, birbirlerinden çok farklı iki radaksiyonunu temsil ettiklerini göstermektedir. İstanbul yazmasında 12 dile kadar çevrilmiş olan ilaçların eş anlamları eksiktir Tahran yazmasının bende uyandırdığı etki bunun ilk redaksiyon olabileceği ve muhtemelen İrîsî'nin Sicilya'ya gitmesinden önce yazıldığıdır.®
+
+**Öncüller** Basit ilaçlar literatürü ve özellikle Kuzey Afrika bitkilerine dair bilgi.
+
+**İhtiyat kaydı** Tahran metninin erken ve Sicilya öncesi bir redaksiyon olduğu Sezgin’in ihtimalidir.
+
+**Sonraki etki ve tanıklar** Leclerc, İbnü’l-Baytâr’ın eserinde İdrîsî’den iki yüzden fazla iktibas belirlemiştir.
+
+**GAS atfı** GAS XIII, PDF s. 349, § 4
+
+### 11. Madagaskar’ın farklı haritalardaki yeri
+
+**Alt başlık** Aynı adayı farklı harita tanıkları üzerinden izlemek, İdrîsî’nin iki coğrafya eserinin aynı malzemeyi her zaman aynı biçimde işlemediğini gösterir..
+
+**Alan** Coğrafya
+
+**Değerlendirme** Aynı adayı farklı harita tanıkları üzerinden izlemek, İdrîsî’nin iki coğrafya eserinin aynı malzemeyi her zaman aynı biçimde işlemediğini gösterir.
+
+**Dayanak türü** GAS’ta değerlendirilen kaynak tanıklığı
+
+**Dayanak** Ayrıca belirtilmesi gereken Madagaskar Adası'nın günümüze ulaşan Meʾmûn haritasına uygun olarak yuvarlak dünya haritalarında ve Ünsü'l-mühec'in ilgili bölüm haritalarında bulunmasına rağmen burada ve rekonstrüksiyonu yapılan Meʾmûn haritasında eksik olduğudur. Her iki kitabın detaya inen bir karşılaştırması henüz eksiktir.
+
+**Öncüller** Me’mûn haritasındaki ada gösterimi.
+
+**İhtiyat kaydı** Tek bir nüshanın çizimi bütün yazmalara genellenemez.
+
+**Sonraki etki ve tanıklar** Sezgin Madagaskar’ı haritalar arasındaki aktarım ve farklılaşmayı değerlendiren örneklerden biri olarak kullanır.
+
+**GAS atfı** GAS XIII, PDF s. 349, § 3
+
+### 12. Kuzey ve kuzeydoğu Asya’nın akarsu sistemlerinin haritaya alınması
+
+**Alt başlık** Kuzey ve kuzeydoğu Asya’nın akarsu sistemlerinin haritaya alınması
+
+**Değerlendirme** İdrîsî, Me’mûn haritasında eksik kalan kuzey ve kuzeydoğu Asya’yı, kuzey ve doğu okyanuslarına dökülen akarsularla birlikte gösterdi. Bir yerde tasvirini bir kaynaktan aldığını açıkça bildirir.
+
+**Alan** Coğrafya
+
+**Dayanak türü** GAS’ta incelenen metin
+
+**Dayanak** Buna karşın özellikle Meʾmûn haritasında eksik olan kuzey ve kuzey-doğu Asya ile ilgili coğrafi haberleri ve kartografik sunumları çok önemlidir. [348] Ayrıca kuzeyde ve doğuda okyanusa dökülen akarsuların temsili de özellikle önemlidir. el-İdrîsî, ilgili yerlerin birinde3 betimlemesini bir kaynaktan aldığını açıkça belirtmektedir. Büyük bir olasılıkla bu konuyla ilgili bilgileri ve kartografik çizimleri kaynakları arasında Kitâbü Hânâh b. Ḫâḳân el-Kîmâkî olarak adlandırdığı kitaba dayanmaktadır. Haritalar da içeren bu kitabı anlaşılan 11. veya 12. yüzyılda Orta Asya'da hüküm süren bir Türk boyunun bir prensi yazmıştır. İrîsî'nin 4. iklimin 9. ve 10. bölümündeki* alıntı yapma şekli bu kitaptan doğrudan yararlandığı etkisini uyandırmaktadır.
+
+**Öncüller** Sezgin muhtemel kaynağı Kîmâkî’ye nispet edilen, haritalar da içeren kitapta arar.
+
+**İhtiyat kaydı** Dördüncü iklimin dokuzuncu ve onuncu bölümlerindeki atıflar doğrudan yararlanma izlenimi uyandırır. Kaynak bağı her çizim için kesinleşmiş değildir.
+
+**Sonraki etki ve tanıklar** Sezgin bu bölgelerdeki eklemeleri eski dünya haritasından devralınan unsurlardan ayırır.
+
+**GAS atfı** GAS XIII, 347–348 (PDF 347, § 4)
+
+### 13. Ünsü’l-mühec’de Orta Afrika kervan yolları
+
+**Alt başlık** Ünsü’l-mühec’de Orta Afrika kervan yolları
+
+**Değerlendirme** Ünsü’l-mühec, yetmiş üç bölge haritası içerir. Sezgin, Orta Afrika kervan yollarının bu haritalardaki gösterimine özellikle dikkat çeker.
+
+**Alan** Coğrafya
+
+**Dayanak türü** GAS’ta incelenen metin
+
+**Dayanak** K. Nüzhetü'l-müştâk'ın önsözünde anılan ana kaynaklar aynı olmasına rağmen her iki kitaptaki sayı verileri, yer adları ve kartografik çizimler bazen birbirlerinden farklıdır. K. Nüzhetü'l- müştâk'ta 70 bölüm haritası bulunmasına rağmen Ünsü'l-mühec, 73 bölge haritası içermektedir. Ünsü'l-mühec' deki* Orta Afrika'da yer alan kervan yollarının çizimi dikkat çekicidir. Hazar Denizi burada', Astrahan'dan başlayarak
+
+**Öncüller** Nüzhetü’l-müştâk’ın yetmiş paftalık düzeni.
+
+**İhtiyat kaydı** İki eserin ana kaynaklarının ortak olması, yer adlarının, sayıların ve çizimlerin özdeş olduğu anlamına gelmez.
+
+**Sonraki etki ve tanıklar** İki atlasın karşılaştırılması ikinci telifte yapılan değişiklikleri saptamaya imkân verir.
+
+**GAS atfı** GAS XIII, 349 (PDF 348, § 3)
+
+### 14. Sicilya kıyılarının ve iç kesimlerinin birlikte tasviri
+
+İdrîsî, Sicilya bölümünde köyleri ve küçük kaleleri sayımın dışında tutarak yüz otuz şehir ve önemli hisarı ele aldığını bildirir. Amari, Paris yazmasındaki haritayı Batlamyus’un Sicilya çizimiyle karşılaştırdığında üç kıyının birbirine oranını, adanın yönünü ve kuzeyde dağlarla akarsuların gösterimini özellikle isabetli bulur.
+
+**Dayanak** Amari’nin kıyı çizgileri, ırmak yatakları, dağlar ve yerleşim sayısı hakkındaki karşılaştırması.
+
+**Öncüller** Amari, İdrîsî’nin çizimini Batlamyus’un Sicilya haritasıyla karşılaştırır.
+
+**İhtiyat kaydı** Amari çizginin kabalığını ve özellikle Vulcano’nun ölçüsündeki abartıyı da belirtir.
+
+**Sonraki etkisi** Amari kıyı noktaları arasındaki mesafe toplamlarını W. H. Smyth’in 1814–1824 ölçümleriyle sınamıştır.
+
+**GAS atfı** GAS XI, Türkçe s. 33, PDF s. 47, § 2 / GAS XI, Türkçe s. 32, PDF s. 46, § 5
+
+## Haritalar ve belgeler
+
+### Nüzhetü’l-müştâk dünya haritası
+
+**Kod** GAS XII, harita 4
+
+**Yazma** Yaklaşık 700/1300 tarihli kopya
+
+**Açıklama** 4. El-Idrîsî nin Nüzhetü l-müştâk isimli eserinden (549/1154) 700/1300 dolayında çoğaltılmış dünya haritası.
+
+**GAS atfı** GAS XII, harita 4 (PDF 29)
+
+### El-İrîsî'nin Nüzhetü ʿl-müştâk isimli eserinden, Buhayretü Berevân'ı gösteren üçüncü
+
+**Kod** GAS XII · 4a
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** El-İrîsî'nin Nüzhetü ʿl-müştâk isimli eserinden, Buhayretü Berevân'ı gösteren üçüncü (!) iklimin dokuzuncu kısmının haritası (700/1300 dolayında çoğaltılmış).
+
+**GAS atfı** GAS XII, PDF s. 30, § 1
+
+### Buhayretü Ğäğān'1 gösteren üçüncü iklimin dokuzuncu kısmının haritası
+
+**Kod** GAS XII · 4b
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Buhayretü Ğäğān'1 gösteren üçüncü iklimin dokuzuncu kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 30, § 4
+
+### Hazar Denizi'nin güneybatısını, Urmiye Gölünü, Van Gölünü ve Karadeniz' in güneydoğu köşesini gösteren beşinci iklimin altıncı kısmının haritası
+
+**Kod** GAS XII · 4c
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Hazar Denizi'nin güneybatısını, Urmiye Gölünü, Van Gölünü ve Karadeniz' in güneydoğu köşesini gösteren beşinci iklimin altıncı kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 31, § 1
+
+### Hazar Denizi'nin doğu yarısını gösteren beşinci iklimin yedinci kısmının haritası
+
+**Kod** GAS XII · 4d
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Hazar Denizi'nin doğu yarısını gösteren beşinci iklimin yedinci kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 31, § 4
+
+### Aral Gölü'nü gösteren beşinci iklimin sekizinci kısmının haritası. el-İdrîsî'nin Nüzhetü'l-müştâk isimli eserinden
+
+**Kod** GAS XII · 4e
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Aral Gölü'nü gösteren beşinci iklimin sekizinci kısmının haritası. el-İdrîsî'nin Nüzhetü'l-müştâk isimli eserinden (700/1300 dolaylarında çoğaltılmıştır).
+
+**GAS atfı** GAS XII, PDF s. 32, § 2
+
+### Buhayretü Tehâme'yi gösteren beşinci iklimin dokuzuncu kısmının haritası
+
+**Kod** GAS XII · 4f
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Buhayretü Tehâme'yi gösteren beşinci iklimin dokuzuncu kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 32, § 4
+
+### Karadeniz'in doğu bölümünü gösteren altıncı iklimin altıncı kısmının haritası
+
+**Kod** GAS XII · 4g
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Karadeniz'in doğu bölümünü gösteren altıncı iklimin altıncı kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 33, § 2
+
+### Hazar Denizi'nin kuzey bölümünü de içeren altıncı iklimin yedinci kısmının haritası
+
+**Kod** GAS XII · 4h
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Hazar Denizi'nin kuzey bölümünü de içeren altıncı iklimin yedinci kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 33, § 5
+
+### el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden dünya haritası
+
+**Kod** GAS XII · 5
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden dünya haritası (549/1154'te telif edilmiş), 906/1500'de çoğaltılmıştır.
+
+**GAS atfı** GAS XII, PDF s. 34, § 1
+
+### el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden dünya haritası.
+
+**Kod** GAS XII · 6
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden dünya haritası. (549/1154'te telif edilmiş), 874/1469'da çoğaltılmıştır.
+
+**GAS atfı** GAS XII, PDF s. 35, § 1
+
+### El-Idrisi nin Nüzhetü l-müştak isimli eserinden, Batı Afrika'nın Atlas Okyanusu'na bakan kıyısıyla ekvatorun kuzeyinde kalan kısmını, Kanarya Adaları'nı ve sözde Nil'in batı kolu olan akarsuyu gösteren birinci iklimin birinci kısmının haritası
+
+**Kod** GAS XII · 6a
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** El-Idrisi nin Nüzhetü l-müştak isimli eserinden, Batı Afrika'nın Atlas Okyanusu'na bakan kıyısıyla ekvatorun kuzeyinde kalan kısmını, Kanarya Adaları'nı ve sözde Nil'in batı kolu olan akarsuyu gösteren birinci iklimin birinci kısmının haritası (874/1469 yılından nüsha).
+
+**GAS atfı** GAS XII, PDF s. 36, § 1
+
+### Çin ile birlikte Asya'nın doğusunu gösteren ikinci iklimin onuncu bölümünün haritası
+
+**Kod** GAS XII · 6b
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Çin ile birlikte Asya'nın doğusunu gösteren ikinci iklimin onuncu bölümünün haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 36, § 6
+
+### Karadeniz'in doğu bölümüyle Hazar ve Bulgar bölgelerini gösteren altıncı iklimin altıncı kısmının haritası
+
+**Kod** GAS XII · 6c
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Karadeniz'in doğu bölümüyle Hazar ve Bulgar bölgelerini gösteren altıncı iklimin altıncı kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 37, § 2
+
+### Kuzey Avrupa
+
+**Kod** GAS XII · 6d
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Levha 6d’nin aynı basılı sayfadaki Türkçe açıklaması “on birinci iklimin üçüncü kısmı”, İngilizce açıklaması “yedinci iklimin üçüncü kısmı” der. Nüzhet’in yedi iklim düzeniyle uyumlu olan İngilizce okumadır.
+
+**GAS atfı** GAS XII, levha 6d, Türkçe s. 21 (PDF 37, § 5)
+
+### el-İdrîsî'nin Nüzhetü l-müştâk isimli eserinden, Sibirya'yı gösteren yedinci iklimin beşinci kısmının haritası.
+
+**Kod** GAS XII · 6e
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** el-İdrîsî'nin Nüzhetü l-müştâk isimli eserinden, Sibirya'yı gösteren yedinci iklimin beşinci kısmının haritası. (874/1469 yıhından nüsha).
+
+**GAS atfı** GAS XII, PDF s. 38, § 1
+
+### İdil Bulgarlarından, Koman
+
+**Kod** GAS XII · 6f
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** İdil Bulgarlarından, Koman (Kıpçak) bölgelerine kadar olan bölümünü gösteren yedinci iklimin altıncı kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 38, § 5
+
+### Volga'nın bir kısmıyla Batı Türkistan bölgesini gösteren yedinci iklimin yedinci kısmının haritası
+
+**Kod** GAS XII · 6g
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Volga'nın bir kısmıyla Batı Türkistan bölgesini gösteren yedinci iklimin yedinci kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 39, § 2
+
+### Kuzeydoğu Asya'yı gösteren yedinci iklimin sekizinci kısmının haritası
+
+**Kod** GAS XII · 6h
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** Kuzeydoğu Asya'yı gösteren yedinci iklimin sekizinci kısmının haritası (aynı kaynak).
+
+**GAS atfı** GAS XII, PDF s. 39, § 6
+
+### El-İrîsî'nin Nüzhetü 'l-müştâk isimli eserinden, Sicilya ve komşu adalar
+
+**Kod** GAS XII · 7a
+
+**Yazma** Nüzhetü’l-müştâk harita nüshası
+
+**Açıklama** El-İrîsî'nin Nüzhetü 'l-müştâk isimli eserinden, Sicilya ve komşu adalar (1500'de çoğaltılmıştır).
+
+**GAS atfı** GAS XII, PDF s. 40, § 1
+
+### Sicilya ve komşu adalar
+
+**Kod** GAS XII · 7b
+
+**Yazma** Paris, arabe 2221, vr. 203b–204a
+
+**Açıklama** Dördüncü iklimin ikinci bölümü.
+
+**GAS atfı** GAS XII, PDF s. 354, § 22
+
+### Dünya haritasının Şafâkusî uyarlaması
+
+**Kod** GAS XII · 8a
+
+**Yazma** Paris, 1592
+
+**Açıklama** Şafâkusî’nin İdrîsî’den hareketle çizdiği dünya haritası.
+
+**GAS atfı** GAS XII, PDF s. 354, § 43
+
+### Miller’in Nüzhet haritalarını birleştirmesi
+
+**Kod** GAS XII · 8b
+
+**Yazma** 1928
+
+**Açıklama** Nüzhet’in bölgesel haritalarından oluşturulan modern birleştirme.
+
+**GAS atfı** GAS XII, PDF s. 354, § 52
+
+### Miller’in Üns haritalarını birleştirmesi
+
+**Kod** GAS XII · 8c
+
+**Yazma** 1928
+
+**Açıklama** Üns’ün bölgesel haritalarından oluşturulan modern birleştirme.
+
+**GAS atfı** GAS XII, PDF s. 354, § 58
+
+## İlmî ilişkiler
+
+**Hedef** ibn-hurdazbih
+
+**Eser adı** İbn Hurdâzbih
+
+**Tür** Metinler arası ilişki
+
+**Kategori** oncul
+
+**Alan** Bilim tarihi
+
+**Açıklama** Sezgin, [[ibn-hurdazbih|İbn Hurdâzbih]]’nin eserini İdrîsî’nin beşerî coğrafyasında belirleyici kaynaklar arasında sayar. Aracısız aktarım her pasaj için ayrıca değerlendirilmelidir.
+
+**GAS atfı** GAS XIII, PDF s. 338, § 4
+
+**Hedef** ibn-havkal
+
+**Eser adı** İbn Havkal
+
+**Tür** Metinler arası ilişki
+
+**Kategori** oncul
+
+**Alan** Bilim tarihi
+
+**Açıklama** Sezgin, [[ibn-havkal|İbn Havkal]]’nin eserini İdrîsî’nin beşerî coğrafyasında belirleyici kaynaklar arasında sayar. Aracısız aktarım her pasaj için ayrıca değerlendirilmelidir.
+
+**GAS atfı** GAS XIII, PDF s. 338, § 4
+
+**Hedef** el-ceyhani
+
+**Eser adı** Ceyhânî
+
+**Tür** Metinler arası ilişki
+
+**Kategori** oncul
+
+**Alan** Bilim tarihi
+
+**Açıklama** Sezgin, [[el-ceyhani|Ceyhânî]]’nin eserini İdrîsî’nin beşerî coğrafyasında belirleyici kaynaklar arasında sayar. Aracısız aktarım her pasaj için ayrıca değerlendirilmelidir.
+
+**GAS atfı** GAS XIII, PDF s. 338, § 4
+
+**Hedef** ibnul-baytar
+
+**Eser adı** İbnü’l-Baytâr
+
+**Tür** Metinler arası ilişki
+
+**Kategori** islam-etki
+
+**Alan** Bilim tarihi
+
+**Açıklama** İbnü’l-Baytâr’ın Câmi‘inde İdrîsî’den iki yüzden fazla alıntı saptanmıştır. Bu tanıklık, kayıp sanılan ilaç kitabının yazmalarıyla karşılaştırılabilir.
+
+**GAS atfı** GAS XIII, PDF s. 349, § 4
+
 ## Eserler
 
 ### 1. Nüzhetü’l-müştâk fî ihtirâki’l-âfâk
@@ -318,9 +770,9 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Statü** Mevcut
 
-**Açıklama** 1- Nüzhetü'l-müştâk fi'htirâkı'l-âfâk, yazmalar hakkında. Bkz. R. Rubinacci, Eliminatio codicum e recensio della introduzione al "libro di Ruggero": Studi Magrebini 1/1966/1-40; a. mlf., II codice leningradense della geografía di al-Idrisi: Annali (Napoli) 33/1973/551-560; a. mlf., La data della geografía di al-Idrisi: Studi Magrebini 3/1970/73-77 ve Actas do IV Congr. de estudos ár. isl., Coimbra-Lisboa, Sept. 1968, s. 531-535; yazmalar: Ayasofya 3502 (ilk üç iklimi içerir, 173 vr.), Köprülü 955 (320 vr., h. 873, bkz. H. Ritter: İslam 19/1931/54), Paris 2221 (353 vr., h .7. yy., bir dünya haritası ve 68 bölüm haritası içermekte, 69. bölüm haritasının yarısı, 70.'nin bütünü eksiktir, bkz. Miller, Mappae Mundi 1,44-45), 2222 (1-235 vr., h. 744, haritalar eksiktir), 2223 (özet, 111 vr., h. 9. yy.), Oxford, Grav. 3837, 65 (242 vr., bkz. Uri No. 884, s. 192), Oxford, Pocock 375 (320 vr., h. 906, bkz. Uri No. 887, s. 192), London, Ind. Off. ar. 617 (bir kısmı 109ª-118, h. 953, bkz. Loth No. 722), Kahire, Dârü'l-kütüb, cuğrâfiyâ 378 (153 vr., h. 748, bkz. Kat. V, 166), St. Petersburg, Off. Staatsbibl., N.S. 176 (bkz. R. Rubinacci, II codice leningradese della Geografía di İdrisi, a.y.), Sofia, Bibl. Nat. 3198 (bkz. B. Nedkov, İl manoscritto di Sofia della "Geografía" di İdrisi: Bolletino del Centro di Studi Filologici e Linguistici Siciliani, Palermo, 3/1955/5-14), Musul, Câmi ʿel-Bâşâ 93 (özet, bkz. Kat. Dâvûd Çelebi, s. 53), Cambridge Qp., 151 (özet, 194 vd., bkz. Browne, s. 235), London, Brit. Library, Or. 4636 (özet, 139 vr., h. 12. yy.; bkz. Rieu, Suppl., s. 467, Nr. 685).
+**Açıklama** II. Roger için hazırlanan eserde yedi iklimin her biri on bölüme ayrılır. Güzergâh tarifleri bölgesel haritalara eşlik eder. Yazmaların kapsamı değişir. Paris 2221’de 68 bölüm haritası tamdır, 69. haritanın yarısı ve son haritanın tamamı eksiktir. GAS XIII, PDF s. 358, § 2
 
-**Nüshalar** Ayasofya 3502 (ilk üç iklimi içerir, 173 vr.), Köprülü 955 (320 vr., h. 873, bkz. H. Ritter: İslam 19/1931/54), Paris 2221 (353 vr., h .7. yy., bir dünya haritası ve 68 bölüm haritası içermekte, 69. bölüm haritasının yarısı, 70.'nin bütünü eksiktir, bkz. Miller, Mappae Mundi 1,44-45), 2222 (1-235 vr., h. 744, haritalar eksiktir), 2223 (özet, 111 vr., h. 9. yy.), Oxford, Grav. 3837, 65 (242 vr., bkz. Uri No. 884, s. 192), Oxford, Pocock 375 (320 vr., h. 906, bkz. Uri No. 887, s. 192), London, Ind. Off. ar. 617 (bir kısmı 109ª-118, h. 953, bkz. Loth No. 722), Kahire, Dârü'l-kütüb, cuğrâfiyâ 378 (153 vr., h. 748, bkz. Kat. V, 166), St. Petersburg, Off. Staatsbibl., N.S. 176 (bkz. R. Rubinacci, II codice leningradese della Geografía di İdrisi, a.y.), Sofia, Bibl. Nat. 3198 (bkz. B. Nedkov, İl manoscritto di Sofia della "Geografía" di İdrisi: Bolletino del Centro di Studi Filologici e Linguistici Siciliani, Palermo, 3/1955/5-14), Musul, Câmi ʿel-Bâşâ 93 (özet, bkz. Kat. Dâvûd Çelebi, s. 53), Cambridge Qp., 151 (özet, 194 vd., bkz. Browne, s. 235), London, Brit. Library, Or. 4636 (özet, 139 vr., h. 12. yy.; bkz. Rieu, Suppl., s. 467, Nr. 685). Neşriyatın tamamı dokuz fasiküldür, ne yazık ki haritalar eksiktir, E. Cerulli, F. Gabrieli, G. Levi della Vida, L. Petech, G. Tucci una cum aliis ediderunt A. Bombaci, U. Rizzitano, A. Rubinacci, L. Veccia Valieri, tarafından başlanılmış. Napoli-Roma 1970- 1984 (bir kısmı, H. R. Singer'in yorumu: ZDMG 130/1980/115-116, 144/1994/190- 191; H. Sadok in: Arabica 23/1976/331-334) çok sayıda âlimin işbirliği ile tamamlanmıştır. Çalışanları listesiyle ilgili olarak bkz. G. Oman: Studi Magrebini 22/1990/15-20. Bernardino Baldi'nin Geographia Universale başlığı altında bir özetin ilk edisyonu. Roma 1592 (tekrar basımı: İslamic Geography 1. cilt). 1).- Don Josef Antonio Conde, Descripción de España de Xerif Aledris, conocido por el Nubiense, con traducción y notas, Madrid 1799. - La Geografía de España del Edrisi por E. Saavedra: Boletín de la Sociedad Geográfica de Madrid (Madrid) 10/1881/249-255, 376-387; 11/1881/102- 115; 12/1882/46-54; 14/1883/81-91; 18/1885/224-242; 27/1889/166-181 (tekrar bas1- mi: İslamic Geography 5. cilt, s. 149-236). - Description de l'Afrique et de l'Espagne par Edrîsî [al-Idrisî.] Texte arabe publié pour la première fois d'après les [361] manuscrits de Paris et d'Oxford avec une traduction, des notes et un glossaire par R. P. A. Dozy et. J. de Goeje, Leiden 1866 (tekrar basımi: Amsterdam 1969 ve İslamic Geography 4. cilt). L'Italia descritta nel "Libro del Re Ruggero" compilato de Edresi, Testo arabo pubblicato con versione e note da M. Amari e C. Schiaparelli, Romae 1883 (tekrar basimi: İslamic Geography 6. cilt, s. 1-316); Idrisii Palaestina et Syria ..., Ed. J. Gildemeister, Bonn 1885 (tekrar basımi: İslamic Geography 5. cilt, s. 294-323). Ganyü'l-ezhâr mine'r-ravdi ʿl-mi 'ṭâr başlığını taşıyan bir özet. Bazı yazmalarda yanlışlıkla Takıyüddin el-Maḳrîzî'ye (ö. 845/1442) ithaf edilmiştir (bkz. Brockelmann, G, II, 41, S II, 38). Bununla ilgili olarak: K. Völlers, Notes sur un manuscrit arabe attribué à Magrizi: Bulletin de la Société Khédiviale de Géographie (Kahire) 3/1893/131-139; ZDMG 43/1889/118-119. - Mısır ile ilgili kısım G. Wiet tarafından yayımlanmıştır, Un résumé d'Idrisi: Bulletin de la Société Royale de Géographie d'Egypte 20/1939/161- 201, 367 (tekrar basımı: İslamic Geography 8. cilt, s. 394-434). - Diğer bir bölüm hakkinda: WI. Kubiak, Some West- and Middle-European geographical names according to the Abridgement of Idrisi's Nuzhat al-muštāk known as Makrizi's Gany al-azhar ...: Folia Orientalia (Krakau) 1/1960/198-208. Al-Idrisi (vers 548 H. = 1154 J.C.), Description de l'Afrique septentrionale et saharienne. Texte arabe extrait du Kitāb Nuzhat al-muchtâq ... (d'après l'édition de Leyde [1866] par R. Dozy et J. de Goeje), publié par H. Pérès, Alger 1957 ( L. Brunot'un yorumu: Hespéris 44/1957/369). - K. Nuzhat ..., İdrisi, İl libro di Ruggero, tradotto ed annotato da U. Rizzitano (Arapça, İtalyanca özet), Palermo 1966 (G. Oman'in yorumu: Annali 18/1968/478); M. Amari, Biblioteca Arabo-Sicula, metin Leipzig 1857 (tekrar basımı: İslamic Geography 153. cilt), VII. bölüm, s. 14-75; trc. Dal Kitâb nuzhat ʿal mustaq ecc. (Sollazzo per chi si diletta di girare il mondo): Biblioteca arabo-sicula I. cilt, Torino-Roma 1880-1881 (tekrar basimi: İslamic Geography 155. cilt), VII. bölum, s. 31-133. İbrâhîm Şevket, Cezîretü ʿl-ʿarab min Nüzheti'l-müştak li'ş Şeri fi'l-Idrîsî: Mecelletü'l-Mecme i'l-'ilmiyyi'l-ʿIrâḳî (Bağdat) 21/1971/3-72; a. mlf., Tahkiku' I-Cezîre ve'l- ʿTrâk min Nüzhet ..., : Mecelletü'l-Mecme i'l-'ilmiyyi'l-ʿIrâḳî 23/1973/1-72; a. mlf., Tahkiku Sûriya ve Lübnân ve Filisṭîn ve'l-Ürdün min Nüzhet. ...: Mecelletü'l-Mecme'i'l-'ilmiyyi'l-ʿIrâḳî 30/1979/3-37 (harita ekinde ); el-Mağribül-arabi min K. Nüzheti'l-müştâk li-I-Idrîsi (fi'l-karni's-sâdis i'l-hicri es̱-s̱âniye ʿaşera el-milâdî) /Le Magrib au 12° siècle de l'hégire ..., Texte établi et traduit en français par Mahamad Hadj-Sadoq [Muḥammed Hâc Sâdik], Alger 1983. Tercümeler : P. A. Jaubert, Géographie d'Edrisi traduite de l'arabe en français d'après [362] deux manuscrits de la Bibliothèque du Roi ..., Paris 2 cilt, 1836-1840 (de Slane'in yorumu: Journal Asiatique, sér. 3, 11/1841/362-387), tekrar basımı Amsterdam 1975 ve İslamic Geography 2-3. cilt. Geographia Nu-biensis adı altında St. Assemani und Gabriel Sionita tarafından Roma'da yayımlanan özetin Latince tercümesi, Paris 1619. Kuzey Afrika ile ilgili kısımların Latince tercümesi: Commentatio de geographia Africae Edrisiana, J. M. Hartmann, Göttingen 1792; Edrisii descriptio Africae, aynı şekilde J. M. Hartmann, Göttingen 1796. R. Dozy, J. de Goeje, Description de VAfrique et de l'Espagne ..., Leiden 1866 (bkz. yk., s. 356, 360). - Th. Nöldeke, Ein Abschnitt aus dem arabischen Geographen İdrisi (bkz. yk., s. 355).-J. Gildemeister, Beiträge zur Palästinakunde aus arabischen Quellen; 5. İdrisi (bkz. yk., s. 357).- R. A. Brandei tarafından İsveç diline tercüme edilmiştir, Om och ur den Arabiske Geographen İdrisi, Upsala 1894. - Sicilya ile ilgili bölümlerin İtalyancaya trc. M. Amari tarafından, Del Kitâbü nüzheti'l-müştâk ..., (bkz. yk., s. 361). U. Rizzitano, Roma descritta da İdrisi (XII sec.): Italia euro-mediterranea nel Medioevo: testimonianze di scrittori arabi. Antologia di saggi a cura di M. G. Stasolla. Bologna 1983 (İl mondo medievale, sez. istoria ist., 13), s. 223-225; a. mlf., Descrizione di Genova e di Pisa nel "Libro di Re Ruggero" (XII sec.) a.e., s. 245-246; a. mlf., L'itinerario da Ancona all'estremità del golfo dei Veneziani dal "Libro di Re Ruggero" (XII sec.) a.e., s. 249-251; a. mlf., La Sardegna descritta da İdrisi (XII sec.) a.e., s. 295-296; R. Rubinacci, L'introduzione al "Libro di Ruggero": Un ricordo che non si spegne: scritti di docenti e collaboratori dell'Istituto Universitario Orientali di Napoli in memoria di Alessandro Bausani, Napoli, 1995 (1996), s. 405-413. İspanya ile ilgili bölümlerin İspanyolcaya trc.: A. Blázquez, Descripción de España por Abu Abd-Alla-Mohamed-al-Edrisi (Siglo XII): Boletín de la Real Sociedad Geográca (Madrid) 43/1901/7-51 (tekrar basimi: İslamic Geography 6. cilt, s. 361-405. O. J. Tallgren-Tuulio e A. M. Tallgren, İdrisi La Finlande et les autres pays baltiques orientaux (Géographie VU, 4). Edition critique du texte arabe, avec facsimilés de tous les manuscrits connus, traduction, études de la toponomie, aperçu historique, carte et gravures ainsi qu'un appendice donnant le texte de VII 3 et de VII5: Studia Orientalia, Helsinki, 1930 (tekrar basımı: İslamic Geography 7. cilt, s. 85-260, H. Jansky'in yorumu: Orientalische Literaturzeitung 36/1933/633-695; O. J. Tuulio-Tallgren, Du nouveau sur İdrisi Sections VH 3, VII4, VU 5: Europe septentrionale et circumbaltique, Europe orientale et, d'après quelques manuscrits, centrale jusqu'à la péninsule balkanique au Sud ... Helsinki 1936 (tekrar basımı: İslamic Geography 8. cilt, s. 1-127). T. Lewicki, La Pologne et les pays voisins dans le "Livre de Roger" de al-Idrisi, bkz. yk., s. 355: Polska i kraje sąsiednie ... [363] Edrisi [Nüzhetü'l-Müştâk ʿtan özetler, metin Paris ve Oxford yazmaları, ayrıca Dozy ve de Goeje'nin neşriyatı ile uyumlu. Leiden 1866, Fransızca trc. ile birlikte]: Monumento Cartographica III/4, 1934, s. 827-845 (4. bölümün tekrar basımı, Frankfurt 1987, s. 91-128). J.P. Machado, A Peninsula Hispánica segundo um geógrafo arábico do século XII. Prefacio e tradução: Boletim da Sociedade de Geografia de Lisboa 82/1964/17-52. Doğal bilimler ile ilgili nesneler ve kültür tarihi ile ilgili konular hakkında: E. Wiedemann: Aufsätze zur arabischen Wissenschaftsgeschichte, Hildesheim 1970, I, 28 (iğneli vatoz balığı hakkında), 262 (iklimlerin sınıflandırılması), 286 (Fas'taki bahçelerin Ubeydullah b. Yûnis' in mekanik, güzel bir el maharetiyle "şan'a hendesiyye" sulanması hakkında) 303 ("Idrîsî'ye göre Ağmât Verika şehri yakınlarında un öğütülen değirmenler vardır. Nehrin suları Perşembe, Cuma, Cumartesi ve Pazar şehre yönlendirilmekte, diğer günlerde tarlaların ve bahçelerin sulanmasına yaramaktadıra 369 (ro'âde adında küre gibi yuvarlak bir balık hakkında. Pürüzlü bir derisi olan bu balık o kadar zehirlidir ki, "ona değen birisinin eli hızla titremeye başlar ve onu yere düşürür. Balık yaşamı boyunca bu özelliğini sürdürür, öldüğünde diğer balıklar gibidir."), 371 (tiravunlar zamanındaki bir ayna hakkında), 700 (Nil bölgesindeki Vâdî el-' Allâkî civarındaki altın yıkama yerleri hakkında), 708 (İspanya'daki cıva çukurları hakkında), 740 (Beyrut yakınlarındaki demir madenleri hakkında), 747 (Guadiana'nın ağzında yer alan bir ada üzerinde bulunan Sâltîş şehrindeki demir endüstrisi hakkında), 844 (el-İdrîsî'nin bildirdiği Umman ve Bahreyn arasında kalan inci çıkarmak için dalış yapılan beş yer hakkında), 861 (inci avcılığı konusunda detaylı bilgiler), 868 (denizden mercan çıkarmak hakkında): Gesammelte Schriften zur arabischen Wissenschaftsgeschichte I (Frankfurt 1984), s. 206 (İspanya' daki cıva çukurları hakkında), 333 (yerkürenin evrendeki yeri hakkında), 408 (fenerler hakkında). A. Gateau, Les poissons du lac de Bizerte au VI-XII siècle et à l'époque actuelle: Bulletin des Études Arabes (Intermédiaire des arabisants), 2. Jg. N° 9, Algier 1942, s. 99-101 (bkz. G. Oman: Annali 12/1969/194). - Lamare, Ach-Charif al-Idrisi. Wasf al-Masjid bi Qurtuba (description de la grande mosquée de Cordoue), Alger 1949. - B. A. Shelkovnikov, Srednevekovaja beloglinjanaja polivnaja keramika Armenii i svidetel'stvo İdrisi (La moyenâgeuse céramique émaillée en argile blanche d'Arménie et le témoignage d'Idrissy): Sovetskaja archeologija (Moskova) 2/1958/214-227. - F. Valdés Fernández, Al-Idrisi y los origines de la loza dorada en la Península Ibérica: Awrâq (Madrid) 5-6/1982-83/243-245. [364]
+**Nüshalar** İstanbul, Ayasofya 3502 (ilk üç iklimi içerir, 173 vr.) · GAS XIII, PDF s. 358, § 2 · İstanbul, Köprülü 955 (320 vr., h. 873, bkz. H. Ritter: İslam 19/1931/54) · GAS XIII, PDF s. 358, § 2 · Paris, 2221 (353 vr., h .7. yy., bir dünya haritası ve 68 bölüm haritası içermekte, 69. bölüm haritasının yarısı, 70.'nin bütünü eksiktir, bkz. Miller, Mappae Mundi 1,44-45) · GAS XIII, PDF s. 358, § 2 · Paris, 2222 (1-235 vr., h. 744, haritalar eksiktir) · GAS XIII, PDF s. 358, § 2 · Paris, 2223 (özet, 111 vr., h. 9. yy.) · GAS XIII, PDF s. 358, § 2 · Oxford, Grav. 3837, 65 (242 vr., bkz. Uri No. 884, s. 192) · GAS XIII, PDF s. 358, § 2 · Oxford, Pocock 375 (320 vr., h. 906, bkz. Uri No. 887, s. 192) · GAS XIII, PDF s. 358, § 2 · Londra, India Office ar. 617 (bir kısmı 109ª-118, h. 953, bkz. Loth No. 722) · GAS XIII, PDF s. 358, § 2 · Kahire, Dârü’l-kütüb, Cuğrâfiyâ 378 (153 vr., h. 748, bkz. Kat. V, 166) · GAS XIII, PDF s. 358, § 2 · St. Petersburg, N.S. 176 (bkz. R. Rubinacci, II codice leningradese della Geografía di İdrisi, a.y.) · GAS XIII, PDF s. 358, § 2 · Sofya, Millî Kütüphane 3198 (bkz. B. Nedkov, İl manoscritto di Sofia della "Geografía" di İdrisi: Bolletino del Centro di Studi Filologici e Linguistici Siciliani, Palermo, 3/1955/5-14) · GAS XIII, PDF s. 358, § 2 · Musul, Câmi‘ el-Bâşâ 93 (özet, bkz. Kat. Dâvûd Çelebi, s. 53) · GAS XIII, PDF s. 358, § 2 · Cambridge, Qp. 151 (özet, 194 vd., bkz. Browne, s. 235) · GAS XIII, PDF s. 358, § 2 · Londra, British Library Or. 4636 (özet, 139 vr., h. 12. yy.; bkz. Rieu, Suppl., s. 467, Nr. 685) · GAS XIII, PDF s. 358, § 2
 
 **Neşir ve tercüme** Neşriyatın tamamı dokuz fasiküldür, ne yazık ki haritalar eksiktir, E. Cerulli, F. Gabrieli, G. Levi della Vida, L. Petech, G. Tucci una cum aliis ediderunt A. Bombaci, U. Rizzitano, A. Rubinacci, L. Veccia Valieri, tarafından başlanılmış. Napoli-Roma 1970- 1984 (bir kısmı, H. R. Singer'in yorumu: ZDMG 130/1980/115-116, 144/1994/190- 191; H. Sadok in: Arabica 23/1976/331-334) çok sayıda âlimin işbirliği ile tamamlanmıştır. Çalışanları listesiyle ilgili olarak bkz. G. Oman: Studi Magrebini 22/1990/15-20. Bernardino Baldi'nin Geographia Universale başlığı altında bir özetin ilk edisyonu. Roma 1592 (tekrar basımı: İslamic Geography 1. cilt). 1).- Don Josef Antonio Conde, Descripción de España de Xerif Aledris, conocido por el Nubiense, con traducción y notas, Madrid 1799. - La Geografía de España del Edrisi por E. Saavedra: Boletín de la Sociedad Geográfica de Madrid (Madrid) 10/1881/249-255, 376-387; 11/1881/102- 115; 12/1882/46-54; 14/1883/81-91; 18/1885/224-242; 27/1889/166-181 (tekrar bas1- mi: İslamic Geography 5. cilt, s. 149-236). - Description de l'Afrique et de l'Espagne par Edrîsî [al-Idrisî.] Texte arabe publié pour la première fois d'après les [361] manuscrits de Paris et d'Oxford avec une traduction, des notes et un glossaire par R. P. A. Dozy et. J. de Goeje, Leiden 1866 (tekrar basımi: Amsterdam 1969 ve İslamic Geography 4. cilt). L'Italia descritta nel "Libro del Re Ruggero" compilato de Edresi, Testo arabo pubblicato con versione e note da M. Amari e C. Schiaparelli, Romae 1883 (tekrar basimi: İslamic Geography 6. cilt, s. 1-316); Idrisii Palaestina et Syria ..., Ed. J. Gildemeister, Bonn 1885 (tekrar basımi: İslamic Geography 5. cilt, s. 294-323). Ganyü'l-ezhâr mine'r-ravdi ʿl-mi 'ṭâr başlığını taşıyan bir özet. Bazı yazmalarda yanlışlıkla Takıyüddin el-Maḳrîzî'ye (ö. 845/1442) ithaf edilmiştir (bkz. Brockelmann, G, II, 41, S II, 38). Bununla ilgili olarak: K. Völlers, Notes sur un manuscrit arabe attribué à Magrizi: Bulletin de la Société Khédiviale de Géographie (Kahire) 3/1893/131-139; ZDMG 43/1889/118-119. - Mısır ile ilgili kısım G. Wiet tarafından yayımlanmıştır, Un résumé d'Idrisi: Bulletin de la Société Royale de Géographie d'Egypte 20/1939/161- 201, 367 (tekrar basımı: İslamic Geography 8. cilt, s. 394-434). - Diğer bir bölüm hakkinda: WI. Kubiak, Some West- and Middle-European geographical names according to the Abridgement of Idrisi's Nuzhat al-muštāk known as Makrizi's Gany al-azhar ...: Folia Orientalia (Krakau) 1/1960/198-208. Al-Idrisi (vers 548 H. = 1154 J.C.), Description de l'Afrique septentrionale et saharienne. Texte arabe extrait du Kitāb Nuzhat al-muchtâq ... (d'après l'édition de Leyde [1866] par R. Dozy et J. de Goeje), publié par H. Pérès, Alger 1957 ( L. Brunot'un yorumu: Hespéris 44/1957/369). - K. Nuzhat ..., İdrisi, İl libro di Ruggero, tradotto ed annotato da U. Rizzitano (Arapça, İtalyanca özet), Palermo 1966 (G. Oman'in yorumu: Annali 18/1968/478); M. Amari, Biblioteca Arabo-Sicula, metin Leipzig 1857 (tekrar basımı: İslamic Geography 153. cilt), VII. bölüm, s. 14-75; trc. Dal Kitâb nuzhat ʿal mustaq ecc. (Sollazzo per chi si diletta di girare il mondo): Biblioteca arabo-sicula I. cilt, Torino-Roma 1880-1881 (tekrar basimi: İslamic Geography 155. cilt), VII. bölum, s. 31-133. İbrâhîm Şevket, Cezîretü ʿl-ʿarab min Nüzheti'l-müştak li'ş Şeri fi'l-Idrîsî: Mecelletü'l-Mecme i'l-'ilmiyyi'l-ʿIrâḳî (Bağdat) 21/1971/3-72; a. mlf., Tahkiku' I-Cezîre ve'l- ʿTrâk min Nüzhet ..., : Mecelletü'l-Mecme i'l-'ilmiyyi'l-ʿIrâḳî 23/1973/1-72; a. mlf., Tahkiku Sûriya ve Lübnân ve Filisṭîn ve'l-Ürdün min Nüzhet. ...: Mecelletü'l-Mecme'i'l-'ilmiyyi'l-ʿIrâḳî 30/1979/3-37 (harita ekinde ); el-Mağribül-arabi min K. Nüzheti'l-müştâk li-I-Idrîsi (fi'l-karni's-sâdis i'l-hicri es̱-s̱âniye ʿaşera el-milâdî) /Le Magrib au 12° siècle de l'hégire ..., Texte établi et traduit en français par Mahamad Hadj-Sadoq [Muḥammed Hâc Sâdik], Alger 1983. Tercümeler : P. A. Jaubert, Géographie d'Edrisi traduite de l'arabe en français d'après [362] deux manuscrits de la Bibliothèque du Roi ..., Paris 2 cilt, 1836-1840 (de Slane'in yorumu: Journal Asiatique, sér. 3, 11/1841/362-387), tekrar basımı Amsterdam 1975 ve İslamic Geography 2-3. cilt. Geographia Nu-biensis adı altında St. Assemani und Gabriel Sionita tarafından Roma'da yayımlanan özetin Latince tercümesi, Paris 1619. Kuzey Afrika ile ilgili kısımların Latince tercümesi: Commentatio de geographia Africae Edrisiana, J. M. Hartmann, Göttingen 1792; Edrisii descriptio Africae, aynı şekilde J. M. Hartmann, Göttingen 1796. R. Dozy, J. de Goeje, Description de VAfrique et de l'Espagne ..., Leiden 1866 (bkz. yk., s. 356, 360). - Th. Nöldeke, Ein Abschnitt aus dem arabischen Geographen İdrisi (bkz. yk., s. 355).-J. Gildemeister, Beiträge zur Palästinakunde aus arabischen Quellen; 5. İdrisi (bkz. yk., s. 357).- R. A. Brandei tarafından İsveç diline tercüme edilmiştir, Om och ur den Arabiske Geographen İdrisi, Upsala 1894. - Sicilya ile ilgili bölümlerin İtalyancaya trc. M. Amari tarafından, Del Kitâbü nüzheti'l-müştâk ..., (bkz. yk., s. 361). U. Rizzitano, Roma descritta da İdrisi (XII sec.): Italia euro-mediterranea nel Medioevo: testimonianze di scrittori arabi. Antologia di saggi a cura di M. G. Stasolla. Bologna 1983 (İl mondo medievale, sez. istoria ist., 13), s. 223-225; a. mlf., Descrizione di Genova e di Pisa nel "Libro di Re Ruggero" (XII sec.) a.e., s. 245-246; a. mlf., L'itinerario da Ancona all'estremità del golfo dei Veneziani dal "Libro di Re Ruggero" (XII sec.) a.e., s. 249-251; a. mlf., La Sardegna descritta da İdrisi (XII sec.) a.e., s. 295-296; R. Rubinacci, L'introduzione al "Libro di Ruggero": Un ricordo che non si spegne: scritti di docenti e collaboratori dell'Istituto Universitario Orientali di Napoli in memoria di Alessandro Bausani, Napoli, 1995 (1996), s. 405-413. İspanya ile ilgili bölümlerin İspanyolcaya trc.: A. Blázquez, Descripción de España por Abu Abd-Alla-Mohamed-al-Edrisi (Siglo XII): Boletín de la Real Sociedad Geográca (Madrid) 43/1901/7-51 (tekrar basimi: İslamic Geography 6. cilt, s. 361-405. O. J. Tallgren-Tuulio e A. M. Tallgren, İdrisi La Finlande et les autres pays baltiques orientaux (Géographie VU, 4). Edition critique du texte arabe, avec facsimilés de tous les manuscrits connus, traduction, études de la toponomie, aperçu historique, carte et gravures ainsi qu'un appendice donnant le texte de VII 3 et de VII5: Studia Orientalia, Helsinki, 1930 (tekrar basımı: İslamic Geography 7. cilt, s. 85-260, H. Jansky'in yorumu: Orientalische Literaturzeitung 36/1933/633-695; O. J. Tuulio-Tallgren, Du nouveau sur İdrisi Sections VH 3, VII4, VU 5: Europe septentrionale et circumbaltique, Europe orientale et, d'après quelques manuscrits, centrale jusqu'à la péninsule balkanique au Sud ... Helsinki 1936 (tekrar basımı: İslamic Geography 8. cilt, s. 1-127). T. Lewicki, La Pologne et les pays voisins dans le "Livre de Roger" de al-Idrisi, bkz. yk., s. 355: Polska i kraje sąsiednie ... [363] Edrisi [Nüzhetü'l-Müştâk ʿtan özetler, metin Paris ve Oxford yazmaları, ayrıca Dozy ve de Goeje'nin neşriyatı ile uyumlu. Leiden 1866, Fransızca trc. ile birlikte]: Monumento Cartographica III/4, 1934, s. 827-845 (4. bölümün tekrar basımı, Frankfurt 1987, s. 91-128). J.P. Machado, A Peninsula Hispánica segundo um geógrafo arábico do século XII. Prefacio e tradução: Boletim da Sociedade de Geografia de Lisboa 82/1964/17-52. Doğal bilimler ile ilgili nesneler ve kültür tarihi ile ilgili konular hakkında: E. Wiedemann: Aufsätze zur arabischen Wissenschaftsgeschichte, Hildesheim 1970, I, 28 (iğneli vatoz balığı hakkında), 262 (iklimlerin sınıflandırılması), 286 (Fas'taki bahçelerin Ubeydullah b. Yûnis' in mekanik, güzel bir el maharetiyle "şan'a hendesiyye" sulanması hakkında) 303 ("Idrîsî'ye göre Ağmât Verika şehri yakınlarında un öğütülen değirmenler vardır. Nehrin suları Perşembe, Cuma, Cumartesi ve Pazar şehre yönlendirilmekte, diğer günlerde tarlaların ve bahçelerin sulanmasına yaramaktadıra 369 (ro'âde adında küre gibi yuvarlak bir balık hakkında. Pürüzlü bir derisi olan bu balık o kadar zehirlidir ki, "ona değen birisinin eli hızla titremeye başlar ve onu yere düşürür. Balık yaşamı boyunca bu özelliğini sürdürür, öldüğünde diğer balıklar gibidir."), 371 (tiravunlar zamanındaki bir ayna hakkında), 700 (Nil bölgesindeki Vâdî el-' Allâkî civarındaki altın yıkama yerleri hakkında), 708 (İspanya'daki cıva çukurları hakkında), 740 (Beyrut yakınlarındaki demir madenleri hakkında), 747 (Guadiana'nın ağzında yer alan bir ada üzerinde bulunan Sâltîş şehrindeki demir endüstrisi hakkında), 844 (el-İdrîsî'nin bildirdiği Umman ve Bahreyn arasında kalan inci çıkarmak için dalış yapılan beş yer hakkında), 861 (inci avcılığı konusunda detaylı bilgiler), 868 (denizden mercan çıkarmak hakkında): Gesammelte Schriften zur arabischen Wissenschaftsgeschichte I (Frankfurt 1984), s. 206 (İspanya' daki cıva çukurları hakkında), 333 (yerkürenin evrendeki yeri hakkında), 408 (fenerler hakkında). A. Gateau, Les poissons du lac de Bizerte au VI-XII siècle et à l'époque actuelle: Bulletin des Études Arabes (Intermédiaire des arabisants), 2. Jg. N° 9, Algier 1942, s. 99-101 (bkz. G. Oman: Annali 12/1969/194). - Lamare, Ach-Charif al-Idrisi. Wasf al-Masjid bi Qurtuba (description de la grande mosquée de Cordoue), Alger 1949. - B. A. Shelkovnikov, Srednevekovaja beloglinjanaja polivnaja keramika Armenii i svidetel'stvo İdrisi (La moyenâgeuse céramique émaillée en argile blanche d'Arménie et le témoignage d'Idrissy): Sovetskaja archeologija (Moskova) 2/1958/214-227. - F. Valdés Fernández, Al-Idrisi y los origines de la loza dorada en la Península Ibérica: Awrâq (Madrid) 5-6/1982-83/243-245. [364] Neşriyatın tamamı dokuz fasiküldür, ne yazık ki haritalar eksiktir, E. Cerulli, F. Gabrieli, G. Levi della Vida, L. Petech, G. Tucci una cum aliis ediderunt A. Bombaci, U. Rizzitano, A. Rubinacci, L. Veccia Valieri, tarafından başlanılmış. Napoli-Roma 1970- 1984 (bir kısmı, H. R. Singer'in yorumu: ZDMG 130/1980/115-116, 144/1994/190- 191; H. Sadok in: Arabica 23/1976/331-334) çok sayıda âlimin işbirliği ile tamamlanmıştır. Çalışanları listesiyle ilgili olarak bkz. G. Oman: Studi Magrebini 22/1990/15-20. Bernardino Baldi'nin Geographia Universale başlığı altında bir özetin ilk edisyonu. Roma 1592 (tekrar basımı: İslamic Geography 1. cilt). 1).- Don Josef Antonio Conde, Descripción de España de Xerif Aledris, conocido por el Nubiense, con traducción y notas, Madrid 1799. - La Geografía de España del Edrisi por E. Saavedra: Boletín de la Sociedad Geográfica de Madrid (Madrid) 10/1881/249-255, 376-387; 11/1881/102- 115; 12/1882/46-54; 14/1883/81-91; 18/1885/224-242; 27/1889/166-181 (tekrar bas1- mi: İslamic Geography 5. cilt, s. 149-236). - Description de l'Afrique et de l'Espagne par Edrîsî [al-Idrisî.] Texte arabe publié pour la première fois d'après les [361] manuscrits de Paris et d'Oxford avec une traduction, des notes et un glossaire par R. P. A. Dozy et. J. de Goeje, Leiden 1866 (tekrar basımi: Amsterdam 1969 ve İslamic Geography 4. cilt). L'Italia descritta nel "Libro del Re Ruggero" compilato de Edresi, Testo arabo pubblicato con versione e note da M. Amari e C. Schiaparelli, Romae 1883 (tekrar basimi: İslamic Geography 6. cilt, s. 1-316); Idrisii Palaestina et Syria ..., Ed. J. Gildemeister, Bonn 1885 (tekrar basımi: İslamic Geography 5. cilt, s. 294-323). Ganyü'l-ezhâr mine'r-ravdi ʿl-mi 'ṭâr başlığını taşıyan bir özet. Bazı yazmalarda yanlışlıkla Takıyüddin el-Maḳrîzî'ye (ö. 845/1442) ithaf edilmiştir (bkz. Brockelmann, G, II, 41, S II, 38). Bununla ilgili olarak: K. Völlers, Notes sur un manuscrit arabe attribué à Magrizi: Bulletin de la Société Khédiviale de Géographie (Kahire) 3/1893/131-139; ZDMG 43/1889/118-119. - Mısır ile ilgili kısım G. Wiet tarafından yayımlanmıştır, Un résumé d'Idrisi: Bulletin de la Société Royale de Géographie d'Egypte 20/1939/161- 201, 367 (tekrar basımı: İslamic Geography 8. cilt, s. 394-434). - Diğer bir bölüm hakkinda: WI. Kubiak, Some West- and Middle-European geographical names according to the Abridgement of Idrisi's Nuzhat al-muštāk known as Makrizi's Gany al-azhar ...: Folia Orientalia (Krakau) 1/1960/198-208. Al-Idrisi (vers 548 H. = 1154 J.C.), Description de l'Afrique septentrionale et saharienne. Texte arabe extrait du Kitāb Nuzhat al-muchtâq ... (d'après l'édition de Leyde [1866] par R. Dozy et J. de Goeje), publié par H. Pérès, Alger 1957 ( L. Brunot'un yorumu: Hespéris 44/1957/369). - K. Nuzhat ..., İdrisi, İl libro di Ruggero, tradotto ed annotato da U. Rizzitano (Arapça, İtalyanca özet), Palermo 1966 (G. Oman'in yorumu: Annali 18/1968/478); M. Amari, Biblioteca Arabo-Sicula, metin Leipzig 1857 (tekrar basımı: İslamic Geography 153. cilt), VII. bölüm, s. 14-75; trc. Dal Kitâb nuzhat ʿal mustaq ecc. (Sollazzo per chi si diletta di girare il mondo): Biblioteca arabo-sicula I. cilt, Torino-Roma 1880-1881 (tekrar basimi: İslamic Geography 155. cilt), VII. bölum, s. 31-133. İbrâhîm Şevket, Cezîretü ʿl-ʿarab min Nüzheti'l-müştak li'ş Şeri fi'l-Idrîsî: Mecelletü'l-Mecme i'l-'ilmiyyi'l-ʿIrâḳî (Bağdat) 21/1971/3-72; a. mlf., Tahkiku' I-Cezîre ve'l- ʿTrâk min Nüzhet ..., : Mecelletü'l-Mecme i'l-'ilmiyyi'l-ʿIrâḳî 23/1973/1-72; a. mlf., Tahkiku Sûriya ve Lübnân ve Filisṭîn ve'l-Ürdün min Nüzhet. ...: Mecelletü'l-Mecme'i'l-'ilmiyyi'l-ʿIrâḳî 30/1979/3-37 (harita ekinde ); el-Mağribül-arabi min K. Nüzheti'l-müştâk li-I-Idrîsi (fi'l-karni's-sâdis i'l-hicri es̱-s̱âniye ʿaşera el-milâdî) /Le Magrib au 12° siècle de l'hégire ..., Texte établi et traduit en français par Mahamad Hadj-Sadoq [Muḥammed Hâc Sâdik], Alger 1983. Tercümeler : P. A. Jaubert, Géographie d'Edrisi traduite de l'arabe en français d'après [362] deux manuscrits de la Bibliothèque du Roi ..., Paris 2 cilt, 1836-1840 (de Slane'in yorumu: Journal Asiatique, sér. 3, 11/1841/362-387), tekrar basımı Amsterdam 1975 ve İslamic Geography 2-3. cilt. Geographia Nu-biensis adı altında St. Assemani und Gabriel Sionita tarafından Roma'da yayımlanan özetin Latince tercümesi, Paris 1619. Kuzey Afrika ile ilgili kısımların Latince tercümesi: Commentatio de geographia Africae Edrisiana, J. M. Hartmann, Göttingen 1792; Edrisii descriptio Africae, aynı şekilde J. M. Hartmann, Göttingen 1796. R. Dozy, J. de Goeje, Description de VAfrique et de l'Espagne ..., Leiden 1866 (bkz. yk., s. 356, 360). - Th. Nöldeke, Ein Abschnitt aus dem arabischen Geographen İdrisi (bkz. yk., s. 355).-J. Gildemeister, Beiträge zur Palästinakunde aus arabischen Quellen; 5. İdrisi (bkz. yk., s. 357).- R. A. Brandei tarafından İsveç diline tercüme edilmiştir, Om och ur den Arabiske Geographen İdrisi, Upsala 1894. - Sicilya ile ilgili bölümlerin İtalyancaya trc. M. Amari tarafından, Del Kitâbü nüzheti'l-müştâk ..., (bkz. yk., s. 361). U. Rizzitano, Roma descritta da İdrisi (XII sec.): Italia euro-mediterranea nel Medioevo: testimonianze di scrittori arabi. Antologia di saggi a cura di M. G. Stasolla. Bologna 1983 (İl mondo medievale, sez. istoria ist., 13), s. 223-225; a. mlf., Descrizione di Genova e di Pisa nel "Libro di Re Ruggero" (XII sec.) a.e., s. 245-246; a. mlf., L'itinerario da Ancona all'estremità del golfo dei Veneziani dal "Libro di Re Ruggero" (XII sec.) a.e., s. 249-251; a. mlf., La Sardegna descritta da İdrisi (XII sec.) a.e., s. 295-296; R. Rubinacci, L'introduzione al "Libro di Ruggero": Un ricordo che non si spegne: scritti di docenti e collaboratori dell'Istituto Universitario Orientali di Napoli in memoria di Alessandro Bausani, Napoli, 1995 (1996), s. 405-413. İspanya ile ilgili bölümlerin İspanyolcaya trc.: A. Blázquez, Descripción de España por Abu Abd-Alla-Mohamed-al-Edrisi (Siglo XII): Boletín de la Real Sociedad Geográca (Madrid) 43/1901/7-51 (tekrar basimi: İslamic Geography 6. cilt, s. 361-405. O. J. Tallgren-Tuulio e A. M. Tallgren, İdrisi La Finlande et les autres pays baltiques orientaux (Géographie VU, 4). Edition critique du texte arabe, avec facsimilés de tous les manuscrits connus, traduction, études de la toponomie, aperçu historique, carte et gravures ainsi qu'un appendice donnant le texte de VII 3 et de VII5: Studia Orientalia, Helsinki, 1930 (tekrar basımı: İslamic Geography 7. cilt, s. 85-260, H. Jansky'in yorumu: Orientalische Literaturzeitung 36/1933/633-695; O. J. Tuulio-Tallgren, Du nouveau sur İdrisi Sections VH 3, VII4, VU 5: Europe septentrionale et circumbaltique, Europe orientale et, d'après quelques manuscrits, centrale jusqu'à la péninsule balkanique au Sud ... Helsinki 1936 (tekrar basımı: İslamic Geography 8. cilt, s. 1-127). T. Lewicki, La Pologne et les pays voisins dans le "Livre de Roger" de al-Idrisi, bkz. yk., s. 355: Polska i kraje sąsiednie ... [363] Edrisi [Nüzhetü'l-Müştâk ʿtan özetler, metin Paris ve Oxford yazmaları, ayrıca Dozy ve de Goeje'nin neşriyatı ile uyumlu. Leiden 1866, Fransızca trc. ile birlikte]: Monumento Cartographica III/4, 1934, s. 827-845 (4. bölümün tekrar basımı, Frankfurt 1987, s. 91-128). J.P. Machado, A Peninsula Hispánica segundo um geógrafo arábico do século XII. Prefacio e tradução: Boletim da Sociedade de Geografia de Lisboa 82/1964/17-52. Doğal bilimler ile ilgili nesneler ve kültür tarihi ile ilgili konular hakkında: E. Wiedemann: Aufsätze zur arabischen Wissenschaftsgeschichte, Hildesheim 1970, I, 28 (iğneli vatoz balığı hakkında), 262 (iklimlerin sınıflandırılması), 286 (Fas'taki bahçelerin Ubeydullah b. Yûnis' in mekanik, güzel bir el maharetiyle "şan'a hendesiyye" sulanması hakkında) 303 ("Idrîsî'ye göre Ağmât Verika şehri yakınlarında un öğütülen değirmenler vardır. Nehrin suları Perşembe, Cuma, Cumartesi ve Pazar şehre yönlendirilmekte, diğer günlerde tarlaların ve bahçelerin sulanmasına yaramaktadıra 369 (ro'âde adında küre gibi yuvarlak bir balık hakkında. Pürüzlü bir derisi olan bu balık o kadar zehirlidir ki, "ona değen birisinin eli hızla titremeye başlar ve onu yere düşürür. Balık yaşamı boyunca bu özelliğini sürdürür, öldüğünde diğer balıklar gibidir."), 371 (tiravunlar zamanındaki bir ayna hakkında), 700 (Nil bölgesindeki Vâdî el-' Allâkî civarındaki altın yıkama yerleri hakkında), 708 (İspanya'daki cıva çukurları hakkında), 740 (Beyrut yakınlarındaki demir madenleri hakkında), 747 (Guadiana'nın ağzında yer alan bir ada üzerinde bulunan Sâltîş şehrindeki demir endüstrisi hakkında), 844 (el-İdrîsî'nin bildirdiği Umman ve Bahreyn arasında kalan inci çıkarmak için dalış yapılan beş yer hakkında), 861 (inci avcılığı konusunda detaylı bilgiler), 868 (denizden mercan çıkarmak hakkında): Gesammelte Schriften zur arabischen Wissenschaftsgeschichte I (Frankfurt 1984), s. 206 (İspanya' daki cıva çukurları hakkında), 333 (yerkürenin evrendeki yeri hakkında), 408 (fenerler hakkında). A. Gateau, Les poissons du lac de Bizerte au VI-XII siècle et à l'époque actuelle: Bulletin des Études Arabes (Intermédiaire des arabisants), 2. Jg. N° 9, Algier 1942, s. 99-101 (bkz. G. Oman: Annali 12/1969/194). - Lamare, Ach-Charif al-Idrisi. Wasf al-Masjid bi Qurtuba (description de la grande mosquée de Cordoue), Alger 1949. - B. A. Shelkovnikov, Srednevekovaja beloglinjanaja polivnaja keramika Armenii i svidetel'stvo İdrisi (La moyenâgeuse céramique émaillée en argile blanche d'Arménie et le témoignage d'Idrissy): Sovetskaja archeologija (Moskova) 2/1958/214-227. - F. Valdés Fernández, Al-Idrisi y los origines de la loza dorada en la Península Ibérica: Awrâq (Madrid) 5-6/1982-83/243-245. [364]
 
@@ -336,7 +788,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Açıklama** 2- Ünsü'l-mühec ve ravdu'l-fürec (Ravdu'l-fürec ve Nüzhetü'l-mühec veya Ravdu'l-üns ve nüzhetü'n-nefs adı altında da tanınır ve bazen de "Küçük İdrîsî" olarak anılır). Nüzhetü'l-müştâk'ın gözden geçirilmiş ve kısaltılmış bir redaksiyonudur. Yazmalar: Süleymaniye, Hekimoglu 688 (162 vr., h. 8. yy., 1090?), Ḥasan Hüsnü 1289 (120 vr.), daha önceleri Halep'te bulunan üçüncü bir yazma Riyad'daki Kral-Faysal Merkezi' nin mülkiyetine geçmiştir; dördüncü bir yazma ise (şu sıralar mühürsüz) Tahran'daki Meclis Kütüphanesi'nde bulunmaktadır. İlk anılan iki yazmanın faksimile baskısı yayımlanmıştır, Frankfurt, Institut f. Geschichte d. Arab.-Isl. Wissenschaften, Serie C, 7. cilt, 1984.
 
-**Nüshalar** Süleymaniye, Hekimoglu 688 (162 vr., h. 8. yy., 1090?), Ḥasan Hüsnü 1289 (120 vr.), daha önceleri Halep'te bulunan üçüncü bir yazma Riyad'daki Kral-Faysal Merkezi' nin mülkiyetine geçmiştir; dördüncü bir yazma ise (şu sıralar mühürsüz) Tahran'daki Meclis Kütüphanesi'nde bulunmaktadır. İlk anılan iki yazmanın faksimile baskısı yayımlanmıştır, Frankfurt, Institut f. Geschichte d. Arab.-Isl. Wissenschaften, Serie C, 7. cilt, 1984. K. Miller, ilk anılan yazma temelinde 73 bölüm haritasını tek tek ve de birleştirerek yayımlamış ve analiz etmiştir. Mappae Arabicae, I. cilt, 3. fasikül (Stuttgart 1926), VI. cilt (1927). İber Yarımadası ile ilgili bölümlerin neşriyatı ve İspanyolcaya tercümesi J. A. Mizal tarafından yapılmıştır. Los caminos de Al-Andalus en el siglo XII ..., Madrid 1989 (J. Vallvé'nin yorumu: Kantara 12/1992/296-299). Ayrica bkz.: C. Conti Rossini, L'Africa orientale nello Uns al-muhağ di Edrisi, nella raccolta Aethiopica: Rivista degli Studi Orientali 9/1921-3/450-452; Miller, Mappae Arabicae, 1, 43-44, 67-69; Oiva Joh. Tallgren-Tuulio, A. M. Tallgren, İdrisi, La Finlande et les autres pays baltiques orientaux, bkz. yk., s. 355, 362; O. J. Tallgren-Tuulio, Du nouveau sur İdrisi, bkz. yk., s. 355, 362; J. H. Kramers: Youssouf Kamal, Quelques éclaircissements sur les Monumento Cartographica Africae et Aegypti Leiden 1935, s. 106; Kračkovskij, s. 295 (Arapça trc., s. 290-291); G. Oman, A propos du second ouvrage géographique attribué au géographe arabe al-Idrisi: Le "Raud al-uns wa-nuzhat an-nafs": Folia Orientaba (Krakau) 12/1970/187-193; R. Rubinacci, Intomo al cosidetto Piccolo İdrisi: Yadnama in memoria di Alessandro Bausani, II, Roma 1991, s. 87-98 (bkz. G. Oman: Studi Magrebini 22/1990/33); Abrégé d'Edrisi (Le petit Edrisi), metin Hekimoğlu yazması 688 ve o zamanlar G. Ferrand'ın mülkiyetinde olan yazmayla uyumlu, Fransizca trc. ile birlikte: Monumento Cartographica III/4,1934, s. 905-907 (tekrar basımı: 4. bölüm, s. 221-227). Mîkîzdîğ el-Kesîh (?) adında Arapça bilen bir Ermeni' deki K. el-Cuğrâfiya el-külliyye ey Ṣûretü'l-ard adındaki bir özet Milano Ambrosiana Kütüphanesi'nde korunmaktadır. Bkz. E. G. Griffini, Nuovi testi arabo-siculi: Centenario di Michele Amari I, Palermo 1910, s. 364-448, özellikle s. 425-426, ayrica bkz. G. Oman: Annali (Napoli) 16/1966/102.
+**Nüshalar** İstanbul, Hekimoğlu 688 (162 vr., h. 8. yy., 1090?) · GAS XIII, PDF s. 361, § 2 · İstanbul, Hasan Hüsnü 1289 (120 vr.) · GAS XIII, PDF s. 361, § 2 · Riyad, Kral Faysal Merkezi (önce Halep) · GAS XIII, PDF s. 361, § 2 · Tahran, Meclis Kütüphanesi (GAS yer numarası vermez) · GAS XIII, PDF s. 361, § 2
 
 **Neşir ve tercüme** faksimile baskısı yayımlanmıştır, Frankfurt, Institut f. Geschichte d. Arab.-Isl. Wissenschaften, Serie C, 7. cilt, 1984. K. Miller, ilk anılan yazma temelinde 73 bölüm haritasını tek tek ve de birleştirerek yayımlamış ve analiz etmiştir. Mappae Arabicae, I. cilt, 3. fasikül (Stuttgart 1926), VI. cilt (1927). İber Yarımadası ile ilgili bölümlerin neşriyatı ve İspanyolcaya tercümesi J. A. Mizal tarafından yapılmıştır. Los caminos de Al-Andalus en el siglo XII ..., Madrid 1989 (J. Vallvé'nin yorumu: Kantara 12/1992/296-299). Ayrica bkz.: C. Conti Rossini, L'Africa orientale nello Uns al-muhağ di Edrisi, nella raccolta Aethiopica: Rivista degli Studi Orientali 9/1921-3/450-452; Miller, Mappae Arabicae, 1, 43-44, 67-69; Oiva Joh. Tallgren-Tuulio, A. M. Tallgren, İdrisi, La Finlande et les autres pays baltiques orientaux, bkz. yk., s. 355, 362; O. J. Tallgren-Tuulio, Du nouveau sur İdrisi, bkz. yk., s. 355, 362; J. H. Kramers: Youssouf Kamal, Quelques éclaircissements sur les Monumento Cartographica Africae et Aegypti Leiden 1935, s. 106; Kračkovskij, s. 295 (Arapça trc., s. 290-291); G. Oman, A propos du second ouvrage géographique attribué au géographe arabe al-Idrisi: Le "Raud al-uns wa-nuzhat an-nafs": Folia Orientaba (Krakau) 12/1970/187-193; R. Rubinacci, Intomo al cosidetto Piccolo İdrisi: Yadnama in memoria di Alessandro Bausani, II, Roma 1991, s. 87-98 (bkz. G. Oman: Studi Magrebini 22/1990/33); Abrégé d'Edrisi (Le petit Edrisi), metin Hekimoğlu yazması 688 ve o zamanlar G. Ferrand'ın mülkiyetinde olan yazmayla uyumlu, Fransizca trc. ile birlikte: Monumento Cartographica III/4,1934, s. 905-907 (tekrar basımı: 4. bölüm, s. 221-227). Mîkîzdîğ el-Kesîh (?) adında Arapça bilen bir Ermeni' deki K. el-Cuğrâfiya el-külliyye ey Ṣûretü'l-ard adındaki bir özet Milano Ambrosiana Kütüphanesi'nde korunmaktadır. Bkz. E. G. Griffini, Nuovi testi arabo-siculi: Centenario di Michele Amari I, Palermo 1910, s. 364-448, özellikle s. 425-426, ayrica bkz. G. Oman: Annali (Napoli) 16/1966/102. K. Miller, ilk anılan yazma temelinde 73 bölüm haritasını tek tek ve de birleştirerek yayımlamış ve analiz etmiştir. Mappae Arabicae, I. cilt, 3. fasikül (Stuttgart 1926), VI. cilt (1927). İber Yarımadası ile ilgili bölümlerin neşriyatı ve İspanyolcaya tercümesi J. A. Mizal tarafından yapılmıştır. Los caminos de Al-Andalus en el siglo XII ..., Madrid 1989 (J. Vallvé'nin yorumu: Kantara 12/1992/296-299). Ayrica bkz.: C. Conti Rossini, L'Africa orientale nello Uns al-muhağ di Edrisi, nella raccolta Aethiopica: Rivista degli Studi Orientali 9/1921-3/450-452; Miller, Mappae Arabicae, 1, 43-44, 67-69; Oiva Joh. Tallgren-Tuulio, A. M. Tallgren, İdrisi, La Finlande et les autres pays baltiques orientaux, bkz. yk., s. 355, 362; O. J. Tallgren-Tuulio, Du nouveau sur İdrisi, bkz. yk., s. 355, 362; J. H. Kramers: Youssouf Kamal, Quelques éclaircissements sur les Monumento Cartographica Africae et Aegypti Leiden 1935, s. 106; Kračkovskij, s. 295 (Arapça trc., s. 290-291); G. Oman, A propos du second ouvrage géographique attribué au géographe arabe al-Idrisi: Le "Raud al-uns wa-nuzhat an-nafs": Folia Orientaba (Krakau) 12/1970/187-193; R. Rubinacci, Intomo al cosidetto Piccolo İdrisi: Yadnama in memoria di Alessandro Bausani, II, Roma 1991, s. 87-98 (bkz. G. Oman: Studi Magrebini 22/1990/33); Abrégé d'Edrisi (Le petit Edrisi), metin Hekimoğlu yazması 688 ve o zamanlar G. Ferrand'ın mülkiyetinde olan yazmayla uyumlu, Fransizca trc. ile birlikte: Monumento Cartographica III/4,1934, s. 905-907 (tekrar basımı: 4. bölüm, s. 221-227). Mîkîzdîğ el-Kesîh (?) adında Arapça bilen bir Ermeni' deki K. el-Cuğrâfiya el-külliyye ey Ṣûretü'l-ard adındaki bir özet Milano Ambrosiana Kütüphanesi'nde korunmaktadır. Bkz. E. G. Griffini, Nuovi testi arabo-siculi: Centenario di Michele Amari I, Palermo 1910, s. 364-448, özellikle s. 425-426, ayrica bkz. G. Oman: Annali (Napoli) 16/1966/102.
 
@@ -352,13 +804,89 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Açıklama** 3.- Cemî eştâti'n-nebât (veya K. el-Edviyetü'l-müfrede) iki redaksiyonu günümüze ulaşmıştır: Fatih 3610 (anlaşılan ikinci redaksiyon, 147 vr., h. 8. yy.), Tahran, Sanâ 18420 (anlaşılan ilk redaksiyon, 261 vr., h. 682). Her iki yazmanın birlikte üç ciltlik faksimile baskısı, Frankfurt, Institut für Geschichte der Arabisch-Islamischen Wissenschaften, 1995.
 
-**Nüshalar** Fatih 3610, 147 varak, H. VIII. yy. · Tahran, Sanâ 18420, 261 varak, H. 682.
+**Nüshalar** İstanbul, Fatih 3610 (anlaşılan ikinci redaksiyon, 147 vr., h. 8. yy.) · GAS XIII, PDF s. 361, § 6 · Tahran, Sanâ 18420 (anlaşılan ilk redaksiyon, 261 vr., h. 682) · GAS XIII, PDF s. 361, § 6
 
 **Neşir ve tercüme** faksimile baskısı, Frankfurt, Institut für Geschichte der Arabisch-Islamischen Wissenschaften, 1995. İstanbul yazması hakkında: M. Meyerhof, Uber die Pharmakologie [365] und Botanik des arabischen Geographen Edrisi: Arch. f. Gesch. d. Math., Naturw. u. Technik (Berlin) 12/1930/45-53,236 (tekrar basımı: İslamic Medicine 96. cilt, s. 59-68); a. mlf., Eine Arzneimittellehre des arabischen Geographen Edrisi: Forschungen und Fortschritte (Frankfurt) 5/1929/388-390; a. mlf., Die allgemeine Botanik und Pharmakologie des Edrisi: Arch. f. Gesch. d. Math., Naturw. u. Technik (Berlin) 12/1930/225-236 (tekrar basimi: İslamic Medicine 96. cilt, s. 69-80); a. mlf., Le recueil de descriptions de drogues simples du Chérif Al-Idrisi: Bulletin de l'Inst. d'Egypte (Kahire) 23/1941/89- 101 (tekrar basımı: İslamic Medicine 97. cilt, s. 63-76). İstanbul yazması hakkında: M. Meyerhof, Uber die Pharmakologie [365] und Botanik des arabischen Geographen Edrisi: Arch. f. Gesch. d. Math., Naturw. u. Technik (Berlin) 12/1930/45-53,236 (tekrar basımı: İslamic Medicine 96. cilt, s. 59-68); a. mlf., Eine Arzneimittellehre des arabischen Geographen Edrisi: Forschungen und Fortschritte (Frankfurt) 5/1929/388-390; a. mlf., Die allgemeine Botanik und Pharmakologie des Edrisi: Arch. f. Gesch. d. Math., Naturw. u. Technik (Berlin) 12/1930/225-236 (tekrar basimi: İslamic Medicine 96. cilt, s. 69-80); a. mlf., Le recueil de descriptions de drogues simples du Chérif Al-Idrisi: Bulletin de l'Inst. d'Egypte (Kahire) 23/1941/89- 101 (tekrar basımı: İslamic Medicine 97. cilt, s. 63-76).
 
 **GAS atfı** GAS XIII, 364 (PDF 361, § 6) / GAS XIII, 364–365 (PDF 361, § 7) / GAS XIII, 365 (PDF 362, § 1)
 
+## Yazma nüshaların dağılımı
+
+**Şehir** İstanbul
+
+**Sayi** 5
+
+**Kutuphaneler** İstanbul, Ayasofya 3502 (ilk üç iklimi içerir, 173 vr.) · GAS XIII, PDF s. 358, § 2 • İstanbul, Köprülü 955 (320 vr., h. 873, bkz. H. Ritter: İslam 19/1931/54) · GAS XIII, PDF s. 358, § 2 • İstanbul, Hekimoğlu 688 (162 vr., h. 8. yy., 1090?) · GAS XIII, PDF s. 361, § 2 • İstanbul, Hasan Hüsnü 1289 (120 vr.) · GAS XIII, PDF s. 361, § 2 • İstanbul, Fatih 3610 (anlaşılan ikinci redaksiyon, 147 vr., h. 8. yy.) · GAS XIII, PDF s. 361, § 6
+
+**Şehir** Paris
+
+**Sayi** 3
+
+**Kutuphaneler** Paris, 2221 (353 vr., h .7. yy., bir dünya haritası ve 68 bölüm haritası içermekte, 69. bölüm haritasının yarısı, 70.'nin bütünü eksiktir, bkz. Miller, Mappae Mundi 1,44-45) · GAS XIII, PDF s. 358, § 2 • Paris, 2222 (1-235 vr., h. 744, haritalar eksiktir) · GAS XIII, PDF s. 358, § 2 • Paris, 2223 (özet, 111 vr., h. 9. yy.) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Oxford
+
+**Sayi** 2
+
+**Kutuphaneler** Oxford, Grav. 3837, 65 (242 vr., bkz. Uri No. 884, s. 192) · GAS XIII, PDF s. 358, § 2 • Oxford, Pocock 375 (320 vr., h. 906, bkz. Uri No. 887, s. 192) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Londra
+
+**Sayi** 2
+
+**Kutuphaneler** Londra, India Office ar. 617 (bir kısmı 109ª-118, h. 953, bkz. Loth No. 722) · GAS XIII, PDF s. 358, § 2 • Londra, British Library Or. 4636 (özet, 139 vr., h. 12. yy.; bkz. Rieu, Suppl., s. 467, Nr. 685) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Kahire
+
+**Sayi** 1
+
+**Kutuphaneler** Kahire, Dârü’l-kütüb, Cuğrâfiyâ 378 (153 vr., h. 748, bkz. Kat. V, 166) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** St. Petersburg
+
+**Sayi** 1
+
+**Kutuphaneler** St. Petersburg, N.S. 176 (bkz. R. Rubinacci, II codice leningradese della Geografía di İdrisi, a.y.) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Sofya
+
+**Sayi** 1
+
+**Kutuphaneler** Sofya, Millî Kütüphane 3198 (bkz. B. Nedkov, İl manoscritto di Sofia della "Geografía" di İdrisi: Bolletino del Centro di Studi Filologici e Linguistici Siciliani, Palermo, 3/1955/5-14) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Musul
+
+**Sayi** 1
+
+**Kutuphaneler** Musul, Câmi‘ el-Bâşâ 93 (özet, bkz. Kat. Dâvûd Çelebi, s. 53) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Cambridge
+
+**Sayi** 1
+
+**Kutuphaneler** Cambridge, Qp. 151 (özet, 194 vd., bkz. Browne, s. 235) · GAS XIII, PDF s. 358, § 2
+
+**Şehir** Riyad
+
+**Sayi** 1
+
+**Kutuphaneler** Riyad, Kral Faysal Merkezi (önce Halep) · GAS XIII, PDF s. 361, § 2
+
+**Şehir** Tahran
+
+**Sayi** 2
+
+**Kutuphaneler** Tahran, Meclis Kütüphanesi (GAS yer numarası vermez) · GAS XIII, PDF s. 361, § 2 • Tahran, Sanâ 18420 (anlaşılan ilk redaksiyon, 261 vr., h. 682) · GAS XIII, PDF s. 361, § 6
+
 ## Kaynak tenkidi
+
+### Batlamyus adıyla anılan coğrafya kitabı
+
+İdrîsî iki yerde kullandığı coğrafya kitabını Batlamyus’a bağlar. Sezgin, anlatılan yerler ile haritanın biçimini karşılaştırarak kullanılan eserin Me’mûn coğrafyası olduğu sonucuna varır. Dolayısıyla İdrîsî’nin kaynak adı ile Sezgin’in metin teşhisi ayrı kaydedilmelidir. (GAS X, Türkçe s. 121, PDF s. 153, § 2)
+
+### Sanson’un kullandığı kaynağın kimliği
+
+Sanson bazı haritalarında İdrîsî’ye “l’Arabe de Nubie” adıyla atıf yapar. Bunun bir haritaya mı yoksa metne mi işaret ettiği açık değildir. Sezgin, Hazar Denizi ile Kızıldeniz’in çizimini ve Aral Gölü’nün yokluğunu karşılaştırarak doğrudan ve tek kaynaktan kopya tezinin güçlüklerini gösterir. (GAS XI, Türkçe s. 112, PDF s. 126, § 2)
 
 ### Seyyah tanıklıklarıyla yazılı kaynakların karşılaştırılması
 
@@ -408,9 +936,45 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **GAS atfı** GAS XIII, 350 (PDF 350, § 1)
 
+### Aristoteles’e nispet edilen botanik kitabının muhtemel etkisi
+
+**Tür** Kaynak tenkidi
+
+**Açıklama** GAS, Meyerhof’un tartışmasını muhtemel bir etki olarak kaydeder. Bu kayıt doğrudan bir tercüme ilişkisi veya kesin kaynak bağı kurmaz.
+
+**GAS atfı** GAS IV, PDF s. 334, § 6
+
+### Nil’in batı kolu ve kopyada oluşmuş olabilecek hata
+
+**Tür** Kaynak tenkidi
+
+**Açıklama** Dozy, de Goeje ve Kimble’nin Kuzey Afrika çizimine atfettiği özgünlüğü Sezgin sınırlar. Tekrûr üzerinden Atlas Okyanusu’na ulaşır görünen kolu Me’mûn haritasının bir kopyasında doğmuş olması muhtemel bir hata olarak değerlendirir.
+
+**GAS atfı** GAS XIII, 344–345 (PDF 344, § 2)
+
 ## GAS’ta anılan kaynaklar
 
+### Klasik
+
+**Eser** İbn Ebî Usaybia ve İbnü’l-Baytâr
+
+**Nitelik** Metin tanıklığı
+
+**Bilgi** İbn Ebî Uşaybi a, İdrîsî'yi "şifa veren basit ilaçların gücünü, yaarlarını, yetiştikleri yerleri ve özellikleriniaiçok iyi bilen birisi olarak nitelendirmiştir.' Onun bitki ilmine ve özellikle kuzey Afrika'nın bitkilerine olan ilgisi coğrafya kitabının birçok yerinde belirlidir. L. Leclerc, 19. yüzyılda Câmiʿ li-müfredâti'l-edviye ve'l-ağziye'de (İbnü'l-Beyṭâr'ın eseri ö. 646/1248) Şerîfü'l- İdrîsî'nin adı bilinmeyen bir kitabından alınan 200'den fazla alıntı tespit etmiştir.' Yirmili yılların sonuna doğru H. [350] Ritter'in İstanbul'daki Fatih Kütüphanesi'nde bulduğu el-İdrîsî'nin K. el-Câmiʿ li-ṣıfâti eştâti'n-nebât ve durûbi enva i'l-müfredât adlı ilaç kitabının yazmasının içeriğini M. Meyerhof, birçok fırsatta tanıtmıştır. Ne yazık ki İstanbul yazmasının son bölümü eksiktir. Kitabın diğer bir yazması son yıllarda Tahran'da bulunmuştur. Her iki kitabın yüzeysel bir karşılaştırması, birbirlerinden çok farklı iki radaksiyonunu temsil ettiklerini göstermektedir. İstanbul yazmasında 12 dile kadar çevrilmiş olan ilaçların eş anlamları eksiktir Tahran yazmasının bende uyandırdığı etki bunun ilk redaksiyon olabileceği ve muhtemelen İrîsî'nin Sicilya'ya gitmesinden önce yazıldığıdır.®
+
+**GAS atfı** GAS XIII, PDF s. 349, § 4
+
+**Eser** İbn Bişrûn’dan aktarılan II. Roger haberi
+
+**Nitelik** Metin tanıklığı
+
+**Bilgi** ile ilgilidir. İbn Bişrûn'un (ʿUs̱mân b. ʿAbdürrahîm, ö. 561/1166'dan sonra)' Endülüsler ile ilgili bir eserinden (el-Muḫtâr mine'l-Endelüsiyyîn) İmâdüddin el-İṣfahânî'nin verdiği bilgiye göre el-İdrîsî, Sicilya'nın hükümdarı II. Roger için coğrafi bir eser yazmış ve bunu Nüzhetü'l-müştâk fimuhterakı'l-âfâk olarak adlandırmıştır? Bu bilgi detaylı bir şekilde' el-Ḫalîl b. Aybek eş Ṣafedî'ye ulaşmıştır. Doğa bilimleri ve felsefeye büyük bir sempati duyan Roger, Nüzhetü'l-müştâk'ın yazarı eş-Şerîf el-İrîsî'yi kuzey Afrika'dan çağırarak [315] "ona bir dünya haritası hazırlaması talimatını veren kişidir. el-İdrîsî, bunun için gerekli metali talep edince kral ona dört yüz bin dirhem gümüş vermiştir .ai Kral ayrıca el-İrîsî'nin Sicilya'da kalmasını istemiş ve onu buna ikna etmiştir. Kral boylamlarla ilgili bilgileri mevcut coğrafi eserlerden değil, doğrudan tam olarak öğrenmek istemiştir.
+
+**GAS atfı** GAS XIII, PDF s. 315, § 1
+
 ### Neşir ve tercüme
+
+**Geographia Nubiensis, Paris 1619** Gabriel Sionita ve Johannes Hesronita’nın Latince yayını kısaltılmıştı ve harita içermiyordu. Schickard’ın yerlerin koordinatlar yerine güzergâhlara göre verilmesine ilişkin eleştirisi bu metinle çalıştığı bağlamda okunmalıdır. (GAS XI, Türkçe s. 77, PDF s. 91, § 4)
 
 **Eser** Nüzhetü’l-müştâk fî ihtirâki’l-âfâk
 
@@ -436,7 +1000,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **GAS atfı** GAS XIII, 364 (PDF 361, § 6) / GAS XIII, 364–365 (PDF 361, § 7) / GAS XIII, 365 (PDF 362, § 1)
 
-### Incelemeler
+### İncelemeler
 
 **Eser** GAS’ın verdiği kaynak ve araştırma künyeleri
 
@@ -449,6 +1013,58 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 **Konu** Christoph Rommel, Ueber den Edrisi und dessen Geographien: Allgemeine Geographische Ephemeriden (Weimar) 13/1804/418-437; 14/1804/243-244 (tekrar basımı: İslamic Geography 5. cilt, s. 32-53); M. Reinaud, Introduction, 113-122, 310-316; Lelewel I, Önsöz 55-76, 1, 92-107, III, 73-220; M. Amari, İl libro di Re Ruggiero ossia la Geografia di Edrisi: Bolletino della Societa Geografica Italiana (Floransa) 7/1872/1-24 (tekrar basımı: İslamic Geography 5. cilt, s. 112-135); Brockelmann, G, 1, 477, s. I, 876-877; Pons Boigues, Ensayo 231-240; C. R. Beazly, Dawn of modern Geography III, 531-534; bkz. Günther, Der arabische Geograph Edrisi und seine maronitischen Herausgeber in: Archiv für Geschichte der Naturwissenschaft und der Technik (Leipzig) I, 1909, 113-123 (tekrar basımı: İslamic Geography 7. cilt, s. 22-32); F. C.Seybold: EI', II, 480-481; Else Reitemeyer, Beschreibung Agyptens im Mittelalter aus den geographischen Werken der Araber, Leipzig 1903, 9-10, 108-109, 110-112 (tekrar basımı:
 
 **GAS atfı** GAS XIII, 351 (PDF 350, § 5)
+
+### Kataloglar
+
+**Eser** Nüzhetü’l-müştâk fî ihtirâki’l-âfâk
+
+**Nitelik** GAS yazma ve katalog kaydı
+
+**Kapsam** 1- Nüzhetü'l-müştâk fi'htirâkı'l-âfâk, yazmalar hakkında. Bkz. R. Rubinacci, Eliminatio codicum e recensio della introduzione al "libro di Ruggero": Studi Magrebini 1/1966/1-40; a. mlf., II codice leningradense della geografía di al-Idrisi: Annali (Napoli) 33/1973/551-560; a. mlf., La data della geografía di al-Idrisi: Studi Magrebini 3/1970/73-77 ve Actas do IV Congr. de estudos ár. isl., Coimbra-Lisboa, Sept. 1968, s. 531-535; yazmalar: Ayasofya 3502 (ilk üç iklimi içerir, 173 vr.), Köprülü 955 (320 vr., h. 873, bkz. H. Ritter: İslam 19/1931/54), Paris 2221 (353 vr., h .7. yy., bir dünya haritası ve 68 bölüm haritası içermekte, 69. bölüm haritasının yarısı, 70.'nin bütünü eksiktir, bkz. Miller, Mappae Mundi 1,44-45), 2222 (1-235 vr., h. 744, haritalar eksiktir), 2223 (özet, 111 vr., h. 9. yy.), Oxford, Grav. 3837, 65 (242 vr., bkz. Uri No. 884, s. 192), Oxford, Pocock 375 (320 vr., h. 906, bkz. Uri No. 887, s. 192), London, Ind. Off. ar. 617 (bir kısmı 109ª-118, h. 953, bkz. Loth No. 722), Kahire, Dârü'l-kütüb, cuğrâfiyâ 378 (153 vr., h. 748, bkz. Kat. V, 166), St. Petersburg, Off. Staatsbibl., N.S. 176 (bkz. R. Rubinacci, II codice leningradese della Geografía di İdrisi, a.y.), Sofia, Bibl. Nat. 3198 (bkz. B. Nedkov, İl manoscritto di Sofia della "Geografía" di İdrisi: Bolletino del Centro di Studi Filologici e Linguistici Siciliani, Palermo, 3/1955/5-14), Musul, Câmi ʿel-Bâşâ 93 (özet, bkz. Kat. Dâvûd Çelebi, s. 53), Cambridge Qp., 151 (özet, 194 vd., bkz. Browne, s. 235), London, Brit. Library, Or. 4636 (özet, 139 vr., h. 12. yy.; bkz. Rieu, Suppl., s. 467, Nr. 685).
+
+**GAS atfı** GAS XIII, PDF s. 358, § 2
+
+**Eser** Ünsü’l-mühec ve ravzü’l-fürec
+
+**Nitelik** GAS yazma ve katalog kaydı
+
+**Kapsam** 2- Ünsü'l-mühec ve ravdu'l-fürec (Ravdu'l-fürec ve Nüzhetü'l-mühec veya Ravdu'l-üns ve nüzhetü'n-nefs adı altında da tanınır ve bazen de "Küçük İdrîsî" olarak anılır). Nüzhetü'l-müştâk'ın gözden geçirilmiş ve kısaltılmış bir redaksiyonudur. Yazmalar: Süleymaniye, Hekimoglu 688 (162 vr., h. 8. yy., 1090?), Ḥasan Hüsnü 1289 (120 vr.), daha önceleri Halep'te bulunan üçüncü bir yazma Riyad'daki Kral-Faysal Merkezi' nin mülkiyetine geçmiştir; dördüncü bir yazma ise (şu sıralar mühürsüz) Tahran'daki Meclis Kütüphanesi'nde bulunmaktadır. İlk anılan iki yazmanın faksimile baskısı yayımlanmıştır, Frankfurt, Institut f. Geschichte d. Arab.-Isl. Wissenschaften, Serie C, 7. cilt, 1984.
+
+**GAS atfı** GAS XIII, PDF s. 361, § 2
+
+**Eser** Câmi‘ü eştâti’n-nebât (el-Edviyetü’l-müfrede)
+
+**Nitelik** GAS yazma ve katalog kaydı
+
+**Kapsam** 3.- Cemî eştâti'n-nebât (veya K. el-Edviyetü'l-müfrede) iki redaksiyonu günümüze ulaşmıştır: Fatih 3610 (anlaşılan ikinci redaksiyon, 147 vr., h. 8. yy.), Tahran, Sanâ 18420 (anlaşılan ilk redaksiyon, 261 vr., h. 682). Her iki yazmanın birlikte üç ciltlik faksimile baskısı, Frankfurt, Institut für Geschichte der Arabisch-Islamischen Wissenschaften, 1995.
+
+**GAS atfı** GAS XIII, PDF s. 361, § 6
+
+### Genel tarihler
+
+**Eser** Brockelmann, G, 1, 477, s. I, 876-877
+
+**Nitelik** GAS’ta anılan genel başvuru eseri
+
+**Kapsam** Âlimin GAS bibliyografyasındaki kayıt.
+
+**GAS atfı** GAS XIII, 351 (PDF 350, § 5)
+
+**Eser** Sarton, II, 410- 412
+
+**Nitelik** GAS’ta anılan genel başvuru eseri
+
+**Kapsam** Âlimin GAS bibliyografyasındaki kayıt.
+
+**GAS atfı** GAS XIII, 351–352 (PDF 351, § 1)
+
+**Eser** Kračkovskij, s. 295 (Arapça trc., s. 290-291)
+
+**Nitelik** GAS’ta anılan genel başvuru eseri
+
+**Kapsam** Âlimin GAS bibliyografyasındaki kayıt.
+
+**GAS atfı** GAS XIII, 364 (PDF 361, § 4)
 
 ## Cilt ve sayfa dizini
 
@@ -2396,15 +3012,207 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **İçerik** Eine Arzneimittellehre des arabischen Geographen Edrisi: Forschungen und Fortschritte (Frankfurt) 5/1929/388-390; a. mlf., Die allgemeine Botanik und Pharmakologie des Edrisi: Arch. f. Gesch. d. Math., Naturw. u. Technik (Berlin) 12/1930/225-236 (tekrar basimi: İslamic Medicine 96. cilt, s. 69-80); a. mlf., Le recueil de descriptions de drogues simples du Chérif Al-Idrisi: Bulletin de l'Inst. d'Egypte (Kahire) 23/1941/89- 101 (tekrar basımı: İslamic Medicine 97. cilt, s. 63-76).
 
+**GAS atfı** GAS XII (PDF 29, § 1)
+
+**Bölüm** Diğer cilt ve maddelerden tanıklık
+
+**İçerik** 4. El-Idrîsî nin Nüzhetü l-müştâk isimli eserinden (549/1154) 700/1300 dolayında çoğaltılmış dünya haritası.
+
+**GAS atfı** GAS X (PDF 20, § 2)
+
+**Bölüm** Diğer cilt ve maddelerden tanıklık
+
+**İçerik** Portolan haritalarının oluşumunu yani Marino Sanuto - Petrus Vesconte'nin (1320 dolayları, bkz. Harita no: 56) çizmiş oldukları dünya haritasını bazı katografya tarihçileri el-İdrîsî'nin coğrafî eserinde bulunan yuvarlak dünya haritasıyla irtibatlandırdıklarında (1154, bkz. Harita no: 4, 5, 6) bu tarihçiler şahsın Ceutalı olduğunu ve Norman kralı II. Rugerro'nun emriyle haritayı Sicilya Adası'nda çizmesinden yola çıkarak el-İrîsî'nin eserini çizerken "Batlamyus" dünya haritasını esas aldığı kanısına varmışlardır. "Portekiz" haritalarındaki Asya'nın güney sahilleri, Kızıl Deniz, Arap Yarımadası ve İran Körfezi'nin şekillerini gösteren Hint Okyanusu haritalarını açıklarken bazı araştırmacılar benzer yol izliyorlar ve bunu "Batlamyus" dünya haritası ile ilişkilendiriyorlar. Yakın zamanda keşfedilen Meʾmûn Haritası iki yüzyıldan uzun süre Avrupa ve "Portekiz" haritalarında bulunan bu çizimler ve de özellikle "ejderha kuyruğu" diye adlandırılan Güneydoğu Asya Yarımadası'na ilişkin bilgiler hakkında makul açıklama getirmektedir.
+
+**GAS atfı** GAS XI, 4 (PDF 17, § 2)
+
+**Bölüm** Diğer cilt ve maddelerden tanıklık
+
+**İçerik** Yunanlılarca ulaşılan Akdeniz'in kartografik şeklinin son basamağı Araplara en geç 3./9. yüzyılda Batlamyus'un Geographie adlı eseri ve Marinos'un haritaları sayesinde ulaştı. Yunanlıların ökümenin kartografik tasvirinde gerçeğe en çok yaklaştıkları bölge Akdeniz'dir. Yaklaşık altı yüzyıl sonra seleflerinin çalışmalarını devam ettirme görevini üzerine alan Araplar bu çalışmada mühim düzeltmeler yapabilmek için uzun bir süreye ihtiyaç duymuşlardır. Eskimiş coğrafi dünya tasvirini kontrol etmek ve düzeltmekle görevli Meʾmûn coğrafyacılarının Akdeniz konusundaki çalışmaları Akdeniz'in büyük eksenini 63°den 53°ye küçültmek ve güney kıyısının bazı noktalarında düzeltmeler yapmaktan ibaretti. Arap-İslam coğrafyacılığı çerçevesinde Akdeniz tasvirindeki bilinen ikinci aşama düzeltmeler el-İrîsî'nin 1154 yılında hazırladığı bölgesel haritalarda ve de mil cinsinden verdiği mesafelerin açıklamasında karşımıza çıkmaktadır. Derecelendirme bulunmayan bu haritalarda görülen gelişme, Meʾmûn coğrafyacılarına mukabil, Akdeniz'in tasvirinde, içinde Tarent körfezi de bulunan İtalyan yarımadasının daha iyi şeklinde, Sicilya'nın neredeyse modern izlenimi veren tasvirinde ve de Akdeniz adalarıyla ilgili ilerlettikleri bilgilerinde kendini gösteriyor. Septe'den gelen soylu gezgin el-İdrîsî'ye Norman Kralı II. Roger'in yaptığı ziyaret esnasında bir dünya haritası ve bir coğrafya kitabı yazması teklif ettiği düşünüldüğünde, kralın Arap misafirine yapmış olduğu rica manidardır. Bu durum, Arap coğrafyacılarının Akdeniz bölgesindeki yetenek ve yeterliliklerini belirtiyor ve bu özelliklerin kral tarafından bilindiğini gösteriyor. el-İrîsî'nin [4] Akdeniz haritasındaki gelişmelerin nasıl, ne zaman ve hangi kültür çevresinde elde edildiği merak ediliyor. Meʾmûn Dünya Haritası'nın ortaya çıkmasından İdrîsî Haritaları'nın oluşumuna kadar Yunanlıların halefi olarak matematiksel-coğrafya ile sadece Arap-İslam coğrafyacılarının uğraştığı kesindir.
+
+**GAS atfı** GAS IV, PDF s. 334, § 6
+
+**Bölüm** Çapraz cilt tanıklığı
+
+**İçerik** Aristoteles: Aristoteles'e izafe edilen bir Bitkiler Kitabi'nın el-İdrîsî'nin (ö. 560/1166) botaniğine muhtemel etkisine dair bkz. M. Meyerhof, Die allgemeine Botanik und Pharmakologie des Edrisi, Arch. f. Gesch. d. Math. 12/1930/225.
+
+**GAS atfı** GAS XIII, PDF s. 338, § 4
+
+**Bölüm** İbn Hurdâzbih
+
+**İçerik** el-İrîsî'nin kitabının karakteristik problemlerini tartıştıktan sonra Arap coğrafyasındaki yeri hakkında bir hüküm vermek istersek eserini özellikle beşeri coğrafya kaynaklaınra eklememiz gerekir. Çok çeşitli kaynaklarına rağmen anlaşılan İbn Ḫurredâẕbih, el-Ceyhânî ve İbn Ḥavḳal'ın eserleri onun için belirleyici olmuştur. Eğer H. J. Kramers, ʿİrîsî'nin eserinde tasviri coğrafyanın astronomik coğrafyaya bir yakaşımını görüyorsa biz bu fikre bir açıklık getirmeden katılamayacağız. İrîsî'nin matematiksel veya [339] astronomik coğrafya ile ilgisi Meʾmûn Atlası'nın astronomik-matematiksel prensiplerine göre hazırlanmış dünya haritasının ve iklim haritalarının İslam Atlası adı verilen eserin kroki şeklindeki haritaları karşısındaki üstünlüğünü kavramış ve onları hamisi tarafından sipariş edilen dünya haritasının temeli yapmış olmasıdır. Örnek aldığı esere birkaç düzeltmeyi ekleme şansı haritalara erişebilmesine bağlıydı. Buna karşın güzergâh haritaları verilerine ve birlikte çalıştığı kişilerin gözlem ve raporlarına dayanarak, yani az miktarda araçla üzerinde matematiksel coğrafyanın kurallarına göre elde edilmiş enlem-boylam derecelerinin çizildiği bir haritada işlem yap-
+
+**GAS atfı** GAS XIII, PDF s. 349, § 4
+
+**Bölüm** İbnü’l-Baytâr
+
+**İçerik** İbn Ebî Uşaybi a, İdrîsî'yi "şifa veren basit ilaçların gücünü, yaarlarını, yetiştikleri yerleri ve özellikleriniaiçok iyi bilen birisi olarak nitelendirmiştir.' Onun bitki ilmine ve özellikle kuzey Afrika'nın bitkilerine olan ilgisi coğrafya kitabının birçok yerinde belirlidir. L. Leclerc, 19. yüzyılda Câmiʿ li-müfredâti'l-edviye ve'l-ağziye'de (İbnü'l-Beyṭâr'ın eseri ö. 646/1248) Şerîfü'l- İdrîsî'nin adı bilinmeyen bir kitabından alınan 200'den fazla alıntı tespit etmiştir.' Yirmili yılların sonuna doğru H. [350] Ritter'in İstanbul'daki Fatih Kütüphanesi'nde bulduğu el-İdrîsî'nin K. el-Câmiʿ li-ṣıfâti eştâti'n-nebât ve durûbi enva i'l-müfredât adlı ilaç kitabının yazmasının içeriğini M. Meyerhof, birçok fırsatta tanıtmıştır. Ne yazık ki İstanbul yazmasının son bölümü eksiktir. Kitabın diğer bir yazması son yıllarda Tahran'da bulunmuştur. Her iki kitabın yüzeysel bir karşılaştırması, birbirlerinden çok farklı iki radaksiyonunu temsil ettiklerini göstermektedir. İstanbul yazmasında 12 dile kadar çevrilmiş olan ilaçların eş anlamları eksiktir Tahran yazmasının bende uyandırdığı etki bunun ilk redaksiyon olabileceği ve muhtemelen İrîsî'nin Sicilya'ya gitmesinden önce yazıldığıdır.®
+
+**GAS atfı** GAS X, 89 (PDF 111, § 4)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^2] Hiç şüphesiz aynı kitaptan bahsedilmektedir, el-İdrîsî, Nüzhetü'l-müştâk, s. 43, 939, aynı başlık altında Batlamyus'un eseri olarak bildirilmiştir.
+
+**GAS atfı** GAS X, 334 (PDF 338, § 7)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^4] Bkz. mesela el-İdrîsî, Nüzhetü'l-müştâk, s. 403, 404, 405, 406, 409, 412, 418, 419, 423, 242; ayrıca bkz. V.F. Büchner: EI', IV, 342.
+
+**GAS atfı** GAS X, 335 (PDF 339, § 5)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^1] Batlamyus'un Geographie adlı eserinde (IV 3, 12) Charax Pasinde olarak belirtilen ırmak neredeyse tüm Arap coğrafyacılar tarafından ele alınmıştır, daha fazla bilgi için M. Streck: EI', II, 836; M. Streck - J. Lassner: EP, IV, 673-676; daha tafsilatlı tasvir için el-İdrîsî, Nüzhetü'l-müştâk, s. 401; Arapça ismi Düceybetü'l-Ehvâz. G. Delise'nin Pers haritası (1724; bkz. Harita no: 141b) bu ırmağın üzerinde Caron R. olarak belirtilen harita tarafımca bilinen en eski haritadır.
+
+**GAS atfı** GAS X, 438 (PDF 434, § 4)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^1] el-İdrîsi, K. Nüzhetü'l-müştâk, s. 907; krş. K. Miller, Mappae Arabicae, II, 155 (Tipkıbasım, İslamic Geography, Cilt 240).
+
+**GAS atfı** GAS XI, 5 (PDF 18, § 5)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^2] Bkz. A.H. Dufour, M. Amari, Carte comparée de la Sicile moderne avec la Sicile au XIe siècle d'après Édrisi et d'autres géographes arabes. Paris 1859, s. 13 (Tipkibasım, İslamic Geography, Cilt 5, s. 63-111, özellikle s. 73).
+
+**GAS atfı** GAS XI, 35 (PDF 46, § 6)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^1] Carte comparée de la Sicile moderne avec la Sicile au XIle siècle d'après Édrisi et d'autres géographes arabes, a.g.e.
+
+**GAS atfı** GAS XI (PDF 451, § 2)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** derne avec la Sicile au XIIe siècle d'après Edrisi et d'autres géographes
+
+**GAS atfı** GAS XI (PDF 465, § 14)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** el-İdrîsî, Nüzhetü'l-müştâk [kısaltılmış versiyonu = Ebû ʿAbdullâh Muham-
+
+**GAS atfı** GAS XI (PDF 465, § 15)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** med eş-Şerîf el-İdrîsî,] Nüzhetü ʿl-müştâk fi'htirâki ʿl-âfâk. Roma 1592; Tip-
+
+**GAS atfı** GAS XI (PDF 465, § 17)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [el-İdrîsî, Ebû ʿAbdullâh Muḥammed, Nüzhetü'l-müştâk fi'htirâki'l-âfâk:]
+
+**GAS atfı** GAS XII (PDF 353, § 30)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** 5. el-İdrîsî' nin Nüzhetü'l-müştâk isimli ese-rinden (yazıhışı 549/1154) 906/1500'de çoğaltılan dünya haritası (Oxford yazması, Bodleiana, Pococke 375, vr. 3b-4a).
+
+**GAS atfı** GAS XII (PDF 353, § 35)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** 6. el-İdrîsî' nin Nüzhetü'l-müştâk isimli ese-rinden (yamasi, Bibliothèque Nationale et Universitaire, No.
+
+**GAS atfı** GAS XII (PDF 353, § 41)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** a) el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden, bi- rinci iklimin birinci kısmının, Afrika'nın Atlas Okyanu- 10
+
+**GAS atfı** GAS XII (PDF 353, § 62)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** 4. el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden (yazı-
+
+**GAS atfı** GAS XII (PDF 353, § 66)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** e) el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden,
+
+**GAS atfı** GAS XII (PDF 353, § 71)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** f) Yedinci iklimin altıncı kısmının İdil Bulgarlarına a) el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden,
+
+**GAS atfı** GAS XII (PDF 354, § 13)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** a) el-İrîsî'nin Nüzhetü'l-müştâk isimli eserinden,
+
+**GAS atfı** GAS XIII, 84 (PDF 96, § 4)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^2] M. Amari ve A.H. Dufour, Carte comparée de la Sicile moderne avec la Sicile au XIle siècle d'après Édrisi et d'autres géographes arabes, Paris 1859, s. 11.
+
+**GAS atfı** GAS XIII, 140 (PDF 147, § 4)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [^2] el-İdrîsi, Nüzhetü'l-müştâk fi't-tirâki'l-âfâk I. cilt, s. 220-548; Julius Klaproth, Ueber die Schiffahrten der Araber in das Atlantische Meer: Asiatische Magazin (Weimar) 1/1802/138-148 (tekrar basımı İslamic Geography, Frankfurt 1994, 237. cilt, s. 47-51); R.Hennig, Terrae incognitae II. cilt, s. 424-432; F. Sezgin, İslamda Bilim ve Teknik L.cilt, Giriş, Frankfurt 2003, s. 173.
+
+**GAS atfı** GAS XIII, 480 (PDF 473, § 2)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** Amari, Michele ve Auguste-Henri Dufour, Carte comparée de la Sicile moderne avec la Sicile au XIle siècle d'après Edrisi et d'autres géographes arabes. Notice par M. Amari. Paris 1859; tekrar b.: İslamic Geography 5. cilt, s. 63-111.
+
+**GAS atfı** GAS XIII (PDF 484, § 7)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [el-İdrîsî, Ebû ʿAbdullah Muḥammed, Nüzhetül-müştâk fi'htirâki'l-âfâk.] Description de l'Afrique et de l'Espagne par Edrîsî. Texte arabe publie par la premiere fois d'après les man. de Paris et d'Oxford avec une traduction, des notes et un glossaire par R. Dozy et M. J. de Goeje. Leiden 1866; tekrar b.: İslamic Geography 4. cilt.
+
+**GAS atfı** GAS XIII (PDF 484, § 8)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [el-İdrisî, Ebû ʿAbdullah Muḥammed, Nüzhetü'l-müştâk fihtirâkı'l-âfâk.] Opus geographicum sive "Liber ad eorum delectationem qui terras peragrare studeant". Consilio et auctoritate E. Cerulli, F. Gabrieli, G. Levi Della Vida, L. Petech, G. Tucci, ediderunt A. Bombaci, U. Rizzitano, R. Rubinacci, L. Veccia Vaglieri. Napoli, Roma 1970-1984; Fransızca trc., bkz. Jaubert, Pierre Amédée.
+
+**GAS atfı** GAS XV, 40 (PDF 49, § 1)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** İbn ʿAbdülmün'im el-Ḥimyerî'nin temel kaynakları arasında Bekrî'nin K. Mu'cemi me'sta'cem ve K. el-Mesâlik ve'l-memâlik adlı her iki eseri ve el-İdrîsî'nin Nüzhetü'l-müştâk'ı yer alır. Ayrıca Ya kübî'nin K. el-Büldân adlı eserinden, K. el-İstibşâr fi'acâ'ibi'l-emṣâr (bkz. GAS XIV, 404) adlı anonim yapıttan ve İbn Cübeyr'in Rihle adlı kitabından da yararlanmıştır. Bunlara ek olarak bir dizi tarihsel ve sözlüksel kaynaktan da faydalanmıştır.
+
+**GAS atfı** GAS XV, 53 (PDF 60, § 3)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** [53] el-İdrîsî' deki alıntılar, Nüzhetü'l-müştâk, s. 43 (Nil hakkında), 50 (Cebelü'l-Mendeb), 99 (Cibâlü Cezîreti'r-Rânic), 104 (Cezîretü Musfahân), 112 (Cebelü Garga), 193 (nehru Muslâ), 204 (bilâdü't-Tibet), 321 (hacerân menhûtetân
+
+**GAS atfı** GAS XV, 71 (PDF 76, § 1)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** Ebû ʿUbeyd el-Bekî'nin K. el-Mesâlik adlı eseri, Ḳudâme b. Caʿfer'in K. el-Ḫarâc adlı kitabı, el-İdrîsî'nin Nüzhetü'l-müştâk'ı ve anonim Tuḥfetü'l-'acâ ib ve turfetü'l-garâ ʿib adlı yapıt yer almaktadır.
+
+**GAS atfı** GAS XV, 244 (PDF 231, § 29)
+
+**Bölüm** Diğer ciltlerde ad ve eserle yapılan atıf
+
+**İçerik** el-İdrîsî, Nüzhetü'l-müştâk fi'htirâki'l-âfâk. Opus geographicum sive "Li-
+
 ## On yedi ciltte kullanılan tanıklar
 
 **Cilt** 1
 
 **Konu** İslami İlimler
 
-**Durum** var
+**Durum** yok
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 358, 585, 760, 783, 797, 835
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 2
 
@@ -2412,15 +3220,15 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 3
 
 **Konu** Tıp & Zooloji
 
-**Durum** var
+**Durum** yok
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 299, 302, 409, 412
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 4
 
@@ -2428,23 +3236,23 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 116, 294, 334, 343, 345, 362
+**Açıklama** İlgili kaynak pasajları: GAS IV, PDF s. 334, § 6 Aristoteles’e nispet edilen botanik kitabının muhtemel etkisi (GAS IV, PDF s. 334, § 6).
 
 **Cilt** 5
 
 **Konu** Matematik
 
-**Durum** var
+**Durum** yok
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 442, 468
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 6
 
 **Konu** Astronomi
 
-**Durum** var
+**Durum** yok
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 191, 469, 473, 482
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 7
 
@@ -2452,7 +3260,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 8
 
@@ -2460,7 +3268,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 9
 
@@ -2468,7 +3276,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 10
 
@@ -2476,7 +3284,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 20, 36, 42, 82, 111, 124, 125, 141, 153, 154, 156, 257, 264, 296, 298, 299, 300, 301, 302, 303, 313, 317, 323, 334, 335, 336, 337, 338, 339, 340, 344, 353, 360, 369, 404, 405, 434, 440, 462, 463, 464, 467, 501, 504, 512, 513, 514, 516, 518, 519, 527, 528, 533, 536, 538, 539, 541, 543, 550, 551, 579, 603
+**Açıklama** Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi.
 
 **Cilt** 11
 
@@ -2484,7 +3292,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 17, 18, 19, 30, 31, 32, 46, 47, 48, 51, 91, 93, 94, 111, 117, 124, 125, 126, 339, 340, 341, 367, 385, 387, 435, 436, 437, 451, 452, 456, 465, 466, 472, 478, 486, 493, 496, 508, 515, 522, 530, 538, 548, 551, 553, 565, 570, 574, 575, 576, 581, 582, 583, 620, 623
+**Açıklama** Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi.
 
 **Cilt** 12
 
@@ -2492,7 +3300,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 10, 29, 30, 32, 34, 35, 36, 38, 40, 353, 354, 360, 370
+**Açıklama** Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi.
 
 **Cilt** 13
 
@@ -2508,7 +3316,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 10, 44, 55, 61, 62, 74, 110, 120, 122, 128, 137, 141, 143, 144, 145, 146, 161, 165, 187, 188, 221, 223, 247, 254, 278, 279, 284, 286, 289, 345, 353, 354, 364, 384, 390, 395, 396, 449, 452, 475, 488, 490
+**Açıklama** Denetim cetvelinde gösterilen atıflar. PDF sayfaları 395.
 
 **Cilt** 15
 
@@ -2516,7 +3324,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** var
 
-**Açıklama** Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 18, 49, 50, 55, 60, 72, 73, 76, 81, 84, 93, 99, 133, 215, 220, 231, 246, 258, 261, 275, 284, 289, 302, 314, 315, 317, 318, 321, 327, 334, 344, 352, 356, 363, 376, 400, 414
+**Açıklama** Denetim cetvelinde gösterilen atıflar. PDF sayfaları 49, 60, 76, 231.
 
 **Cilt** 16
 
@@ -2524,7 +3332,7 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.
 
 **Cilt** 17
 
@@ -2532,4 +3340,4 @@ Bitkilerin adlarını, eş anlamlılarını ve tanımlarını karşılaştırdı
 
 **Durum** yok
 
-**Açıklama** Kullanılan ad biçimleriyle eşleşme bulunmadı.
+**Açıklama** Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor.

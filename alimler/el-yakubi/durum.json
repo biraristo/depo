@@ -1,10 +1,10 @@
 {
   "id": "el-yakubi",
   "ad": "el-Ya‘kûbî",
-  "chatgpt_durum": "devam_ediyor",
+  "chatgpt_durum": "incelendi",
   "gemini_durum": "atandi_chatgpt",
   "claude_durum": "bekliyor",
   "eser_sayisi": 7,
-  "katki_sayisi": 4,
-  "notlar": "Ana madde ve bibliyografya işlendi. Çapraz cilt tanıkları, nüsha dağılımı ve tamlık denetimi açık."
+  "katki_sayisi": 13,
+  "notlar": "Açık bağlam kaydı: 148. Pasaj cetvelindeki gerekçeler geçerlidir."
 }

@@ -47,10 +47,17 @@
     "seyahat_rotasi": [
       {
         "sira": 1,
-        "sehir": "GAS’ta açıkça belirtilmiyor",
-        "bolge": "GAS’ta açıkça belirtilmiyor",
-        "aciklama": "Kesin güzergâh eldeki biyografik kayıttan çıkarılamıyor.",
-        "gas": "GAS XIV, 192 (PDF 191, § 2) / GAS XIV, 192 (PDF 191, § 3)"
+        "sehir": "Mâverâünnehir",
+        "bolge": "",
+        "aciklama": "Eserinden anlaşılabilen seyahat sahasının doğu ucu. Ara durakların sırası bilinmiyor.",
+        "gas": "GAS XIV, PDF s. 191, § 2"
+      },
+      {
+        "sira": 2,
+        "sehir": "Mısır",
+        "bolge": "",
+        "aciklama": "Eserinden anlaşılabilen seyahat sahasının batı ucu.",
+        "gas": "GAS XIV, PDF s. 191, § 2"
       }
     ]
   },
@@ -58,9 +65,22 @@
     "Coğrafya",
     "Haritacılık"
   ],
-  "epigraf_ozet": "Bölge dizisini Arabistan’dan başlatıp Mâverâünnehir’e kadar sürdürdü. Mekke’yi başlangıç seçmesini Kâbe’nin konumuyla açıkladı. Bölge sırası bir seyahat güzergâhı değildir. İbn Havkal bu bölge dizisini yeniden işledi. (GAS XIV, 194 (PDF 193, § 2))",
-  "metodoloji_notu": "Fuat Sezgin’in GAS I–XVII külliyatının yerel metni esas alınmıştır. Dizin bölümünde ana maddenin kaynak pasajları, dipnotları ve bibliyografik kayıtları verilmiştir. PDF sayfası ve paragraf numarası metnin yerel kopyasında denetime imkân verir. Diğer ciltlerdeki ad eşleşmelerinin içerik denetimi sürmektedir.",
-  "adas_uyarisi": [],
+  "epigraf_ozet": "İstahrî’nin atlası İslâm dünyasını yirmi bölgeye ayırır. Yazmaların farklı tertipleri ve Belhî ile İbn Havkal’ın tanıklıkları, bir bölge haritasının nasıl aktarıldığını ve yeniden çizildiğini izlemeye imkân verir. (GAS XIV, 194 (PDF 193, § 2) / GAS XIV, PDF s. 193, § 1)",
+  "metodoloji_notu": "Çalışmanın kaynağı GAS I–XVII’dir. PDF sayfası ve paragraf numarası yerel cilt metnindeki konumu gösterir. Ana maddeyle birlikte diğer ciltlerden kimliği belirlenebilen tanıklıklar kullanılmıştır. Dizin eşleşmeleri şahıs özdeşliği için tek başına yeterli sayılmamıştır.",
+  "adas_uyarisi": [
+    {
+      "id": "el-istahri-cebir-sarihi",
+      "ad": "Ebû Kâmil’in cebir eserinin İstahrî nisbeli şârihi",
+      "not": "Matematik cildi şârihi nisbesiyle kaydeder. Bu kayıt coğrafyacıyla özdeşlik kurmaya yetmez. Şerh coğrafyacının eserleri arasında sayılmadı.",
+      "gas": "GAS V, PDF s. 270, § 5"
+    },
+    {
+      "id": "ahmed-b-cafer-el-istahri",
+      "ad": "Ebü’l-Abbâs Ahmed b. Ca‘fer b. Ya‘kūb el-Fârisî el-İstahrî",
+      "gas": "GAS I, Türkçe s. 488, PDF s. 506, § 3",
+      "not": "el-Akīde rivayetinde adı verilen talebe, coğrafyacı Ebû İshâk İbrâhim b. Muhammed’den farklıdır."
+    }
+  ],
   "one_cikan_katkilar": [
     {
       "baslik": "İslâm dünyasının yirmi bölgeye ayrılması",
@@ -76,12 +96,16 @@
     }
   ],
   "biyografi": [
-    "Sezgin, faaliyetini yaklaşık 310/922 ile 350/961 arasına yerleştirir. Seyahatlerinin genişliği kitabından anlaşılır. Bölge betimlemelerini değerlendirirken karşılaşılan temel güçlük, [[ebu-zeyd-el-belhi|Ebû Zeyd el-Belhî]]’den devraldığı malzemeyle kendi gözlemlerini ayırt etmektir. (GAS XIV, 192 (PDF 191, § 2) / GAS XIV, 192 (PDF 191, § 3))"
+    "Sezgin, faaliyetini yaklaşık 310/922 ile 350/961 arasına yerleştirir. Seyahatlerinin genişliği kitabından anlaşılır. Bölge betimlemelerini değerlendirirken karşılaşılan temel güçlük, [[ebu-zeyd-el-belhi|Ebû Zeyd el-Belhî]]’den devraldığı malzemeyle kendi gözlemlerini ayırt etmektir. (GAS XIV, 192 (PDF 191, § 2) / GAS XIV, 192 (PDF 191, § 3))",
+    "Eserin müellif adı, aktarım tarihinin bir parçasıdır. [[el-makdisi|Makdisî]] aynı coğrafya geleneğinden Belhî adıyla alıntı yaparken [[ibn-havkal|İbn Havkal]] kitabı İstahrî’nin eseri olarak tanır. Yazmalarda iki adın da görülmesi, tek tek haritaların veya cümlelerin kime ait olduğunu belirlemeyi güçleştirir. (GAS XIV, PDF s. 191, § 3)",
+    "Kitabın kısaltılmış bir metni Carl Ritter’in isteğiyle Andreas David Mordtmann tarafından Almancaya çevrildi. Ritter 1845’te çıkan çeviriyi Erdkunde’nin Asya’ya ayırdığı X–XII. bölümlerde kullandı. Bu zincirde Ritter’in okuduğu metin, eserin belirli bir kısa redaksiyonudur. (GAS XIV, PDF s. 195, § 2)"
   ],
   "ilmi_sahsiyet": [
-    "Bölge dizisini Arabistan’dan başlatıp Mâverâünnehir’e kadar sürdürdü. Mekke’yi başlangıç seçmesini Kâbe’nin konumuyla açıkladı. Bölge sırası bir seyahat güzergâhı değildir. İbn Havkal bu bölge dizisini yeniden işledi. (GAS XIV, 194 (PDF 193, § 2))",
+    "Bölge dizisini Arabistan’dan başlatıp Mâverâünnehir’e kadar sürdürdü. Mekke’yi başlangıç seçmesini Kâbe’nin konumuyla açıkladı. Bölge sırası bir seyahat güzergâhı değildir. [[ibn-havkal|İbn Havkal]] bu bölge dizisini yeniden işledi. (GAS XIV, 194 (PDF 193, § 2))",
     "Dünya haritasının yanına her bölgenin şehirlerini ve konum ilişkilerini gösteren ayrı bir harita koydu. Enlem ve boylamı matematiksel projeksiyonla koruma amacı gütmediğini açıkça söyler. Kramers yazma gruplarını atlasın gelişimini izlemek için karşılaştırdı. (GAS XIV, 194 (PDF 193, § 1))",
-    "Bölgelerin yerini şehirleri ve yollarıyla açıkladı. Haritada yalnız gerekli işaretleri tutarak ayrıntıları metne bıraktı. Belhî’ye ait unsurları ayırmak her zaman mümkün değildir. Sûretü’l-ard bu tasvir geleneğini devam ettirdi. (GAS XIV, 193–194 (PDF 192, § 4))"
+    "Bölgelerin yerini şehirleri ve yollarıyla açıkladı. Haritada yalnız gerekli işaretleri tutarak ayrıntıları metne bıraktı. Belhî’ye ait unsurları ayırmak her zaman mümkün değildir. Sûretü’l-ard bu tasvir geleneğini devam ettirdi. (GAS XIV, 193–194 (PDF 192, § 4))",
+    "Sezgin, bu coğrafya geleneğinin haritalarını metinleriyle birlikte okur. Yolun uzunluğu mil, fersah veya yolculuk günü olarak yazıda verilebildiği için çizimin şematik görünüşü eserdeki mesafe bilgisinin sınırlı olduğu anlamına gelmez. (GAS X, PDF s. 350, § 3)",
+    "Şuverü’l-ekālîm veya Sûretü’l-ard başlığını taşıyan yazmalarda Belhî’nin adının bulunması, eldeki metnin bütünüyle ona ait olduğunu göstermez. Kramers’in nüsha karşılaştırmasına göre İstahrî ve İbn Havkal önceki eseri yeniden işlemiştir. Bu yüzden atlasın gelişim çizgisi izlenebilse de her cümlenin veya haritanın sahibini belirlemek her zaman mümkün değildir. (GAS XIV, Türkçe s. 173, PDF s. 189, § 3)"
   ],
   "katkilar": [
     {
@@ -89,13 +113,13 @@
       "baslik": "İslâm dünyasının yirmi bölgeye ayrılması",
       "alt_baslik": "Bölge dizisini Arabistan’dan başlatıp Mâverâünnehir’e kadar sürdürdü. Mekke’yi başlangıç seçmesini Kâbe’nin konumuyla açıkladı.",
       "alan": "Coğrafya ve bilim tarihi",
-      "metin": "Bölge dizisini Arabistan’dan başlatıp Mâverâünnehir’e kadar sürdürdü. Mekke’yi başlangıç seçmesini Kâbe’nin konumuyla açıkladı.",
+      "metin": "Bölge dizisini Arabistan’dan başlatıp Mâverâünnehir’e kadar sürdürdü. Mekke’yi başlangıç seçmesini Kâbe’nin konumuyla açıkladı. Müellif, vilayetleri giderlerin ve vergi gelirlerinin dağılımıyla anlatacağını bildirir. Sıralamaya Mekke ve Kâbe’nin bulunduğu Arabistan’la başlar ve Mâverâünnehir’le bitirir.",
       "dayanak_turu": "GAS metni ve orada aktarılan tanıklık",
       "dayanak": "Ạslam dünyasını 20 bölgeye ayırdım ve önce Arapların yaşadıkları yerlerle başladım. Bunları ise tek bir bölgede birleştirdim, Kâbe ve Mekke burada olduğu için tüm bölgelerin bir nevi orta noktası bu bölge oldu. Onu Arapların Basra Körfezi'nden (yani Hint Okyanusu) Mısır'a kadar yaşadıkları yerler takip etti, Arapların çoğu orada yaşadığı için Mısır'ın kendisi, sonra Kuzey Afrika (burada Mağrip), sonra Suriye, Akdeniz, Mezopotamya, Irak, Huzistan, Fars, Kerman, Mansura şehri (Pencap) ile komşu olan Sind ve Hint mıntıkaları, Azerbaycan ve komşuları, Cibal'in ilçeleri, Deylem, Hazar Denizi, Fars ve Horasan arasındaki çöl, Sistan ve çevresi, Horasan ve son olarak da Maveraünnehir.\"",
       "onculler": "Belhî’nin bölgesel atlas geleneği.",
       "ihtiyat_kaydi": "Bölge sırası bir seyahat güzergâhı değildir.",
-      "sonraki_etki": "İbn Havkal bu bölge dizisini yeniden işledi.",
-      "gas": "GAS XIV, 194 (PDF 193, § 2)"
+      "sonraki_etki": "[[ibn-havkal|İbn Havkal]] bu bölge dizisini yeniden işledi.",
+      "gas": "GAS XIV, 194 (PDF 193, § 2) / GAS XIV, 193 (PDF 192, § 3) / GAS XIV, 194 (PDF 193, § 2)"
     },
     {
       "no": 2,
@@ -122,10 +146,57 @@
       "ihtiyat_kaydi": "Belhî’ye ait unsurları ayırmak her zaman mümkün değildir.",
       "sonraki_etki": "Sûretü’l-ard bu tasvir geleneğini devam ettirdi.",
       "gas": "GAS XIV, 193–194 (PDF 192, § 4)"
+    },
+    {
+      "no": 4,
+      "baslik": "İdari kayıtlarla ülke tasvirini ilişkilendirme",
+      "alt_baslik": "Miquel’in okumasına göre İstahrî’nin ülke tasviri ekonomik faaliyetleri, idareden gelen bilgileri ve harita malzemesini bir arada işler.",
+      "alan": "Coğrafya",
+      "metin": "Miquel’in okumasına göre İstahrî’nin ülke tasviri ekonomik faaliyetleri, idareden gelen bilgileri ve harita malzemesini bir arada işler. Burada harita ülke hakkında neyin anlatılacağını da belirler.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "Bilahare Kračkovskij de İşṭahî'nin etkinliğini ortaya çıkarmak üzere araştırmalarda bulunmuştur. Problemle ilgili en yeni çalışmalardan biri de André Miquel'e aittir, Miquel', İşṭahî'nin konumunu İslam dünyasının kültür coğrafyası bağlamında ele almıştır. Miquel'in değerlendirmesini diğerlerinden ayıran ise Miquel'in, el-İşṭahî'nin tarzını kitabın içinde açıkça tespit edebildiğini söylemesi olmuştur. [196] Miquel'e göre el-İşṭahrî ulaşabildiği harita (şûre) mirasını ve idari kayıtları yepyeni bir bağlamda, salt coğrafya açısından düzenlemiş, ve el-Belî'nin yorumladığı haritaları ülkelerin gerçek tasvirleriyle genişletmiştir. Ülke tasvirleri ise el-İşṭahî'nin başarıyla tamamladığı kapsamlı bir bilgi toplama faaliyeti ve yeni malumatları tasvir etme kabiliyeti gerektiriyordu. el-İşṭahrî bunu gerçekleştirebilmek için seleflerinin elde ettikleri malumatları değerlendirmekte kullandıkları edeb sistemini terk etmiş onun yerine ansiklopedistlerin ve çok yönlü bilim adamlarının metodunu kullanmıştır. Sıklıkla kendi gözlemlerini de esere yansıtmıştır, ekonomi coğrafyasına dair önemli bir bölümü düzelttiği söylenmektedir. Öte yandan Miquel'e göre el-İşṭahî'nin eserinin kifayetsiz kaldığı",
+      "onculler": "Belhî’nin bölge haritaları ve idarî bilgi birikimi.",
+      "ihtiyat_kaydi": "Miquel’in yöntem hakkındaki değerlendirmesi, her haber için ayrı bir arşiv belgesinin teşhis edildiği anlamına gelmez.",
+      "sonraki_etki": "Miquel eseri İslâm dünyasının beşerî coğrafyasının gelişimi içinde değerlendirmiştir.",
+      "gas": "GAS XIV, PDF s. 194, § 3"
+    },
+    {
+      "no": 5,
+      "baslik": "Dünya tasviriyle bölge haritalarının farklı işlevleri",
+      "alt_baslik": "Dünya haritası bölgelerin birbirine göre yerini gösterirken bölgesel çizimler aynı ülkenin içinde hangi unsurların bir arada okunacağını belirler.",
+      "alan": "Coğrafya",
+      "metin": "Dünya haritası bölgelerin birbirine göre yerini gösterirken bölgesel çizimler aynı ülkenin içinde hangi unsurların bir arada okunacağını belirler. Genel çizimin geometrisi bölge çizimlerinden bağımsız incelenmelidir.",
+      "dayanak_turu": "GAS’ta değerlendirilen kaynak tanıklığı",
+      "dayanak": "\"Tüm bölgeleri kapsayan bu harita, her bir bölgeyi tek başına ele alan diğer haritalarda olduğu gibi enlem, boylam, dünyanın eğimi, karesel veya silindirik projeksiyon ya da başka projeksiyon usulleri gibi yeryüzünü haritalara yansıtmakta kullanılan metotları dikkate almamıştır. Her bir bölgeyi konumlarının anlaşılabilmesi için kolay ayırt edilebilir şekilde işaretledim. Sonra da İslam dünyasının her bir bölgesi için münferit bir harita hazırladım (...). Her bir haritada şehirler ve başka yerlerle ilgili sadece zaruri bilgilileri verdim, yeri geldiğinde -inşallah- konuyla ilgili daha geniş açıklamalar yapacağımẠa",
+      "onculler": "Belhî’nin atlas geleneği.",
+      "ihtiyat_kaydi": "Şematik dünya haritasından ölçülmüş koordinatlar çıkarılamaz.",
+      "sonraki_etki": "Leiden yazmasındaki dünya haritası bu gösterimi karşılaştırmaya elverişli bir örnektir.",
+      "gas": "GAS XIV, PDF s. 193, § 1"
+    },
+    {
+      "no": 6,
+      "baslik": "Urmiye Gölü’nün adı ve konumu",
+      "alt_baslik": "Urmiye Gölü’nün adı ve konumu",
+      "metin": "İstahrî gölü Urmiye şehrinin adıyla anar. Sezgin bu adı İbn Havkal ve Sührâb’ın kullandığı Kebûzân ile karşılaştırır.",
+      "alan": "Coğrafya",
+      "dayanak_turu": "GAS’ta incelenen metin",
+      "dayanak": "İlk portolanlarda ortaya çıkan (ve bildiğimiz) Mare de Marga adlandırmasının Arap coğrafyacılarca bilinmediğine dikkat edilmelidir. Batlamyus (Geographie V, II, 5) bu gölü Martiane (veya Mantiane) olarak adlandırmıştır. Herhalde bunun enlemini 3° daha yukarıda tasavvur etmiştir. Bu gölün kabaca tasviri [510] Batlamyus'un Geographie adlı eserinin en eski Latince baskısındaki haritalarda Martiana Lacus olarak adlandırılmaktadır*. Anlaşıldığı kadarıyla uzun süredir kartografik olarak tespit edilen göl, bölgesel haritaları bir araya getiren Avrupalı haritacılarca o zamanlar yüksek itibara sahip Merâġa şehri ile irtibatlandırılmıştır. el-İşṭahrî (4./10. yy) bu gölü Urmiye şehri adı ile bilmekteydi. Onun halefi İbn Ḥavḳal, bunu Buhayretü Kebûzân adı ile el-Merâġa ve Urmiye' arasında bir göl olarak belirtmekte olup haritasında? (bkz. harita no: 11 a) gölün, Hazar Denizi ile Van Gölü arasında oldukça düzgün bir şekilde konumlandırdığı gerçeğe çok yakın bir tasvirini çizmiştir. Sührâb® da bunu Kebûzân olarak bilmekte ve onu Merâġa, Urmiye, Salmas ve Tebriz arasına konumlandırmaktadır. Ebü'l-Fidâ da bu gölü Buhayretü Telâ (Altın Göl) ve Buhayretü Urmiya olarak bilmektedir.",
+      "onculler": "Batlamyus’un göl için kullandığı ad ile Arap coğrafyacılarının kayıtları GAS’ta karşılaştırılır.",
+      "ihtiyat_kaydi": "Portolanlardaki Mare de Marga adlandırmasını bu coğrafyacının kendisinin kullandığı sonucuna varılamaz.",
+      "sonraki_etki": "Sezgin bu tanıklığı Urmiye Gölü’nün Arap ve Avrupa haritalarındaki teşhisinde kullanır.",
+      "gas": "GAS X, 509–510 (PDF 499, § 2)"
     }
   ],
   "kuramsal_kopus": [],
-  "harita_belge": [],
+  "harita_belge": [
+    {
+      "baslik": "Dünya haritası",
+      "kod": "GAS XII · 10",
+      "yazma": "Leiden, Or. 3101, s. 4–5",
+      "aciklama": "Atlas cildi kopyayı 589/1193 yılına tarihler. XIV. cildin yazma listesinde aynı yer numarası için 586 yılı yazılıdır. İki kayıt ayrı ayrı korunmuştur.",
+      "gas": "GAS XII, PDF s. 354, § 73 / GAS XIV, PDF s. 196, § 3"
+    }
+  ],
   "iliskiler": [
     {
       "hedef": "ebu-zeyd-el-belhi",
@@ -152,19 +223,137 @@
       "ad": "el-Mesâlik ve’l-memâlik",
       "alan": "Coğrafya ve ilgili eserler",
       "statu": "Mevcut",
-      "ozet": "K. el-Mesâlik ve'l-memâlik, Elyazmaları. J.H. Kramers'in tespitine göre (a.g.y., s. 14) elyazmalarında iki ayrı telif bulunuyor, sadece ilk grupta bulunan elyazmalarının yazarı el-İşṭahrî olarak belirtilmiştir.",
+      "ozet": "İslâm dünyasını yirmi bölge üzerinden anlatan atlas, bölge haritalarıyla şehir ve yol tasvirlerini bir araya getirir. Belhî ile İstahrî arasındaki metin ilişkisi ve birbirinden ayrılan yazma grupları eserin aktarım tarihini belirler.",
       "nushalar": [
-        "I. Grup, en eski elyazmaları, şuralarda bulunur: İstanbul, Saray, Ahmet III, 3348 (145 vd., 681 H., bkz. Kat. III, 581; H. Ritter, Der İslam 19/1931/55), Leiden, Or. 3101 (135 vd., 586 H., bkz. Voorhoeve, s. 200), Gotha 1521 (75 vd.), Hamburg (imzasız).",
-        "II. Grup: İstanbul, Saray, Ahmet III, 2830f. (149 vd., Fatih Sultan Mehmet için ç1- karılmış nüsha, bkz. Kat. III, 580; H. Ritter, Der İslam 29/1931/56), Ayasofya 2613 (80 vd., 878 H., bkz. Ritter, a.g.e., s. 56), 2971 (89 vd., 8. yy., bkz. Ritter, a.g.e., s. 56), Berlin 6032 (139 vd., 19. yy. H.), Bologna (imzasız).",
-        "Bu elyazmalarının hangi gruba ait olduğu bilinmemektedir: İstanbul, Saray, Ahmet III, 3012 (158 vd., 867 H., bkz. Kat. III, 580; H. Ritter, a.g.y., s. 56), a.g.e., 3349 (79 vd., 878 H., bkz. Kat. III, 581; Ritter, a.g.y., s. 56), Konya, Yusufağa 315 (156 vd., 670 H.), Dublin, Chester Beatty 3007 (205 vd., 7. yy. H.), [198] 3816 (158 vd., 1086 H.), Medina, cugrâfiyâ 172 (5. veya. 6. yy., bkz. Neşrîye V, 556), Kudüs (Hicri 5. ya da 6. yy., bkz. Revue de l'Académie Arabe de Damas 20/1945/344), Taşkent 108 (118 vd., bkz. Kat. I, 302), Rabat D 2470 (61 vd.), Kahire, Dâr, cugrâfiyâ 199 (eksik, 6. yy. H.), Londra, Maritime Museum (142 vd., 6. ya da 7. yy.); Gotha yazması temel alınarak yayın: Berlin, Bologna von de Goeje, Leiden 1870, Tekrar basım 1967 (Tekrar basım İslamic Geography, Cilt 34); (IstanbulSaray, Ahmet III, 3348, 3349? yazması temel alınarak) M.C.'A. el-Hînî, M.Ş. Gurbâl, Kahire 1961 (bkz. G.C. Anawati, Mélanges de la Faculté Orientale Dominicain d'Etudes Orientales du Caire, Kahire 7/1963/175). Kısaltılmış metnin yayını (Gotha yazması) tıpkı basım yayını: J.H. Moeller tarafından, Gotha 1839. Bu telifin A.D. Mordtmann tarafından Almanca tercü., Hamburg 1845 (Tekrar basım İslamic Geography, Cilt 245); Sicistân üzerine olan bölümün İl Segistan ovvero il Corso del fiume Hindmend secondo Abu Ishak-el-Farssi-el-Isstachri geografo arabo adı altında yayını, A. Madini tarafından, Mailand 1842."
+        "İstanbul, III. Ahmed 3348 (145 vd., 681 H., bkz. Kat. III, 581; H. Ritter, Der İslam 19/1931/55) · GAS XIV, PDF s. 196, § 3",
+        "Leiden, Or. 3101 (135 vd., 586 H., bkz. Voorhoeve, s. 200) · GAS XIV, PDF s. 196, § 3",
+        "Gotha, 1521 (75 vd.) · GAS XIV, PDF s. 196, § 3",
+        "Hamburg, imzasız · GAS XIV, PDF s. 196, § 3",
+        "İstanbul, III. Ahmed 2830 (149 vd., Fatih Sultan Mehmet için ç1- karılmış nüsha, bkz. Kat. III, 580; H. Ritter, Der İslam 29/1931/56) · GAS XIV, PDF s. 196, § 4",
+        "İstanbul, Ayasofya 2613 (80 vd., 878 H., bkz. Ritter, a.g.e., s. 56) · GAS XIV, PDF s. 196, § 4",
+        "İstanbul, Ayasofya 2971 (89 vd., 8. yy., bkz. Ritter, a.g.e., s. 56) · GAS XIV, PDF s. 196, § 4",
+        "Berlin, 6032 (139 vd., 19. yy. H.) · GAS XIV, PDF s. 196, § 4",
+        "Bologna, imzasız · GAS XIV, PDF s. 196, § 4",
+        "İstanbul, III. Ahmed 3012 (158 vd., 867 H., bkz. Kat. III, 580; H. Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 5",
+        "İstanbul, III. Ahmed 3349 (79 vd., 878 H., bkz. Kat. III, 581; Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 5",
+        "Konya, Yusufağa 315 (156 vd., 670 H.) · GAS XIV, PDF s. 196, § 5",
+        "Dublin, Chester Beatty 3007 (205 vd., 7. yy. H.) · GAS XIV, PDF s. 196, § 5",
+        "Dublin, Chester Beatty 3816 (158 vd., 1086 H.) · GAS XIV, PDF s. 196, § 5",
+        "Medine, Cuğrâfiyâ 172 (5. veya. 6. yy., bkz. Neşrîye V, 556) · GAS XIV, PDF s. 196, § 5",
+        "Kudüs, numarası verilmemiş (H. V. veya VI. yüzyıl) · GAS XIV, PDF s. 196, § 5",
+        "Taşkent, 108 (118 vd., bkz. Kat. I, 302) · GAS XIV, PDF s. 196, § 5",
+        "Rabat, D 2470 (61 vd.) · GAS XIV, PDF s. 196, § 5",
+        "Kahire, Dâr, Cuğrâfiyâ 199 (eksik, 6. yy. H.) · GAS XIV, PDF s. 196, § 5",
+        "Londra, Maritime Museum (142 varak, H. VI. veya VII. yüzyıl) · GAS XIV, PDF s. 196, § 5",
+        "İstanbul, Revan 1616 (117 vd., hicri 1075, bkz. Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 6",
+        "İstanbul, Ayasofya 3156 (11. yy. H., bkz. Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 6",
+        "Viyana, Cod. mixt. 344 · GAS XIV, PDF s. 196, § 6"
       ],
       "nesir_tercume": "yayıncı: Hans von Mžik, Viyana 1965; yayıncı: Î Afşâr, Tahran 1340 H. ş. (bkz. E. Krüger, ZDMG 119/1970/368); İng. tercü. W. Ouseley tarafından, yanlış başlıkla, Ihe Oriental Geography of Ebn Haukal, Londra 1800. I. Grup, en eski elyazmaları, şuralarda bulunur: İstanbul, Saray, Ahmet III, 3348 (145 vd., 681 H., bkz. Kat. III, 581; H. Ritter, Der İslam 19/1931/55), Leiden, Or. 3101 (135 vd., 586 H., bkz. Voorhoeve, s. 200), Gotha 1521 (75 vd.), Hamburg (imzasız). II. Grup: İstanbul, Saray, Ahmet III, 2830f. (149 vd., Fatih Sultan Mehmet için ç1- karılmış nüsha, bkz. Kat. III, 580; H. Ritter, Der İslam 29/1931/56), Ayasofya 2613 (80 vd., 878 H., bkz. Ritter, a.g.e., s. 56), 2971 (89 vd., 8. yy., bkz. Ritter, a.g.e., s. 56), Berlin 6032 (139 vd., 19. yy. H.), Bologna (imzasız). Bu elyazmalarının hangi gruba ait olduğu bilinmemektedir: İstanbul, Saray, Ahmet III, 3012 (158 vd., 867 H., bkz. Kat. III, 580; H. Ritter, a.g.y., s. 56), a.g.e., 3349 (79 vd., 878 H., bkz. Kat. III, 581; Ritter, a.g.y., s. 56), Konya, Yusufağa 315 (156 vd., 670 H.), Dublin, Chester Beatty 3007 (205 vd., 7. yy. H.), [198] 3816 (158 vd., 1086 H.), Medina, cugrâfiyâ 172 (5. veya. 6. yy., bkz. Neşrîye V, 556), Kudüs (Hicri 5. ya da 6. yy., bkz. Revue de l'Académie Arabe de Damas 20/1945/344), Taşkent 108 (118 vd., bkz. Kat. I, 302), Rabat D 2470 (61 vd.), Kahire, Dâr, cugrâfiyâ 199 (eksik, 6. yy. H.), Londra, Maritime Museum (142 vd., 6. ya da 7. yy.); Gotha yazması temel alınarak yayın: Berlin, Bologna von de Goeje, Leiden 1870, Tekrar basım 1967 (Tekrar basım İslamic Geography, Cilt 34); (IstanbulSaray, Ahmet III, 3348, 3349? yazması temel alınarak) M.C.'A. el-Hînî, M.Ş. Gurbâl, Kahire 1961 (bkz. G.C. Anawati, Mélanges de la Faculté Orientale Dominicain d'Etudes Orientales du Caire, Kahire 7/1963/175). Kısaltılmış metnin yayını (Gotha yazması) tıpkı basım yayını: J.H. Moeller tarafından, Gotha 1839. Bu telifin A.D. Mordtmann tarafından Almanca tercü., Hamburg 1845 (Tekrar basım İslamic Geography, Cilt 245); Sicistân üzerine olan bölümün İl Segistan ovvero il Corso del fiume Hindmend secondo Abu Ishak-el-Farssi-el-Isstachri geografo arabo adı altında yayını, A. Madini tarafından, Mailand 1842. Anonim Farsça tercü. İstanbul, Saray, Revan 1616 (117 vd., hicri 1075, bkz. Ritter, a.g.y., s. 56), Ayasofya 3156 (11. yy. H., bkz. Ritter, a.g.y., s. 56). Diğer elyazmaları bkz. Storey II, 118; bkz. Hans von Mžik, Die Wiener Handschrift des persischen Balchî-Iştachrî (Österr: NB, Cod. mixt. 344, Flügel 1271), ZDMG 103/1953/315-317; yayıncı: Hans von Mžik, Viyana 1965; yayıncı: Î Afşâr, Tahran 1340 H. ş. (bkz. E. Krüger, ZDMG 119/1970/368); İng. tercü. W. Ouseley tarafından, yanlış başlıkla, Ihe Oriental Geography of Ebn Haukal, Londra 1800.",
       "gas": "GAS XIV, 197 (PDF 196, § 2) / GAS XIV, 197 (PDF 196, § 3) / GAS XIV, 197 (PDF 196, § 4) / GAS XIV, 197–198 (PDF 196, § 5) / GAS XIV, 198 (PDF 196, § 6)"
     }
   ],
-  "nusha_dagilimi": [],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "",
+      "sayi": 8,
+      "kutuphaneler": "İstanbul, III. Ahmed 3348 (145 vd., 681 H., bkz. Kat. III, 581; H. Ritter, Der İslam 19/1931/55) · GAS XIV, PDF s. 196, § 3 • İstanbul, III. Ahmed 2830 (149 vd., Fatih Sultan Mehmet için ç1- karılmış nüsha, bkz. Kat. III, 580; H. Ritter, Der İslam 29/1931/56) · GAS XIV, PDF s. 196, § 4 • İstanbul, Ayasofya 2613 (80 vd., 878 H., bkz. Ritter, a.g.e., s. 56) · GAS XIV, PDF s. 196, § 4 • İstanbul, Ayasofya 2971 (89 vd., 8. yy., bkz. Ritter, a.g.e., s. 56) · GAS XIV, PDF s. 196, § 4 • İstanbul, III. Ahmed 3012 (158 vd., 867 H., bkz. Kat. III, 580; H. Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 5 • İstanbul, III. Ahmed 3349 (79 vd., 878 H., bkz. Kat. III, 581; Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 5 • İstanbul, Revan 1616 (117 vd., hicri 1075, bkz. Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 6 • İstanbul, Ayasofya 3156 (11. yy. H., bkz. Ritter, a.g.y., s. 56) · GAS XIV, PDF s. 196, § 6"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Leiden, Or. 3101 (135 vd., 586 H., bkz. Voorhoeve, s. 200) · GAS XIV, PDF s. 196, § 3"
+    },
+    {
+      "sehir": "Gotha",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Gotha, 1521 (75 vd.) · GAS XIV, PDF s. 196, § 3"
+    },
+    {
+      "sehir": "Hamburg",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Hamburg, imzasız · GAS XIV, PDF s. 196, § 3"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Berlin, 6032 (139 vd., 19. yy. H.) · GAS XIV, PDF s. 196, § 4"
+    },
+    {
+      "sehir": "Bologna",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Bologna, imzasız · GAS XIV, PDF s. 196, § 4"
+    },
+    {
+      "sehir": "Konya",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Konya, Yusufağa 315 (156 vd., 670 H.) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Dublin",
+      "ulke": "",
+      "sayi": 2,
+      "kutuphaneler": "Dublin, Chester Beatty 3007 (205 vd., 7. yy. H.) · GAS XIV, PDF s. 196, § 5 • Dublin, Chester Beatty 3816 (158 vd., 1086 H.) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Medine, Cuğrâfiyâ 172 (5. veya. 6. yy., bkz. Neşrîye V, 556) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Kudüs",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Kudüs, numarası verilmemiş (H. V. veya VI. yüzyıl) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Taşkent",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Taşkent, 108 (118 vd., bkz. Kat. I, 302) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Rabat",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Rabat, D 2470 (61 vd.) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Kahire, Dâr, Cuğrâfiyâ 199 (eksik, 6. yy. H.) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Londra, Maritime Museum (142 varak, H. VI. veya VII. yüzyıl) · GAS XIV, PDF s. 196, § 5"
+    },
+    {
+      "sehir": "Viyana",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Viyana, Cod. mixt. 344 · GAS XIV, PDF s. 196, § 6"
+    }
+  ],
   "kaynakca": {
-    "klasik": [],
+    "klasik": [
+      {
+        "eser": "Makdisî ve İbn Havkal’ın müellif hakkındaki tanıklıkları",
+        "nitelik": "Metin tanıklığı",
+        "bilgi": "Çağdaş Arap coğrafyacılığı araştırmalarında el-İşṭahi'nin kitabının Ebû Zeyd el-Belî'nin eserinin bir uyarlaması olduğu ya da onu temel aldığı konusunda bir mutabakat vardır. Bu varsayımın temelinde ise \"Mesâlik kitaplarında Ebû Zeyd el-Belḫî imzasının yanında müellif olarak Ebû İsḥâḳ el-Fârisî el-İşṭahrî adının da geçmesii (de Goeje, ZDMG 25/1871/51) ve yanı sıra genç çağdaşları el-Maḳdisî ve İbn Ḥavḳal'ın şehadetleri yatmaktadır. el-Makisî'nin alıntılarını el-Belḫî adına yapması kitabın aslının elinde olduğuna işaret kabul edilebilir. İbn Ḥavḳal ise kitabı el-İşṭahî'nin eseri olarak tanıyor ve alıntılarını da onun adı altında yapıyordu. Coğrafya eserlerini çok iyi tanıyan Yâḳût dahi eserin yazarı olarak hem el-Belḫî hem de el-İşṭahî'nin kabul edildiğini ve konunun aydınlığa kavuşturulamadığını biliyordu.'",
+        "gas": "GAS XIV, PDF s. 191, § 3"
+      }
+    ],
     "nesir_tercume": [
       {
         "eser": "el-Mesâlik ve’l-memâlik",
@@ -185,8 +374,46 @@
         "gas": "GAS XIV, 197 (PDF 196, § 1)"
       }
     ],
-    "kataloglar": [],
-    "genel_tarihler": []
+    "kataloglar": [
+      {
+        "eser": "el-Mesâlik ve’l-memâlik",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "I. Grup, en eski elyazmaları, şuralarda bulunur: İstanbul, Saray, Ahmet III, 3348 (145 vd., 681 H., bkz. Kat. III, 581; H. Ritter, Der İslam 19/1931/55), Leiden, Or. 3101 (135 vd., 586 H., bkz. Voorhoeve, s. 200), Gotha 1521 (75 vd.), Hamburg (imzasız).",
+        "gas": "GAS XIV, PDF s. 196, § 3"
+      },
+      {
+        "eser": "el-Mesâlik ve’l-memâlik",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "II. Grup: İstanbul, Saray, Ahmet III, 2830f. (149 vd., Fatih Sultan Mehmet için ç1- karılmış nüsha, bkz. Kat. III, 580; H. Ritter, Der İslam 29/1931/56), Ayasofya 2613 (80 vd., 878 H., bkz. Ritter, a.g.e., s. 56), 2971 (89 vd., 8. yy., bkz. Ritter, a.g.e., s. 56), Berlin 6032 (139 vd., 19. yy. H.), Bologna (imzasız).",
+        "gas": "GAS XIV, PDF s. 196, § 4"
+      },
+      {
+        "eser": "el-Mesâlik ve’l-memâlik",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "Bu elyazmalarının hangi gruba ait olduğu bilinmemektedir: İstanbul, Saray, Ahmet III, 3012 (158 vd., 867 H., bkz. Kat. III, 580; H. Ritter, a.g.y., s. 56), a.g.e., 3349 (79 vd., 878 H., bkz. Kat. III, 581; Ritter, a.g.y., s. 56), Konya, Yusufağa 315 (156 vd., 670 H.), Dublin, Chester Beatty 3007 (205 vd., 7. yy. H.), [198] 3816 (158 vd., 1086 H.), Medina, cugrâfiyâ 172 (5. veya. 6. yy., bkz. Neşrîye V, 556), Kudüs (Hicri 5. ya da 6. yy., bkz. Revue de l'Académie Arabe de Damas 20/1945/344), Taşkent 108 (118 vd., bkz. Kat. I, 302), Rabat D 2470 (61 vd.), Kahire, Dâr, cugrâfiyâ 199 (eksik, 6. yy. H.), Londra, Maritime Museum (142 vd., 6. ya da 7. yy.); Gotha yazması temel alınarak yayın: Berlin, Bologna von de Goeje, Leiden 1870, Tekrar basım 1967 (Tekrar basım İslamic Geography, Cilt 34); (IstanbulSaray, Ahmet III, 3348, 3349? yazması temel alınarak) M.C.'A. el-Hînî, M.Ş. Gurbâl, Kahire 1961 (bkz. G.C. Anawati, Mélanges de la Faculté Orientale Dominicain d'Etudes Orientales du Caire, Kahire 7/1963/175). Kısaltılmış metnin yayını (Gotha yazması) tıpkı basım yayını: J.H. Moeller tarafından, Gotha 1839. Bu telifin A.D. Mordtmann tarafından Almanca tercü., Hamburg 1845 (Tekrar basım İslamic Geography, Cilt 245); Sicistân üzerine olan bölümün İl Segistan ovvero il Corso del fiume Hindmend secondo Abu Ishak-el-Farssi-el-Isstachri geografo arabo adı altında yayını, A. Madini tarafından, Mailand 1842.",
+        "gas": "GAS XIV, PDF s. 196, § 5"
+      },
+      {
+        "eser": "el-Mesâlik ve’l-memâlik",
+        "nitelik": "GAS yazma ve katalog kaydı",
+        "kapsam": "Anonim Farsça tercü. İstanbul, Saray, Revan 1616 (117 vd., hicri 1075, bkz. Ritter, a.g.y., s. 56), Ayasofya 3156 (11. yy. H., bkz. Ritter, a.g.y., s. 56). Diğer elyazmaları bkz. Storey II, 118; bkz. Hans von Mžik, Die Wiener Handschrift des persischen Balchî-Iştachrî (Österr: NB, Cod. mixt. 344, Flügel 1271), ZDMG 103/1953/315-317; yayıncı: Hans von Mžik, Viyana 1965; yayıncı: Î Afşâr, Tahran 1340 H. ş. (bkz. E. Krüger, ZDMG 119/1970/368); İng. tercü. W. Ouseley tarafından, yanlış başlıkla, Ihe Oriental Geography of Ebn Haukal, Londra 1800.",
+        "gas": "GAS XIV, PDF s. 196, § 6"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Brockelmann S I, 408",
+        "nitelik": "GAS’ta anılan genel başvuru eseri",
+        "kapsam": "Âlimin GAS bibliyografyasındaki kayıt.",
+        "gas": "GAS XIV, 196–197 (PDF 195, § 3)"
+      },
+      {
+        "eser": "Kračkovskij, s. 196-198 (Arap. tercü., s. 199-200)",
+        "nitelik": "GAS’ta anılan genel başvuru eseri",
+        "kapsam": "Âlimin GAS bibliyografyasındaki kayıt.",
+        "gas": "GAS XIV, 196–197 (PDF 195, § 3)"
+      }
+    ]
   },
   "tenkitler": [
     {
@@ -206,6 +433,24 @@
       "tur": "Kaynağın değerlendirilmesi",
       "ozet": "Belhî’ye ait unsurları ayırmak her zaman mümkün değildir.",
       "gas": "GAS XIV, 193–194 (PDF 192, § 4)"
+    },
+    {
+      "baslik": "Atlasın kökeni hakkında iki açıklama",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Miller haritaları Batlamyus etkisinden uzaklaşma olarak yorumlar. Sezgin bu açıklamaya karşı çıkar. Eski İran atlaslarıyla ilişkiyi kuvvetli bir ihtimal sayarken beşerî coğrafyadaki ilerlemeyi ayrıca vurgular.",
+      "gas": "GAS X, PDF s. 149, § 3"
+    },
+    {
+      "baslik": "İstahrî II redaksiyonunun nispeti",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Kramers, de Goeje neşrine esas redaksiyonun İbn Havkal’ın İstahrî adı altında hazırladığı ilk telifi olabileceğini önerir. Bu ihtimal yalnızca ilk grupta müellif adının İstahrî olarak verilmesiyle birlikte değerlendirilmelidir. GAS XIV, 197 (PDF 196, § 2)",
+      "gas": "GAS XIV, 194–195 (PDF 193, § 3)"
+    },
+    {
+      "baslik": "Reinaud’nun elindeki kısa metin",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Reinaud’nun değerlendirmesi, sonradan de Goeje’nin yayımladığı daha uzun metni kapsamıyordu. Sezgin bunu yorumun sınırı olarak gösterir. Amari ise Sicilya tasvirinin kısalığı içinde açıklığını vurgular.",
+      "gas": "GAS XIV, 195 (PDF 194, § 2)"
     }
   ],
   "gas_dizin": [
@@ -378,86 +623,116 @@
       "gas": "GAS XIV, 198 (PDF 196, § 6)",
       "bolum": "Ana madde · metin ve bibliyografya",
       "icerik": "Anonim Farsça tercü. İstanbul, Saray, Revan 1616 (117 vd., hicri 1075, bkz. Ritter, a.g.y., s. 56), Ayasofya 3156 (11. yy. H., bkz. Ritter, a.g.y., s. 56). Diğer elyazmaları bkz. Storey II, 118; bkz. Hans von Mžik, Die Wiener Handschrift des persischen Balchî-Iştachrî (Österr: NB, Cod. mixt. 344, Flügel 1271), ZDMG 103/1953/315-317; yayıncı: Hans von Mžik, Viyana 1965; yayıncı: Î Afşâr, Tahran 1340 H. ş. (bkz. E. Krüger, ZDMG 119/1970/368); İng. tercü. W. Ouseley tarafından, yanlış başlıkla, Ihe Oriental Geography of Ebn Haukal, Londra 1800."
+    },
+    {
+      "gas": "GAS X, 7 (PDF 39, § 2)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "Arap coğrafyacılığının araştırıldığı bu verimli döneminde bitmek tükenmek bilmeyen bir azimle çalışan Leidenli oryantalist M.J. de Goeje, birçok Bibliotheca Geographorum Arabicorum eseri kaleme alarak büyük bir katkı sağlayıp 1870 ile 1894 yılları arasında Arap coğrafyası ile ilgili dokuz klasik eser yayımlamıştır. Bunlar el-İşṭahrî, İbn Ḥavḳal, el-Maḳdisî (Mukaddesî), Ḳudâme b. Caʿfer, İbn Faḳîh, İbn Ḫurredâẕbih, İbn Rüsteh, Yaʿḳûbî'nin K. el-büldân ve Mesʿûdî'nin et-Tenbîh ve'l-işrâf adlı eserleri idi."
+    },
+    {
+      "gas": "GAS XI (PDF 466, § 8)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "el-İşṭahrî, K. el-Mesâlik ve'l-memâlik = Viae regnorum. Descriptio ditionis"
+    },
+    {
+      "gas": "GAS XIV, 191 (PDF 190, § 3)",
+      "bolum": "Diğer cilt ve maddelerden tanıklık",
+      "icerik": "En son araştırmalara göre Ebû Zeyd el-Belhî' den günümüze orijinal bir metin ulaşmamıştır, ulaşanlar ise İşṭahrî ve İbn Ḥavḳal'ın uyarlamalarıdır. De Goeje farklı verilere dayanarak kitabın hicri 308 ile 309 arası yazılmış olması gerektiği kanaatine ulaşmıştır ki bence de ikna edicidir (bkz. Die Istakhri-Balkhi Frage, ZDMG 25/1871/49vd.). Modern dönemde Konrad Miller'den (Mappae Arabicae) bu yana \"İslam Atlası\" olarak bilinen eserdeki 20 harita aslen Ebû Zeyd el-Belḫî'nin atlasına dayanmaktadır. Bir araya gelince bir dünya haritası oluşturan bu haritalar Arabistan, Hint Okyanusu, Mağrip, Mısır, Suriye, Akdeniz ve Irak'la birlikte İran'ın 13 bölgesinden oluşmaktaydı: Huzistan, Fars, Kirman, Sind, Ermenistan-Azerbaycan-Kafkasya, Cibal, Taberistan, Deylem, Hazar Denizi, büyük çöl, Sistan, Horasan ve Maveraünnehir (Miller, a.g.y. I, 1vd.)."
+    },
+    {
+      "gas": "GAS X, PDF s. 350, § 3",
+      "bolum": "Yol ölçüleri ve şematik harita",
+      "icerik": "Bu coğrafî literatürün başlıca temsilcileri olan Ebû Zeyd el-Belḫî, el-Ceyhânî, el-İşṭahrî, İbn Ḥavḳal ve el-Maḳdisî uzaklıkların mil, parasang ve günlük seyahat olarak verildiği ve metinlere eşlik eden haritalar olarak düşünülmediğinde basit kartografik tasvir diye bugünkü okuyucular tarafından haksız bir şekilde damgalayacakları şematik bir tür olan haritalar (bkz. yk., s. 130 vd.) kullanmışlardır. İslam dünyasını doğudan batıya, güneyden kuzeye kat eden metinlerin yazarları, kendi gözlemlerine dayanarak çok gelişmiş yazılı eserler bırakmışlarıdr. Bu"
+    },
+    {
+      "gas": "GAS X, PDF s. 149, § 3",
+      "bolum": "Atlasın kökeni hakkında iki açıklama",
+      "icerik": "ʿAbbâsî İmparatorluğu'nun doğusunda 4./10. yüzyılda matematiksel coğrafya kurallarını ve Meʾmûn coğrafyacıları tarafından oluşturulan haritalardaki kuralları tamamıyla göz ardı eden ve okyanusları ile ülkeleri kaba hatlarıyla şablon şeklinde ortaya koyan harita türüyle İslamî haritacılıkta tuhaf bir durum oluşmuştur. K. Miller'in bu haritaların \"Arap haritacılığının Yunan geleneğinden ve ilk başlarda ilahlaştırılmış Batlamyus'tan kurtulma ve uzaklaşma\" olarak açıkladığı görüşünün aksine' ben bunun Meʾmûn haritalarından habersiz olarak oluşturulduğunu düşünmekteyim. Bu haritalar büyük ihtimalle J. H. Kramers' in tabiriyle \"İslamî şartlara göre düzeltilmiş ve oluşturulmuş\" eski İran atlaslarının geleneğine dayanmaktadır.? Bu haritacılık akımının ana temsilcileri Ebû Zeyd el-Belḫî, el-İşṭahrî (bkz. harita no: 10), İbn Ḥavḳal (bkz. harita no: 11) ve el-akdisî'dir (el-Mukaddesî bkz. harita no: 12). Onların eserlerinde beşerî coğrafya bariz bir ilerleme kaydetmiştir."
+    },
+    {
+      "gas": "GAS X, 509–510 (PDF 499, § 2)",
+      "bolum": "Urmiye Gölü’nün adı ve konumu",
+      "icerik": "İlk portolanlarda ortaya çıkan (ve bildiğimiz) Mare de Marga adlandırmasının Arap coğrafyacılarca bilinmediğine dikkat edilmelidir. Batlamyus (Geographie V, II, 5) bu gölü Martiane (veya Mantiane) olarak adlandırmıştır. Herhalde bunun enlemini 3° daha yukarıda tasavvur etmiştir. Bu gölün kabaca tasviri [510] Batlamyus'un Geographie adlı eserinin en eski Latince baskısındaki haritalarda Martiana Lacus olarak adlandırılmaktadır*. Anlaşıldığı kadarıyla uzun süredir kartografik olarak tespit edilen göl, bölgesel haritaları bir araya getiren Avrupalı haritacılarca o zamanlar yüksek itibara sahip Merâġa şehri ile irtibatlandırılmıştır. el-İşṭahrî (4./10. yy) bu gölü Urmiye şehri adı ile bilmekteydi. Onun halefi İbn Ḥavḳal, bunu Buhayretü Kebûzân adı ile el-Merâġa ve Urmiye' arasında bir göl olarak belirtmekte olup haritasında? (bkz. harita no: 11 a) gölün, Hazar Denizi ile Van Gölü arasında oldukça düzgün bir şekilde konumlandırdığı gerçeğe çok yakın bir tasvirini çizmiştir. Sührâb® da bunu Kebûzân olarak bilmekte ve onu Merâġa, Urmiye, Salmas ve Tebriz arasına konumlandırmaktadır. Ebü'l-Fidâ da bu gölü Buhayretü Telâ (Altın Göl) ve Buhayretü Urmiya olarak bilmektedir."
     }
   ],
   "cilt_matrisi": [
     {
       "cilt": 1,
       "konu": "İslami İlimler",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 506, 761, 772"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 2,
       "konu": "Şiir",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 141, 738"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 3,
       "konu": "Tıp & Zooloji",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 4,
       "konu": "Simya & Kimya",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 5,
       "konu": "Matematik",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 9, 270, 284, 443, 453, 470"
+      "ozet": "Denetim cetvelinde gösterilen atıflar. PDF sayfaları 270."
     },
     {
       "cilt": 6,
       "konu": "Astronomi",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 7,
       "konu": "Astroloji & Met.",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 8,
       "konu": "Sözlükbilim",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 9,
       "konu": "Dilbilgisi",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 10,
       "konu": "Mat. Coğrafya I",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 39, 42, 149, 350, 464, 499, 504"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi. Yol ölçüleri ve şematik harita (GAS X, PDF s. 350, § 3). Atlasın kökeni hakkında iki açıklama (GAS X, PDF s. 149, § 3)."
     },
     {
       "cilt": 11,
       "konu": "Mat. Coğrafya II",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 466, 521, 522, 552, 570, 599"
+      "ozet": "Bu sürümde kimliği denetlenmiş ayrı tanık kaydedildi."
     },
     {
       "cilt": 12,
       "konu": "Haritalar",
       "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 370"
+      "ozet": "GAS XII, PDF s. 354, § 73 / GAS XIV, PDF s. 196, § 3"
     },
     {
       "cilt": 13,
       "konu": "Coğrafya Müellif.",
       "durum": "yok",
-      "ozet": "Kullanılan ad biçimleriyle eşleşme bulunmadı."
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 14,
@@ -468,20 +743,20 @@
     {
       "cilt": 15,
       "konu": "Beşeri Coğ. II",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 79, 275, 276, 329, 347, 350, 359, 362, 367, 372, 373, 375, 376, 378, 381, 385, 387, 390, 391, 392, 394, 396, 401, 405, 406, 407, 412, 413"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 16,
       "konu": "Edebiyat I",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 388"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     },
     {
       "cilt": 17,
       "konu": "Edebiyat II",
-      "durum": "var",
-      "ozet": "Ad taramasında eşleşen PDF sayfaları (nispet denetimi açık): 335, 353"
+      "durum": "yok",
+      "ozet": "Bu cilt için maddeye alınmış, kimliği doğrulanmış ayrı bir kaynak kaydı bulunmuyor."
     }
   ]
 }

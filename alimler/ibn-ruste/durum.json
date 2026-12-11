@@ -1,10 +1,10 @@
 {
   "id": "ibn-ruste",
   "ad": "İbn Rüste",
-  "chatgpt_durum": "devam_ediyor",
+  "chatgpt_durum": "incelendi",
   "gemini_durum": "atandi_chatgpt",
   "claude_durum": "bekliyor",
   "eser_sayisi": 1,
-  "katki_sayisi": 4,
-  "notlar": "Ana madde ve bibliyografya işlendi. Çapraz cilt tanıkları, nüsha dağılımı ve tamlık denetimi açık."
+  "katki_sayisi": 10,
+  "notlar": "Açık bağlam kaydı: 20. Pasaj cetvelindeki gerekçeler geçerlidir."
 }
