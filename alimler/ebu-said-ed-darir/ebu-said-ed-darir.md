@@ -101,7 +101,7 @@ GAS VIII, 167'de Bağdatlı Ahmed b. Hâlid (Ebû Sa‘îd ed-Darîr), bir edebi
 ### 7.5 Dilbilgisi Öğretimi ve İran'daki İlk Nahiv Tarihi Geleneğine Etkisi — *Öğrencisi Ebû Hâmid el-Yezîdî ve GAS IX Kayıtları* (`Dilbilgisi (Nahiv)`)
 GAS IX'un 'III. İran'daki Dilbilgisi Uzmanları' bölümünde, Vali Abdullâh b. Tâhir tarafından Horasan'a davet edilen filologlar arasında yer alan ve bildiğimiz kadarıyla dilbilgisi uzmanları üzerine yazılmış en eski kitabın müellifi olan **Ebû Hâmid Ahmed b. Muhammed b. Şeybân el-Yezîdî** (ö. muhtemelen 250/864) hakkında bilgi verilirken, onun Ebû Sa‘îd ed-Darîr'in öğrencisi olduğu kaydedilir (GAS IX, PDF 188). el-Yezîdî hakkındaki bu bilgi Alî b. Muhammed el-Kâtib ve anonim bir nakil üzerinden günümüze ulaşmıştır. Ayrıca GAS IX şahıs ve eser dizinlerinde `Ahmed b. el-Hâlid Ebû Sa‘îd ed-Darîr` maddesi altında 188. sayfanın yanında 262. sayfaya da (ve *K. el-Ebyât* başlığı altında s. 262'ye) atıf yapılmaktadır (GAS IX, PDF 340, 346, 371).
 
-- **Dayanak (Biyobibliyografik Kayıt):** Alî b. Muhammed el-Kâtib ve anonim nakil; el-Yezîdî'nin Necef Kütp. Kâşifü'l-Gıtâ' yazması (nşr. H. et-Ta‘ân, Mevrid 3,2/1974/137–144); GAS IX, PDF 188 ve Dizin PDF 340, 346, 371 (GAS IX, PDF 188, 340, 346, 371).
+- **Dayanak (Biyobibliyografik Kayıt):** Alî b. Muhammed el-Kâtib ve anonim nakil; el-Yezîdî'nin Necef Kütp. Kâşifü'l-Gıtâ' yazması (nşr. H. et-Ta‘ân, Mevrid 3,2/1974/137–144); GAS IX, PDF 188 ve Dizin PDF 340, 346, 371 (GAS IX, 187, 340, 346, 371).
 - **Öncüllerle Karşılaştırma:** [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]], [[ebu-ubeyde|Ebû ‘Ubeyde]], [[el-asmai|el-Asma‘î]] ve [[ibnul-arabi|İbnü'l-A‘râbî]]'nin Irak dilbilgisi ve rivayet geleneği (GAS VIII, 167; IX, PDF 188).
 - **Sezgin'in İhtiyat Kaydı:** GAS IX, PDF 188'de el-Yezîdî hakkında mevcut kaynakların doğrudan bilgi vermediği, ölüm tarihinin (250/864) 'muhtemelen' kaydıyla verildiği ve [[ebu-amr-es-seybani|Ebû ‘Amr eş-Şeybânî]], [[ebu-ubeyde|Ebû ‘Ubeyde]], [[el-asmai|el-Asma‘î]] ile [[ibnul-arabi|İbnü'l-A‘râbî]]'den de tilavet almış olması gerektiği belirtilir. Cilt IX dizininde görülen s. 262 gövde metni tarama dosyasında mevcut değildir.
 - **Sonraki Etkisi:** Öğrencisi Ebû Hâmid Ahmed b. Muhammed b. Şeybân el-Yezîdî, bilinen en eski dilbilgisi uzmanları tabakat/merâtib incelemesini (*merâtibi'n-nahviyyîn*) kaleme alarak İran'daki nahiv tarihçiliğinin kurucu metnini üretmiştir (GAS IX, PDF 188).
@@ -130,7 +130,7 @@ GAS IX'un 'III. İran'daki Dilbilgisi Uzmanları' bölümünde, Vali Abdullâh b
 
 ## 11. Eserler ve Yazma Nüshalar (5 Eser)
 ### 1. İstihrâcü hattı nısfi'n-nehâr min kitâbi Anâlemmâ’ ve'l-burhân ‘aleyhi *(Alt: İstihrâc hatti nısfi'n-nehâr min kitâb Anelemmâ ve'l-burhân ‘aleyhi)*
-- **Alan:** Matematik & Astronomi | **Statü:** Mevcut | **GAS:** GAS V, 157, 170, 263–264; VI, 159, 491
+- **Alan:** Matematik & Astronomi | **Statü:** Mevcut | **GAS:** GAS V, 157, 170, 263–264; VI, 159
 - **İçerik:** 'Öğle çizgisinin bulunmasına dair, Analemma kitabından alınma, ilgili kanıtla birlikte'. Diodoros'un Arapçaya tercüme edilmiş Analemma'sına dayanarak zeval/öğle çizgisinin çekilmesi için güneş saati milinin gözlemlenen 3 eşit olmayan gölge çizgisi ve 1. dikeyde güneş yüksekliği olmak üzere iki yöntemi ilk geometrik kanıtlarıyla birlikte sunar.
 - **Neşir / Tercüme:** Almanca tercümesi: C. Schoy, Abhandlung über die Ziehung der Mittagslinie, dem Buche über das Analemma entnommen, samt dem Beweis dazu von Abû Sa‘îd ad-Darîr, Annalen der Hydrographie u. maritimen Meteorologie 50 (1922), s. 265–271.
 - **Yazma Nüshalar (1):**
