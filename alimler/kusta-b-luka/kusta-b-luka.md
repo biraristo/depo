@@ -88,11 +88,11 @@ Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme 
 
 Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir. Farklı başlıklar her zaman bağımsız telifler göstermez. (GAS VI, 180–181)
 
-Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, 181–183)
+Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur. Kusṭâ'nın Mecisṭî öncesi okunacak ara metinler hakkındaki risalesine, bir zîcin eleştiri bölümünde atıf yapıldığı görülür; Hypsikles'in doğuşlar kitabını eleştiren metinde risale 43ª'da anılır (GAS VI, 66; krş. VI, 89). Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır. (GAS VI, 181–183)
 
 Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir. Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez. (GAS III, 271–272)
 
-Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, 153–154)
+Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar. Kitap, Ebü'l-Abbâs Aḥmed b. el-Mu'taṣım'ın talimatıyla tercüme edilmiştir; Arapça tercüme, Pappos'un Collectio'sunun VIII. bölümünde bazı kısımları bulunan ve Yunancası büyük ölçüde kayıp metnin okunmasını sağlar. Eserin Saray, III. Ahmet 3466/1 (h. 693), Ayasofya 2755/1, Londra Add. 23,390 ve Leiden Or. 51/1 gibi yazmaları vardır; Carra de Vaux Fransızca çevirisiyle, Nix ve Schmidt ise Leipzig 1900'de yayımlamıştır (GAS V, 153–154). Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir. (GAS V, 153–154)
 
 Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir. Yazmayı istinsah eden kişi eserin müellifinden ayrılır. (GAS III, 272–273)
 
@@ -113,6 +113,146 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 **Açıklama** Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.
 
 **GAS atfı** GAS VI, 180–181
+
+### 7. Galen tercümelerinde bağımsız tıp terminolojisi — *Huneyn ekolünden ayrışan Arapça kavram dağarcığı* (`Tıp terminolojisi`)
+
+Sezgin, Arapça bilim terminolojisinin Huneyn'i izleyen dönemde ne ölçüde ona bağlı kaldığının henüz belirlenemediğini belirtir. Bu bağlamda Meyerhof'un, Huneyn ekolünün mensubu sayılan [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın bile tıpta ondan oldukça bağımsız bir terminoloji kullandığını bir örnekle zaten gösterdiğini aktarır (GAS III, 16–17). Sezgin'e göre bu bağımsızlık, Galen'in eserlerinin okunma sırasını sistematik biçimde düzenleyen kişinin bizzat Kusṭâ olması nedeniyle daha da önem kazanır. Aynı bağımsızlık, Kusṭâ'nın verdiği Galen kitap adlarının Arapça karşılıklarının zaman zaman [[huneyn-b-ishak|Huneyn]]'dekilerden farklı olmasında görülür; Sezgin bunu, genç mütercimlerin yaşlı olanlardan kesin biçimde bağımsız olduğunun göstergesi sayar (GAS III, 79). Böylece Kusṭâ, Arapça tıp dilinin tek bir tercüme okulunun üslubuna indirgenemeyeceğini gösteren somut bir örnek olarak değerlendirilir; terminoloji tarihinde tarihlendirme için bir ölçüt kurulurken onun kullanımı ayrıca gözetilmelidir. Sezgin'in bu gözlemi, Arapça terminolojinin Huneyn'i takip eden döneme bağımlılığını belirleyecek kadar araştırmanın ilerlemediği uyarısıyla birlikte verilir.
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Meyerhof'un tespiti ve Kusṭâ'nın Galen listesindeki kitap adları (GAS III, 16–17; 79).
+- **Öncüller:** Huneyn b. İshâk ve onun ekolünün terminolojisi; Kusṭâ bunlara bağlı sayılmasına rağmen farklı karşılıklar kullanır.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin, Arapça terminolojinin Huneyn'e ne ölçüde bağlı olduğunu belirleyecek kadar araştırmanın ilerlemediğini kaydeder.
+- **Sonraki Etki:** Kusṭâ örneği, Arap bilim tarihi vakalarının terminolojiye dayalı tarihlendirilmesinde Huneyn'i terminus a quo almanın sınırlarını gösterir (GAS III, 16–17).
+- **GAS:** GAS III, 16–17; 79
+
+### 8. Galen'in eserlerinin okunma sırası ve Galen listesi — *Tıp eğitimi için kitap sıralaması* (`Tıp öğretimi`)
+
+[[kusta-b-luka|Kusṭâ b. Lûḳâ]], Galen'in eserlerinin okunması gereken sistematik sıralamayı yapan kişi olarak anılır (GAS III, 16–17). Aynı adlı yazısı, Galen'in yazılarının yalnızca bir listesini içerir; [[galenos|Galen]]'in kendi kitaplarının sırası hakkındaki yazısının düzenini izlemez. Sezgin'e göre yazının ilmî tıp eğitimi için pratik bir talimat olduğu rivayet edilir ve yalnızca o sırada Arapların elinde bulunan yazıları kapsar. Yazmaları Tahran, Melik 6188 (derleme içinde, 4 vr.) ve Ayasofya 3593'tür (GAS III, 79). Listede Meyerhof'un 29 numarayla gösterdiği, tanınmayan bir Galenik yazı da geçer: tedavisi zor hastalıklara ilişkin Risâle fi'l-Emrâdi'l-'asîre; bu yazıdan günümüze kalan bir fragman İbn Ebî Uṣaybiʿa'da bulunur (GAS III, 129–130). Dolayısıyla liste, Arapça Galen külliyatının o dönemdeki kapsamını gösteren bir belge işlevi de görür. Sezgin ayrıca Meyerhof'un listedeki yazılara dair incelemesine (s. 545–548) gönderme yapar.
+
+- **Dayanak (Mevcut Yazma):** Tahran, Melik 6188; Ayasofya 3593; Meyerhof'un çalışması (GAS III, 79; 129–130).
+- **Öncüller:** Galen'in kendi eserlerinin sırasını anlatan yazısı; Kusṭâ bunu birebir izlemez.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin yazının ilmî tıp eğitimi için pratik bir talimat olduğunun 'rivayet edildiğini' belirtir; Galen'in diğer yazılarının hepsini kapsamaz.
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS III, 16–17; 79; 129–130
+
+### 9. Plutarkhos'un Placita philosophorum'unun Arapça tercümesi — *Sözde Plutarkhos'un doksografik eserinin aktarımı* (`Felsefe tercümesi`)
+
+İbnü'n-Nedîm'e göre Sözde [[plutarkhos|Plutarkhos]]'un Placita philosophorum adlı kitabını [[kusta-b-luka|Kusṭâ b. Lûḳâ]] Arapçaya çevirmiştir. Sezgin, [[cabir-b-hayyan|Câbir]]'in bu eserden kitabın adını anmadan aktardığı metinlerin günümüze ulaşan tercümeyle harfiyen aynı olduğunu, dolayısıyla Câbir'in bu tercümeyi kullandığının kabul edilmesi gerektiğini belirtir. Mevcut tercüme çevirmenin adını vermez; Kusṭâ'nın adı yalnızca [[ibnu-n-nedim|İbnü'n-Nedîm]]'den öğrenilir. Sezgin, İbnü'n-Nedîm'in çevirmen adında yanıldığını kabul etmek için önemli bir neden bulunmadığını söyler (GAS IV, 186–187). Ancak Kraus'un, Câbir külliyatının Kusṭâ'nın 3./9. yüzyılın ikinci yarısındaki çevirisini kullandığı ve bunun külliyatın geç yazıldığına kanıt olabileceği yönündeki görüşüne katılmaz; ayrıca Kusṭâ'nın tercümesinin ilk veya tek tercüme olduğunun söylenmediğini vurgular. Daiber'in neşrinde yazmalardaki tercümenin Kusṭâ'ya ait olduğu argümanına da, söz konusu olanın daha eski bir tercüme olduğunu düşünerek itiraz eder (GAS IV, 189). Kusṭâ'nın tercümesi bu nedenle hem Câbir külliyatının tarihlendirilmesi hem de Placita'nın Arapça aktarım tarihi bakımından tartışmanın merkezindedir.
+
+- **Dayanak (İktibas):** İbnü'n-Nedîm'in kaydı ve Câbir'in aktarmaları (GAS IV, 186–187; 189).
+- **Öncüller:** Câbir b. Hayyân'ın aynı tercümeyi kullanması; Kraus'un Kusṭâ tercümesini Câbir külliyatının geç tarihine kanıt sayan görüşü.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin, günümüze ulaşan tercümenin Kusṭâ'ya ait olmayıp daha eski bir tercüme olabileceğini düşünür; tartışmayı GAS V'te ayrıntılı ele alacağını belirtir.
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS IV, 186–187; 189
+
+### 10. Sözde Platon'un 'Geometrinin Elementleri' yazısının tercümesi — *Kayıp Platon adlı geometri metni* (`Geometri tercümesi`)
+
+Sezgin, sayıların ya da sayı simgesi olarak harflerin büyülü güçleri hakkındaki Arapça yazılarda sık sık [[platon|Platon]]'a gönderme yapıldığını, bunun için büyük olasılıkla sözde Platon yazısı el-Hâfiye'den yararlanıldığını belirtir. Bu bağlamda, Platon'a atfedilen ve tercümesini [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın yaptığı 'geometrinin elementleri' başlıklı yazıyı kayıp olarak anar (GAS V, 79). Sezgin, bu yazının Arap geometri literatüründe iz bırakıp bırakmadığının henüz belirlenemediğini kaydeder. Bu kayıt, Kusṭâ'nın tercüme faaliyetinin Öklid ve Arşimet'in yanı sıra Platon'a nispet edilen geometri metnini de kapsadığını gösterir. Metin kayıp olduğundan içeriği, hacmi ve yazma nüshaları hakkında GAS'ta bilgi verilmez; Sezgin yalnızca bu yazının Arapça geometri yazınındaki etkisinin belirsiz kaldığını söyler. Sezgin, Platon'un adının sayı ve harf büyüsüne dair yazılarda sık geçmesini aynı bağlamda anar. Dolayısıyla bu kayıt, Kusṭâ'nın tercüme listesine Platon adına dolaşan bir geometri metnini ekler; ancak GAS bu metnin başlığının Arapça aslını, tercüme tarihini veya içeriğini vermez.
+
+- **Dayanak (Sezgin'in değerlendirmesi):** GAS'ta kaynak olarak yalnızca eserin kayıp olduğu ve tercümenin Kusṭâ'ya ait olduğu kaydı bulunur (GAS V, 79).
+- **Öncüller:** Platon'a nispet edilen sözde yazı el-Hâfiye.
+- **Sezgin'in İhtiyat Kaydı:** Eserin Arap geometri literatüründe iz bırakıp bırakmadığı 'şu anda henüz belirlenemiyor'.
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS V, 79
+
+### 11. Öklid'in Elementler'ine eklenen XIV. ve XV. kitabın tercümesi — *Elementler'in 13 kitaplık redaksiyonunun genişletilmesi* (`Geometri tercümesi`)
+
+el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 kitaptan oluşuyordu. Sonradan eklenen 14. ve 15. kitabı [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tercüme etmiş, tercümeyi [[sabit-b-kurre|Sâbit b. Ḳurre]] düzeltmiştir (GAS V, 96). Sezgin, bu iki kitabın [[oklid|Öklid]]'e ait olmadığını Arap âlimlerinin bildiğini belirtir; [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]] bunları kendi redaksiyonuna dahil etmiş, ancak Öklid'e ait olmadıklarını şerhte not etmiştir. Böylece Kusṭâ'nın tercümesi, Elementler'in 13 kitaplık redaksiyonuna eklenen iki kitabın Arapçaya aktarılmasını sağlamıştır. Eser envanterinde bu kitaplar Elementler'e eklenen XIV. ve XV. kitap olarak ayrı kayıtlıdır; Kusṭâ'nın Öklid'in zor yerleriyle ilgili diğer çalışmalarından bağımsız bir tercüme faaliyetidir. Düzeltmeyi yapan kişinin Sâbit olması, tercümenin Kusṭâ-Sâbit çevresindeki ortak bir çalışma ürünü olduğunu da gösterir. Sezgin'in kaydına göre Öklid'e ait olmayan bu kitapların niteliği Arap âlimlerince bilindiği için Ṭûsî de bunu şerhte belirtme gereği duymuştur.
+
+- **Dayanak (İktibas):** Elementler redaksiyonlarına ilişkin kayıt ve Ṭûsî'nin şerh notu (GAS V, 96).
+- **Öncüller:** el-Haccâc ve İshâk'ın 13 kitaplık redaksiyonları; Sâbit b. Ḳurre'nin tercüme düzeltmesi.
+- **Sezgin'in İhtiyat Kaydı:** Arap âlimleri bu iki kitabın Öklid'e ait olmadığını biliyordu.
+- **Sonraki Etki:** Ṭûsî bu kitapları kendi redaksiyonuna aldı ve Öklid'e ait olmadığını belirtti (GAS V, 96).
+- **GAS:** GAS V, 96
+
+### 12. Arşimet'in 'Küre ve Silindir' kitabının tercümesi — *Aynı eserin ikinci Arapça tercümesi* (`Geometri tercümesi`)
+
+[[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]]'nin ifadesine göre [[arsimet|Arşimet]]'in küre ve silindir hakkındaki kitabı iki kez tercüme edilmiştir: bir kez adı verilmeyen bir âlim tarafından, ikinci kez de [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından (GAS V, 121–122). Sezgin, Arşimet'in kitaplarının çoğunun [[sabit-b-kurre|Sâbit b. Ḳurre]] tarafından tercüme edildiğini ve Sâbit'in düzelttiği ilk tercümenin, el-Ya'kûbî ya da Câbir tarafından zikredilmediği için 3./9. yüzyılın ilk yarısından önce yapılamayacağını belirtir. Kusṭâ'nın tercümesi Kalonymus b. Kalonymus'un İbranice tercümesi aracılığıyla günümüze ulaşmıştır (GAS V, 130). Bu kayıtlara göre Kusṭâ'nın metni, eserin Arapça aktarımında ikinci tercüme olarak anılır; GAS bu İbranice aktarımın ayrıntısını vermez ve iki tercüme arasındaki içerik farkını tartışmaz. Eserin Hypsikles'e ait olduğu GAS'ta Yunanca adı ve doğuşlar konusuyla kaydedilir; Kusṭâ'nın payı bu Arapça aktarımın ilk basamağıdır. Sezgin'in kayıtları arasında Köprülü 930/10 (vr. 186–188) ve 931/10 (vr. 112–113, h. 725) nüshaları da Krause'ye atıfla gösterilir.
+
+- **Dayanak (İktibas):** Ṭûsî'nin kaydı ve Steinschneider'e gönderme (GAS V, 121–122; 130).
+- **Öncüller:** Sâbit'in düzelttiği, adı verilmeyen âlimin ilk tercümesi.
+- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
+- **Sonraki Etki:** Tercüme Kalonymus b. Kalonymus'un İbranice tercümesiyle günümüze ulaştı (GAS V, 130).
+- **GAS:** GAS V, 121–122; 130
+
+### 13. Hypsikles'in 'el-Metâli'' kitabının tercümesi — *Doğuşlar hakkındaki kitabın aktarımı ve sonraki düzeltmeler* (`Astronomi tercümesi`)
+
+[[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın [[hypsikles|Hypsikles]]'in doğuşlar hakkındaki kitabı olan el-Metâli'in tercümesi, [[el-kindi|el-Kindî]] tarafından düzenlenmiş; bu hâliyle h. 654 yılında [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]] tarafından Tahrîru K. el-Metâli' başlığıyla yeniden gözden geçirilmiştir (GAS V, 144). Eserin yazmaları arasında, Krause'ye atıfla kaydedilen Saray III. Ahmet 3453/10 (h. 677), 3456/12 (h. 720), Askeri Müze 769, Köprülü 930/10 ve 931/10, Ayasofya 2760/15 sayılır. Astronomi literatüründe bir zîcin eleştiri bölümünde Hypsikles'in kitabının eleştirildiği ve Kusṭâ'nın Mecisṭî öncesi okunacak metinlere ilişkin risalesine atıf yapıldığı görülür (GAS VI, 66). Ayrıca İslâh K. İsiklâvus fi'l-metâli' adlı eser, bu kitabın Kusṭâ tercümesinin düzeltmesi olarak kaydedilir (GAS VI, 154). Böylece Kusṭâ'nın tercümesi, el-Kindî ve Ṭûsî'ye uzanan bir redaksiyon zincirinin başlangıcında yer alır; Sezgin yazmaların sayfa aralıklarını ve tarihlerini ayrıntılı biçimde kaydeder (Ayasofya 2760/15, vr. 167ª–168ª, h. 845). Bu sayede metnin 13. yüzyıldan 15. yüzyıla kadar okunduğu anlaşılır.
+
+- **Dayanak (Mevcut Yazma):** Tahrîru K. el-Metâli' yazmaları (GAS V, 144; VI, 66; 154).
+- **Öncüller:** el-Kindî'nin düzenlemesi ve Ṭûsî'nin Tahrîr'i.
+- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
+- **Sonraki Etki:** Ṭûsî'nin h. 654'teki redaksiyonu üzerinden çok sayıda yazmada dolaşıma girdi (GAS V, 144).
+- **GAS:** GAS V, 144; VI, 66; 154
+
+### 14. Heron'a atfedilen 'Elementler'in zor yerlerinin çözümü' yazısının tercümesi — *Öklid'in kuşkulu bölümleri üzerine Heron metni* (`Geometri tercümesi`)
+
+İbnü'n-Nedîm ve diğer Arap biyograflar, [[heron|Heron]]'a atfedilen 'Elementler'in zor yerlerinin çözümü' konulu yazının tercüme dönemi hakkında suskundur; Sezgin ise mekanik konulu eserin yazması aracılığıyla bunu [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın Arapçaya aktardığını açık biçimde öğrendiğini belirtir (GAS V, 150). Kuşkular hakkındaki bu yazı, Arap Öklid şârihleri tarafından, özellikle en-Neyrîzî tarafından kullanılan yazıyla aynıdır. Sezgin ayrıca bunun Proklos'un şerhinde başlık vermeden alıntıladığı yazıyla da aynı olduğunu anlar. Böylece Kusṭâ'nın tercümesi, Arap Öklid şerh literatüründe Elementler'in problemli yerlerinin tartışılmasında kullanılan metni sağlamıştır. Sezgin yazının tercüme tarihinin kaynaklarda verilmediğini, Kusṭâ'ya nispetin yalnızca yazma kaydından çıktığını vurgular; metnin Heron'a ait olup olmadığı ise ayrı bir tartışma konusudur. Eser envanterinde Şükûkü Kitâbi Uklîdis olarak ayrı kayıtlıdır. Sezgin, tercümenin Ebü'l-Abbâs Aḥmed b. el-Mu'taṣım'ın girişimiyle başladığını ve Kusṭâ'nın yarıda bıraktığı kısmı bir başkasının tamamladığını belirterek tercümenin ortak bir çalışma olduğunu gösterir.
+
+- **Dayanak (Mevcut Yazma):** Heron'un mekanik eserinin yazması (GAS V, 150).
+- **Öncüller:** Proklos'un şerhinde başlıksız alıntılanan yazı; en-Neyrîzî'nin kullandığı metin.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin, Proklos'un alıntısının bunun Heron'un hakiki bir eseri olduğunu kabul etmeyi gerektirecek yeterli bir argüman oluşturmadığını belirtir.
+- **Sonraki Etki:** Arap Öklid şârihleri, özellikle en-Neyrîzî, tarafından kullanıldı (GAS V, 150).
+- **GAS:** GAS V, 150
+
+### 15. Theodosios'un 'el-Üker' kitabının tercümesi — *Küre geometrisi öğretim kitabının yarım kalan tercümesi* (`Geometri tercümesi`)
+
+[[theodosios|Theodosios]]'un el-Üker adlı eseri, küre geometrisinin temel bir öğretim kitabıdır; Sezgin'e göre çoktan bulunmuş matematik bilgilerini özetler ve müellifin kendine özgü bilimsel katkısı yoktur (GAS V, 154–155). [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]]'nin Tahrîr'inde bildirdiğine göre Ebü'l-Abbâs Aḥmed b. Muḥammed b. el-Mu'taṣım (ö. 252/866), yani sonraki halife el-Müsta'în-Billâh, kitabın tercüme edilmesine ön ayak olmuştur. [[kusta-b-luka|Kusṭâ b. Lûḳâ]] kitabı üçüncü makalenin beşinci önermesine kadar tercüme etmiş, bir başkası tercümeyi tamamlamış, tercümenin tamamı [[sabit-b-kurre|Sâbit b. Ḳurre]] tarafından düzeltilmiştir. Yazmalar arasında Saray III. Ahmet 3464/2 (h. 625), İst. Ünv. Ktp. A. 78/2 (yalnız ikinci makale), Murat Molla 1415/3 ve Ankara, Saib 5092 bulunur. Leiden, Or. 1031/2 (vr. 22–72) yazmasına göre tercümeyi Huneyn b. İshâk yapmıştır; Sezgin bunu ünlem işaretiyle kaydeder. Ayrıca Esat 2023/7 ve Cezayir 1446/6'da seçkiler, ayrıca Kraus'un New York'taki kütüphanesinde h. 7. yüzyıl nüshası kayıtlıdır.
+
+- **Dayanak (Mevcut Yazma):** Ṭûsî'nin Tahrîr'inde verdiği bilgi ve yazmalar (GAS V, 154–155).
+- **Öncüller:** Tercümeyi tamamlayan adı verilmeyen kişi; Sâbit b. Ḳurre'nin düzeltmesi.
+- **Sezgin'in İhtiyat Kaydı:** Leiden yazması tercümeyi Huneyn'e atfeder; Sezgin bu atfı tereddütle (ünlemle) kaydeder.
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS V, 154–155
+
+### 16. Theodosios'un 'el-Mesâkin' kitabının tercümesi — *İkamet edilen yerler ve matematiksel coğrafya* (`Matematiksel coğrafya tercümesi`)
+
+[[theodosios|Theodosios]]'un el-Mesâkin kitabı, dünyanın çeşitli zonları için matematiksel coğrafyanın elementlerini, güneşin ve yıldızların doğuşunu ve batışını, zodyak burçlarının dönüşümünü ele alır; ikamet edilen yerler hakkındaki bu kitabı [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tercüme etmiştir (GAS V, 155–156). Yazmalar arasında Saray III. Ahmet 3464/7 (h. 625) ve New York'ta H. P. Kraus'un kişisel kütüphanesindeki nüsha vardır; Latinceye Gerhard von Cremona çevirmiştir. GAS VI'da eser matematiksel coğrafya ve astronomi hakkında olarak tanıtılır; 3./9. yüzyılda Kusṭâ tarafından Arapçaya tercüme edilmiş ve [[nasiruddin-et-tusi|Naṣîrüddîn eṭ-Ṭûsî]] tarafından düzenlenmiştir (GAS VI, 81). Böylece Kusṭâ'nın tercümesi, bu Yunanca eserin Arapça astronomi ve coğrafya yazınına girişini sağlamış; Sezgin Yunanca metnin Recht tarafından Göttingen 1927'de neşredildiğini ve Ziegler'in eseri tanıtımını da kaydeder. Bu çeviri, Sezgin'in GAS VI'da verdiği eser tanıtımında Kusṭâ'nın Theodosios tercümelerinden biri olarak sayılır.
+
+- **Dayanak (Mevcut Yazma):** Saray, III. Ahmet 3464/7; Kraus nüshası (GAS V, 155–156; VI, 81).
+- **Öncüller:** Yunanca metin; Gerhard von Cremona'nın Latince tercümesi.
+- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
+- **Sonraki Etki:** Latinceye Gerhard von Cremona tarafından tercüme edildi (GAS V, 156).
+- **GAS:** GAS V, 155–156; VI, 81
+
+### 17. Theodosios'un 'el-Eyyâm ve'l-leyâlî' kitabının tercümesi — *Günler ve geceler hakkında astronomi metni* (`Astronomi tercümesi`)
+
+[[theodosios|Theodosios]]'un günler ve geceler hakkındaki K. el-Eyyâm ve'l-leyâlî adlı eseri 3./9. yüzyılda [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından Arapçaya tercüme edilmiş ve 7./13. yüzyılda [[nasiruddin-et-tusi|Naṣîreddin eṭ-Ṭûsî]] tarafından düzenlenmiştir (GAS VI, 81). Sezgin, bu eserin astronomi tarihindeki yerinin, özel olarak Arap astronomisindeki yeri hariç, henüz araştırılmadığını kaydeder. Yazmalar için GAS V, 156'ya gönderme yapar. Aynı eserin Mesâkin ile birlikte aynı tercüman ve aynı düzenleyici tarafından ele alınması, Kusṭâ'nın Theodosios'un astronomi metinlerini birlikte aktardığını gösterir; ancak tercümenin içeriği veya eksiksizliği hakkında GAS ayrıntı vermez ve yazmalar GAS V, 156'ya bırakılır. Kusṭâ'nın tercümesi 3./9. yüzyıla yerleştirilir; Sezgin eserin Arap astronomisindeki yerinin araştırılmasını bir eksiklik olarak gösterir. Eserin yazmaları GAS V, 156'da toplandığından burada ayrıca sıralanmaz; GAS VI, 81'deki kayıt yalnızca tercüme ve düzenleme bilgisini verir.
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Eserin Kusṭâ tarafından tercümesi ve Ṭûsî'nin düzenlemesi (GAS VI, 81).
+- **Öncüller:** Theodosios'un Yunanca metni.
+- **Sezgin'in İhtiyat Kaydı:** Eserin astronomi tarihindeki yeri 'henüz araştırılmamıştır'.
+- **Sonraki Etki:** Ṭûsî'nin 7./13. yüzyıldaki düzenlemesi (GAS VI, 81).
+- **GAS:** GAS VI, 81
+
+### 18. Autolykos'un 'et-Tulû' ve'l-gurûb' kitabının tercümesi — *Yıldızların doğuşu ve batışı* (`Astronomi tercümesi`)
+
+[[autolykos|Autolykos]]'un yıldızların doğuşu ve batışı hakkındaki iki makaleden oluşan K. et-Tulû' ve'l-gurûb adlı eseri 36 önerme içerir. Leiden, Or. 1031/1 yazmasından, metnin [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından Arapçaya çevrildiği anlaşılır (GAS VI, 73). [[nasiruddin-et-tusi|Naṣîreddin eṭ-Ṭûsî]] Tahrîr'inde [[sabit-b-kurre|Sâbit b. Ḳurre]]'nin tercümeyi düzelttiğini belirtmiş ama tercümanın kim olduğunu söylememiştir; bu nedenle Kusṭâ'nın adı Leiden yazmasına dayanır. Diğer yazmalar arasında Saray, Ahmet III 3464/10 (h. 625) ve H. P. Kraus'un New York'taki kütüphanesindeki nüsha vardır. Yunanca metni Hultsch Latince tercümesiyle yayımlamıştır. Sezgin ayrıca Ṭûsî'nin Tahrîr'inde tercümeyi düzeltenin Sâbit olduğunu söylediğini, fakat çevirmeni adlandırmadığını vurgular; bu yüzden tercümanın Kusṭâ olduğu bilgisi yalnızca Leiden yazmasından edinilir. Yazmalardan Leiden nüshası eserin ilk 21 varağını kaplar ve Hultsch'un yayımladığı Yunanca metinle karşılaştırılabilir. Dolayısıyla Autolykos'un doğuş ve batış önermelerinin Arapçadaki ilk aktarıcısı olarak Kusṭâ gösterilirken, düzeltmenin Sâbit'e atfı ayrı bir iş olarak kaydedilir.
+
+- **Dayanak (Mevcut Yazma):** Leiden, Or. 1031/1 (GAS VI, 73).
+- **Öncüller:** Yunanca metin; Sâbit b. Ḳurre'nin düzeltmesi.
+- **Sezgin'in İhtiyat Kaydı:** Ṭûsî tercümanın adını vermez; Kusṭâ'ya atıf Leiden yazmasına dayanır.
+- **Sonraki Etki:** Ṭûsî'nin Tahrîr'i üzerinden dolaşımı (GAS VI, 73).
+- **GAS:** GAS VI, 73
+
+### 19. Aristarkhos'un 'Güneşin ve Ayın büyüklükleri ve uzaklıkları' kitabının olası tercümesi — *Cirmü'n-neyyireyn* (`Astronomi tercümesi`)
+
+[[aristarkhos|Aristarkhos]]'un Güneş ve Ayın büyüklükleri ve uzaklıkları hakkındaki kitabı, Sezgin'e göre muhtemelen [[kusta-b-luka|Kusṭâ b. Lûḳâ]] tarafından tercüme edilmiştir; tercümenin temel metninin saklanıp saklanamadığı henüz belli değildir (GAS VI, 75). Eser, [[nasiruddin-et-tusi|Naṣîreddîn eṭ-Ṭûsî]]'nin gözden geçirmesiyle (Tahrîr) Saray, Ahmet III 3453/11 (h. 677), Askeri Müze 769/10 (h. 716), Köprülü 930/11 ve 931/11 (h. 725), Ayasofya 2760/16 (h. 845) ve Carullah 1502/19 yazmalarında günümüze ulaşmıştır. Bu nedenle Kusṭâ'ya nispet, kesin bir kayıttan çok Sezgin'in temkinli değerlendirmesidir. Eser envanterinde Aristarkhos, Cirmü'n-neyyireyn olarak yer alır; Sezgin Yunanca metnin Heath tarafından Oxford 1913'te yeni Yunanca metin, çeviri ve notlarla yayımlandığını ve 1959'da yeniden basıldığını bildirir. Yazmaların bir kısmı Krause'nin kataloguna gönderme yapılarak tarihlendirilir. Bu nedenle eserin Arapça aktarım tarihi, Kusṭâ'ya yapılan nispete rağmen kesin bir tercüme kaydıyla belgelenmiş sayılmaz.
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Ṭûsî Tahrîr'i yazmaları (GAS VI, 75).
+- **Öncüller:** Aristarkhos'un Yunanca metni (Heath neşri).
+- **Sezgin'in İhtiyat Kaydı:** Sezgin 'muhtemelen' der; tercümenin temel metninin saklanıp saklanmadığı belli değildir.
+- **Sonraki Etki:** Ṭûsî'nin Tahrîr'i yoluyla yazmalarda dolaşıma girdi (GAS VI, 75).
+- **GAS:** GAS VI, 75
+
+### 20. Diophantos'un 'Aritmetika'sının Arapçaya tercümesi — *Cebirsel problemler kitabının aktarımı* (`Matematik tercümesi`)
+
+İbn Ebî Uṣaybiʿa'nın rivayetine göre [[kusta-b-luka|Kusṭâ b. Lûḳâ]], [[diophantos|Diophantos]]'un kitabını K. Diyûfanṭis fi'l-Mesâ'ili'l-'adediyye başlığı altında tercüme etmiştir (GAS V, 178). Meşhed, Rıḍâ 5466 yazması dördüncü kitapla başlar ve 'el-makâletü'r-râbi'a min K. Diyûfanṭis fi'l-murabba'ât ve'l-mukaabât' başlığıyla Yunancadan Arapçaya Kusṭâ'nın naklettiğini belirtir; V.–VII. kısımlar sayıl problemlere dair makalelerdir. Bu nedenle Arapça kodekste esas metinde kaybolmuş olan 7. makale bulunmaktadır. Sezgin, kitabın 13 problematadan ya da 7 makaleden oluştuğunu kaydeder; bu tartışmanın ayrıntısı verilen bölümde nihai olarak çözülmüş görünür. Ebü'l-Vefâ'nın aynı kitaba yazdığı şerh ve İbnü'l-Heysem'in Diophantos'un cebir problemleri üzerine çalışması ise Kusṭâ'nın değil, başkalarının çalışmasıdır; tercümeden ayrı tutulmuştur (GAS V, 178). Meşhed yazmasının h. 595 tarihli olması, tercümenin en geç bu tarihe kadar dolaşımda olduğunu gösterir. Sezgin İbn Ebî Uṣaybiʿa'nın II, 98'deki İbnü'l-Heysem kaydını ayrıca zikrederek Diophantos metninin sonraki çalışmalarla birlikte izlenmesi gerektiğini gösterir.
+
+- **Dayanak (Mevcut Yazma):** Meşhed, Rıḍâ 5466 (79 vr., h. 595) ve İbn Ebî Uṣaybiʿa'nın kaydı (GAS V, 178).
+- **Öncüller:** Yunanca Diophantos metni; sonraki şerhler Ebü'l-Vefâ ve İbnü'l-Heysem'e aittir.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin'in verdiği 13 problemata ve 7 makale ayrımı kesin bir birleşme olarak sunulmaz; yazma dördüncü kitapla başlar.
+- **Sonraki Etki:** Ebü'l-Vefâ ve [[ibnul-heysem|İbnü'l-Heysem]] gibi sonraki âlimler eser üzerine çalıştı (GAS V, 178).
+- **GAS:** GAS V, 178
 
 ## Bilim tarihine katkıları
 

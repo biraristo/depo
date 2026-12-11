@@ -63,3 +63,15 @@ Eser 45 (İktibas 35, Mevcut 5, Şüpheli 3, Kayıp 2); katkı 26; ilişki 33; n
 
 - Denetçinin açık bıraktığı iki sayfa okundu ve eklendi: XV 88 (Quatremère'in Ahbâru's-Sîn ve'l-Hind'i Mes‘ûdî'ye bağlama önerisi, tenkit) ve XIII 327 (el-İdrîsî'nin 'Massudi'nin mucize kitabı' göndermesi, ilişki).
 - VIII 169 sayfa tayini kontrol edildi: VIII'de [168] ve [169] işaretleri yok, pdf 171 boş; beyan pdf 172'de [170] işaretinden önce, yani VIII 169.
+
+## Bilimsel katkı taraması (2026-12-11)
+
+17 cildin tamamında âlimin adının geçtiği ve maddede atıf verilmemiş paragraflar tarandı. Katkı sayısı 26 → 30 (yeni 4), mevcut katkılara ekleme 5, atıf düzeltmesi 0.
+
+Yeni katkılar:
+- 27. Erken Dönem Kaynak Kitaplarının Kullanımı ve Güvenilirlik Notları (GAS I, 245–246, 259, 312, 314; XVI, 194, 316–317)
+- 28. Kayıp Edebî Eserlerin ve Şiirlerin Mürûc'da Korunması (GAS II, 527, 565, 631; XVI, 40, 234; XVII, 166)
+- 29. Edebî ve Tarihî Eleştiri: Medâ'inî–Câhiz Mukayesesi ve Yazar Değerlendirmeleri (GAS I, 330; II, 579; XVII, 13, 87)
+- 30. Sonraki Coğrafya, Acâ'ib ve Kozmografya Literatürüne Kaynaklık (GAS XIII, 322; XIV, 267, 311, 498; XV, 70–71, 74–76; XVII, 249)
+
+Notlar: kontrol.txt'teki 5 ve 31 numaralı eserler GAS I, 336'da doğrulandı (OCR yazımı farklı olsa da Isbâtü'l-vaşiyye ve K. ez-Zâhî o sayfada geçiyor), düzeltme gerekmedi. el-Kânûnü'l-Mes‘ûdî (el-Bîrûnî), Sultan Mes‘ûd, el-Kâsım b. Ma‘n el-Mes‘ûdî ve Mes‘ûdî ‘Abdurrahmân adaşları ayıklandı. Mevcut.txt metinleri kısaltılmış olduğundan eklemeler ve yeni katkılar ile mevcut katkılar arasında kısmi örtüşme olasılığı vardır.
