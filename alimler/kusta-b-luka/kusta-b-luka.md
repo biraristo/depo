@@ -114,6 +114,128 @@ Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunanc
 
 **GAS atfı** GAS VI, 180–181
 
+## Bilim tarihine katkıları
+
+### 1. Çift yanlış hesabının iki ispatı
+
+**Alt başlık** Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
+
+**Alan** Matematik
+
+**Değerlendirme** Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
+
+**Dayanak türü** GAS metni ve eser tanıklığı
+
+**Dayanak** GAS V, 285–286 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
+
+**Öncüller** Geometrik cebir ve hesap geleneği.
+
+**İhtiyat kaydı** İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir.
+
+**Sonraki etki ve tanıklar** Aynı risalenin ilave yazmaları VII. ciltte belirtilir.
+
+**GAS atfı** GAS V, 285–286
+
+### 2. Küresel usturlap öğretimi
+
+**Alt başlık** Küresel usturlabın kullanımını ayrı bir metinde işledi.
+
+**Alan** Astronomik aletler
+
+**Değerlendirme** Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.
+
+**Dayanak türü** GAS metni ve eser tanıklığı
+
+**Dayanak** GAS VI, 180–181 — Küresel usturlabın kullanımını ayrı bir metinde işledi.
+
+**Öncüller** Gök küresi ve usturlap geleneği.
+
+**İhtiyat kaydı** Farklı başlıklar her zaman bağımsız telifler göstermez.
+
+**Sonraki etki ve tanıklar** Sezgin astronomi cildinde yazmaları bir araya getirir.
+
+**GAS atfı** GAS VI, 180–181
+
+### 3. Mecistî öncesi astronomi öğretimi
+
+**Alt başlık** Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
+
+**Alan** Astronomi öğretimi
+
+**Değerlendirme** Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur.
+
+**Dayanak türü** GAS metni ve eser tanıklığı
+
+**Dayanak** GAS VI, 181–183 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
+
+**Öncüller** Autolykos, Hypsikles, Aristarkhos ve Theodosios.
+
+**İhtiyat kaydı** Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır.
+
+**Sonraki etki ve tanıklar** Çevirilerin bir kısmı sonraki düzenlemeler içinde korunmuştur.
+
+**GAS atfı** GAS VI, 181–183
+
+### 4. Belirli koşullar için koruyucu hekimlik
+
+**Alt başlık** Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
+
+**Alan** Koruyucu hekimlik
+
+**Değerlendirme** Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir.
+
+**Dayanak türü** GAS metni ve eser tanıklığı
+
+**Dayanak** GAS III, 271–272 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
+
+**Öncüller** Antik tıp ve tedbîr literatürü.
+
+**İhtiyat kaydı** Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez.
+
+**Sonraki etki ve tanıklar** Meşhed ve İstanbul’daki tanıklar eserlerin bağımsız dolaşımını belgeler.
+
+**GAS atfı** GAS III, 271–272
+
+### 5. Heron’un mekaniğinin Arapça aktarımı
+
+**Alt başlık** Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
+
+**Alan** Mekanik
+
+**Değerlendirme** Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
+
+**Dayanak türü** GAS metni ve eser tanıklığı
+
+**Dayanak** GAS V, 153–154 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
+
+**Öncüller** Heron’un mekanik eseri, Pappos’taki Yunanca parçalar.
+
+**İhtiyat kaydı** Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir.
+
+**Sonraki etki ve tanıklar** İstanbul, Londra, Leiden ve başka koleksiyonlardaki nüshalar çevirinin dolaşımını belgeler.
+
+**GAS atfı** GAS V, 153–154
+
+### 6. Tıbbî ölçü ve ağırlıkların kaydı
+
+**Alt başlık** Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
+
+**Alan** Metroloji
+
+**Değerlendirme** Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir.
+
+**Dayanak türü** GAS metni ve eser tanıklığı
+
+**Dayanak** GAS III, 272–273 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
+
+**Öncüller** Hekimlerin kullandığı ölçü ve tartı birimleri.
+
+**İhtiyat kaydı** Yazmayı istinsah eden kişi eserin müellifinden ayrılır.
+
+**Sonraki etki ve tanıklar** Ayasofya 3711’deki nüshayı İbnü’l-Baytâr istinsah etmiştir.
+
+**GAS atfı** GAS III, 272–273
+
 ### 7. Galen tercümelerinde bağımsız tıp terminolojisi — *Huneyn ekolünden ayrışan Arapça kavram dağarcığı* (`Tıp terminolojisi`)
 
 Sezgin, Arapça bilim terminolojisinin Huneyn'i izleyen dönemde ne ölçüde ona bağlı kaldığının henüz belirlenemediğini belirtir. Bu bağlamda Meyerhof'un, Huneyn ekolünün mensubu sayılan [[kusta-b-luka|Kusṭâ b. Lûḳâ]]'nın bile tıpta ondan oldukça bağımsız bir terminoloji kullandığını bir örnekle zaten gösterdiğini aktarır (GAS III, 16–17). Sezgin'e göre bu bağımsızlık, Galen'in eserlerinin okunma sırasını sistematik biçimde düzenleyen kişinin bizzat Kusṭâ olması nedeniyle daha da önem kazanır. Aynı bağımsızlık, Kusṭâ'nın verdiği Galen kitap adlarının Arapça karşılıklarının zaman zaman [[huneyn-b-ishak|Huneyn]]'dekilerden farklı olmasında görülür; Sezgin bunu, genç mütercimlerin yaşlı olanlardan kesin biçimde bağımsız olduğunun göstergesi sayar (GAS III, 79). Böylece Kusṭâ, Arapça tıp dilinin tek bir tercüme okulunun üslubuna indirgenemeyeceğini gösteren somut bir örnek olarak değerlendirilir; terminoloji tarihinde tarihlendirme için bir ölçüt kurulurken onun kullanımı ayrıca gözetilmelidir. Sezgin'in bu gözlemi, Arapça terminolojinin Huneyn'i takip eden döneme bağımlılığını belirleyecek kadar araştırmanın ilerlemediği uyarısıyla birlikte verilir.
@@ -253,128 +375,6 @@ el-Haccâc ve İshâk tarafından tercüme edilen Elementler redaksiyonları 13 
 - **Sezgin'in İhtiyat Kaydı:** Sezgin'in verdiği 13 problemata ve 7 makale ayrımı kesin bir birleşme olarak sunulmaz; yazma dördüncü kitapla başlar.
 - **Sonraki Etki:** Ebü'l-Vefâ ve [[ibnul-heysem|İbnü'l-Heysem]] gibi sonraki âlimler eser üzerine çalıştı (GAS V, 178).
 - **GAS:** GAS V, 178
-
-## Bilim tarihine katkıları
-
-### 1. Çift yanlış hesabının iki ispatı
-
-**Alt başlık** Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
-
-**Alan** Matematik
-
-**Değerlendirme** Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
-
-**Dayanak türü** GAS metni ve eser tanıklığı
-
-**Dayanak** GAS V, 285–286 — Bir ve iki bilinmeyenli doğrusal problemlerde iki yanlış tahminden çözüme geçişi hem aritmetik hem geometrik olarak temellendirdi.
-
-**Öncüller** Geometrik cebir ve hesap geleneği.
-
-**İhtiyat kaydı** İncelenen yazmada aritmetik gerekçenin bir yeri müstensih hatası nedeniyle açık değildir.
-
-**Sonraki etki ve tanıklar** Aynı risalenin ilave yazmaları VII. ciltte belirtilir.
-
-**GAS atfı** GAS V, 285–286
-
-### 2. Küresel usturlap öğretimi
-
-**Alt başlık** Küresel usturlabın kullanımını ayrı bir metinde işledi.
-
-**Alan** Astronomik aletler
-
-**Değerlendirme** Küresel usturlabın kullanımını ayrı bir metinde işledi. Eserin farklı başlıklar altında dolaşması, alet bilgisinin aktarımını izlerken yazmaların içeriklerini karşılaştırmayı gerektirir.
-
-**Dayanak türü** GAS metni ve eser tanıklığı
-
-**Dayanak** GAS VI, 180–181 — Küresel usturlabın kullanımını ayrı bir metinde işledi.
-
-**Öncüller** Gök küresi ve usturlap geleneği.
-
-**İhtiyat kaydı** Farklı başlıklar her zaman bağımsız telifler göstermez.
-
-**Sonraki etki ve tanıklar** Sezgin astronomi cildinde yazmaları bir araya getirir.
-
-**GAS atfı** GAS VI, 180–181
-
-### 3. Mecistî öncesi astronomi öğretimi
-
-**Alt başlık** Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
-
-**Alan** Astronomi öğretimi
-
-**Değerlendirme** Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı. Bu alandaki çevirileri arasında doğuş ve batışlar, günler ve geceler, meskenler üzerine ayrı çalışmalar bulunur.
-
-**Dayanak türü** GAS metni ve eser tanıklığı
-
-**Dayanak** GAS VI, 181–183 — Temel matematik kitapları ile Mecistî arasındaki ara metinlerin okunma sırasını ele aldı.
-
-**Öncüller** Autolykos, Hypsikles, Aristarkhos ve Theodosios.
-
-**İhtiyat kaydı** Metinlerin Yunanca müellifi ile Arapça çevirmeni ayrılır.
-
-**Sonraki etki ve tanıklar** Çevirilerin bir kısmı sonraki düzenlemeler içinde korunmuştur.
-
-**GAS atfı** GAS VI, 181–183
-
-### 4. Belirli koşullar için koruyucu hekimlik
-
-**Alt başlık** Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
-
-**Alan** Koruyucu hekimlik
-
-**Değerlendirme** Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur. Tıp öğretimini gündelik koşullarda karşılaşılan belirli sorular üzerinden de düzenlemiştir.
-
-**Dayanak türü** GAS metni ve eser tanıklığı
-
-**Dayanak** GAS III, 271–272 — Yolculukta sağlığın korunması, uykusuzluk ve diş kamaşması farklı risalelerin konusudur.
-
-**Öncüller** Antik tıp ve tedbîr literatürü.
-
-**İhtiyat kaydı** Bir konuda risale yazılması, oradaki her görüşün ilk kez önerildiğini göstermez.
-
-**Sonraki etki ve tanıklar** Meşhed ve İstanbul’daki tanıklar eserlerin bağımsız dolaşımını belgeler.
-
-**GAS atfı** GAS III, 271–272
-
-### 5. Heron’un mekaniğinin Arapça aktarımı
-
-**Alt başlık** Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
-
-**Alan** Mekanik
-
-**Değerlendirme** Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
-
-**Dayanak türü** GAS metni ve eser tanıklığı
-
-**Dayanak** GAS V, 153–154 — Ağır yüklerin kaldırılmasını konu alan kitabın Arapça çevirisi, Yunancası ancak kısmen izlenebilen metnin okunmasını sağlar.
-
-**Öncüller** Heron’un mekanik eseri, Pappos’taki Yunanca parçalar.
-
-**İhtiyat kaydı** Mekanik düzeneklerin tasarımı Heron’a, Arapçaya aktarım Kustâ’ya aittir.
-
-**Sonraki etki ve tanıklar** İstanbul, Londra, Leiden ve başka koleksiyonlardaki nüshalar çevirinin dolaşımını belgeler.
-
-**GAS atfı** GAS V, 153–154
-
-### 6. Tıbbî ölçü ve ağırlıkların kaydı
-
-**Alt başlık** Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
-
-**Alan** Metroloji
-
-**Değerlendirme** Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı. Bu çalışma, teknik ölçü bilgisinin tıp literatüründe nasıl düzenlendiğini gösterir.
-
-**Dayanak türü** GAS metni ve eser tanıklığı
-
-**Dayanak** GAS III, 272–273 — Ölçü ve tartıyı tıp açısından ele alan bir risale kaleme aldı.
-
-**Öncüller** Hekimlerin kullandığı ölçü ve tartı birimleri.
-
-**İhtiyat kaydı** Yazmayı istinsah eden kişi eserin müellifinden ayrılır.
-
-**Sonraki etki ve tanıklar** Ayasofya 3711’deki nüshayı İbnü’l-Baytâr istinsah etmiştir.
-
-**GAS atfı** GAS III, 272–273
 
 ## Haritalar ve belgeler
 

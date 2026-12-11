@@ -38,26 +38,6 @@ Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir.
 
 **Depremi yer bilimleri içinde ele almak**. Şifâ’da deprem, yeryüzünün içinden kaynaklanan değişimler arasında yer alır. (GAS VII, 301–303)
 
-### 27. Batlamyus modelindeki ekuant sorununa dair şüpheler — *Gezegen modelinde ekuant çemberinin kabulüne yöneltilen çekinceler* (`Astronomi`)
-
-Sezgin, Batlamyus gezegen modelindeki ekuant çemberinin kabulüne yönelik eleştirilerin tarihini anlatırken [[ebu-ubeyd-el-cuzecani|Ebû Ubeyd el-Cûzecânî]]'nin, yaşça büyük çağdaşı [[ibnul-heysem|İbnü'l-Heysem]]'den anlaşıldığı kadarıyla bağımsız olarak, ekuant çemberi kabul edildiğinde gezegen hareketlerinin yörüngede aynı olamayacağını belirttiğini kaydeder. Aynı bağlamda Ebû Ubeyd'in bildirdiğine göre [[ibn-sina|İbn Sînâ]] da bu konudaki şüphelerini ortaya koymuştur (GAS VI, 33). Ebû Ubeyd'e ayrılan maddede, Kitâbü Keyfiyyeti'l-eflâk'ında ekuantı modelin içine alan Batlamyus tasarısındaki yanlışı geometrik olarak delillendirdiği ve ekuantın gezegen modelinden tamamen çıkarılması gerektiğini savunduğu anlatılır; ardından hocası İbn Sînâ'nın da ekuantla bağlantılı bir sorunu fark ettiğini bildirdiği eklenir (GAS VI, 280–281). Dipnotta aktarılan Arapça pasajda İbn Sînâ, muaddilü'l-mesîr yani ekuantın nasıl açıklanacağı sorulduğunda fikrini yorduğunu, uzun uzun düşünerek keyfiyetini tasavvur ettiğini söyler ve soruyu soran kişiye de aynı yolla kendi içinden çıkarmasını önerir (GAS VI, 281, dn. 2). Böylece İbn Sînâ, Batlamyus modelinin kinematik temelini sorgulayan erken İslam astronomisi çizgisine, kendi çözümünü ortaya koymasa da, tanıklık edilen bir şüpheyle dahil edilir.
-
-- **Dayanak (Öğrencinin tanıklığı (Ebû Ubeyd el-Cûzecânî)):** Ebû Ubeyd el-Cûzecânî'nin Keyfiyyetü'l-eflâk'ı ve İbn Sînâ'ya atfedilen sözün dipnotta verilen Arapça aktarımı (Oxford, Bodl., Marsh. 713, vr. 293a); Kutbüddin eş-Şîrâzî'nin Ebû Ubeyd'in açıklamalarını istinsah etmesi.
-- **Öncüller:** Batlamyus modelindeki ekuant itirazı GAS'ta İbnü'l-Heysem'e de bağlanır; Ebû Ubeyd bu eleştiriyi ondan bağımsız geliştirmiş görünür. İbn Sînâ'nın şüphesi bu çizginin öğrenci tarafından aktarılan bir halkasıdır.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin Ebû Ubeyd'in bağımsızlığını 'anlaşıldığı kadarıyla' diye ifade eder. İbn Sînâ'nın şüphesi yalnızca Ebû Ubeyd'in bildirimine dayanır; İbn Sînâ'nın kendi önerdiği bir çözüm GAS'ta belirtilmiyor.
-- **Sonraki Etki:** Ebû Ubeyd'in denemesini Kutbüddin eş-Şîrâzî bilmiş, açıklamalarını kopyalamış ve Merkür'ün felekleri konusunda ona dayanmıştır (GAS VI, 281).
-- **GAS:** GAS VI, 33; VI, 280–281
-
-### 28. Ebü'l-Kâsim el-Kirmânî ile felsefe ve doğa felsefesi tartışması — *Gök cisimlerinin canlılığı ve birbirine bağlılığı üzerine soru-cevaplar* (`Doğa felsefesi`)
-
-Sezgin, Ebü'l-Kâsim el-Kirmânî'yi [[ibn-sina|İbn Sînâ]]'nın çağdaşı ve muhalifi olarak tanıtır ve onun İbn Sînâ ile felsefe ve doğa felsefesi konularında bir tartışmaya girdiğini bildirir (GAS VII, 193). el-Beyhakî'nin Tetimmetü Şivâni'l-hikme'sine (s. 32–33) dayanan anlatıma göre tartışma alışılmadık bir sertliğe ulaşmış; İbn Sînâ hasmını mantık eksikliğiyle suçlamış, hasmı da onu yanılgılara ve yanlış çıkarımlara sahip olmakla itham etmiştir. Sezgin, tarafların soru ve yanıtlarının İbn Sînâ'nın yazıları içinde günümüze ulaştığını belirtir. Ebü'l-Kâsim'in sorularından biri, Güneş'in, Ay'ın ve diğer gezegenlerin canlı olup olmadıklarını, herhangi bir şey aracılığıyla birbirine bağlı olup olmadıklarını ya da hiçbir bağlantı olmaksızın mı hareket ettiklerini açığa kavuşturmaya yöneliktir (GAS VII, 193). Bu kayıt, İbn Sînâ'nın gök cisimlerinin doğasına ilişkin soruları yanıtlayan bir polemik muhatabı olduğunu ve bu yazışmanın metinlerinin onun yazıları arasında saklandığını gösterir.
-
-- **Dayanak (Sezgin'in değerlendirmesi / Beyhakî aktarımı):** el-Beyhakî, Tetimmetü Şivâni'l-hikme, s. 32–33; İbn Sînâ'nın yazıları içinde korunan soru ve yanıtlar.
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin soru-cevap metinlerinin içeriğini ayrıntılı çözümlemez; yalnızca Ebü'l-Kâsim'in sorularından birini örnek verir. İbn Sînâ'nın verdiği yanıtların kapsamı GAS'ta açıklanmıyor.
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS VII, 193
-
 ## 5. Biyografi
 
 İbn Sînâ’nın Buhara’daki öğrenimi, hocalarının biyografilerinden izlenebilir. Sezgin’e göre Nâtilî ona on altı yaşına kadar mantık, geometri, astronomi ve felsefe öğretti. Aynı şehirde yaşlı hekim Ebû Mansûr el-Kumrî’nin derslerine katıldı. [[ebu-sehl-el-mesihi|Ebû Sehl el-Mesîhî]] maddesi de onu Mesîhî’nin öğrencileri arasında sayar. İki hekimin Mâzenderân’a doğru yolculuğu ve Mesîhî’nin yolda ölümü, Sezgin’in bu hoca hakkındaki kaynaklardan aktardığı bir anlatıdır (GAS III, 314–315, 318–319, 325–327).
@@ -505,6 +485,26 @@ Kapsam denetiminde aynı probleme ilişkin metinler birlikte okundu. Aşağıdak
 **Tabiat araştırmaları, astroloji eleştirisi ve yazışmalar** — 17, 18, 19, 20, 27, 28, 29.
 
 **Şiir ve edebiyat** — 25, 26.
+
+### 27. Batlamyus modelindeki ekuant sorununa dair şüpheler — *Gezegen modelinde ekuant çemberinin kabulüne yöneltilen çekinceler* (`Astronomi`)
+
+Sezgin, Batlamyus gezegen modelindeki ekuant çemberinin kabulüne yönelik eleştirilerin tarihini anlatırken [[ebu-ubeyd-el-cuzecani|Ebû Ubeyd el-Cûzecânî]]'nin, yaşça büyük çağdaşı [[ibnul-heysem|İbnü'l-Heysem]]'den anlaşıldığı kadarıyla bağımsız olarak, ekuant çemberi kabul edildiğinde gezegen hareketlerinin yörüngede aynı olamayacağını belirttiğini kaydeder. Aynı bağlamda Ebû Ubeyd'in bildirdiğine göre [[ibn-sina|İbn Sînâ]] da bu konudaki şüphelerini ortaya koymuştur (GAS VI, 33). Ebû Ubeyd'e ayrılan maddede, Kitâbü Keyfiyyeti'l-eflâk'ında ekuantı modelin içine alan Batlamyus tasarısındaki yanlışı geometrik olarak delillendirdiği ve ekuantın gezegen modelinden tamamen çıkarılması gerektiğini savunduğu anlatılır; ardından hocası İbn Sînâ'nın da ekuantla bağlantılı bir sorunu fark ettiğini bildirdiği eklenir (GAS VI, 280–281). Dipnotta aktarılan Arapça pasajda İbn Sînâ, muaddilü'l-mesîr yani ekuantın nasıl açıklanacağı sorulduğunda fikrini yorduğunu, uzun uzun düşünerek keyfiyetini tasavvur ettiğini söyler ve soruyu soran kişiye de aynı yolla kendi içinden çıkarmasını önerir (GAS VI, 281, dn. 2). Böylece İbn Sînâ, Batlamyus modelinin kinematik temelini sorgulayan erken İslam astronomisi çizgisine, kendi çözümünü ortaya koymasa da, tanıklık edilen bir şüpheyle dahil edilir.
+
+- **Dayanak (Öğrencinin tanıklığı (Ebû Ubeyd el-Cûzecânî)):** Ebû Ubeyd el-Cûzecânî'nin Keyfiyyetü'l-eflâk'ı ve İbn Sînâ'ya atfedilen sözün dipnotta verilen Arapça aktarımı (Oxford, Bodl., Marsh. 713, vr. 293a); Kutbüddin eş-Şîrâzî'nin Ebû Ubeyd'in açıklamalarını istinsah etmesi.
+- **Öncüller:** Batlamyus modelindeki ekuant itirazı GAS'ta İbnü'l-Heysem'e de bağlanır; Ebû Ubeyd bu eleştiriyi ondan bağımsız geliştirmiş görünür. İbn Sînâ'nın şüphesi bu çizginin öğrenci tarafından aktarılan bir halkasıdır.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin Ebû Ubeyd'in bağımsızlığını 'anlaşıldığı kadarıyla' diye ifade eder. İbn Sînâ'nın şüphesi yalnızca Ebû Ubeyd'in bildirimine dayanır; İbn Sînâ'nın kendi önerdiği bir çözüm GAS'ta belirtilmiyor.
+- **Sonraki Etki:** Ebû Ubeyd'in denemesini Kutbüddin eş-Şîrâzî bilmiş, açıklamalarını kopyalamış ve Merkür'ün felekleri konusunda ona dayanmıştır (GAS VI, 281).
+- **GAS:** GAS VI, 33; VI, 280–281
+
+### 28. Ebü'l-Kâsim el-Kirmânî ile felsefe ve doğa felsefesi tartışması — *Gök cisimlerinin canlılığı ve birbirine bağlılığı üzerine soru-cevaplar* (`Doğa felsefesi`)
+
+Sezgin, Ebü'l-Kâsim el-Kirmânî'yi [[ibn-sina|İbn Sînâ]]'nın çağdaşı ve muhalifi olarak tanıtır ve onun İbn Sînâ ile felsefe ve doğa felsefesi konularında bir tartışmaya girdiğini bildirir (GAS VII, 193). el-Beyhakî'nin Tetimmetü Şivâni'l-hikme'sine (s. 32–33) dayanan anlatıma göre tartışma alışılmadık bir sertliğe ulaşmış; İbn Sînâ hasmını mantık eksikliğiyle suçlamış, hasmı da onu yanılgılara ve yanlış çıkarımlara sahip olmakla itham etmiştir. Sezgin, tarafların soru ve yanıtlarının İbn Sînâ'nın yazıları içinde günümüze ulaştığını belirtir. Ebü'l-Kâsim'in sorularından biri, Güneş'in, Ay'ın ve diğer gezegenlerin canlı olup olmadıklarını, herhangi bir şey aracılığıyla birbirine bağlı olup olmadıklarını ya da hiçbir bağlantı olmaksızın mı hareket ettiklerini açığa kavuşturmaya yöneliktir (GAS VII, 193). Bu kayıt, İbn Sînâ'nın gök cisimlerinin doğasına ilişkin soruları yanıtlayan bir polemik muhatabı olduğunu ve bu yazışmanın metinlerinin onun yazıları arasında saklandığını gösterir.
+
+- **Dayanak (Sezgin'in değerlendirmesi / Beyhakî aktarımı):** el-Beyhakî, Tetimmetü Şivâni'l-hikme, s. 32–33; İbn Sînâ'nın yazıları içinde korunan soru ve yanıtlar.
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin soru-cevap metinlerinin içeriğini ayrıntılı çözümlemez; yalnızca Ebü'l-Kâsim'in sorularından birini örnek verir. İbn Sînâ'nın verdiği yanıtların kapsamı GAS'ta açıklanmıyor.
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS VII, 193
 
 ## 8. Kuramsal Kopuş Tablosu
 

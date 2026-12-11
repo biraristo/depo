@@ -59,46 +59,6 @@
 - **Astronomi ve Astroloji Tarihine Dair Kaynak Değeri** [Tenbîh 214–227 ve diğer eserler]: Astronomi tarihine dair geniş bilgi aktarır; astronomiyi iki bölüme ayırır ve yıldız yorumculuğunu kuramsal astrolojiden ayırır. (GAS VI, 198–203)
 - **Sezgin'in K. el-‘Acâ'ib Değerlendirmesi** [I, 334'ten XV, 43–51'e]: Sezgin kendi eski görüşünü yazmaların incelenmesi ışığında değiştirir ve eseri Mes‘ûdî'nin K. el-‘Acâ'ib'inin özeti sayar. (GAS I, 334; XV, 43–51)
 
-### 27. Erken Dönem Kaynak Kitaplarının Kullanımı ve Güvenilirlik Notları — *Neseb, haber ve kale literatüründen aktarım* (`Tarih Yazımı / Kaynak Tenkidi`)
-
-Sezgin, el-Mes‘ûdî'nin eserlerinde, kendisinden önceki yazılı malzemeden doğrudan yararlandığını ve bazı kitapların bugün yalnızca onun aracılığıyla tanındığını gösterir. Mes‘ûdî, Yeremya'nın gizli kâtibi Barûh b. Nâriyyâ'ya nispet edilen çok eski bir neseb kitabını okumuştur (GAS I, 245–246). Uzun ömürlülerin arasında sayılan ‘Abîd b. Şeriyye'nin kitabından bazı parçalar almış, kitabın dolaşımda olduğunu, ancak bazı kişilerin onu uydurma saydığını da kaydetmiştir (Mürûc IV, 89; GAS I, 259). Böylece kaynağın sahihliği konusundaki tartışmayı okuyucuya da aktarmıştır. Kalelere dair Aḫbâru'l-kılâ' adlı eser, Mürûc II, 70'e göre Mir'âtü'z-zamân'ın kaynaklarından biridir (GAS I, 314). Edebiyat tarihine dair bilgiler içeren K. el-Aḫbâr'dan Mürûc V ve VI'da çok sayıda yerde alıntı yapılır (GAS I, 312); Sezgin sonradan, Nevfelî'nin bu kitabını Mes‘ûdî'nin Aḥmed b. ‘Ubeydullâh b. ‘Ammâr'ın rivayetiyle kullandığını, şairler kitabını ise rivayet hakkı olmadan ‘zekera' terimiyle andığını belirtir (Mürûc VI, 36 vd.; GAS XVI, 194). el-‘Utbî'nin kitabının da Mürûc'daki alıntıların büyük kısmına kaynaklık ettiği düşünülmektedir (GAS XVI, 316–317).
-
-- **Dayanak (İktibas):** Mürûc II, 70; IV, 89; V ve VI'daki alıntılar; Sezgin'in kaynak tahlilleri (GAS I, 245–246, 259, 312, 314; XVI, 194, 316–317).
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin, el-‘Utbî'nin kitabının Mürûc'daki alıntıların çoğuna kaynaklık ettiğini 'muhtemelen' diyerek belirtir; K. el-Aḫbâr'ın sahibi konusunda da önceki tahminini sonradan düzeltmiştir (GAS XVI, 194, 317).
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS I, 245–246, 259, 312, 314; XVI, 194, 316–317
-
-### 28. Kayıp Edebî Eserlerin ve Şiirlerin Mürûc'da Korunması — *Başlık, parça ve tarif yoluyla aktarım* (`Edebiyat Tarihi / Filoloji`)
-
-Sezgin, günümüze ulaşmayan bazı edebî eserlerin varlığının ve içeriğinin Mes‘ûdî'nin Mürûcü'z-zeheb'i sayesinde bilindiğini birçok maddede kaydeder. Nâşi'nin Ḫalîl b. Aḥmed'in aruz ilmine yönelttiği, başlığı rivayet edilmeyen reddiye Mürûc VII, 88'de tarif edilmiştir ve bugün kayıptır; yine Mürûc VII, 89'a dayanılarak mezhepleri taraftarlarının fikirleri üzerinden anlatan eğitici bir şiirden söz edilir (GAS II, 565; XVI, 40). Mes‘ûdî'ye göre (Mürûc I, 19) K. Aḫbâr el-herc ve'l-merc fî aḫbâri'l-Müsta‘în ve'l-Mu‘tez adlı kitabın başka bir adı K. el-Herc ve'l-aḥdâs'tır (GAS XVI, 234). Mürûc I, 18, el-Müberred'in K. el-Kâmil'ini çürütmek için kaleme alınmış bir eserin varlığını bildirir (GAS XVII, 166). Bazı şairlerin kayıp dîvânlarından parçalar Mes‘ûdî'de korunmuştur (GAS II, 527); bir at yarışını anlatan 43 beyitlik bir tasvir de Mürûc VIII, 367–371'de yer alır (GAS II, 631).
-
-- **Dayanak (İktibas):** Mürûc I, 18–19; VII, 88–89; VIII, 367–371 ve Sezgin'in ilgili biyografi maddelerindeki atıfları (GAS II, 527, 565, 631; XVI, 40, 234; XVII, 166).
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin, söz konusu eserlerin çoğunun günümüze ulaşmadığını belirtir; Nâşi'nin reddiyesinin başlığı rivayet edilmemiştir (GAS II, 565; XVI, 40).
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS II, 527, 565, 631; XVI, 40, 234; XVII, 166
-
-### 29. Edebî ve Tarihî Eleştiri: Medâ'inî–Câhiz Mukayesesi ve Yazar Değerlendirmeleri — *Üslup ve yöntem üzerine hükümler* (`Edebî Eleştiri / Tarih Yazımı`)
-
-Mes‘ûdî, Mürûc VIII, 33–34'te [[el-medaini|el-Medâ'inî]] ile [[el-cahiz|el-Câhiz]]'ı karşılaştırır: el-Medâ'inî'nin olayları olduğu gibi anlatmasını kendine özgü bulur; el-Câhiz'in açıklamalarının ise okuyucunun içini aydınlattığını söyler (GAS XVII, 87). Aynı türden hükümler başka yazarlar için de verilir. es-Sûlî'nin K. el-Evrâk adlı eseri intihal şüphesine konu olmuşken Mes‘ûdî onu fazlasıyla över (Mürûc I, 16–17; GAS I, 330). Mürûc VII, 237–238'e göre kâtip şair İbrâhîm, kâtip şairlerin en yeteneklisidir (GAS II, 579). Mes‘ûdî, Mürûc I, 10'a dayanarak İbnü'l-Mukaffa‘ın tarih kitapları yazdığını da bildirir; Sezgin bunların yalnızca tercümelere dayanmak zorunda olmadığını ekler (GAS XVII, 13). Bu değerlendirmeler, el-Mes‘ûdî'nin kendisinden önceki yazarları yöntem ve üslup bakımından tasnif eden bir edebiyat tarihçisi olarak da çalıştığını gösterir. Bu tür notlar, Sezgin'in kayıp eserleri ve yazarları tanıtırken Mes‘ûdî'yi çoğunlukla ilk elden tanık olarak kullanmasının da bir yönünü oluşturur; Mes‘ûdî'nin hükümleri, Medâ'inî ve Câhiz gibi yazarların sonraki edebiyat tarihi yazımında nasıl algılandığına dair erken bir gösterge sayılabilir (GAS XVII, 87).
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Mürûc I, 10, 16–17; VII, 237–238; VIII, 33–34 (GAS XVII, 13, 87; I, 330; II, 579).
-- **Öncüller:** Karşılaştırdığı yazarlar el-Medâ'inî ve el-Câhiz'dir (GAS XVII, 87).
-- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS I, 330; II, 579; XVII, 13, 87
-
-### 30. Sonraki Coğrafya, Acâ'ib ve Kozmografya Literatürüne Kaynaklık — *Mürûc, Tenbîh ve K. el-‘Acâ'ib'in iktibas edilmesi* (`Coğrafya Tarihi / Etki`)
-
-Sezgin, el-Mes‘ûdî'nin eserlerinin sonraki yüzyıllarda çok sayıda coğrafya ve kozmografya kitabında doğrudan veya dolaylı kaynak olarak kullanıldığını kaydeder. el-İdrîsî, kaynaklarını sayarken ilk sıraya el-Mes‘ûdî'nin K. el-‘Acâ'ib'ini koyar (GAS XIII, 322). Şeyhu'r-Rabve (ed-Dımaşkî) Nuhbetü'd-dehr'inde, en-Nüveyrî ise Mürûcü'z-zeheb'den sık sık iktibas yapar; Câmi‘u'l-fünûn'un kaynakları arasında da el-Mes‘ûdî'nin K. el-‘Acâ'ib'i bulunur (GAS XV, 70–71, 74–76). Celâleddin el-Maḥallî, Nil'in mecrasına dair kaleme aldığı kitapçıkta el-Mes‘ûdî'yi iktibas eder (GAS XIV, 498). Mürûc, III. Murad'a ithaf edilen bir coğrafya eserinin kaynakları arasındadır (GAS XIV, 311); XIV, 267'de tanıtılan bir eserin kaynakları arasında Mürûc, Tenbîh ve ‘Unvânü'l-me‘ârif sayılır. Binbir Gece'nin anonim yazarlarının kullandığı coğrafi kaynaklar arasında da Mürûc yer alır (GAS XVII, 249). Bu kayıtlar, el-Mes‘ûdî'nin sözünü ettiği malzemenin yalnızca kendi çağında okunmakla kalmayıp sonraki yüzyıllarda da farklı türlerdeki derleme eserlerin ortak bilgi havuzuna girdiğini ortaya koyar (GAS XV, 74–76; XVII, 249).
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Sezgin'in sonraki coğrafyacıların kaynaklarına dair tespitleri (GAS XIII, 322; XIV, 267, 311, 498; XV, 70–71, 74–76; XVII, 249).
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin bazı eserlerde iktibasın doğrudan mı dolaylı mı olduğunu belirtmez; Câmi‘u'l-fünûn ve XV, 76'daki eserin müellifi bu kayıtlardan çıkarılamamaktadır.
-- **Sonraki Etki:** Mes‘ûdî'nin bilgileri İdrîsî'den Şeyhu'r-Rabve ve en-Nüveyrî'ye, Maḥallî'den Binbir Gece'nin coğrafi malzemesine kadar uzanan bir çizgide aktarılmıştır (GAS XIII, 322; XIV, 498; XV, 70–76; XVII, 249).
-- **GAS:** GAS XIII, 322; XIV, 267, 311, 498; XV, 70–71, 74–76; XVII, 249
-
 ## 5. Biyografi
 Ebü’l-Hasen ‘Alî b. el-Hüseyn b. ‘Alî el-Mes‘ûdî, Sezgin'e göre muhtemelen Bağdat'ta doğmuştur; ailesi, sahâbeden ‘Abdullâh b. Mes‘ûd'un soyundan gelen bir aileyle bağlantılandırılır. Hayatı hakkında çok az bilgi vardır (GAS I, 332; XIV, 207). GAS doğum yılını vermez.
 
@@ -355,6 +315,46 @@ X, 330'a göre Nil'in doğuya doğru giden ve Hint Okyanusu'na akan bir kolu var
 - **Sezgin'in İhtiyat Kaydı:** GAS bu bilgiyi doğru ya da yanlış diye değerlendirmez; yalnızca kaynakları sıralar.
 - **Sonraki Etkisi:** GAS'ta belirtilmiyor.
 - **GAS Atfı:** GAS X, 330
+
+### 27. Erken Dönem Kaynak Kitaplarının Kullanımı ve Güvenilirlik Notları — *Neseb, haber ve kale literatüründen aktarım* (`Tarih Yazımı / Kaynak Tenkidi`)
+
+Sezgin, el-Mes‘ûdî'nin eserlerinde, kendisinden önceki yazılı malzemeden doğrudan yararlandığını ve bazı kitapların bugün yalnızca onun aracılığıyla tanındığını gösterir. Mes‘ûdî, Yeremya'nın gizli kâtibi Barûh b. Nâriyyâ'ya nispet edilen çok eski bir neseb kitabını okumuştur (GAS I, 245–246). Uzun ömürlülerin arasında sayılan ‘Abîd b. Şeriyye'nin kitabından bazı parçalar almış, kitabın dolaşımda olduğunu, ancak bazı kişilerin onu uydurma saydığını da kaydetmiştir (Mürûc IV, 89; GAS I, 259). Böylece kaynağın sahihliği konusundaki tartışmayı okuyucuya da aktarmıştır. Kalelere dair Aḫbâru'l-kılâ' adlı eser, Mürûc II, 70'e göre Mir'âtü'z-zamân'ın kaynaklarından biridir (GAS I, 314). Edebiyat tarihine dair bilgiler içeren K. el-Aḫbâr'dan Mürûc V ve VI'da çok sayıda yerde alıntı yapılır (GAS I, 312); Sezgin sonradan, Nevfelî'nin bu kitabını Mes‘ûdî'nin Aḥmed b. ‘Ubeydullâh b. ‘Ammâr'ın rivayetiyle kullandığını, şairler kitabını ise rivayet hakkı olmadan ‘zekera' terimiyle andığını belirtir (Mürûc VI, 36 vd.; GAS XVI, 194). el-‘Utbî'nin kitabının da Mürûc'daki alıntıların büyük kısmına kaynaklık ettiği düşünülmektedir (GAS XVI, 316–317).
+
+- **Dayanak (İktibas):** Mürûc II, 70; IV, 89; V ve VI'daki alıntılar; Sezgin'in kaynak tahlilleri (GAS I, 245–246, 259, 312, 314; XVI, 194, 316–317).
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin, el-‘Utbî'nin kitabının Mürûc'daki alıntıların çoğuna kaynaklık ettiğini 'muhtemelen' diyerek belirtir; K. el-Aḫbâr'ın sahibi konusunda da önceki tahminini sonradan düzeltmiştir (GAS XVI, 194, 317).
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS I, 245–246, 259, 312, 314; XVI, 194, 316–317
+
+### 28. Kayıp Edebî Eserlerin ve Şiirlerin Mürûc'da Korunması — *Başlık, parça ve tarif yoluyla aktarım* (`Edebiyat Tarihi / Filoloji`)
+
+Sezgin, günümüze ulaşmayan bazı edebî eserlerin varlığının ve içeriğinin Mes‘ûdî'nin Mürûcü'z-zeheb'i sayesinde bilindiğini birçok maddede kaydeder. Nâşi'nin Ḫalîl b. Aḥmed'in aruz ilmine yönelttiği, başlığı rivayet edilmeyen reddiye Mürûc VII, 88'de tarif edilmiştir ve bugün kayıptır; yine Mürûc VII, 89'a dayanılarak mezhepleri taraftarlarının fikirleri üzerinden anlatan eğitici bir şiirden söz edilir (GAS II, 565; XVI, 40). Mes‘ûdî'ye göre (Mürûc I, 19) K. Aḫbâr el-herc ve'l-merc fî aḫbâri'l-Müsta‘în ve'l-Mu‘tez adlı kitabın başka bir adı K. el-Herc ve'l-aḥdâs'tır (GAS XVI, 234). Mürûc I, 18, el-Müberred'in K. el-Kâmil'ini çürütmek için kaleme alınmış bir eserin varlığını bildirir (GAS XVII, 166). Bazı şairlerin kayıp dîvânlarından parçalar Mes‘ûdî'de korunmuştur (GAS II, 527); bir at yarışını anlatan 43 beyitlik bir tasvir de Mürûc VIII, 367–371'de yer alır (GAS II, 631).
+
+- **Dayanak (İktibas):** Mürûc I, 18–19; VII, 88–89; VIII, 367–371 ve Sezgin'in ilgili biyografi maddelerindeki atıfları (GAS II, 527, 565, 631; XVI, 40, 234; XVII, 166).
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin, söz konusu eserlerin çoğunun günümüze ulaşmadığını belirtir; Nâşi'nin reddiyesinin başlığı rivayet edilmemiştir (GAS II, 565; XVI, 40).
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS II, 527, 565, 631; XVI, 40, 234; XVII, 166
+
+### 29. Edebî ve Tarihî Eleştiri: Medâ'inî–Câhiz Mukayesesi ve Yazar Değerlendirmeleri — *Üslup ve yöntem üzerine hükümler* (`Edebî Eleştiri / Tarih Yazımı`)
+
+Mes‘ûdî, Mürûc VIII, 33–34'te [[el-medaini|el-Medâ'inî]] ile [[el-cahiz|el-Câhiz]]'ı karşılaştırır: el-Medâ'inî'nin olayları olduğu gibi anlatmasını kendine özgü bulur; el-Câhiz'in açıklamalarının ise okuyucunun içini aydınlattığını söyler (GAS XVII, 87). Aynı türden hükümler başka yazarlar için de verilir. es-Sûlî'nin K. el-Evrâk adlı eseri intihal şüphesine konu olmuşken Mes‘ûdî onu fazlasıyla över (Mürûc I, 16–17; GAS I, 330). Mürûc VII, 237–238'e göre kâtip şair İbrâhîm, kâtip şairlerin en yeteneklisidir (GAS II, 579). Mes‘ûdî, Mürûc I, 10'a dayanarak İbnü'l-Mukaffa‘ın tarih kitapları yazdığını da bildirir; Sezgin bunların yalnızca tercümelere dayanmak zorunda olmadığını ekler (GAS XVII, 13). Bu değerlendirmeler, el-Mes‘ûdî'nin kendisinden önceki yazarları yöntem ve üslup bakımından tasnif eden bir edebiyat tarihçisi olarak da çalıştığını gösterir. Bu tür notlar, Sezgin'in kayıp eserleri ve yazarları tanıtırken Mes‘ûdî'yi çoğunlukla ilk elden tanık olarak kullanmasının da bir yönünü oluşturur; Mes‘ûdî'nin hükümleri, Medâ'inî ve Câhiz gibi yazarların sonraki edebiyat tarihi yazımında nasıl algılandığına dair erken bir gösterge sayılabilir (GAS XVII, 87).
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Mürûc I, 10, 16–17; VII, 237–238; VIII, 33–34 (GAS XVII, 13, 87; I, 330; II, 579).
+- **Öncüller:** Karşılaştırdığı yazarlar el-Medâ'inî ve el-Câhiz'dir (GAS XVII, 87).
+- **Sezgin'in İhtiyat Kaydı:** GAS'ta belirtilmiyor.
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS I, 330; II, 579; XVII, 13, 87
+
+### 30. Sonraki Coğrafya, Acâ'ib ve Kozmografya Literatürüne Kaynaklık — *Mürûc, Tenbîh ve K. el-‘Acâ'ib'in iktibas edilmesi* (`Coğrafya Tarihi / Etki`)
+
+Sezgin, el-Mes‘ûdî'nin eserlerinin sonraki yüzyıllarda çok sayıda coğrafya ve kozmografya kitabında doğrudan veya dolaylı kaynak olarak kullanıldığını kaydeder. el-İdrîsî, kaynaklarını sayarken ilk sıraya el-Mes‘ûdî'nin K. el-‘Acâ'ib'ini koyar (GAS XIII, 322). Şeyhu'r-Rabve (ed-Dımaşkî) Nuhbetü'd-dehr'inde, en-Nüveyrî ise Mürûcü'z-zeheb'den sık sık iktibas yapar; Câmi‘u'l-fünûn'un kaynakları arasında da el-Mes‘ûdî'nin K. el-‘Acâ'ib'i bulunur (GAS XV, 70–71, 74–76). Celâleddin el-Maḥallî, Nil'in mecrasına dair kaleme aldığı kitapçıkta el-Mes‘ûdî'yi iktibas eder (GAS XIV, 498). Mürûc, III. Murad'a ithaf edilen bir coğrafya eserinin kaynakları arasındadır (GAS XIV, 311); XIV, 267'de tanıtılan bir eserin kaynakları arasında Mürûc, Tenbîh ve ‘Unvânü'l-me‘ârif sayılır. Binbir Gece'nin anonim yazarlarının kullandığı coğrafi kaynaklar arasında da Mürûc yer alır (GAS XVII, 249). Bu kayıtlar, el-Mes‘ûdî'nin sözünü ettiği malzemenin yalnızca kendi çağında okunmakla kalmayıp sonraki yüzyıllarda da farklı türlerdeki derleme eserlerin ortak bilgi havuzuna girdiğini ortaya koyar (GAS XV, 74–76; XVII, 249).
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Sezgin'in sonraki coğrafyacıların kaynaklarına dair tespitleri (GAS XIII, 322; XIV, 267, 311, 498; XV, 70–71, 74–76; XVII, 249).
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin bazı eserlerde iktibasın doğrudan mı dolaylı mı olduğunu belirtmez; Câmi‘u'l-fünûn ve XV, 76'daki eserin müellifi bu kayıtlardan çıkarılamamaktadır.
+- **Sonraki Etki:** Mes‘ûdî'nin bilgileri İdrîsî'den Şeyhu'r-Rabve ve en-Nüveyrî'ye, Maḥallî'den Binbir Gece'nin coğrafi malzemesine kadar uzanan bir çizgide aktarılmıştır (GAS XIII, 322; XIV, 498; XV, 70–76; XVII, 249).
+- **GAS:** GAS XIII, 322; XIV, 267, 311, 498; XV, 70–71, 74–76; XVII, 249
 
 ## 8. Kuramsal Kopuş Tablosu
 - **konu:** Marinos ve Batlamyus coğrafyalarının değeri | **oncul:** Marinos: iklimlerin boyutları stadion cinsinden; Batlamyus: enlem ve boylamlı Ökümen kitabı | **katki:** Me'mûn Coğrafyası'nı öncüllerinden daha iyi sayar; Batlamyus'un koordinatlarını kısmen anlaşılmaz kısmen yanlış bulur | **modern:** Sezgin, X, 30–31, 46–48 | **gas:** GAS X, 30–31, 46–48

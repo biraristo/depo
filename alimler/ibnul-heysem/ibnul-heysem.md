@@ -39,16 +39,6 @@ Kaynak Fuat Sezgin’in Arap-İslam Bilimler Tarihi’nin I–XVII. ciltleridir.
 
 **Ay ışığı ve tutulma görüntüsü**. Ay’ın yaydığı ışık hakkındaki fizikçi ve astronom görüşlerini karşılaştırdı. (GAS VI, 253–258)
 
-### 37. Hey’etü’l-âlem ve cisimsel küre tasavvurunun Latin Batı’ya aktarımı — *Kastilya ve Latin astronomisinde alım* (`Astronomi`)
-
-İbnü’l-Heysem’in gezegen kürelerini cisimsel kabuklar olarak tasarlayan Hey’etü’l-âlem’i, Sezgin’in aktardığına göre, Batlamyus’un Hypothesis’indeki küre kuramını Arap astronomisine kazandıran çalışmalardan biridir; bu sayede gök hareketlerinin matematiksel modelinin yerine cisimsel küre kabuklarının konması gerekmiştir (GAS VI, 32–33). Eser, Kastilyalı X. Alfons’un tercüme ettirdiği yirmi kadar önemli Arapça eser arasında yer alır (GAS VI, 48). Albertus Magnus’un öğrencisi Bernard von Trilia, Batlamyus ve el-Bitrûcî sistemlerini tartışırken fizikçilerle matematikçilerin öğretileri arasında arabuluculuk eden üçüncü bir öğretiyi, yani eşmerkezli küreler içinde dışmerkezli taşıyıcı çemberler düzenini göz önünde tutar; Duhem’e göre burada kastedilen İbnü’l-Heysem’in gezegen modelidir (GAS VI, 49). Roger Bacon, Hey’etü’l-âlem’deki sabit küreler tasavvurunu kullanır (GAS VI, 50). Bernardus de Virduno ise İbnü’l-Heysem’in “ymaginatio modernorum” dediği sabit küreler fikrini temel alarak Paris’te Batlamyus’un dışmerkezli kürelerinin Fransiskanlar nezdindeki üstünlüğünü sağlamıştır (GAS VI, 50). Sezgin, Campanus’a atfedilen “Demonstrationes Campani super theoricas” metninin başka bir ad altında İbnü’l-Heysem’in katı kürelerine dayandığı yönündeki Duhem değerlendirmesini de aktarır (GAS VI, 53). Peurbach’ın Theoricae novae planetarum’unun birinci kitabı, Regiomontanus, Kopernik, Erasmus ve Reinhold tarafından kullanılmış olup Sâbit b. Kurre ve İbnü’l-Heysem gibi astronomların kuramlarını anlatır (GAS VI, 54).
-
-- **Dayanak (Sezgin’in değerlendirmesi):** Hey’etü’l-âlem’in Alfons çevirileri arasında sayılması; Bernard von Trilia, Roger Bacon ve Bernardus de Virduno’nun kullanımı ile Peurbach’ın birinci kitabı (GAS VI, 48–50, 54).
-- **Öncüller:** Batlamyus’un Hypothesis’indeki küre kuramı; [[ebu-cafer-el-hazin|Ebû Ca‘fer el-Hâzin]] ile birlikte bu kuram Arap astronomisine kazandırılmıştır (GAS VI, 32–33).
-- **Sezgin'in İhtiyat Kaydı:** Bernard von Trilia’nın kastettiği modelin İbnü’l-Heysem’inki olduğu Duhem’e dayanır; Campanus metninin kaynağı da Duhem’in değerlendirmesidir. Sezgin ayrıca 14. yüzyıldan itibaren aracı eserlerin gerçek kaynağı belirtmediğini ve Arap yazarların Almagest adıyla alıntılandığını kaydeder (GAS VI, 53–54).
-- **Sonraki Etki:** Fransiskanların Batlamyus lehine kararında ve Peurbach’ın Theoricae novae planetarum’u yoluyla Regiomontanus, Kopernik, Erasmus ve Reinhold’a uzanan geleneğe katkı sağlamıştır (GAS VI, 50, 54).
-- **GAS:** GAS VI, 32–33, 48–50, 53–54
-
 ## 5. Biyografi
 
 Basra’da yaklaşık 354/965’te doğdu. Sezgin onun memleketinde yüksek bir göreve getirildiğini bildirir. Mısır’a geçişi hakkındaki en tanınmış anlatıyı ise İbnü’l-Kıftî’ye dayanarak verir. Rivayete göre Nil’in taşkınlarını düzene sokabileceği haberi Fâtımî halifesi Hâkim’e ulaşınca Mısır’a çağrıldı. Nehrin yukarı kesimlerini ve ilk çağlayanları gördüğünde tasarısını gerçekleştiremeyeceği sonucuna vardı. Bu anlatı, bir su yapısının inşa edilmiş olduğunu göstermez (GAS V, 358).
@@ -656,6 +646,16 @@ Kapsam denetiminde aynı probleme ilişkin metinler birlikte okundu. Aşağıdak
 **Gök fiziği, gezegen modelleri ve astronomi tartışmaları** — 68, 71, 72, 73, 74, 76, 77, 80, 81, 82, 83, 85, 86, 87, 88, 90, 91, 92, 93, 94, 95.
 
 **Optik ve meteoroloji** — 70, 75, 96, 97, 98, 99.
+
+### 37. Hey’etü’l-âlem ve cisimsel küre tasavvurunun Latin Batı’ya aktarımı — *Kastilya ve Latin astronomisinde alım* (`Astronomi`)
+
+İbnü’l-Heysem’in gezegen kürelerini cisimsel kabuklar olarak tasarlayan Hey’etü’l-âlem’i, Sezgin’in aktardığına göre, Batlamyus’un Hypothesis’indeki küre kuramını Arap astronomisine kazandıran çalışmalardan biridir; bu sayede gök hareketlerinin matematiksel modelinin yerine cisimsel küre kabuklarının konması gerekmiştir (GAS VI, 32–33). Eser, Kastilyalı X. Alfons’un tercüme ettirdiği yirmi kadar önemli Arapça eser arasında yer alır (GAS VI, 48). Albertus Magnus’un öğrencisi Bernard von Trilia, Batlamyus ve el-Bitrûcî sistemlerini tartışırken fizikçilerle matematikçilerin öğretileri arasında arabuluculuk eden üçüncü bir öğretiyi, yani eşmerkezli küreler içinde dışmerkezli taşıyıcı çemberler düzenini göz önünde tutar; Duhem’e göre burada kastedilen İbnü’l-Heysem’in gezegen modelidir (GAS VI, 49). Roger Bacon, Hey’etü’l-âlem’deki sabit küreler tasavvurunu kullanır (GAS VI, 50). Bernardus de Virduno ise İbnü’l-Heysem’in “ymaginatio modernorum” dediği sabit küreler fikrini temel alarak Paris’te Batlamyus’un dışmerkezli kürelerinin Fransiskanlar nezdindeki üstünlüğünü sağlamıştır (GAS VI, 50). Sezgin, Campanus’a atfedilen “Demonstrationes Campani super theoricas” metninin başka bir ad altında İbnü’l-Heysem’in katı kürelerine dayandığı yönündeki Duhem değerlendirmesini de aktarır (GAS VI, 53). Peurbach’ın Theoricae novae planetarum’unun birinci kitabı, Regiomontanus, Kopernik, Erasmus ve Reinhold tarafından kullanılmış olup Sâbit b. Kurre ve İbnü’l-Heysem gibi astronomların kuramlarını anlatır (GAS VI, 54).
+
+- **Dayanak (Sezgin’in değerlendirmesi):** Hey’etü’l-âlem’in Alfons çevirileri arasında sayılması; Bernard von Trilia, Roger Bacon ve Bernardus de Virduno’nun kullanımı ile Peurbach’ın birinci kitabı (GAS VI, 48–50, 54).
+- **Öncüller:** Batlamyus’un Hypothesis’indeki küre kuramı; [[ebu-cafer-el-hazin|Ebû Ca‘fer el-Hâzin]] ile birlikte bu kuram Arap astronomisine kazandırılmıştır (GAS VI, 32–33).
+- **Sezgin'in İhtiyat Kaydı:** Bernard von Trilia’nın kastettiği modelin İbnü’l-Heysem’inki olduğu Duhem’e dayanır; Campanus metninin kaynağı da Duhem’in değerlendirmesidir. Sezgin ayrıca 14. yüzyıldan itibaren aracı eserlerin gerçek kaynağı belirtmediğini ve Arap yazarların Almagest adıyla alıntılandığını kaydeder (GAS VI, 53–54).
+- **Sonraki Etki:** Fransiskanların Batlamyus lehine kararında ve Peurbach’ın Theoricae novae planetarum’u yoluyla Regiomontanus, Kopernik, Erasmus ve Reinhold’a uzanan geleneğe katkı sağlamıştır (GAS VI, 50, 54).
+- **GAS:** GAS VI, 32–33, 48–50, 53–54
 
 ## 8. Kuramsal Kopuş Tablosu
 

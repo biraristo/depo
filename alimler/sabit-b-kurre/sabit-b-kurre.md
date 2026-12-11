@@ -44,66 +44,6 @@
 - **Ekinoks Devinimi & Güneş Apojesi** [66 Yılda 1° (55"/yıl)]: Güneş apojesinin burçlar kuşağına doğru hareketini keşfetti, ekinoks devinimini Batlamyus'un 100 yılda 1° değerinden 66 yılda 1°'ye düzeltti ve trepidasyon teorisini formüle etti. (GAS VI, 26–27, 50, 163–164, 168–169, 184; XI, 279)
 - **Pisagor Genelleştirmesi & Paraleller** [Tüm Üçgenler + Kinematik]: Pisagor teoremini her türlü üçgen için genelleştirdi (Wallis ve Clairaut'dan yüzyıllar önce) ve Öklid'in 5. postulasına kinematik kanıt getirdi. (GAS V, 39, 77, 98, 267–269, 271)
 
-### 11. Hipokrat Adlı Hekimler Üzerine Monografi: el-Bukrâtûn — *Tıp tarihi ve biyografik tasnif* (`Tıp Tarihi`)
-
-[[sabit-b-kurre|Sâbit b. Kurre]], Araplar'ın Yunanlar arasında Hipokrat adını taşıyan çok sayıda hekimin bulunduğunu bildiğini aktaran bağlamda, Hipokrat isimli hekimler üzerine el-Bukrâtûn adlı çok kısa bir monografi kaleme almıştır (GAS III, 24). Sezgin, bu eserin İbnü'n-Nedîm'in eserinde (s. 293-294) eksiksiz biçimde günümüze ulaştığını belirtir (GAS III, 24). Eser, aynı adı taşıyan hekimlerin birbirinden ayrılması gereken tıp tarihi sorununa Arapça literatürde ilk değinenlerden birinin Sâbit olduğunu gösterir; bu yönüyle onun yalnızca Galenos şârihi ve tercümanı değil, aynı zamanda Yunan tıbbının kişilerini tasnif eden bir tarihçi olduğuna da işaret eder. Aynı sayfada Hipokrat ile Pers Kralı Artaxerxes Longimanus arasındaki mektuplaşmaların, Galen'e izafe edilen yazılar yoluyla Araplar'ın erişimine açık olduğu kaydedilir; Sâbit'in monografisi bu birikimin yanında anılır (GAS III, 24). Monografinin ayrıntılı içeriği GAS'ta verilmemiştir; yukarıdaki bilgiler eserin hacmi, konusu ve günümüze eksiksiz ulaşmış olması ile sınırlıdır.
-
-- **Dayanak (Mevcut Yazma (İbnü'n-Nedîm'deki metin)):** İbnü'n-Nedîm, Fihrist, s. 293-294'te eksiksiz bulunan metin (GAS III, 24).
-- **Öncüller:** Yunan kaynaklarında Hipokrat adlı çok sayıda hekimin bulunduğu bilgisi Araplar'a ulaşmıştı; Sâbit bunu müstakil bir monografide ele almıştır (GAS III, 24).
-- **Sezgin'in İhtiyat Kaydı:** Sezgin eserin içeriğini tartışmaz; yalnızca çok kısa bir monografi olduğunu ve İbnü'n-Nedîm'de eksiksiz günümüze ulaştığını belirtir (GAS III, 24).
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS III, 24
-
-### 12. Aristoteles'in Metafizik'indeki Kanıtlama Tarzı Üzerine Telhîs ve el-Müşrika'daki Geometri Problemi — *Mantık ve bilim felsefesi* (`Felsefe ve Mantık`)
-
-Aristoteles'in kanıtlama anlayışına ilişkin Arapça literatür içinde [[sabit-b-kurre|Sâbit b. Kurre]], Aristoteles'in Metafizik adlı eserindeki kanıtlama tarzı üzerinde çalışmış ve bu konuda Makâle fî Telhîsi mâ etâ bihî Aristâtâlîs fî kitâbihî fîmâ ba‘de't-tabî‘a adlı bir makale yazmıştır (GAS V, 80). Başlıktaki ifadeler, Aristoteles'in bu kitapta ispat (burhân) kurallarına uygun olarak ileri sürdüklerinin ve bu kurallar dışında kalıp ikna (iknâ‘) düzeyinde işleyenlerin ayrılmasına yönelik bir inceleme olduğunu gösterir (GAS V, 80). Sezgin ayrıca Sâbit'in, Aristoteles'in dokuz problemini (mesâ'il) bir araya getirdiği el-Müşrika başlıklı makalesinde bir geometri probleminin (mes'ele hendesiyye) de ele alındığını kaydeder (GAS V, 80). Böylece Sâbit'in matematiksel yöntem bilincinin Aristoteles'in kanıtlama kuramına yönelik bir felsefî ilgiyle birleştiği anlaşılır. Sezgin bu kayıtları, Câbir'in Aristoteles kategorilerine dayanan tanım anlayışından sonra gelen bir gelişme olarak sunar (GAS V, 80).
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Makâle fî Telhîsi mâ etâ bihî Aristâtâlîs ... ve el-Müşrika (GAS V, 80).
-- **Öncüller:** Câbir'in Aristoteles kategorilerine dayanan tanım öğretisi ve el-Fârâbî'nin Öklid giriş şerhlerindeki tanım anlayışı aynı bağlamda anılır; Sâbit'in çalışması bunlardan sonra gelir (GAS V, 80).
-- **Sezgin'in İhtiyat Kaydı:** Sezgin Telhîs'in içeriğini ayrıntılandırmaz; makalenin nüshası ve ayrıntılı muhtevası GAS'ta belirtilmiyor (GAS V, 80).
-- **Sonraki Etki:** GAS V, 80'de aynı bağlamda Ebü'l-Fütûh Ahmed b. Muhammed b. es-Serî'nin (ö. 548/1153) Analytica şerhi anılır; Sâbit'in çalışmasının bu çizgiye etkisi GAS'ta belirtilmiyor.
-- **GAS:** GAS V, 80
-
-### 13. Theon'un Güneş ve Ay Tutulması Hesaplarındaki Hatalar Üzerine Makale — *Gözlem ve hesap eleştirisi* (`Astronomi`)
-
-[[sabit-b-kurre|Sâbit b. Kurre]], İskenderiyeli Theon'un güneş ve ay tutulmalarının hesaplanmasında yaptığı hatalar hakkında K. fîmâ ağfelehû Sâvûn fî hisâbi küsûfi'ş-şems ve'l-kamer adlı bir makale yazmıştır (GAS V, 184). Bu eser, Sâbit'in Yunan astronomi geleneğini yalnızca aktarmakla kalmayıp hesap yöntemleri bakımından eleştirel biçimde denetlediğini gösterir. Sezgin aynı bağlamda el-Bettânî'nin Theon'un tablolarını geniş kapsamlı kullandığını ve Sâbiîler Zîci'nde bu tabloları bazen Kânûnü Sâvîn, bazen el-Cedâvil başlığı altında andığını belirtir (GAS V, 184). Dolayısıyla Theon'un tabloları, Sâbit'in eleştirisinin hedefi olduğu kadar Arap astronomisinin sonraki kuşaklarının da başvurduğu bir kaynaktı. Eleştirinin hangi tutulma hesabındaki hatalara yönelik olduğu ve Sâbit'in önerdiği düzeltmeler bu pasajda aktarılmaz. Sezgin'in dipnotunda eser, Sâbit'in astronomi alanındaki eserleri arasında ayrıca kaydedilmiştir (GAS V, 184, dn. 2); bu kayıt, eserin adı ve konusu dışında ayrıntı vermez. Eserin Yunanca kaynaklara yönelik tenkitçi karakteri, Sâbit'in Batlamyus'un Mecisti'sini ıslah etme ve Yunan astronomisini denetleme çabasıyla uyumludur (GAS V, 184).
-
-- **Dayanak (Sezgin'in değerlendirmesi):** K. fîmâ ağfelehû Sâvûn fî hisâbi küsûfi'ş-şems ve'l-kamer (GAS V, 184, dn. 2).
-- **Öncüller:** Theon'un tabloları, Ptolemaios'un değerlerinden farklılık gösteren değerleriyle el-Bettânî tarafından da kullanılmıştır (GAS V, 184).
-- **Sezgin'in İhtiyat Kaydı:** Makalenin içeriği ve düzeltmelerin niteliği GAS'ta belirtilmiyor.
-- **Sonraki Etki:** el-Bettânî'nin Theon tablolarını kullanması, Theon'un hesaplarının sonraki Arap astronomisinde etkili olduğunu gösterir (GAS V, 184).
-- **GAS:** GAS V, 184
-
-### 14. Yahyâ b. Ebî Mansûr'un Zîci ile Batlamyus Zîci Arasındaki Farkların Nedeni Üzerine Cevap — *Zîc literatürü ve tablo karşılaştırması* (`Astronomi`)
-
-[[yahya-b-ebi-mansur|Yahyâ b. Ebî Mansûr]]'un Zîc'inde nümerik yöntemlere büyük yer ayırdığını belirten Sezgin, onun kendinden önceki hesapları denetlediği Mümtehan Zîci'ni zikreder; ardından [[sabit-b-kurre|Sâbit b. Kurre]]'nin, Yahyâ Zîci'nin Ptolemaios'unkinden sapma göstermesinin nedenleri hakkında Cevâb ‘an sebebi'l-hilâf beyne Zîci Batlamiyûs ve beyne'l-Mümtehan başlıklı bir yazı kaleme aldığını kaydeder (GAS V, 227; kaynak olarak Kıftî, Hukemâ', 120). Eser Sâbit'in, Ptolemaios tablolarıyla gözleme dayalı Mümtehan tabloları arasındaki farklılığı açıklamaya yönelik bir tablo karşılaştırması yaptığını gösterir. GAS VI, 137 bu yazıyı, Batlamyus'un kitabıyla olan ayrılıklar bağlamında yeniden anar ve İbn Yûnus'taki alıntıları ile el-Hâşimî'nin Ilelü'z-zîcât'ındaki ilgili yerleri gösterir (GAS VI, 137). Böylece yazının sonraki zîc yazarlarınca kullanıldığı anlaşılır. Sezgin, Yahyâ'nın günümüze ulaşan Zîc kitabının, onun kendisinden önceki hesaplamaları kontrol ettiği kitap olması gerektiğini ihtiyatla belirtir (GAS V, 227); Sâbit'in cevabı bu kontrol çalışmasının sonuçlarının Ptolemaios'a göre değerlendirilmesidir.
-
-- **Dayanak (Sezgin'in değerlendirmesi):** Kıftî, Hukemâ', 120 aracılığıyla anılan Cevâb ‘an sebebi'l-hilâf ... (GAS V, 227; VI, 137).
-- **Öncüller:** Yahyâ b. Ebî Mansûr'un Mümtehan Zîci, Ptolemaios'tan sapan değerleri nedeniyle Sâbit'in açıklama konusu olmuştur (GAS V, 227).
-- **Sezgin'in İhtiyat Kaydı:** Yazının ayrıntılı içeriği ve yazma nüshası GAS'ta belirtilmiyor.
-- **Sonraki Etki:** İbn Yûnus ve el-Hâşimî'de yazıdan alıntılar bulunur (GAS VI, 137).
-- **GAS:** GAS V, 227; VI, 137
-
-### 15. Öklid'in Orantı Tanımına Yönelik Eleştiri ve Orantı Kuramının Tartışılması — *Orantı kuramı* (`Matematik (Geometri)`)
-
-Öklid Elementler'in 5. kitabında anlatılan orantılar öğretisi Arap matematikçilerini meşgul etmiş, âlimlerin çoğu Öklid'in tanımının orantıların özünü ortaya koymadığı görüşüne varmıştır (GAS V, 100). Sezgin bu bağlamda ilk olarak el-Mâhânî'nin, [[sabit-b-kurre|Sâbit b. Kurre]]'nin tanıma getirdiği söylenen eleştiriden hareketle Eudoksos-Arşimet aksiyomundaki tanımın içeriğini önerme olarak kanıtladığını bildirir (GAS V, 100). Dolayısıyla Sâbit'in orantı tanımı üzerine bir eleştiri geliştirdiği, ancak bu eleştirinin doğrudan değil, el-Mâhânî'nin çalışması üzerinden bilindiği anlaşılır. Orantılar kuramı İbnü'l-Heysem ve ardından Ömer el-Hayyâm tarafından geliştirilmiştir; Hayyâm, orantılar için yeni bir kuram kurmayı başarmıştır (GAS V, 100). Böylece Sâbit'in eleştirisi, bu tartışma zincirinin ilk halkaları arasında görünür. Sezgin'in anlatımında eleştirinin kendisi değil, sonraki tartışmanın zinciri öne çıkar: Sâbit'ten el-Mâhânî'ye, oradan İbnü'l-Heysem'e ve Hayyâm'a uzanan bu zincir, orantılar öğretisinin Eudoksos öncesi duruma karşılık gelen bir tanımla yeniden kurulmasına yöneliktir (GAS V, 100).
-
-- **Dayanak (Sezgin'in değerlendirmesi):** el-Mâhânî'nin aktardığı eleştiri (GAS V, 100).
-- **Öncüller:** Arapça orantı tartışması 3./9. yüzyılda başlamış; el-Mâhânî, İbnü'l-Heysem ve Ömer el-Hayyâm zincirinde ilerlemiştir (GAS V, 100).
-- **Sezgin'in İhtiyat Kaydı:** Sezgin eleştirinin Sâbit'e ait olduğunu 'söylenen' diye aktarır; eleştirinin içeriği GAS'ta belirtilmiyor (GAS V, 100).
-- **Sonraki Etki:** Ömer el-Hayyâm orantılar için yeni bir kuram kurmuştur (GAS V, 100).
-- **GAS:** GAS V, 100
-
-### 16. Galenos'un İki Işık Kaynağının (Güneş ve Ay) Fiilleri Üzerine Yazdıklarını Derleyen Kitap — *Galenos'un astronomi ve doğa bilimi pasajlarının derlenmesi* (`Astronomi ve Tıp`)
-
-el-Mes‘ûdî'nin Tenbîh'ine (72-73) dayanarak Sezgin, [[sabit-b-kurre|Sâbit b. Kurre]] el-Harrânî'nin, Galenos'un kitaplarında iki ışık kaynağının, yani Güneş ile Ay'ın, bütün evrene yönelik fiilleri hakkında söylediklerini bir araya getirdiği bir kitap yazdığını kaydeder (GAS VI, 96, dn. 2). el-Mes‘ûdî bu bilgiyi oğlu Sinân b. Sâbit'ten öğrendiğini belirtir. Sezgin, son bölümün çevirisinde Wiedemann'ın Carra de Vaux'dan aldığı 'Oğlu Sinân b. Sâbit b. Kurre bana bu eseri verdi' ifadesinin yanlış olduğunu, kendi görüşüne göre ifadenin 'bunu bana ... bildirmiştir' olarak düzeltilmesi gerektiğini bildirir (GAS VI, 96, dn. 2). Bu çalışma Sâbit'in Galenos'un yalnız tıp değil, kozmoloji ve astronomiyle ilgili görüşlerini de derlediğini gösterir. Sezgin bu kaydı Sâbit'in oğlu Sinân'ın babasının eserlerinin aktarımındaki rolüne de işaret eden bir örnek olarak sunar (GAS VI, 96, dn. 2).
-
-- **Dayanak (İktibas):** el-Mes‘ûdî, Tenbîh, 72-73 (GAS VI, 96, dn. 2).
-- **Öncüller:** Galenos'un eserleri Sâbit'in derlemesinin kaynağıdır (GAS VI, 96).
-- **Sezgin'in İhtiyat Kaydı:** Sezgin Wiedemann/Carra de Vaux çevirisini düzeltir; eserin nüshası GAS'ta belirtilmiyor (GAS VI, 96, dn. 2).
-- **Sonraki Etki:** GAS'ta belirtilmiyor.
-- **GAS:** GAS VI, 96
-
 ## 5. Biyografi
 Ebü'l-Hasen Sâbit b. Kurre b. Zehrûn el-Harrânî, 221/836 yılında doğdu ve 288/901 yılında vefat etti (GAS III, 260, 378; V, 36, 105, 264; VI, 90, 163; VII, 151, 269). Nisbesi el-Harrânî'dir (GAS IV, 97; V, 105, 264; VI, 163; VII, 151; XIII, 204). Platon'a izafe edilen Tetralogie'nin Arapça yorumunda Sâbit b. Kurre el-Harrânî'nin anılması, P. Kraus'u bu tür metinlerin Bağdat'taki Harrânlılar çevresinde yaygın olduğu tahminine götürmüştür (GAS IV, 97). Bağdat'ta [[ishak-b-huneyn|İshâk b. Huneyn]] ile çağdaş olarak yaşamış ve ilmî faaliyetlerini burada yürütmüştür (GAS V, 88). İbn Ebî Usaybi‘a'nın (I, 216) aktardığına göre Bağdat'ta öğrendiği güneşle ilgili mükemmel gözlemler yapmıştır (GAS VI, 163 dp. 1).
 
@@ -208,6 +148,66 @@ Sâbit b. Kurre, çok sayıda temel Yunanca bilim eserini ilk kez Arapçaya terc
 - **Sezgin'in İhtiyat Kaydı:** Autolykos'un K. el-Küreti'l-müteharrike'sinin iki kez mi çevrilip el-Kindî ve Sâbit tarafından ayrı ayrı düzeltildiği yoksa İshâk b. Huneyn tercümesinin ikisi tarafından mı ıslah edildiği bilinmemektedir (GAS V, 82–83). Apollonius'un en-Nisbetü'l-mahdûde'sinin yalnızca ilk makalesini düzeltebilmiş, ikinci makaleyi uğraşlarına rağmen anlayamamıştır (GAS V, 144). Tunus 07166 Almagest yazmasındaki 'Huneyn b. İshâk' kaydı eski bir hatadır; gerçek mütercim İshâk b. Huneyn, musahhih Sâbit'tir (GAS VI, 89).
 - **Sonraki Etkisi:** İshâk–Sâbit Elementler ve Almagest redaksiyonları İslam dünyasında standart metin hâline gelmiş; Nasîrüddîn et-Tûsî'nin Tahrîr külliyatına temel oluşturmuştur (GAS V, 88, 96, 104, 116; VI, 89). Gerhard von Cremona, Tivolili Plato, Alfredus Anglicus, Kalonymus ben Kalonymus ve Jakob ben Machir bu metinleri Latince ve İbraniceye aktararak Batı bilim rönesansını beslemiştir (GAS IV, 314; V, 83, 116, 121, 131; VI, 95).
 - **GAS Atfı:** GAS III, 118; IV, 314; V, 36, 82–83, 88, 96, 104, 116, 121–122, 130–131, 134, 137–144, 155, 166, 175; VI, 89, 94–95, 163, 168; VII, 230; XIII, 204, 242
+
+### 11. Hipokrat Adlı Hekimler Üzerine Monografi: el-Bukrâtûn — *Tıp tarihi ve biyografik tasnif* (`Tıp Tarihi`)
+
+[[sabit-b-kurre|Sâbit b. Kurre]], Araplar'ın Yunanlar arasında Hipokrat adını taşıyan çok sayıda hekimin bulunduğunu bildiğini aktaran bağlamda, Hipokrat isimli hekimler üzerine el-Bukrâtûn adlı çok kısa bir monografi kaleme almıştır (GAS III, 24). Sezgin, bu eserin İbnü'n-Nedîm'in eserinde (s. 293-294) eksiksiz biçimde günümüze ulaştığını belirtir (GAS III, 24). Eser, aynı adı taşıyan hekimlerin birbirinden ayrılması gereken tıp tarihi sorununa Arapça literatürde ilk değinenlerden birinin Sâbit olduğunu gösterir; bu yönüyle onun yalnızca Galenos şârihi ve tercümanı değil, aynı zamanda Yunan tıbbının kişilerini tasnif eden bir tarihçi olduğuna da işaret eder. Aynı sayfada Hipokrat ile Pers Kralı Artaxerxes Longimanus arasındaki mektuplaşmaların, Galen'e izafe edilen yazılar yoluyla Araplar'ın erişimine açık olduğu kaydedilir; Sâbit'in monografisi bu birikimin yanında anılır (GAS III, 24). Monografinin ayrıntılı içeriği GAS'ta verilmemiştir; yukarıdaki bilgiler eserin hacmi, konusu ve günümüze eksiksiz ulaşmış olması ile sınırlıdır.
+
+- **Dayanak (Mevcut Yazma (İbnü'n-Nedîm'deki metin)):** İbnü'n-Nedîm, Fihrist, s. 293-294'te eksiksiz bulunan metin (GAS III, 24).
+- **Öncüller:** Yunan kaynaklarında Hipokrat adlı çok sayıda hekimin bulunduğu bilgisi Araplar'a ulaşmıştı; Sâbit bunu müstakil bir monografide ele almıştır (GAS III, 24).
+- **Sezgin'in İhtiyat Kaydı:** Sezgin eserin içeriğini tartışmaz; yalnızca çok kısa bir monografi olduğunu ve İbnü'n-Nedîm'de eksiksiz günümüze ulaştığını belirtir (GAS III, 24).
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS III, 24
+
+### 12. Aristoteles'in Metafizik'indeki Kanıtlama Tarzı Üzerine Telhîs ve el-Müşrika'daki Geometri Problemi — *Mantık ve bilim felsefesi* (`Felsefe ve Mantık`)
+
+Aristoteles'in kanıtlama anlayışına ilişkin Arapça literatür içinde [[sabit-b-kurre|Sâbit b. Kurre]], Aristoteles'in Metafizik adlı eserindeki kanıtlama tarzı üzerinde çalışmış ve bu konuda Makâle fî Telhîsi mâ etâ bihî Aristâtâlîs fî kitâbihî fîmâ ba‘de't-tabî‘a adlı bir makale yazmıştır (GAS V, 80). Başlıktaki ifadeler, Aristoteles'in bu kitapta ispat (burhân) kurallarına uygun olarak ileri sürdüklerinin ve bu kurallar dışında kalıp ikna (iknâ‘) düzeyinde işleyenlerin ayrılmasına yönelik bir inceleme olduğunu gösterir (GAS V, 80). Sezgin ayrıca Sâbit'in, Aristoteles'in dokuz problemini (mesâ'il) bir araya getirdiği el-Müşrika başlıklı makalesinde bir geometri probleminin (mes'ele hendesiyye) de ele alındığını kaydeder (GAS V, 80). Böylece Sâbit'in matematiksel yöntem bilincinin Aristoteles'in kanıtlama kuramına yönelik bir felsefî ilgiyle birleştiği anlaşılır. Sezgin bu kayıtları, Câbir'in Aristoteles kategorilerine dayanan tanım anlayışından sonra gelen bir gelişme olarak sunar (GAS V, 80).
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Makâle fî Telhîsi mâ etâ bihî Aristâtâlîs ... ve el-Müşrika (GAS V, 80).
+- **Öncüller:** Câbir'in Aristoteles kategorilerine dayanan tanım öğretisi ve el-Fârâbî'nin Öklid giriş şerhlerindeki tanım anlayışı aynı bağlamda anılır; Sâbit'in çalışması bunlardan sonra gelir (GAS V, 80).
+- **Sezgin'in İhtiyat Kaydı:** Sezgin Telhîs'in içeriğini ayrıntılandırmaz; makalenin nüshası ve ayrıntılı muhtevası GAS'ta belirtilmiyor (GAS V, 80).
+- **Sonraki Etki:** GAS V, 80'de aynı bağlamda Ebü'l-Fütûh Ahmed b. Muhammed b. es-Serî'nin (ö. 548/1153) Analytica şerhi anılır; Sâbit'in çalışmasının bu çizgiye etkisi GAS'ta belirtilmiyor.
+- **GAS:** GAS V, 80
+
+### 13. Theon'un Güneş ve Ay Tutulması Hesaplarındaki Hatalar Üzerine Makale — *Gözlem ve hesap eleştirisi* (`Astronomi`)
+
+[[sabit-b-kurre|Sâbit b. Kurre]], İskenderiyeli Theon'un güneş ve ay tutulmalarının hesaplanmasında yaptığı hatalar hakkında K. fîmâ ağfelehû Sâvûn fî hisâbi küsûfi'ş-şems ve'l-kamer adlı bir makale yazmıştır (GAS V, 184). Bu eser, Sâbit'in Yunan astronomi geleneğini yalnızca aktarmakla kalmayıp hesap yöntemleri bakımından eleştirel biçimde denetlediğini gösterir. Sezgin aynı bağlamda el-Bettânî'nin Theon'un tablolarını geniş kapsamlı kullandığını ve Sâbiîler Zîci'nde bu tabloları bazen Kânûnü Sâvîn, bazen el-Cedâvil başlığı altında andığını belirtir (GAS V, 184). Dolayısıyla Theon'un tabloları, Sâbit'in eleştirisinin hedefi olduğu kadar Arap astronomisinin sonraki kuşaklarının da başvurduğu bir kaynaktı. Eleştirinin hangi tutulma hesabındaki hatalara yönelik olduğu ve Sâbit'in önerdiği düzeltmeler bu pasajda aktarılmaz. Sezgin'in dipnotunda eser, Sâbit'in astronomi alanındaki eserleri arasında ayrıca kaydedilmiştir (GAS V, 184, dn. 2); bu kayıt, eserin adı ve konusu dışında ayrıntı vermez. Eserin Yunanca kaynaklara yönelik tenkitçi karakteri, Sâbit'in Batlamyus'un Mecisti'sini ıslah etme ve Yunan astronomisini denetleme çabasıyla uyumludur (GAS V, 184).
+
+- **Dayanak (Sezgin'in değerlendirmesi):** K. fîmâ ağfelehû Sâvûn fî hisâbi küsûfi'ş-şems ve'l-kamer (GAS V, 184, dn. 2).
+- **Öncüller:** Theon'un tabloları, Ptolemaios'un değerlerinden farklılık gösteren değerleriyle el-Bettânî tarafından da kullanılmıştır (GAS V, 184).
+- **Sezgin'in İhtiyat Kaydı:** Makalenin içeriği ve düzeltmelerin niteliği GAS'ta belirtilmiyor.
+- **Sonraki Etki:** el-Bettânî'nin Theon tablolarını kullanması, Theon'un hesaplarının sonraki Arap astronomisinde etkili olduğunu gösterir (GAS V, 184).
+- **GAS:** GAS V, 184
+
+### 14. Yahyâ b. Ebî Mansûr'un Zîci ile Batlamyus Zîci Arasındaki Farkların Nedeni Üzerine Cevap — *Zîc literatürü ve tablo karşılaştırması* (`Astronomi`)
+
+[[yahya-b-ebi-mansur|Yahyâ b. Ebî Mansûr]]'un Zîc'inde nümerik yöntemlere büyük yer ayırdığını belirten Sezgin, onun kendinden önceki hesapları denetlediği Mümtehan Zîci'ni zikreder; ardından [[sabit-b-kurre|Sâbit b. Kurre]]'nin, Yahyâ Zîci'nin Ptolemaios'unkinden sapma göstermesinin nedenleri hakkında Cevâb ‘an sebebi'l-hilâf beyne Zîci Batlamiyûs ve beyne'l-Mümtehan başlıklı bir yazı kaleme aldığını kaydeder (GAS V, 227; kaynak olarak Kıftî, Hukemâ', 120). Eser Sâbit'in, Ptolemaios tablolarıyla gözleme dayalı Mümtehan tabloları arasındaki farklılığı açıklamaya yönelik bir tablo karşılaştırması yaptığını gösterir. GAS VI, 137 bu yazıyı, Batlamyus'un kitabıyla olan ayrılıklar bağlamında yeniden anar ve İbn Yûnus'taki alıntıları ile el-Hâşimî'nin Ilelü'z-zîcât'ındaki ilgili yerleri gösterir (GAS VI, 137). Böylece yazının sonraki zîc yazarlarınca kullanıldığı anlaşılır. Sezgin, Yahyâ'nın günümüze ulaşan Zîc kitabının, onun kendisinden önceki hesaplamaları kontrol ettiği kitap olması gerektiğini ihtiyatla belirtir (GAS V, 227); Sâbit'in cevabı bu kontrol çalışmasının sonuçlarının Ptolemaios'a göre değerlendirilmesidir.
+
+- **Dayanak (Sezgin'in değerlendirmesi):** Kıftî, Hukemâ', 120 aracılığıyla anılan Cevâb ‘an sebebi'l-hilâf ... (GAS V, 227; VI, 137).
+- **Öncüller:** Yahyâ b. Ebî Mansûr'un Mümtehan Zîci, Ptolemaios'tan sapan değerleri nedeniyle Sâbit'in açıklama konusu olmuştur (GAS V, 227).
+- **Sezgin'in İhtiyat Kaydı:** Yazının ayrıntılı içeriği ve yazma nüshası GAS'ta belirtilmiyor.
+- **Sonraki Etki:** İbn Yûnus ve el-Hâşimî'de yazıdan alıntılar bulunur (GAS VI, 137).
+- **GAS:** GAS V, 227; VI, 137
+
+### 15. Öklid'in Orantı Tanımına Yönelik Eleştiri ve Orantı Kuramının Tartışılması — *Orantı kuramı* (`Matematik (Geometri)`)
+
+Öklid Elementler'in 5. kitabında anlatılan orantılar öğretisi Arap matematikçilerini meşgul etmiş, âlimlerin çoğu Öklid'in tanımının orantıların özünü ortaya koymadığı görüşüne varmıştır (GAS V, 100). Sezgin bu bağlamda ilk olarak el-Mâhânî'nin, [[sabit-b-kurre|Sâbit b. Kurre]]'nin tanıma getirdiği söylenen eleştiriden hareketle Eudoksos-Arşimet aksiyomundaki tanımın içeriğini önerme olarak kanıtladığını bildirir (GAS V, 100). Dolayısıyla Sâbit'in orantı tanımı üzerine bir eleştiri geliştirdiği, ancak bu eleştirinin doğrudan değil, el-Mâhânî'nin çalışması üzerinden bilindiği anlaşılır. Orantılar kuramı İbnü'l-Heysem ve ardından Ömer el-Hayyâm tarafından geliştirilmiştir; Hayyâm, orantılar için yeni bir kuram kurmayı başarmıştır (GAS V, 100). Böylece Sâbit'in eleştirisi, bu tartışma zincirinin ilk halkaları arasında görünür. Sezgin'in anlatımında eleştirinin kendisi değil, sonraki tartışmanın zinciri öne çıkar: Sâbit'ten el-Mâhânî'ye, oradan İbnü'l-Heysem'e ve Hayyâm'a uzanan bu zincir, orantılar öğretisinin Eudoksos öncesi duruma karşılık gelen bir tanımla yeniden kurulmasına yöneliktir (GAS V, 100).
+
+- **Dayanak (Sezgin'in değerlendirmesi):** el-Mâhânî'nin aktardığı eleştiri (GAS V, 100).
+- **Öncüller:** Arapça orantı tartışması 3./9. yüzyılda başlamış; el-Mâhânî, İbnü'l-Heysem ve Ömer el-Hayyâm zincirinde ilerlemiştir (GAS V, 100).
+- **Sezgin'in İhtiyat Kaydı:** Sezgin eleştirinin Sâbit'e ait olduğunu 'söylenen' diye aktarır; eleştirinin içeriği GAS'ta belirtilmiyor (GAS V, 100).
+- **Sonraki Etki:** Ömer el-Hayyâm orantılar için yeni bir kuram kurmuştur (GAS V, 100).
+- **GAS:** GAS V, 100
+
+### 16. Galenos'un İki Işık Kaynağının (Güneş ve Ay) Fiilleri Üzerine Yazdıklarını Derleyen Kitap — *Galenos'un astronomi ve doğa bilimi pasajlarının derlenmesi* (`Astronomi ve Tıp`)
+
+el-Mes‘ûdî'nin Tenbîh'ine (72-73) dayanarak Sezgin, [[sabit-b-kurre|Sâbit b. Kurre]] el-Harrânî'nin, Galenos'un kitaplarında iki ışık kaynağının, yani Güneş ile Ay'ın, bütün evrene yönelik fiilleri hakkında söylediklerini bir araya getirdiği bir kitap yazdığını kaydeder (GAS VI, 96, dn. 2). el-Mes‘ûdî bu bilgiyi oğlu Sinân b. Sâbit'ten öğrendiğini belirtir. Sezgin, son bölümün çevirisinde Wiedemann'ın Carra de Vaux'dan aldığı 'Oğlu Sinân b. Sâbit b. Kurre bana bu eseri verdi' ifadesinin yanlış olduğunu, kendi görüşüne göre ifadenin 'bunu bana ... bildirmiştir' olarak düzeltilmesi gerektiğini bildirir (GAS VI, 96, dn. 2). Bu çalışma Sâbit'in Galenos'un yalnız tıp değil, kozmoloji ve astronomiyle ilgili görüşlerini de derlediğini gösterir. Sezgin bu kaydı Sâbit'in oğlu Sinân'ın babasının eserlerinin aktarımındaki rolüne de işaret eden bir örnek olarak sunar (GAS VI, 96, dn. 2).
+
+- **Dayanak (İktibas):** el-Mes‘ûdî, Tenbîh, 72-73 (GAS VI, 96, dn. 2).
+- **Öncüller:** Galenos'un eserleri Sâbit'in derlemesinin kaynağıdır (GAS VI, 96).
+- **Sezgin'in İhtiyat Kaydı:** Sezgin Wiedemann/Carra de Vaux çevirisini düzeltir; eserin nüshası GAS'ta belirtilmiyor (GAS VI, 96, dn. 2).
+- **Sonraki Etki:** GAS'ta belirtilmiyor.
+- **GAS:** GAS VI, 96
 
 ## 8. Kuramsal Kopuş Tablosu
 - **konu:** Sayılar Kuramı (Arkadaş Sayılar) | **oncul:** Pisagorcular, Öklid ve Nikomakhos yalnızca 220 ve 284 arkadaş sayı çiftini biliyordu; genel bulma kuralı yoktu. | **kindi:** p = 3·2ⁿ−1, q = 3·2ⁿ⁻¹−1 ve r = 9·2²ⁿ⁻¹−1 asallık şartına dayalı genel arkadaş sayılar teoremi ve kanıtı. | **alim:** p = 3·2ⁿ−1, q = 3·2ⁿ⁻¹−1 ve r = 9·2²ⁿ⁻¹−1 asallık şartına dayalı genel arkadaş sayılar teoremi ve kanıtı. | **modern:** 5./11. yy. anonim İslam aritmetik literatürü (Fatih 3439/16) ve modern sayılar kuramında 'Sâbit b. Kurre kuralı'. | **gas:** GAS V, 36, 264–265, 270, 394; VII, 405

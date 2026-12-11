@@ -44,36 +44,6 @@
 - **Boşluksuz Meddücezir Kuramı** [İlk Eksiksiz Model]: Gelgiti ayın yörünge hareketinden doğan ısı genleşmesine ve yeniay/dolunayda güneşin ek etkisine bağladı; Robert Grosseteste'ye kaynaklık etti. (GAS VI, 47; VII, 210, 254–256)
 - **Me'mûn Geleneğinin En Eski Haritası** [Harita No. 2]: es-Serahsî ile anılan ve Afrika'yı yarımada/üçgen biçiminde gösteren Oxford Laud. Or. 317 haritası, Marco Polo ve Çin dünya haritalarıyla paralellik taşır. (GAS X, 136, 316, 323; XII, 11; XIII, 242)
 
-### 11. Zooloji ve Veterinerlik Yazıları — *Atlar ve baytarlık, bozulan hayvan bedenleri, arılar ve böcekler üzerine risaleler* (`Zooloji & Veterinerlik`)
-
-Fuat Sezgin, el-Kindî'nin (muhtemelen 190/805 ile 260/873 arasında yaşamıştır) tıp ve felsefenin yanında zooloji konusunda da birkaç eser kaleme aldığını kaydeder (GAS III, 375). Bu yazılar şunlardır: at yetiştirme ve hayvan hekimliğini konu alan Kitâb fi'l-Hayl ve'l-baytara (İbnü'l-Kıftî'nin anar; Bağdat, Methaf 134, 112 vr., h. 1021, başı eksik; Kahire, Dâr, tıbb 914); Risâle fî Ecsâdi'l-hayevân izâ fesedet (bozulan hayvan bedenleri hakkında; İbnü'n-Nedîm, İbnü'l-Kıftî ve İbn Ebî Usaybi'a'da geçer); Risâle fî Envâ‘i'n-nahl ve kerâ'imihî (arı türleri hakkında) ile Risâle fi'l-Haşerât (böcekler hakkında). Sezgin ayrıca el-Kindî'nin Risâle fî Mâhiyyeti'n-nevm ve'r-rü'yâ adlı yazısında "hayvanın tabiatı" (tabî‘atü'l-hayevân) kavramından söz ettiğini not eder (GAS III, 376). Böylece el-Kindî'nin çok yönlü eserleri arasında hayvan bilimi ve atçılığa ilişkin başlıklar da yer alır; bu kayıtlar onun ilgi alanının tıp sınırlarını aştığını gösterir (GAS III, 375–376).
-
-- **Dayanak (Mevcut Yazma ve kaynak kayıtları):** Kitâb fi'l-Hayl ve'l-baytara için Bağdat, Methaf 134 ve Kahire, Dâr, tıbb 914 yazmaları; diğer risâleler için İbnü'n-Nedîm, İbnü'l-Kıftî, İbn Ebî Usaybi'a ve McCarthy'nin Teşânîf neşrindeki başlık kayıtları (GAS III, 375).
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin yalnızca başlıkları, yazma kayıtlarını ve kaynak göndermelerini verir; eserlerin içeriğine ya da yöntemine dair bir değerlendirme yapmaz. Yazarın yaşadığı dönem de 'muhtemelen' 190/805–260/873 olarak, kesin olmayan biçimde verilir (GAS III, 375).
-- **Sonraki Etki:** Sezgin'e göre bu eserler Arapların daha sonraki zooloji yazılarında çok fazla iz bırakmamış görünmektedir; dolayısıyla el-Kindî'nin zooloji alanındaki etkisi, tıp ve astroloji alanlarındakine kıyasla sınırlı kalmıştır (GAS III, 375).
-- **GAS:** GAS III, 375–376
-
-### 12. Ebû Maʿşer el-Belhî'nin Aritmetik ve Geometriye Yönlendirilmesi — *Astrolojiye giden yolda el-Kindî'nin rolü ve aşırma iddiası* (`Matematik & Astroloji (Bilim Tarihi)`)
-
-Sezgin, [[ebu-maser-el-belhi|Ebû Maʿşer el-Belhî]]'yi kuşkusuz tüm ortaçağın en önemli astroloğu olarak niteler; 171/787'de Horasan'da doğmuş, 272/886'da Vâsıt'ta ölmüştür (GAS VII, 139). İbnü'n-Nedîm'in aktardığına göre Ebû Maʿşer Bağdat'ta Horasan Kapısı yakınında oturmuş, bir süre orada gelenekçiler arasında yer almış ve ancak 47 yaşında astrolojiyi araştırmaya yönelmiştir. Bu yönelişe el-Kindî'nin bir kurnazlığının vesile olduğu belirtilir: Ebû Maʿşer çağdaşı olan el-Kindî'den nefret etmekte, halkı ona karşı kışkırtmakta ve filozofun felsefe çalışmalarını eleştirmektedir. Bunun üzerine el-Kindî, dikkat çekmeden ona bazı kişiler göndermiş, bunlar aracılığıyla Ebû Maʿşer'in aritmetik ve geometriyle ilgilenmesini sağlamıştır; Ebû Maʿşer bu iki alanla uğraşmış, ancak sonunda astrolojiye yönelmiştir (GAS VII, 139). Sezgin ayrıca Ebû Maʿşer'in, aralarında el-Kindî'nin de bulunduğu haleflerinin yazılarını sıkça aşırdığına ilişkin bilgilerin doğru olup olmadığının incelenmesi gerektiğini ekler (GAS VII, 141). Böylece el-Kindî, dönemin en etkili astroloğunun matematik eğitimine yön veren kişi olarak anılır.
-
-- **Dayanak (İbnü'n-Nedîm'in anlatısı (Sezgin'in aktarımıyla)):** İbnü'n-Nedîm'in Ebû Maʿşer'in hayatına dair verdiği bilgiler; Sezgin bunları Ebû Maʿşer maddesinde aktarır ve olayı el-Kindî'nin bir kurnazlığı olarak sunar (GAS VII, 139).
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Olay 'belirtilmektedir' ve 'anlatılmaktadır' kalıplarıyla aktarılır; Sezgin anlatıyı kendi tespiti olarak sunmaz. Ebû Maʿşer'in haleflerinin yazılarını aşırdığına ilişkin bilgilerin doğruluğunun ayrıca incelenmesi gerektiğini de belirtir (GAS VII, 139, 141).
-- **Sonraki Etki:** Sezgin, Ebû Maʿşer'i tüm ortaçağın en önemli astroloğu sayar; el-Kindî ise Devâzdeh humruc adlı eserinde Ebû Maʿşer'in bir kitabını alıntılayarak iki âlimin eserleri arasındaki ilişkiyi gösterir (GAS VII, 139, 150).
-- **GAS:** GAS VII, 139, 141, 150
-
-### 13. Öğrenciler Yoluyla İlmî Aktarım: es-Serahsî, Ahmed b. Sehl ve Ahmed b. el-Mu‘tasım — *el-Kindî'nin yetiştirdiği ve etkilediği âlimler* (`Bilim Tarihi & Eğitim`)
-
-GAS, el-Kindî'nin çevresinde yetişen birkaç âlimi kaydeder. [[es-serahsi|es-Serahsî]] (Ebü'l-ʿAbbâs Ahmed b. Muhammed b. eṭ-Ṭayyib, ö. 286/899), el-Kindî'nin en önemli talebesi ve tıpkı hocası gibi çok yönlü biri olarak tanıtılır; tıp eserlerinden geriye yalnızca başlıklar ve az sayıda iktibas kalmıştır ve onun tıptaki yeri hakkında elde bir değerlendirme yoktur (GAS III, 258). Sezgin es-Serahsî'nin anlaşılan o ki tıpkı öğretmeni gibi astrolojiyle de ilgilendiğini belirtir (GAS VII, 137). Horasan'dan Bağdat'a gelen Ahmed b. Sehl el-Belhî (236/850–322/934) ise felsefe, astronomi ve astroloji okumuş, öğretmenleri arasında el-Kindî de bulunmuştur; kendi döneminin neredeyse tüm bilim dallarında yaklaşık 70 kitap yazmış, Ebü'l-Hasan el-Hadîsî'ye göre astrolojiyi reddedip astronomiyi kabul etmiştir (GAS VI, 190–191; XIV, 190). Ebû Temmâm'ın hamileri arasında anılan Mu‘tasım oğlu Ahmed de el-Kindî'nin öğrencisi olarak geçer; F. Rosenthal'in 'al-Kindî als Literat' makalesi bu çevreye işaret eder (GAS II, 552).
-
-- **Dayanak (Sezgin'in değerlendirmesi):** es-Serahsî için GAS III, 258 ve VII, 137; Ahmed b. Sehl için Yâkût, İrşâd I, 146'ya dayanan kayıt (GAS VI, 190–191); Ahmed b. el-Mu‘tasım için Sûlî'nin aktardığı bilgi (GAS II, 552).
-- **Öncüller:** GAS'ta belirtilmiyor.
-- **Sezgin'in İhtiyat Kaydı:** Sezgin, es-Serahsî'nin tıptaki yeri hakkında elde bir değerlendirme bulunmadığını belirtir (GAS III, 258); es-Serahsî'nin astrolojiyle ilgisini 'anlaşılan' ifadesiyle aktarır (GAS VII, 137).
-- **Sonraki Etki:** Öğrencileri aracılığıyla el-Kindî'nin tıp, astroloji ve felsefe birikimi sonraki kuşaklara ulaşır; Ahmed b. Sehl Bağdat'ta öğrenim gördükten sonra Horasan'a dönmüş ve 322/934'te ölene kadar Belh'te kalmıştır (GAS XIV, 190).
-- **GAS:** GAS II, 551–552; III, 258; VI, 190–191; VII, 137; XIV, 190
-
 ## 5. Biyografi
 Doğum tarihi kesin olarak bilinmemektedir. Fuat Sezgin, Zooloji bölümünde el-Kindî'nin muhtemelen 190/805 ile 260/873 yılları arasında yaşadığını belirtir (GAS III, 375 / TR, 332); Tıp, Matematik, Astronomi, Astroloji, Dilbilgisi ve Coğrafya ciltlerinin tamamında ise vefatını 256/870 yılından kısa bir süre sonraya yerleştirir (GAS III, 244; V, 255; VI, 151; VII, 130; IX, 232; XIII, 242; XIV, 24).
 
@@ -182,6 +152,36 @@ Bilimler Tasnifi: İbnü'n-Nedîm'in kaydettiği K. fî Aksâmi'l-‘ilm el-ins�
 - **Sezgin'in İhtiyat Kaydı:** el-Kindî'nin bilimler tasnifi eserleri günümüze ulaşmamıştır; P. Kunitzsch'in astrolojik kura kitaplarının (Devâzdeh hümrüc, Kur‘atü'l-Me'mûniyye) hakikiliğine dair şüphesini Sezgin paylaşmaz.
 - **Sonraki Etkisi:** Öğrencisi es-Serahsî, el-Kindî'nin yazı eleştirisini 40 harflik evrensel bir alfabe tasarlayarak ileri götürdü. Astroloji eserleri 11. yüzyıldan itibaren Latinceye çevrildi; Ebû Ma‘şer, İbn Hibintâ, ed-Dâmğânî (knd), el-Kasrânî (13 başlık), İbn Ebi'r-Ricâl, el-İsticcî, Nasîrüddîn et-Tûsî, el-Bîrûnî ve el-Mecrîtî (Picatrix) tarafından geniş ölçüde kullanıldı.
 - **GAS Atfı:** GAS I, 371–372, 383–384, 387–388; IV, 44–45, 47, 227; VII, 13–25, 36, 130–134, 146–147, 196, 326–327; IX, 229, 232, 250; XIV, 249
+
+### 11. Zooloji ve Veterinerlik Yazıları — *Atlar ve baytarlık, bozulan hayvan bedenleri, arılar ve böcekler üzerine risaleler* (`Zooloji & Veterinerlik`)
+
+Fuat Sezgin, el-Kindî'nin (muhtemelen 190/805 ile 260/873 arasında yaşamıştır) tıp ve felsefenin yanında zooloji konusunda da birkaç eser kaleme aldığını kaydeder (GAS III, 375). Bu yazılar şunlardır: at yetiştirme ve hayvan hekimliğini konu alan Kitâb fi'l-Hayl ve'l-baytara (İbnü'l-Kıftî'nin anar; Bağdat, Methaf 134, 112 vr., h. 1021, başı eksik; Kahire, Dâr, tıbb 914); Risâle fî Ecsâdi'l-hayevân izâ fesedet (bozulan hayvan bedenleri hakkında; İbnü'n-Nedîm, İbnü'l-Kıftî ve İbn Ebî Usaybi'a'da geçer); Risâle fî Envâ‘i'n-nahl ve kerâ'imihî (arı türleri hakkında) ile Risâle fi'l-Haşerât (böcekler hakkında). Sezgin ayrıca el-Kindî'nin Risâle fî Mâhiyyeti'n-nevm ve'r-rü'yâ adlı yazısında "hayvanın tabiatı" (tabî‘atü'l-hayevân) kavramından söz ettiğini not eder (GAS III, 376). Böylece el-Kindî'nin çok yönlü eserleri arasında hayvan bilimi ve atçılığa ilişkin başlıklar da yer alır; bu kayıtlar onun ilgi alanının tıp sınırlarını aştığını gösterir (GAS III, 375–376).
+
+- **Dayanak (Mevcut Yazma ve kaynak kayıtları):** Kitâb fi'l-Hayl ve'l-baytara için Bağdat, Methaf 134 ve Kahire, Dâr, tıbb 914 yazmaları; diğer risâleler için İbnü'n-Nedîm, İbnü'l-Kıftî, İbn Ebî Usaybi'a ve McCarthy'nin Teşânîf neşrindeki başlık kayıtları (GAS III, 375).
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin yalnızca başlıkları, yazma kayıtlarını ve kaynak göndermelerini verir; eserlerin içeriğine ya da yöntemine dair bir değerlendirme yapmaz. Yazarın yaşadığı dönem de 'muhtemelen' 190/805–260/873 olarak, kesin olmayan biçimde verilir (GAS III, 375).
+- **Sonraki Etki:** Sezgin'e göre bu eserler Arapların daha sonraki zooloji yazılarında çok fazla iz bırakmamış görünmektedir; dolayısıyla el-Kindî'nin zooloji alanındaki etkisi, tıp ve astroloji alanlarındakine kıyasla sınırlı kalmıştır (GAS III, 375).
+- **GAS:** GAS III, 375–376
+
+### 12. Ebû Maʿşer el-Belhî'nin Aritmetik ve Geometriye Yönlendirilmesi — *Astrolojiye giden yolda el-Kindî'nin rolü ve aşırma iddiası* (`Matematik & Astroloji (Bilim Tarihi)`)
+
+Sezgin, [[ebu-maser-el-belhi|Ebû Maʿşer el-Belhî]]'yi kuşkusuz tüm ortaçağın en önemli astroloğu olarak niteler; 171/787'de Horasan'da doğmuş, 272/886'da Vâsıt'ta ölmüştür (GAS VII, 139). İbnü'n-Nedîm'in aktardığına göre Ebû Maʿşer Bağdat'ta Horasan Kapısı yakınında oturmuş, bir süre orada gelenekçiler arasında yer almış ve ancak 47 yaşında astrolojiyi araştırmaya yönelmiştir. Bu yönelişe el-Kindî'nin bir kurnazlığının vesile olduğu belirtilir: Ebû Maʿşer çağdaşı olan el-Kindî'den nefret etmekte, halkı ona karşı kışkırtmakta ve filozofun felsefe çalışmalarını eleştirmektedir. Bunun üzerine el-Kindî, dikkat çekmeden ona bazı kişiler göndermiş, bunlar aracılığıyla Ebû Maʿşer'in aritmetik ve geometriyle ilgilenmesini sağlamıştır; Ebû Maʿşer bu iki alanla uğraşmış, ancak sonunda astrolojiye yönelmiştir (GAS VII, 139). Sezgin ayrıca Ebû Maʿşer'in, aralarında el-Kindî'nin de bulunduğu haleflerinin yazılarını sıkça aşırdığına ilişkin bilgilerin doğru olup olmadığının incelenmesi gerektiğini ekler (GAS VII, 141). Böylece el-Kindî, dönemin en etkili astroloğunun matematik eğitimine yön veren kişi olarak anılır.
+
+- **Dayanak (İbnü'n-Nedîm'in anlatısı (Sezgin'in aktarımıyla)):** İbnü'n-Nedîm'in Ebû Maʿşer'in hayatına dair verdiği bilgiler; Sezgin bunları Ebû Maʿşer maddesinde aktarır ve olayı el-Kindî'nin bir kurnazlığı olarak sunar (GAS VII, 139).
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Olay 'belirtilmektedir' ve 'anlatılmaktadır' kalıplarıyla aktarılır; Sezgin anlatıyı kendi tespiti olarak sunmaz. Ebû Maʿşer'in haleflerinin yazılarını aşırdığına ilişkin bilgilerin doğruluğunun ayrıca incelenmesi gerektiğini de belirtir (GAS VII, 139, 141).
+- **Sonraki Etki:** Sezgin, Ebû Maʿşer'i tüm ortaçağın en önemli astroloğu sayar; el-Kindî ise Devâzdeh humruc adlı eserinde Ebû Maʿşer'in bir kitabını alıntılayarak iki âlimin eserleri arasındaki ilişkiyi gösterir (GAS VII, 139, 150).
+- **GAS:** GAS VII, 139, 141, 150
+
+### 13. Öğrenciler Yoluyla İlmî Aktarım: es-Serahsî, Ahmed b. Sehl ve Ahmed b. el-Mu‘tasım — *el-Kindî'nin yetiştirdiği ve etkilediği âlimler* (`Bilim Tarihi & Eğitim`)
+
+GAS, el-Kindî'nin çevresinde yetişen birkaç âlimi kaydeder. [[es-serahsi|es-Serahsî]] (Ebü'l-ʿAbbâs Ahmed b. Muhammed b. eṭ-Ṭayyib, ö. 286/899), el-Kindî'nin en önemli talebesi ve tıpkı hocası gibi çok yönlü biri olarak tanıtılır; tıp eserlerinden geriye yalnızca başlıklar ve az sayıda iktibas kalmıştır ve onun tıptaki yeri hakkında elde bir değerlendirme yoktur (GAS III, 258). Sezgin es-Serahsî'nin anlaşılan o ki tıpkı öğretmeni gibi astrolojiyle de ilgilendiğini belirtir (GAS VII, 137). Horasan'dan Bağdat'a gelen Ahmed b. Sehl el-Belhî (236/850–322/934) ise felsefe, astronomi ve astroloji okumuş, öğretmenleri arasında el-Kindî de bulunmuştur; kendi döneminin neredeyse tüm bilim dallarında yaklaşık 70 kitap yazmış, Ebü'l-Hasan el-Hadîsî'ye göre astrolojiyi reddedip astronomiyi kabul etmiştir (GAS VI, 190–191; XIV, 190). Ebû Temmâm'ın hamileri arasında anılan Mu‘tasım oğlu Ahmed de el-Kindî'nin öğrencisi olarak geçer; F. Rosenthal'in 'al-Kindî als Literat' makalesi bu çevreye işaret eder (GAS II, 552).
+
+- **Dayanak (Sezgin'in değerlendirmesi):** es-Serahsî için GAS III, 258 ve VII, 137; Ahmed b. Sehl için Yâkût, İrşâd I, 146'ya dayanan kayıt (GAS VI, 190–191); Ahmed b. el-Mu‘tasım için Sûlî'nin aktardığı bilgi (GAS II, 552).
+- **Öncüller:** GAS'ta belirtilmiyor.
+- **Sezgin'in İhtiyat Kaydı:** Sezgin, es-Serahsî'nin tıptaki yeri hakkında elde bir değerlendirme bulunmadığını belirtir (GAS III, 258); es-Serahsî'nin astrolojiyle ilgisini 'anlaşılan' ifadesiyle aktarır (GAS VII, 137).
+- **Sonraki Etki:** Öğrencileri aracılığıyla el-Kindî'nin tıp, astroloji ve felsefe birikimi sonraki kuşaklara ulaşır; Ahmed b. Sehl Bağdat'ta öğrenim gördükten sonra Horasan'a dönmüş ve 322/934'te ölene kadar Belh'te kalmıştır (GAS XIV, 190).
+- **GAS:** GAS II, 551–552; III, 258; VI, 190–191; VII, 137; XIV, 190
 
 ## 8. Kuramsal Kopuş Tablosu
 - **konu:** Rüzgâr & Sirkülasyon | **oncul:** Aristoteles: Kuru buharlaşma + gök kubbe dönüşü; Theophrastos: Atalet | **kindi:** Ekliptik eğikliği + fiziksel genleşme yasası (sıcaktan soğuğa hava akışı) + yerel topografya | **modern:** George Hadley (1685–1744) & Immanuel Kant (1724–1804) | **gas:** GAS VII, 206, 242–244; XIV, 24
