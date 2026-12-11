@@ -44,6 +44,56 @@
 - **Hayvan, insan, bitki, envâ ve coğrafya monografileri** [Ebû ‘Ubeyd'deki alıntılar: deve ~400, vahşi hayvan ~90, at ~40, koyun ~40, botanik ~200]: Halk el-insân, el-Fark, el-Vuhûş, el-Hayl, el-İbil, eş-Şâ', en-Nebât, el-Envâ', Cezîretü'l-‘Arab gibi eserler. (GAS III, 364–365; IV, 333–334; VII, 344–345; VIII, 73–75; XV, 7–8)
 - **Sözlükbilim ve dil bilgisi** [Eşanlamlı, zıt anlamlı, etimoloji, kalb-ibdâl, sarf]: el-Müterâdif, el-Eddâd, el-İştikâk, el-Kalb ve'l-ibdâl, el-Emsâl, Fe‘altü ve ef‘altü, el-Memdûd ve'l-maksûr vb. (GAS VIII, 72–73; IX, 66–67)
 
+### 35. Fuhûl ölçütünün tek tek şairlere uygulanması — *Fuhûletü'ş-şu‘arâ'daki şair hükümleri* (`Edebiyat Eleştirisi`)
+
+el-Asma‘î'nin ‘fahl’ terimini sıkı kullandığı Fuhûletü'ş-şu‘arâ' kitapçığı genel çerçevesiyle ayrıca ele alınmıştır; GAS ise bu ölçütün somut uygulamalarını şair maddelerinde tek tek kaydeder. el-Asma‘î, Mühelhil'i önemli şairler arasında saymaz (Fuhûle 22; GAS II, 148) ve ‘Amr b. Şe's el-Esedî'yi fuhûlden saymaz (II, 228). el-‘Abbâs b. Mirdâs'ı ‘Antere ve ez-Zibrikân ile birlikte şövalyevari kahramanlar (fürsân) arasında en yeteneklilerden sayar, fakat fuhûl arasına katmaz (Fuhûle 26, 35, 44; II, 242–243). Humeyd b. Sevr'e ‘faşîh’ der, ama fuhûl arasında görmez ve hicâ şiirlerinin başka şairlerinkiyle boy ölçüşemeyeceğini söyler (Fuhûle 38, 43; II, 247). ‘Amr b. Ma‘dîkerib'i, el-Merzübânî'nin aksine, büyük şairler arasında saymaz (Fuhûle 44; II, 306); er-Râ‘î'ye ‘fahl’ sıfatını vermez (Fuhûle 22; II, 388); Zü'r-Rumme'yi de fuhûl arasına katmaz (II, 394). Buna karşılık en-Nâbiğa el-Ca‘dî'yi fuhûl arasında sayar (Fuhûle 17; II, 246), Ebû Hırâş'ı olağanüstü bir ‘fahl’ şair olarak tanımlar (Fuhûle 27; II, 257) ve Leylâ el-Ahyeliyye'yi el-Hansâ'dan üstün tutar (Fuhûle 37, 45; II, 400).
+
+- **Dayanak (İktibas (Fuhûle ve Müveşşah aktarımları)):** GAS'ın şair maddelerinde Fuhûletü'ş-şu‘arâ'ya yapılan atıflar (Fuhûle 17, 22, 26–27, 35, 37–38, 43–45) ve el-Merzübânî'nin Müveşşah'ı (GAS II, 148, 228, 242–247, 257, 306, 388, 394, 400).
+- **Öncüller:** er-Râ‘î el-Cumahî'nin tasnifinde Cerîr, el-Ferezdak ve el-Ahtal ile birlikte İslâm fuhûlünün birinci tabakasında yer alır; el-Asma‘î bu sıfatı ona vermez (GAS II, 388). Mühelhil, Arap filologlarına göre en eski şairlerden ve kasîde biçiminin geliştiricisi sayılırken el-Asma‘î onu önemli şairler arasında görmez (II, 148). ‘Amr b. Ma‘dîkerib için el-Merzübânî farklı hüküm verir (II, 306).
+- **Sezgin'in İhtiyat Kaydı:** Sezgin hükümlerin gerekçesini aktarmaz; Fuhûle'ye yalnızca sayfa atıflarıyla gönderme yapar. Ebü'l-Ferec er-Râ‘î'yi ‘fahl’ diye niteler, el-Asma‘î katılmaz (II, 388). GAS, atıfların Fuhûle'nin hangi baskısına göre numaralandığını her yerde belirtmez.
+- **Sonraki Etki:** Hükümler el-Merzübânî, Ebü'l-Ferec el-İsfahânî ve İbn Kuteybe'nin tabakât ve eleştiri literatüründe tartışılmıştır; Ebû Hırâş için el-Asma‘î ile Ebü'l-Ferec aynı nitelemeyi kullanır (GAS II, 257). Latince ve İbranice tercümeler yoluyla etkisi GAS'ta belirtilmiyor.
+- **GAS:** GAS II, 148, 228, 242–243, 246–247, 257, 306, 388, 394, 400
+
+### 36. Beğeni ve ret hükümleri: şiir türlerine göre nitelik değerlendirmesi — *Ağıt, at-deve betimlemesi ve reddedilen şairler* (`Şiir Eleştirisi`)
+
+GAS, el-Asma‘î'nin konu ve türe göre verdiği beğeni ve ret hükümlerini çeşitli maddelerde kaydeder. Ağıtta, Evs b. Hacer'in ünlü mersiyesinin başlangıç beyitlerini bilinen bütün ağıtların başlangıç beyitlerinden üstün tutar (GAS II, 172). At betimlemesinde Tufeyl el-Ganevî'yi Ebû Du‘âd el-İyâdî ve en-Nâbiğa el-Ca‘dî'yi bile aşmış sayar; bazı şiirlerini İmruülkays'ınkilerden üstün görür (II, 210–211). ‘Uteybe b. Mirdâs'ın deve betimlemelerini över (II, 295), el-Mütenahhil'in yayı betimleyen zâ‘ ve tâ‘ kafiyeli kasîdelerini över (II, 253), Hadis râvîsi Şu‘be b. el-Haccâc'ı şiirde ondan daha iyisini tanımadığını söyleyerek över (GAS I, 92). İbn Herme'yi, iyi sayılan Hicazlı şairler dizisinin sonuncusu olarak görür; bu yüzden beyitleri filolojik şâhid olarak kullanılan son isimlerden biridir (II, 444). Buna karşılık Mervân b. Ebî Hafsa'nın şiirini reddeder (II, 447), Muhammed b. Zü‘eyb el-‘Umânî'yi ‘şâ‘ir müflik matbû‘’ diye niteler (II, 464), Ebü'l-Atâhiye'nin şiirini ‘değerli şeylerle sıradan malların bir arada bulunduğu bir kral sarayı’na benzetir (II, 534), es-Seyyid el-Himyerî'nin Şî‘î içeriğinin değerlendirmeyi gölgelediğini söyler (Fuhûle 52; II, 458) ve İbn De'b'i şiirleri tahrif etmekle suçlar (XVI, 187). İbnü'l-Mukaffa‘ın el-Âdâbü'l-kebîr'inde yalnızca tek dil hatası bulduğunu da savunur (XVII, 13).
+
+- **Dayanak (İktibas (Eğânî, Müveşşah ve Tabakât aktarımları)):** Merzübânî, Müveşşah 34, 41, 46; Eğânî II, 163, IV, 40, X, 83, VII, 232; İbnü'l-Mu‘tez, Tabakât 45; Süyûtî, Müzhir II, 158 (GAS II, 172, 210–211, 253, 295, 444, 447, 458, 464, 534; I, 92; XVI, 187; XVII, 13).
+- **Öncüller:** Mervân b. Ebî Hafsa'nın şiiri Yûnus b. Habîb ve İbnü'l-A‘râbî tarafından kabul görmüş, el-Asma‘î reddetmiştir (GAS II, 447). İbn Herme'yi el-Câhiz bedî‘ sanatında Beşşâr b. Bürd ile aynı düzeyde görürken el-Asma‘î ve İbnü'l-A‘râbî onu dizinin sonuncusu sayar (II, 444).
+- **Sezgin'in İhtiyat Kaydı:** Hükümler çoğunlukla ikinci el kaynaklardan (Müveşşah, Eğânî, Tabakât) aktarılır; Ebü'l-Atâhiye hükmü Rescher'in Abriß'inden alıntıdır (II, 534). Tufeyl'in ‘üslûpça en eski şairlere Züheyr'den daha yakın’ olduğu bilgisi GAS'ta ‘söyleniyor’ biçiminde, doğrudan el-Asma‘î'ye atfedilmeden verilir (II, 211). Gerekçeler çoğunlukla aktarılmaz.
+- **Sonraki Etki:** Aynı ölçütler Eğânî, el-Merzübânî ve İbnü'l-Mu‘tez gibi edebiyat tarihçilerinin tabakât anlatılarında yaşamış, İbn Herme'nin son şâhid-şair sayılması sonraki filolojik şâhid kullanımını belirlemiştir (GAS II, 444). Batı'ya aktarımı GAS'ta belirtilmiyor.
+- **GAS:** GAS I, 92; II, 172, 210–211, 253, 295, 444, 447, 458, 464, 534; XVI, 187; XVII, 13
+
+### 37. Eski şiirin yazıya geçirilmesine ve araya sokulan beyitlere dair tanıklıklar — *Ümeyye'nin 300 kasîdesi, İbn Müferriğ ve Ebû Tâlib kasîdesi* (`Şiir Rivayeti ve Edebiyat Tarihi`)
+
+GAS, eski Arap şiirinin yazılı kaydının yaşı tartışmasında el-Asma‘î'nin aktardığı ya da sorguladığı somut bilgileri kaydeder. Cerîr b. Hâzim, el-Asma‘î'ye Ümeyye b. Ebi's-Salt'ın 300 kasîdesine sahip olduğunu, ancak bir kimsenin kitabı ödünç alıp geri getirmediğini söylemiştir (Fuhûle 33; GAS II, 299–300). el-Asma‘î'nin bildirdiğine göre İbn Müferriğ, belki de bunu yapan ilk kişi olarak, Himyerî hükümdarı Tübba‘ b. Hassân'ın haberlerini ve şiirlerini yazıya geçirmiştir; kendisinin Himyerî olduğunu söylediği de İbnü'l-Kelbî, Ebû ‘Ubeyde ve el-Asma‘î'ye dayanılarak rivayet edilir (II, 324–325). Ebû Tâlib'in Hz. Peygamber'i öven ünlü kasîdesine sonradan beyit sokulduğu bilgisi karşısında el-Asma‘î meseleyi sormuş; kasîdenin ‘sahîha ceyyide’ olduğu, ama hangi beyte kadar öyle devam ettiğinin bilinmediği yanıtını almıştır (II, 273–274). Ayrıca amcasından, şecereci Ebû Damdam el-Bekî'nin adı ‘Amr olan 70–80 şairin şiirlerini ezbere okuyabildiğini rivayet eder (II, 98). Sezgin, İbn Müferriğ'in han duvarlarına hicâ yazdığı rivayeti için ‘neresinin olasılık dışı olduğu’ sorusunu açıkça sorar (II, 325).
+
+- **Dayanak (İktibas (Fuhûle, Eğânî ve Hizâne aktarımları)):** Fuhûle 33; Eğânî IV, 125, XVIII, 255; Yâkût, İrşâd VII, 297; Merzübânî, Muktebes 348; Hizâne I, 119–120 (GAS II, 98, 273–274, 299–300, 324–325).
+- **Öncüller:** Erken İslâm ve Emevî şairlerinin yazı bildiğine dair haberler çağdaş araştırmada çoğu kez ‘efsane’ ya da taraflı sayılır; Sezgin ise bu haberleri peşinen reddetmeyi sorgular (GAS II, 325). Şiirin İslâm öncesinde de belli ölçüde yazıya geçirildiği çıkarımı II, 24'te dile getirilir.
+- **Sezgin'in İhtiyat Kaydı:** Ebû Tâlib kasîdesindeki araya sokulmuş beyitlerin hangileri olduğu belirlenemediği için Sezgin ekleme tarihini hicretten 100 yıl öncesine götürür; bu eklemeler sonradan İbn İshâk'ın Sîre'sine girmiştir (GAS II, 274). II, 30'daki dipnotta Fuhûle'nin iki baskısında bir konuşmanın tarafları farklı gösterilir (Kahire 1953: Vehb b. Cerîr ile el-Asma‘î); GAS bunun ayrıntısını vermez.
+- **Sonraki Etki:** Ümeyye'nin dîvânı Ebû Ubeyde'den önce derlenmiş olmalıdır; İbn Habîb'in bir araya getirip şerhettiği dîvânı Hizâne'nin müellifi kullanmıştır (GAS II, 299–300). Sonraki edebiyat tarihçiliğindeki etkisi GAS'ta ayrıca belirtilmiyor.
+- **GAS:** GAS II, 24, 98, 273–274, 299–300, 324–325
+
+### 38. Dîvân tertiplerinin râvî zinciri ve Endülüs'e aktarımı — *Nâbiğa, Tufeyl, Hâdire, Mütelemmis ve diğer dîvânlar* (`Dîvân Düzenleme ve Metin Aktarımı`)
+
+GAS, el-Asma‘î'nin dîvân tertiplerinin hangi yollarla sonraki nesillere ve İspanya'ya ulaştığına dair ayrıntılar verir. Nâbiğa ez-Zübyânî'nin dîvânını Ebû ‘Amr b. el-‘Alâ'nın yanında okuyup düzenlemiş, bu tertip belki İbn Düreyd'in kopyasının bir sureti olarak Ebû ‘Alî el-Kâlî ile 330/942'de Kordoba'ya ulaşmıştır (GAS II, 112). Tufeyl el-Ganevî için el-Asma‘î'nin inceleme yazısı Ebû Hâtim es-Sicistânî üzerinden İspanya'ya gitmiş ve bu rivayette günümüze kalmıştır (II, 211). el-Hâdire dîvânı, el-Asma‘î'ye dayanan Muhammed b. el-‘Abbâs el-Yezîdî'nin inceleme yazısıyla (Leiden Or. 115; Ayasofya 3932–3934 vd.) bilinir; Engelmann (1858) ve N. el-Esed (1969) yayımlamıştır (II, 214). el-Mütelemmis'in dîvânı Ebû ‘Ubeyde ve el-Asma‘î'nin inceleme yazılarından hareketle el-Esrem tarafından düzenlenmiştir; Ayasofya 3931'in ‘el-Asma‘î adına’ başlığı yanlıştır, doğru başlığı Brit. Mus. Or. 7783 taşır (II, 174). Bişr b. Ebî Hâzim'in şiirlerini Ebû ‘Amr b. el-‘Alâ'nın yanında dinleyen el-Asma‘î dîvânına inceleme yazısı yazmıştır (II, 212). Müzâhim el-‘Ukaylî dîvânını düzenleyenlerden birinin dolaylı bilgilere göre el-Asma‘î olabileceği (II, 398) ve A‘şâ Hamdân için inceleme yazısının Ebü'l-Ferec'ce hâlâ bilindiği (II, 345) belirtilir.
+
+- **Dayanak (Mevcut Yazma ve İktibas):** Leiden Or. 115 ve Or. 2670; Paris 5891; Ayasofya 3931–3936; Brit. Mus. Or. 7783; İbn Hayr, Fihrist 393–398; Kâlî, Emâlî II, 229 (GAS II, 112, 174, 211–212, 214, 345, 398).
+- **Öncüller:** Hâdire dîvânında el-Asma‘î ve el-Yezîdî ekolü, Mütelemmis'te ise Ebû ‘Ubeyde'nin hasmâne tavrı nedeniyle rivayette bulunmaması ayırt edici özelliktir (GAS II, 174). Nâbiğa için Ebû ‘Amr b. el-‘Alâ'dan okuma, aynı hocadan rivayetin Basra ekolündeki sürekliliğini gösterir (II, 112).
+- **Sezgin'in İhtiyat Kaydı:** Nâbiğa'nın dîvânının Kordoba'ya ulaşma biçimi ‘belki’ ile verilir (II, 112); Müzâhim için el-Asma‘î'nin tertibi dolaylı bilgilere dayanır (II, 398). Mütelemmis'te yazma başlıkları arasındaki karışıklık Sezgin tarafından düzeltilmiştir (II, 174).
+- **Sonraki Etki:** Bu tertipler Ebû ‘Alî el-Kâlî ve İbn Hayr'ın Fihrist'i üzerinden Endülüs'e girmiş, Hizâne'nin müellifi dahil sonraki nesillerce kullanılmıştır (GAS II, 112, 211). Avrupa dillerine aktarımı GAS'ta belirtilmiyor; Engelmann'ın Hâdire neşri Latince çevirili ilk baskıdır (II, 214).
+- **GAS:** GAS II, 112, 174, 211–212, 214, 345, 398
+
+### 39. Bedevî bilgi vericilere ve doğrudan hocalara dayanan malzeme — *Ebû Mehdî, ‘Atâ' b. Mus‘ab ve Bedevî referanslar* (`Sözlükbilim`)
+
+GAS, el-Asma‘î'nin malzemesini topladığı kaynaklara dair dağınık ama somut veriler sunar. Hocaları arasında lisana vâkıf Bedevilerden Ebû Mehdî (muhtemelen 175/791 dolaylarında öldü; bunadığı söylenir; GAS VIII, 30) ve Basralı ‘Atâ' b. Mus‘ab el-Milt (170/786 civarı; VIII, 56) anılır. Hişâm b. İbrâhîm (Kernebâ'dan) şiir ve eyyâm bilgisiyle el-Asma‘î'nin meclislerine devam eden bir sözlükbilimcidir (VIII, 129). ‘Lisana vâkıf diğer Bedeviler’ listesinde el-Asma‘î'nin kendisinden naklettiği Ebü'l-Eşheb (VIII, 48) ile, el-Asma‘î'nin referansı olarak anılan İbn Ebî Tarafa ve Cumey‘ b. Ebî Gâdire (VIII, 49) yer alır. Şiir malzemesinde el-Asma‘î düzenlemelerinin büyük ölçüde Hammâd er-Râviye'nin rivayetlerine, kısmen de Ebû ‘Amr b. el-‘Alâ'nın veya adı verilmeyen Bedevilerin rivayetlerine dayandığı kaydedilir (II, 124); el-Asma‘î, Hammâd'dan İmruülkays şiirlerinin büyük bölümü dahil çeşitli şiirler rivayet etmiş, GAS bu şiirlerin ilk kez Hammâd tarafından derlenmediğini, Hammâd'ın kısmen yazılı malzemenin râvîsi olduğunu hatırlatır (I, 367).
+
+- **Dayanak (İktibas (Kâlî, Bâri‘ ve Ebü'ţ-Ṭayyib, Merâtib aktarımları)):** Kâlî, Bâri‘ 535; Ebü'ṭ-Ṭayyib, Merâtibü'n-naḥviyyîn 72; Süyûṭî, Müzhir II, 406 (GAS VIII, 30, 48–49, 56, 129; II, 124; I, 367).
+- **Öncüller:** Aynı Bedevî çevreden Ebû ‘Ubeyde, Ebû Zeyd el-Ensârî ve Yûnus b. Habîb de beslenmiştir; ‘Atâ' b. Mus‘ab Ebû ‘Ubeyde ile el-Asma‘î'nin ortak hocası olarak anılır (GAS VIII, 56). Hammâd er-Râviye'nin rivayetleri el-Asma‘î düzenlemelerine ana kaynaklık eder (II, 124).
+- **Sezgin'in İhtiyat Kaydı:** Ebû Mehdî'nin ölüm tarihi ‘muhtemelen’ ile verilir (VIII, 30). Bedevî listesinde alıntı yeri gösterilir ancak el-Asma‘î ile ilişki yalnızca ‘referansı’ ya da ‘ondan nakleder’ diye belirtilir; Hammâd'ın rivayetinin sözlü mü yazılı mı olduğu konusunda Sezgin ihtiyatlı davranır (I, 367).
+- **Sonraki Etki:** Bu saha malzemesi Ebû ‘Ubeyd'in Garîbü'l-musannef'i, İbnü's-Sikkît'in İslâhu'l-mantık'ı ve el-Kâlî'nin Bâri‘'i gibi eserlerde alıntılar yoluyla yaşamıştır (GAS VIII, 30, 48–49). Batı'ya etkisi GAS'ta belirtilmiyor.
+- **GAS:** GAS I, 367; II, 124; VIII, 30, 48–49, 56, 129
+
 ## 5. Biyografi
 Sezgin'e göre Ebû Sa‘îd ‘Abdülmelik b. Kureyb el-Bâhilî 122/740'ta Basra'da doğmuş, memleketinde öğrenim görmüş ve başlangıçta yoksul koşullarda yaşamıştır (GAS VIII, 71; ayrıca III, 364).
 
@@ -71,7 +121,7 @@ Sezgin'e göre el-Asma‘î'nin ilmî çalışmalarının ağırlık noktası n�
 - **GAS Atfı:** GAS VIII, 71; XVI, 26–27, 275
 
 ### 7.2 Asma‘iyyât antolojisi — *92 kasîde ve 71 şairden parçalar* (`Şiir Antolojisi`)
-Asma‘iyyât, Hammâd er-Râviye ve el-Mufaddal'dan sonraki üçüncü büyük antolojidir: 92 kasîde ve 71 şairin parçaları (44 câhiliyye, 14 muhadram, 6 İslâmî, 7 meçhul). Hârûn er-Reşîd'in isteğiyle derlendiği söylenir. Mukıllûn şairlerden bir seçmedir; Sezgin, Brockelmann'ın malzemenin büyük ölçüde tükendiği görüşünü reddeder (GAS II, 55–56).
+Asma‘iyyât, Hammâd er-Râviye ve el-Mufaddal'dan sonraki üçüncü büyük antolojidir: 92 kasîde ve 71 şairin parçaları (44 câhiliyye, 14 muhadram, 6 İslâmî, 7 meçhul). Hârûn er-Reşîd'in isteğiyle derlendiği söylenir. Mukıllûn şairlerden bir seçmedir; Sezgin, Brockelmann'ın malzemenin büyük ölçüde tükendiği görüşünü reddeder (GAS II, 55–56). Asma‘iyyât üzerine Tunus'ta H. H. ‘Abdülvehhâb'ın (el-Asma‘iyyât: Varakât ‘ani'l-hadâreti'l-‘arabiyye bi-İfrîkıyyeti't-Tûnisiyye III, Tunus 1972, s. 91–99) ve M. C. ‘A. ed-Düleymî'nin Mufaddaliyyât ile Asma‘iyyât'taki haber cümlelerini inceleyen yüksek lisans tezinin (Kahire Üniv. 1980) bulunduğu kaydedilir (GAS IX, 257).
 
 - **Dayanak (Sezgin'in Tespiti):** GAS II, 55–56; XVI, 262, 275
 - **Öncüllerle Karşılaştırma:** Hammâd er-Râviye, el-Mufaddal b. Seleme
@@ -80,7 +130,7 @@ Asma‘iyyât, Hammâd er-Râviye ve el-Mufaddal'dan sonraki üçüncü büyük 
 - **GAS Atfı:** GAS II, 53–56; XVI, 262, 275, 336
 
 ### 7.3 Altı şairin dîvânı — *Tarafe tertibinin filolojik kökeni* (`Dîvân Düzenleme`)
-el-Asma‘î Nâbiğa ez-Zübyânî, ‘Antere, Tarafe, Züheyr, ‘Alkame ve İmruülkays şiirlerini düzenlemiştir. Tarafe'nin en eski filolojik tertibi ona dayanır; Ebû ‘Amr b. el-Alâ'nın ona rivayet izni vermiş olması muhtemeldir. [[ibnus-sikkit|İbnü's-Sikkît]]'in şerhi onun tertibine dayanır (GAS II, 117, 120).
+el-Asma‘î Nâbiğa ez-Zübyânî, ‘Antere, Tarafe, Züheyr, ‘Alkame ve İmruülkays şiirlerini düzenlemiştir. Tarafe'nin en eski filolojik tertibi ona dayanır; Ebû ‘Amr b. el-Alâ'nın ona rivayet izni vermiş olması muhtemeldir. [[ibnus-sikkit|İbnü's-Sikkît]]'in şerhi onun tertibine dayanır (GAS II, 117, 120). Nâbiğa ez-Zübyânî'nin dîvânını Ebû ‘Amr b. el-‘Alâ'nın yanında okumuş ve düzenlemiştir; İbnü'n-Nedîm 157'ye göre bu düzenleme belki Ebû ‘Alî el-Kâlî ile 330/942'de Kordoba'ya ulaşmıştır (GAS II, 112). İmruülkays dîvânında el-Asma‘î'nin düzenlemesi büyük ölçüde Hammâd er-Râviye'ye, kısmen Ebû ‘Amr b. el-‘Alâ'nın veya adı verilmeyen Bedevilerin rivayetlerine dayanır; el-Asma‘î, Hammâd'dan İmruülkays şiirlerinin büyük bölümünü rivayet etmiştir (GAS II, 124; I, 367). Ebû Ca‘fer eṭ-Ṭûsî'nin rivayetinde yedi şiir Ahmed b. Hâtim aracılığıyla el-Asma‘î'nin (ya da Ebû ‘Ubeyde'nin) düzenlemesine dayanır; Escurial 302'deki İbnü'n-Nehhâs nüshası el-Asma‘î ve Ebû ‘Ubeyde'nin eleştiri yazılarını özetler (GAS II, 124–125).
 
 - **Dayanak (Sezgin'in Tespiti):** GAS II, 108, 117, 120; XVI, 275
 - **Öncüllerle Karşılaştırma:** [[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]]
@@ -89,16 +139,16 @@ el-Asma‘î Nâbiğa ez-Zübyânî, ‘Antere, Tarafe, Züheyr, ‘Alkame ve İ
 - **GAS Atfı:** GAS II, 108, 117, 120
 
 ### 7.4 Câhiliyye ve muhadram şairlerin dîvân düzenlemeleri — *XVI, 275–276 listesine göre onlarca şair* (`Dîvân Düzenleme`)
-Sezgin, XVI, 275–276'da el-Asma‘î'nin düzenlediği/rivayet ettiği dîvânları sıralar: Lebîd, el-A‘şâ Meymûn, ‘Urve b. el-Verd, Mühelhil, Evs b. Hacer, el-Mütelemmis, A‘şâ Bâhile, el-Hutay'e, Düreyd b. es-Simme, Hassân b. Sâbit, el-Hansâ', Ebû Zü‘eyb ve çok sayıda başkası. Her biri eser kayıtlarında ayrı verilmiştir.
+Sezgin, XVI, 275–276'da el-Asma‘î'nin düzenlediği/rivayet ettiği dîvânları sıralar: Lebîd, el-A‘şâ Meymûn, ‘Urve b. el-Verd, Mühelhil, Evs b. Hacer, el-Mütelemmis, A‘şâ Bâhile, el-Hutay'e, Düreyd b. es-Simme, Hassân b. Sâbit, el-Hansâ', Ebû Zü‘eyb ve çok sayıda başkası. Her biri eser kayıtlarında ayrı verilmiştir. Selâme b. Cendel'in dîvânı için Ebû ‘Amr eş-Şeybânî ve el-Asma‘î'nin inceleme yazıları vardı; el-Kâlî'nin İspanya'ya götürdüğü nüsha el-Asma‘î'nin inceleme yazısına dayanıyor olabilir (GAS II, 193). Ebü'l-Esved ed-Du‘elî'nin dîvânı Ebû ‘Amr eş-Şeybânî, el-Asma‘î ve es-Sükkerî tarafından düzenlenmiştir (GAS II, 346). Hüzeyl şiirinde es-Sükkerî'nin ilk rivayet zincirlerinden biri er-Riyâşî – el-Asma‘î – Ebû ‘Umâre b. Ebî Tarafe el-Hüzelî ve İbn İdrîs (eş-Şâfi‘î) şeklindedir (GAS II, 45); el-Asma‘î'nin bilgilerini esas aldığı İbn Ebî Tarafe el-Hüzelî özellikle Hüzeyl şairlerinin ahbârı için alıntılanır (II, 256). el-Asma‘î, cîm kafiyeli kasîdenin şairinin adının ed-Dâhil (= Züheyr) b. Harâm ve Sehm b. Mu‘âviye kabilesinden olduğunu söylemiştir (GAS II, 258–259).
 
 - **Dayanak (Sezgin'in Tespiti):** GAS XVI, 275–276; 127, 132, 142, 149, 172, 174, 187, 189, 196, 203, 205, 211, 212, 213–214, 222, 228, 237, 243, 246, 248, 249, 252, 256, 257, 267, 269, 286, 291, 313, 333, 336, 345
 - **Öncüllerle Karşılaştırma:** [[ebu-amr-b-el-ala|Ebû ‘Amr b. el-‘Alâ]]
 - **Sezgin'in İhtiyat Kaydı:** Listenin İbnü'n-Nedîm'deki 24 tertibe dayandığı belirtilir; hangilerinin günümüze ulaştığı çoğu için açıklanmaz.
 - **Sonraki Etkisi:** Dîvânların bir kısmı [[ebu-ali-el-kali|el-Kâlî]] ile İspanya'ya ulaştı (örn. ‘Amr b. Şe's)
-- **GAS Atfı:** GAS 127, 132, 142, 149, 172, 174, 187, 189, 196, 203, 205, 211, 212, 213–214, 222, 228, 237, 243, 246, 248, 249, 252, 256, 257, 267, 269, 286, 291, 313, 333, 336, 345; XVI, 275–276
+- **GAS Atfı:** GAS II, 127, 132, 142, 149, 172, 174, 187, 189, 196, 203, 205, 211, 212, 213–214, 222, 228, 237, 243, 246, 248, 249, 252, 256, 257, 267, 269, 286, 291, 313, 333, 336, 345; XVI, 275–276
 
 ### 7.5 İslâmî ve Emevî dönemi şairlerinin dîvân düzenlemeleri — *Cerîr, el-Ferezdak, el-‘Accâc, Ru'be, Zürrumme vb.* (`Dîvân Düzenleme`)
-Sezgin'in listesinde Cerîr (tertiplerden biri el-Asma‘î'nin eliyle yazılmıştır), el-Ferezdak (tertip kısmen kalmıştır), el-‘Accâc, Ru'be, Zürrumme (el-Asma‘î tertibinin nüshaları Vatikan 1109/5, Tahran Sipahsâlâr 3337 vb.), er-Râ‘î, İbn Kays er-Rukayyât, İbn Herme ve Ebû Hayye en-Numeyrî yer alır.
+Sezgin'in listesinde Cerîr (tertiplerden biri el-Asma‘î'nin eliyle yazılmıştır), el-Ferezdak (tertip kısmen kalmıştır), el-‘Accâc, Ru'be, Zürrumme (el-Asma‘î tertibinin nüshaları Vatikan 1109/5, Tahran Sipahsâlâr 3337 vb.), er-Râ‘î, İbn Kays er-Rukayyât, İbn Herme ve Ebû Hayye en-Numeyrî yer alır. Müderris b. Rib‘î'nin dîvânı el-Asma‘î ve es-Sükkerî'nin de bulunduğu çok sayıda filolog tarafından düzenlenmiştir (GAS II, 386). er-Râ‘î'nin dîvânı el-Asma‘î'nin inceleme yazısıyla ya da rivayetiyle bilinir; Ebû Hâtim es-Sicistânî onu el-Asma‘î'nin yanında okumuş, el-Bekrî Mu‘cem'inde yaklaşık 60 yerde kullanmış, belki el-Asma‘î'ye ait bir inceleme yazısı h. 5. yüzyılda İspanya'da bilinmiştir (GAS II, 388–389). Ziyâd el-A‘cem'in dîvânını da el-Asma‘î düzenlemiştir; el-Asma‘î ve ekolünün dîvân nakli için ayrıca Zeccâcî, Mecâlis 48'e gönderilir (GAS IX, 282–283).
 
 - **Dayanak (Sezgin'in Tespiti):** GAS 358, 362, 367, 368–369, 386, 388–389, 396, 418, 445, 465; XVI, 275–276
 - **Öncüllerle Karşılaştırma:** Ebû ‘Amr eş-Şeybânî (Nekâ'id'de)
@@ -152,7 +202,7 @@ Mutâbaka İbn Reşîk (‘Umde II, 7), iltifât Ebû Hilâl el-‘Askerî (Sın
 - **GAS Atfı:** GAS XVI, 13, 15–16, 18, 66
 
 ### 7.11 Şairlerin ve şiirlerin metin eleştirisi — *Sahte şiir, ‘abîd eş-şi‘r’, müvelled şâhid sorunu* (`Şiir Eleştirisi`)
-el-Asma‘î Züheyr ve el-Hutay'e'ye ‘abîdü'ş-şi‘r’ der (II, 23). ‘Alkame için Lahmî Kâbûs ve Zibrikân'ı anan şiiri sahte sayar (II, 121); Züheyr'in uzun düzeltmelerini eleştirir (II, 119). Nahiv öğrenmiş müvelled şairlerin beyitlerini şâhid saymaz (II, 347, el-Kümeyt; Tırımmâh II, 351). Ru'be'nin babası el-‘Accâc'dan aşırdığını ve hata yaptığını söyler (II, 368). Ebû Du‘âd'a ait kırk kasîdenin gerçekte Halef el-Ahmer'e ait olduğu tespiti II, 168'de anılır. Ayrıca el-Asma‘î'nin Beşşâr'ı ‘şairlerin mührü’ saydığı (II, 456), bazı şairleri önemli şairler arasında andığı (II, 154) ve ‘Îsâ b. Yezîd'i uydurmakla suçladığı (XVI, 187) aktarılır.
+el-Asma‘î Züheyr ve el-Hutay'e'ye ‘abîdü'ş-şi‘r’ der (II, 23). ‘Alkame için Lahmî Kâbûs ve Zibrikân'ı anan şiiri sahte sayar (II, 121); Züheyr'in uzun düzeltmelerini eleştirir (II, 119). Nahiv öğrenmiş müvelled şairlerin beyitlerini şâhid saymaz (II, 347, el-Kümeyt; Tırımmâh II, 351). Ru'be'nin babası el-‘Accâc'dan aşırdığını ve hata yaptığını söyler (II, 368). Ebû Du‘âd'a ait kırk kasîdenin gerçekte Halef el-Ahmer'e ait olduğu tespiti II, 168'de anılır. Ayrıca el-Asma‘î'nin Beşşâr'ı ‘şairlerin mührü’ saydığı (II, 456), bazı şairleri önemli şairler arasında andığı (II, 154) ve ‘Îsâ b. Yezîd'i uydurmakla suçladığı (XVI, 187) aktarılır. el-Asma‘î'nin Ebû ‘Amr eş-Şeybânî ile şiir yorumlamaları hakkında yaptığı iki tartışma Zeccâcî, Mecâlis 18–20 ve 203–204'te kayıtlıdır (GAS XVI, 296). İbnü'l-Mukaffa‘ın el-Âdâbü'l-kebîr'inde yalnızca bir dil hatası bulduğunu savunduğu Süyûtî, Müzhir II, 158'e dayanılarak aktarılır (GAS XVII, 13).
 
 - **Dayanak (Sezgin'in Tespiti):** GAS II, 23, 119, 121, 168, 347, 351, 368
 - **Öncüllerle Karşılaştırma:** Yok
@@ -188,7 +238,7 @@ el-Enbârî'deki 24 alıntı muhtemelen el-Asma‘î'nin Eddâd'ındandır (Ekle
 - **GAS Atfı:** GAS VIII, 73, 133, 267
 
 ### 7.15 Etimoloji: K. el-İştikâk — *Tür adlarının köken açıklaması* (`Sözlükbilim`)
-K. el-İştikâk günümüze ulaşmıştır (Meşhed Rıdâ 3644; Reisülküttap 879/4); Hârzencî'nin Tekmile'sinin kaynağıdır. Ünlü neşirleri Zâhir (1953–54) ve Âl Yâsîn (1968)'dir (GAS VIII, 72; XVI, 277).
+K. el-İştikâk günümüze ulaşmıştır (Meşhed Rıdâ 3644; Reisülküttap 879/4); Hârzencî'nin Tekmile'sinin kaynağıdır. Ünlü neşirleri Zâhir (1953–54) ve Âl Yâsîn (1968)'dir (GAS VIII, 72; XVI, 277). K. el-İştikâk'ın R. ‘Abdüttevvâb ve Ş. el-Hâdî tarafından Kahire 1980'de yayımlanmış bir neşri daha vardır (GAS IX, 313; Ekler, VIII, 71–72'ye ilişkin).
 
 - **Dayanak (Yazma & Neşir):** GAS VIII, 72; XVI, 277
 - **Öncüllerle Karşılaştırma:** Yok
@@ -287,7 +337,7 @@ Sezgin'e göre el-Asma‘î meşhur bir filologdur ve zooloji alanındaki filolo
 - **GAS Atfı:** GAS III, 364–365
 
 ### 7.26 Botanik: K. en-Nebât ve'ş-şecer — *Alıntılara dayalı eski bir bitki kitabı* (`Botanik`)
-Ebû ‘Ubeyd el-Asma‘î'den yaklaşık 200 bitki açıklaması alıntılar; Ebû Hanîfe basılı bölümde 14 kez, K. en-Nebât III ve V'de toplam 137 alıntı yapar. Sezgin, bu alıntıların günümüzdeki metinden daha ayrıntılı, muhtemelen daha eski bir rivayeti gösterdiğini belirtir. Silberberg'e göre günümüzdeki metin yaklaşık 300 bitki adının listesidir, özgün sayılmaz ve sözlüklerdeki alıntıların hiçbiri Haffner neşrinde bulunmaz; Silberberg el-Asma‘î'nin botanik ilgisini alıntılarla gösterir (GAS IV, 333–334). IV, 308'de el-Asma‘î, [[ibnus-sikkit|İbnü's-Sikkît]] ve en-Nadr b. Şümeyl'in araştırılması gereken botanik öncüler olduğu belirtilir.
+Ebû ‘Ubeyd el-Asma‘î'den yaklaşık 200 bitki açıklaması alıntılar; Ebû Hanîfe basılı bölümde 14 kez, K. en-Nebât III ve V'de toplam 137 alıntı yapar. Sezgin, bu alıntıların günümüzdeki metinden daha ayrıntılı, muhtemelen daha eski bir rivayeti gösterdiğini belirtir. Silberberg'e göre günümüzdeki metin yaklaşık 300 bitki adının listesidir, özgün sayılmaz ve sözlüklerdeki alıntıların hiçbiri Haffner neşrinde bulunmaz; Silberberg el-Asma‘î'nin botanik ilgisini alıntılarla gösterir (GAS IV, 333–334). IV, 308'de el-Asma‘î, [[ibnus-sikkit|İbnü's-Sikkît]] ve en-Nadr b. Şümeyl'in araştırılması gereken botanik öncüler olduğu belirtilir. K. en-Nebât'ın yazmaları arasında Kahire, Dâr, Teymûr târîh 890 (s. 137–169; kenarında el-Asma‘î'nin K. en-Nebât'ına ait Ta‘likât bulunur; GAS VIII, 174), Medine ‘Ârif Hikmet mec. 116 (eski) ve mec. 33/2 (vr. 344–366, iyi kopya) sayılır (GAS VIII, 268). İbn Sîde'nin Muhassas XI, 65–74'te alıntıladığı K. el-Kerm, Haffner tarafından el-Asma‘î'nin eseri olarak yayımlanmış, ancak Ebû Hâtim'in eseri olması muhtemel görülmüştür (GAS VIII, 95; IV, 336).
 
 - **Dayanak (Sezgin'in Tespiti ve Modern Araştırmacı Değerlendirmesi):** GAS IV, 308, 333–334; VIII, 75
 - **Öncüllerle Karşılaştırma:** en-Nadr b. Şümeyl, [[ibnus-sikkit|İbnü's-Sikkît]] (çağdaşlar)
@@ -314,7 +364,7 @@ K. el-Envâ' [[ibn-kuteybe|İbn Kuteybe]] (Envâ' 158–159, 166), el-Merzûkî 
 - **GAS Atfı:** GAS VII, 344–345
 
 ### 7.29 Cezîretü'l-‘Arab coğrafyası — *Arabistan'ın dört bölgeli tasviri* (`Coğrafya`)
-K. Cezîretü'l-‘Arab temel ve oldukça kapsamlı bir eserdir; yalnız yarımadayla sınırlı değildir (Sîrâf, Belh, Semerkant), fiziki coğrafyayı da içerir ve Arabistan'ı Yemen, Necd, Hicaz, Tihâme olarak dörde böler (Yâkût II, 78). Yâkût'ta yaklaşık 350 alıntısı vardır; adı yalnız 30 kez anılır, çoğunda ‘el-Asma‘î’ denir. Eser sonraki coğrafyacılar arasında çok rağbet görmüştür (GAS XV, 7–8; XIV, 7).
+K. Cezîretü'l-‘Arab temel ve oldukça kapsamlı bir eserdir; yalnız yarımadayla sınırlı değildir (Sîrâf, Belh, Semerkant), fiziki coğrafyayı da içerir ve Arabistan'ı Yemen, Necd, Hicaz, Tihâme olarak dörde böler (Yâkût II, 78). Yâkût'ta yaklaşık 350 alıntısı vardır; adı yalnız 30 kez anılır, çoğunda ‘el-Asma‘î’ denir. Eser sonraki coğrafyacılar arasında çok rağbet görmüştür (GAS XV, 7–8; XIV, 7). Tâcü'l-‘arûs XVII, 519'da K. Cezîretü'l-‘Arab'dan alıntı yapılır (GAS VIII, 268). Ebû ‘Ubeyde'nin, el-Asma‘î gibi Arabistan coğrafyasına dair müstakil bir eser yazıp yazmadığı bilinmez (GAS XV, 5–6); Muhammed b. Habîb'in Arabistan eserinin tertibi muhtemelen el-Asma‘î'nin Cezîretü'l-‘Arab'ına benzer (XV, 13–14). Yâküt'taki bazı ‘Âmirî iktibaslarının muhtemelen el-Asma‘î'nin kitabı vasıtasıyla yapıldığı (XV, 1), İbnü'l-Mücâvir'in kaynakları arasında belki el-Asma‘î'nin Cezîretü'l-‘Arab'ının bulunduğu (XIV, 432) ve el-Hemdânî öncesi Arabistan eserlerinde dilbilim vurgusunun ön planda olduğu (XIV, 199) kaydedilir.
 
 - **Dayanak (Sonraki Âlimin Alıntıları (Sezgin'in dökümü)):** GAS XV, 7–8, 27; XIV, 7
 - **Öncüllerle Karşılaştırma:** Yok
@@ -332,7 +382,7 @@ K. ed-Dârât birkaç yazmayla (Kahire, Yale, Ayasofya 4836) bulunur; Haffner (e
 - **GAS Atfı:** GAS VIII, 75–76; XV, 19–20
 
 ### 7.31 Maddî kültür sözlükleri — *Silâh, semer-licâm, rahl, delv, meysir-kıdâh, hamr, sehâb* (`Maddî Kültür`)
-K. es-Silâh (Escorial 1895'te derleme halinde) İbn Sîde'nin kaynağıdır. K. es-Serc ve'l-licâm, er-Rahl, ed-Delv, es-Saky ve'l-mevârid, el-Meysir ve'l-kıdâh, Esmâ' el-hamr ve Esmâ' es-sehâb de anılır (GAS VIII, 75–76, 268; XVI, 278).
+K. es-Silâh (Escorial 1895'te derleme halinde) İbn Sîde'nin kaynağıdır. K. es-Serc ve'l-licâm, er-Rahl, ed-Delv, es-Saky ve'l-mevârid, el-Meysir ve'l-kıdâh, Esmâ' el-hamr ve Esmâ' es-sehâb de anılır (GAS VIII, 75–76, 268; XVI, 278). el-Bîrûnî'nin el-Cemâhir 252'de alıntıladığı K. es-Silâh belki el-Bâhilî'nin aktarımı veya düzenlemesiyle el-Asma‘î'nin kitabıdır (GAS VIII, 89). Anonim bir silahlar kitabı, el-Asma‘î'nin henüz kimliği belirlenmemiş bir öğrencisi tarafından yazılmıştır (se'eltü'l-Eşma‘î) ve bir parçası günümüze ulaşmıştır (GAS VIII, 257).
 
 - **Dayanak (Sezgin'in Tespiti):** GAS VIII, 75–76, 268; XVI, 278
 - **Öncüllerle Karşılaştırma:** Yok
@@ -341,7 +391,7 @@ K. es-Silâh (Escorial 1895'te derleme halinde) İbn Sîde'nin kaynağıdır. K.
 - **GAS Atfı:** GAS VIII, 75–76, 268
 
 ### 7.32 Kur'an ve hadise yaklaşımı — *İhtiyatlı tutum* (`Hadis ve Kur'an Filolojisi`)
-Sezgin'e göre el-Asma‘î dindarlığı nedeniyle Kur'an'ı ve hadisi yorumlamamıştır (rivayet edilir). Buna rağmen Garîb el-hadîs kitabı bütün listelerde anılır ve Ebû ‘Ubeyd'in eserinin kaynağıdır (GAS VIII, 71, 76).
+Sezgin'e göre el-Asma‘î dindarlığı nedeniyle Kur'an'ı ve hadisi yorumlamamıştır (rivayet edilir). Buna rağmen Garîb el-hadîs kitabı bütün listelerde anılır ve Ebû ‘Ubeyd'in eserinin kaynağıdır (GAS VIII, 71, 76). Yedi sahih kıraat imamından Nâfi‘ b. ‘Abdurrahmân el-Leysî'nin talebeleri arasında el-Asma‘î ile Kâlûn ‘Îsâ b. Mînâ' sayılır (GAS I, 9).
 
 - **Dayanak (Biyobibliyografi):** GAS VIII, 71, 76
 - **Öncüllerle Karşılaştırma:** Yok
@@ -350,7 +400,7 @@ Sezgin'e göre el-Asma‘î dindarlığı nedeniyle Kur'an'ı ve hadisi yorumlam
 - **GAS Atfı:** GAS VIII, 71, 76
 
 ### 7.33 Hocalık ve öğretim — *Öğrenciler ve Emîn'in terbiyesi* (`Eğitim`)
-Hârûn onu oğlu el-Emîn'in eğitimiyle görevlendirmiştir. Öğrencileri [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]], Ebû ‘Ubeyd, er-Riyâşî, es-Sükkerî, Ebû Nasr el-Bâhilî, el-Lihyânî ve yeğeni İbn Ahi'l-Asma‘î'dir (GAS VIII, 71, 88, 93, 96, 126; XVI, 280).
+Hârûn onu oğlu el-Emîn'in eğitimiyle görevlendirmiştir. Öğrencileri [[ebu-hatim-es-sicistani|Ebû Hâtim es-Sicistânî]], Ebû ‘Ubeyd, er-Riyâşî, es-Sükkerî, Ebû Nasr el-Bâhilî, el-Lihyânî ve yeğeni İbn Ahi'l-Asma‘î'dir (GAS VIII, 71, 88, 93, 96, 126; XVI, 280). Öğrenci ve dinleyici çevresine ayrıca şunlar girer: Ebû Muhammed ‘Abdullâh b. Muhammed b. Hârûn (VIII, 89), ‘Alî b. el-Mugîre el-Esrem (VIII, 90), İbrâhîm b. Süfyân ez-Ziyâdî (VIII, 92), Hişâm b. İbrâhîm (VIII, 129), Süleymân b. Ma‘bed el-Mervezî (VIII, 191), Sâlih b. İshâk el-Cermî (IX, 72), el-Mâzinî (IX, 75), İbrâhîm b. Yahyâ el-Yezîdî (IX, 74), Ahmed b. ‘Ubeyd b. Nâsıh el-Kûfî (IX, 139), Hammâd b. İshâk (XVI, 201), Sehl b. Muhammed (XVI, 282) ve hadis râvîsi Ebû Müslim el-Keccî (GAS I, 161); Ebû Nasr Ahmed b. Hâtim Suveyd b. Ebî Kâhil'in dîvânını onun önünde okumuştur (GAS II, 166). Ebü'l-‘Aynâ' ve el-Câhiz Basra'daki ortak çevrelerde onunla bir araya gelmiştir (XVII, 20, 56).
 
 - **Dayanak (Biyobibliyografi):** GAS VIII, 71, 88, 93, 96, 126; XVI, 280
 - **Öncüllerle Karşılaştırma:** Yok
@@ -359,7 +409,7 @@ Hârûn onu oğlu el-Emîn'in eğitimiyle görevlendirmiştir. Öğrencileri [[e
 - **GAS Atfı:** GAS VIII, 71–72, 88, 93, 96, 126
 
 ### 7.34 Sonraki lügat ve edebiyat eserlerinin kaynağı — *Eğânî, Muvaşşah, Muhassas, Tekmile* (`Kaynak Değeri`)
-Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin Eğânî'deki rivayetleri çoğunlukla el-Asma‘î'dir (XVI, 162, 334–335). İbn Sîde'nin Muhassas'ı, Hârzencî'nin Tekmile'si, Zemahşerî ve Yâkût eserlerinden yararlanmıştır (VII, 344–345; VIII, 72–76; XV, 7–8, 27).
+Ebü'l-Ferec el-İsfahânî ve el-Yezîdî onu kaynak almış; er-Riyâşî'nin Eğânî'deki rivayetleri çoğunlukla el-Asma‘î'dir (XVI, 162, 334–335). İbn Sîde'nin Muhassas'ı, Hârzencî'nin Tekmile'si, Zemahşerî ve Yâkût eserlerinden yararlanmıştır (VII, 344–345; VIII, 72–76; XV, 7–8, 27). el-Cerbâzkânî'nin K. er-Revha'sında en sık zikredilen referanslar arasında el-Asma‘î bulunur (GAS VIII, 205); el-Hattâbî Garîbü'l-hadîs önsözünde öncüller arasında onu sayar (GAS VIII, 208); el-Ezherî, el-Hârzencî'yi eleştirirken kaynaklar arasında el-Asma‘î'ye ait K. Mâ ihtelefe lafzuhû ve ittefeka ma‘nâhu'yu anar (GAS VIII, 196); el-Asma‘î'nin lugata dair eserleri İbnü'l-Haddâd'ın Ef‘âl'inde en sık kullanılan kaynaklar arasındadır (GAS VIII, 268); el-‘Askerî'nin el-Maşûn'u (XVI, 71) ve Ğulâm Sa‘leb'in K. el-Yevm ve'l-leyle'si (VII, 354) onu kaynaklar arasında sayar.
 
 - **Dayanak (Sonraki Âlimlerin Kullanımı):** GAS XVI, 162, 334–335; VII, 344–345; VIII, 72–76; XV, 27
 - **Öncüllerle Karşılaştırma:** Yok

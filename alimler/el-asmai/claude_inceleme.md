@@ -66,3 +66,16 @@ eser 110 (Belirsiz 31, Kayıp 29, Mevcut 28, İktibas 13, Şüpheli 7, Reddedile
 
 - Atıf denetimi yeniden çalıştırıldı; kalan uyarılar sayfa işareti eksikliğinden kaynaklanıyor.
 - 31 divan düzenlemesi için GAS tek tek mevcut/kayıp bilgisi vermediğinden statü 'Belirsiz' bırakıldı (XVI 275–276 başlığı: kısmen muhafaza edilmiş divan düzenlemeleri).
+
+## Bilimsel katkı taraması (2026-12-11)
+
+17 cildin tamamında âlimin adının geçtiği ve maddede atıf verilmemiş paragraflar tarandı. Katkı sayısı 34 → 39 (yeni 5), mevcut katkılara ekleme 12, atıf düzeltmesi 1.
+
+Yeni katkılar:
+- 35. Fuhûl ölçütünün tek tek şairlere uygulanması (GAS II, 148, 228, 242–243, 246–247, 257, 306, 388, 394, 400)
+- 36. Beğeni ve ret hükümleri: şiir türlerine göre nitelik değerlendirmesi (GAS I, 92; II, 172, 210–211, 253, 295, 444, 447, 458, 464, 534; XVI, 187; XVII, 13)
+- 37. Eski şiirin yazıya geçirilmesine ve araya sokulan beyitlere dair tanıklıklar (GAS II, 24, 98, 273–274, 299–300, 324–325)
+- 38. Dîvân tertiplerinin râvî zinciri ve Endülüs'e aktarımı (GAS II, 112, 174, 211–212, 214, 345, 398)
+- 39. Bedevî bilgi vericilere ve doğrudan hocalara dayanan malzeme (GAS I, 367; II, 124; VIII, 30, 48–49, 56, 129)
+
+Notlar: Cilt III–VI ve X–XIII'teki bloklar ‘esmâ'’ kökü, Ebû ‘Ubeyd ve benzeri eşleşmelerden oluştuğundan katkı çıkmadı; İbn Ahi'l-Asma‘î, Ebû ‘Ubeyde, Pseudo-Asma‘î ve şiir râvîsi/kaynak olarak anılan yüzlerce geçiş katkı sayılmadı. kontrol.txt'teki eser 99 atfı (GAS VIII, 268) doğrulandı: Ekler'de ‘S. 76, el-Eşma‘î’ girişi 268. sayfadadır, düzeltme gerekmedi. II, 273–274'te soruyu yönelttiği kişi ve II, 30 dipnotundaki konuşmanın içeriği belirsiz olduğundan ihtiyat kaydıyla verildi.
