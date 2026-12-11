@@ -8,6 +8,7 @@ Bu depo, Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (*Geschichte de
 
 | Bölüm | Açıklama | Link |
 |---|---|---|
+| **⚠️ Âlim Yazma Kuralları (Zorunlu)** | **Gemini, Claude ve ChatGPT için ortak V5 üretim anayasası (üst sınırsız katkılar dahil)** | [`ALIM_YAZMA_KURALLARI.md`](https://github.com/biraristo/depo/blob/main/ALIM_YAZMA_KURALLARI.md) |
 | **57 Hazır Âlim Maddesi** | Her âlim için `.json`, `.md`, `durum.json` ve Claude/ChatGPT inceleme raporları | [`alimler/`](https://github.com/biraristo/depo/tree/main/alimler) |
 | **Etkileşimli V5 Görüntüleyici** | 57 âlim, harita, bilgi grafiği ve 2.720+ eserin tek dosyalık HTML arayüzü | [`index.html`](https://github.com/biraristo/depo/blob/main/index.html) / [`GAS_Alimler_Goruntuleyici.html`](https://github.com/biraristo/depo/blob/main/GAS_Alimler_Goruntuleyici.html) |
 | **17 Cilt Tam OCR Metin** | 17 cildin tamamının aranabilir `.md` ve `.json` metinleri | [`metin/`](https://github.com/biraristo/depo/tree/main/metin) |
