@@ -1,0 +1,9 @@
+metin/
+_claude/
+scripts/
+*.zip
+*.docx
+*.csv
+GAS_Alimler_Goruntuleyici.html
+.git/
+CLAUDE.md
