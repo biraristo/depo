@@ -41,6 +41,12 @@
   "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik GAS külliyatına dayanır. Ana maddeler GAS V, 298–299 (matematikçiler) ve GAS VI, 189–190 (astronomlar) sayfalarındadır; GAS VII, 406'daki eklemeler (V. cilt için ek) ve V, VI, XIV. ciltlerdeki dağınık geçişler birleştirilmiştir. ana.txt'deki 'EL-HAZÎN ED-DÎLÎ EL-KİNÂNÎ' (GAS II, 425–426) ve 'EL-HÂZİNÎ' (GAS XIII, 304–306) maddeleri farklı kişilerdir (adaş) ve ayıklanmıştır. Cilt sonu dizin sayfalarına atıf verilmemiştir; dizinlerin gösterdiği gövde sayfalarına gidilmiştir. GAS V, 298'in başında yaşamı hakkında bilgi bulunmadığı belirtildiğinden doğum, ölüm ve hayat ayrıntıları 'GAS'ta açıkça belirtilmiyor' olarak bırakılmıştır. OCR kaynaklı bozukluklar (ör. 'Ḫâzin' yazımlarında aksan farkları, bazı yazma varak numaralarında okunamayan işaretler) metinde olduğu gibi, yanlış tamamlama yapılmadan aktarılmıştır. Arapça yazım, GAS'taki transliterasyondan yeniden kurulmuştur.",
   "adas_uyarisi": [
     {
+      "id": "ebu-cafer-muhammed-b-el-huseyn",
+      "ad": "Ebû Caʿfer Muḥammed b. el-Ḥüseyn",
+      "not": "GAS V, 304–306'da ayrı bir madde olarak ele alınan, el-Ḫucendî'nin çağdaşı matematikçidir; el-Ḫucendî'yi haksız yere eleştirdiği, rasyonel dik açılı üçgenleri sayı kuramı açısından incelediği bildirilir. İki orta orantının bulunmasına dair makalesinde Nikomedes'in çözümünü 'alet yöntemi' adıyla kelimesi kelimesine kullanmış, aleti ahşaptan yaptığını söylemiş ve Nikomedes çizgisi yerine hiperbol önermiştir (GAS V, 149). Künye benzerliğine rağmen Ebû Caʿfer el-Ḫâzin'den ayrı tutulmalıdır.",
+      "gas": "GAS V, 149; V, 304–306"
+    },
+    {
       "id": "el-hazin-ed-dili-el-kinani",
       "ad": "el-Ḥazîn ed-Dîlî el-Kinânî (ʿAmr b. ʿUbeyd [ya da ʿAbd] b. Vüheyb)",
       "not": "Emevîler döneminde Hicaz'da, çoğunlukla Medine'de yaşamış şairdir; Zübeyrîlere karşı hicivleriyle tanınır, ʿUmer b. Ebî Rebîʿa, Küseyyir ve el-Faḍl b. el-ʿAbbâs el-Lehebî ile atışmıştır; 1./7. yüzyılın muhtemelen son çeyreğinde ölmüştür. Matematikçi ve astronom Ebû Caʿfer el-Ḫâzin ile ilgisi yoktur; yalnız lakap benzerliği vardır.",

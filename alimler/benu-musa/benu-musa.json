@@ -798,6 +798,15 @@
       "alan": "Geometri",
       "ozet": "Clagett kardeşlerin açı üçe bölme yöntemi ile Stephan Pascal arasında bağlantı bulunduğunu gösteren dayanak noktalarına işaret etti; Kohl Pascal salyangozunun ona izafe edildiğini belirtir.",
       "gas": "GAS V, 247–248"
+    },
+    {
+      "hedef": "ahmed-b-muhammed-en-nihavendi",
+      "ad": "Aḥmed b. Muḥammed en-Nihâvendî el-Ḥâsib",
+      "tur": "Eser ithaf eden çağdaş",
+      "kategori": "aile-ogrenci",
+      "alan": "Astronomi",
+      "ozet": "2./8. yüzyılın ikinci yarısı ile 3./9. yüzyılın ilk yarısında yaşamış matematikçi ve astronom; astronomi-astroloji konulu el-Müdḫal ilâ ʿilmi'n-nücûm adlı kitabını Mûsâ b. Şâkir'in en büyük oğlu Muḥammed için kaleme almıştır.",
+      "gas": "GAS V, 226"
     }
   ],
   "eserler": [
@@ -1367,6 +1376,12 @@
         "nitelik": "Monografi / Makale",
         "konu": "Bizans seferi ve Efes.",
         "gas": "GAS XIII, 243"
+      },
+      {
+        "eser": "N. Terzioğlu, Das Vorwort des Astronomen Banî (sic) Mûsâ b. Şâkir zu den „Conica\" des Apollonios von Perge, İstanbul 1974",
+        "nitelik": "Önsöz incelemesi",
+        "konu": "Benû Mûsâ'nın Apollonios'un Konika'sına yazdığı önsöz",
+        "gas": "GAS VII, 403"
       }
     ],
     "kataloglar": [
@@ -1620,6 +1635,16 @@
       "gas": "GAS XIII, 243–244",
       "bolum": "Matematiksel Coğrafya",
       "icerik": "Meridyen ölçümü, Efes ve Hazar seferleri, harita çalışması"
+    },
+    {
+      "gas": "GAS V, 226",
+      "bolum": "Matematik (Aḥmed b. Muḥammed en-Nihâvendî maddesi)",
+      "icerik": "en-Nihâvendî'nin el-Müdḫal'i Muḥammed b. Mûsâ b. Şâkir için yazması"
+    },
+    {
+      "gas": "GAS VII, 403",
+      "bolum": "Astroloji/Meteoroloji ciltleri kaynakça",
+      "icerik": "Terzioğlu'nun Konika önsözü çalışması"
     }
   ],
   "cilt_matrisi": [

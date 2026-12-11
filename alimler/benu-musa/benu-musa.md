@@ -311,7 +311,7 @@ Kardeşler, Elemenler'deki çok sayıda problemi düz ve küre biçimli şekille
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait harita veya görsel belge kaydı yoktur.
 
-## 10. İlişkiler Ağı (26 Bağlantı)
+## 10. İlişkiler Ağı (27 Bağlantı)
 - **Mûsâ b. Şâkir** (`musa-b-sakir`) — [aile-ogrenci / Baba | Genel]: Üç kardeşin babası; rivayete göre gençliğinde haydut idi, sonra başka bir hayat sürdü ve el-Meʾmûn'un sarayında yüksek bir konuma geldi (İbnü'l-Ḳıfṭî, Ḥukemâʾ, 441). Üç oğlu da halifenin gönlünü kazandı. (GAS V, 246)
 - **Sâbit b. Ḳurre** (`sabit-b-kurre`) — [islam-etki / Mütercim | Geometri / Astronomi]: Konika'nın V–VII. kitaplarının mütercimi; kardeşler tercümeleri düzeltti ve Ebü'l-Ḥüseyn eş-Şîrâzî'ye göre Sâbit'in revizyon yeteneğini yetersiz buldu; Sâbit'in Arşimet ve Apollonios'un yöntemini yerleştirmedeki hizmeti GAS tarafından vurgulanır. Güneş yılı makalesi ve atmosfer gözlemleri her iki tarafa da atfedilir. (GAS V, 136–139; 35; VI, 147; 166–167; VII, 270)
 - **Hilâl b. Ebî Hilâl el-Ḥımṣî** (`hilal-b-ebi-hilal-el-himsi`) — [islam-etki / Mütercim | Geometri]: Konika'nın ilk dört kitabını tercüme etti; Aḥmed b. Mûsâ b. Şâkir için çalışan olağanüstü bir mütercim olarak anılır. (GAS V, 139; 254)
@@ -338,6 +338,7 @@ Kardeşler, Elemenler'deki çok sayıda problemi düz ve küre biçimli şekille
 - **Gerhard von Cremona** (`gerhard-von-cremona`) — [bati / Mütercim | Geometri / Astronomi]: Kardeşlerin geometri kitabını Liber trium fratrum de geometria adıyla Latinceye tercüme etti; Güneş yılı yazısını da tercüme etti. (GAS V, 251–252; VI, 166–167)
 - **Novarralı Johannes Campanus** (`johannes-campanus`) — [bati / Batı'da takipçi | Geometri]: Öklid baskısında açının üçe bölünmesini öğretir. (GAS V, 150)
 - **Stephan Pascal** (`stephan-pascal`) — [bati / Batı'da bağlantı | Geometri]: Clagett kardeşlerin açı üçe bölme yöntemi ile Stephan Pascal arasında bağlantı bulunduğunu gösteren dayanak noktalarına işaret etti; Kohl Pascal salyangozunun ona izafe edildiğini belirtir. (GAS V, 247–248)
+- **Aḥmed b. Muḥammed en-Nihâvendî el-Ḥâsib** (`ahmed-b-muhammed-en-nihavendi`) — [aile-ogrenci / Eser ithaf eden çağdaş | Astronomi]: 2./8. yüzyılın ikinci yarısı ile 3./9. yüzyılın ilk yarısında yaşamış matematikçi ve astronom; astronomi-astroloji konulu el-Müdḫal ilâ ʿilmi'n-nücûm adlı kitabını Mûsâ b. Şâkir'in en büyük oğlu Muḥammed için kaleme almıştır. (GAS V, 226)
 
 ## 11. Eserler ve Yazma Nüshalar (21 Eser)
 ### 1. K. Maʿrifeti misâḥati'l-eşkâli'l-basîṭa ve'l-küriyye (Naṣîrüddîn eṭ-Ṭûsî'nin düzenlemesiyle)
@@ -564,6 +565,7 @@ Kardeşler, Elemenler'deki çok sayıda problemi düz ve küre biçimli şekille
 - **eser:** E. Wiedemann, Zur Astronomie und Matematik bei den Arabern, Zeitschr. für Instrumentenkunde 42/1922/115; Aufsätze II, 567; Über eine Berichtigung von Ibn al Haitam (SBPMSE 41/1909/14–16) | **nitelik:** Makale | **konu:** Astronomi ve İbnü'l-Heysem'in düzeltmesi. | **gas:** GAS V, 252; 372; VI, 147
 - **eser:** J. al-Dabbagh, Dict. Sc. Biogr. I, 443–446; Kurbânî 56–62; Juschkewitsch 270–272 | **nitelik:** Ansiklopedi / Monografi | **konu:** Kardeşlerin matematik katkısı. | **gas:** GAS V, 252
 - **eser:** A. A. Vasiliev, Byzance et les Arabes 1; Suter, Nachträge 159 | **nitelik:** Monografi / Makale | **konu:** Bizans seferi ve Efes. | **gas:** GAS XIII, 243
+- **eser:** N. Terzioğlu, Das Vorwort des Astronomen Banî (sic) Mûsâ b. Şâkir zu den „Conica" des Apollonios von Perge, İstanbul 1974 | **nitelik:** Önsöz incelemesi | **konu:** Benû Mûsâ'nın Apollonios'un Konika'sına yazdığı önsöz | **gas:** GAS VII, 403
 
 ### Kataloglar
 - **eser:** Krause (İstanbul yazmaları) | **nitelik:** Yazma Kataloğu | **kapsam:** Saray, Köprülü, Ayasofya, Carullah vb. yazmalarının künyeleri. | **gas:** GAS V, 251–252; 139
@@ -590,7 +592,7 @@ Kardeşler, Elemenler'deki çok sayıda problemi düz ve küre biçimli şekille
 - **Karekök ve küpkök ifadesi** [Kaynak Tenkidi]: V, 35 tam kare olmayan sayının karekökünü anar; V, 250–251 küpkök yöntemini anlatır. (GAS V, 35; 250–251)
 - **Felsefi eserlerin atfı** [Kaynak Tenkidi]: K. el-Vücûd ve K. ed-Delîl ve'l-istidlâl hangi kardeşe ait olduğu belirtilmeden İbnü'n-Nedîm'e göre sayılır. (GAS V, 246)
 
-## 15. GAS 17 Cilt Dizin ve Sayfa Dökümü (26 Kayıt)
+## 15. GAS 17 Cilt Dizin ve Sayfa Dökümü (28 Kayıt)
 - **GAS GAS V, 34–35** (Matematik (giriş)): Alımlama ve yaratıcı dönem geçişi; Benû Mûsâ'nın temsilciliği
 - **GAS GAS V, 46–47** (Matematik): es-Siczî'nin hareket yöntemine itirazı
 - **GAS GAS V, 73** (Matematik): Lemmalar ile salyangoz eğrisi konstrüksiyonu
@@ -617,6 +619,8 @@ Kardeşler, Elemenler'deki çok sayıda problemi düz ve küre biçimli şekille
 - **GAS GAS VII, 129–130** (Astroloji): Üç astroloji kitabının düzeltilmesi
 - **GAS GAS VII, 270** (Meteoroloji): Benû Mûsâ veya Sâbit'in atmosfer gözlemleri
 - **GAS GAS XIII, 243–244** (Matematiksel Coğrafya): Meridyen ölçümü, Efes ve Hazar seferleri, harita çalışması
+- **GAS GAS V, 226** (Matematik (Aḥmed b. Muḥammed en-Nihâvendî maddesi)): en-Nihâvendî'nin el-Müdḫal'i Muḥammed b. Mûsâ b. Şâkir için yazması
+- **GAS GAS VII, 403** (Astroloji/Meteoroloji ciltleri kaynakça): Terzioğlu'nun Konika önsözü çalışması
 
 ## 16. 17 Ciltlik Varlık Matrisi
 | Cilt | Konu | Durum | Özet |
