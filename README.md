@@ -9,8 +9,8 @@ Bu depo, Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (*Geschichte de
 | Bölüm | Açıklama | Link |
 |---|---|---|
 | **⚠️ Âlim Yazma Kuralları (Zorunlu)** | **Gemini, Claude ve ChatGPT için ortak V5 üretim anayasası (üst sınırsız katkılar dahil)** | [`ALIM_YAZMA_KURALLARI.md`](https://github.com/biraristo/depo/blob/main/ALIM_YAZMA_KURALLARI.md) |
-| **📋 Kalan 41 Pozitif Bilim Âlimi** | **Matematik, Astronomi, Tıp ve Coğrafya öncelikli 41 bilim insanı (dil/kıraat Faz-2'ye alındı)** | [`YAPILACAK_ALIMLER.md`](https://github.com/biraristo/depo/blob/main/YAPILACAK_ALIMLER.md) |
-| **59 Hazır Âlim Maddesi** | Her âlim için `.json`, `.md`, `durum.json` ve Claude/ChatGPT inceleme raporları | [`alimler/`](https://github.com/biraristo/depo/tree/main/alimler) |
+| **📋 Kalan 39 Pozitif Bilim Âlimi** | **Matematik, Astronomi, Tıp ve Coğrafya öncelikli 39 bilim insanı (dil/kıraat Faz-2'ye alındı)** | [`YAPILACAK_ALIMLER.md`](https://github.com/biraristo/depo/blob/main/YAPILACAK_ALIMLER.md) |
+| **65 Hazır Âlim Maddesi** | Her âlim için `.json`, `.md`, `durum.json` ve Claude/ChatGPT inceleme raporları | [`alimler/`](https://github.com/biraristo/depo/tree/main/alimler) |
 | **Etkileşimli V5 Görüntüleyici** | 57 âlim, harita, bilgi grafiği ve 2.720+ eserin tek dosyalık HTML arayüzü | [`index.html`](https://github.com/biraristo/depo/blob/main/index.html) / [`GAS_Alimler_Goruntuleyici.html`](https://github.com/biraristo/depo/blob/main/GAS_Alimler_Goruntuleyici.html) |
 | **17 Cilt Tam OCR Metin** | 17 cildin tamamının aranabilir `.md` ve `.json` metinleri | [`metin/`](https://github.com/biraristo/depo/tree/main/metin) |
 | **17 Cilt PDF Arşivi (~11 GB)** | Tüm 17 cildin orijinal PDF dosyaları (GitHub Releases) | [Releases — `gas-pdf-ciltler`](https://github.com/biraristo/depo/releases/tag/gas-pdf-ciltler) |
@@ -26,7 +26,7 @@ Bu depo, Fuat Sezgin'in 17 ciltlik *Arap-İslam Bilimler Tarihi* (*Geschichte de
 ---
 
 ## İlerleme Özeti
-- **Tamamlanan Âlim Sayısı:** 59 / 100 (41 âlim kaldı)
+- **Tamamlanan Âlim Sayısı:** 65 âlim (kalan öncelikli pozitif bilim: 39 âlim)
 - **Kodlanmış Tekil Eser:** 2.720+
 - **4-Kutulu Epistemik Katkı:** 548+
 - **Âlimler Arası İlişki Bağı:** 1.310+
