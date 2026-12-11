@@ -10,49 +10,57 @@
     "sira": 2,
     "id": "es-serahsi",
     "ad": "Ahmed b. et-Tayyib es-Serahsî",
-    "sorgu": "serahsi|serabsi|ahmed b\\..{0,20}tayyib"
+    "sorgu": "serahsi|serabsi|ahmed b\\..{0,20}tayyib",
+    "durum": "tamamlandi"
   },
   {
     "sira": 3,
     "id": "el-biruni",
     "ad": "el-Bîrûnî",
-    "sorgu": "biruni|birini"
+    "sorgu": "biruni|birini",
+    "durum": "tamamlandi"
   },
   {
     "sira": 4,
     "id": "el-harizmi",
     "ad": "Muhammed b. Mûsâ el-Hârizmî",
-    "sorgu": "harizmi|havarizmi|harezmi|algorismi"
+    "sorgu": "harizmi|havarizmi|harezmi|algorismi",
+    "durum": "tamamlandi"
   },
   {
     "sira": 5,
     "id": "cabir-b-hayyan",
     "ad": "Câbir b. Hayyân",
-    "sorgu": "cabir b\\. hayyan|cabir|geber"
+    "sorgu": "cabir b\\. hayyan|cabir|geber",
+    "durum": "tamamlandi"
   },
   {
     "sira": 6,
     "id": "ibn-kuteybe",
     "ad": "İbn Kuteybe",
-    "sorgu": "ibn kuteybe|kuteybe"
+    "sorgu": "ibn kuteybe|kuteybe",
+    "durum": "tamamlandi"
   },
   {
     "sira": 7,
     "id": "el-farabi",
     "ad": "el-Fârâbî",
-    "sorgu": "farabi|alpharabius"
+    "sorgu": "farabi|alpharabius",
+    "durum": "tamamlandi"
   },
   {
     "sira": 8,
     "id": "el-cahiz",
     "ad": "el-Câhiz",
-    "sorgu": "cahiz|gahiz"
+    "sorgu": "cahiz|gahiz",
+    "durum": "tamamlandi"
   },
   {
     "sira": 9,
     "id": "sabit-b-kurre",
     "ad": "Sâbit b. Kurre",
-    "sorgu": "sabit b\\. kurr|thabit"
+    "sorgu": "sabit b\\. kurr|thabit",
+    "durum": "tamamlandi"
   },
   {
     "sira": 10,
@@ -72,13 +80,15 @@
     "sira": 12,
     "id": "ibn-sina",
     "ad": "İbn Sînâ",
-    "sorgu": "ibn sina|ibni sina|avicenna"
+    "sorgu": "ibn sina|ibni sina|avicenna",
+    "durum": "tamamlandi"
   },
   {
     "sira": 13,
     "id": "ibnul-heysem",
     "ad": "İbnü'l-Heysem",
-    "sorgu": "ibnu.?l-heysem|ibn al-haitham|alhazen"
+    "sorgu": "ibnu.?l-heysem|ibn al-haitham|alhazen",
+    "durum": "tamamlandi"
   },
   {
     "sira": 14,
@@ -89,522 +99,645 @@
   },
   {
     "sira": 15,
-    "id": "ibnus-sikkit",
-    "ad": "İbnü's-Sikkît",
-    "sorgu": "sikkit"
+    "id": "ebu-ubeyde",
+    "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
+    "sorgu": "ebu.? ubeyde|ma.?mer b\\..{0,10}musenna",
+    "durum": "tamamlandi"
   },
   {
     "sira": 16,
-    "id": "ebu-ubeyde",
-    "ad": "Ebû ‘Ubeyde Ma‘mer b. el-Müsennâ",
-    "sorgu": "ebu.? ubeyde|ma.?mer b\\..{0,10}musenna"
+    "id": "ihvan-i-safa",
+    "ad": "İhvânü's-Safâ",
+    "sorgu": "ihvanu.?s-safa|ihvan-i safa",
+    "durum": "tamamlandi"
   },
   {
     "sira": 17,
-    "id": "ibn-dureyd",
-    "ad": "İbn Düreyd",
-    "sorgu": "dureyd"
+    "id": "abdulmelik-b-habib",
+    "ad": "Abdülmelik b. Habîb",
+    "sorgu": "abdulmelik b\\. habib",
+    "durum": "tamamlandi"
   },
   {
     "sira": 18,
-    "id": "el-muberred",
-    "ad": "el-Müberred",
-    "sorgu": "muberred"
-  },
-  {
-    "sira": 19,
-    "id": "ibnul-arabi",
-    "ad": "İbnü'l-A‘râbî",
-    "sorgu": "ibnu.?l-a.?rabi"
-  },
-  {
-    "sira": 20,
-    "id": "ebu-zeyd-el-ensari",
-    "ad": "Ebû Zeyd el-Ensârî",
-    "sorgu": "ebu zeyd el-ensari|ebu zeyd.{0,15}ensari"
-  },
-  {
-    "sira": 21,
-    "id": "ebu-hatim-es-sicistani",
-    "ad": "Ebû Hâtim es-Sicistânî",
-    "sorgu": "ebu hatim.{0,15}sicistani"
-  },
-  {
-    "sira": 22,
-    "id": "ihvan-i-safa",
-    "ad": "İhvânü's-Safâ",
-    "sorgu": "ihvanu.?s-safa|ihvan-i safa"
-  },
-  {
-    "sira": 23,
-    "id": "abdulmelik-b-habib",
-    "ad": "Abdülmelik b. Habîb",
-    "sorgu": "abdulmelik b\\. habib"
-  },
-  {
-    "sira": 24,
-    "id": "es-sahib-b-abbad",
-    "ad": "es-Sâhib b. Abbâd",
-    "sorgu": "sahib.{0,10}abbad|ibn abbad"
-  },
-  {
-    "sira": 25,
     "id": "el-asmai",
     "ad": "el-Asma‘î",
     "sorgu": "asma.?i|esma.?i",
     "durum": "tamamlandi"
   },
   {
-    "sira": 26,
-    "id": "el-medaini",
-    "ad": "el-Medâ’inî",
-    "sorgu": "meda.?ini"
-  },
-  {
-    "sira": 27,
-    "id": "el-vessa",
-    "ad": "el-Veşşâ’",
-    "sorgu": "vessa"
-  },
-  {
-    "sira": 28,
-    "id": "ebu-hilal-el-askeri",
-    "ad": "Ebû Hilâl el-Askerî",
-    "sorgu": "ebu hilal.{0,15}askeri"
-  },
-  {
-    "sira": 29,
-    "id": "ebu-amr-es-seybani",
-    "ad": "Ebû Amr eş-Şeybânî",
-    "sorgu": "ebu amr.{0,15}seybani"
-  },
-  {
-    "sira": 30,
+    "sira": 19,
     "id": "saleb",
     "ad": "Sa‘leb",
-    "sorgu": "sa.?leb"
+    "sorgu": "sa.?leb",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 31,
-    "id": "es-sealibi",
-    "ad": "es-Se‘âlibî",
-    "sorgu": "se.?alibi"
-  },
-  {
-    "sira": 32,
+    "sira": 20,
     "id": "ibnus-serrac",
     "ad": "İbnü's-Serrâc",
-    "sorgu": "ibnu.?s-serrac"
+    "sorgu": "ibnu.?s-serrac",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 33,
+    "sira": 21,
     "id": "ebu-said-ed-darir",
     "ad": "Ebû Sa‘îd ed-Darîr",
-    "sorgu": "ebu sa.?id.{0,15}darir"
+    "sorgu": "ebu sa.?id.{0,15}darir",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 34,
+    "sira": 22,
     "id": "ebu-zeyd-el-belhi",
     "ad": "Ebû Zeyd el-Belhî",
-    "sorgu": "ebu zeyd.{0,15}belhi|ahmed b\\. sehl.{0,10}belhi"
+    "sorgu": "ebu zeyd.{0,15}belhi|ahmed b\\. sehl.{0,10}belhi",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 35,
-    "id": "ebu-ubeyd-el-kasim",
-    "ad": "Ebû ‘Ubeyd el-Kâsım b. Sellâm",
-    "sorgu": "ebu ubeyd.{0,20}sellam|kasim b\\. sellam"
-  },
-  {
-    "sira": 36,
+    "sira": 23,
     "id": "kusta-b-luka",
     "ad": "Kustâ b. Lûkâ",
-    "sorgu": "kusta b\\. luka|qusta"
+    "sorgu": "kusta b\\. luka|qusta",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 37,
+    "sira": 24,
     "id": "kusyar-b-lebban",
     "ad": "Kûşyâr b. Lebbân",
-    "sorgu": "kusyar"
+    "sorgu": "kusyar",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 38,
-    "id": "muhammed-b-habib",
-    "ad": "Muhammed b. Habîb",
-    "sorgu": "muhammed b\\. habib"
-  },
-  {
-    "sira": 39,
-    "id": "el-battani",
-    "ad": "el-Battânî",
-    "sorgu": "battani|bettani|albategnius"
-  },
-  {
-    "sira": 40,
-    "id": "el-ferra",
-    "ad": "el-Ferrâ’",
-    "sorgu": "el-ferra"
-  },
-  {
-    "sira": 41,
+    "sira": 25,
     "id": "el-mesudi",
     "ad": "el-Mes‘ûdî",
     "sorgu": "mes.?udi",
     "durum": "tamamlandi"
   },
   {
-    "sira": 42,
+    "sira": 26,
     "id": "el-mufaddal-b-seleme",
     "ad": "el-Mufaddal b. Seleme",
-    "sorgu": "mufaddal b\\. seleme"
+    "sorgu": "mufaddal b\\. seleme",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 43,
-    "id": "en-nadr-b-sumeyl",
-    "ad": "en-Nadr b. Şümeyl",
-    "sorgu": "nadr b\\. sumeyl"
-  },
-  {
-    "sira": 44,
-    "id": "ez-zeccaci",
-    "ad": "ez-Zeccâcî",
-    "sorgu": "zeccaci"
-  },
-  {
-    "sira": 45,
-    "id": "ibn-durusteveyh",
-    "ad": "İbn Dürüsteveyh",
-    "sorgu": "durusteveyh"
-  },
-  {
-    "sira": 46,
+    "sira": 27,
     "id": "ibnud-daye",
     "ad": "İbnü'd-Dâye",
-    "sorgu": "ibnu.?d-daye"
+    "sorgu": "ibnu.?d-daye",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 47,
+    "sira": 28,
     "id": "ishak-b-huneyn",
     "ad": "İshâk b. Huneyn",
-    "sorgu": "ishak b\\. huneyn"
+    "sorgu": "ishak b\\. huneyn",
+    "durum": "tamamlandi"
   },
   {
-    "sira": 48,
+    "sira": 29,
     "id": "el-merzubani",
     "ad": "el-Merzübânî",
     "sorgu": "merzubani",
     "durum": "tamamlandi"
   },
   {
+    "sira": 30,
+    "id": "el-hemdani",
+    "ad": "el-Hemdânî",
+    "sorgu": "hemdani",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 31,
+    "id": "es-siczi",
+    "ad": "es-Siczî",
+    "sorgu": "siczi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 32,
+    "id": "ebu-sehl-el-mesihi",
+    "ad": "Ebû Sehl el-Mesîhî",
+    "sorgu": "ebu sehl.{0,15}mesihi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 33,
+    "id": "ebu-ziyad-el-kilabi",
+    "ad": "Ebû Ziyâd el-Kilâbî",
+    "sorgu": "ebu ziyad.{0,15}kilabi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 34,
+    "id": "ebu-ishak-es-sabi",
+    "ad": "Ebû İshâk es-Sâbi’",
+    "sorgu": "ebu ishak.{0,15}sabi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 35,
+    "id": "ebul-ayna",
+    "ad": "Ebü'l-Aynâ",
+    "sorgu": "ebul-ayna|ebu.?l-ayna",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 36,
+    "id": "ebus-sakr-el-kabisi",
+    "ad": "Ebü's-Sakr el-Kabîsî",
+    "sorgu": "kabisi|alcabitius",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 37,
+    "id": "ibnul-bazyar",
+    "ad": "İbnü'l-Bâzyâr",
+    "sorgu": "bazyar",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 38,
+    "id": "ibnul-cezzar",
+    "ad": "İbnü'l-Cezzâr",
+    "sorgu": "cezzar",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 39,
+    "id": "kusacim",
+    "ad": "Küşâcim",
+    "sorgu": "kusacim",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 40,
+    "id": "lugde-el-isfahani",
+    "ad": "Luğde el-İsfahânî",
+    "sorgu": "lugde",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 41,
+    "id": "yakub-b-tarik",
+    "ad": "Ya‘kûb b. Târık",
+    "sorgu": "ya.?kub b\\. tarik",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 42,
+    "id": "yahya-b-adi",
+    "ad": "Yahyâ b. Adî",
+    "sorgu": "yahya b\\. adi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 43,
+    "id": "el-ahfes-el-asgar",
+    "ad": "el-Ahfeş el-Asgar",
+    "sorgu": "ahfes el-asgar",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 44,
+    "id": "el-fergani",
+    "ad": "el-Fergânî",
+    "sorgu": "fergani|alfraganus",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 45,
+    "id": "el-hattabi",
+    "ad": "el-Hattâbî",
+    "sorgu": "hattabi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 46,
+    "id": "el-musebbihi",
+    "ad": "el-Müsebbihî",
+    "sorgu": "musebbihi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 47,
+    "id": "el-vezir-el-magribi",
+    "ad": "el-Vezîr el-Mağribî",
+    "sorgu": "vezir el-magribi",
+    "durum": "tamamlandi"
+  },
+  {
+    "sira": 48,
+    "id": "ez-ziyadi",
+    "ad": "ez-Ziyâdî",
+    "sorgu": "ziyadi",
+    "durum": "tamamlandi"
+  },
+  {
     "sira": 49,
-    "id": "ebu-maser-el-belhi",
-    "ad": "Ebû Ma‘şer el-Belhî",
-    "sorgu": "ebu ma.?ser|albumasar"
+    "id": "es-saymeri",
+    "ad": "es-Saymerî",
+    "sorgu": "saymeri",
+    "durum": "tamamlandi"
   },
   {
     "sira": 50,
-    "id": "ebu-hayyan-et-tevhidi",
-    "ad": "Ebû Hayyân et-Tevhîdî",
-    "sorgu": "tevhidi"
+    "id": "es-serif-el-murtada",
+    "ad": "eş-Şerîf el-Murtazâ",
+    "sorgu": "serif el-murtada|murtaza",
+    "durum": "tamamlandi"
   },
   {
     "sira": 51,
-    "id": "ebul-ferec-el-isfahani",
-    "ad": "Ebü'l-Ferec el-İsfahânî",
-    "sorgu": "ebul-ferec.{0,15}isfahani|ebu.?l-ferec.{0,15}isfahani"
+    "id": "es-serif-er-radi",
+    "ad": "eş-Şerîf er-Radî",
+    "sorgu": "serif er-radi",
+    "durum": "tamamlandi"
   },
   {
     "sira": 52,
-    "id": "el-hemdani",
-    "ad": "el-Hemdânî",
-    "sorgu": "hemdani"
+    "id": "es-simsati",
+    "ad": "eş-Şimşâtî",
+    "sorgu": "simsati",
+    "durum": "tamamlandi"
   },
   {
     "sira": 53,
-    "id": "el-amidi",
-    "ad": "el-Âmidî",
-    "sorgu": "el-amidi"
+    "id": "ibn-hurdazbih",
+    "ad": "İbn Hurdâzbih",
+    "sorgu": "hurdazbih|hurredazbih",
+    "durum": "tamamlandi"
   },
   {
     "sira": 54,
-    "id": "en-nehhas",
-    "ad": "en-Nehhâs",
-    "sorgu": "nehhas"
+    "id": "ibn-miskeveyh",
+    "ad": "İbn Miskeveyh",
+    "sorgu": "miskeveyh",
+    "durum": "tamamlandi"
   },
   {
     "sira": 55,
-    "id": "es-siczi",
-    "ad": "es-Siczî",
-    "sorgu": "siczi"
+    "id": "ibn-vahsiyye",
+    "ad": "İbn Vahşiyye",
+    "sorgu": "vahsiyye",
+    "durum": "tamamlandi"
   },
   {
     "sira": 56,
-    "id": "ibn-faris",
-    "ad": "İbn Fâris",
-    "sorgu": "ibn faris"
+    "id": "ibnul-amid",
+    "ad": "İbnü'l-‘Amîd",
+    "sorgu": "ibnu.?l-amid",
+    "durum": "tamamlandi"
   },
   {
     "sira": 57,
-    "id": "ebu-sehl-el-mesihi",
-    "ad": "Ebû Sehl el-Mesîhî",
-    "sorgu": "ebu sehl.{0,15}mesihi"
+    "id": "ibnus-saffar",
+    "ad": "İbnü's-Saffâr",
+    "sorgu": "ibnu.?s-saffar",
+    "durum": "tamamlandi"
   },
   {
     "sira": 58,
-    "id": "ebu-ziyad-el-kilabi",
-    "ad": "Ebû Ziyâd el-Kilâbî",
-    "sorgu": "ebu ziyad.{0,15}kilabi"
+    "id": "habes-el-hasib",
+    "ad": "Habeş el-Hâsib",
+    "sorgu": "habes el-hasib|habes",
+    "durum": "tamamlandi"
   },
   {
     "sira": 59,
-    "id": "ebu-ishak-es-sabi",
-    "ad": "Ebû İshâk es-Sâbi’",
-    "sorgu": "ebu ishak.{0,15}sabi"
-  },
-  {
-    "sira": 60,
-    "id": "ebu-ali-el-farisi",
-    "ad": "Ebû Alî el-Fârisî",
-    "sorgu": "ebu ali.{0,15}farisi"
-  },
-  {
-    "sira": 61,
-    "id": "ebu-ali-el-kali",
-    "ad": "Ebû Alî el-Kâlî",
-    "sorgu": "ebu ali.{0,15}kali|el-kali"
-  },
-  {
-    "sira": 62,
-    "id": "ebu-amr-b-el-ala",
-    "ad": "Ebû Amr b. el-Alâ",
-    "sorgu": "ebu amr b\\..{0,10}ala"
-  },
-  {
-    "sira": 63,
-    "id": "ebu-umer-ez-zahid",
-    "ad": "Ebû Ömer ez-Zâhid (Gulâm Sa‘leb)",
-    "sorgu": "ebu (?:omer|umer).{0,15}zahid|gulam saleb"
-  },
-  {
-    "sira": 64,
-    "id": "ebul-ayna",
-    "ad": "Ebü'l-Aynâ",
-    "sorgu": "ebul-ayna|ebu.?l-ayna"
-  },
-  {
-    "sira": 65,
-    "id": "ebus-sakr-el-kabisi",
-    "ad": "Ebü's-Sakr el-Kabîsî",
-    "sorgu": "kabisi|alcabitius"
-  },
-  {
-    "sira": 66,
-    "id": "ibnul-bazyar",
-    "ad": "İbnü'l-Bâzyâr",
-    "sorgu": "bazyar"
-  },
-  {
-    "sira": 67,
-    "id": "ibnul-cezzar",
-    "ad": "İbnü'l-Cezzâr",
-    "sorgu": "cezzar"
-  },
-  {
-    "sira": 68,
-    "id": "kutrub",
-    "ad": "Kutrub",
-    "sorgu": "kutrub"
-  },
-  {
-    "sira": 69,
-    "id": "kusacim",
-    "ad": "Küşâcim",
-    "sorgu": "kusacim"
-  },
-  {
-    "sira": 70,
-    "id": "lugde-el-isfahani",
-    "ad": "Luğde el-İsfahânî",
-    "sorgu": "lugde"
-  },
-  {
-    "sira": 71,
-    "id": "muhammed-b-umer-b-el-ferruhan",
-    "ad": "Muhammed b. Ömer b. el-Ferruhân",
-    "sorgu": "muhammed b\\. (?:omer|umer) b\\. el-ferruhan|ferruhan"
-  },
-  {
-    "sira": 72,
-    "id": "niftaveyh",
-    "ad": "Niftaveyh",
-    "sorgu": "niftaveyh"
-  },
-  {
-    "sira": 73,
-    "id": "veki",
-    "ad": "Vekî‘ (Muhammed b. Halef)",
-    "sorgu": "veki.{0,15}halef|veki"
-  },
-  {
-    "sira": 74,
-    "id": "yakub-b-tarik",
-    "ad": "Ya‘kûb b. Târık",
-    "sorgu": "ya.?kub b\\. tarik"
-  },
-  {
-    "sira": 75,
-    "id": "yahya-b-adi",
-    "ad": "Yahyâ b. Adî",
-    "sorgu": "yahya b\\. adi"
-  },
-  {
-    "sira": 76,
-    "id": "yunus-b-habib",
-    "ad": "Yûnus b. Habîb",
-    "sorgu": "yunus b\\. habib"
-  },
-  {
-    "sira": 77,
-    "id": "el-ahfes-el-asgar",
-    "ad": "el-Ahfeş el-Asgar",
-    "sorgu": "ahfes el-asgar"
-  },
-  {
-    "sira": 78,
-    "id": "el-ceyhani",
-    "ad": "el-Ceyhânî",
-    "sorgu": "ceyhani"
-  },
-  {
-    "sira": 79,
-    "id": "el-fergani",
-    "ad": "el-Fergânî",
-    "sorgu": "fergani|alfraganus"
-  },
-  {
-    "sira": 80,
-    "id": "el-hattabi",
-    "ad": "el-Hattâbî",
-    "sorgu": "hattabi"
-  },
-  {
-    "sira": 81,
-    "id": "el-merzuki",
-    "ad": "el-Merzûkî",
-    "sorgu": "merzuki"
-  },
-  {
-    "sira": 82,
-    "id": "el-musebbihi",
-    "ad": "el-Müsebbihî",
-    "sorgu": "musebbihi"
-  },
-  {
-    "sira": 83,
-    "id": "el-vezir-el-magribi",
-    "ad": "el-Vezîr el-Mağribî",
-    "sorgu": "vezir el-magribi"
-  },
-  {
-    "sira": 84,
-    "id": "ez-zeccac",
-    "ad": "ez-Zeccâc",
-    "sorgu": "ez-zeccac\\b"
-  },
-  {
-    "sira": 85,
-    "id": "ez-ziyadi",
-    "ad": "ez-Ziyâdî",
-    "sorgu": "ziyadi"
-  },
-  {
-    "sira": 86,
-    "id": "es-saymeri",
-    "ad": "es-Saymerî",
-    "sorgu": "saymeri"
-  },
-  {
-    "sira": 87,
-    "id": "es-serif-el-murtada",
-    "ad": "eş-Şerîf el-Murtazâ",
-    "sorgu": "serif el-murtada|murtaza"
-  },
-  {
-    "sira": 88,
-    "id": "es-serif-er-radi",
-    "ad": "eş-Şerîf er-Radî",
-    "sorgu": "serif er-radi"
-  },
-  {
-    "sira": 89,
-    "id": "es-simsati",
-    "ad": "eş-Şimşâtî",
-    "sorgu": "simsati"
-  },
-  {
-    "sira": 90,
-    "id": "ibn-ebid-dunya",
-    "ad": "İbn Ebi'd-Dünyâ",
-    "sorgu": "ibn ebi.?d-dunya"
-  },
-  {
-    "sira": 91,
-    "id": "ibn-hurdazbih",
-    "ad": "İbn Hurdâzbih",
-    "sorgu": "hurdazbih|hurredazbih"
-  },
-  {
-    "sira": 92,
-    "id": "ibn-miskeveyh",
-    "ad": "İbn Miskeveyh",
-    "sorgu": "miskeveyh"
-  },
-  {
-    "sira": 93,
-    "id": "ibn-vahsiyye",
-    "ad": "İbn Vahşiyye",
-    "sorgu": "vahsiyye"
-  },
-  {
-    "sira": 94,
-    "id": "ibn-haleveyh",
-    "ad": "İbn Hâleveyh",
-    "sorgu": "haleveyh"
-  },
-  {
-    "sira": 95,
-    "id": "ibnul-enbari",
-    "ad": "İbnü'l-Enbârî",
-    "sorgu": "ibnu.?l-enbari"
-  },
-  {
-    "sira": 96,
-    "id": "ibnul-kelbi",
-    "ad": "İbnü'l-Kelbî",
-    "sorgu": "ibnu.?l-kelbi"
-  },
-  {
-    "sira": 97,
-    "id": "ibnul-amid",
-    "ad": "İbnü'l-‘Amîd",
-    "sorgu": "ibnu.?l-amid"
-  },
-  {
-    "sira": 98,
-    "id": "ibnus-saffar",
-    "ad": "İbnü's-Saffâr",
-    "sorgu": "ibnu.?s-saffar"
-  },
-  {
-    "sira": 99,
-    "id": "habes-el-hasib",
-    "ad": "Habeş el-Hâsib",
-    "sorgu": "habes el-hasib|habes"
-  },
-  {
-    "sira": 100,
     "id": "ibnu-n-nedim",
     "ad": "İbnü'n-Nedîm",
     "sorgu": "ibnu.?n-nedim",
     "durum": "tamamlandi"
+  },
+  {
+    "sira": 60,
+    "id": "benu-musa",
+    "ad": "Benû Mûsâ (Muhammed, Ahmed, Hasan b. Mûsâ)",
+    "alan": "Matematik & Mekanik",
+    "sorgu": "benu musa|banu musa|evladu musa|muhammed b\\. musa b\\. sakir|ahmed b\\. musa b\\. sakir",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 61,
+    "id": "ebul-vefa-el-buzcani",
+    "ad": "Ebü'l-Vefâ el-Bûzcânî",
+    "alan": "Matematik & Trigonometri",
+    "sorgu": "buzcani|ebu.?l-vefa|abul-wafa",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 62,
+    "id": "el-kereci",
+    "ad": "el-Kerecî (Ebû Bekr Muhammed b. el-Hasan)",
+    "alan": "Matematik & Cebir",
+    "sorgu": "kereci|karaji|kerhi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 63,
+    "id": "ebu-kamil",
+    "ad": "Ebû Kâmil Şücâ‘ b. Eslem",
+    "alan": "Matematik & Cebir",
+    "sorgu": "ebu kamil|abu kamil|suca b\\. eslem",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 64,
+    "id": "ibrahim-b-sinan",
+    "ad": "İbrâhîm b. Sinân b. Sâbit",
+    "alan": "Matematik & Geometri",
+    "sorgu": "ibrahim b\\. sinan",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 65,
+    "id": "el-kuhi",
+    "ad": "Ebû Sehl Veycen b. Rüstem el-Kûhî",
+    "alan": "Matematik & Geometri",
+    "sorgu": "el-kuhi|el-quhi|veycen b\\. rustem",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 66,
+    "id": "el-mahani",
+    "ad": "el-Mâhânî (Ebû Abdillâh Muhammed b. Îsâ)",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "mahani",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 67,
+    "id": "en-neyrizi",
+    "ad": "en-Neyrîzî (Ebü'l-Abbâs el-Fadl b. Hâtim)",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "neyrizi|nairizi|anarit",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 68,
+    "id": "ebu-cafer-el-hazin",
+    "ad": "Ebû Ca‘fer el-Hâzin",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "ebu cafer el-hazin|el-hazin",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 69,
+    "id": "ibn-irak",
+    "ad": "Ebû Nasr Mansûr b. Alî b. Irâk",
+    "alan": "Matematik & Trigonometri",
+    "sorgu": "ibn irak|mansur b\\. ali b\\. irak|ebu nasr mansur",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 70,
+    "id": "el-hucendi",
+    "ad": "Ebû Mahmûd Hâmid b. el-Hıdr el-Hucendî",
+    "alan": "Astronomi & Trigonometri",
+    "sorgu": "hucendi|khujandi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 71,
+    "id": "omer-hayyam",
+    "ad": "Ömer Hayyâm",
+    "alan": "Matematik & Cebir",
+    "sorgu": "hayyam|khayyam|omer b\\. ibrahim el-hayyam",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 72,
+    "id": "ahmed-b-yusuf",
+    "ad": "Ahmed b. Yûsuf b. ed-Dâye (el-Mısrî)",
+    "alan": "Matematik & Geometri",
+    "sorgu": "ahmed b\\. yusuf",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 73,
+    "id": "el-battani",
+    "ad": "el-Battânî",
+    "alan": "Astronomi & Trigonometri",
+    "sorgu": "battani|bettani|albategnius",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 74,
+    "id": "ebu-maser-el-belhi",
+    "ad": "Ebû Ma‘şer el-Belhî",
+    "alan": "Astroloji & Astronomi",
+    "sorgu": "ebu maser|albumasar",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 75,
+    "id": "muhammed-b-umer-b-el-ferruhan",
+    "ad": "Muhammed b. Ömer b. el-Ferruhân",
+    "alan": "Astronomi & Astroloji",
+    "sorgu": "muhammed b\\. (?:omer|umer) b\\. el-ferruhan|ferruhan",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 76,
+    "id": "abdurrahman-es-sufi",
+    "ad": "Abdurrahmân es-Sûfî",
+    "alan": "Astronomi & Yıldız Katalogları",
+    "sorgu": "abdurrahman es-sufi|es-sufi|azophi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 77,
+    "id": "ibn-yunus",
+    "ad": "İbn Yûnus (Ebü'l-Hasen Alî b. Abdirrahmân)",
+    "alan": "Astronomi & Trigonometri",
+    "sorgu": "ibn yunus",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 78,
+    "id": "ibnuz-zerkali",
+    "ad": "İbnü'z-Zerkâlî (ez-Zerkâlî)",
+    "alan": "Astronomi & Aletler",
+    "sorgu": "zerkali|zarqali|arzachel",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 79,
+    "id": "masaallah",
+    "ad": "Mâşâallâh b. Eserî",
+    "alan": "Astronomi & Astroloji",
+    "sorgu": "masaallah|messahala",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 80,
+    "id": "sehl-b-bisr",
+    "ad": "Sehl b. Bişr",
+    "alan": "Astroloji & Astronomi",
+    "sorgu": "sehl b\\. bisr|zael",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 81,
+    "id": "el-mecriti",
+    "ad": "Mesleme b. Ahmed el-Mecrîtî",
+    "alan": "Astronomi, Matematik & Simya",
+    "sorgu": "mecriti|majriti",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 82,
+    "id": "ibnus-semh",
+    "ad": "İbnü's-Semh (Ebü'l-Kâsım Esbağ)",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "ibnus-semh|ibn es-semh|ibn al-samh",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 83,
+    "id": "nasiruddin-et-tusi",
+    "ad": "Nasîrüddîn et-Tûsî",
+    "alan": "Astronomi & Matematik",
+    "sorgu": "nasiruddin.{0,10}tusi|et-tusi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 84,
+    "id": "ibnus-satir",
+    "ad": "İbnü'ş-Şâtır",
+    "alan": "Astronomi & Gezegen Modelleri",
+    "sorgu": "ibnus-satir|ibn es-satir|ibn al-shatir",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 85,
+    "id": "ali-b-abbas-el-mecusi",
+    "ad": "Alî b. Abbâs el-Mecûsî",
+    "alan": "Tıp & Anatomi",
+    "sorgu": "el-mecusi|ali b\\. abbas|haly abbas",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 86,
+    "id": "ez-zehravi",
+    "ad": "Ebü'l-Kâsım ez-Zehrâvî",
+    "alan": "Tıp & Cerrahi",
+    "sorgu": "zehravi|abulcasis|albucasis",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 87,
+    "id": "ali-b-isa-el-kehhal",
+    "ad": "Alî b. Îsâ el-Kehhâl",
+    "alan": "Tıp & Oftalmoloji",
+    "sorgu": "ali b\\. isa el-kehhal|el-kehhal|jesu haly",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 88,
+    "id": "ibn-rabben-et-taberi",
+    "ad": "Alî b. Sehl Rabben et-Taberî",
+    "alan": "Tıp & Farmakoloji",
+    "sorgu": "rabben et-taberi|ali b\\. rabben|firdevsul-hikme",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 89,
+    "id": "ibn-maseveyh",
+    "ad": "Yuhannâ (Yahyâ) b. Mâseveyh",
+    "alan": "Tıp & Oftalmoloji",
+    "sorgu": "maseveyh|mesue",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 90,
+    "id": "sabur-b-sehl",
+    "ad": "Sâbûr b. Sehl",
+    "alan": "Eczacılık & Farmakoloji",
+    "sorgu": "sabur b\\. sehl",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 91,
+    "id": "ibnul-baytar",
+    "ad": "İbnü'l-Baytâr",
+    "alan": "Botanik & Farmakoloji",
+    "sorgu": "ibnul-baytar|ibn el-baytar|ibn al-baitar",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 92,
+    "id": "ibnun-nefis",
+    "ad": "İbnü'n-Nefîs",
+    "alan": "Tıp & Fizyoloji",
+    "sorgu": "ibnun-nefis|ibn en-nefis|ibn al-nafis",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 93,
+    "id": "el-ceyhani",
+    "ad": "el-Ceyhânî",
+    "alan": "Coğrafya",
+    "sorgu": "ceyhani",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 94,
+    "id": "el-istahri",
+    "ad": "Ebû İshâk el-İstahrî",
+    "alan": "Coğrafya & Haritacılık",
+    "sorgu": "istahri",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 95,
+    "id": "ibn-havkal",
+    "ad": "İbn Havkal",
+    "alan": "Coğrafya & Haritacılık",
+    "sorgu": "ibn havkal|havkal",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 96,
+    "id": "el-makdisi",
+    "ad": "el-Makdisî (el-Mukaddesî)",
+    "alan": "Coğrafya & Beşerî Coğrafya",
+    "sorgu": "el-makdisi|mukaddesi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 97,
+    "id": "el-idrisi",
+    "ad": "eş-Şerîf el-İdrîsî",
+    "alan": "Coğrafya & Haritacılık",
+    "sorgu": "el-idrisi|idrisi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 98,
+    "id": "ibn-ruste",
+    "ad": "İbn Rüste",
+    "alan": "Matematiksel & Beşerî Coğrafya",
+    "sorgu": "ibn ruste|ruste",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 99,
+    "id": "el-yakubi",
+    "ad": "el-Ya‘kûbî",
+    "alan": "Coğrafya & Tarih",
+    "sorgu": "el-yakubi|yakubi",
+    "durum": "bekliyor"
+  },
+  {
+    "sira": 100,
+    "id": "suhrab",
+    "ad": "Sührâb (İbn Serâbiyûn)",
+    "alan": "Matematiksel Coğrafya & Haritacılık",
+    "sorgu": "suhrab|ibn serabiyun",
+    "durum": "bekliyor"
   }
 ]

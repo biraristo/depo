@@ -1,0 +1,1800 @@
+{
+  "id": "saleb",
+  "ad_kisa": "Sa‘leb",
+  "ad_tam": "Ebü'l-‘Abbâs Ahmed b. Yahyâ b. Zeyd Sa‘leb",
+  "arapca_ad": "أبو العباس أحمد بن يحيى بن زيد ثعلب",
+  "lakaplar": [
+    "Sa‘leb",
+    "Ebü'l-‘Abbâs"
+  ],
+  "bati_adlari": [
+    "Ta‘lab"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "3./9. yüzyıl (Abbâsî Bağdat'ı)",
+  "yuzyil_hicri": 3,
+  "dogum": "200/815, Bağdat (GAS IX, 140)",
+  "vefat": "291/904 (GAS VIII, 141; IX, 140); I. ciltte 291/903 (GAS I, 573)",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "not": "Doğum yeri Bağdat",
+      "gas": "IX, 140"
+    },
+    "olum_yeri": null,
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Doğum yeri; Kûfe okulunun temsilcisi olarak el-Müberred ile rekabet, öğrencilerinin merkezi",
+        "donem": "3./9. yy.",
+        "gas": "IX, 140"
+      }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Dilbilgisi (Kûfe ekolü)",
+    "Sözlükbilim",
+    "Şiir ve şiir kuramı",
+    "Kur'an filolojisi",
+    "Edebî-tarihsel yazın"
+  ],
+  "epigraf_ozet": "GAS'a göre Sa‘leb, Kûfe okulunun tavizsiz savunucusu ve el-Müberred'in rakibidir; dilbilgisi, sözlük, şiir şerhi ve edebî-tarihsel alanlarda çok sayıda eser yazmıştır (GAS VIII, 141; IX, 140).",
+  "metodoloji_notu": "Bu madde yalnızca GAS'ta yazılanlara dayanır. Atıflar GAS'ın orijinal sayfa numaralarıdır. Sa‘leb'in eserleri VIII, IX ve XVI ciltlerinde, divân rivayet ve şerhleri II. ciltte işlenir; her eser ayrı kayıttır. Eserlerinin ve rivayetlerinin başka yerlerde kaynak olarak anılması katkı sayılmamış, kaynak atfı olarak kapsam dosyasında işaretlenmiştir. VIII. cilt orijinal s. 273 (Sa‘leb ilavesi) taranmış metinde yoktur (bkz. tenkitler).",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-umer-ez-zahid",
+      "ad": "Ebû ‘Umer ez-Zâhid (Gulâmu Sa‘leb)",
+      "not": "Muhammed b. ‘Abdülvâhid, Sa‘leb'in öğrencisidir; ‘Gulâmu Sa‘leb' lakabı onu Sa‘leb'den ayırmaz, eserleri Sa‘leb'in değildir. Fâ'itü'l-Faşîh ve Şerhu K. el-Faşîh onun eserleridir.",
+      "gas": "VIII, 154, 156"
+    },
+    {
+      "id": "",
+      "ad": "el-Hâtimî (Gulâm Sa‘leb olarak anılan)",
+      "not": "GAS ‘Ğulâm S̱aʿleb' lakabıyla anılan bu kişiyi Sa‘leb'in öğrencisi olarak verir ve doğumunu yaklaşık 310/922'ye koyar; Sa‘leb'in kendisi değildir.",
+      "gas": "XVI, 76"
+    },
+    {
+      "id": "",
+      "ad": "Ebü'l-Kâsım ‘Abdullâh b. ‘Abdurrahîm b. Sa‘leb el-İsfahânî",
+      "not": "Faşîh'e şerh yazan adaş; babasının adı değil, soyadı Sa‘leb'dir.",
+      "gas": "VIII, 144"
+    },
+    {
+      "id": "",
+      "ad": "İbn Sa‘leb (tefsir yazarı)",
+      "not": "İbnü'n-Nedîm'in kaydettiği, soru işaretiyle ‘İbn Sa‘leb (?)' diye anılan bir tefsir sahibi; Sa‘leb'le ilişkisi belirsiz.",
+      "gas": "VIII, 147–148"
+    },
+    {
+      "id": "",
+      "ad": "Ahmed b. Yahyâ b. Zeyd (I. ciltte geçen, Zeydî çevreyle ilgili kişi)",
+      "not": "K. Da‘ve veccehe bihî ilâ Ahmed b. Yahyâ b. Zeyd kaydındaki kişi; bu madde sahibi olduğuna dair GAS'ta bir işaret yoktur.",
+      "gas": "I, 566"
+    },
+    {
+      "id": "",
+      "ad": "es-Sa‘lebî (Kur'ân tefsiri yazarı)",
+      "not": "I. ciltte çok sayıda geçen es-Sa‘lebî nisbeli tefsir yazarı Sa‘leb'in kendisi değildir; adaştır.",
+      "gas": "I, 12"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Kûfe okulunun savunusu",
+      "deger": "Sezgin'e göre Sa‘leb, el-Ferrâ'dan sonra Kûfeli dilbilgisi uzmanlarının en seçkini ve el-Müberred'in rakibidir.",
+      "ozet": "İhtilâfü'n-nahviyyîn adlı eseri Basra–Kûfe ayrılıklarını konu alır; Sezgin bu tartışmaların gerçekten var olduğunu savunur.",
+      "gas": "IX, 119–123, 140"
+    },
+    {
+      "baslik": "K. el-Faşîh",
+      "deger": "Dil yanlışları ve fasih kullanım geleneğinin çok şerh edilen eseri.",
+      "ozet": "Eser üzerine 35 şerh/devam kaydı ve yedi başka türde çalışma sayılır; yazmaları çok sayıdadır.",
+      "gas": "VIII, 141–144; IX, 315"
+    },
+    {
+      "baslik": "Mecâlis (Emâlî)",
+      "deger": "Sezgin'e göre filolojik tartışmaları en iyi bu eser sayesinde öğreniriz.",
+      "ozet": "Şiir yorumları ve dil tartışmaları içeren mecâlis derlemesi basılmıştır.",
+      "gas": "IX, 152, n. 1; VIII, 146–147"
+    },
+    {
+      "baslik": "Kavâ‘idü'ş-şi‘r",
+      "deger": "Şiir kuramına dair günümüze ulaşan tek eseri.",
+      "ozet": "Şiirin kurallarını emir, nehy, haber ve istihbâr üzerine kurar.",
+      "gas": "XVI, 38–39"
+    },
+    {
+      "baslik": "Divân rivayet, düzenleme ve şerhleri",
+      "deger": "Çok sayıda divânın düzenleyeni, rivayetçisi veya şârihi olarak anılır.",
+      "ozet": "Zuheyr, Lâmiyyetü'l-‘arab, ‘Urve b. Hizâm, İbnü'd-Dümeyne, er-Râ‘î en-Nümeyrî ve başka divânlarda adı geçer.",
+      "gas": "XVI, 307–308; II, 118–120, 135, 263, 265, 388–389, 445"
+    },
+    {
+      "baslik": "İbnü'l-A‘râbî'nin rivayetçisi",
+      "deger": "İbnü'l-A‘râbî'nin K. en-Nevâdir'inde en çok anılan rivayet Sa‘leb'indir.",
+      "ozet": "[[ibnul-arabi|İbnü'l-A‘râbî]] divân düzenlemelerini Sa‘leb'e de vermiştir.",
+      "gas": "XVI, 299–301"
+    }
+  ],
+  "biyografi": [
+    "Ebü'l-‘Abbâs Ahmed b. Yahyâ b. Zeyd Sa‘leb 200/815'te Bağdat'ta doğdu (GAS IX, 140). Kendi anlatımına göre 16 yaşında filoloji ve şiir çalışmalarına başladı, 18 yaşında el-Ferrâ'nın K. el-Hudûd'unu okudu; 25 yaşında el-Ferrâ'nın eserlerinde işlenen bütün dilbilgisi konularını yerleriyle birlikte ezberlemişti (GAS IX, 140).",
+    "Kaynaklar parlak hafızasını, ilminin güvenilirliğini ve titizliğini vurgular (GAS IX, 140). Kur'an'ı [[ibnul-arabi|İbnü'l-A‘râbî]], Ebü'l-Hasan el-Esrem, el-Cumahî, ez-Zübeyr b. Bekkâr ve Seleme b. ‘Âsım'dan dinlediği bildirilir; öğrencileri arasında [[el-ahfes-el-asgar|el-Ahfeş el-Asgar]], Ebû ‘Abdullâh M. b. el-‘Abbâs el-Yezîdî, [[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]], [[ibnul-enbari|İbnü'l-Enbârî]] ve [[niftaveyh|Nıftaveyh]] vardır (GAS IX, 140).",
+    "Sezgin'e göre gençliğinden beri el-Ferrâ'nın eserleriyle yoğun uğraşması, Kûfelilerin görüşlerini hiç taviz vermeden savunmasının nedeni olabilir; [[el-muberred|el-Müberred]] onun en büyük rakibidir (GAS IX, 140). 291/904'te bir kaza sonucu öldü (GAS IX, 140; VIII, 141). Ölüm yeri GAS'ta belirtilmiyor.",
+    "Hayat ve eser kaynakları olarak Zeccâcî'nin Mecâlis'i, [[ibnu-n-nedim|İbnü'n-Nedîm]], [[ibnul-enbari|İbnü'l-Enbârî]], Hatîb el-Bağdâdî, İbn Hallikân, Yâkût, Kıftî ve Suyûtî gösterilir (GAS IX, 140; VIII, 141). Hayatı ve eserleri için A. Hane‘in 1961 tarihli Kahire yüksek lisans tezi de anılır (GAS IX, 246)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin'e göre Sa‘leb, el-Ferrâ'dan sonra Kûfeli dilbilgisi uzmanları arasında en seçkin âlimdir; [[el-muberred|el-Müberred]]'e karşı Kûfe görüşünü savunması İhtilâfü'n-nahviyyîn adlı eserinden de anlaşılır (GAS IX, 119). Çevresinde taraftarlar toplamış, öğrencileri el-Enbârî, [[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]] ve İbn Miksem olmuştur (GAS IX, 119).",
+    "Basralılar, Sa‘leb ve izleyicilerinde düşünce zenginliğinin bulunmadığını, [[el-muberred|el-Müberred]]'in Basralı dilbilgisi uzmanları tabakâtı gibi bir kitap yazmadıklarını ve gelenek kuramadıklarını ileri sürer; bu, Basra tarafının aktardığı görüştür (GAS IX, 8).",
+    "Kûfe–Basra tartışmaları konusunda Sezgin, Weil'in olumsuz yargılarına karşı, tartışmalı konuların 2./8. yüzyılın ikinci yarısından itibaren gerçekten bulunduğunu ve 3./9. yüzyıl sonunda kaydedildiğini düşünür; Sa‘leb ve İbn Keysân'ın Basra–Kûfe ayrılıkları üzerine kitap yazdığı bildirilir (GAS IX, 119–123).",
+    "Sa‘leb'in rivayet ve ilim ağı geniştir: [[ibnul-arabi|İbnü'l-A‘râbî]]'nin ve diğer âlimlerin eserlerini, özellikle divân şerhlerini aktarmış, çok sayıda divân düzenlemesiyle adını duyurmuştur (GAS XVI, 307–308). Rivayetine yönelik sözde hatalar Hamza (Tenbîh, 90) ve Ebû Ahmed el-‘Askerî'de (Tashîf, 191–192) eleştirilir (GAS XVI, 307). Şiir kuramında günümüze ulaşan tek eseri Kavâ‘idü'ş-şi‘r'dir (GAS XVI, 38–39).",
+    "İbnü'l-Mu‘tez'in Bağdat'taki hocaları arasında [[el-muberred|el-Müberred]] ve Sa‘leb vardır (GAS XVI, 47). Sa‘leb'in Mecâlis'i Sezgin'e göre filolojik tartışmalar için en iyi kaynaktır (GAS IX, 152, n. 1); el-Müberred ve Sa‘leb Bağdat'ta Basra ve Kûfe geleneklerini temsil eder (GAS IX, 150, 152). İbnü'l-Kûfî onun öğrencisi olarak anılır (GAS I, 384)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Kûfe okulunun temsilciliği",
+      "alt_baslik": "el-Ferrâ'dan sonra Kûfe'nin en seçkini",
+      "alan": "Dilbilgisi",
+      "metin": "Sezgin'e göre Sa‘leb, el-Ferrâ'dan sonra Kûfeli dilbilgisi uzmanlarının en seçkinidir ve [[el-muberred|el-Müberred]]'in rakibidir. Gençliğinden beri el-Ferrâ'nın eserleriyle yoğun uğraşması, Kûfelilerin görüşlerini taviz vermeden savunmasının nedeni olabilir (Sezgin'in değerlendirmesi). el-Müberred ve Sa‘leb Bağdat'ta Basra ve Kûfe geleneklerini temsil eder.",
+      "dayanak_turu": "Biyografik / eser",
+      "dayanak": "Biyografi ve dilbilgisi eserleri",
+      "onculler": "[[el-ferra|el-Ferrâ']] (Kûfe).",
+      "ihtiyat_kaydi": "Weil'e ait yargılar Sezgin tarafından aktarılır ve değerlendirilir; Sezgin'in Weil'in yargısına katılmadığı yerler kendi cümlesidir.",
+      "sonraki_etki": "Ders halkası: el-Enbârî, [[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]], İbn Miksem.",
+      "gas": "IX, 119, 140, 150, 152"
+    },
+    {
+      "no": 2,
+      "baslik": "Basra–Kûfe ayrılıklarının kaydı",
+      "alt_baslik": "İhtilâfü'n-nahviyyîn",
+      "alan": "Dilbilgisi",
+      "metin": "Sa‘leb ve İbn Keysân Basra–Kûfe ayrılıkları üzerine kitap yazmıştır. Sezgin, tartışmalı konuların 2./8. yüzyılın ikinci yarısından itibaren gerçekten var olduğunu ve 3./9. yüzyıl sonunda kaydedildiğini düşünür. İhtilâfü'n-nahviyyîn'in el-Enbârî'nin K. el-İnsâf'ına kaynak olmuş olabileceği bildirilir; [[ibn-durusteveyh|İbn Dürüsteveyh]] er-Redd ‘alâ Sa‘leb fî ihtilâfi'n-nahviyyîn'i yazmıştır.",
+      "dayanak_turu": "Eser (yalnız adı bilinir)",
+      "dayanak": "İhtilâfü'n-nahviyyîn",
+      "onculler": "Kûfe öncüsü el-Ferrâ'dır.",
+      "ihtiyat_kaydi": "GAS eserin yazmasını bildirmez ve kayıp demez; içeriği el-İnsâf aracılığıyla ancak olasılıkla bilinir.",
+      "sonraki_etki": "İbn Keysân hem [[el-muberred|el-Müberred]]'den hem Sa‘leb'den etkilenmiştir.",
+      "gas": "IX, 97, 119–123, 141, 158–159"
+    },
+    {
+      "no": 3,
+      "baslik": "Dilbilgisi ders kitapları",
+      "alt_baslik": "Haddü'n-nahv, el-Masûn, el-Evsat, el-Muvaffakî",
+      "alan": "Dilbilgisi",
+      "metin": "GAS Sa‘leb'in dilbilgisi eserleri olarak K. Haddi'n-nahv, K. el-Masûn (hudûd bölümleri içerir; el-Ferrâ'nın K. el-Hudûd'u ile ilişkisi ihtimaldir), K. el-Evsat ve halife el-Mu‘temid'in kardeşi el-Muvaffak için yazılan K. el-Muvaffakî'yi (dilbilgisinin hülasası) sayar.",
+      "dayanak_turu": "Eser listeleri",
+      "dayanak": "Listeler",
+      "onculler": "[[el-ferra|el-Ferrâ']] K. el-Hudûd.",
+      "ihtiyat_kaydi": "Yalnız adlar bilinir; GAS yazma bildirmez.",
+      "sonraki_etki": "—",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 4,
+      "baslik": "Sarf, imlâ ve kısa dilbilgisi risâleleri",
+      "alt_baslik": "Hicâ', Tasgîr, Mâ yensarif, Maksûr–memdûd",
+      "alan": "Sarf",
+      "metin": "K. el-Hicâ', K. et-Tasgîr ve K. Mâ yensarif ve mâ lâ yensarif (K. Mâ yücrâ ve mâ lâ yücrâ ile aynı) listelenir. K. fi'l-Maksûr ve'l-memdûd, el-Kâdî en-Nu‘mân'dan alıntıya göre öncekilerle aynı içeriği daha marifetli biçimde ve az yeni malzemeyle bir araya getirir.",
+      "dayanak_turu": "Eser listeleri / iktibas",
+      "dayanak": "Listeler; en-Nu‘mân, Mecâlis, Tunus 1978, s. 134",
+      "onculler": "Önceki maksûr-memdûd kitapları.",
+      "ihtiyat_kaydi": "Mâ yensarif'in Halep nüshası 7./13. yy.'dadır; yazma bildirilmez.",
+      "sonraki_etki": "—",
+      "gas": "IX, 141, 246"
+    },
+    {
+      "no": 5,
+      "baslik": "K. el-Faşîh ve şerh–nakz geleneği",
+      "alt_baslik": "Fasih kullanım kitabı",
+      "alan": "Sözlükbilim",
+      "metin": "K. el-Faşîh çok sayıda şerh, zeyil, nazım ve eleştiriye konu olmuştur (35 şerh/devam kaydı, yedi başka çalışma; yazma listesi eserler bölümünde). Ez-Zeccâc Mu‘âhezât ‘ale'l-Faşîh yazmış, Sa‘leb ile Zeccâc'ın Faşîh'teki yerler üzerine Muhâtaba'sı bir emâlî tarzı derlemede ([[es-simsati|eş-Şimşâtî]], K. en-Nüzeh ve'l-ibtihâc) korunmuştur. Sa‘leb'in er-Rakkî'nin K. el-Hulâsa'sından intihal yaptığı iddiası aktarılır; Sezgin yalnız bildirir.",
+      "dayanak_turu": "Eser (mevcut)",
+      "dayanak": "K. el-Faşîh",
+      "onculler": "Daha eski kitaplarla ilişki iddiaları (Behîy; VIII 123–124).",
+      "ihtiyat_kaydi": "İntihal iddiası Sezgin'in değil kaynakların iddiasıdır.",
+      "sonraki_etki": "Zeccâc, Ebû ‘Umer, [[ibn-durusteveyh|İbn Dürüsteveyh]], [[ibn-haleveyh|İbn Hâleveyh]], İbn Fâris, Zemahşerî ve diğerleri şerh ve nakzetmiştir.",
+      "gas": "VIII, 99, 141–144; IX, 315; XVI, 358"
+    },
+    {
+      "no": 6,
+      "baslik": "Dil yanlışları geleneği",
+      "alt_baslik": "K. Mâ yelhanu fîhi'l-‘âmme ve Faşîh çevresi",
+      "alan": "Sözlükbilim (lahn)",
+      "metin": "Sa‘leb'in K. Mâ yelhanu fîhi'l-‘âmme'si ve K. el-Faşîh'i halk dilindeki yanlışlara dair türde yer alır. ‘Alî b. Hamza Tenbîhât'ının beşinci bölümünde Faşîh'i eleştirir; [[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]] Fâ'itü'l-Faşîh'i yazmıştır. İbn Hallikân'a atfen aktarılan, el-Ferrâ'nın K. el-Behîy'i ile içerik bakımından hemen hemen aynı olduğu iddiası VIII 123–124'te anılır.",
+      "dayanak_turu": "Eser",
+      "dayanak": "Mâ yelhanu; Faşîh",
+      "onculler": "[[el-ferra|el-Ferrâ']] K. el-Behîy (Mâ telhanu fîhi'l-‘avâm).",
+      "ihtiyat_kaydi": "Mâ yelhanu için yalnız ad bilinir.",
+      "sonraki_etki": "[[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]], ‘Alî b. Hamza.",
+      "gas": "VIII, 110, 123–124, 146, 154–158"
+    },
+    {
+      "no": 7,
+      "baslik": "Mecâlis ve Emâlî",
+      "alt_baslik": "K. el-Mecâlis",
+      "alan": "Filoloji",
+      "metin": "Şiir yorumları, dilbilgisi ve sözlük açıklamaları ve haberler içeren Mecâlis, mecâlis/emâlî türü doksografik eserler arasında sayılır; doksografik kısmı günümüze ulaşmış ve Zeccâcî'nin Mecâlis'iyle birlikte basılmıştır. Sezgin, filolojik tartışmaları en iyi Sa‘leb'in Mecâlis'i sayesinde öğrenebildiğimizi belirtir. Zeccâcî'nin Mecâlis'inde yaklaşık yirmi meclis metni Sa‘leb'e dayanır.",
+      "dayanak_turu": "Eser (mevcut)",
+      "dayanak": "K. el-Mecâlis (Emâlî)",
+      "onculler": "İlk dönem mecâlis geleneği.",
+      "ihtiyat_kaydi": "Yayımlanan metin eski alıntıların çoğunu içermez.",
+      "sonraki_etki": "İbn Miksem'in Mücâlesâtü S̱aʿleb rivayeti başka bir rivayettir (VIII 158).",
+      "gas": "VIII, 146–147, 158; IX, 25, 152, n. 1"
+    },
+    {
+      "no": 8,
+      "baslik": "Lügat monografileri",
+      "alt_baslik": "Eddâd, Nevâdir, Emsâl, Eymân, Mecâzü'l-kelâm",
+      "alan": "Sözlükbilim",
+      "metin": "K. el-Eddâd (İbnü'd-Dehhân'ın Tehzîb'inin kaynağı), K. el-Eymân ve'd-devâhî (Fihrî'de alıntı), K. el-Emsâl (Meydânî'de alıntı), K. en-Nevâdir (İbn Sîde/Fihrî) ve Mecâzü'l-kelâm (Müzhir I 393'te eddâd konusunda alıntı) alıntılar yoluyla bilinir. Ayrıca K. el-Mudâhal ve K. el-Muvaşşah Ebû ‘Umer'in eserleri olup Sa‘leb'e dayandırılma ihtimali vardır.",
+      "dayanak_turu": "İktibas",
+      "dayanak": "Alıntılar",
+      "onculler": "—",
+      "ihtiyat_kaydi": "K. en-Nevâdir ile İbnü'l-A‘râbî'nin Nevâdir'inin Sa‘leb rivayeti ayrı kayıtlardır.",
+      "sonraki_etki": "—",
+      "gas": "VIII, 146–147, 155–156; IX, 315"
+    },
+    {
+      "no": 9,
+      "baslik": "Garîb literatürü",
+      "alt_baslik": "Garîb el-Kur'ân, Garîb el-hadîs",
+      "alan": "Garîb",
+      "metin": "K. Garîb el-Kur'ân ve K. Garîb el-hadîs bütün eser listelerinde anılır; Garîb el-Kur'ân muhtemelen el-Hatîb el-Bağdâdî'nin sahip olduğu K. Müşkil el-Kur'ân ile aynıdır ve 7./13. yy.'da Halep kütüphanesinde bir nüshası vardı. İbnü'l-Esîr Nihâye'de Garîb el-hadîs'i anar.",
+      "dayanak_turu": "Eser listeleri",
+      "dayanak": "Listeler",
+      "onculler": "—",
+      "ihtiyat_kaydi": "GAS yazma bildirmez.",
+      "sonraki_etki": "—",
+      "gas": "VIII, 147"
+    },
+    {
+      "no": 10,
+      "baslik": "Kur'an filolojisi ve kırâ'at",
+      "alt_baslik": "Me‘ânî, i‘râb, kırâ'at, şevâzz, vakf",
+      "alan": "Kur'an filolojisi",
+      "metin": "Sa‘leb'in K. Me‘ânî'l-Kur'ân, K. İ‘râbi'l-Kur'ân, K. el-Kırâ'ât, K. Garîbi'l-kırâ'ât, K. eş-Şevâzz ve K. el-Vakf ve'l-ibtidâ' adlı eserleri listelenir. Zeccâcî'nin Mecâlis'inde İbn Keysân ve [[el-muberred|el-Müberred]] ile tefsir tartışmaları geçer. [[ibn-durusteveyh|İbn Dürüsteveyh]] et-Tavassut beyne'l-Ahfeş ve Sa‘leb'i yazmıştır.",
+      "dayanak_turu": "Eser listeleri",
+      "dayanak": "Listeler",
+      "onculler": "[[el-ferra|el-Ferrâ']] Me‘ânî'l-Kur'ân.",
+      "ihtiyat_kaydi": "Yalnız adlar bilinir.",
+      "sonraki_etki": "İbn Miksem Kur'an'ı ondan dinlemiştir (IX 149).",
+      "gas": "VIII, 108, 147–148; IX, 142, 149"
+    },
+    {
+      "no": 11,
+      "baslik": "Şiir kuramı – Kavâ‘idü'ş-şi‘r",
+      "alt_baslik": "Dört temel üzerine kurulan şiir kuralları",
+      "alan": "Edebiyat kuramı",
+      "metin": "Sa‘leb şiir kurallarını emir, nehy, haber ve istihbâr üzerine kurar. Sezgin yazarlığın tartışma konusu olmadığını düşünür ve İ. ‘Abbâs'ın itirazını kabul etmez. İbnü'l-Mu‘tez ile ortak terimler isti‘âre, teşbîh ve mutâbakat; ortak olmayanlar cezâletü'l-lafz, mücâvertü'l-eddâd, letâfetü'l-ma‘nâdır. Kavâ‘id'de İbnü'l-Mu‘tez'in 18 bedî‘ türünden onuncusu bulunur; tehalluş/hurûc terimi de geçer. Filologların ‘ulusal' şiir kuramı olarak Aristo'dan 4./10. yy.'a kadar muhtemelen etkilenmemiş görünür.",
+      "dayanak_turu": "Eser (mevcut)",
+      "dayanak": "Kavâ‘idü'ş-şi‘r",
+      "onculler": "İbnü'l-Mu‘tez'in Bedî‘'i ayrı gelenek.",
+      "ihtiyat_kaydi": "Kuramsal kısım çok kısadır, kavramlar tanımlanmaz; yazarlığa İ. ‘Abbâs itiraz eder.",
+      "sonraki_etki": "Terimler İbnü'l-Mu‘tez ve sonrasında yaşar; İbn Ebî ‘Avn Teşbîhât'ı sistematik sunum girişimleri bağlamında anılır (XVI 55). İbn Tabâtabâ, ‘İyâru'ş-şi‘r'de şiirin Sa‘leb'in yaptığı gibi yarım dizelerden değil, tek bir kalıptan çıkmış gibi görünen tam dizelerden oluşması gerektiğini ileri sürerek yeni bir ölçüt koymuştur (GAS XVI, 56).",
+      "gas": "XVI, 14, 18, 38–39, 55; II, 104–105; XVI, 56"
+    },
+    {
+      "no": 12,
+      "baslik": "Divân rivayeti, düzenleme ve şerhleri",
+      "alt_baslik": "Genel görünüm",
+      "alan": "Şiir filolojisi",
+      "metin": "Sa‘leb pek çok divânı düzenleyen, rivayet eden veya şerh eden filologlar arasında anılır: Zuheyr, A‘şâ Meymûn, en-Nâbiga ez-Zübyânî, el-Müseyyeb b. ‘Ales, Selâme b. Cendel, ‘Urve b. Hizâm, İbnü'd-Dümeyne, er-Râ‘î en-Nümeyrî, Tufeyl el-Ğanevî ve başkaları; her biri eserler bölümünde ayrı kayıttır. [[ibnul-arabi|İbnü'l-A‘râbî]] divân düzenlemelerini Sa‘leb'e de vermiştir. Sezgin, Hassân ve Zürrumme için Sa‘leb'in muhtemelen yalnız rivayet ettiğini belirtir.",
+      "dayanak_turu": "Rivayet / şerh",
+      "dayanak": "Divânlar",
+      "onculler": "[[ibnul-arabi|İbnü'l-A‘râbî]], İbn Habîb, [[ibnus-sikkit|İbnü's-Sikkît]].",
+      "ihtiyat_kaydi": "Sözde hatalar Hamza ve el-‘Askerî tarafından eleştirilir; Sa‘leb'e nispet edilen Ka‘b b. Züheyr şerhi yanlıştır.",
+      "sonraki_etki": "Yâkût Sa‘leb'in er-Râ‘î şerhinden uzun bölümler alır.",
+      "gas": "XVI, 307–308; II, 112, 132, 177, 193, 263, 265, 291, 388–389, 445"
+    },
+    {
+      "no": 13,
+      "baslik": "Zuheyr ve Lâmiyyetü'l-‘arab şerhleri",
+      "alt_baslik": "Tam metin şerhleri",
+      "alan": "Şiir şerhi",
+      "metin": "Sa‘leb'in Zuheyr b. Ebî Sülmâ divânı şerhi Nuruosmaniye, Medine, Escorial ve başka yazmalarla korunmuş ve basılmıştır; eş-Şenferâ'nın Lâmiyyetü'l-‘arab şerhi [[el-muberred|el-Müberred]]'e değil Sa‘leb'e aittir. ‘Âmir b. et-Tufeyl divânının Sa‘leb incelemesi [[ibnul-enbari|İbnü'l-Enbârî]]'nin okuduğu nüshadan bilinir.",
+      "dayanak_turu": "Eser (mevcut)",
+      "dayanak": "Yazmalar ve neşirler",
+      "onculler": "—",
+      "ihtiyat_kaydi": "II 120'deki Mekke kaydı IX 266'da Medine olarak düzeltilir.",
+      "sonraki_etki": "[[ibnul-enbari|İbnü'l-Enbârî]] Sa‘leb'in nüshasını rivayet eder.",
+      "gas": "II, 120, 135, 245; IX, 266; XVI, 284"
+    },
+    {
+      "no": 14,
+      "baslik": "Şiir derlemeleri, me‘ânî ve ebyât eserleri",
+      "alt_baslik": "Me‘ânî'ş-şi‘r, Ebyât, Eş‘âri'l-yahûd, Mu‘cem, Dîfân",
+      "alan": "Şiir",
+      "metin": "Me‘ânî'ş-şi‘r, el-Ebyâti's-sâ'ire, Eş‘âri'l-yahûd, Mu‘cemü'ş-şu‘arâ' ve ed-Dîfân adlı çalışmalar listelenir; ed-Dürrü'l-ferîd bazı beyitleri Sa‘leb'e atfeder.",
+      "dayanak_turu": "Eser listeleri",
+      "dayanak": "Listeler",
+      "onculler": "es-Sükkerî benzer eser yazmıştır (Eş‘âri'l-yahûd).",
+      "ihtiyat_kaydi": "Yalnız adlar bilinir.",
+      "sonraki_etki": "İbn Dâvûd Zehre'sinde yararlanır.",
+      "gas": "II, 44, 59, 91, 95; XVI, 308, 330"
+    },
+    {
+      "no": 15,
+      "baslik": "İbnü'l-A‘râbî'nin rivayetçisi",
+      "alt_baslik": "Nevâdir ve divân düzenlemeleri",
+      "alan": "Rivayet",
+      "metin": "[[ibnul-arabi|İbnü'l-A‘râbî]]'nin K. en-Nevâdir'inde en çok anılan rivayet Sa‘leb'indir; eserden parçalar mevcuttur ve el-Esved el-Ğandecânî Dâlletü'l-edîb ile eleştirmiştir. İbnü'l-A‘râbî'nin ‘Umâre b. ‘Akîl kasidesi incelemesi Sa‘leb'in rivayetiyledir. Sezgin Sa‘leb'in İbnü'l-A‘râbî övgüsünü harfi harfine almaz.",
+      "dayanak_turu": "Rivayet",
+      "dayanak": "Nevâdir, divânlar",
+      "onculler": "[[ibnul-arabi|İbnü'l-A‘râbî]].",
+      "ihtiyat_kaydi": "Övgü Sezgin tarafından yorumlanır (VIII 127).",
+      "sonraki_etki": "Ebû ‘Umer metinlerinin çoğu Sa‘leb yoluyla [[ibnul-arabi|İbnü'l-A‘râbî]]'ye gider (VIII 155).",
+      "gas": "VIII, 127, 155; XVI, 299–301, 304, n. 1; II, 560"
+    },
+    {
+      "no": 16,
+      "baslik": "Edebî-tarihsel ve biyografik çalışmalar",
+      "alt_baslik": "Dilbilgisi uzmanları kitabı, İstihrâc el-elfâz, Ibneti'l-Huss yorumu",
+      "alan": "Tabakât / edebiyat",
+      "metin": "Sa‘leb'in dilbilgisi uzmanları kitabı (İhtilâfü'n-nahviyyîn veya Tertîbü'n-nahviyyîn el-Basriyyîn olabilir; Mecâlis/Emâlî'nin bir bölümü) et-Târîhî tarafından, [[el-muberred|el-Müberred]]'in Tabakât'ıyla birlikte, daha az başarılı öncüller olarak anılır. Basra tarafı Sa‘leb ve izleyicilerinin benzer bir kitap ve gelenek kuramadığını ileri sürer. K. İstihrâc el-elfâz mine'l-ahbâr dil bilimi metodolojisi türünün önemli temsilcileri arasında sayılır; Tefsîru kelâmi Ibneti'l-Huss de listelenir.",
+      "dayanak_turu": "Eser / listeler",
+      "dayanak": "Mecâlis, Enbârî Nüzhe, Kıftî",
+      "onculler": "[[el-muberred|el-Müberred]] Tabakât.",
+      "ihtiyat_kaydi": "Eser kayıptır denmez; yalnız anılır.",
+      "sonraki_etki": "Zübeydî'nin Merâtib'indeki aktarım et-Târîhî'ye dayanır; Merâtib farklı bir eserdir.",
+      "gas": "VIII, 14, 145; IX, 8, 14–16; XVI, 308"
+    },
+    {
+      "no": 17,
+      "baslik": "Öğrenci yetiştirme ve rivayet ağı",
+      "alt_baslik": "Ders halkası",
+      "alan": "Biyografi",
+      "metin": "Hocaları [[ibnul-arabi|İbnü'l-A‘râbî]], el-Esrem, el-Cumahî, ez-Zübeyr b. Bekkâr, Seleme b. ‘Âsım; öğrencileri [[el-ahfes-el-asgar|el-Ahfeş el-Asgar]], el-Yezîdî, [[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]], [[ibnul-enbari|İbnü'l-Enbârî]], [[niftaveyh|Nıftaveyh]], [[ibn-durusteveyh|İbn Dürüsteveyh]], İbn Miksem, İbnü'l-Kûfî, el-Münzirî, İbn Kâdim, eṭ-Ṭuvâl ve diğerleridir; el-Hâmid ve Hârûn b. el-Hâ'ik de anılır.",
+      "dayanak_turu": "Biyografik",
+      "dayanak": "Öğrenci kayıtları",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Basralılara göre Sa‘leb ve izleyicileri gelenek kuramamıştır.",
+      "sonraki_etki": "[[ebu-umer-ez-zahid|Ebû ‘Umer ez-Zâhid]] hocasının eserlerini aktarmıştır.",
+      "gas": "I, 384; VIII, 154–158, 173, 194; IX, 8, 119, 135–138, 140, 142"
+    },
+    {
+      "no": 18,
+      "baslik": "Envâ ve meteoroloji yazınında Sa‘leb",
+      "alt_baslik": "Adı belirsiz kitap",
+      "alan": "Meteoroloji",
+      "metin": "Envâ ve meteoroloji literatüründe Sa‘leb'e işaret edilir; kitabın adı tespit edilemez. Merzûkî'nin el-Ezmine'sindeki göndermeler bu yönde bir eser olasılığını düşündürür.",
+      "dayanak_turu": "Alıntı",
+      "dayanak": "Merzûkî, Ezmine",
+      "onculler": "—",
+      "ihtiyat_kaydi": "Şüpheli; başlık ve içerik bilinmiyor.",
+      "sonraki_etki": "—",
+      "gas": "VII, 350"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Basra–Kûfe tartışması",
+      "oncul": "el-Ferrâ' (Kûfe)",
+      "katki": "Sa‘leb Kûfe'nin en seçkini ve el-Müberred'in rakibidir",
+      "modern": "Weil olumsuz; Sezgin tartışmaların gerçekliğini savunur",
+      "gas": "IX, 119–123, 140"
+    },
+    {
+      "konu": "Şiir kuramının temelleri",
+      "oncul": "Filologların ‘ulusal' şiir kuramı (II 104)",
+      "katki": "Emir, nehy, haber, istihbâr üzerine kurulu şiir kuralları",
+      "modern": "İ. ‘Abbâs; Heinrichs; Bonebakker",
+      "gas": "XVI, 38–39"
+    },
+    {
+      "konu": "Kavâ‘id yazarlığı",
+      "oncul": "—",
+      "katki": "Sezgin yazarlığı kabul eder",
+      "modern": "İ. ‘Abbâs itiraz eder",
+      "gas": "XVI, 38"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-muberred",
+      "ad": "el-Müberred",
+      "tur": "Rakibi",
+      "kategori": "polemik",
+      "alan": "Dilbilgisi",
+      "ozet": "Basra okulunun temsilcisi ve Sa‘leb'in en büyük rakibi; her iki âlim da öncekiler üzerine tabakât yazmıştır.",
+      "gas": "IX, 8, 140"
+    },
+    {
+      "hedef": "ez-zeccac",
+      "ad": "ez-Zeccâc",
+      "tur": "Öğrencisi / Eleştirmeni",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "17 yaşına kadar Sa‘leb'le çalışmış, sonra el-Müberred'e geçmiştir; Faşîh'e Mu‘âhezât yazmıştır.",
+      "gas": "IX, 81; VIII, 99, 142"
+    },
+    {
+      "hedef": "ez-zeccaci",
+      "ad": "ez-Zeccâcî",
+      "tur": "Aktaran",
+      "kategori": "islam-etki",
+      "alan": "Filoloji",
+      "ozet": "Mecâlis'inde Sa‘leb'e dayanan yaklaşık yirmi meclis metni vardır.",
+      "gas": "VIII, 146; IX, 140"
+    },
+    {
+      "hedef": "ebu-umer-ez-zahid",
+      "ad": "Ebû ‘Umer ez-Zâhid (Gulâmu Sa‘leb)",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Sa‘leb'in öğrencisi ve rivayetçisi; Fâ'itü'l-Faşîh ve Şerhu'l-Faşîh yazmıştır.",
+      "gas": "VIII, 154–158; IX, 140"
+    },
+    {
+      "hedef": "ibnul-enbari",
+      "ad": "İbnü'l-Enbârî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Sa‘leb'in öğrencisidir; ‘Âmir b. et-Tufeyl divânını Sa‘leb'in huzurunda okunmuş nüshadan rivayet etmiştir.",
+      "gas": "IX, 119, 140; II, 245"
+    },
+    {
+      "hedef": "el-ahfes-el-asgar",
+      "ad": "el-Ahfeş el-Asgar",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "el-Müberred ve Sa‘leb'le çalışmıştır.",
+      "gas": "IX, 140; VIII, 174"
+    },
+    {
+      "hedef": "niftaveyh",
+      "ad": "Nıftaveyh",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Sa‘leb ve el-Müberred'den ders almıştır.",
+      "gas": "IX, 140; VIII, 149–150"
+    },
+    {
+      "hedef": "ibn-durusteveyh",
+      "ad": "İbn Dürüsteveyh",
+      "tur": "Öğrencisi / Eleştirmeni",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "el-Müberred ve Sa‘leb'in önemli öğrencisi; Taşhîhu'l-Faşîh adlı bir şerh yazmış ve er-Redd ‘alâ Sa‘leb fî ihtilâfi'n-nahviyyîn'i kaleme almıştır.",
+      "gas": "IX, 97, 141; VIII, 108"
+    },
+    {
+      "hedef": "ibn-haleveyh",
+      "ad": "İbn Hâleveyh",
+      "tur": "Şârihi",
+      "kategori": "islam-etki",
+      "alan": "Sözlükbilim",
+      "ozet": "Faşîh üzerine şerh yazmıştır.",
+      "gas": "VIII, 142"
+    },
+    {
+      "hedef": "el-ferra",
+      "ad": "el-Ferrâ'",
+      "tur": "Entelektüel öncülü",
+      "kategori": "oncul",
+      "alan": "Dilbilgisi",
+      "ozet": "Sa‘leb gençliğinde onun eserlerini ezberlemiştir; Kûfe geleneğinin öncüsüdür.",
+      "gas": "IX, 140"
+    },
+    {
+      "hedef": "ibnus-sikkit",
+      "ad": "İbnü's-Sikkît",
+      "tur": "Çağdaşı",
+      "kategori": "islam-etki",
+      "alan": "Şiir",
+      "ozet": "Divân düzenlemelerinde Sa‘leb ile birlikte anılır.",
+      "gas": "XVI, 307; II, 246"
+    },
+    {
+      "hedef": "ibnu-n-nedim",
+      "ad": "İbnü'n-Nedîm",
+      "tur": "Kaynak aktaran",
+      "kategori": "islam-etki",
+      "alan": "Bibliyografya",
+      "ozet": "Eser listelerinin kaynağı; Sa‘leb'in kitabını İbn Mukle'nin kopyasından kullanmıştır.",
+      "gas": "I, 386; VIII, 146"
+    },
+    {
+      "hedef": "el-merzubani",
+      "ad": "el-Merzübânî",
+      "tur": "Aktaran",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Muvaşşah'ta Sa‘leb'in rivayetleri anılır; Schiaparelli'nin başlığı Kavâ‘id'i el-Merzübânî geleneğine göre verir.",
+      "gas": "XVI, 38–39, 307"
+    },
+    {
+      "hedef": "ibnul-arabi",
+      "ad": "İbnü'l-A‘râbî",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Sa‘leb'in rivayetle aktardığı eserlerin kaynağıdır; K. en-Nevâdir'inde en çok anılan rivayet Sa‘leb'in rivayetidir.",
+      "gas": "IX, 140; XVI, 299–301"
+    },
+    {
+      "hedef": "el-esrem",
+      "ad": "Ebü'l-Hasan el-Esrem",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Kur'an",
+      "ozet": "Kur'an'ı ondan dinlemiştir.",
+      "gas": "IX, 140"
+    },
+    {
+      "hedef": "ibn-miksem",
+      "ad": "İbn Miksem",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Kur'an / Filoloji",
+      "ozet": "Sa‘leb'in meclis nüshasını rivayet etmiştir.",
+      "gas": "VIII, 146; IX, 119"
+    },
+    {
+      "hedef": "el-hamid",
+      "ad": "Ebû Mûsâ el-Hâmid",
+      "tur": "Halefi",
+      "kategori": "islam-etki",
+      "alan": "Dilbilgisi",
+      "ozet": "Sa‘leb'in ölümünden sonra Kûfe okulunu temsil etmiştir.",
+      "gas": "IX, 142"
+    },
+    {
+      "hedef": "harun-b-el-haik",
+      "ad": "Hârûn b. el-Hâ'ik",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "En iyi öğrencilerinden biridir; el-Müberred'e karşı grupta yer almıştır.",
+      "gas": "IX, 142"
+    },
+    {
+      "hedef": "ibn-keysan",
+      "ad": "İbn Keysân",
+      "tur": "Çağdaşı",
+      "kategori": "islam-etki",
+      "alan": "Dilbilgisi",
+      "ozet": "Hem el-Müberred hem Sa‘leb'den etkilenmiştir.",
+      "gas": "IX, 158–159"
+    },
+    {
+      "hedef": "ali-b-hamza-el-basri",
+      "ad": "‘Alî b. Hamza el-Basrî",
+      "tur": "Eleştirmeni",
+      "kategori": "polemik",
+      "alan": "Sözlükbilim",
+      "ozet": "Tenbîhât'ının beşinci bölümünde Sa‘leb'in kitabını eleştirir.",
+      "gas": "VIII, 110, 143"
+    },
+    {
+      "hedef": "ibnul-mutez",
+      "ad": "İbnü'l-Mu‘tez",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Şiir kuramı",
+      "ozet": "Bağdat'taki hocaları arasında el-Müberred ve Sa‘leb vardır; Bedî‘ ile Kavâ‘id karşılaştırılır.",
+      "gas": "XVI, 47, 14"
+    },
+    {
+      "hedef": "muhammed-b-habib",
+      "ad": "Muhammed b. Habîb",
+      "tur": "Hocası / çağdaşı",
+      "kategori": "aile-ogrenci",
+      "alan": "Şiir filolojisi",
+      "ozet": "İbnü'l-A‘râbî divân düzenlemelerini hem Sa‘leb'e hem ona vermiştir; Hassân divânının bir kısmının Sa‘leb tarafından yazıldığını İbn Habîb belirler.",
+      "gas": "XVI, 299–300; II, 291"
+    },
+    {
+      "hedef": "es-simsati",
+      "ad": "eş-Şimşâtî",
+      "tur": "Aktaran",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "K. en-Nüzeh ve'l-ibtihâc'ında Sa‘leb ile ez-Zeccâc arasındaki Muhâtaba'yı korur.",
+      "gas": "XVI, 358; VIII, 99"
+    },
+    {
+      "hedef": "ibnul-kufi",
+      "ad": "İbnü'l-Kûfî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Sa‘leb'in öğrencisi olarak anılır.",
+      "gas": "I, 384"
+    },
+    {
+      "hedef": "el-munziri",
+      "ad": "el-Münzirî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Sa‘leb ve el-Müberred'den ders almıştır.",
+      "gas": "VIII, 194"
+    },
+    {
+      "hedef": "el-yezidi",
+      "ad": "Ebû ‘Abdullâh M. b. el-‘Abbâs el-Yezîdî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Filoloji",
+      "ozet": "Sa‘leb'in öğrencisidir; ‘Urve divânını 254/868'de okumuştur (II 263).",
+      "gas": "VIII, 173; II, 263"
+    },
+    {
+      "hedef": "el-bahili",
+      "ad": "Ebû Nasr el-Bâhilî",
+      "tur": "Rivayet kaynağı",
+      "kategori": "islam-etki",
+      "alan": "Filoloji",
+      "ozet": "Sa‘leb ondan rivayette bulunur.",
+      "gas": "VIII, 88"
+    },
+    {
+      "hedef": "ebu-bekr-es-suli",
+      "ad": "Ebû Bekr es-Sûlî",
+      "tur": "Aktaran",
+      "kategori": "islam-etki",
+      "alan": "Şiir",
+      "ozet": "İbrâhîm b. el-‘Abbâs es-Sûlî divânının korunan incelemesi Sa‘leb'in rivayetine de dayanır.",
+      "gas": "II, 579"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "K. el-Faşîh",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "Erken dönem önemli lügat kitaplarından biridir; İbn Hayr'ın listesinde K. İhtiyâr faşîh el-kelâm adıyla da anılır. Sa‘leb'in bu eserde Ebû ‘Alî el-Hasan b. Dâvûd er-Rakkî'nin K. el-Hulâsa'sından çok sayıda intihal yaptığı ileri sürülmüştür. GAS VIII 123–124, İbn Hallikân'a atfen, içeriği hemen hemen aynı olan ve yalnız sırası değiştirilmiş bir kitabı el-Ferrâ'nın K. el-Behîy'i (Mâ telhanu fîhi'l-‘avâm) bağlamında anar. Eser üzerine yazılan şerh, nazım ve eleştiriler ayrıca kaynakçada sıralanmıştır; ek şerhler arasında Mekkî b. Ebî Tâlib (ö. 437), ez-Zemahşerî (ö. 538), İbn Şâf (ö. 585), el-İşbîlî (ö. 618) ve İbnü'd-Dehhân anılır (IX 315).",
+      "nushalar": [
+        "Fatih 5413 (14a-39a, h. 520)",
+        "Beşirağa 193/3 (48a-95b, h. 620)",
+        "Kasidecizade 677/1 (vr. 1-17a, h. 970)",
+        "Esat 3144/1 (vr. 1-39, h. 5. yy.)",
+        "Esat 3246/1 (h. 799)",
+        "Saray Ahmet III 2737/3 (141-169, h. 673)",
+        "Ahmet III 2774 (57 vr.)",
+        "Laleli 3580/1 (vr. 1-32, h. 1155)",
+        "Laleli 3581 (48 vr., h. 6. yy.)",
+        "Beyazıt 6878 (27 vr., h. 7. yy.)",
+        "Atıf 2761/2 (vr. 290-307)",
+        "İstanbul Üniv. Ktp. A.Y. 1264 (160 vr., h. 11. yy.)",
+        "İstanbul Üniv. Ktp. A.Y. 3929 (8 vr., h. 1003)",
+        "Kayseri Raşit 1026 (67 vr., h. 6. yy.)",
+        "Çorum 1913/2 (32a-60b, h. 8. yy.)",
+        "Konya Yusuf Ağa 5008 (44 vr., h. 325 öncesi)",
+        "Bağdat, Külliyetü'l-Âdâb (h. 544)",
+        "Kâzımiyye, eṣ-Ṣadr özel koleksiyonu",
+        "İskenderiye Belediyye 3812 c/4 (bir kısım, h. 1000)",
+        "Medine ‘Ârif Hikmet luğa 32 (60 vr., h. 1111)",
+        "Rabat Hamzaviyye 231 (h. 624, eksik)",
+        "Escorial 1791/4 (79a-97)",
+        "Vatikan 1177/5 (vr. 109-124, h. 9. yy.)",
+        "Leiden Or. 649 (54 vr., h. 842)",
+        "Berlin 6931 (We. 47/4, vr. 88-116, h. 636)",
+        "Berlin 6932/1",
+        "Berlin 6932/2",
+        "Cambridge Or. 1192/8 (43 vr., h. 573)",
+        "Chester Beatty 3999/1 (vr. 1-28, h. 620)",
+        "Chester Beatty 5197 (60 vr., h. 573)",
+        "Princeton Garrett 43 L (62 vr., h. 8. yy.)"
+      ],
+      "nesir_tercume": "Barth, Leipzig 1876; Kahire 1285 ve 1907 (eṭ-Ṭuraf el-edebiyye içinde); M. ‘A. Hafâcî, Fasîhu Sa‘leb ve'ş-şurûh elleti ‘aleyhi, Kahire 1949; ‘Â. Mezkûr, Kahire 1984",
+      "gas": "VIII, 141–142; 123–124; IX, 315; XVI, 39",
+      "alternatif_ad": "K. İhtiyâr faşîh el-kelâm"
+    },
+    {
+      "no": 2,
+      "ad": "el-Kasîde el-hâliyye",
+      "alan": "Şiir / Dil",
+      "statu": "Mevcut",
+      "ozet": "‘Hâl' kelimesi üzerine 13 beyitlik bir kaside; K. el-Emâlî'den (Berlin nüshası) ve ‘Askerî'nin Şind‘ateyn'inden bilinir.",
+      "nushalar": [
+        "Zâhiriyye ‘âmm 4524",
+        "Berlin 7066/1-2 (Mf. 215, vr. 462)",
+        "Berlin Pm. 629 (vr. 104-106)",
+        "Ragıp 1162/2 (344a, h. 995)"
+      ],
+      "nesir_tercume": "",
+      "gas": "VIII, 145–146"
+    },
+    {
+      "no": 3,
+      "ad": "K. İstihrâc el-elfâz mine'l-ahbâr (K. el-Elfâz)",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm, İbn Hallikân, Kıftî ve Yâkût'un listelerinde geçer; Sezgin'in özel yazın türü olarak saydığı eserler arasında anılır. GAS yazma bildirmez ve ‘kayıp' demez; yalnız adı bilinir. VIII 14, bu eseri dil bilimi metodolojisi ve isagociyle ilgili türün (İbn Cinnî'nin Hasâ'is'i, İbn Fâris'in Sâhibî'si ile birlikte) en önemli temsilcileri arasında sayar.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 14, 145"
+    },
+    {
+      "no": 4,
+      "ad": "K. el-Eddâd",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "Zıt anlamlı kelimeler kitabı; İspanya'da bir cüz hâlinde bilinirdi; İbnü'd-Dehhân'ın (ö. 569/1174) Tehzîbü K. el-Eddâd'ının (Nuruosmaniye 4884, vr. 1a) kaynaklarındandır (IX 315).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 146; IX, 314–315"
+    },
+    {
+      "no": 5,
+      "ad": "Mecâzü'l-kelâm ve tasârîfuhû",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "Eddâd konusundaki bir alıntı el-Müzhir'de (I, 393) bu adla anılır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 146"
+    },
+    {
+      "no": 6,
+      "ad": "K. el-Emsâl (es-sâ'ire)",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Atasözleri kitabı; İbnü'n-Nedîm, Kıftî, İbn Hallikân ve Keşfü'z-zunûn'da geçer; el-Meydânî'nin Mecma‘u'l-emsâl'inde alıntıları vardır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 146"
+    },
+    {
+      "no": 7,
+      "ad": "K. el-Eymân ve'd-devâhî",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "el-Fihrî'nin Tuhfetü'l-mecd'inde (s. 94-95) alıntılanır (IX 315).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 146; IX, 315"
+    },
+    {
+      "no": 8,
+      "ad": "K. Mâ yelhanu fîhi'l-‘âmme",
+      "alan": "Sözlükbilim (dil yanlışları)",
+      "statu": "Kayıp",
+      "ozet": "Halkın dil yanlışları üzerine; yalnız adı bilinir, GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 146"
+    },
+    {
+      "no": 9,
+      "ad": "K. el-Mecâlis (Mücâlesât ve Emâlî)",
+      "alan": "Filoloji – Mecâlis derlemesi",
+      "statu": "Mevcut",
+      "ozet": "Şiir yorumları, bol şiir, dilbilgisel ve sözlükbilimsel açıklamalar ve haberler içerir; Sa‘leb'in kendi hocaları ve meslektaşlarıyla deneyimlerine dair yaklaşık yirmi meclis metni Zeccâcî'nin Mecâlis'inde Sa‘leb'e dayandırılır. Yâkût, İbnü'n-Nedîm ve Zeccâcî'de kısmen isimsiz alıntıları vardır. Yayımlanan metin, eski alıntıların çoğunu (özellikle Suyûtî'ninkileri) içermez. Mecâlis/emâlî türü doksografik eserler arasında sayılır; Sa‘leb'in Mecâlis'inin doksografik kısmı günümüze ulaşmış ve Zeccâcî'nin Mecâlis'iyle birlikte basılmıştır (IX 25). Sezgin, filolojik tartışmaları en iyi Sa‘leb'in Mecâlis'i sayesinde öğrenebildiğimizi belirtir (IX 152, n. 1).",
+      "nushalar": [
+        "Kahire Dâr luğa 23 ş (134 vr.)",
+        "Kahire Dâr luğa 27 ş (1 cüz)",
+        "Bingazi el-Câmi‘a el-Lîbiyye (h. 583)",
+        "Ankara Saib 2373 (132 vr., h. 5. yy.)",
+        "Floransa Laurenziana Or. 457/207 (236 vr., h. 4. yy.)",
+        "Leningrad Az. Muz. 321 (?)",
+        "Berlin 7066/1-2 (kısımlar)"
+      ],
+      "nesir_tercume": "‘A. M. Hârûn, Kahire 1948-49, 21956, 31960; Bağdat 1975; tıpkıbasım Dâr el-Me‘ârif 1987",
+      "gas": "VIII, 146–147; II, 84; IX, 25, 150, 152; XVI, 308",
+      "alternatif_ad": "K. el-Emâlî"
+    },
+    {
+      "no": 10,
+      "ad": "Me‘ânin ve fevâ'id",
+      "alan": "Dilbilgisi / Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "Dilbilgisi ve sözlükbilim notları; İbn Cinnî'nin nüshası; muhtemelen sayılan eserlerden birinin parçasıdır.",
+      "nushalar": [
+        "Escorial 778 (17 vr., h. 657)"
+      ],
+      "nesir_tercume": "",
+      "gas": "VIII, 147; IX, 141"
+    },
+    {
+      "no": 11,
+      "ad": "K. el-Mesâ'il",
+      "alan": "Dilbilgisi / Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm, Yâkût ve İbn Hallikân'da geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 147"
+    },
+    {
+      "no": 12,
+      "ad": "K. en-Nevâdir",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "İbn Sîde'nin Muhassas'ı ve Fihrî'nin kaynağıdır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 147"
+    },
+    {
+      "no": 13,
+      "ad": "K. Me‘ânî'l-Kur'ân",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "Bütün eser listelerinde geçer; İbn Dürüsteveyh'in et-Tavassut beyne'l-Ahfeş ve Sa‘leb adlı eseri (tefsir veya me‘ânî) iki âlimin Kur'ân yorumlarını karşılaştırır (VIII 108). GAS yazma bildirmez; yalnız adı bilinir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 108, 147"
+    },
+    {
+      "no": 14,
+      "ad": "K. Garîb el-Kur'ân",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm ‘mükemmel bir kitap' der; Halep kütüphanesinde (7./13. yy.) bir nüshası kayıtlıydı (Sbath no. 662). GAS, eserin muhtemelen el-Hatîb el-Bağdâdî'nin sahip olduğu K. Müşkil el-Kur'ân ile aynı olduğunu belirtir; yazma bildirmez. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 147"
+    },
+    {
+      "no": 15,
+      "ad": "K. Garîb el-hadîs",
+      "alan": "Hadîs Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "İbnü'l-Esîr, Nihâye'nin mukaddimesinde anar; GAS yazma bildirmez, yalnız adı bilinir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 147"
+    },
+    {
+      "no": 16,
+      "ad": "İhtilâfü'n-nahviyyîn",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Basra–Kûfe ayrılıklarını konu alır; el-Enbârî'nin K. el-İnsâf'ına (s. 2, 47, 79, 80, 108, 109, 129, 294, 295, 355) kaynak olmuş olabilir; Hamza'nın Tenbîh'inde (s. 61) belki alıntılanır; 7./13. yy.'da Halep kütüphanesinde bir nüshası kayıtlıydı (Sbath, MIE 49/1946, no. 52). GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141, 119"
+    },
+    {
+      "no": 17,
+      "ad": "K. Haddi'n-nahv",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Listelerde geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 18,
+      "ad": "K. el-Masûn (fi'n-nahv)",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Hudûd bölümleri içerir; belki el-Ferrâ'nın K. el-Hudûd'u ile karşılaştırmadır. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 19,
+      "ad": "K. el-Evsat",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Listelerde geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 20,
+      "ad": "K. el-Muvaffakî",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Dilbilgisinin hülasası; halife el-Mu‘temid'in kardeşi el-Muvaffak için yazılmış, karşılığında muhteşem meblağ almıştır. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 21,
+      "ad": "K. el-Hicâ'",
+      "alan": "Yazım / Sarf",
+      "statu": "Kayıp",
+      "ozet": "Listelerde geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 22,
+      "ad": "K. et-Tasgîr",
+      "alan": "Sarf",
+      "statu": "Kayıp",
+      "ozet": "Listelerde geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141"
+    },
+    {
+      "no": 23,
+      "ad": "K. Mâ yensarif ve mâ lâ yensarif",
+      "alan": "Sarf",
+      "statu": "Kayıp",
+      "ozet": "Halep kütüphanesinde bir nüshası kayıtlıydı; K. Mâ yücrâ ve mâ lâ yücrâ ile aynı olduğu kesindir. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 141",
+      "alternatif_ad": "K. Mâ yücrâ ve mâ lâ yücrâ"
+    },
+    {
+      "no": 24,
+      "ad": "K. İ‘râbi'l-Kur'ân",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "İbn Hallikân ve Kıftî'de geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 142"
+    },
+    {
+      "no": 25,
+      "ad": "K. el-Kırâ'ât",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "Sa‘leb el-Ferrâ' kırâ'at geleneğindendir; İbn Mücâhid, İbnü'l-Enbârî ve diğerlerini etkilemiştir. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 142"
+    },
+    {
+      "no": 26,
+      "ad": "K. Garîbi'l-kırâ'ât",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'de geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 142"
+    },
+    {
+      "no": 27,
+      "ad": "K. eş-Şevâzz",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "Kanonik olmayan okuyuşlar; belki önceki ile aynı eserdir. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 142"
+    },
+    {
+      "no": 28,
+      "ad": "K. el-Vakf ve'l-ibtidâ'",
+      "alan": "Kur'an Filolojisi",
+      "statu": "Kayıp",
+      "ozet": "Beş listede geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "IX, 142"
+    },
+    {
+      "no": 29,
+      "ad": "Kavâ‘idü'ş-şi‘r",
+      "alan": "Şiir kuramı",
+      "statu": "Mevcut",
+      "ozet": "Günümüze ulaşan tek edebiyat kuramı eseridir. Sezgin yazarlığından şüphe edilemeyeceğini düşünür; şiirin kurallarını emir, nehy, haber ve istihbâr üzerine kurar; açıklamalar çok kısadır. II 104'e göre kuramsal kısım çok kısadır, kavramlar tanımlanmaz; Kavâ‘id ve İbnü'l-Mu‘tez'in Bedî‘'i farklı gelenekleri yansıtır.",
+      "nushalar": [
+        "Vatikan 357/1 (1-21, h. 8. yy.)"
+      ],
+      "nesir_tercume": "C. Schiaparelli, Leiden 1893 (Actes 8e Congrès Orient.); M. ‘A. Hafâcî, Kahire 1948; R. ‘Abdüttevvâb, Kahire 1966, tıpkıbasım 1995",
+      "gas": "XVI, 38–39; II, 104–105"
+    },
+    {
+      "no": 30,
+      "ad": "K. Me‘ânî'ş-şi‘r",
+      "alan": "Şiir",
+      "statu": "Kayıp",
+      "ozet": "Bütün listelerde geçer; İbn Dâvûd ez-Zâhirî K. ez-Zehre'sinde bir Sa‘leb eserinden, belki Me‘ânî'ş-şi‘r'den yararlanmıştır (XVI 330). Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "XVI, 308, 330; II, 59"
+    },
+    {
+      "no": 31,
+      "ad": "K. Eş‘âri'l-yahûd",
+      "alan": "Şiir",
+      "statu": "Kayıp",
+      "ozet": "Tayâlisî'nin Mükâsere'sinde geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 44; XVI, 308"
+    },
+    {
+      "no": 32,
+      "ad": "K. el-Ebyâti's-sâ'ire",
+      "alan": "Şiir",
+      "statu": "Kayıp",
+      "ozet": "Âmidî'nin Mü'telif'inde (s. 154, 157) geçer; XVI 349'daki bir kaynak listesinde ‘el-Ebyât li Sa‘leb' anılır (Leiden yazması 139b, 154b, 226a), bunun aynı eser olup olmadığı belirtilmez. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 91; XVI, 308"
+    },
+    {
+      "no": 33,
+      "ad": "Mu‘cemü'ş-şu‘arâ'",
+      "alan": "Şiir",
+      "statu": "Kayıp",
+      "ozet": "Hâcî Halîfe'de geçer. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 95"
+    },
+    {
+      "no": 34,
+      "ad": "K. ed-Dîfân",
+      "alan": "Şiir",
+      "statu": "İktibas",
+      "ozet": "Muhtemelen şevâhid antolojisi; İspanya'da bilinirdi.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "XVI, 308"
+    },
+    {
+      "no": 35,
+      "ad": "Tefsîru kelâmi Ibneti'l-Huss",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Hind bint el-Huss'a atfedilen nükteli sözlerin yorumu. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "XVI, 308"
+    },
+    {
+      "no": 36,
+      "ad": "Envâ ve meteoroloji/astroloji üzerine kitap (adı belirsiz)",
+      "alan": "Meteoroloji",
+      "statu": "Şüpheli",
+      "ozet": "Başlık tespit edilemiyor; Merzûkî'nin el-Ezmine'sinde Sa‘leb'in sık anılması, bu konuda bir kitap yazmış olabileceğine işaret eder.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VII, 350"
+    },
+    {
+      "no": 37,
+      "ad": "Zuheyr b. Ebî Sülmâ Dîvânı şerhi",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "Sa‘leb'in şerhi Zuheyr divânının düzenlemelerinden biridir.",
+      "nushalar": [
+        "Nuruosmaniye 3967/1 (1-85, h. 680)",
+        "Nuruosmaniye 3968 (124 vr., h. 575)",
+        "Escorial 271 (106 vr., h. 878 öncesi)",
+        "Medine ‘Ârif Hikmet edeb 279 (43 vr., h. 1149; II 120'deki ‘Mekke, Şeyhu'l-İslâm' kaydı IX 266'da Medine olarak düzeltilir)",
+        "Tahran Millî",
+        "Meşhed Rızâ edeb 432 (54 vr., h. 13. yy.)",
+        "Meşhed Rızâ edeb 433 (101 vr., h. 11. yy.)",
+        "Kahire Dâr edeb 590 (h. 1287)",
+        "Kahire Dâr edeb 7 ş (h. 1297)"
+      ],
+      "nesir_tercume": "Kahire 1944 (Dârü'l-Kütüb), tıpkıbasım 1964; K. el-Büstânî, Beyrut 1960",
+      "gas": "II, 118, 120; IX, 266; XVI, 307"
+    },
+    {
+      "no": 38,
+      "ad": "Lâmiyyetü'l-‘arab şerhi (eş-Şenferâ)",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "el-Müberred'e atfedilen şerhin gerçekte Sa‘leb'e ait olduğu bildirilir.",
+      "nushalar": [
+        "Zâhiriyye ‘âmm 7391/2 (vr. 42-51, h. 1314)",
+        "Garrett 8",
+        "Berlin 7468",
+        "Âsafiyye edeb 52",
+        "Tunus Zeytûne 2827"
+      ],
+      "nesir_tercume": "İstanbul 1300, s. 10-70",
+      "gas": "II, 135; XVI, 284"
+    },
+    {
+      "no": 39,
+      "ad": "‘Âmir b. et-Tufeyl Dîvânı (Sa‘leb incelemesi)",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "Sa‘leb'in incelemesi günümüze ulaşmıştır; İbnü'l-Enbârî, Sa‘leb'e okunmuş bir nüshayı rivayet ederek farkları kaydetmiştir. Hizâne III 527-528'de başka, örtüşmeyen bir inceleme vardır.",
+      "nushalar": [
+        "London Br. Mus. Or. 6771/2 (29a-59a, h. 430)"
+      ],
+      "nesir_tercume": "Lyall, Leiden-Londra 1913 (‘Abîd b. el-Ebras ile); el-Büstânî, Beyrut 1963",
+      "gas": "II, 245"
+    },
+    {
+      "no": 40,
+      "ad": "en-Nâbiga el-Ca‘dî Dîvânı (düzenleyenler arasında)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "Sa‘leb, İbnü'n-Nedîm'e (s. 74) dayanarak divânı düzenleyen filologlar arasında sayılır. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez. (Daha önce buraya yazılan Lyall neşri ve Or. 6771/2 ‘Âmir b. et-Tufeyl divânına aittir.)",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 246"
+    },
+    {
+      "no": 41,
+      "ad": "‘Adî b. Zeyd Bâ'iyyesi üzerine inceleme",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "Bir Bâ'iyye Sa‘leb'in incelemesiyle Reisülküttap 879/5'te (vr. 115a-116a, h. 1107) bulunur.",
+      "nushalar": [
+        "Reisülküttap 879/5 (vr. 115a-116a, h. 1107)"
+      ],
+      "nesir_tercume": "",
+      "gas": "II, 179"
+    },
+    {
+      "no": 42,
+      "ad": "‘Urve b. Hizâm Dîvânı (Sa‘leb düzenlemesi)",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "Divân, Lakît b. Bekr el-Muhâribî'ye (ö. 190/806) dayanan Sa‘leb düzenlemesiyle günümüze ulaşmıştır; el-Yezîdî (ö. yak. 310/922) onu 254/868'de Sa‘leb'in huzurunda okumuş, divân çoğunlukla Muhammed b. ‘İmrân el-Merzübânî'nin rivayetiyle korunmuştur.",
+      "nushalar": [
+        "London Br. Mus. Or. 7989 (vr. 12a-22a, h. 6. yy.)",
+        "Kahire Dâr edeb 5077",
+        "Kahire Dâr edeb 70 ş (46 vr., eş-Şenkîtî nüshası, h. 1320)",
+        "Kahire Dâr edeb 8328 (8 varak, edeb 70 ş fotokopisi)",
+        "Zâhiriyye ‘âmm 5657 (vr. 42-50, h. 1322)",
+        "Kahire Teymûr şi‘r 288 (yeni)"
+      ],
+      "nesir_tercume": "Cezayir 1876; es-Sâmerrâ'î ve A. Matlûb, Bağdat 1961",
+      "gas": "II, 263, 265"
+    },
+    {
+      "no": 43,
+      "ad": "A‘şâ Bâhile Dîvânı rivayeti",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "Divânı Sa‘leb rivayet etmiştir; Hizâne'ye göre eser kayıptır. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 187"
+    },
+    {
+      "no": 44,
+      "ad": "A‘şâ Meymûn Dîvânı (düzenleyenler arasında)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "Sa‘leb, İbnü'n-Nedîm'e (s. 158) dayanarak divânı düzenleyenler arasında anılır. Yalnız adı bilinir; GAS yazma bildirmez ve ‘kayıp' demez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 132; XVI, 307"
+    },
+    {
+      "no": 45,
+      "ad": "A‘şâ Hirmâz / Mâzin Dîvânı (şiirleriyle uğraşanlar arasında)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "İbnü'l-A‘râbî, Sa‘leb ve es-Sükkerî şiirleriyle uğraşanlar arasında anılır. Yalnız adı bilinir; GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 198"
+    },
+    {
+      "no": 46,
+      "ad": "en-Nâbiga ez-Zübyânî Dîvânı (düzenleyenler arasında)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "Sa‘leb, İbnü'n-Nedîm'e (s. 74) dayanarak divânı düzenleyenler arasında anılır. Yalnız adı bilinir; GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 112; XVI, 307"
+    },
+    {
+      "no": 47,
+      "ad": "eş-Şenferâ Dîvânı (okuma/düzenleme)",
+      "alan": "Şiir şerhi",
+      "statu": "İktibas",
+      "ozet": "eṣ-Ṣûlî'ye göre ‘Alî b. el-‘Abbâs (muhtemelen en-Nevbahtî) divânı Sa‘leb ile okumuş, düzenlemelerden biri ona dayanır. GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 134"
+    },
+    {
+      "no": 48,
+      "ad": "el-Müseyyeb b. ‘Ales Dîvânı (düzenleyenler arasında)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "Sa‘leb düzenleyenler arasında sayılır (İbn Hacer, İsâbe III 27). Yalnız adı bilinir; GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 177"
+    },
+    {
+      "no": 49,
+      "ad": "Selâme b. Cendel Dîvânı (Sa‘leb'in okuması)",
+      "alan": "Şiir şerhi",
+      "statu": "İktibas",
+      "ozet": "Sa‘leb divânı el-Ahvel ‘Umâre b. ‘Akîl'in huzurunda okumuş ve açıklamasını dinlemiştir (Kâlî, Emâlî I 185). GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 193"
+    },
+    {
+      "no": 50,
+      "ad": "Tufeyl el-Ganevî Dîvânı (Sa‘leb'e dayanan inceleme)",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "Sa‘leb'e uzanan bir inceleme muhtemelen eksik hâlde korunmuştur (İbnü'n-Nedîm 74); Or. 6771'in vr. 1a-28b kısmı Tufeyl'in divânıdır (Krenkow, 1927).",
+      "nushalar": [
+        "London Br. Mus. Or. 6771/1 (vr. 1a-28b, h. 430)"
+      ],
+      "nesir_tercume": "Krenkow, 1927",
+      "gas": "II, 211"
+    },
+    {
+      "no": 51,
+      "ad": "Ma‘n b. Evs Dîvânı (Sa‘leb'in çalışması)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "Sa‘leb'in Ma‘n b. Evs'in şiirleri üzerinde çalıştığı bildirilir (Dîvân, s. 37, Schwarz). Yalnız adı bilinir; GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 269"
+    },
+    {
+      "no": 52,
+      "ad": "Hassân b. Sâbit Dîvânı (Sa‘leb'e atfedilen kısım)",
+      "alan": "Şiir şerhi",
+      "statu": "Şüpheli",
+      "ozet": "İbn Habîb divânın bir kısmının Sa‘leb tarafından yazıldığını tespit eder (Yâkût VI 475); Sezgin Sa‘leb'in muhtemelen yalnız rivayet ettiğini belirtir (XVI 307).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 291; XVI, 307"
+    },
+    {
+      "no": 53,
+      "ad": "‘Adî b. er-Rikâ' Dîvânı şerhi",
+      "alan": "Şiir şerhi",
+      "statu": "Şüpheli",
+      "ozet": "Çok sayıda filolog ve es-Sükkerî divânla uğraşmıştır; muhtemelen Sa‘leb'e ait bir şerh günümüze ulaşmıştır.",
+      "nushalar": [
+        "Tahran, Muhammed Emîn Hancî özel koleksiyonu (103 vr., h. 5. yy.)",
+        "Berlin 8255/30 (parça)"
+      ],
+      "nesir_tercume": "Meymenî, Kahire 1937, s. 81-97",
+      "gas": "II, 322"
+    },
+    {
+      "no": 54,
+      "ad": "et-Tırımmâh Dîvânı (tahkik edenler arasında)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "et-Tûsî, Sa‘leb ve es-Sükkerî tahkik edenler arasındadır (İbnü'n-Nedîm 74, 158). Yalnız adı bilinir; GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 352"
+    },
+    {
+      "no": 55,
+      "ad": "er-Râ‘î en-Nümeyrî Dîvânı (Sa‘leb tahkiki)",
+      "alan": "Şiir şerhi",
+      "statu": "İktibas",
+      "ozet": "Tahkikler es-Sükkerî, Sa‘leb ve İbnü'l-Enbârî'ye aittir; Yâkût, Sa‘leb'e okunmuş bir nüshadan Sa‘leb tahkikini bilir, yaklaşık 90 kez ve şerhten uzun bölümler alıntılar (Büldân I 398, II 97, 155, 300-301). Divân yazmaları bilinmiyor.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 388–389"
+    },
+    {
+      "no": 56,
+      "ad": "İbnü'd-Dümeyne Dîvânı (Sa‘leb tahkiki ve şerhi)",
+      "alan": "Şiir şerhi",
+      "statu": "Mevcut",
+      "ozet": "Sa‘leb, ez-Zübeyr b. Bekkâr'ın düzenlemesini tahkik edip şerhler eklemiştir (en-Neffâh nşr. s. 5, 130); divânın büyük kısmı bu tahkikle, küçük kısmı İbn Habîb'in düzenlemesiyle korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 445"
+    },
+    {
+      "no": 57,
+      "ad": "Zürrumme Dîvânı (rivayet)",
+      "alan": "Şiir şerhi",
+      "statu": "Kayıp",
+      "ozet": "XVI 307'ye göre Sa‘leb'in çalışması muhtemelen düzenleme/yorum değil yalnız rivayettir. Yalnız adı bilinir; GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "XVI, 307"
+    },
+    {
+      "no": 58,
+      "ad": "İbrâhîm b. el-‘Abbâs es-Sûlî Dîvânı (Sa‘leb rivayeti)",
+      "alan": "Şiir şerhi",
+      "statu": "İktibas",
+      "ozet": "Sa‘leb onu muhdes şairlerin en iyilerinden sayar ve şiirlerini rivayet ettiği tek kâtip-şairdir (Eğ. X 59). Korunan inceleme, Sa‘leb'e, ‘Alî b. Yahyâ el-Müneccim'e ve Ebû Zekvân'a dayanan Ebû Bekr es-Sûlî'nin çalışmasına dayanır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 579"
+    },
+    {
+      "no": 59,
+      "ad": "Râfi‘ b. Hüreym Dîvânı (Sa‘leb açıklamaları)",
+      "alan": "Şiir şerhi",
+      "statu": "İktibas",
+      "ozet": "Hizâne yazarı ‘Abdülkâdir el-Bağdâdî'nin elinde Sa‘leb'e dayanan açıklamalı bir nüsha vardı. GAS yazma bildirmez.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "XVI, 308"
+    },
+    {
+      "no": 60,
+      "ad": "Ka‘b b. Züheyr Bânet Su‘âd şerhi (yanlış nispet)",
+      "alan": "Şiir şerhi",
+      "statu": "Reddedilen",
+      "ozet": "es-Sükkerî'nin Ka‘b b. Züheyr şerhi Sa‘leb'e yanlış atfedilmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "II, 231"
+    },
+    {
+      "no": 61,
+      "ad": "K. fi'l-Maksûr ve'l-memdûd",
+      "alan": "Dilbilgisi / Sarf",
+      "statu": "İktibas",
+      "ozet": "el-Kâdî en-Nu‘mân'ın Mecâlis'inde (Tunus 1978, s. 134) alıntılanır: içerik bakımından öncekilerle aynı şeyleri ortaya koymakla birlikte bunu daha marifetli biçimde ve az da olsa yeni malzemeyle bir araya getirmiştir.",
+      "nushalar": [],
+      "nesir_tercume": "A. Hane‘ tezi, Kahire 1961 (IX 246)",
+      "gas": "IX, 141, 246"
+    },
+    {
+      "no": 62,
+      "ad": "İbnü'l-A‘râbî K. en-Nevâdir (Sa‘leb rivayeti)",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "İbnü'l-A‘râbî'nin K. en-Nevâdir'inde en çok anılan rivayet Sa‘leb'in rivayetidir (İbn Hayr 372-373); eserden parçalar günümüze ulaşmıştır. el-Esved el-Ğandecânî Dâlletü'l-edîb'iyle onu eleştirmiştir.",
+      "nushalar": [
+        "Kudüs Hâlidiyye (Mecelletü'l-Mecma‘ Şam 20/1945/529)",
+        "Kahire Dâr Teymûr luğa 460 (baş taraf parçaları)",
+        "Berlin 8513 (12a, parça)"
+      ],
+      "nesir_tercume": "",
+      "gas": "XVI, 299–301; II, 88"
+    },
+    {
+      "no": 63,
+      "ad": "K. el-Mudâhal (Ebû ‘Umer'in eseri; Sa‘leb'e nispet)",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "ed-Demîrî, Ebû ‘Umer'in bu eserini Sa‘leb'e (Ahmed b. Yahyâ) atfeder; metnin çoğu İbnü'l-A‘râbî yoluyla Sa‘leb'e uzanır. K. el-‘Aşerât'ın metni de çoğunlukla Sa‘leb'e, o da İbnü'l-A‘râbî'ye dayanır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 155"
+    },
+    {
+      "no": 64,
+      "ad": "K. el-Muvaşşah / el-Müdîh (Ebû ‘Umer; Sa‘leb'e ait olabilir)",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "Ebû ‘Umer'in bu eseri muhtemelen hocası Sa‘leb'in bir eseridir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "VIII, 156"
+    },
+    {
+      "no": 65,
+      "ad": "Hansâ' Dîvânı şerhi",
+      "alan": "Şiir şerhi",
+      "statu": "Şüpheli",
+      "ozet": "Hansâ' divânı şerhinin Sa‘leb'e ait olabileceği bildirilir.",
+      "nushalar": [
+        "Bağdat Evkâf 310 (80 vr., h. 1144)"
+      ],
+      "nesir_tercume": "",
+      "gas": "IX, 278, 313; XVI, 307"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 16,
+      "kutuphaneler": "K. el-Faşîh: Fatih, Beşirağa, Kasidecizade, Esat (2), Saray Ahmet III (2), Laleli (2), Beyazıt, Atıf, İst. Üniv. (2); Zuheyr şerhi: Nuruosmaniye 3967/1, 3968; Reisülküttap 879/5"
+    },
+    {
+      "sehir": "Kayseri / Çorum / Konya",
+      "ulke": "Türkiye",
+      "sayi": 3,
+      "kutuphaneler": "Kayseri Raşit 1026; Çorum 1913/2; Konya Yusuf Ağa 5008"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 8,
+      "kutuphaneler": "Mecâlis: Dâr luğa 23 ş, 27 ş; Zuheyr şerhi: edeb 590, edeb 7 ş; ‘Urve: edeb 5077, 70 ş, 8328; Nevâdir parçası: Teymûr luğa 460"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "Suudi Arabistan",
+      "sayi": 1,
+      "kutuphaneler": "‘Ârif Hikmet edeb 279 (Zuheyr şerhi)"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 5,
+      "kutuphaneler": "Faşîh: 6931, 6932/1, 6932/2; Emâlî/Hâliyye: 7066/1-2; Nevâdir parçası 8513"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "Birleşik Krallık",
+      "sayi": 3,
+      "kutuphaneler": "Br. Mus. Or. 6771/1 (Tufeyl), Or. 6771/2 (‘Âmir b. et-Tufeyl), Or. 7989 (‘Urve)"
+    },
+    {
+      "sehir": "Meşhed / Tahran",
+      "ulke": "İran",
+      "sayi": 4,
+      "kutuphaneler": "Zuheyr şerhi: Meşhed Rızâ edeb 432, 433, Tahran Millî; ‘Adî b. er-Rikâ' şerhi: Hancî özel koleksiyonu"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 1,
+      "kutuphaneler": "Or. 649 (Faşîh)"
+    },
+    {
+      "sehir": "Escorial",
+      "ulke": "İspanya",
+      "sayi": 3,
+      "kutuphaneler": "Faşîh 1791/4; Me‘ânin 778; Zuheyr şerhi 271"
+    },
+    {
+      "sehir": "Vatikan",
+      "ulke": "Vatikan",
+      "sayi": 2,
+      "kutuphaneler": "Faşîh 1177/5; Kavâ‘id 357/1"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm, el-Fihrist",
+        "nitelik": "Eser listesi",
+        "bilgi": "Sa‘leb'in eser listesini verir (s. 74); bir Sa‘leb kitabının İbn Mukle kopyasını kaynak olarak kullanmıştır.",
+        "gas": "I, 386; VIII, 146"
+      },
+      {
+        "eser": "Zeccâcî, Mecâlis",
+        "nitelik": "Biyografi / ders kaydı",
+        "bilgi": "Sa‘leb'e dayanan yaklaşık yirmi meclis metni ve onun tartışmaları.",
+        "gas": "IX, 140; VIII, 146"
+      },
+      {
+        "eser": "İbn Hallikân, Kıftî, Yâkût, Suyûtî",
+        "nitelik": "Tabakât / eser listeleri",
+        "bilgi": "İbn Hallikân I,37; Kıftî, İnbâh I,150-151; Yâkût, İrşâd II,152-153; Suyûtî, Buğye 173.",
+        "gas": "VIII, 141"
+      },
+      {
+        "eser": "Hatîb el-Bağdâdî, Târîhu Bağdâd V, 204-212",
+        "nitelik": "Biyografi",
+        "bilgi": "Hayatı için kaynak.",
+        "gas": "IX, 140"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "K. el-Faşîh (Barth, Leipzig 1876; Kahire 1285, 1907, 1949, 1984)",
+        "dil": "Arapça",
+        "gas": "VIII, 142; XVI, 39",
+        "bilgi": "Lügat"
+      },
+      {
+        "eser": "Mecâlis, ‘A. M. Hârûn, Kahire 1948-49",
+        "dil": "Arapça",
+        "gas": "VIII, 147",
+        "bilgi": "Mecâlis"
+      },
+      {
+        "eser": "Kavâ‘idü'ş-şi‘r (Schiaparelli 1893; Hafâcî 1948; ‘Abdüttevvâb 1966)",
+        "dil": "Arapça",
+        "gas": "XVI, 39",
+        "bilgi": "Şiir kuramı"
+      },
+      {
+        "eser": "Zuheyr şerhi, Kahire 1944 (Dârü'l-Kütüb), tıpkıbasım 1964; K. el-Büstânî, Beyrut 1960",
+        "dil": "Arapça",
+        "gas": "II, 120",
+        "bilgi": "Divân şerhi"
+      },
+      {
+        "eser": "‘Âmir b. et-Tufeyl Dîvânı (Sa‘leb incelemesi), Lyall, Leiden-Londra 1913; el-Büstânî, Beyrut 1963",
+        "dil": "Arapça",
+        "gas": "II, 245",
+        "bilgi": "Divân"
+      },
+      {
+        "eser": "‘Urve b. Hizâm Dîvânı, Cezayir 1876; es-Sâmerrâ'î ve A. Matlûb, Bağdat 1961",
+        "dil": "Arapça",
+        "gas": "II, 265",
+        "bilgi": "Divân"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "G. Weil, Anbârî Inşâf'a giriş, 78-81",
+        "konu": "Sa‘leb'in Kûfeyi savunması; Sezgin Weil'in olumsuz yargılarını reddeder.",
+        "gas": "IX, 119, 140",
+        "nitelik": "İnceleme"
+      },
+      {
+        "eser": "A. Hane‘, Sa‘leb ve menhecühû fi'n-nahv ve'l-luğa, Kahire 1961",
+        "konu": "Yüksek lisans tezi (W. Diem 465'e atfen)",
+        "gas": "IX, 246",
+        "nitelik": "İnceleme"
+      },
+      {
+        "eser": "İ. ‘Abbâs, Târîhu'n-nakd, 82-86",
+        "konu": "Kavâ‘id'in yazarlığına itiraz",
+        "gas": "XVI, 38–39",
+        "nitelik": "İnceleme"
+      },
+      {
+        "eser": "Bonebakker; Heinrichs; Schoeler; Nâcî",
+        "konu": "Kavâ‘idü'ş-şi‘r üzerine incelemeler",
+        "gas": "XVI, 39",
+        "nitelik": "İnceleme"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Levi Della Vida, Vatikan kataloğu",
+        "kapsam": "Kavâ‘id nüshası, Vatikan 357/1",
+        "gas": "XVI, 39",
+        "nitelik": "Yazma Kataloğu"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Brockelmann GAL I, 118; S I, 181-182",
+        "gas": "IX, 140",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Sa‘leb maddesi"
+      },
+      {
+        "eser": "Rescher II, 184-189; Zirikli I, 252; Kehhâle II, 203-204",
+        "gas": "IX, 140",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Biyografi"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "VIII. cilt s. 273 metinde yok",
+      "tur": "Boş / eksik sayfa",
+      "ozet": "Sa‘leb'in K. el-Faşîh ve ilgili eserler için ilavesi (S. 141-147) VIII. cilt orijinal s. 273'te yer alır; taranmış metinde bu sayfa işareti eksik, Türkçe PDF'deki karşılığı (s. 266) tamamen boştur. Ana metindeki ‘Ekler aş. s. 273' göndermeleri bu yüzden doğrulanamaz. Kısmî bir tamamlama IX. cilt s. 312–319'dadır.",
+      "gas": "VIII, 144, 146–147; IX, 315"
+    },
+    {
+      "baslik": "Ölüm yılı 291/904 – 291/903",
+      "tur": "Çelişki",
+      "ozet": "Ana maddelerde ölüm yılı 291/904'tür; I. ciltte 291/903 verilir.",
+      "gas": "I, 573; VIII, 141"
+    },
+    {
+      "baslik": "Kaside el-hâliyye için yanlış çapraz gönderme",
+      "tur": "Sezgin'in kendi hatası",
+      "ozet": "XVI. cilt Sa‘leb'in el-Kasîde el-hâliyye'sine ‘GAS VIII, 178' diye gönderme yapar; eser VIII, 145–146'dadır.",
+      "gas": "XVI, 308; VIII, 145"
+    },
+    {
+      "baslik": "el-Esved el-Ğandecânî'nin ölüm tarihi",
+      "tur": "Çelişki",
+      "ozet": "Nevâdir eleştirisinin yazarı için II. ciltte 428/1037'den sonra, XVI. ciltte 436/1044 verilir.",
+      "gas": "XVI, 301; II, 88"
+    },
+    {
+      "baslik": "Faşîh ve Behîy",
+      "tur": "Nispet / ilişki",
+      "ozet": "İbn Hallikân'a atfedilen ‘içerik aynı, yalnız sıra değişik' kaydı VIII 123–124'te el-Ferrâ'nın K. el-Behîy'i (Mâ telhanu fîhi'l-‘avâm) bağlamında geçer; er-Rakkî'nin Hulâsa'sından intihal iddiası ise VIII 141'dedir ve Sezgin yalnız aktarır.",
+      "gas": "VIII, 123–124, 141"
+    },
+    {
+      "baslik": "II. cilt Zuheyr yazması yeri",
+      "tur": "Düzeltme",
+      "ozet": "II 120'de ‘Mekke, Şeyhu'l-İslâm' denen yazma, IX 266'da Medine, ‘Ârif Hikmet edeb 279 (43 vr., h. 1149) olarak verilir.",
+      "gas": "II, 120; IX, 266"
+    },
+    {
+      "baslik": "Yanlış nispetler",
+      "tur": "Nispet tashihi",
+      "ozet": "Lâmiyyetü'l-‘arab şerhi [[el-muberred|el-Müberred]]'e değil Sa‘leb'e aittir; es-Sükkerî'nin Ka‘b b. Züheyr şerhi Sa‘leb'e yanlış atfedilmiştir; Keşfü'z-zunûn Faşîh şerhini el-Müberred'e atfeder.",
+      "gas": "II, 135, 231; VIII, 142"
+    },
+    {
+      "baslik": "Ebû ‘Amr eş-Şeybânî'ye yanlış nispet",
+      "tur": "Nispet tashihi",
+      "ozet": "[[ibnu-n-nedim|İbnü'n-Nedîm]]'de sehven Ebû ‘Amr eş-Şeybânî'ye, Sa‘leb'in kitabına dair ‘K. Şerh K. el-Faşîh' atfedilmiştir; ayrıca Keşfü'z-zunûn 1272 bir Faşîh şerhini [[el-muberred|el-Müberred]]'e atfeder.",
+      "gas": "VIII, 121–122, 142"
+    },
+    {
+      "baslik": "Sezgin'in ihtiyatı",
+      "tur": "Değerlendirme",
+      "ozet": "Sezgin, Sa‘leb'in [[ibnul-arabi|İbnü'l-A‘râbî]] övgüsünü ve onun kitaplara hiç ihtiyaç duymadığı yargısını harfi harfine almaz.",
+      "gas": "VIII, 127"
+    },
+    {
+      "baslik": "K. el-Yâkûte",
+      "tur": "Kaynak iddiası",
+      "ozet": "Hamza'nın adını vermeden andığı, Yâkût'un ona dayandığı el-Bistâmî'nin kitabı İbn Düreyd'in Cemhere'si gibi yazılmış ve (adı belirtilmeyen) K. el-Yâkûte'nin incelenmesine hizmet etmiştir; K. el-Yâkûte'nin Arap filolojisinin çoğunu haksız yere Sa‘leb'e atfettiği söylenir. GAS bu iddiayı değerlendirmez.",
+      "gas": "VIII, 200"
+    },
+    {
+      "baslik": "Dizinde bulunmayan sayfalar",
+      "tur": "Dizin",
+      "ozet": "XVI dizinindeki 17 n., 19, 126, 303 n. ve 319 sayfalarında OCR metinde Sa‘leb adı bulunamamıştır.",
+      "gas": "XVI, 17, 19, 126"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "VIII, 141–147",
+      "bolum": "Sözlükbilim – Ana madde",
+      "icerik": "Sa‘leb maddesi: Faşîh, Kaside, Emâlî, Kur'an eserleri."
+    },
+    {
+      "gas": "IX, 140–142",
+      "bolum": "Dilbilgisi – Ana madde",
+      "icerik": "Biyografi ve dilbilgisi eserleri."
+    },
+    {
+      "gas": "IX, 119–123",
+      "bolum": "Dilbilgisi",
+      "icerik": "Kûfe–Basra tartışması."
+    },
+    {
+      "gas": "XVI, 38–39",
+      "bolum": "Edebiyat kuramı",
+      "icerik": "Kavâ‘idü'ş-şi‘r."
+    },
+    {
+      "gas": "XVI, 307–308",
+      "bolum": "Şiir filolojisi",
+      "icerik": "Divân düzenlemeleri ve eser listesi."
+    },
+    {
+      "gas": "II, 84, 104–105, 112, 118–120, 132, 134–135, 177, 193, 198, 211, 231, 245–246, 263, 265, 269, 291, 322, 352, 388–389, 445, 560, 579",
+      "bolum": "Şiir",
+      "icerik": "Emâlî, Kavâ‘id, Zuheyr ve diğer divân düzenleme, rivayet ve şerhleri."
+    },
+    {
+      "gas": "VII, 350",
+      "bolum": "Meteoroloji",
+      "icerik": "Envâ literatüründe Sa‘leb."
+    },
+    {
+      "gas": "I, 384, 386, 573",
+      "bolum": "Kaynak anmaları",
+      "icerik": "Öğrencisi İbnü'l-Kûfî; İbnü'n-Nedîm'in kullandığı İbn Mukle kopyası; ölüm yılı 291/903 kaydı."
+    },
+    {
+      "gas": "VIII, 14, 99, 108, 110, 123–124, 127, 154–158, 173, 194, 200",
+      "bolum": "Sözlükbilim",
+      "icerik": "İstihrâc el-elfâz türü, Faşîh çevresi, öğrenciler, İbnü'l-A‘râbî övgüsü, Ebû ‘Umer eserleri."
+    },
+    {
+      "gas": "IX, 8, 14–16, 25, 97, 150, 152, 246, 313–315",
+      "bolum": "Dilbilgisi / ekler",
+      "icerik": "Tabakât, Mecâlis türü, Basra–Kûfe, Hane‘ tezi, Faşîh şerhleri ve eddâd/eymân alıntıları."
+    },
+    {
+      "gas": "XVI, 14, 18, 47, 55, 299–301, 304, 349, 358",
+      "bolum": "Edebiyat",
+      "icerik": "Bedî‘ ilişkisi, Nevâdir rivayeti, kaynak listeleri, Muhâtaba."
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Öğrenciler, İbnü'n-Nedîm'in kaynağı (384, 386, 573)."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "ana",
+      "ozet": "Divân şerh ve rivayetleri."
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya-Botanik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji-Envâ",
+      "durum": "var",
+      "ozet": "350 (adı belirsiz kitap; Şüpheli)."
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "ana",
+      "ozet": "141–147; 14, 99, 108, 123–124, 154–158."
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "ana",
+      "ozet": "140–142, 119–123, 8, 14–16, 25, 150, 152, 246, 313–315."
+    },
+    {
+      "cilt": 10,
+      "konu": "Mekanik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 11,
+      "konu": "Mekanik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 12,
+      "konu": "Mekanik",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya",
+      "durum": "yok",
+      "ozet": "Yalnız adaş/ilgisiz."
+    },
+    {
+      "cilt": 14,
+      "konu": "Coğrafya",
+      "durum": "yok",
+      "ozet": "Kayıt yok"
+    },
+    {
+      "cilt": 15,
+      "konu": "Coğrafya",
+      "durum": "yok",
+      "ozet": "Yalnız adaş."
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat/Tarih",
+      "durum": "ana",
+      "ozet": "38–39, 299–301, 306–308, 358."
+    },
+    {
+      "cilt": 17,
+      "konu": "Dizin",
+      "durum": "var",
+      "ozet": "Dizin ve belirsiz anmalar."
+    }
+  ]
+}

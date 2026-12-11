@@ -168,16 +168,16 @@ Sezgin'e göre [[el-mesudi|el-Mes‘ûdî]] ile İbnü'n-Nedîm'in (Flügel bask
 - **GAS Atfı:** GAS XVII, 242–243
 
 ## 8. Kuramsal Kopuş Tablosu
-- **konu:** Fihrist'in güvenilirliği (Câbir listeleri) | **oncul:** Ruska (1928'e kadar): Fihrist'in verdiği bilgilerin masal dünyasına ait olması gerektiği kanaati | **nedim:** Listelerin güvenilir olduğu, başlıkların çoğunun günümüze ulaşan yazılarla belgelendiği ve kronolojik sıranın doğrulandığı | **modern:** Sezgin, GAS IV, 136, 178, 181 | **gas:** GAS IV, 136, 178, 181
-- **konu:** Erken bibliyografik bilgiye yaklaşım | **oncul:** Bu bilgilere kuşkuyla yaklaşan ve 'çifte ölçüt' uygulayan araştırmacılar | **nedim:** Fihrist, edebiyat tarihi malzemesi ve edebî türlerin sistematikleştirilmesi için zengin bir kaynaktır | **modern:** Sezgin, GAS II, 34 | **gas:** GAS II, 34
-- **konu:** ‘Abîd b. Şeriyye'nin tarihselliği | **oncul:** Krenkow: İbnü'n-Nedîm'in uydurması | **nedim:** Ebû Hâtim es-Sicistânî onu İbnü'n-Nedîm'den 150 yıl önce biliyordu; İbnü'n-Nedîm ilk emsâl kitabını ona nispet eder | **modern:** Sezgin, GAS I, 259 | **gas:** GAS I, 259
-- **konu:** Hammâd er-Râviye'nin yazılı kitabı | **oncul:** İbnü'n-Nedîm (s. 92): kimsenin Hammâd'ın bir kitabını görmediği | **nedim:** Sezgin: bu yalnızca 4./10. yy. ikinci yarısına ait bir varsayımdır; eski ve önemli kanıtlar (Ebû ‘Amr eş-Şeybânî; İbnü'l-Kelbî'nin Kitâb Hammâd'ı kullanması) aksini gösterir | **modern:** Sezgin, GAS I, 367; XVI, 259 | **gas:** GAS I, 367; XVI, 259
-- **konu:** İbnü'l-Kûfî'nin edebiyat tarihi yazıp yazmadığı | **oncul:** Lippert: kapsamlı bir edebiyat tarihi yazmış olabileceği | **nedim:** İbnü'n-Nedîm'in alıntıları (101–104, 108 vd., 358) böyle bir sonuca götürmez | **modern:** Sezgin, GAS I, 385 | **gas:** GAS I, 385
-- **konu:** Kustâ b. Lûkâ'nın Placita Philosophorum çevirisi | **oncul:** Kraus: daha geç tarihli olduğu iddiası | **nedim:** İbnü'n-Nedîm'in Kustâ'yı çevirmen olarak göstermesinin hata sayılması için iyi bir neden yok; ilk veya tek çeviri olduğunu söylemez | **modern:** Sezgin, GAS IV, 187 | **gas:** GAS IV, 187
-- **konu:** İbn Vahşiyye yazması | **oncul:** Nöldeke ve Kraus: İbnü'n-Nedîm'in İbn Vahşiyye hakkındaki bilgilerini reddetmek | **nedim:** İbnü'n-Nedîm İbn Vahşiyye'nin el yazısıyla bir nüsha görmüştür; Sezgin reddetme hakkını sorgular | **modern:** Sezgin, GAS IV, 213, 326 | **gas:** GAS IV, 213, 326
-- **konu:** Dâr er-Rûm | **oncul:** Flügel çevirisi: Konstantinopel | **nedim:** Najrânlı rahibin görüldüğü yer Bağdat'taki Rumlar mahallesi | **modern:** Sezgin, GAS XIV, 249–250; Fück ZDMG 84/1930/117; Kračkovskij | **gas:** GAS XIV, 249–250
-- **konu:** Fihrist'teki Ebû Hayyân (Almagest yorumu) | **oncul:** Dodge: Ebû Hassân ez-Ziyâdî el-Hasan b. ‘Usmân | **nedim:** Sezgin: bozuk yazılış, Câbir b. Hayyân'a işaret eder; ez-Ziyâdî yalnızca muhaddis ve tarihçi olarak bilinir | **modern:** Sezgin, GAS VI, 89 dipnot; IV, 270 dipnot | **gas:** GAS VI, 89; IV, 270
-- **konu:** Theon'un dört kitabı | **oncul:** Klamroth'un çıkış noktası | **nedim:** Sezgin kafa karıştırıcı bulur; Fihrist'teki nispeti reddetmez | **modern:** Sezgin, GAS V, 181–182 | **gas:** GAS V, 181–182
+- **konu:** Fihrist'in güvenilirliği (Câbir listeleri) | **oncul:** Ruska (1928'e kadar): Fihrist'in verdiği bilgilerin masal dünyasına ait olması gerektiği kanaati | **katki:** Listelerin güvenilir olduğu, başlıkların çoğunun günümüze ulaşan yazılarla belgelendiği ve kronolojik sıranın doğrulandığı | **modern:** Sezgin, GAS IV, 136, 178, 181 | **gas:** GAS IV, 136, 178, 181
+- **konu:** Erken bibliyografik bilgiye yaklaşım | **oncul:** Bu bilgilere kuşkuyla yaklaşan ve 'çifte ölçüt' uygulayan araştırmacılar | **katki:** Fihrist, edebiyat tarihi malzemesi ve edebî türlerin sistematikleştirilmesi için zengin bir kaynaktır | **modern:** Sezgin, GAS II, 34 | **gas:** GAS II, 34
+- **konu:** ‘Abîd b. Şeriyye'nin tarihselliği | **oncul:** Krenkow: İbnü'n-Nedîm'in uydurması | **katki:** Ebû Hâtim es-Sicistânî onu İbnü'n-Nedîm'den 150 yıl önce biliyordu; İbnü'n-Nedîm ilk emsâl kitabını ona nispet eder | **modern:** Sezgin, GAS I, 259 | **gas:** GAS I, 259
+- **konu:** Hammâd er-Râviye'nin yazılı kitabı | **oncul:** İbnü'n-Nedîm (s. 92): kimsenin Hammâd'ın bir kitabını görmediği | **katki:** Sezgin: bu yalnızca 4./10. yy. ikinci yarısına ait bir varsayımdır; eski ve önemli kanıtlar (Ebû ‘Amr eş-Şeybânî; İbnü'l-Kelbî'nin Kitâb Hammâd'ı kullanması) aksini gösterir | **modern:** Sezgin, GAS I, 367; XVI, 259 | **gas:** GAS I, 367; XVI, 259
+- **konu:** İbnü'l-Kûfî'nin edebiyat tarihi yazıp yazmadığı | **oncul:** Lippert: kapsamlı bir edebiyat tarihi yazmış olabileceği | **katki:** İbnü'n-Nedîm'in alıntıları (101–104, 108 vd., 358) böyle bir sonuca götürmez | **modern:** Sezgin, GAS I, 385 | **gas:** GAS I, 385
+- **konu:** Kustâ b. Lûkâ'nın Placita Philosophorum çevirisi | **oncul:** Kraus: daha geç tarihli olduğu iddiası | **katki:** İbnü'n-Nedîm'in Kustâ'yı çevirmen olarak göstermesinin hata sayılması için iyi bir neden yok; ilk veya tek çeviri olduğunu söylemez | **modern:** Sezgin, GAS IV, 187 | **gas:** GAS IV, 187
+- **konu:** İbn Vahşiyye yazması | **oncul:** Nöldeke ve Kraus: İbnü'n-Nedîm'in İbn Vahşiyye hakkındaki bilgilerini reddetmek | **katki:** İbnü'n-Nedîm İbn Vahşiyye'nin el yazısıyla bir nüsha görmüştür; Sezgin reddetme hakkını sorgular | **modern:** Sezgin, GAS IV, 213, 326 | **gas:** GAS IV, 213, 326
+- **konu:** Dâr er-Rûm | **oncul:** Flügel çevirisi: Konstantinopel | **katki:** Najrânlı rahibin görüldüğü yer Bağdat'taki Rumlar mahallesi | **modern:** Sezgin, GAS XIV, 249–250; Fück ZDMG 84/1930/117; Kračkovskij | **gas:** GAS XIV, 249–250
+- **konu:** Fihrist'teki Ebû Hayyân (Almagest yorumu) | **oncul:** Dodge: Ebû Hassân ez-Ziyâdî el-Hasan b. ‘Usmân | **katki:** Sezgin: bozuk yazılış, Câbir b. Hayyân'a işaret eder; ez-Ziyâdî yalnızca muhaddis ve tarihçi olarak bilinir | **modern:** Sezgin, GAS VI, 89 dipnot; IV, 270 dipnot | **gas:** GAS VI, 89; IV, 270
+- **konu:** Theon'un dört kitabı | **oncul:** Klamroth'un çıkış noktası | **katki:** Sezgin kafa karıştırıcı bulur; Fihrist'teki nispeti reddetmez | **modern:** Sezgin, GAS V, 181–182 | **gas:** GAS V, 181–182
 
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait ya da onun adını taşıyan bir harita veya görsel belge kaydedilmez.
@@ -290,8 +290,8 @@ Sezgin'e göre [[el-mesudi|el-Mes‘ûdî]] ile İbnü'n-Nedîm'in (Flügel bask
 - Massignon, Bibliographie Hallagienne 172 — Paris 4458 hakkında. — I, 388
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (2)
-- Brockelmann, GAL I, 147, 3 — GAS I, 385'te karşılığı olarak gösterilir. — I, 385
-- el-Ya‘kûbî, Târîh — Yunanca tercüme edebiyatını yaklaşık bir asır önce tasvir eden öncül. — I, 386; VI, 61
+- Brockelmann, GAL I, 147, 3 — I, 385
+- el-Ya‘kûbî, Târîh — I, 386; VI, 61
 
 ## 14. Fuat Sezgin'in Kaynak Tenkitleri ve Tashihleri (15)
 - **baslik:** Ölüm Tarihi: Ciltler Arası Çelişki | **tur:** Çelişki | **ozet:** Sezgin I, 385'te ölüm yılının bilinmediğini belirtir ve üç haberi sıralar: İbnü'n-Neccâr 385/995, eş-Şafedî 380/990, ez-Zehebî tarihsiz erken 5./11. yy. Fihrist'teki H. 392 (s. 87) ve H. 400 sonrası (s. 169) kayıtları daha geç bir tarihe işaret eder, ama başka bir elden olabilir. Diğer ciltlerde ise farklı değerler kullanılır: VI, 61'de 'ö. 380/990'; VIII, 17 ve IX, 18'de 385/995 civarı; XIV, 248'de yaklaşık 400/1009. VI, 61'deki dipnot R. Sellheim'in ölüm tarihi makalesine ve B. Dodge'ın biyografi makalesine gönderir. Madde bu farkı çözmez; tek kesin tarih Fihrist'in H. 377'de yazılmasıdır. | **gas:** GAS I, 385; VI, 61; VIII, 17; IX, 18; XIV, 248
@@ -331,20 +331,20 @@ Sezgin'e göre [[el-mesudi|el-Mes‘ûdî]] ile İbnü'n-Nedîm'in (Flügel bask
 - **gas:** XVII, 15, 96, 119, 122, 242, 261, 272 | **bolum:** Edebiyat – Hikâye ve Tercüme Edebiyatı | **icerik:** Binbir Gece'nin kökeni, Sindbâd kitapları, Flügel/Tahran farkları, baskı bibliyografyası.
 
 ## 16. 17 Ciltlik Varlık Matrisi
-- **cilt:** I | **konu:** Tarih ve Edebiyat | **durum:** ana | **ozet:** Biyografi ve Fihrist ana maddesi (385–388); kaynaklar ve yazmalar; ‘Abîd, Dağfel, Hammâd tartışmaları.
-- **cilt:** II | **konu:** Şiir | **durum:** var | **ozet:** Çifte ölçüt eleştirisi (34); müellif nüshaları (43, 87, 535); el-Asma‘î hükmü (55).
-- **cilt:** III | **konu:** Tıp | **durum:** var | **ozet:** Çevirmenler, Galen, Hint tıbbı; hatalı bilgiler (36, 154, 165).
-- **cilt:** IV | **konu:** Simya-Kimya-Botanik | **durum:** var | **ozet:** Câbir listeleri ve Ruska/Kraus/Nöldeke tartışmaları; bozuk adlar.
-- **cilt:** V | **konu:** Matematik | **durum:** var | **ozet:** Elemanlar'ın çevirisi, Theon, Cebr kitabı farkı (246).
-- **cilt:** VI | **konu:** Astronomi | **durum:** var | **ozet:** Fihrist'in astronomi için önemi (61); Dodge yorumu (89); Zîc-i Vâdık hatası (223).
-- **cilt:** VII | **konu:** Astroloji-Meteoroloji | **durum:** var | **ozet:** Ebû Ma‘şer biyografisi (139–140), İbnü'l-Müktefî düzeltmesi (275), yazma gördüğü eser (110).
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** var | **ozet:** İkinci makale; müellif nüshaları; başlık ve nispet hataları.
-- **cilt:** IX | **konu:** Dilbilgisi | **durum:** var | **ozet:** Nahivciler; yanlış nispetler; Fihrist'in bilmedikleri.
-- **cilt:** X | **konu:** Coğrafya (Yunan ve Süryani) | **durum:** var | **ozet:** Geographie'nin Süryaniceye çevirisi (57).
-- **cilt:** XI | **konu:** Coğrafya | **durum:** yok | **ozet:** Yalnızca dizin ve kısa atıf (s. 2); ayrıntılı bilgi yok.
-- **cilt:** XII | **konu:** Coğrafya | **durum:** yok | **ozet:** Tek atıf; ayrıntılı bilgi yok.
-- **cilt:** XIII | **konu:** Coğrafya (Matematik) | **durum:** var | **ozet:** el-Kindî'nin coğrafya yazıları, dizin; bibliyografik atıflar.
-- **cilt:** XIV | **konu:** Coğrafya (Tasvirî) | **durum:** var | **ozet:** Fihrist'in bilim tarihi olarak niteliği (98); Hindistan ve Çin haberleri; Dâr er-Rûm hatası (248–250).
-- **cilt:** XV | **konu:** Coğrafya | **durum:** var | **ozet:** K. el-Menâhil müellif nüshası; baskı bibliyografyası; dizin.
-- **cilt:** XVI | **konu:** Edebiyat – Kâtipler ve Filologlar | **durum:** var | **ozet:** Çok sayıda eser atfı; bozuk adlar; Flügel/Tahran farkları.
-- **cilt:** XVII | **konu:** Edebiyat – Hikâye ve Tercüme | **durum:** var | **ozet:** Binbir Gece kökeni; Sindbâd; Flügel/Tahran farkları; baskı bibliyografyası.
+- **cilt:** 1 | **konu:** Tarih ve Edebiyat | **durum:** ana | **ozet:** Biyografi ve Fihrist ana maddesi (385–388); kaynaklar ve yazmalar; ‘Abîd, Dağfel, Hammâd tartışmaları.
+- **cilt:** 2 | **konu:** Şiir | **durum:** var | **ozet:** Çifte ölçüt eleştirisi (34); müellif nüshaları (43, 87, 535); el-Asma‘î hükmü (55).
+- **cilt:** 3 | **konu:** Tıp | **durum:** var | **ozet:** Çevirmenler, Galen, Hint tıbbı; hatalı bilgiler (36, 154, 165).
+- **cilt:** 4 | **konu:** Simya-Kimya-Botanik | **durum:** var | **ozet:** Câbir listeleri ve Ruska/Kraus/Nöldeke tartışmaları; bozuk adlar.
+- **cilt:** 5 | **konu:** Matematik | **durum:** var | **ozet:** Elemanlar'ın çevirisi, Theon, Cebr kitabı farkı (246).
+- **cilt:** 6 | **konu:** Astronomi | **durum:** var | **ozet:** Fihrist'in astronomi için önemi (61); Dodge yorumu (89); Zîc-i Vâdık hatası (223).
+- **cilt:** 7 | **konu:** Astroloji-Meteoroloji | **durum:** var | **ozet:** Ebû Ma‘şer biyografisi (139–140), İbnü'l-Müktefî düzeltmesi (275), yazma gördüğü eser (110).
+- **cilt:** 8 | **konu:** Sözlükbilim | **durum:** var | **ozet:** İkinci makale; müellif nüshaları; başlık ve nispet hataları.
+- **cilt:** 9 | **konu:** Dilbilgisi | **durum:** var | **ozet:** Nahivciler; yanlış nispetler; Fihrist'in bilmedikleri.
+- **cilt:** 10 | **konu:** Coğrafya (Yunan ve Süryani) | **durum:** var | **ozet:** Geographie'nin Süryaniceye çevirisi (57).
+- **cilt:** 11 | **konu:** Coğrafya | **durum:** yok | **ozet:** Yalnızca dizin ve kısa atıf (s. 2); ayrıntılı bilgi yok.
+- **cilt:** 12 | **konu:** Coğrafya | **durum:** yok | **ozet:** Tek atıf; ayrıntılı bilgi yok.
+- **cilt:** 13 | **konu:** Coğrafya (Matematik) | **durum:** var | **ozet:** el-Kindî'nin coğrafya yazıları, dizin; bibliyografik atıflar.
+- **cilt:** 14 | **konu:** Coğrafya (Tasvirî) | **durum:** var | **ozet:** Fihrist'in bilim tarihi olarak niteliği (98); Hindistan ve Çin haberleri; Dâr er-Rûm hatası (248–250).
+- **cilt:** 15 | **konu:** Coğrafya | **durum:** var | **ozet:** K. el-Menâhil müellif nüshası; baskı bibliyografyası; dizin.
+- **cilt:** 16 | **konu:** Edebiyat – Kâtipler ve Filologlar | **durum:** var | **ozet:** Çok sayıda eser atfı; bozuk adlar; Flügel/Tahran farkları.
+- **cilt:** 17 | **konu:** Edebiyat – Hikâye ve Tercüme | **durum:** var | **ozet:** Binbir Gece kökeni; Sindbâd; Flügel/Tahran farkları; baskı bibliyografyası.

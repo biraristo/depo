@@ -1846,157 +1846,176 @@
       {
         "eser": "Les prairies d'or, Barbier de Meynard ve Pavet de Courteille, c. 1–9, Paris 1861–77; Pellat revizyonu I–II, 1962/65",
         "dil": "Fransızca",
-        "konu": "Mürûc'un neşri ve tercümesi.",
-        "gas": "I, 335"
+        "gas": "I, 335",
+        "bilgi": "Mürûc'un neşri ve tercümesi."
       },
       {
         "eser": "Mürûcü'z-zeheb, Bûlâk 1283; Kahire 1303; Muhy. ‘Abdülhamîd, Kahire 1964; Beyrut 1966 (4 cilt); Pellat, Beyrut 1965–74 (5 cilt)",
         "dil": "Arapça",
-        "konu": "Mürûc neşirleri.",
-        "gas": "I, 335; XIV, 221"
+        "gas": "I, 335; XIV, 221",
+        "bilgi": "Mürûc neşirleri."
       },
       {
         "eser": "Sprenger, Londra 1841 (Historical Encyclopaedia I); Sprenger–Mamluk Aly, Hist. Sci. from Arabic Authors I, 1846; Gildemeister, Bonn 1838",
         "dil": "İngilizce/Latince",
-        "konu": "Mürûc'tan seçme tercümeler ve metin parçaları.",
-        "gas": "I, 335"
+        "gas": "I, 335",
+        "bilgi": "Mürûc'tan seçme tercümeler ve metin parçaları."
       },
       {
         "eser": "G. Rotter, Bis zu den Grenzen der Erde, Tübingen–Basel 1978",
         "dil": "Almanca",
-        "konu": "Mürûc'tan özet tercüme.",
-        "gas": "XIV, 221"
+        "gas": "XIV, 221",
+        "bilgi": "Mürûc'tan özet tercüme."
       },
       {
         "eser": "Tenbîh: de Goeje, BGA VIII, Leiden 1894; tıpkıbasım ‘A. İ. eş-Şâvî, Kahire 1357/1938; Beyrut 1968",
         "dil": "Arapça",
-        "konu": "Tenbîh neşirleri.",
-        "gas": "I, 335; XIV, 221"
+        "gas": "I, 335; XIV, 221",
+        "bilgi": "Tenbîh neşirleri."
       },
       {
         "eser": "Tenbîh: Carra de Vaux, Le livre de l'avertissement et de la révision, Paris 1897 (XIV, 221'de 1896); Frankfurt 1986 tıpkıbasım; Urduca ‘A. el-‘İmâdî, Haydarabad 1926",
         "dil": "Fransızca/Urduca",
-        "konu": "Tenbîh tercümeleri.",
-        "gas": "I, 335; XIV, 221"
+        "gas": "I, 335; XIV, 221",
+        "bilgi": "Tenbîh tercümeleri."
       },
       {
         "eser": "Aḫbâru'z-zamân, ‘A. İ. eş-Şâvî, Kahire 1938",
         "dil": "Arapça",
-        "konu": "Aḫbâr ez-zamân neşri.",
-        "gas": "I, 335"
+        "gas": "I, 335",
+        "bilgi": "Aḫbâr ez-zamân neşri."
       },
       {
         "eser": "İsbâtü'l-vasiyye, Necef 1955",
         "dil": "Arapça",
-        "konu": "Neşir.",
-        "gas": "I, 336"
+        "gas": "I, 336",
+        "bilgi": "Neşir."
       },
       {
         "eser": "K. el-‘Acâ'ib: Carra de Vaux, Paris 1898; ‘A. eş-Şâvî, Kahire 1938; Miquel, Paris 1984",
         "dil": "Arapça/Fransızca",
-        "konu": "L'Abrégé des Merveilles neşirleri.",
-        "gas": "XV, 51"
+        "gas": "XV, 51",
+        "bilgi": "L'Abrégé des Merveilles neşirleri."
       }
     ],
     "incelemeler": [
       {
         "eser": "S. Maqbul Ahmad, Al-Mas‘udi's Contributions to Medieval Arab Geography, Islamic Culture 27 (1953), 28 (1954); Travels of Abul-Hasan ‘Ali b. al-Husain al-Mas‘udi, 28 (1954)",
         "konu": "Mes‘ûdî'nin coğrafyası ve seyahatleri.",
-        "gas": "I, 333; XIV, 220"
+        "gas": "I, 333; XIV, 220",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Al-Mas‘udi Millenary Commemoration Volume, Aligarh 1960 (Pellat, Voorhoeve, Lewis, Lewicki, Murzaev, Ziadeh, M. Hasan, Stern, Morrison, A. Rahman, Fischel, Mo‘in, Dunlop, Shah, H. G. Mustafa, S. M. Ali, Alavi ve diğerleri)",
         "konu": "Franklar, Slavlar, Keşmir, el-Fârâbî, çağdaş bilim, İbn Haldûn, Zerdüşt vd. üzerine makaleler.",
-        "gas": "I, 333–334; XIV, 220"
+        "gas": "I, 333–334; XIV, 220",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "‘Abdüsselâm el-‘Uşrî, Ebü'l-Hasan el-Mes‘ûdî, Kahire 1957",
         "konu": "Monografi.",
-        "gas": "I, 333"
+        "gas": "I, 333",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Sauvaget, Historiens Arabes 39–50; T. Lewicki, 1948; E. Honigmann, 1952; J. J. Modi (volkanlar; Pişdâdî krallar); Brunet y Belle 1897",
         "konu": "Çeşitli tarih ve coğrafya konuları.",
-        "gas": "I, 333"
+        "gas": "I, 333",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J.-T. Reinaud, Introduction (Géographie d'Aboulféda); Charmoy 1834; Lelewel; Renan, Mélanges 253–275; Nallino, Cosmos 1892–93; Marquart; Ferrand; Sarton I, 637–639; Kračkovskij 171–179",
         "konu": "Mes‘ûdî'nin coğrafyası ve Slavlara dair kayıtları.",
-        "gas": "XIV, 219–220"
+        "gas": "XIV, 219–220",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "B. Carra de Vaux, Note sur un ouvrage attribué à Maçoudi, JA 9/7 (1896)",
         "konu": "K. el-‘Acâ'ib nispeti.",
-        "gas": "XIV, 220; XV, 43"
+        "gas": "XIV, 220; XV, 43",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "A. Czapkiewicz, Al-Mas‘udi on balneology and balneotherapeutics, Folia Orientalia 3 (1961)",
         "konu": "Balneoloji.",
-        "gas": "XIV, 220"
+        "gas": "XIV, 220",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Ch. Pellat, La España musulmana en las obras de al-Mas‘ûdî, 1962/64; Mas‘ûdî et l'imamisme, Strasbourg 1970; EI² VI, 784–789",
         "konu": "İspanya ve imâmiyye.",
-        "gas": "XIV, 220–221"
+        "gas": "XIV, 220–221",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "T. Khalidi, Mas‘udi's lost works: A reconstruction of their content, JAOS 94 (1974), 35–41",
         "konu": "Kayıp eserlerin içeriği.",
-        "gas": "XIV, 221"
+        "gas": "XIV, 221",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "E. Wiedemann, Aufsätze zur arabischen Wissenschaftsgeschichte I–II (çeşitli sayfalar)",
         "konu": "Mes‘ûdî'de bilim ve teknik konuları.",
-        "gas": "XIV, 219–220; VI, 96"
+        "gas": "XIV, 219–220; VI, 96",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "A. Scholten, Mürûc'daki ülke tasvirleri üzerine inceleme; A. Miquel, La géographie humaine du monde musulman",
         "konu": "Mes‘ûdî'nin coğrafyasının niteliği (Sezgin yalnızca atıf yapar).",
-        "gas": "XIV, 215–217"
+        "gas": "XIV, 215–217",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Ursula Sezgin, K. el-‘Acâ'ib çalışmaları (1993–2008); Cook; Ferré",
         "konu": "K. el-‘Acâ'ib'in müellifliği ve içeriği.",
-        "gas": "XV, 44–51"
+        "gas": "XV, 44–51",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Honigmann, Die sieben Klimata (Tenbîh ve Almagest bilgisi)",
         "konu": "Batlamyus'un yaşadığı dönem ve Almagest eleştirisi.",
-        "gas": "V, 33, 182–183"
+        "gas": "V, 33, 182–183",
+        "nitelik": "İnceleme"
       }
     ],
     "kataloglar": [
       {
         "eser": "Vajda, Index; Fihrist mahtûtât II; Browne I; Loth; Cat. (Bodleian, Manchester); Talas; RIMA; SUMER 13",
         "kapsam": "Mürûc, Tenbîh ve Aḫbâr yazmalarının tanıtımı (I, 334–335'te göndermeler).",
-        "gas": "I, 334–335"
+        "gas": "I, 334–335",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Antuña, Andalus 3 (1935), 447–449",
         "kapsam": "Escorial 280/2.",
-        "gas": "I, 335"
+        "gas": "I, 335",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "E. Blochet, RSO 2/739",
         "kapsam": "Paris 2274 (el-İdrîsî'de Zehâ'iru'l-‘ulûm alıntısı).",
-        "gas": "I, 336"
+        "gas": "I, 336",
+        "nitelik": "Yazma Kataloğu"
       }
     ],
     "genel_tarihler": [
       {
         "eser": "Brockelmann, GAL G I³ 144, 6; S I (Art. I, 4); S II, 373; EI III, 464–465",
-        "konu": "Eser listeleri; Sezgin Berlin 9774, Viyana 807 ve Leiden 830'un silinmesi gerektiğini belirtir.",
-        "gas": "I, 332, 334–335"
+        "gas": "I, 332, 334–335",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Eser listeleri; Sezgin Berlin 9774, Viyana 807 ve Leiden 830'un silinmesi gerektiğini belirtir."
       },
       {
         "eser": "Ziriklî V, 87; Kehhâle VII, 80–81; Wüstenfeld No. 119",
-        "konu": "Biyografi.",
-        "gas": "I, 333"
+        "gas": "I, 333",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Biyografi."
       },
       {
         "eser": "Sarton, Introduction I, 624, 637–639; Rosenthal, History",
-        "konu": "Genel değerlendirme (Sarton: çağının en büyük coğrafyacısı ve ansiklopedisti — Sezgin 'biraz abartılı' der).",
-        "gas": "XIV, 208, 220"
+        "gas": "XIV, 208, 220",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Genel değerlendirme (Sarton: çağının en büyük coğrafyacısı ve ansiklopedisti — Sezgin 'biraz abartılı' der)."
       }
     ]
   },

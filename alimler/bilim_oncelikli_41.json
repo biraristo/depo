@@ -1,0 +1,412 @@
+[
+  {
+    "sira": 1,
+    "id": "benu-musa",
+    "ad": "Benû Mûsâ (Muhammed, Ahmed, Hasan b. Mûsâ)",
+    "alan": "Matematik & Mekanik",
+    "sorgu": "benu musa|banu musa|evladu musa|muhammed b\\. musa b\\. sakir|ahmed b\\. musa b\\. sakir",
+    "aktif_cilt_sayisi": 5,
+    "govde_sayfa": 42,
+    "dosya_kb": 130.0
+  },
+  {
+    "sira": 2,
+    "id": "ebul-vefa-el-buzcani",
+    "ad": "Ebü'l-Vefâ el-Bûzcânî",
+    "alan": "Matematik & Trigonometri",
+    "sorgu": "buzcani|ebu.?l-vefa|abul-wafa",
+    "aktif_cilt_sayisi": 11,
+    "govde_sayfa": 66,
+    "dosya_kb": 207.9
+  },
+  {
+    "sira": 3,
+    "id": "el-kereci",
+    "ad": "el-Kerecî (Ebû Bekr Muhammed b. el-Hasan)",
+    "alan": "Matematik & Cebir",
+    "sorgu": "kereci|karaji|kerhi",
+    "aktif_cilt_sayisi": 11,
+    "govde_sayfa": 34,
+    "dosya_kb": 107.2
+  },
+  {
+    "sira": 4,
+    "id": "ebu-kamil",
+    "ad": "Ebû Kâmil Şücâ‘ b. Eslem",
+    "alan": "Matematik & Cebir",
+    "sorgu": "ebu kamil|abu kamil|suca b\\. eslem",
+    "aktif_cilt_sayisi": 4,
+    "govde_sayfa": 13,
+    "dosya_kb": 38.4
+  },
+  {
+    "sira": 5,
+    "id": "ibrahim-b-sinan",
+    "ad": "İbrâhîm b. Sinân b. Sâbit",
+    "alan": "Matematik & Geometri",
+    "sorgu": "ibrahim b\\. sinan",
+    "aktif_cilt_sayisi": 3,
+    "govde_sayfa": 38,
+    "dosya_kb": 113.6
+  },
+  {
+    "sira": 6,
+    "id": "el-kuhi",
+    "ad": "Ebû Sehl Veycen b. Rüstem el-Kûhî",
+    "alan": "Matematik & Geometri",
+    "sorgu": "el-kuhi|el-quhi|veycen b\\. rustem",
+    "aktif_cilt_sayisi": 5,
+    "govde_sayfa": 39,
+    "dosya_kb": 131.4
+  },
+  {
+    "sira": 7,
+    "id": "el-mahani",
+    "ad": "el-Mâhânî (Ebû Abdillâh Muhammed b. Îsâ)",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "mahani",
+    "aktif_cilt_sayisi": 7,
+    "govde_sayfa": 25,
+    "dosya_kb": 76.9
+  },
+  {
+    "sira": 8,
+    "id": "en-neyrizi",
+    "ad": "en-Neyrîzî (Ebü'l-Abbâs el-Fadl b. Hâtim)",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "neyrizi|nairizi|anarit",
+    "aktif_cilt_sayisi": 5,
+    "govde_sayfa": 46,
+    "dosya_kb": 140.5
+  },
+  {
+    "sira": 9,
+    "id": "ebu-cafer-el-hazin",
+    "ad": "Ebû Ca‘fer el-Hâzin",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "ebu cafer el-hazin|el-hazin",
+    "aktif_cilt_sayisi": 10,
+    "govde_sayfa": 46,
+    "dosya_kb": 147.7
+  },
+  {
+    "sira": 10,
+    "id": "ibn-irak",
+    "ad": "Ebû Nasr Mansûr b. Alî b. Irâk",
+    "alan": "Matematik & Trigonometri",
+    "sorgu": "ibn irak|mansur b\\. ali b\\. irak|ebu nasr mansur",
+    "aktif_cilt_sayisi": 6,
+    "govde_sayfa": 36,
+    "dosya_kb": 118.5
+  },
+  {
+    "sira": 11,
+    "id": "el-hucendi",
+    "ad": "Ebû Mahmûd Hâmid b. el-Hıdr el-Hucendî",
+    "alan": "Astronomi & Trigonometri",
+    "sorgu": "hucendi|khujandi",
+    "aktif_cilt_sayisi": 8,
+    "govde_sayfa": 30,
+    "dosya_kb": 97.7
+  },
+  {
+    "sira": 12,
+    "id": "omer-hayyam",
+    "ad": "Ömer Hayyâm",
+    "alan": "Matematik & Cebir",
+    "sorgu": "hayyam|khayyam|omer b\\. ibrahim el-hayyam",
+    "aktif_cilt_sayisi": 8,
+    "govde_sayfa": 30,
+    "dosya_kb": 97.9
+  },
+  {
+    "sira": 13,
+    "id": "ahmed-b-yusuf",
+    "ad": "Ahmed b. Yûsuf b. ed-Dâye (el-Mısrî)",
+    "alan": "Matematik & Geometri",
+    "sorgu": "ahmed b\\. yusuf",
+    "aktif_cilt_sayisi": 16,
+    "govde_sayfa": 97,
+    "dosya_kb": 311.6
+  },
+  {
+    "sira": 14,
+    "id": "el-battani",
+    "ad": "el-Battânî",
+    "alan": "Astronomi & Trigonometri",
+    "sorgu": "battani|bettani|albategnius",
+    "aktif_cilt_sayisi": 10,
+    "govde_sayfa": 146,
+    "dosya_kb": 440.0
+  },
+  {
+    "sira": 15,
+    "id": "ebu-maser-el-belhi",
+    "ad": "Ebû Ma‘şer el-Belhî",
+    "alan": "Astroloji & Astronomi",
+    "sorgu": "ebu maser|albumasar",
+    "aktif_cilt_sayisi": 10,
+    "govde_sayfa": 114,
+    "dosya_kb": 370.3
+  },
+  {
+    "sira": 16,
+    "id": "muhammed-b-umer-b-el-ferruhan",
+    "ad": "Muhammed b. Ömer b. el-Ferruhân",
+    "alan": "Astronomi & Astroloji",
+    "sorgu": "muhammed b\\. (?:omer|umer) b\\. el-ferruhan|ferruhan",
+    "aktif_cilt_sayisi": 4,
+    "govde_sayfa": 42,
+    "dosya_kb": 126.7
+  },
+  {
+    "sira": 17,
+    "id": "abdurrahman-es-sufi",
+    "ad": "Abdurrahmân es-Sûfî",
+    "alan": "Astronomi & Yıldız Katalogları",
+    "sorgu": "abdurrahman es-sufi|es-sufi|azophi",
+    "aktif_cilt_sayisi": 9,
+    "govde_sayfa": 41,
+    "dosya_kb": 126.2
+  },
+  {
+    "sira": 18,
+    "id": "ibn-yunus",
+    "ad": "İbn Yûnus (Ebü'l-Hasen Alî b. Abdirrahmân)",
+    "alan": "Astronomi & Trigonometri",
+    "sorgu": "ibn yunus",
+    "aktif_cilt_sayisi": 6,
+    "govde_sayfa": 46,
+    "dosya_kb": 141.4
+  },
+  {
+    "sira": 19,
+    "id": "ibnuz-zerkali",
+    "ad": "İbnü'z-Zerkâlî (ez-Zerkâlî)",
+    "alan": "Astronomi & Aletler",
+    "sorgu": "zerkali|zarqali|arzachel",
+    "aktif_cilt_sayisi": 6,
+    "govde_sayfa": 27,
+    "dosya_kb": 80.3
+  },
+  {
+    "sira": 20,
+    "id": "masaallah",
+    "ad": "Mâşâallâh b. Eserî",
+    "alan": "Astronomi & Astroloji",
+    "sorgu": "masaallah|messahala",
+    "aktif_cilt_sayisi": 6,
+    "govde_sayfa": 35,
+    "dosya_kb": 108.9
+  },
+  {
+    "sira": 21,
+    "id": "sehl-b-bisr",
+    "ad": "Sehl b. Bişr",
+    "alan": "Astroloji & Astronomi",
+    "sorgu": "sehl b\\. bisr|zael",
+    "aktif_cilt_sayisi": 4,
+    "govde_sayfa": 26,
+    "dosya_kb": 90.4
+  },
+  {
+    "sira": 22,
+    "id": "el-mecriti",
+    "ad": "Mesleme b. Ahmed el-Mecrîtî",
+    "alan": "Astronomi, Matematik & Simya",
+    "sorgu": "mecriti|majriti",
+    "aktif_cilt_sayisi": 8,
+    "govde_sayfa": 55,
+    "dosya_kb": 165.7
+  },
+  {
+    "sira": 23,
+    "id": "ibnus-semh",
+    "ad": "İbnü's-Semh (Ebü'l-Kâsım Esbağ)",
+    "alan": "Matematik & Astronomi",
+    "sorgu": "ibnus-semh|ibn es-semh|ibn al-samh",
+    "aktif_cilt_sayisi": 3,
+    "govde_sayfa": 9,
+    "dosya_kb": 25.9
+  },
+  {
+    "sira": 24,
+    "id": "nasiruddin-et-tusi",
+    "ad": "Nasîrüddîn et-Tûsî",
+    "alan": "Astronomi & Matematik",
+    "sorgu": "nasiruddin.{0,10}tusi|et-tusi",
+    "aktif_cilt_sayisi": 16,
+    "govde_sayfa": 253,
+    "dosya_kb": 808.6
+  },
+  {
+    "sira": 25,
+    "id": "ibnus-satir",
+    "ad": "İbnü'ş-Şâtır",
+    "alan": "Astronomi & Gezegen Modelleri",
+    "sorgu": "ibnus-satir|ibn es-satir|ibn al-shatir",
+    "aktif_cilt_sayisi": 2,
+    "govde_sayfa": 8,
+    "dosya_kb": 24.4
+  },
+  {
+    "sira": 26,
+    "id": "ali-b-abbas-el-mecusi",
+    "ad": "Alî b. Abbâs el-Mecûsî",
+    "alan": "Tıp & Anatomi",
+    "sorgu": "el-mecusi|ali b\\. abbas|haly abbas",
+    "aktif_cilt_sayisi": 7,
+    "govde_sayfa": 20,
+    "dosya_kb": 61.7
+  },
+  {
+    "sira": 27,
+    "id": "ez-zehravi",
+    "ad": "Ebü'l-Kâsım ez-Zehrâvî",
+    "alan": "Tıp & Cerrahi",
+    "sorgu": "zehravi|abulcasis|albucasis",
+    "aktif_cilt_sayisi": 4,
+    "govde_sayfa": 11,
+    "dosya_kb": 36.0
+  },
+  {
+    "sira": 28,
+    "id": "ali-b-isa-el-kehhal",
+    "ad": "Alî b. Îsâ el-Kehhâl",
+    "alan": "Tıp & Oftalmoloji",
+    "sorgu": "ali b\\. isa el-kehhal|el-kehhal|jesu haly",
+    "aktif_cilt_sayisi": 2,
+    "govde_sayfa": 7,
+    "dosya_kb": 20.7
+  },
+  {
+    "sira": 29,
+    "id": "ibn-rabben-et-taberi",
+    "ad": "Alî b. Sehl Rabben et-Taberî",
+    "alan": "Tıp & Farmakoloji",
+    "sorgu": "rabben et-taberi|ali b\\. rabben|firdevsul-hikme",
+    "aktif_cilt_sayisi": 5,
+    "govde_sayfa": 34,
+    "dosya_kb": 103.8
+  },
+  {
+    "sira": 30,
+    "id": "ibn-maseveyh",
+    "ad": "Yuhannâ (Yahyâ) b. Mâseveyh",
+    "alan": "Tıp & Oftalmoloji",
+    "sorgu": "maseveyh|mesue",
+    "aktif_cilt_sayisi": 5,
+    "govde_sayfa": 54,
+    "dosya_kb": 179.5
+  },
+  {
+    "sira": 31,
+    "id": "sabur-b-sehl",
+    "ad": "Sâbûr b. Sehl",
+    "alan": "Eczacılık & Farmakoloji",
+    "sorgu": "sabur b\\. sehl",
+    "aktif_cilt_sayisi": 3,
+    "govde_sayfa": 4,
+    "dosya_kb": 11.8
+  },
+  {
+    "sira": 32,
+    "id": "ibnul-baytar",
+    "ad": "İbnü'l-Baytâr",
+    "alan": "Botanik & Farmakoloji",
+    "sorgu": "ibnul-baytar|ibn el-baytar|ibn al-baitar",
+    "aktif_cilt_sayisi": 5,
+    "govde_sayfa": 29,
+    "dosya_kb": 93.2
+  },
+  {
+    "sira": 33,
+    "id": "ibnun-nefis",
+    "ad": "İbnü'n-Nefîs",
+    "alan": "Tıp & Fizyoloji",
+    "sorgu": "ibnun-nefis|ibn en-nefis|ibn al-nafis",
+    "aktif_cilt_sayisi": 2,
+    "govde_sayfa": 8,
+    "dosya_kb": 27.4
+  },
+  {
+    "sira": 34,
+    "id": "el-ceyhani",
+    "ad": "el-Ceyhânî",
+    "alan": "Coğrafya",
+    "sorgu": "ceyhani",
+    "aktif_cilt_sayisi": 8,
+    "govde_sayfa": 39,
+    "dosya_kb": 118.5
+  },
+  {
+    "sira": 35,
+    "id": "el-istahri",
+    "ad": "Ebû İshâk el-İstahrî",
+    "alan": "Coğrafya & Haritacılık",
+    "sorgu": "istahri",
+    "aktif_cilt_sayisi": 10,
+    "govde_sayfa": 47,
+    "dosya_kb": 153.0
+  },
+  {
+    "sira": 36,
+    "id": "ibn-havkal",
+    "ad": "İbn Havkal",
+    "alan": "Coğrafya & Haritacılık",
+    "sorgu": "ibn havkal|havkal",
+    "aktif_cilt_sayisi": 6,
+    "govde_sayfa": 59,
+    "dosya_kb": 196.9
+  },
+  {
+    "sira": 37,
+    "id": "el-makdisi",
+    "ad": "el-Makdisî (el-Mukaddesî)",
+    "alan": "Coğrafya & Beşerî Coğrafya",
+    "sorgu": "el-makdisi|mukaddesi",
+    "aktif_cilt_sayisi": 14,
+    "govde_sayfa": 102,
+    "dosya_kb": 321.0
+  },
+  {
+    "sira": 38,
+    "id": "el-idrisi",
+    "ad": "eş-Şerîf el-İdrîsî",
+    "alan": "Coğrafya & Haritacılık",
+    "sorgu": "el-idrisi|idrisi",
+    "aktif_cilt_sayisi": 11,
+    "govde_sayfa": 231,
+    "dosya_kb": 733.2
+  },
+  {
+    "sira": 39,
+    "id": "ibn-ruste",
+    "ad": "İbn Rüste",
+    "alan": "Matematiksel & Beşerî Coğrafya",
+    "sorgu": "ibn ruste|ruste",
+    "aktif_cilt_sayisi": 16,
+    "govde_sayfa": 140,
+    "dosya_kb": 450.0
+  },
+  {
+    "sira": 40,
+    "id": "el-yakubi",
+    "ad": "el-Ya‘kûbî",
+    "alan": "Coğrafya & Tarih",
+    "sorgu": "el-yakubi|yakubi",
+    "aktif_cilt_sayisi": 16,
+    "govde_sayfa": 121,
+    "dosya_kb": 408.5
+  },
+  {
+    "sira": 41,
+    "id": "suhrab",
+    "ad": "Sührâb (İbn Serâbiyûn)",
+    "alan": "Matematiksel Coğrafya & Haritacılık",
+    "sorgu": "suhrab|ibn serabiyun",
+    "aktif_cilt_sayisi": 9,
+    "govde_sayfa": 41,
+    "dosya_kb": 135.1
+  }
+]

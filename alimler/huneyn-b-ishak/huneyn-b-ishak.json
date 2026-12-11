@@ -9,7 +9,7 @@
     "Hunain ibn Ishaq"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "polimat",
+  "sablon_tipi": "doga-mat",
   "donem": "Erken Abbasî Dönemi (GAS'ta Huneyn bağlamında anılan halifeler: el-Mu‘tasım, el-Vâsık, el-Mütevekkil, el-Mu‘temid)",
   "yuzyil_hicri": 3,
   "dogum": "194/809 (GAS III, 247; VII, 134, 261)",
@@ -3696,191 +3696,212 @@
       {
         "eser": "G. Bergsträsser, Hunain ibn Ishâq über die syrischen und arabischen Galen-Übersetzungen (Leipzig 1925)",
         "dil": "Almanca",
-        "konu": "Galen tercümeleri risalesinin neşri ve tercümesi",
-        "gas": "III, 77, 385"
+        "gas": "III, 77, 385",
+        "bilgi": "Galen tercümeleri risalesinin neşri ve tercümesi"
       },
       {
         "eser": "G. Bergsträsser, Neue Materialien zu Hunain ibn Ishâq's Galen-Bibliographie (Leipzig 1932)",
         "dil": "Almanca",
-        "konu": "Risalenin ikinci yazması ve Makâle fî Zikri'l-kütüb neşri (s. 84–98)",
-        "gas": "III, 77, 79, 386"
+        "gas": "III, 77, 79, 386",
+        "bilgi": "Risalenin ikinci yazması ve Makâle fî Zikri'l-kütüb neşri (s. 84–98)"
       },
       {
         "eser": "M. Meyerhof, The Book of the Ten Treatises on the Eye Ascribed to Hunain ibn Ishâq (Kahire 1928)",
         "dil": "Arapça–İngilizce",
-        "konu": "Göz hekimliği ders kitabının neşri ve tercümesi",
-        "gas": "III, 252, 386"
+        "gas": "III, 252, 386",
+        "bilgi": "Göz hekimliği ders kitabının neşri ve tercümesi"
       },
       {
         "eser": "P. Sbath–M. Meyerhof, Le livre des questions sur l'oeil de Honain (Kahire 1938)",
         "dil": "Arapça–Fransızca",
-        "konu": "207 soruluk göz kitabı",
-        "gas": "III, 252"
+        "gas": "III, 252",
+        "bilgi": "207 soruluk göz kitabı"
       },
       {
         "eser": "L. Cheikho, el-Meşrik 2 (1899), 1105–1113",
         "dil": "Arapça",
-        "konu": "Işığın cisim olmadığına dair derleme",
-        "gas": "III, 252"
+        "gas": "III, 252",
+        "bilgi": "Işığın cisim olmadığına dair derleme"
       },
       {
         "eser": "H. Daiber, Ein Kompendium der aristotelischen Meteorologie in der Fassung des Hunain ibn Ishâq (Amsterdam–Oxford 1975)",
         "dil": "Arapça–Almanca",
-        "konu": "Meteoroloji Cevâmi‘i neşri ve şerhi",
-        "gas": "VII, 204–205, 262"
+        "gas": "VII, 204–205, 262",
+        "bilgi": "Meteoroloji Cevâmi‘i neşri ve şerhi"
       },
       {
         "eser": "Y. Habbî (nşr.), Cevâmi‘ li-kitâbi Aristâtâlîs fi'l-Âsâri'l-‘ulviyye (Musul 1976)",
         "dil": "Arapça",
-        "konu": "Meteoroloji Cevâmi‘i",
-        "gas": "VII, 267"
+        "gas": "VII, 267",
+        "bilgi": "Meteoroloji Cevâmi‘i"
       },
       {
         "eser": "Necât Zekeriyyâ Yûsuf–Zekeriyyâ Yûsuf (nşr.), Hıfzu'l-esnân (Bağdat 1973)",
         "dil": "Arapça",
-        "konu": "Diş sağlığı risalesi",
-        "gas": "V, 410"
+        "gas": "V, 410",
+        "bilgi": "Diş sağlığı risalesi"
       },
       {
         "eser": "G. Bergsträsser (nşr. & trc.), Pseudogaleni in Hippocratis De Septimanis commentarium ab Hunaino Q. F. arabice versum (Leipzig 1914)",
         "dil": "Arapça–Almanca",
-        "konu": "Yediler şerhi (Huneyn tercümesi olarak aktarılan)",
-        "gas": "III, 41"
+        "gas": "III, 41",
+        "bilgi": "Yediler şerhi (Huneyn tercümesi olarak aktarılan)"
       },
       {
         "eser": "M. C. Lyons (nşr. & trc.), Hipokrat, Akut Hastalıklar Rejimi (Cambridge 1966)",
         "dil": "Arapça–İngilizce",
-        "konu": "Huneyn tercümesinin neşri",
-        "gas": "III, 33"
+        "gas": "III, 33",
+        "bilgi": "Huneyn tercümesinin neşri"
       },
       {
         "eser": "J. N. Mattock–M. C. Lyons (nşr.), Havalar, Sular, Yerler (1969)",
         "dil": "Arapça–İngilizce",
-        "konu": "Huneyn tercümesinin neşri",
-        "gas": "III, 37"
+        "gas": "III, 37",
+        "bilgi": "Huneyn tercümesinin neşri"
       },
       {
         "eser": "‘A. Bedevî (nşr.), Şurûh ‘alâ Aristû mefkûde fi'l-yûnâniyye (Beyrut 1972)",
         "dil": "Arapça",
-        "konu": "Olympiodoros'un Meteoroloji şerhinin Huneyn tercümesine dayalı versiyonu",
-        "gas": "VII, 230"
+        "gas": "VII, 230",
+        "bilgi": "Olympiodoros'un Meteoroloji şerhinin Huneyn tercümesine dayalı versiyonu"
       },
       {
         "eser": "Constantinus Africanus, Liber de oculis (Opera Ysaac, Lyon 1515); Demetrius, Galeni de oculis liber (Venedik 1541–1625)",
         "dil": "Latince",
-        "konu": "Göz kitabının Latince tercümeleri",
-        "gas": "III, 252"
+        "gas": "III, 252",
+        "bilgi": "Göz kitabının Latince tercümeleri"
       }
     ],
     "incelemeler": [
       {
         "eser": "J. Hirschberg, Über das älteste arabische Lehrbuch der Augenheilkunde, SB Pr. Ak. W. 1903, 1080–1094; a. mlf., Handbuch II, 34–36",
         "konu": "Huneyn'in göz kitabının ilk modern incelemesi ve değerlendirmesi",
-        "gas": "III, 248, 252"
+        "gas": "III, 248, 252",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Hirschberg–J. Lippert–E. Mittwoch, Die arabischen Lehrbücher der Augenheilkunde (Berlin 1905)",
         "konu": "Arap göz hekimliği ders kitapları",
-        "gas": "III, 252"
+        "gas": "III, 252",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "C. Prüfer–M. Meyerhof, Die aristotelische Lehre vom Licht bei Hunain b. Ishâq, İslam 2 (1911), 117–128; a. mlf., Die Lehre vom Sehen bei Hunain b. Ishâq, Archiv f. Gesch. d. Med. 6 (1913)",
         "konu": "Huneyn'in ışık ve görme teorisi",
-        "gas": "III, 18, 248, 252"
+        "gas": "III, 18, 248, 252",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Meyerhof, Les versions syriaques et arabes des écrits galéniques, Byzantion 3 (1926), 33–51; New Light on Hunain ibn Ishâq and his Period, Isis 8 (1926), 685–724; Über echte und unechte Schriften Galens, SPAW 1928, 533–545",
         "konu": "Huneyn'in Galen risalesinin önemi ve tercüme dönemi",
-        "gas": "III, 75, 77"
+        "gas": "III, 75, 77",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "G. Bergsträsser, Hunain ibn Ishâk und seine Schule (Leiden 1913)",
         "konu": "Huneyn okulunun Hipokrat ve Galen tercümeleri",
-        "gas": "III, 41, 380"
+        "gas": "III, 41, 380",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "H. Schipperges, Assimilation (Huneyn'in Tıbba Giriş'i üzerine)",
         "konu": "Erken Arap tıbbının Huneyn'in el-Müdhal'iyle kapanması",
-        "gas": "III, 11"
+        "gas": "III, 11",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Mihrecân Efrâm ve-Huneyn (Bağdat 1974) içinde: Y. Habbî, s. 307–330; I. Mezkûr, 343–351; G. Anawati, 357–374; G. Troupeau, 375–381; F. ‘U. Fevzî, 423–446; F. Sezgin, Mekânetü Huneyn fî târîhi't-terceme, 447–457; F. Kazâncî, 459–466; G. ‘Avvâd, 491–497; M. Ş. el-‘Ânî, 499–517; A. Vööbus, 525–528; G. Strohmaier, 529–544; W. F. Macomber, 545–570; D. Dunlop, 571–588",
         "konu": "Huneyn üzerine toplu inceleme cildi",
-        "gas": "VII, 379"
+        "gas": "VII, 379",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "G. C. Anawati, Les médicaments de l'oeil chez Hunayn b. Ishâq, Arabica 21 (1974), 232–244; G. Strohmaier, Hunayn ibn Ishâq et le serment hippocratique, Arabica 21 (1974), 318–323; R. Y. Ebied–M. J. L. Young, Arabica 21 (1974), 264–269; G. Celentano, Arabica 21 (1974), 245–251",
         "konu": "Göz ilaçları, Hipokrat Yemini, Mesâ'il'in Leeds yazması ve diş risalesi",
-        "gas": "VII, 379–380"
+        "gas": "VII, 379–380",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "R. Degen, Eine weitere Handschrift von Hunayn ibn Ishâqs Schrift über die Zahnheilkunde, Annali (Napoli) 36 (1976), 236–243",
         "konu": "Diş risalesinin yeni yazması",
-        "gas": "VII, 380"
+        "gas": "VII, 380",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Klamroth, ZDMG 40 (1886), 189–233, 612–638",
         "konu": "el-Ya‘kûbî'deki tercümelerin Huneyn tercümelerinden eskiliği",
-        "gas": "III, 25, 28, 32; XIV, 176"
+        "gas": "III, 25, 28, 32; XIV, 176",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "P. Kraus, Jâbir ibn Hayyân II",
         "konu": "Arap terminolojisinin Huneyn okulunca oluşturulduğu tezi (Sezgin'in itirazıyla)",
-        "gas": "III, 16, 213; IV, 189–190"
+        "gas": "III, 16, 213; IV, 189–190",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "U. Weisser (doktora tezi), Belînâs yazıları",
         "konu": "Huneyn'in tercüme ettiği Apollonios'a atfedilen sözde epigraflar",
-        "gas": "VII, 66"
+        "gas": "VII, 66",
+        "nitelik": "İnceleme"
       }
     ],
     "kataloglar": [
       {
         "eser": "P. Sbath, Fihris I (Kahire 1938)",
         "kapsam": "Halep özel koleksiyonlarındaki (Hakîm, Sâbâ, Şevketlî, Menâdîlî, Zâbîtâ, Hayyât, el-Cerrâh) çok sayıda Huneyn risalesinin kaydı (No. 304–336)",
-        "gas": "III, 251–256"
+        "gas": "III, 251–256",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "H. Ritter–R. Walzer, Arabische Übersetzungen griechischer Ärzte in Stambuler Bibliotheken, SB Pr. Ak. W. 1934",
         "kapsam": "İstanbul kütüphanelerindeki Huneyn tercümeleri ve telifleri (Ayasofya 3590, 3631, 3632, 3703, 3725, 4838; Nuruosmaniye 3555)",
-        "gas": "III, 77, 253–254"
+        "gas": "III, 77, 253–254",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "A. Dietrich, Medicinalia Arabica (Göttingen 1966)",
         "kapsam": "Mesâ'il şerhleri, İmtihânü'l-etıbbâ' ve anonim telhisler",
-        "gas": "III, 250–252, 255"
+        "gas": "III, 250–252, 255",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Bankipore, Catalogue IV; Haydarabad, Âsafiyye II",
         "kapsam": "K. el-Ağziye, K. el-Fevâ'id ve Ma‘rifetü kuvveti'l-leben yazmaları",
-        "gas": "III, 253, 255"
+        "gas": "III, 253, 255",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Mach, Catalogue of Arabic Manuscripts (Yahuda Section) in the Garrett Collection, Princeton",
         "kapsam": "Kuyrukluyıldız şerhi (Princeton 373) ve ilgili yazmalar",
-        "gas": "VII, 372"
+        "gas": "VII, 372",
+        "nitelik": "Yazma Kataloğu"
       }
     ],
     "genel_tarihler": [
       {
         "eser": "Suter, Die Mathematiker und Astronomen der Araber, s. 21–23",
-        "konu": "Astroloji bölümündeki Huneyn kaydı",
-        "gas": "VII, 134"
+        "gas": "VII, 134",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Astroloji bölümündeki Huneyn kaydı"
       },
       {
         "eser": "C. Brockelmann, GAL",
-        "konu": "Huneyn eserleri (Brockelmann'ın Ayasofya nüshası beyanı Sezgin'ce düzeltilmiştir)",
-        "gas": "III, 253"
+        "gas": "III, 253",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Huneyn eserleri (Brockelmann'ın Ayasofya nüshası beyanı Sezgin'ce düzeltilmiştir)"
       },
       {
         "eser": "‘Âmir Reşîd es-Sâmerrâ'î–‘Abdülhamîd el-‘Alûcî, Âsârü Huneyn b. İshâk (Bağdat 1974); Y. Habbî, Huneyn b. İshâk (Bağdat 1974)",
-        "konu": "Huneyn bibliyografyası",
-        "gas": "V, 410"
+        "gas": "V, 410",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Huneyn bibliyografyası"
       },
       {
         "eser": "M. Steinschneider, Die arabischen Übersetzungen aus dem Griechischen",
-        "konu": "Huneyn'e atfedilen tercümeler (Hermetik ve tılsım yazıları dahil)",
-        "gas": "IV, 99, 102; III, 351"
+        "gas": "IV, 99, 102; III, 351",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Huneyn'e atfedilen tercümeler (Hermetik ve tılsım yazıları dahil)"
       }
     ]
   },

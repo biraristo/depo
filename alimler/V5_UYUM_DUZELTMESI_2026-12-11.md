@@ -14,7 +14,7 @@ Düzeltmeden sonra 57 maddenin tamamı şema denetiminden hatasız geçiyor. Gö
 | `cilt_matrisi` | 57 madde | `cilt` Roma rakamı → sayı (1–17); `durum` "—", "tespit edilmedi" → `yok`; "atif", "kaynak" → `var` (153 hücre) |
 | `kuramsal_kopus` | 57 madde | Âlime özgü 3. sütun anahtarı (`kindi`, `razi`, `alim` …) → `katki`; `sonraki` → `modern` |
 | Boş `katkilar[].alt_baslik` | 62 | `ibn-sina` (26), `ibnul-heysem` (36): alt başlıklar katkının kendi metninden özetlendi |
-| Boş `iliskiler[].hedef` slug'ı | 12 | Kebab-case slug üretildi; mevcut sluglar yeniden kullanıldı (`ebu-sehl-el-kuhi`, `benu-musa`, `ibn-ebi-usaybia`, `el-hakim-biemrillah`) |
+| Boş `iliskiler[].hedef` slug'ı | 12 | Kebab-case slug üretildi; mevcut sluglar yeniden kullanıldı (`el-kuhi`, `benu-musa`, `ibn-ebi-usaybia`, `el-hakim-biemrillah`) |
 | `sablon_tipi` enum dışı değer | 7 | Aşağıdaki tabloya bakınız |
 | `yuzyil_hicri` metin ("4–5") | 2 | `ibn-sina`, `ibnul-heysem` → `5` (vefat yüzyılı; aralık `donem` alanında duruyor) |
 | `durum.json` sayımları | 10 | `eser_sayisi` / `katki_sayisi` gerçek sayılarla eşitlendi |

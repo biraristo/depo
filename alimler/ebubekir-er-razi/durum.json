@@ -3,9 +3,9 @@
   "ad": "Ebû Bekr er-Râzî",
   "gemini_durum": "bekliyor",
   "claude_durum": "tamamlandi",
-  "claude_guncelleme": "2026-12-11T10:42:00",
+  "claude_guncelleme": "2026-12-11T12:40:16",
   "chatgpt_durum": "bekliyor",
   "eser_sayisi": 192,
   "katki_sayisi": 36,
-  "notlar": "Madde Claude tarafından 17 ciltten sıfırdan yazıldı. GAS III PDF'inde s. 265, 267, 270 (özgün 277–278, 280–281, 283–284) boş: Hâvî tanıtımı, Mansûrî başı ve 4–8. eserler dizin ve ilavelerden kuruldu; basılı nüshayla tamamlanmalı."
+  "notlar": "Claude iş hattı: yazar ajan + bağımsız denetçi ajan + ana ajan son kontrolü. Ayrıntı claude_inceleme.md'de."
 }

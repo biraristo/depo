@@ -357,12 +357,12 @@ X, 330'a göre Nil'in doğuya doğru giden ve Hint Okyanusu'na akan bir kolu var
 - **GAS Atfı:** GAS X, 330
 
 ## 8. Kuramsal Kopuş Tablosu
-- **konu:** Marinos ve Batlamyus coğrafyalarının değeri | **oncul:** Marinos: iklimlerin boyutları stadion cinsinden; Batlamyus: enlem ve boylamlı Ökümen kitabı | **mesudi:** Me'mûn Coğrafyası'nı öncüllerinden daha iyi sayar; Batlamyus'un koordinatlarını kısmen anlaşılmaz kısmen yanlış bulur | **modern:** Sezgin, X, 30–31, 46–48 | **gas:** GAS X, 30–31, 46–48
-- **konu:** Me'mûn eserinin niteliği | **oncul:** Harita olarak tanıtılan eser (ez-Zührî) | **mesudi:** Birçok âlimin eseri, metin ve harita içeren kitap (Sezgin'in okuması) | **modern:** Sezgin; Tibbetts'in okuması reddedilir | **gas:** GAS X, 82, 105
-- **konu:** Rüzgârın oluşumu | **oncul:** el-Kindî (Sezgin'e göre ilk ulaşan) | **mesudi:** Eksen eğikliği ve geçici ısı farklarına dayanan doğru açıklama | **modern:** Hadley ve Kant'a atfedilir; Sezgin düzeltir | **gas:** GAS XIV, 24; VII, 242–243
-- **konu:** Med-cezirin nedeni | **oncul:** el-Kindî ve es-Serahsî: gezegenlerin döngüsü | **mesudi:** Altı görüşü aktarır; kıyı halkı ve denizcilerin kuzey-güney rüzgâr açıklamasına katıldığı anlaşılır | **modern:** Sezgin, VII, 276–277 | **gas:** GAS VII, 276–277
-- **konu:** Astronomi ve astroloji ayrımı | **oncul:** Çağdaş astronomlar astrolojik kehanet de yapar | **mesudi:** Astronomiyi iki bölüme ayırır; yıldız yorumculuğu ile kuramsal astrolojiyi ayırır | **modern:** Sezgin, VI, 198–199 | **gas:** GAS VI, 198–199
-- **konu:** K. el-‘Acâ'ib müellifliği | **oncul:** Carra de Vaux ve Wiet: İbn Vasîf Şâh'a ait olabilir | **mesudi:** Mes‘ûdî'nin K. el-‘Acâ'ib'inin özeti; Mısır bölümleri Evsat'tan | **modern:** Sezgin (XV, 43–51): I, 334'teki eski görüşünü yazmalar ışığında değiştirir | **gas:** GAS I, 334; XV, 43–51
+- **konu:** Marinos ve Batlamyus coğrafyalarının değeri | **oncul:** Marinos: iklimlerin boyutları stadion cinsinden; Batlamyus: enlem ve boylamlı Ökümen kitabı | **katki:** Me'mûn Coğrafyası'nı öncüllerinden daha iyi sayar; Batlamyus'un koordinatlarını kısmen anlaşılmaz kısmen yanlış bulur | **modern:** Sezgin, X, 30–31, 46–48 | **gas:** GAS X, 30–31, 46–48
+- **konu:** Me'mûn eserinin niteliği | **oncul:** Harita olarak tanıtılan eser (ez-Zührî) | **katki:** Birçok âlimin eseri, metin ve harita içeren kitap (Sezgin'in okuması) | **modern:** Sezgin; Tibbetts'in okuması reddedilir | **gas:** GAS X, 82, 105
+- **konu:** Rüzgârın oluşumu | **oncul:** el-Kindî (Sezgin'e göre ilk ulaşan) | **katki:** Eksen eğikliği ve geçici ısı farklarına dayanan doğru açıklama | **modern:** Hadley ve Kant'a atfedilir; Sezgin düzeltir | **gas:** GAS XIV, 24; VII, 242–243
+- **konu:** Med-cezirin nedeni | **oncul:** el-Kindî ve es-Serahsî: gezegenlerin döngüsü | **katki:** Altı görüşü aktarır; kıyı halkı ve denizcilerin kuzey-güney rüzgâr açıklamasına katıldığı anlaşılır | **modern:** Sezgin, VII, 276–277 | **gas:** GAS VII, 276–277
+- **konu:** Astronomi ve astroloji ayrımı | **oncul:** Çağdaş astronomlar astrolojik kehanet de yapar | **katki:** Astronomiyi iki bölüme ayırır; yıldız yorumculuğu ile kuramsal astrolojiyi ayırır | **modern:** Sezgin, VI, 198–199 | **gas:** GAS VI, 198–199
+- **konu:** K. el-‘Acâ'ib müellifliği | **oncul:** Carra de Vaux ve Wiet: İbn Vasîf Şâh'a ait olabilir | **katki:** Mes‘ûdî'nin K. el-‘Acâ'ib'inin özeti; Mısır bölümleri Evsat'tan | **modern:** Sezgin (XV, 43–51): I, 334'teki eski görüşünü yazmalar ışığında değiştirir | **gas:** GAS I, 334; XV, 43–51
 
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait ya da onun adını taşıyan bir harita veya görsel belge kaydedilmez.
@@ -781,9 +781,9 @@ X, 330'a göre Nil'in doğuya doğru giden ve Hint Okyanusu'na akan bir kolu var
 - E. Blochet, RSO 2/739 — Paris 2274 (el-İdrîsî'de Zehâ'iru'l-‘ulûm alıntısı). — I, 336
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (3)
-- Brockelmann, GAL G I³ 144, 6; S I (Art. I, 4); S II, 373; EI III, 464–465 — Eser listeleri; Sezgin Berlin 9774, Viyana 807 ve Leiden 830'un silinmesi gerektiğini belirtir. — I, 332, 334–335
-- Ziriklî V, 87; Kehhâle VII, 80–81; Wüstenfeld No. 119 — Biyografi. — I, 333
-- Sarton, Introduction I, 624, 637–639; Rosenthal, History — Genel değerlendirme (Sarton: çağının en büyük coğrafyacısı ve ansiklopedisti — Sezgin 'biraz abartılı' der). — XIV, 208, 220
+- Brockelmann, GAL G I³ 144, 6; S I (Art. I, 4); S II, 373; EI III, 464–465 — I, 332, 334–335
+- Ziriklî V, 87; Kehhâle VII, 80–81; Wüstenfeld No. 119 — I, 333
+- Sarton, Introduction I, 624, 637–639; Rosenthal, History — XIV, 208, 220
 
 ## 14. Fuat Sezgin'in Kaynak Tenkitleri ve Tashihleri (25)
 - **baslik:** Ölüm Yılı: 345/956 mı, 346 mı? | **tur:** Kronoloji Düzeltmesi | **ozet:** I, 333: Sezgin 'H. 346 yılında değil, 345/956 yılında' diyerek düzeltir. XV, 44: '346 makul değildir'. Buna karşılık XIV, 207'de tarih '345/956 ya da 346' biçiminde verilir; ciltler arasında bir dalgalanma vardır. Madde 345/956'yı esas almıştır. | **gas:** GAS I, 333; XIV, 207; XV, 44
@@ -834,20 +834,20 @@ X, 330'a göre Nil'in doğuya doğru giden ve Hint Okyanusu'na akan bir kolu var
 - **gas:** XVII, 123, 227, 241–242 | **bolum:** İlaveler ve Edebiyat | **icerik:** Aḫbâru'l-Muktedir, İktidâh zinâd el-eşvâk, Binbir Gece tartışması.
 
 ## 16. 17 Ciltlik Varlık Matrisi
-- **cilt:** I | **konu:** Tarih (Arap Edebiyatı/Tarih) | **durum:** ana | **ozet:** Ana madde 332–336; Ömer'e gönderilen rapor 339–340.
-- **cilt:** II | **konu:** Şiir | **durum:** kaynak | **ozet:** Yalnızca kaynak göndermeleri ve adaşlar (II, 86).
-- **cilt:** III | **konu:** Tıp | **durum:** var | **ozet:** Hipokrat hikâyesi (24).
-- **cilt:** IV | **konu:** Simya-Kimya | **durum:** var | **ozet:** Simya bölümü ve Ruska (6, 121, 123–124).
-- **cilt:** V | **konu:** Matematik | **durum:** var | **ozet:** Almagest eleştirisi, Batlamyus'un dönemi, 113/731 tercümesi (33, 182–183, 208); Bîrûnî Kânûn'una ait sayfalar adaş.
-- **cilt:** VI | **konu:** Astronomi | **durum:** ana | **ozet:** Ana madde 198–204; Sâbit, Aratos vb.
-- **cilt:** VII | **konu:** Astroloji-Meteoroloji | **durum:** ana | **ozet:** Meteoroloji 276–277; Harran 157–158.
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** var | **ozet:** Ebû Hanîfe ed-Dîneverî hakkındaki iddia (168); adaş el-Kâsım b. Ma‘n (116).
-- **cilt:** IX | **konu:** Gramer | **durum:** kaynak | **ozet:** Yalnızca bir kaynak göndermesi (124).
-- **cilt:** X | **konu:** Matematik Coğrafya | **durum:** ana | **ozet:** Marinos, Batlamyus, Me'mûn Coğrafyası (30–31, 46–48, 81–93).
-- **cilt:** XI | **konu:** Haritalar | **durum:** var | **ozet:** Tomaschek'ten aktarma (390).
-- **cilt:** XII | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIII | **konu:** Coğrafya | **durum:** var | **ozet:** Marinos haritası, Atlantik haberi, Me'mûn eseri.
-- **cilt:** XIV | **konu:** Coğrafya | **durum:** ana | **ozet:** Ana madde 207–221; genel değerlendirme 22–25.
-- **cilt:** XV | **konu:** Coğrafya | **durum:** ana | **ozet:** K. el-‘Acâ'ib 43–51.
-- **cilt:** XVI | **konu:** Tarih (İlave) | **durum:** kaynak | **ozet:** Yalnızca kaynak göndermeleri; XVI, 194 ve 317 diğer müelliflere dair.
-- **cilt:** XVII | **konu:** Dizin/İlaveler | **durum:** var | **ozet:** XVII, 227 ve ilaveler (123).
+- **cilt:** 1 | **konu:** Tarih (Arap Edebiyatı/Tarih) | **durum:** ana | **ozet:** Ana madde 332–336; Ömer'e gönderilen rapor 339–340.
+- **cilt:** 2 | **konu:** Şiir | **durum:** var | **ozet:** Yalnızca kaynak göndermeleri ve adaşlar (II, 86).
+- **cilt:** 3 | **konu:** Tıp | **durum:** var | **ozet:** Hipokrat hikâyesi (24).
+- **cilt:** 4 | **konu:** Simya-Kimya | **durum:** var | **ozet:** Simya bölümü ve Ruska (6, 121, 123–124).
+- **cilt:** 5 | **konu:** Matematik | **durum:** var | **ozet:** Almagest eleştirisi, Batlamyus'un dönemi, 113/731 tercümesi (33, 182–183, 208); Bîrûnî Kânûn'una ait sayfalar adaş.
+- **cilt:** 6 | **konu:** Astronomi | **durum:** ana | **ozet:** Ana madde 198–204; Sâbit, Aratos vb.
+- **cilt:** 7 | **konu:** Astroloji-Meteoroloji | **durum:** ana | **ozet:** Meteoroloji 276–277; Harran 157–158.
+- **cilt:** 8 | **konu:** Sözlükbilim | **durum:** var | **ozet:** Ebû Hanîfe ed-Dîneverî hakkındaki iddia (168); adaş el-Kâsım b. Ma‘n (116).
+- **cilt:** 9 | **konu:** Gramer | **durum:** var | **ozet:** Yalnızca bir kaynak göndermesi (124).
+- **cilt:** 10 | **konu:** Matematik Coğrafya | **durum:** ana | **ozet:** Marinos, Batlamyus, Me'mûn Coğrafyası (30–31, 46–48, 81–93).
+- **cilt:** 11 | **konu:** Haritalar | **durum:** var | **ozet:** Tomaschek'ten aktarma (390).
+- **cilt:** 12 | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 13 | **konu:** Coğrafya | **durum:** var | **ozet:** Marinos haritası, Atlantik haberi, Me'mûn eseri.
+- **cilt:** 14 | **konu:** Coğrafya | **durum:** ana | **ozet:** Ana madde 207–221; genel değerlendirme 22–25.
+- **cilt:** 15 | **konu:** Coğrafya | **durum:** ana | **ozet:** K. el-‘Acâ'ib 43–51.
+- **cilt:** 16 | **konu:** Tarih (İlave) | **durum:** var | **ozet:** Yalnızca kaynak göndermeleri; XVI, 194 ve 317 diğer müelliflere dair.
+- **cilt:** 17 | **konu:** Dizin/İlaveler | **durum:** var | **ozet:** XVII, 227 ve ilaveler (123).

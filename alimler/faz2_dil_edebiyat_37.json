@@ -1,0 +1,224 @@
+[
+  {
+    "sira": 15,
+    "id": "ibnus-sikkit",
+    "ad": "İbnü's-Sikkît",
+    "sorgu": "sikkit"
+  },
+  {
+    "sira": 17,
+    "id": "ibn-dureyd",
+    "ad": "İbn Düreyd",
+    "sorgu": "dureyd"
+  },
+  {
+    "sira": 18,
+    "id": "el-muberred",
+    "ad": "el-Müberred",
+    "sorgu": "muberred"
+  },
+  {
+    "sira": 19,
+    "id": "ibnul-arabi",
+    "ad": "İbnü'l-A‘râbî",
+    "sorgu": "ibnu.?l-a.?rabi"
+  },
+  {
+    "sira": 20,
+    "id": "ebu-zeyd-el-ensari",
+    "ad": "Ebû Zeyd el-Ensârî",
+    "sorgu": "ebu zeyd el-ensari|ebu zeyd.{0,15}ensari"
+  },
+  {
+    "sira": 21,
+    "id": "ebu-hatim-es-sicistani",
+    "ad": "Ebû Hâtim es-Sicistânî",
+    "sorgu": "ebu hatim.{0,15}sicistani"
+  },
+  {
+    "sira": 24,
+    "id": "es-sahib-b-abbad",
+    "ad": "es-Sâhib b. Abbâd",
+    "sorgu": "sahib.{0,10}abbad|ibn abbad"
+  },
+  {
+    "sira": 26,
+    "id": "el-medaini",
+    "ad": "el-Medâ’inî",
+    "sorgu": "meda.?ini"
+  },
+  {
+    "sira": 27,
+    "id": "el-vessa",
+    "ad": "el-Veşşâ’",
+    "sorgu": "vessa"
+  },
+  {
+    "sira": 28,
+    "id": "ebu-hilal-el-askeri",
+    "ad": "Ebû Hilâl el-Askerî",
+    "sorgu": "ebu hilal.{0,15}askeri"
+  },
+  {
+    "sira": 29,
+    "id": "ebu-amr-es-seybani",
+    "ad": "Ebû Amr eş-Şeybânî",
+    "sorgu": "ebu amr.{0,15}seybani"
+  },
+  {
+    "sira": 31,
+    "id": "es-sealibi",
+    "ad": "es-Se‘âlibî",
+    "sorgu": "se.?alibi"
+  },
+  {
+    "sira": 35,
+    "id": "ebu-ubeyd-el-kasim",
+    "ad": "Ebû ‘Ubeyd el-Kâsım b. Sellâm",
+    "sorgu": "ebu ubeyd.{0,20}sellam|kasim b\\. sellam"
+  },
+  {
+    "sira": 38,
+    "id": "muhammed-b-habib",
+    "ad": "Muhammed b. Habîb",
+    "sorgu": "muhammed b\\. habib"
+  },
+  {
+    "sira": 40,
+    "id": "el-ferra",
+    "ad": "el-Ferrâ’",
+    "sorgu": "el-ferra"
+  },
+  {
+    "sira": 43,
+    "id": "en-nadr-b-sumeyl",
+    "ad": "en-Nadr b. Şümeyl",
+    "sorgu": "nadr b\\. sumeyl"
+  },
+  {
+    "sira": 44,
+    "id": "ez-zeccaci",
+    "ad": "ez-Zeccâcî",
+    "sorgu": "zeccaci"
+  },
+  {
+    "sira": 45,
+    "id": "ibn-durusteveyh",
+    "ad": "İbn Dürüsteveyh",
+    "sorgu": "durusteveyh"
+  },
+  {
+    "sira": 50,
+    "id": "ebu-hayyan-et-tevhidi",
+    "ad": "Ebû Hayyân et-Tevhîdî",
+    "sorgu": "tevhidi"
+  },
+  {
+    "sira": 51,
+    "id": "ebul-ferec-el-isfahani",
+    "ad": "Ebü'l-Ferec el-İsfahânî",
+    "sorgu": "ebul-ferec.{0,15}isfahani|ebu.?l-ferec.{0,15}isfahani"
+  },
+  {
+    "sira": 53,
+    "id": "el-amidi",
+    "ad": "el-Âmidî",
+    "sorgu": "el-amidi"
+  },
+  {
+    "sira": 54,
+    "id": "en-nehhas",
+    "ad": "en-Nehhâs",
+    "sorgu": "nehhas"
+  },
+  {
+    "sira": 56,
+    "id": "ibn-faris",
+    "ad": "İbn Fâris",
+    "sorgu": "ibn faris"
+  },
+  {
+    "sira": 60,
+    "id": "ebu-ali-el-farisi",
+    "ad": "Ebû Alî el-Fârisî",
+    "sorgu": "ebu ali.{0,15}farisi"
+  },
+  {
+    "sira": 61,
+    "id": "ebu-ali-el-kali",
+    "ad": "Ebû Alî el-Kâlî",
+    "sorgu": "ebu ali.{0,15}kali|el-kali"
+  },
+  {
+    "sira": 62,
+    "id": "ebu-amr-b-el-ala",
+    "ad": "Ebû Amr b. el-Alâ",
+    "sorgu": "ebu amr b\\..{0,10}ala"
+  },
+  {
+    "sira": 63,
+    "id": "ebu-umer-ez-zahid",
+    "ad": "Ebû Ömer ez-Zâhid (Gulâm Sa‘leb)",
+    "sorgu": "ebu (?:omer|umer).{0,15}zahid|gulam saleb"
+  },
+  {
+    "sira": 68,
+    "id": "kutrub",
+    "ad": "Kutrub",
+    "sorgu": "kutrub"
+  },
+  {
+    "sira": 72,
+    "id": "niftaveyh",
+    "ad": "Niftaveyh",
+    "sorgu": "niftaveyh"
+  },
+  {
+    "sira": 73,
+    "id": "veki",
+    "ad": "Vekî‘ (Muhammed b. Halef)",
+    "sorgu": "veki.{0,15}halef|veki"
+  },
+  {
+    "sira": 76,
+    "id": "yunus-b-habib",
+    "ad": "Yûnus b. Habîb",
+    "sorgu": "yunus b\\. habib"
+  },
+  {
+    "sira": 81,
+    "id": "el-merzuki",
+    "ad": "el-Merzûkî",
+    "sorgu": "merzuki"
+  },
+  {
+    "sira": 84,
+    "id": "ez-zeccac",
+    "ad": "ez-Zeccâc",
+    "sorgu": "ez-zeccac\\b"
+  },
+  {
+    "sira": 90,
+    "id": "ibn-ebid-dunya",
+    "ad": "İbn Ebi'd-Dünyâ",
+    "sorgu": "ibn ebi.?d-dunya"
+  },
+  {
+    "sira": 94,
+    "id": "ibn-haleveyh",
+    "ad": "İbn Hâleveyh",
+    "sorgu": "haleveyh"
+  },
+  {
+    "sira": 95,
+    "id": "ibnul-enbari",
+    "ad": "İbnü'l-Enbârî",
+    "sorgu": "ibnu.?l-enbari"
+  },
+  {
+    "sira": 96,
+    "id": "ibnul-kelbi",
+    "ad": "İbnü'l-Kelbî",
+    "sorgu": "ibnu.?l-kelbi"
+  }
+]

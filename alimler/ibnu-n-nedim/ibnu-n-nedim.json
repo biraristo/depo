@@ -785,133 +785,146 @@
       {
         "eser": "el-Fihrist, nşr. G. Flügel (notlarıyla), J. Rüdiger ve A. Müller, I–II, Leipzig 1871–72",
         "dil": "Arapça",
-        "konu": "İlk bilimsel neşir; Sezgin bu baskının dayandığı ve dayanmadığı yazmaları ayrı ayrı sayar.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "bilgi": "İlk bilimsel neşir; Sezgin bu baskının dayandığı ve dayanmadığı yazmaları ayrı ayrı sayar."
       },
       {
         "eser": "el-Fihrist, tıpkıbasım Hayyât, Beyrut 1964 (tarihsiz basım: XV, 242)",
         "dil": "Arapça",
-        "konu": "Flügel neşrinin tıpkıbasımı.",
-        "gas": "I, 388; XV, 242"
+        "gas": "I, 388; XV, 242",
+        "bilgi": "Flügel neşrinin tıpkıbasımı."
       },
       {
         "eser": "el-Fihrist, Kahire 1348",
         "dil": "Arapça",
-        "konu": "Kahire baskısı.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "bilgi": "Kahire baskısı."
       },
       {
         "eser": "Kitâbü'l-Fihrist li'n-Nedîm, nşr. Rıdâ Teceddüd, Tahran 1350 (1971)",
         "dil": "Arapça",
-        "konu": "Chester Beatty yazmasını da gözeten baskı; GAS Flügel'den sapmalar için sık sık Tahran sayfalarını verir.",
-        "gas": "II, 705; V, 429; VI, 303; VIII, 288; XVII, 272"
+        "gas": "II, 705; V, 429; VI, 303; VIII, 288; XVII, 272",
+        "bilgi": "Chester Beatty yazmasını da gözeten baskı; GAS Flügel'den sapmalar için sık sık Tahran sayfalarını verir."
       },
       {
         "eser": "B. Dodge, The Fihrist of al-Nadim. A Tenth-Century Survey of Muslim Culture, ed. ve trc., I–II, New York–London 1970",
         "dil": "İngilizce",
-        "konu": "Tam İngilizce tercüme; Sezgin Dodge'ın Ebû Hayyân'ı Ebû Hassân ez-Ziyâdî ile özdeşleştirmesini reddeder (VI, 89).",
-        "gas": "V, 429; VI, 89, 303; VIII, 288; XV, 243; XVII, 272"
+        "gas": "V, 429; VI, 89, 303; VIII, 288; XV, 243; XVII, 272",
+        "bilgi": "Tam İngilizce tercüme; Sezgin Dodge'ın Ebû Hayyân'ı Ebû Hassân ez-Ziyâdî ile özdeşleştirmesini reddeder (VI, 89)."
       },
       {
         "eser": "Historiography and Classification of Science in Islam, 1–2, Frankfurt 2005",
         "dil": "Arapça (tıpkıbasım)",
-        "konu": "Fihrist'in tıpkıbasımı olarak anılır.",
-        "gas": "XV, 242–243; XVII, 272"
+        "gas": "XV, 242–243; XVII, 272",
+        "bilgi": "Fihrist'in tıpkıbasımı olarak anılır."
       },
       {
         "eser": "J. Fück, Some hitherto unpublished Texts on the Mu‘tazilite Movement from Ibn an-Nadim's K. al-Fihrist, Mél. Muh. Şafî, Lahore II, 1955, 51–74",
         "dil": "Arapça/İngilizce",
-        "konu": "Chester Beatty yazmasından bir bölümün neşri.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "bilgi": "Chester Beatty yazmasından bir bölümün neşri."
       },
       {
         "eser": "J. Fück, 10. makalenin (simya) çevirisi, Ambix 4/1951",
         "dil": "Almanca/İngilizce",
-        "konu": "Fihrist'in simya bölümünün tercümesi.",
-        "gas": "I, 387–388"
+        "gas": "I, 387–388",
+        "bilgi": "Fihrist'in simya bölümünün tercümesi."
       },
       {
         "eser": "G. Flügel, Hint tıp eserleri bölümünün tercümesi",
         "dil": "Almanca",
-        "konu": "Hint tıbbı tartışmasında kullanılmıştır.",
-        "gas": "III, 187"
+        "gas": "III, 187",
+        "bilgi": "Hint tıbbı tartışmasında kullanılmıştır."
       },
       {
         "eser": "Hammer-Purgstall: Fihrist'in Binbir Gece bölümünün ilk neşri ve Fransızca tercümesi",
         "dil": "Arapça/Fransızca",
-        "konu": "Binbir Gece'nin kökeni sorunu.",
-        "gas": "XVII, 242"
+        "gas": "XVII, 242",
+        "bilgi": "Binbir Gece'nin kökeni sorunu."
       }
     ],
     "incelemeler": [
       {
         "eser": "J. Fück, Eine arabische Literaturgeschichte aus dem 10. Jahrhundert n. Chr. (Der Fihrist des Ibn an-Nadîm), ZDMG 84/1930/111–124",
         "konu": "Fihrist'in genel tanıtımı; Dâr er-Rûm tartışması (s. 117).",
-        "gas": "XIV, 249–250; I, 676"
+        "gas": "XIV, 249–250; I, 676",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Fück, Tonk yazması hakkında, ZDMG 90/1936/298–321",
         "konu": "Tonk (Rajputana) Sa‘îdiyye yazması.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Ritter, Islam 17/1928, s. 16–22",
         "konu": "Köprülü 1134, 1135 ve Şehid Ali 1934 yazmaları.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Houtsma, WZKM 4/1890/217–35",
         "konu": "Leiden 20 yazması.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "B. Dodge, Hayât İbn an-Nadîm, RAAD 45/1970/545–555",
         "konu": "İbnü'n-Nedîm'in hayatı.",
-        "gas": "VI, 61"
+        "gas": "VI, 61",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "R. Sellheim, Das Todesdatum des Ibn an-Nadîm, Isr. Or. St. 2/1972/428–432",
         "konu": "Ölüm tarihi.",
-        "gas": "VI, 61"
+        "gas": "VI, 61",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Klamroth, ZDMG 40, 41; Lippert, WZKM 11, 147; Gray (Museon 1915); Rosen; Arberry (IRA Miscellany 1949); Ali (MMʿİʿİ 8/1961, 10/1962)",
         "konu": "GAS I, 386–388'de İbnü'n-Nedîm ve kaynakları literatürü olarak anılır.",
-        "gas": "I, 386–388"
+        "gas": "I, 386–388",
+        "nitelik": "İnceleme"
       }
     ],
     "kataloglar": [
       {
         "eser": "Vajda, Paris yazma kataloğu",
         "kapsam": "Paris 4457 (no. 342).",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Voorhoeve, Leiden katalog",
         "kapsam": "Leiden 21 (no. 83).",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "‘Avvâd, Sumer 13/68",
         "kapsam": "Bağdat Evkâf 784.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Massignon, Bibliographie Hallagienne 172",
         "kapsam": "Paris 4458 hakkında.",
-        "gas": "I, 388"
+        "gas": "I, 388",
+        "nitelik": "Yazma Kataloğu"
       }
     ],
     "genel_tarihler": [
       {
         "eser": "Brockelmann, GAL I, 147, 3",
-        "konu": "GAS I, 385'te karşılığı olarak gösterilir.",
-        "gas": "I, 385"
+        "gas": "I, 385",
+        "nitelik": "Genel Tarih",
+        "kapsam": "GAS I, 385'te karşılığı olarak gösterilir."
       },
       {
         "eser": "el-Ya‘kûbî, Târîh",
-        "konu": "Yunanca tercüme edebiyatını yaklaşık bir asır önce tasvir eden öncül.",
-        "gas": "I, 386; VI, 61"
+        "gas": "I, 386; VI, 61",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Yunanca tercüme edebiyatını yaklaşık bir asır önce tasvir eden öncül."
       }
     ]
   },

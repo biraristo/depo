@@ -7,6 +7,6 @@
   "chatgpt_durum": "bekliyor",
   "eser_sayisi": 215,
   "katki_sayisi": 24,
-  "notlar": "Kullanıcının kararıyla Claude sürümü (19 katkı) esas alındı; Gemini'nin 13:26 sürümü Güncel/_claude_yedek/gemini_huneyn_1326/ içinde saklı. Gemini sürümündeki 18 ilişki GAS sayfalarıyla doğrulanarak eklendi.",
-  "claude_guncelleme": "2026-12-11T10:42:00"
+  "notlar": "Claude iş hattı: yazar ajan + bağımsız denetçi ajan + ana ajan son kontrolü. Ayrıntı claude_inceleme.md'de.",
+  "claude_guncelleme": "2026-12-11T12:40:16"
 }

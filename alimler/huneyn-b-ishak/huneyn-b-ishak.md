@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `huneyn-b-ishak`
-- **Madde Seviyesi / Şablon:** A / polimat
+- **Madde Seviyesi / Şablon:** A / doga-mat
 - **Lakaplar:** GAS'ta kayıtlı bir lakap yok
 - **Batı Kaynaklarındaki Adları:** Iohannitius (Isagoge Iohannitii), Hunain ibn Ishaq
 - **Dönem:** Erken Abbasî Dönemi (GAS'ta Huneyn bağlamında anılan halifeler: el-Mu‘tasım, el-Vâsık, el-Mütevekkil, el-Mu‘temid)
@@ -287,13 +287,13 @@ Huneyn sağlığın yiyecek ve içecekle korunmasına dair bir risale ve hamam �
 - **GAS Atfı:** GAS III, 67, 136, 253–254, 256, 323
 
 ## 8. Kuramsal Kopuş Tablosu
-- **konu:** Tercüme Yöntemi | **oncul:** Sergios, İbn Şehdâ, Eyyûb: tek ve bozuk yazmadan, anlamı kavramadan yapılan Süryanice tercümeler | **huneyn:** Yunanca yazmaları toplayıp karşılaştırarak düzeltilmiş metin kurma; Süryanicenin kurallarına uyarak Yunancaya en yakın ifade | **modern:** Bergsträsser ve Meyerhof'un Galenus Arabus araştırmaları; metin tenkidinin erken örneği | **gas:** GAS III, 79–87, 93, 110
-- **konu:** Tıp Bibliyografyası | **oncul:** Galen'in Pinax'ı ve İskenderiyelilerin 16 kitaplık müfredatı | **huneyn:** 244/858'de ~140 tercümeyi mütercim, hami, yaş ve yazma bilgisiyle kaydeden tercüme tarihi | **modern:** Galen eserlerinin sahihlik ve kayıp tespitinde temel kaynak (Meyerhof 1926–1928) | **gas:** GAS III, 74–79, 145
-- **konu:** Oftalmoloji | **oncul:** Galen ve Yûhannâ b. Mâseveyh'in 'hiçbir olağanüstü başarısı olmayan' göz kitabı | **huneyn:** Arapçada ilk sistematik göz hekimliği ders kitabı (10 makale) ve 207 soruluk göz kitabı | **modern:** Hirschberg: 'en eski sistematik oftalmoloji ders kitabı'; Constantinus Africanus ve Demetrius'un Latince tercümeleri | **gas:** GAS III, 15, 248, 251–252
-- **konu:** Dolu Oluşumu | **oncul:** Aristoteles: donma havada, su damlacıklarının buza dönüşmesiyle ve yalnızca alt bölgede | **huneyn:** Dolu bulutun içinde, buharın suya dönüşümü sırasında oluşur; hem üst hem alt bölgede; sıcak ülkelerde antiperistasis ile ikinci tür | **modern:** Sezgin: el-Kindî'nin açıklamalarıyla dikkat çekici benzerlik | **gas:** GAS VII, 264
-- **konu:** Deniz Suyu ve Tuzluluk | **oncul:** Aristoteles: su miktarı değişmez; tuzluluk toprağımsı maddelerin yanma artığı | **huneyn:** Su miktarı zamanla artıp azalabilir ama bir iki insan ömründe görülmez; tuzluluk güneşin döngüsüyle oluşan sıcaklığın nemle karışmasından | **modern:** el-Bîrûnî'nin denizlerin küçülüp kaybolacağı görüşüne yönelik eleştirisiyle karşılaştırılır | **gas:** GAS VII, 264–265
-- **konu:** Şimşek ve Gök Gürültüsü | **oncul:** Aristoteles: gök gürültüsü zamanca şimşekten önce gelir | **huneyn:** İkisi aynı anda oluşur | **modern:** Yahyâ b. el-Bitrîk tercümesinde yalnızca algıdaki zaman farkı tartışılır | **gas:** GAS VII, 266–267
-- **konu:** Samanyolu | **oncul:** Aristoteles: atmosfer olayı; doksografik tartışmalar | **huneyn:** Doksografiyi atar, Demokrit'in Samanyolu'nun küçük yıldızlardan oluştuğu görüşünü kabul eder | **modern:** Sezgin: 'bugün de geçerli olan' görüş | **gas:** GAS VII, 267
+- **konu:** Tercüme Yöntemi | **oncul:** Sergios, İbn Şehdâ, Eyyûb: tek ve bozuk yazmadan, anlamı kavramadan yapılan Süryanice tercümeler | **katki:** Yunanca yazmaları toplayıp karşılaştırarak düzeltilmiş metin kurma; Süryanicenin kurallarına uyarak Yunancaya en yakın ifade | **modern:** Bergsträsser ve Meyerhof'un Galenus Arabus araştırmaları; metin tenkidinin erken örneği | **gas:** GAS III, 79–87, 93, 110
+- **konu:** Tıp Bibliyografyası | **oncul:** Galen'in Pinax'ı ve İskenderiyelilerin 16 kitaplık müfredatı | **katki:** 244/858'de ~140 tercümeyi mütercim, hami, yaş ve yazma bilgisiyle kaydeden tercüme tarihi | **modern:** Galen eserlerinin sahihlik ve kayıp tespitinde temel kaynak (Meyerhof 1926–1928) | **gas:** GAS III, 74–79, 145
+- **konu:** Oftalmoloji | **oncul:** Galen ve Yûhannâ b. Mâseveyh'in 'hiçbir olağanüstü başarısı olmayan' göz kitabı | **katki:** Arapçada ilk sistematik göz hekimliği ders kitabı (10 makale) ve 207 soruluk göz kitabı | **modern:** Hirschberg: 'en eski sistematik oftalmoloji ders kitabı'; Constantinus Africanus ve Demetrius'un Latince tercümeleri | **gas:** GAS III, 15, 248, 251–252
+- **konu:** Dolu Oluşumu | **oncul:** Aristoteles: donma havada, su damlacıklarının buza dönüşmesiyle ve yalnızca alt bölgede | **katki:** Dolu bulutun içinde, buharın suya dönüşümü sırasında oluşur; hem üst hem alt bölgede; sıcak ülkelerde antiperistasis ile ikinci tür | **modern:** Sezgin: el-Kindî'nin açıklamalarıyla dikkat çekici benzerlik | **gas:** GAS VII, 264
+- **konu:** Deniz Suyu ve Tuzluluk | **oncul:** Aristoteles: su miktarı değişmez; tuzluluk toprağımsı maddelerin yanma artığı | **katki:** Su miktarı zamanla artıp azalabilir ama bir iki insan ömründe görülmez; tuzluluk güneşin döngüsüyle oluşan sıcaklığın nemle karışmasından | **modern:** el-Bîrûnî'nin denizlerin küçülüp kaybolacağı görüşüne yönelik eleştirisiyle karşılaştırılır | **gas:** GAS VII, 264–265
+- **konu:** Şimşek ve Gök Gürültüsü | **oncul:** Aristoteles: gök gürültüsü zamanca şimşekten önce gelir | **katki:** İkisi aynı anda oluşur | **modern:** Yahyâ b. el-Bitrîk tercümesinde yalnızca algıdaki zaman farkı tartışılır | **gas:** GAS VII, 266–267
+- **konu:** Samanyolu | **oncul:** Aristoteles: atmosfer olayı; doksografik tartışmalar | **katki:** Doksografiyi atar, Demokrit'in Samanyolu'nun küçük yıldızlardan oluştuğu görüşünü kabul eder | **modern:** Sezgin: 'bugün de geçerli olan' görüş | **gas:** GAS VII, 267
 
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait ya da onun adını taşıyan bir harita veya görsel belge kaydedilmez.
@@ -1553,10 +1553,10 @@ Huneyn sağlığın yiyecek ve içecekle korunmasına dair bir risale ve hamam �
 - Mach, Catalogue of Arabic Manuscripts (Yahuda Section) in the Garrett Collection, Princeton — Kuyrukluyıldız şerhi (Princeton 373) ve ilgili yazmalar — VII, 372
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (4)
-- Suter, Die Mathematiker und Astronomen der Araber, s. 21–23 — Astroloji bölümündeki Huneyn kaydı — VII, 134
-- C. Brockelmann, GAL — Huneyn eserleri (Brockelmann'ın Ayasofya nüshası beyanı Sezgin'ce düzeltilmiştir) — III, 253
-- ‘Âmir Reşîd es-Sâmerrâ'î–‘Abdülhamîd el-‘Alûcî, Âsârü Huneyn b. İshâk (Bağdat 1974); Y. Habbî, Huneyn b. İshâk (Bağdat 1974) — Huneyn bibliyografyası — V, 410
-- M. Steinschneider, Die arabischen Übersetzungen aus dem Griechischen — Huneyn'e atfedilen tercümeler (Hermetik ve tılsım yazıları dahil) — IV, 99, 102; III, 351
+- Suter, Die Mathematiker und Astronomen der Araber, s. 21–23 — VII, 134
+- C. Brockelmann, GAL — III, 253
+- ‘Âmir Reşîd es-Sâmerrâ'î–‘Abdülhamîd el-‘Alûcî, Âsârü Huneyn b. İshâk (Bağdat 1974); Y. Habbî, Huneyn b. İshâk (Bağdat 1974) — V, 410
+- M. Steinschneider, Die arabischen Übersetzungen aus dem Griechischen — IV, 99, 102; III, 351
 
 ## 14. Fuat Sezgin'in Kaynak Tenkitleri ve Tashihleri (10)
 - **baslik:** Terminolojiyi Huneyn Okulunun Oluşturduğu Tezine İtiraz | **tur:** Şarkiyatçı Eleştirisi | **ozet:** Kraus, [[cabir-b-hayyan|Câbir]]'in kullandığı bilim terminolojisinin istisnasız Huneyn tarafından oluşturulduğunu ve bu yüzden külliyatın 3. yüzyıl sonundan önce yazılamayacağını savunur. Sezgin, Arap bilimlerinin çok daha önce başladığını, Huneyn'den önceki tercüme terminolojisinin gelişimini büyük ölçüde tamamladığını ve Câbir'in de İbn Mâseveyh gibi mevcut Arapça terminolojiye bağlı kalmış olabileceğini savunur; yeni araştırmalara göre Huneyn ve öğrencilerinin rolüne fazla değer verilmiştir. | **gas:** GAS III, 16, 213; IV, 152–153, 189–190
@@ -1597,20 +1597,20 @@ Huneyn sağlığın yiyecek ve içecekle korunmasına dair bir risale ve hamam �
 - **gas:** XVI, 166, 225, 314 | **bolum:** Edebiyat | **icerik:** Huneyn el-Hîrî (adaş); Yahyâ b. ‘Alî el-Müneccim'in Kustâ ve Huneyn'e risalesi.
 
 ## 16. 17 Ciltlik Varlık Matrisi
-- **cilt:** I | **konu:** İslami İlimler | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** II | **konu:** Şiir | **durum:** yok | **ozet:** Yalnızca adaş (Huneyn Savaşı, ‘İyâd b. Küneyz)
-- **cilt:** III | **konu:** Tıp & Zooloji | **durum:** ana | **ozet:** Ana Madde (247–256) + Galen bölümü (68–140)
-- **cilt:** IV | **konu:** Simya & Kimya | **durum:** var | **ozet:** Hermetik/tılsım tercümeleri; botanik (337–338)
-- **cilt:** V | **konu:** Matematik | **durum:** var | **ozet:** Aidiyet notları + Cilt III ekleri (405–410)
-- **cilt:** VI | **konu:** Astronomi | **durum:** var | **ozet:** Almagest notu; astronomi tercümesi yok (105)
-- **cilt:** VII | **konu:** Astroloji & Met. | **durum:** ana | **ozet:** 3 Ana Madde (134, 261–268, 327–328) + ekler
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** var | **ozet:** el-Ahvel müstensihi (138)
-- **cilt:** IX | **konu:** Dilbilgisi | **durum:** ana | **ozet:** Ana Madde (232–233)
-- **cilt:** X | **konu:** Mat. Coğrafya I | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XI | **konu:** Mat. Coğrafya II | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XII | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIII | **konu:** Coğrafya Müellif. | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIV | **konu:** Beşeri Coğ. I | **durum:** var | **ozet:** Bağdat tercümeleri ve el-Ya‘kûbî (176–177)
-- **cilt:** XV | **konu:** Beşeri Coğ. II | **durum:** yok | **ozet:** Yalnızca adaş yer adı (161)
-- **cilt:** XVI | **konu:** Edebiyat I | **durum:** var | **ozet:** Yahyâ b. ‘Alî risalesi (225); adaş Huneyn el-Hîrî
-- **cilt:** XVII | **konu:** Edebiyat II | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 1 | **konu:** İslami İlimler | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 2 | **konu:** Şiir | **durum:** yok | **ozet:** Yalnızca adaş (Huneyn Savaşı, ‘İyâd b. Küneyz)
+- **cilt:** 3 | **konu:** Tıp & Zooloji | **durum:** ana | **ozet:** Ana Madde (247–256) + Galen bölümü (68–140)
+- **cilt:** 4 | **konu:** Simya & Kimya | **durum:** var | **ozet:** Hermetik/tılsım tercümeleri; botanik (337–338)
+- **cilt:** 5 | **konu:** Matematik | **durum:** var | **ozet:** Aidiyet notları + Cilt III ekleri (405–410)
+- **cilt:** 6 | **konu:** Astronomi | **durum:** var | **ozet:** Almagest notu; astronomi tercümesi yok (105)
+- **cilt:** 7 | **konu:** Astroloji & Met. | **durum:** ana | **ozet:** 3 Ana Madde (134, 261–268, 327–328) + ekler
+- **cilt:** 8 | **konu:** Sözlükbilim | **durum:** var | **ozet:** el-Ahvel müstensihi (138)
+- **cilt:** 9 | **konu:** Dilbilgisi | **durum:** ana | **ozet:** Ana Madde (232–233)
+- **cilt:** 10 | **konu:** Mat. Coğrafya I | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 11 | **konu:** Mat. Coğrafya II | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 12 | **konu:** Haritalar | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 13 | **konu:** Coğrafya Müellif. | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 14 | **konu:** Beşeri Coğ. I | **durum:** var | **ozet:** Bağdat tercümeleri ve el-Ya‘kûbî (176–177)
+- **cilt:** 15 | **konu:** Beşeri Coğ. II | **durum:** yok | **ozet:** Yalnızca adaş yer adı (161)
+- **cilt:** 16 | **konu:** Edebiyat I | **durum:** var | **ozet:** Yahyâ b. ‘Alî risalesi (225); adaş Huneyn el-Hîrî
+- **cilt:** 17 | **konu:** Edebiyat II | **durum:** yok | **ozet:** Kayıt yok

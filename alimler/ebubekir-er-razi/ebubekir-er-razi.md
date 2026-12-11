@@ -4,7 +4,7 @@
 
 ## 1. Kimlik ve Temel Bilgiler
 - **Kanonik Slug:** `ebubekir-er-razi`
-- **Madde Seviyesi / Şablon:** A / polimat
+- **Madde Seviyesi / Şablon:** A / doga-mat
 - **Lakaplar:** İkinci Galen (muasırlarının nazarında)
 - **Batı Kaynaklarındaki Adları:** Rhazes, Rasis, Abubetrus (Opera parva Abubetri)
 - **Dönem:** Abbasî Dönemi (Rey'de Prens Mansûr b. İshâk b. Ahmed b. Esed'in idaresi)
@@ -396,13 +396,13 @@ Kraus'un [[cabir-b-hayyan|Câbir]] yazılarını geç tarihlendirmesinin kabul g
 - **GAS Atfı:** GAS IV, 6–7, 11, 30, 90, 215, 258, 284, 287, 289, 291, 296–297
 
 ## 8. Kuramsal Kopuş Tablosu
-- **konu:** Görme | **oncul:** Öklid ve Galen: görme gözden çıkan ışın/görme ruhuyla olur; Huneyn de bu görüşte | **razi:** Görmenin gözden çıkan ışık hüzmeleriyle olmadığı; Öklid'in bazı önermelerinin yanlışlığı; sonunda Aristoteles'in öğretisinden yana | **modern:** Meyerhof ve Prüfer'in tespitleri; Sezgin'e göre Arap tıbbının yaratıcı dönemi için tarihleme ipucu | **gas:** GAS III, 18, 75–77, 277, 290
-- **konu:** Tıbbın Temeli | **oncul:** Galen'in otoritesi ve hastalık teorisi | **razi:** Teoride Galenci, pratikte Hipokratik; Galen'in hatalarını tek tek tespit eden Şükûk | **modern:** Neuburger; Mokhtar, Rhases contra Galenum | **gas:** GAS III, 18, 27, 77, 275
-- **konu:** Tedavi Yöntemi | **oncul:** GAS'ta açıkça adlandırılmaz; Râzî'nin öğüdü ilaç ve bileşik ilaç kullanımını sınırlamaya yöneliktir | **razi:** Önce beslenme ve hijyen; basit ilaç yetiyorsa bileşik ilaç yok; hastalığın seyrinin gözlemine dayalı bireysel tedavi | **modern:** Neuburger II, 168–170 | **gas:** GAS III, 275–276
-- **konu:** Çiçek Hastalığı | **oncul:** Ahron'un tasviri; Sâbit b. Kurre'nin incelemesi | **razi:** Klinik seyir ve iki yollu tedaviyle müstakil monografi | **modern:** Neuburger; Opitz tercümesi | **gas:** GAS III, 167, 260, 276, 283
-- **konu:** Simya | **oncul:** Câbir'in çok yönlü, felsefi simya sistemi | **razi:** Maddeler, aletler ve işlemlerin özlü tasviriyle pratik kimya | **modern:** Ruska, Stapleton, Karimov | **gas:** GAS IV, 276–280
-- **konu:** Yerin Hareketi | **oncul:** Hint astronomlarının (Aryabhata) dönme görüşü | **razi:** Batlamyus'la birlikte yerin hareketsizliği; yıldızların doğup batması göğün hareketinden | **modern:** Bîrûnî'nin el-Kânûn'daki tartışması | **gas:** GAS VI, 30, 187–188
-- **konu:** Galen Bibliyografyası | **oncul:** Huneyn'in Galen tercümeleri risalesi | **razi:** Huneyn'in anmadığı Galen kitaplarına dair tamamlama | **modern:** Galenus Arabus araştırmaları | **gas:** GAS III, 293
+- **konu:** Görme | **oncul:** Öklid ve Galen: görme gözden çıkan ışın/görme ruhuyla olur; Huneyn de bu görüşte | **katki:** Görmenin gözden çıkan ışık hüzmeleriyle olmadığı; Öklid'in bazı önermelerinin yanlışlığı; sonunda Aristoteles'in öğretisinden yana | **modern:** Meyerhof ve Prüfer'in tespitleri; Sezgin'e göre Arap tıbbının yaratıcı dönemi için tarihleme ipucu | **gas:** GAS III, 18, 75–77, 277, 290
+- **konu:** Tıbbın Temeli | **oncul:** Galen'in otoritesi ve hastalık teorisi | **katki:** Teoride Galenci, pratikte Hipokratik; Galen'in hatalarını tek tek tespit eden Şükûk | **modern:** Neuburger; Mokhtar, Rhases contra Galenum | **gas:** GAS III, 18, 27, 77, 275
+- **konu:** Tedavi Yöntemi | **oncul:** GAS'ta açıkça adlandırılmaz; Râzî'nin öğüdü ilaç ve bileşik ilaç kullanımını sınırlamaya yöneliktir | **katki:** Önce beslenme ve hijyen; basit ilaç yetiyorsa bileşik ilaç yok; hastalığın seyrinin gözlemine dayalı bireysel tedavi | **modern:** Neuburger II, 168–170 | **gas:** GAS III, 275–276
+- **konu:** Çiçek Hastalığı | **oncul:** Ahron'un tasviri; Sâbit b. Kurre'nin incelemesi | **katki:** Klinik seyir ve iki yollu tedaviyle müstakil monografi | **modern:** Neuburger; Opitz tercümesi | **gas:** GAS III, 167, 260, 276, 283
+- **konu:** Simya | **oncul:** Câbir'in çok yönlü, felsefi simya sistemi | **katki:** Maddeler, aletler ve işlemlerin özlü tasviriyle pratik kimya | **modern:** Ruska, Stapleton, Karimov | **gas:** GAS IV, 276–280
+- **konu:** Yerin Hareketi | **oncul:** Hint astronomlarının (Aryabhata) dönme görüşü | **katki:** Batlamyus'la birlikte yerin hareketsizliği; yıldızların doğup batması göğün hareketinden | **modern:** Bîrûnî'nin el-Kânûn'daki tartışması | **gas:** GAS VI, 30, 187–188
+- **konu:** Galen Bibliyografyası | **oncul:** Huneyn'in Galen tercümeleri risalesi | **katki:** Huneyn'in anmadığı Galen kitaplarına dair tamamlama | **modern:** Galenus Arabus araştırmaları | **gas:** GAS III, 293
 
 ## 9. Harita ve Görsel Belgeler
 - GAS'ta bu âlime ait ya da onun adını taşıyan bir harita veya görsel belge kaydedilmez.
@@ -1837,9 +1837,9 @@ Kraus'un [[cabir-b-hayyan|Câbir]] yazılarını geç tarihlendirmesinin kabul g
 - M. Antuña, Manuscritos árabes de al-Hâwî en El Escorial (1935) — Escurial Hâvî nüshaları — III, 280
 
 ### 13.5 Genel Tarihler ve Başvuru Eserleri (3)
-- Steinschneider, Die europäischen Übersetzungen ... / Die hebräischen Übersetzungen — Latince ve İbranice tercümeler — III, 282–289
-- Leclerc, Histoire de la médecine arabe I — Mecûsî'nin değerlendirmesi — III, 279, 321
-- H. Suter, Die Mathematiker und Astronomen der Araber — Matematik ve astronomi — V, 282; VI, 187
+- Steinschneider, Die europäischen Übersetzungen ... / Die hebräischen Übersetzungen — III, 282–289
+- Leclerc, Histoire de la médecine arabe I — III, 279, 321
+- H. Suter, Die Mathematiker und Astronomen der Araber — V, 282; VI, 187
 
 ## 14. Fuat Sezgin'in Kaynak Tenkitleri ve Tashihleri (16)
 - **baslik:** Boş Taranmış Sayfalar | **tur:** Kaynak Sorunu | **ozet:** Türkçe baskının III. cilt PDF'inde s. 265, 267 ve 270 boştur (özgün GAS III, 277 sonu–278, 280–281, 283 sonu–284). el-Hâvî'nin tanıtımı, Mansûrî'nin başı ve 4–8. eserler okunamamıştır; dizin ve ilavelerden kısmen yeniden kurulmuştur. Basılı nüshayla tamamlanmalıdır. | **gas:** GAS III, 277–284
@@ -1889,20 +1889,20 @@ Kraus'un [[cabir-b-hayyan|Câbir]] yazılarını geç tarihlendirmesinin kabul g
 - **gas:** XIII, 298 | **bolum:** Coğrafya (Bîrûnî literatürü) | **icerik:** Hamarneh'in Bîrûnî–Râzî makalesi.
 
 ## 16. 17 Ciltlik Varlık Matrisi
-- **cilt:** I | **konu:** İslami İlimler | **durum:** var | **ozet:** Ebû Hâtim er-Râzî'nin reddiyesi (573).
-- **cilt:** II | **konu:** Şiir | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** III | **konu:** Tıp & Eczacılık | **durum:** ana | **ozet:** Ana madde (274–294) ve onlarca atıf.
-- **cilt:** IV | **konu:** Simya, Kimya, Botanik, Ziraat | **durum:** ana | **ozet:** Simya maddesi (275–282), botanik (345), Câbir tartışması.
-- **cilt:** V | **konu:** Matematik | **durum:** var | **ozet:** Köşegen risalesi (282) ve III/IV ilaveleri (405–425).
-- **cilt:** VI | **konu:** Astronomi | **durum:** var | **ozet:** Astronomi maddesi (187–188); 30; 172.
-- **cilt:** VII | **konu:** Astroloji, Meteoroloji | **durum:** var | **ozet:** Astroloji (160), meteoroloji (271–272), ilaveler (378–397).
-- **cilt:** VIII | **konu:** Sözlükbilim | **durum:** yok | **ozet:** Yalnız adaş (Muhammed b. Ebû Bekr er-Râzî).
-- **cilt:** IX | **konu:** Dilbilgisi | **durum:** var | **ozet:** et-Tıbbü'r-rûhânî (229).
-- **cilt:** X | **konu:** Matematik Coğrafya | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XI | **konu:** Harita | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XII | **konu:** Harita Atlası | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIII | **konu:** Coğrafya | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XIV | **konu:** Coğrafya | **durum:** var | **ozet:** İklim (149), el-Furûk (375).
-- **cilt:** XV | **konu:** Coğrafya | **durum:** var | **ozet:** Kazvînî'nin kaynağı (58).
-- **cilt:** XVI | **konu:** Dil/Edebiyat | **durum:** yok | **ozet:** Kayıt yok
-- **cilt:** XVII | **konu:** Edebiyat (Câhız) | **durum:** var | **ozet:** Câhız'a karşı kitap (27).
+- **cilt:** 1 | **konu:** İslami İlimler | **durum:** var | **ozet:** Ebû Hâtim er-Râzî'nin reddiyesi (573).
+- **cilt:** 2 | **konu:** Şiir | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 3 | **konu:** Tıp & Eczacılık | **durum:** ana | **ozet:** Ana madde (274–294) ve onlarca atıf.
+- **cilt:** 4 | **konu:** Simya, Kimya, Botanik, Ziraat | **durum:** ana | **ozet:** Simya maddesi (275–282), botanik (345), Câbir tartışması.
+- **cilt:** 5 | **konu:** Matematik | **durum:** var | **ozet:** Köşegen risalesi (282) ve III/IV ilaveleri (405–425).
+- **cilt:** 6 | **konu:** Astronomi | **durum:** var | **ozet:** Astronomi maddesi (187–188); 30; 172.
+- **cilt:** 7 | **konu:** Astroloji, Meteoroloji | **durum:** var | **ozet:** Astroloji (160), meteoroloji (271–272), ilaveler (378–397).
+- **cilt:** 8 | **konu:** Sözlükbilim | **durum:** yok | **ozet:** Yalnız adaş (Muhammed b. Ebû Bekr er-Râzî).
+- **cilt:** 9 | **konu:** Dilbilgisi | **durum:** var | **ozet:** et-Tıbbü'r-rûhânî (229).
+- **cilt:** 10 | **konu:** Matematik Coğrafya | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 11 | **konu:** Harita | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 12 | **konu:** Harita Atlası | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 13 | **konu:** Coğrafya | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 14 | **konu:** Coğrafya | **durum:** var | **ozet:** İklim (149), el-Furûk (375).
+- **cilt:** 15 | **konu:** Coğrafya | **durum:** var | **ozet:** Kazvînî'nin kaynağı (58).
+- **cilt:** 16 | **konu:** Dil/Edebiyat | **durum:** yok | **ozet:** Kayıt yok
+- **cilt:** 17 | **konu:** Edebiyat (Câhız) | **durum:** var | **ozet:** Câhız'a karşı kitap (27).

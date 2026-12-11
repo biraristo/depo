@@ -12,7 +12,7 @@
     "Abubetrus (Opera parva Abubetri)"
   ],
   "madde_seviyesi": "A",
-  "sablon_tipi": "polimat",
+  "sablon_tipi": "doga-mat",
   "donem": "Abbasî Dönemi (Rey'de Prens Mansûr b. İshâk b. Ahmed b. Esed'in idaresi)",
   "yuzyil_hicri": 3,
   "dogum": "251/865, Rey (el-Bîrûnî'ye göre; GAS III, 274; IV, 275)",
@@ -4029,162 +4029,182 @@
       {
         "eser": "Kitâbü'l-Hâvî fi't-tıbb, 1–21, Haydarabad 1955–1968",
         "dil": "Arapça",
-        "konu": "el-Hâvî (tamamlanmamış)",
-        "gas": "III, 389"
+        "gas": "III, 389",
+        "bilgi": "el-Hâvî (tamamlanmamış)"
       },
       {
         "eser": "Liber medicinalis ad Almansorem (Cremonalı Gerhard trc.), Milano 1481, Venedik 1494 vd.",
         "dil": "Latince",
-        "konu": "el-Mansûrî",
-        "gas": "III, 282"
+        "gas": "III, 282",
+        "bilgi": "el-Mansûrî"
       },
       {
         "eser": "K. Opitz, Über die Pocken und die Masern, Leipzig 1911",
         "dil": "Almanca",
-        "konu": "Çiçek ve kızamık",
-        "gas": "III, 283"
+        "gas": "III, 283",
+        "bilgi": "Çiçek ve kızamık"
       },
       {
         "eser": "P. de Koning, Traité sur le calcul dans les reins et dans la vessie, Leiden 1896; Trois traités d'anatomie arabes, Leiden 1903",
         "dil": "Fransızca",
-        "konu": "Böbrek taşları; Mansûrî anatomi bölümü",
-        "gas": "III, 282, 286, 288"
+        "gas": "III, 282, 286, 288",
+        "bilgi": "Böbrek taşları; Mansûrî anatomi bölümü"
       },
       {
         "eser": "J. Ruska, Al-Râzî's Buch Geheimnis der Geheimnisse, Berlin 1937",
         "dil": "Almanca",
-        "konu": "K. el-Esrâr",
-        "gas": "IV, 279–280"
+        "gas": "IV, 279–280",
+        "bilgi": "K. el-Esrâr"
       },
       {
         "eser": "U. I. Karimov, Sirr al-asrâr, Taşkent 1957",
         "dil": "Rusça",
-        "konu": "Sirrü'l-esrâr",
-        "gas": "IV, 279"
+        "gas": "IV, 279",
+        "bilgi": "Sirrü'l-esrâr"
       },
       {
         "eser": "M. Levey, Substitute Drugs in Early Arabic Medicine, Stuttgart 1971",
         "dil": "İngilizce",
-        "konu": "Ebdâlü'l-edviye",
-        "gas": "V, 405, 411"
+        "gas": "V, 405, 411",
+        "bilgi": "Ebdâlü'l-edviye"
       },
       {
         "eser": "M. Steinschneider, Abhandlung des Razi ..., Virchow's Archiv 36 (1866)",
         "dil": "Almanca",
-        "konu": "Hekimlerden yüz çevirmenin sebepleri",
-        "gas": "III, 291"
+        "gas": "III, 291",
+        "bilgi": "Hekimlerden yüz çevirmenin sebepleri"
       },
       {
         "eser": "M. Necmâbâdî tıpkıbasımları ve F. Nasîrî neşirleri, Tahran",
         "dil": "Arapça/Farsça",
-        "konu": "Küçük risaleler; Kısas u hikâyât el-merdâ",
-        "gas": "III, 289, 413; V, 411–412; VII, 382"
+        "gas": "III, 289, 413; V, 411–412; VII, 382",
+        "bilgi": "Küçük risaleler; Kısas u hikâyât el-merdâ"
       }
     ],
     "incelemeler": [
       {
         "eser": "M. Neuburger, Geschichte der Medizin II",
         "konu": "Râzî'nin tıp başarılarının en iyi tasviri (Sezgin)",
-        "gas": "III, 275–276, 283"
+        "gas": "III, 275–276, 283",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Hirschberg, Handbuch (Geschichte der Augenheilkunde) II",
         "konu": "Oftalmoloji",
-        "gas": "III, 276–277"
+        "gas": "III, 276–277",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Ruska, Al-Bîrûnî als Quelle für das Leben und die Schriften ar-Râzî's, Isis 5 (1923); Die Alchemie ar-Râzî's, İslam 22 (1935); Pseudepigraphe Rasis-Schriften, Osiris 7 (1939)",
         "konu": "Biyografi, simya ve sözde eserler",
-        "gas": "III, 275, 286–288; IV, 279, 282; VI, 187"
+        "gas": "III, 275, 286–288; IV, 279, 282; VI, 187",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Meyerhof, Thirty-three clinical observations by Rhazes, Isis 23 (1935); Die Optik der Araber (1920)",
         "konu": "Klinik vakalar; optik",
-        "gas": "III, 277, 279"
+        "gas": "III, 277, 279",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "S. Pines, Razi, critique de Galien (1953); A. M. Mokhtar, Rhases contra Galenum (1969); G. Keil vd., Galenkritik bei Rhazes (1971)",
         "konu": "Galen eleştirisi",
-        "gas": "III, 77; V, 411; VII, 382"
+        "gas": "III, 77; V, 411; VII, 382",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Muhakkik, Feylesûf-i Rey Muhammed b. Zekeriyyâ-i Râzî, Tahran 1970",
         "konu": "Genel",
-        "gas": "V, 411; VII, 272"
+        "gas": "V, 411; VII, 272",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. Necmâbâdî, Mü'ellefât ve musannefât-i Ebû Bekr ... Râzî, Tahran 1339",
         "konu": "Bibliyografi",
-        "gas": "III, 286–291; VI, 187"
+        "gas": "III, 286–291; VI, 187",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "H. O. Illgen, Die abendländischen Rhazes-Kommentatoren (1921)",
         "konu": "Latin şerhler",
-        "gas": "III, 282"
+        "gas": "III, 282",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "Stapleton–Azo–Hidayat Husain, Chemistry in Irâq and Persia in the Tenth Century, MASB 8 (1927)",
         "konu": "Simya",
-        "gas": "IV, 277, 279–280"
+        "gas": "IV, 277, 279–280",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "M. M. Kanawati, Drogenkunde und Toxikologie im Kitâb al-Hâwî (1975)",
         "konu": "Hâvî farmakolojisi",
-        "gas": "VII, 383"
+        "gas": "VII, 383",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "S. K. Hamarneh, Notes on al-Bîrûnî's views of al-Râzî's works",
         "konu": "Bîrûnî'nin Râzî'nin eserleri hakkındaki görüşleri.",
-        "gas": "XIII, 298"
+        "gas": "XIII, 298",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "J. Ruska – K. Garbers, Vorschriften zur Herstellung von scharfen Wässern bei Ğâbir und Râzî, Der Islam 25 (1939), 1–34",
         "konu": "Câbir'in K. er-Riyâd'ı ile Râzî'nin K. el-Esrâr'ının karşılaştırması.",
-        "gas": "IV, 258"
+        "gas": "IV, 258",
+        "nitelik": "İnceleme"
       },
       {
         "eser": "H. E. Stapleton – R. F. Azo – M. Hidâyet Hüseyn, MASB 3 (1910) ve 8 (1927)",
         "konu": "K. eş-Şevâhid'deki simya iktibasları; Râzî'nin Câbir'e bağımlılığı.",
-        "gas": "IV, 21, 271–272, 277"
+        "gas": "IV, 21, 271–272, 277",
+        "nitelik": "İnceleme"
       }
     ],
     "kataloglar": [
       {
         "eser": "Sbath, Fihris (Halep koleksiyonları)",
         "kapsam": "Halep nüshaları",
-        "gas": "III, 285–291"
+        "gas": "III, 285–291",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "Ritter–Walzer, Ayasofya tıp yazmaları",
         "kapsam": "İstanbul nüshaları",
-        "gas": "III, 283–287"
+        "gas": "III, 283–287",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "P. Pansier (1908) ve L. Thorndike (1958) Latince Rasis yazmaları katalogları",
         "kapsam": "Fransa'daki Latince yazmalar",
-        "gas": "III, 282, 289, 292"
+        "gas": "III, 282, 289, 292",
+        "nitelik": "Yazma Kataloğu"
       },
       {
         "eser": "M. Antuña, Manuscritos árabes de al-Hâwî en El Escorial (1935)",
         "kapsam": "Escurial Hâvî nüshaları",
-        "gas": "III, 280"
+        "gas": "III, 280",
+        "nitelik": "Yazma Kataloğu"
       }
     ],
     "genel_tarihler": [
       {
         "eser": "Steinschneider, Die europäischen Übersetzungen ... / Die hebräischen Übersetzungen",
-        "konu": "Latince ve İbranice tercümeler",
-        "gas": "III, 282–289"
+        "gas": "III, 282–289",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Latince ve İbranice tercümeler"
       },
       {
         "eser": "Leclerc, Histoire de la médecine arabe I",
-        "konu": "Mecûsî'nin değerlendirmesi",
-        "gas": "III, 279, 321"
+        "gas": "III, 279, 321",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Mecûsî'nin değerlendirmesi"
       },
       {
         "eser": "H. Suter, Die Mathematiker und Astronomen der Araber",
-        "konu": "Matematik ve astronomi",
-        "gas": "V, 282; VI, 187"
+        "gas": "V, 282; VI, 187",
+        "nitelik": "Genel Tarih",
+        "kapsam": "Matematik ve astronomi"
       }
     ]
   },
