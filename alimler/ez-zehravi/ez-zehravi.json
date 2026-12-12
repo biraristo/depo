@@ -1,0 +1,311 @@
+{
+  "id": "ez-zehravi",
+  "ad_kisa": "Ebü'l-Kâsım ez-Zehrâvî",
+  "ad_tam": "Ebü'l-Kâsım Halef b. ʿAbbâs ez-Zehrâvî",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": ["ez-Zehrâvî"],
+  "bati_adlari": ["Albucasis", "Abbucassa", "Bulchasis", "Bulcaris"],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "doga-mat",
+  "donem": "4./10. yüzyıl; Endülüs",
+  "yuzyil_hicri": 4,
+  "dogum": "Kurtuba yakınlarındaki Medînetü'z-Zehrâ (GAS III, 323). Tarih GAS'ta belirtilmiyor.",
+  "vefat": "Büyük ihtimalle 400/1009 (GAS III, 324). Yeri GAS'ta belirtilmiyor.",
+  "sehirler": ["Kurtuba"],
+  "cografya_ve_rota": {
+    "dogum_yeri": { "sehir": "Kurtuba", "bolge": "Endülüs", "gas": "GAS III, 323", "not": "Kurtuba yakınlarındaki Medînetü'z-Zehrâ'da doğdu." },
+    "olum_yeri": { "sehir": "", "bolge": "", "gas": "GAS III, 324", "not": "GAS'ta açıkça belirtilmiyor." },
+    "faaliyet_merkezleri": [
+      { "sehir": "Kurtuba", "bolge": "Endülüs", "rol": "Mesleme el-Mecrîtî'nin öğrencisi; ailesi Endülüs saltanatının hizmetinde", "donem": "4./10. yüzyıl", "gas": "GAS III, 323; V, 335" }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": ["Tıp", "Cerrahi", "Farmakoloji"],
+  "epigraf_ozet": "Ebü'l-Kâsım ez-Zehrâvî (ö. muhtemelen 400/1009), Kurtuba yakınlarındaki Medînetü'z-Zehrâ'da doğmuş Endülüslü hekimdir. Tıbbın her alanını kapsayan et-Tasrîf'inin cerrahiye ayrılmış otuzuncu kitabı, 12. yüzyılda Cremonalı Gerhard'ın Latince tercümesiyle onu Batı'da büyük bir cerrah olarak ünlendirmiştir. Sezgin'e göre çağdaşları ve sonraki Arap kuşakları arasında aynı şöhrete sahip değildi (GAS III, 323–325).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik GAS külliyatına dayanır. Ana madde GAS III, 323–325 sonraki başlığa (el-ʿAbbâs b. Hâlid) kadar okunmuştur. GAS III, 168–169; V, 335, 414, 428–429 atıfları ile III ve V dizinleri kontrol edildi. Bütün ciltler 'ez-Zehrâvî' ve 'Halef b. ʿAbbâs' yazımlarıyla tarandı. Sezgin'in cerrahi değerlendirmesi Neuburger ve Hirschberg'den aktarılmıştır; bu yargılar sahiplerine atfedilmiştir.",
+  "adas_uyarisi": [
+    { "id": "ebul-kasim-en-nehravi", "ad": "Ebü'l-Kâsım en-Nehrâvî", "not": "K. el-Filâha'nın müellifi. H. Pérès onu ez-Zehrâvî ile özdeşleştirmiş, bu teşhis uzun süre kabul görmüş; B. Attié ise teşhisin kuşkulu olduğunu ve en-Nehrâvî'nin tanınmayan ayrı bir müellif olduğunu ileri sürmüştür.", "gas": "GAS V, 428–429" }
+  ],
+  "one_cikan_katkilar": [
+    { "baslik": "Tıbbın bütün alanlarını kapsayan et-Tasrîf", "deger": "30 makale, 37 Arapça yazma", "ozet": "Kapsamlı tıp eseri; otuzuncu kitabı cerrahiye ayrılmıştır.", "gas": "GAS III, 324–325" },
+    { "baslik": "Batı cerrahisine etki", "deger": "Cremonalı Gerhard'ın tercümesi; Guy de Chauliac'ta 200 iktibas", "ozet": "Latince tercümeyle Batı'da büyük bir cerrah olarak ün kazanmıştır.", "gas": "GAS III, 324" },
+    { "baslik": "el-ʿAmel bi'l-yed", "deger": "Spink–Lewis neşri ve İngilizce tercümesi, 1973", "ozet": "et-Tasrîf'in cerrahi ve aletler bölümü.", "gas": "GAS V, 414" }
+  ],
+  "biyografi": [
+    "Ebü'l-Kâsım Halef b. ʿAbbâs ez-Zehrâvî, Kurtuba yakınlarındaki Medînetü'z-Zehrâ'da doğmuştur ve Endülüs'te saltanatın hizmetinde bulunmuş bir aileden gelir. Sezgin'e göre hayatı hakkında neredeyse hiçbir şey bilinmez; ölüm tarihi de tam olarak tespit edilemez (GAS III, 323–324). Mesleme b. Ahmed el-Mecrîtî'nin çok sayıdaki öğrencisi arasında İbnü's-Semh ve İbnü's-Saffâr ile birlikte anılır (GAS V, 335).",
+    "Kronoloji uzun süre bir yanlış anlamaya dayanmıştır. P. de Gayangos'un bir yanlış okuması yüzünden ez-Zehrâvî'nin İbn Hazm (ö. 456/1064) ile çağdaş olduğu sanılmıştır. Sezgin, Gayangos'un el-Makkarî'nin Nefhu't-tîb'deki (II, 119) bir naklinde İbn Hazm'ın 'onu idrak ettik ve gördük' ifadesine dayandığını, oysa sözün ez-Zehrâvî ile değil onun eseriyle ilgili olduğunu belirtir. Sezgin'e göre ez-Zehrâvî büyük ihtimalle İbn Hazm'dan önceki kuşağa aittir ve 400/1009 yılında ölmüştür (GAS III, 324 ve dipnot).",
+    "Biyografisinin klasik kaynakları el-Humeydî'nin Cezvetü'l-muktebis'i (195), İbn Beşküvâl'in es-Sıla'sı (I, 162), ed-Dabbî'nin Buğyetü'l-mültemis'i (I, 271–272) ve İbn Ebî Usaybiʿa'dır (II, 52) (GAS III, 324). İbn Ebî Usaybiʿa onu mükemmel bir hekim, ilaçlara vâkıf ve tedavide becerikli biri olarak över; fakat onu önemli bir cerrah olarak nitelemez (GAS III, 324)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin, ez-Zehrâvî'nin en meşhur Arap hekimleri arasında sayıldığını, fakat bu şöhretin Arap dünyasında değil Batı'da oluştuğunu vurgular. Ne Endülüs'teki çağdaşları ne de sonraki yüzyılların Arapları arasında meşhurdu. Kitabının 12. yüzyılda Cremonalı Gerhard tarafından Latinceye çevrilmesi ve yaygınlaşmasıyla Batı dünyasında büyük bir cerrah olarak ün kazandı (GAS III, 324). Batılı hekimler arasında Guy de Chauliac (ö. 1363) onu 200 yerde iktibas eder. Latince tıp literatüründe adı Albucasis, Abbucassa, Bulchasis, Bulcaris gibi bozulmuş biçimlerde geçer (GAS III, 324).",
+    "Cerrahlığına dair değerlendirmeyi Sezgin modern tıp tarihçilerinden aktarır. Neuburger'e göre ez-Zehrâvî cerrahide güçlü biçimde antiklere, özellikle Paulos'a dayanır; ancak çok sayıdaki şahsi müşahedesi ve konudan ayrılan eleştirel ilaveleri, cerrahi pratiğin içinde olduğunu gösterir (GAS III, 323–324). Sezgin başka bir yerde Paulos'un 4./10. yüzyıl Arap hekimleri arasında ez-Zehrâvî ile ʿAlî b. el-ʿAbbâs el-Mecûsî'den İbn Sînâ'ya kadar en önemli otoritelerden biri olduğunu belirtir (GAS III, 168–169). Hirschberg ise göz ameliyatlarına dair bölümü daha eleştirel değerlendirir (GAS III, 324)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Tıbbın bütün alanlarını kapsayan ansiklopedi",
+      "alt_baslik": "et-Tasrîf li-men ʿacize ʿani't-tasnîf",
+      "alan": "Tıp",
+      "metin": "ez-Zehrâvî'nin et-Tasrîf'i Sezgin'e göre tıbbın her alanını inceleyen kapsamlı bir eserdir ve 30 makaleden oluşur (GAS III, 324; V, 414). Eserin geniş bir yazma geleneği vardır: Sezgin İstanbul, Viyana, Leiden, Paris, Berlin, Gotha, Escurial, Chester Beatty, Vatikan, Oxford, Tübingen, Londra, Madrid, Rabat, Bankipore, Patna ve Kahire'de otuz yedi Arapça yazma kaydeder. Bunların bir kısmı eserin tamamını, bir kısmı yalnızca belirli makalelerini içerir (GAS III, 324–325). Yazmaların parçalı yapısı, eserin bölümlerinin ayrı ayrı da dolaştığını gösterir.",
+      "dayanak_turu": "Mevcut Yazma / Neşir / Latince Tercüme",
+      "dayanak": "37 Arapça yazma; Latince tercüme yazmaları ve baskıları; kısmi neşirler (GAS III, 324–325; V, 414).",
+      "onculler": "Antik hekimler, özellikle Paulos (GAS III, 168–169, 323–324).",
+      "ihtiyat_kaydi": "Sezgin eserin genel içeriğini makale makale tanıtmaz; yalnızca 22., 25., 29. ve 30. makalelere yazma ve neşir bağlamında değinir.",
+      "sonraki_etki": "Cremonalı Gerhard'ın Latince tercümesi Venedik 1497, Strassburg 1532 ve Basel 1541'de basılmış; L. Leclerc 1861'de Fransızcaya çevirmiştir (GAS III, 325).",
+      "gas": "GAS III, 323–325; V, 414"
+    },
+    {
+      "no": 2,
+      "baslik": "Cerrahiye ayrılmış otuzuncu kitap",
+      "alt_baslik": "el-ʿAmel bi'l-yed: cerrahi ve aletler",
+      "alan": "Cerrahi",
+      "metin": "et-Tasrîf'in 30. makalesi cerrahiye ayrılmıştır (GAS III, 324). Bu bölüm el-ʿAmel bi'l-yed adını taşır ve Sezgin'in ek kaydına göre M. S. Spink ve G. L. Lewis tarafından Arapça metniyle birlikte İngilizce tercümesi ve şerhiyle 'Albucasis on Surgery and Instruments' adıyla yayımlanmıştır (GAS V, 414). Escurial 876, Rabat Hamzavî 53 ve Leiden Or. 2540 nüshaları yalnızca bu cerrahi kısmı içerir (GAS III, 325). Neuburger'e göre ez-Zehrâvî bu alanda antiklere, özellikle Paulos'a dayanır; fakat şahsi müşahedeleri ve eleştirel ilaveleri onun cerrahi pratiğin içinde olduğunu gösterir (GAS III, 323–324).",
+      "dayanak_turu": "Mevcut Yazma / Neşir",
+      "dayanak": "Cerrahi kısmı içeren yazmalar ve Spink–Lewis neşri (GAS III, 325; V, 414).",
+      "onculler": "Paulos ve diğer antik hekimler (GAS III, 323–324).",
+      "ihtiyat_kaydi": "İbn Ebî Usaybiʿa onu önemli bir cerrah olarak nitelemez. Cerrah olarak şöhreti Latince tercümeye dayanır (GAS III, 324).",
+      "sonraki_etki": "Latince tercümesiyle Batı'da büyük bir cerrah olarak ün kazanmış; Guy de Chauliac onu 200 yerde iktibas etmiştir (GAS III, 324). Fröhlich harp cerrahisi, Niel diş cerrahisi açısından incelemiştir (GAS III, 324).",
+      "gas": "GAS III, 323–325; V, 414"
+    },
+    {
+      "no": 3,
+      "baslik": "Göz ameliyatları",
+      "alt_baslik": "Cerrahi kısma eklenmiş oftalmoloji",
+      "alan": "Oftalmoloji / Cerrahi",
+      "metin": "Hirschberg'e göre et-Tasrîf'in cerrahi kısmı 'organik olarak eklenmiş' göz ameliyatlarını içerir (GAS III, 324). Hirschberg bu bölümü eleştirel değerlendirir: ez-Zehrâvî'nin göz ameliyatlarına dair açıklaması kısa ve basittir; [[ali-b-isa-el-kehhal|ʿAlî b. ʿÎsâ el-Kehhâl]] ya da Ammâr'ın klasik ders kitaplarından daha iyi değil, daha az doğrudur. Hirschberg ayrıca ez-Zehrâvî'nin bu ameliyatlarda çok fazla şahsi tecrübesi olduğuna dair hiçbir emare bulunmadığını söyler (GAS III, 324).",
+      "dayanak_turu": "Mevcut Yazma / Modern İnceleme",
+      "dayanak": "Hirschberg, Handbuch II, 117–119 (GAS III, 324).",
+      "onculler": "Ammâr ve ʿAlî b. ʿÎsâ'nın göz hekimliği ders kitapları karşılaştırma ölçütüdür (GAS III, 324).",
+      "ihtiyat_kaydi": "Hirschberg'in yargısı olumsuzdur; Sezgin bunu aktarır ve kendi değerlendirmesini eklemez.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS III, 324"
+    },
+    {
+      "no": 4,
+      "baslik": "Böbrek ve mesane taşları",
+      "alt_baslik": "P. de Koning'in yayımladığı kısım",
+      "alan": "Tıp / Üroloji",
+      "metin": "et-Tasrîf'in Arapça metninin bir kısmı, P. de Koning'in böbrek ve mesane taşlarına dair metinleri topladığı Traité sur le calcul dans les reins et dans la vessie (Leiden 1896, s. 268 vd.) içinde yayımlanmıştır (GAS III, 325). Bu, eserde böbrek ve mesane taşlarını işleyen bir kısmın bulunduğunu gösterir.",
+      "dayanak_turu": "Neşir",
+      "dayanak": "P. de Koning neşri (GAS III, 325).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Kısmın içeriği ve hangi makalede bulunduğu GAS'ta belirtilmez.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS III, 325"
+    },
+    {
+      "no": 5,
+      "baslik": "Farmakoloji ve ilaç bilgisi",
+      "alt_baslik": "25. makale ve kimyevi tedavi",
+      "alan": "Farmakoloji",
+      "metin": "İbn Ebî Usaybiʿa ez-Zehrâvî'yi ilaçlara vâkıf bir hekim olarak över (GAS III, 324). et-Tasrîf'in 25. makalesinden seçme pasajlar S. Hamarneh ve G. Sonnedecker tarafından ez-Zehrâvî'ye farmasötik açıdan bakan monografide yayımlanmıştır (Leiden 1963, s. 81–97). Hamarneh ayrıca 10. yüzyıl Arap tıbbında kimyevi tedavinin zirvesini ez-Zehrâvî üzerinden incelemiştir (GAS III, 324–325).",
+      "dayanak_turu": "Neşir / Modern İnceleme",
+      "dayanak": "Hamarneh–Sonnedecker neşri ve Hamarneh'in makalesi (GAS III, 324–325).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Sezgin 25. makalenin içeriğini kendisi tanıtmaz; farmakolojik nitelik İbn Ebî Usaybiʿa'nın övgüsüne ve modern çalışmaların başlıklarına dayanır.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS III, 324–325"
+    },
+    {
+      "no": 6,
+      "baslik": "Bitkilerden parfüm üretimi",
+      "alt_baslik": "Nihâyetü'l-ereb'deki iktibas",
+      "alan": "Kimya / Botanik",
+      "metin": "Sezgin, en-Nüveyrî'nin Nihâyetü'l-ereb'inde (XII, 122 vd.) ez-Zehrâvî'nin bitkilerden parfüm üretilmesinden söz eden bir kitabının alıntılandığını bildirir (GAS V, 429). Bu kayıt, ez-Zehrâvî'nin bitkisel maddelerin işlenmesiyle de ilgilendiğini gösterir.",
+      "dayanak_turu": "İktibas",
+      "dayanak": "Nihâyetü'l-ereb XII, 122 vd. (GAS V, 429).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Alıntılanan kitabın adı ve kapsamı GAS'ta verilmez.",
+      "sonraki_etki": "en-Nüveyrî'nin ansiklopedisine alıntı yoluyla girmiştir (GAS V, 429).",
+      "gas": "GAS V, 429"
+    },
+    {
+      "no": 7,
+      "baslik": "Tarım kitabı nispeti",
+      "alt_baslik": "K. el-Filâha ve Ebü'l-Kâsım en-Nehrâvî sorunu",
+      "alan": "Tarım",
+      "metin": "Üç nüshası günümüze ulaşan K. el-Filâha'nın müellifi Ebü'l-Kâsım en-Nehrâvî, H. Pérès tarafından ez-Zehrâvî ile özdeşleştirilmiş ve bu teşhis genel olarak kabul edilmiştir. B. Attié ise teşhisin kuşkulu olduğunu ve en-Nehrâvî'nin tanınmayan bir müellif olduğunu ileri sürmüştür (GAS V, 428–429). Sezgin, buna karşı ez-Zehrâvî'nin bitkilerden parfüm üretimine dair bir kitabının Nihâyetü'l-ereb'de alıntılandığını kaydeder; bu, ez-Zehrâvî'nin bitkilerle ilgili yazdığını gösterir, fakat tarım kitabının nispetini tek başına kanıtlamaz (GAS V, 429).",
+      "dayanak_turu": "Mevcut Yazma (nispeti tartışmalı)",
+      "dayanak": "K. el-Filâha'nın üç nüshası; Pérès ve Attié'nin tartışması (GAS V, 428–429).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Nispet tartışmalıdır; bu madde katkıyı yalnızca tartışmanın kaydı olarak verir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 428–429"
+    }
+  ],
+  "kuramsal_kopus": [
+    { "konu": "Cerrahi", "oncul": "Paulos ve antik cerrahi", "katki": "Şahsi müşahedeler ve eleştirel ilavelerle et-Tasrîf'in 30. kitabı", "modern": "Latince tercümeyle Batı cerrahisinde otorite; Guy de Chauliac'ta 200 iktibas", "gas": "GAS III, 323–324" }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    { "hedef": "el-mecriti", "ad": "Mesleme b. Ahmed el-Mecrîtî", "tur": "Hoca", "kategori": "aile-ogrenci", "alan": "Matematik / Astronomi", "ozet": "ez-Zehrâvî, Mecrîtî'nin öğrencileri arasında sayılır.", "gas": "GAS V, 335" },
+    { "hedef": "ibnus-semh", "ad": "İbnü's-Semh", "tur": "Aynı hocanın öğrencisi", "kategori": "aile-ogrenci", "alan": "Matematik", "ozet": "Mecrîtî'nin öğrencileri listesinde birlikte anılırlar.", "gas": "GAS V, 335" },
+    { "hedef": "paulos", "ad": "Aiginalı Paulos", "tur": "Öncül", "kategori": "oncul", "alan": "Cerrahi", "ozet": "Cerrahide güçlü biçimde ona dayanır; Paulos 4./10. yüzyılda ez-Zehrâvî için en önemli otoritelerden biridir.", "gas": "GAS III, 168–169, 323–324" },
+    { "hedef": "ali-b-isa-el-kehhal", "ad": "ʿAlî b. ʿÎsâ el-Kehhâl", "tur": "Mukayese", "kategori": "islam-etki", "alan": "Oftalmoloji", "ozet": "Hirschberg, ez-Zehrâvî'nin göz ameliyatları açıklamasını onun ders kitabından daha az doğru bulur.", "gas": "GAS III, 324" },
+    { "hedef": "cremonali-gerhard", "ad": "Cremonalı Gerhard", "tur": "Mütercim", "kategori": "bati", "alan": "Latince tercüme", "ozet": "et-Tasrîf'i 12. yüzyılda Latinceye çevirmiştir.", "gas": "GAS III, 324–325" },
+    { "hedef": "guy-de-chauliac", "ad": "Guy de Chauliac", "tur": "Takipçi", "kategori": "bati", "alan": "Cerrahi", "ozet": "ez-Zehrâvî'yi 200 yerde iktibas eder.", "gas": "GAS III, 324" },
+    { "hedef": "en-nuveyri", "ad": "en-Nüveyrî", "tur": "Nakleden", "kategori": "islam-etki", "alan": "Ansiklopedi", "ozet": "Nihâyetü'l-ereb'de parfüm üretimine dair kitabından alıntı yapar.", "gas": "GAS V, 429" }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "et-Tasrîf li-men ʿacize ʿani't-tasnîf",
+      "alternatif_ad": "K. et-Tasrîf; son kitabı el-ʿAmel bi'l-yed",
+      "alan": "Tıp",
+      "statu": "Mevcut",
+      "ozet": "Tıbbın her alanını inceleyen 30 makalelik kapsamlı eser. 30. makale cerrahiye ayrılmış ve göz ameliyatlarını içerir.",
+      "nushalar": [
+        "İstanbul, Şehid Ali Paşa 2020 (800 vr., h. 942)",
+        "İstanbul, Şehid Ali Paşa 2093 (22. makale, vr. 55a–117a)",
+        "İstanbul, Hasan Hüsnü 1361 (488 vr. ve 455 vr., h. 1093; bkz. Fihr. maht. III/2, 48–49)",
+        "İstanbul, Ali Emîrî 2845 (son 3 makale, h. 11. yy.; bkz. Fihr. maht. III/2, 50)",
+        "İstanbul, Topkapı Sarayı, Ahmet III 1990 (bir kısım, 171 vr.)",
+        "İstanbul, Veliyüddin 2491 (son 3 makale, 228 vr., h. 669)",
+        "İstanbul, Beşir Ağa 502 (580 vr., h. 902)",
+        "İstanbul, Beşir Ağa 503 (736 vr., h. 1105)",
+        "İstanbul, Vehbi 1442 (bir kısım)",
+        "Viyana 1458 (I. cilt, 114 vr.)",
+        "Viyana 1459 (bir kısım, h. 1027)",
+        "Leiden, Or. 2540 (cerrahi kısmı, 146 vr., h. 6. yy.; bkz. Voorh. 376)",
+        "Paris 2953 (son kısım, 112 vr., h. 8. yy.)",
+        "Paris 5772 (16.–23. makale, 181 vr., h. 860)",
+        "Paris 6208 (bir kısım, 58 vr., h. 9. yy.)",
+        "Paris 6824 (bkz. Vajda 455)",
+        "Berlin 6254 (bir kısım, son makale, 240 vr., y. h. 900)",
+        "Berlin, M. Or. qu. 783",
+        "Gotha 1989 (fragman, 22 vr.)",
+        "Escurial 876 (30. makale, 111 vr.)",
+        "Chester Beatty 3172 (bir kısım, 278 vr., h. 7. yy.)",
+        "Chester Beatty 4009 (241 vr., h. 10. yy.)",
+        "Chester Beatty 4932 (265 vr., h. 11. yy.)",
+        "Vatikan, Borg. 131 (fragman, 38 vr., h. 8. yy.; bkz. della Vida, s. 259)",
+        "Oxford, Bodl. Hunt. 156 (11. makaleden itibaren, 172 vr., h. 870; bkz. Uri, s. 134, No. 561)",
+        "Oxford, Bodl. Marsh 54 (bir kısım, 133 vr., h. 760; bkz. Uri, s. 146, No. 634)",
+        "Tübingen 782",
+        "Londra, British Museum, Add. 19619",
+        "Madrid, Bibl. Nac. 126 (bir kısım, 254 vr., h. 985; fotoğrafı Kahire'de)",
+        "Rabat 449 bis (29. makale, 18 vr., h. 1264; bkz. Provençal Nr. 479)",
+        "Rabat 635 D (2 makale, vr. 1–107; bkz. Kat. II, No. 2647)",
+        "Rabat, Hamzavî 53 (30. makale, h. 790)",
+        "Rabat, Celevî 21 (h. 616)",
+        "Rabat, Yûsufiyye 404 (I. cilt, h. 863)",
+        "Bankipore IV, 28, No. 16 (494 vr., h. 1121)",
+        "Patna, Hudâbahş 2146 (II. cilt, 248 vr., h. 584; bkz. Fihr. maht. III/2, 49–50)",
+        "Kahire, Teymûr, tıbb 137 (1.–15. makale; bkz. Kahire Suppl. I, 161; RIMA V, 302)"
+      ],
+      "nesir_tercume": "Latince tercüme: Cremonalı Gerhard; yazmaları Floransa, Plut. 73, 25 ve Bamberg 53, 15; baskıları Venedik 1497, Strassburg 1532, Basel 1541. Fransızca tercüme: L. Leclerc, La Chirurgie d'Albucasis, Paris 1861. Kısmi neşirler: P. de Koning, Traité sur le calcul dans les reins et dans la vessie, Leiden 1896, s. 268 vd.; 25. makaleden seçmeler, S. Hamarneh ve G. Sonnedecker, A Pharmaceutical View of Abulcasis, Leiden 1963, s. 81–97; el-ʿAmel bi'l-yed (30. makale) neşri ve İngilizce tercümesi: M. S. Spink ve G. L. Lewis, Albucasis on Surgery and Instruments, Londra 1973.",
+      "gas": "GAS III, 324–325; V, 414"
+    },
+    {
+      "no": 2,
+      "ad": "Bitkilerden parfüm üretimine dair kitap",
+      "alternatif_ad": "Adı GAS'ta verilmiyor",
+      "alan": "Kimya / Botanik",
+      "statu": "İktibas",
+      "ozet": "en-Nüveyrî'nin Nihâyetü'l-ereb'inde alıntılanır.",
+      "nushalar": [],
+      "nesir_tercume": "İktibas: Nihâyetü'l-ereb XII, 122 vd.",
+      "gas": "GAS V, 429"
+    },
+    {
+      "no": 3,
+      "ad": "K. el-Filâha",
+      "alternatif_ad": "Ebü'l-Kâsım en-Nehrâvî'nin tarım kitabı",
+      "alan": "Tarım",
+      "statu": "Şüpheli",
+      "ozet": "Üç nüshası ulaşan tarım kitabı. Pérès'in ez-Zehrâvî teşhisi Attié tarafından kuşkulu bulunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "Nüshaların yerleri bu pasajda verilmez. Tartışma: Millás Vallicrosa, Andalus 20/1955/98; G. S. Colin, EI² II, 901; B. Attié, Hespéris-Tamuda 10/1969/261.",
+      "gas": "GAS V, 428–429"
+    }
+  ],
+  "nusha_dagilimi": [
+    { "sehir": "İstanbul", "ulke": "Türkiye", "sayi": 9, "kutuphaneler": "Şehid Ali Paşa (2), Hasan Hüsnü, Ali Emîrî, Topkapı Ahmet III, Veliyüddin, Beşir Ağa (2), Vehbi" },
+    { "sehir": "Rabat", "ulke": "Fas", "sayi": 5, "kutuphaneler": "Genel Kütüphane (2), Hamzavî, Celevî, Yûsufiyye" },
+    { "sehir": "Paris", "ulke": "Fransa", "sayi": 4, "kutuphaneler": "Bibliothèque Nationale" },
+    { "sehir": "Chester Beatty koleksiyonu", "ulke": "GAS'ta belirtilmiyor", "sayi": 3, "kutuphaneler": "Chester Beatty" },
+    { "sehir": "Viyana", "ulke": "Avusturya", "sayi": 2, "kutuphaneler": "Viyana" },
+    { "sehir": "Berlin", "ulke": "Almanya", "sayi": 2, "kutuphaneler": "Berlin" },
+    { "sehir": "Oxford", "ulke": "Birleşik Krallık", "sayi": 2, "kutuphaneler": "Bodleian" },
+    { "sehir": "Leiden", "ulke": "Hollanda", "sayi": 1, "kutuphaneler": "Leiden" },
+    { "sehir": "Gotha", "ulke": "Almanya", "sayi": 1, "kutuphaneler": "Gotha" },
+    { "sehir": "Tübingen", "ulke": "Almanya", "sayi": 1, "kutuphaneler": "Tübingen" },
+    { "sehir": "Escurial", "ulke": "İspanya", "sayi": 1, "kutuphaneler": "Escurial" },
+    { "sehir": "Madrid", "ulke": "İspanya", "sayi": 1, "kutuphaneler": "Biblioteca Nacional" },
+    { "sehir": "Vatikan", "ulke": "Vatikan", "sayi": 1, "kutuphaneler": "Borgiana" },
+    { "sehir": "Londra", "ulke": "Birleşik Krallık", "sayi": 1, "kutuphaneler": "British Museum" },
+    { "sehir": "Bankipore", "ulke": "Hindistan", "sayi": 1, "kutuphaneler": "Bankipore" },
+    { "sehir": "Patna", "ulke": "Hindistan", "sayi": 1, "kutuphaneler": "Hudâbahş" },
+    { "sehir": "Kahire", "ulke": "Mısır", "sayi": 1, "kutuphaneler": "Teymûr" }
+  ],
+  "kaynakca": {
+    "klasik": [
+      { "eser": "el-Humeydî, Cezvetü'l-muktebis", "nitelik": "Biyografi", "bilgi": "195", "gas": "GAS III, 324" },
+      { "eser": "İbn Beşküvâl, es-Sıla", "nitelik": "Biyografi", "bilgi": "I, 162", "gas": "GAS III, 324" },
+      { "eser": "ed-Dabbî, Buğyetü'l-mültemis", "nitelik": "Biyografi", "bilgi": "I, 271–272", "gas": "GAS III, 324" },
+      { "eser": "İbn Ebî Usaybiʿa, ʿUyûnü'l-enbâ", "nitelik": "Biyografi", "bilgi": "II, 52", "gas": "GAS III, 324" },
+      { "eser": "el-Makkarî, Nefhu't-tîb", "nitelik": "Tarih", "bilgi": "II, 119; İbn Hazm'ın sözü", "gas": "GAS III, 324, dipnot" },
+      { "eser": "en-Nüveyrî, Nihâyetü'l-ereb", "nitelik": "Ansiklopedi", "bilgi": "XII, 122 vd.", "gas": "GAS V, 429" }
+    ],
+    "nesir_tercume": [
+      { "eser": "Latince tercüme, Cremonalı Gerhard", "dil": "Latince", "bilgi": "Venedik 1497, Strassburg 1532, Basel 1541", "gas": "GAS III, 325" },
+      { "eser": "L. Leclerc, La Chirurgie d'Albucasis", "dil": "Fransızca", "bilgi": "Paris 1861", "gas": "GAS III, 324–325" },
+      { "eser": "P. de Koning, Traité sur le calcul dans les reins et dans la vessie", "dil": "Arapça/Fransızca", "bilgi": "Leiden 1896", "gas": "GAS III, 325" },
+      { "eser": "S. Hamarneh ve G. Sonnedecker, A Pharmaceutical View of Abulcasis", "dil": "Arapça/İngilizce", "bilgi": "Leiden 1963", "gas": "GAS III, 324–325" },
+      { "eser": "M. S. Spink ve G. L. Lewis, Albucasis on Surgery and Instruments", "dil": "Arapça/İngilizce", "bilgi": "Londra 1973", "gas": "GAS V, 414" }
+    ],
+    "incelemeler": [
+      { "eser": "H. Fröhlich, Abu l-Kasim als Kriegschirurg", "nitelik": "Makale", "konu": "Harp cerrahisi; Archiv f. klin. Chirurgie 30/1884", "gas": "GAS III, 324" },
+      { "eser": "E. Cordonnier, Sur le Liber servitoris d'Aboulcasis", "nitelik": "Makale", "konu": "Janus 9/1904", "gas": "GAS III, 324" },
+      { "eser": "R. Valensi, Un chirurgien arabe, Aboulcasis", "nitelik": "Monografi", "konu": "Montpellier 1908", "gas": "GAS III, 324" },
+      { "eser": "Ch. Niel, La Chirurgie dentaire d'Aboulcasis", "nitelik": "Makale", "konu": "Diş cerrahisi; Revue de Stomatologie 18/1911", "gas": "GAS III, 324" },
+      { "eser": "K. Sudhoff, Beiträge zur Geschichte der Chirurgie im Mittelalter II", "nitelik": "Monografi", "konu": "Leipzig 1918, s. 16–84", "gas": "GAS III, 324" },
+      { "eser": "M. Subhi Abû Ganîma, Abu l-Kasim, ein Forscher der arabischen Medizin", "nitelik": "Doktora tezi", "konu": "Berlin 1929", "gas": "GAS III, 324" },
+      { "eser": "H. P. J. Renaud, Abulcasis, Avicenne et les grands médecins arabes ont-ils connu la syphilis?", "nitelik": "Makale", "konu": "Bull. Soc. Franç. hist. méd. 28/1934", "gas": "GAS III, 324–325" },
+      { "eser": "S. Hamarneh, Climax of Chemical Therapy in 10th Century Arabic Medicine", "nitelik": "Makale", "konu": "Islam 38/1963", "gas": "GAS III, 325" },
+      { "eser": "Hirschberg, Handbuch der ges. Augenheilkunde", "nitelik": "Monografi", "konu": "II, 117–119; göz ameliyatları", "gas": "GAS III, 324" }
+    ],
+    "kataloglar": [
+      { "eser": "Fihr. maht. III/2; Voorhoeve; Vajda; della Vida; Uri; Provençal; Rabat Kat. II; Kahire Suppl. I; RIMA V", "nitelik": "Yazma Katalogları", "kapsam": "et-Tasrîf yazmaları", "gas": "GAS III, 324–325" }
+    ],
+    "genel_tarihler": [
+      { "eser": "Wüstenfeld, Ärzte", "nitelik": "Tıp Tarihi", "kapsam": "No. 147", "gas": "GAS III, 324" },
+      { "eser": "Leclerc, Médecine arabe", "nitelik": "Tıp Tarihi", "kapsam": "437–457", "gas": "GAS III, 324" },
+      { "eser": "Gurlt, Geschichte der Chirurgie", "nitelik": "Tıp Tarihi", "kapsam": "I, 620–649", "gas": "GAS III, 324" },
+      { "eser": "Neuburger, Geschichte der Medizin", "nitelik": "Tıp Tarihi", "kapsam": "II, 178", "gas": "GAS III, 324" },
+      { "eser": "Sarton, Introduction", "nitelik": "Bilim Tarihi", "kapsam": "I, 681–682", "gas": "GAS III, 324" },
+      { "eser": "Choulant; Brockelmann I, 239; Campbell I, 85–90; Ziriklî II, 358; Schipperges, Assimilation 95–96", "nitelik": "Bibliyografya", "kapsam": "Genel kayıtlar", "gas": "GAS III, 324–325" }
+    ]
+  },
+  "tenkitler": [
+    { "baslik": "İbn Hazm ile çağdaşlık yanılgısı", "tur": "Kaynak Tenkidi", "ozet": "Gayangos, el-Makkarî'deki İbn Hazm sözünü ez-Zehrâvî'ye uygulayarak onları çağdaş saymıştır. Sezgin'e göre söz ez-Zehrâvî'nin eseriyle ilgilidir ve ez-Zehrâvî İbn Hazm'dan önceki kuşaktandır.", "gas": "GAS III, 324, dipnot" },
+    { "baslik": "Cerrahlık şöhretinin kaynağı", "tur": "Kaynak Tenkidi", "ozet": "İbn Ebî Usaybiʿa onu cerrah olarak nitelemez; şöhreti Latince tercümeye dayanır. Hirschberg göz ameliyatları bölümünde şahsi tecrübe izi görmez.", "gas": "GAS III, 324" },
+    { "baslik": "K. el-Filâha nispeti", "tur": "Nispet Tashihi", "ozet": "Pérès'in teşhisi Attié tarafından kuşkulu bulunmuştur; eser şüpheli statüsüyle kaydedildi.", "gas": "GAS V, 428–429" }
+  ],
+  "gas_dizin": [
+    { "gas": "GAS III, 323–325", "bolum": "Tıp", "icerik": "Ana madde, kaynakça ve et-Tasrîf yazmaları" },
+    { "gas": "GAS III, 168–169", "bolum": "Tıp, Paulos", "icerik": "Paulos'un ez-Zehrâvî için otoritesi" },
+    { "gas": "GAS V, 335", "bolum": "Matematik, el-Mecrîtî", "icerik": "Mecrîtî'nin öğrencisi" },
+    { "gas": "GAS V, 414", "bolum": "Ekler", "icerik": "el-ʿAmel bi'l-yed neşri" },
+    { "gas": "GAS V, 428–429", "bolum": "Ekler", "icerik": "K. el-Filâha nispeti; parfüm kitabı" }
+  ],
+  "cilt_matrisi": [
+    { "cilt": 1, "konu": "İslami İlimler", "durum": "yok", "ozet": "" },
+    { "cilt": 2, "konu": "Şiir", "durum": "yok", "ozet": "" },
+    { "cilt": 3, "konu": "Tıp & Zooloji", "durum": "ana", "ozet": "Ana madde s. 323–325; s. 168–169." },
+    { "cilt": 4, "konu": "Simya & Kimya", "durum": "yok", "ozet": "" },
+    { "cilt": 5, "konu": "Matematik", "durum": "var", "ozet": "Mecrîtî'nin öğrencisi (s. 335); ekler (s. 414, 428–429)." },
+    { "cilt": 6, "konu": "Astronomi", "durum": "yok", "ozet": "" },
+    { "cilt": 7, "konu": "Astroloji & Met.", "durum": "yok", "ozet": "" },
+    { "cilt": 8, "konu": "Sözlükbilim", "durum": "yok", "ozet": "" },
+    { "cilt": 9, "konu": "Dilbilgisi", "durum": "yok", "ozet": "" },
+    { "cilt": 10, "konu": "Mat. Coğrafya I", "durum": "yok", "ozet": "" },
+    { "cilt": 11, "konu": "Mat. Coğrafya II", "durum": "yok", "ozet": "" },
+    { "cilt": 12, "konu": "Haritalar", "durum": "yok", "ozet": "" },
+    { "cilt": 13, "konu": "Coğrafya Müellif.", "durum": "yok", "ozet": "" },
+    { "cilt": 14, "konu": "Beşeri Coğ. I", "durum": "yok", "ozet": "" },
+    { "cilt": 15, "konu": "Beşeri Coğ. II", "durum": "yok", "ozet": "" },
+    { "cilt": 16, "konu": "Edebiyat I", "durum": "yok", "ozet": "" },
+    { "cilt": 17, "konu": "Edebiyat II", "durum": "yok", "ozet": "" }
+  ]
+}

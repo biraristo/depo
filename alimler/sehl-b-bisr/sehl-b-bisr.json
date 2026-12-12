@@ -1,0 +1,1134 @@
+{
+  "id": "sehl-b-bisr",
+  "ad_kisa": "Sehl b. Bişr",
+  "ad_tam": "Ebû ʿOsmân Sehl b. Bişr b. Habîb b. Hâniʾ el-İsrâʾîlî el-Yahûdî",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": [
+    "el-İsrâʾîlî",
+    "el-Yahûdî"
+  ],
+  "bati_adlari": [
+    "Zahel",
+    "Zahel Benbriz",
+    "Sahl ibn Bishr"
+  ],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "doga-mat",
+  "donem": "3./9. yüzyılın ilk yarısı; el-Meʾmûn dönemi",
+  "yuzyil_hicri": 3,
+  "dogum": "GAS'ta açıkça belirtilmiyor.",
+  "vefat": "GAS'ta açıkça belirtilmiyor. 3./9. yüzyılın ilk yarısında faaliyet göstermiştir (GAS VII, 125).",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "",
+      "bolge": "",
+      "gas": "GAS V, 245",
+      "not": "GAS'ta açıkça belirtilmiyor."
+    },
+    "olum_yeri": {
+      "sehir": "",
+      "bolge": "",
+      "gas": "GAS V, 245",
+      "not": "GAS'ta açıkça belirtilmiyor."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "",
+        "bolge": "Horasan",
+        "rol": "Tâhir b. el-Hüseyn ve el-Hasen b. Sehl'in hizmetinde; K. el-ʿAşir'in Horasan'da yazıldığı bildirilir",
+        "donem": "3./9. yüzyılın ilk yarısı",
+        "gas": "GAS V, 245; VII, 128"
+      }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Astroloji",
+    "Astronomi",
+    "Matematik",
+    "Astrometeoroloji"
+  ],
+  "epigraf_ozet": "Sehl b. Bişr, Sezgin'in Arapça yazan en verimli astrologlardan biri saydığı, el-Meʾmûn'un vezirleri Tâhir b. el-Hüseyn ve el-Hasen b. Sehl'in hizmetinde bulunmuş Yahudi astrolog ve matematikçidir. Mâşâʾallâh ile Dorotheos'u esas alan eserleri Latin Batı'da 'Zahel' adıyla tanınmış; Introductorium'u, Tehâvîl'i ve zaman kitabı Latinceye çevrilmiştir (GAS V, 245; VI, 40; VII, 125–128, 325).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik GAS külliyatına dayanır. Ana maddeler GAS V, 245 (matematik) ve GAS VII, 125–128 (astroloji) ile VII, 325'teki astrometeoroloji kaydı sonraki başlığa kadar okunmuştur. GAS VI, 40, 67, 51 (pasaj) ve VII, 14, 36, 37, 38, 40, 54, 64, 81, 107, 109, 112, 180, 393'teki atıflar ile V ve VII dizinleri kontrol edildi. Bütün ciltler 'Sehl b. Bişr' yazımıyla tarandı. Eser numaraları GAS VII'deki sırayı izler; İbnü'n-Nedîm'in yalnızca başlığını verdiği eserler ve aslı teşhis edilemeyen Latince metinler ayrı kayıt olarak eklenmiştir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Latin Batı'da 'Zahel'",
+      "deger": "Introductorium, 50 Precepta, Liber temporum, Tehâvîl",
+      "ozet": "Eserleri Latinceye çevrilmiş, Tehâvîl'i 12. yüzyılda Hermannus Dalmata tercüme etmiştir.",
+      "gas": "GAS VI, 40; VII, 125–126"
+    },
+    {
+      "baslik": "Dorotheos geleneğinin aktarıcısı",
+      "deger": "Stegemann'ın tezi",
+      "ozet": "Astroloji terimlerine dair bölümünün büyük ölçüde Sidonlu Dorotheos'a dayandığı gösterilmiştir.",
+      "gas": "GAS VII, 36, 125–126"
+    },
+    {
+      "baslik": "Kapsayıcı mundane astroloji ve astrometeoroloji",
+      "deger": "K. Tehâvîlü's-sinîn",
+      "ozet": "Seleflerinin dağınıklığını gidermek için yazdığı, yağmur ve rüzgâr bölümleri içeren kapsamlı eser.",
+      "gas": "GAS VII, 127, 325"
+    }
+  ],
+  "biyografi": [
+    "Ebû ʿOsmân Sehl b. Bişr b. (Habîb b.) Hâniʾ el-Yahûdî, Sezgin'e göre astronom, astrolog ve matematikçidir. el-Meʾmûn'un vezirleri Tâhir b. el-Hüseyn el-Aʿver (ö. 207/822) ile el-Hasen b. Sehl'in (ö. 235/850) hizmetinde bulunmuştur (GAS V, 245). GAS VII'de adı Ebû ʿOsmân Sehl b. Bişr b. Habîb b. Hâniʾ el-İsrâʾîlî el-Yehûdî biçiminde geçer ve 3./9. yüzyılın ilk yarısında faaliyet gösterdiği belirtilir (GAS VII, 125). Doğum ve ölüm tarihleri ile doğum yeri GAS'ta verilmez.",
+    "Biyografisinin klasik kaynakları İbnü'n-Nedîm'in el-Fihrist'i (s. 274) ve Sâʿid el-Endelüsî'nin Tabakâtü'l-ümem'idir (s. 88) (GAS V, 245; VII, 125). İbnü'n-Nedîm'in eser listesinde yer alan K. el-ʿAşir'in Horasan'da kaleme alındığı bildirilir (GAS VII, 128). Bu kayıt, Tâhirîlerin hizmetiyle birlikte düşünüldüğünde onun bir dönem Horasan'da çalıştığını düşündürür; GAS bunu ayrıca açıklamaz. Hurrezâd b. Dârşâd el-Hâsib'in Sehl b. Bişr'in uşağı (hizmetkârı) olduğu ve bu nedenle 3./9. yüzyılın ilk yarısında faaliyet gösterdiği kaydedilir (GAS VII, 128)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin, Sehl b. Bişr'i Arapça yazan en verimli astrologlardan biri olarak niteler (GAS VII, 325). Astroloji eserlerinde ağırlıklı olarak [[masaallah|Mâşâʾallâh]] ve Sidonlu Dorotheos'u esas alır; Latin Batı'da bu eserlerle Zahel ya da Zahel Benbriz adıyla tanınmıştır (GAS VII, 125). Sezgin, Dorotheos'un Arap astrolojisindeki öneminin Stegemann'ın araştırmalarıyla bilindiğini belirtir ve Sehl'i, Mâşâʾallâh, Ebû ʿAlî el-Hayyât, ʿÖmer b. el-Ferruhân, el-Kasrânî ve el-Kindî ile birlikte Batlamyus'un yanında Dorotheos'u da esas alan 2./8. ve 3./9. yüzyıl büyük astrologları arasında sayar (GAS VII, 36).",
+    "Eserleri doğum astrolojisinden başlangıçlara, zamanlardan soru astrolojisine, tutulmalardan dünya olaylarına ve hava tahminine kadar astrolojinin bütün kollarını kapsar (GAS VII, 125–128, 325). Sezgin özellikle K. el-Mevâlîd'in kuramsal içeriğinin az olduğunu, buna karşılık pek çok eski otoriteyi alıntıladığını vurgular (GAS VII, 126). Bu alıntılar, Mâşâʾallâh, Dorotheos ve diğer astrologların kayıp eserlerinin izini sürmek için Sezgin'in sık başvurduğu bir kaynak olmuştur (GAS VII, 36, 54, 64, 81, 109, 112). Matematik ve astronomi alanında ise İbnü'n-Nedîm'in kaydettiği K. el-Heyʾe ve ʿilmi'l-hisâb ile bilinir (GAS V, 245).",
+    "Etkisi hem İslam dünyasında hem Latin Batı'da izlenebilir. K. el-Mevâlîd'i Nasîrüddîn et-Tûsî'nin Sefînetü'l-ahkâm'ının kaynakları arasındadır (GAS VII, 126); es-Siczî K. ed-Delâʾil'inde ona gönderme yapar (GAS VII, 180); el-Fârisî Zîc'inde onu seleflerinden biri olarak anar (GAS VI, 67). Sehl'in eserleri 11. yüzyıldan itibaren kısmen İbraniceden Latinceye çevrilen önemli astrologların eserleri arasındadır (GAS VII, 14). Tehâvîl'ini 12. yüzyılın ilk yarısında Hermannus Dalmata tercüme etmiştir (GAS VI, 40)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Astroloji terminolojisini düzenleyen giriş kitabı",
+      "alt_baslik": "Introductorium / Nevâdirü'l-kazâ",
+      "alan": "Astroloji",
+      "metin": "Sehl'in yazmalarda farklı başlıklarla geçen bir astrolojik yıldız falı kitabı iki bölümden oluşur. Stegemann'ın aktardığına göre birinci bölüm genel bir giriştir; ikinci bölüm Ay'ın ve iki gezegenin on iki burçtaki konumuna göre yanıtlanan soruları ele alır; bunu mektuplar ve elçiler hakkında ek niteliğinde dört bölüm izler (GAS VII, 125). Leipzig 799 yazmasının vr. 5a–9a arasındaki kısmı astroloji terimlerini, özellikle gezegenlerin ufka, ekliptiğe ve birbirine göre konum ve hareketleriyle ilgili kavramları, numaralandırılmış on altı kısa bölümde açıklar (GAS VII, 126, dipnot). Stegemann bu kısmı Arapça metin, Almanca çevirisi, 1493 Venedik baskısındaki Latince tercüme ve Vatikan 1056'daki 14. yüzyıl Bizans-Yunanca tercümesiyle karşılaştırmıştır (GAS VII, 126, dipnot).",
+      "dayanak_turu": "Mevcut Yazma / Latince Tercüme / Modern İnceleme",
+      "dayanak": "19 Arapça yazma; Introductorium ve 50 Precepta Latince tercümeleri; Stegemann, Dorotheos von Sidon und das sogenannte Introductorium des Sahl ibn Bišr, Prag 1942 (GAS VII, 125–126).",
+      "onculler": "Stegemann'ın tezi, terminolojik bölümün tamamının ya da büyük kısmının Sidonlu Dorotheos'a dayandığıdır. Sehl kitapta Hermes, Dorotheos, Ptolemaios, Theophil ve [[masaallah|Mâşâʾallâh]]'ı alıntılar (GAS VII, 126).",
+      "ihtiyat_kaydi": "Yazmalarda başlık farklı biçimlerde geçer; bazılarında ana başlık ikinci bölümün başlığıyla aynıdır. Cambridge yazmasının bu esere ait olduğu yalnızca bir ihtimaldir (GAS VII, 125).",
+      "sonraki_etki": "Latinceye Introductorium ve 50 Precepta adlarıyla çevrilmiş, 1493'te Venedik'te basılmış ve 14. yüzyılda Bizans-Yunancasına aktarılmıştır (GAS VII, 126).",
+      "gas": "GAS VII, 125–126"
+    },
+    {
+      "no": 2,
+      "baslik": "Dekan listesi ve dekan betimlemeleri",
+      "alt_baslik": "Leopold von Österreich'a kaynaklık",
+      "alan": "Astroloji",
+      "metin": "Introductorium bir dekan listesi de içerir. Buradaki dekan betimlemeleri Leopold von Österreich'ın Compilatio de astrorum scientia adlı eserinde büyük ölçüde esas alınmıştır (GAS VII, 126). V. Gundel, Latince tercümeye dayanarak dekan simgeleri bölümünü Almancaya aktarmıştır (GAS VII, 126).",
+      "dayanak_turu": "Latince Tercüme / Modern İnceleme",
+      "dayanak": "V. Gundel, Dekane und Dekansternbilder, s. 90–91, 366–367 (GAS VII, 126).",
+      "onculler": "Hermes, Dorotheos, Ptolemaios, Theophil ve Mâşâʾallâh'ın alıntılandığı kitabın genel kaynak çevresi (GAS VII, 126).",
+      "ihtiyat_kaydi": "GAS dekan listesinin içeriğini aktarmaz.",
+      "sonraki_etki": "Leopold von Österreich'ın Compilatio de astrorum scientia'sına kaynaklık etmiştir (GAS VII, 126).",
+      "gas": "GAS VII, 126"
+    },
+    {
+      "no": 3,
+      "baslik": "Doğum astrolojisi ve eski otoritelerin korunması",
+      "alt_baslik": "K. el-Mevâlîd",
+      "alan": "Astroloji",
+      "metin": "K. el-Mevâlîd doğum astrolojisine dairdir ve Sezgin'e göre kuramsal içeriği azdır. Müellif Mâşâʾallâh'ı on bir yerde, Theophil'i yaklaşık dört, Dorotheos'u yaklaşık üç, Ebû ʿAlî el-Hayyât'ı iki yerde; ayrıca Hermes, Ptolemaios, Valens, el-Enderzeğar, Nevbaht ve Muhammed b. Bişr el-Horasânî'yi alıntılar (GAS VII, 126). Kitap iki bölümden (sifr) oluşur; bölümleme şemasına göre ilk bölüm sekiz, ikinci bölüm on bâba ayrılmalıydı, fakat müellif çalışmanın ilerleyen aşamalarında bu şemaya uymamıştır (GAS VII, 126). Sezgin, Mâşâʾallâh, Dorotheos ve başka astrologların eserlerinden kalan parçaları izlerken bu kitabın Escurial ve Tahran yazmalarındaki alıntılarına tekrar tekrar başvurur (GAS VII, 54, 64, 81, 109, 112).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Escurial 1636; Tahran, Meclis 6484 (anonim; Escurial yazmasıyla karşılaştırılarak teşhis edilmiştir) (GAS VII, 126, 393).",
+      "onculler": "[[masaallah|Mâşâʾallâh]], Theophil, Dorotheos, Hermes, Ptolemaios, Valens, el-Enderzeğar, Nevbaht, Ebû ʿAlî el-Hayyât (GAS VII, 126).",
+      "ihtiyat_kaydi": "Tahran nüshası anonimdir; teşhis Escurial yazmasıyla karşılaştırmaya dayanır (GAS VII, 126).",
+      "sonraki_etki": "[[nasiruddin-et-tusi|Nasîrüddîn et-Tûsî]]'nin Sefînetü'l-ahkâm'ının kaynakları arasındadır (GAS VII, 126).",
+      "gas": "GAS VII, 126; VII, 54, 64, 81, 109, 112"
+    },
+    {
+      "no": 4,
+      "baslik": "Başlangıçlar (ihtiyârât) astrolojisi",
+      "alt_baslik": "K. el-İhtiyârât ʿale'l-buyûti'l-isnâ ʿaşer",
+      "alan": "Astroloji",
+      "metin": "Bu eser başlangıçlara (bir işe başlamak için uygun zamanın seçimine) dair yıldız falı haritalarını ele alır. Malzeme, burçlardan hareketle on iki bölümde ve başlıklar altında düzenlenmiştir. Sehl burada Dorotheos'u ve Mâşâʾallâh'ı alıntılar (GAS VII, 126–127).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Nuruosmaniye 2785/1; Escurial 919/2; Kahire, Talʿat, mîkât 139/2; Beyrut 199/5 (GAS VII, 126–127).",
+      "onculler": "Dorotheos ve [[masaallah|Mâşâʾallâh]] (GAS VII, 127).",
+      "ihtiyat_kaydi": "Eserin Latince De electionibus ile özdeşliği henüz doğrulanmamıştır (GAS VII, 127).",
+      "sonraki_etki": "Latince De electionibus ile ilişkisi tartışmalıdır (GAS VII, 127).",
+      "gas": "GAS VII, 126–127"
+    },
+    {
+      "no": 5,
+      "baslik": "Zamanların astrolojik tayini",
+      "alt_baslik": "K. el-Evkât / Liber temporum",
+      "alan": "Astroloji",
+      "metin": "K. el-Evkât, zamana ilişkin temel bilgilerin verildiği bir giriş bölümüyle başlar; ardından zamanların nadir durumları, zamana delâlet eden işaretin çıkarılması ve hangi zamanların gecikmeye yol açtığının bilinmesi gibi bölümler gelir (GAS VII, 127). Eserin başı, zamanların hareketlerden doğduğunu bildiren bir cümleyle açılır (GAS VII, 127, dipnot).",
+      "dayanak_turu": "Mevcut Yazma / Latince Tercüme",
+      "dayanak": "Nuruosmaniye 2785/2; Escurial 919/4; Kahire, Talʿat, mîkât 139/3; Liber temporum tercümesi (GAS VII, 127).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Karaçi'deki bir nüshaya RIMA aracılığıyla atıf yapılır; yeri ve numarası ayrıca verilmez.",
+      "sonraki_etki": "Liber temporum adıyla Latinceye çevrilmiştir (GAS VII, 127).",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 6,
+      "baslik": "Yükselen burçlar ve yıldız hükümleri üzerine kısa fasıllar",
+      "alt_baslik": "el-Fusûl fi't-tevâliʿ ve ahkâmi'n-nücûm",
+      "alan": "Astroloji",
+      "metin": "Eser 66 küçük fasıldan oluşur ve yükselen burç ile yıldız hükümlerine dair özlü kurallar içerir (GAS VII, 127).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Nuruosmaniye 2785/3; Kahire, Talʿat 139/4 (GAS VII, 127).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "GAS içerikten yalnızca başlangıç cümlesini aktarır.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 7,
+      "baslik": "Tutulmaların astrolojik anlamı",
+      "alt_baslik": "R. fi'l-Husûf ve'l-küsûf",
+      "alan": "Astroloji",
+      "metin": "Bu risale Ay ve Güneş tutulmalarının astrolojik önemini ele alır. Eser, iki ışıklının (Güneş ve Ay) bütün ışıkların ve yıldızların hükümdarları olduğunu söyleyen eskilerin sözüyle başlar (GAS VII, 127).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "İstanbul, Esad Efendi 1967 (8 vr., h. 1093) (GAS VII, 127).",
+      "onculler": "Başlangıç cümlesi 'evvelûn'a, yani eski astrologlara dayanır (GAS VII, 127).",
+      "ihtiyat_kaydi": "Tek yazmayla bilinir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 8,
+      "baslik": "Kapsayıcı mundane astroloji",
+      "alt_baslik": "K. Tehâvîlü's-sinîn ve mâ yahdüsü fi'l-ʿâlem",
+      "alan": "Astroloji",
+      "metin": "K. Tehâvîlü's-sinîn, yılların dönüşümlerini ve dünyada, her iklimde ve şehirde meydana gelecek emir, korku, savaş ve zarar gibi olayları ele alan mundane astrolojiye dairdir (GAS VII, 127). Müellif önsözde, seleflerinin birbiriyle çeliştiğini, birbirini eleştirdiğini ve yılların olaylarına dair gereken her şeyi toplayan bir kitap yazmadıklarını gördüğünü; kitapların ihtilafı ve anlamların dağınıklığı yüzünden bu eseri yazdığını belirtir (GAS VII, 127). Bu ifade eserin bilinçli bir sentez çabası olduğunu gösterir.",
+      "dayanak_turu": "Mevcut Yazma / Latince Tercüme",
+      "dayanak": "Yedi yazma (GAS VII, 127); Hermannus Dalmata'nın Latince tercümesi (GAS VI, 40).",
+      "onculler": "Müellifin eleştirdiği önceki astroloji yazarları (GAS VII, 127).",
+      "ihtiyat_kaydi": "Kandilli nüshası eksiktir (GAS VII, 127).",
+      "sonraki_etki": "Hermannus Dalmata 12. yüzyılın ilk yarısında K. et-Tehâvîl'i Latinceye çevirmiştir (GAS VI, 40).",
+      "gas": "GAS VII, 127; VI, 40"
+    },
+    {
+      "no": 9,
+      "baslik": "Astrometeoroloji",
+      "alt_baslik": "Yağmur, rüzgâr, gök gürültüsü ve şimşek tahmini",
+      "alan": "Astrometeoroloji",
+      "metin": "Sezgin'e göre Sehl b. Bişr astrometeoroloji konularını yalnızca astroloji eserlerinde, özellikle K. Tehâvîlü's-sinîn'de değil, ayrı bir monografide de ele almıştır; ancak bu monografi, İbnü'n-Nedîm'in kaydettiği K. el-Emtâr ve'r-riyâh, henüz gün yüzüne çıkmamıştır (GAS VII, 325). Tehâvîl'in Tunus Ahmediyye 6834 yazmasındaki ilgili bölümler şunlardır: yağmurlar, aylar ve günler hakkında söz (vr. 77a–94b); rüzgârlar, yağmurlar ve yıldızlarda görülen işaretler (77a); ayların dönüşümlerinde yağmurlar (85a); ayların günlerinin bilinmesi (87a); Güneş doğarken ya da batarken iki ışıklıda ve yıldızlarda görülen işaretler (90a); rüzgârlar, gök gürültüleri ve şimşekler (91–94a) (GAS VII, 325). Mundane astroloji eserinde astrometeorolojiye önemli bir yer ayrılmıştır (GAS VII, 127).",
+      "dayanak_turu": "Mevcut Yazma / Kayıp kayıt",
+      "dayanak": "Tunus, Ahmediyye 6834 (Tehâvîl'in ilgili bölümleri); İbnü'n-Nedîm, s. 274 (K. el-Emtâr ve'r-riyâh) (GAS VII, 325).",
+      "onculler": "GAS bu bölümde öncülleri ayrıca tartışmaz; aynı başlıklı bir eser Mâşâʾallâh'a da nispet edilir (GAS VII dizini).",
+      "ihtiyat_kaydi": "Monografi kayıptır; bilgiler Tehâvîl'in bölümlerine dayanır.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VII, 325; VII, 127"
+    },
+    {
+      "no": 10,
+      "baslik": "Soru astrolojisi",
+      "alt_baslik": "K. fi'l-Mesâʾil ve'l-ahkâm",
+      "alan": "Astroloji",
+      "metin": "K. fi'l-Mesâʾil ve'l-ahkâm on dört bölümden oluşur: içten geçirilen düşünce (damîr) ve ihtiyaç, yükselen burç hakkında hüküm, ardından ikinci evden on ikinci eve kadar her ev için hükümler ve son olarak nadir durumlar ve hükümler (GAS VII, 127–128). Bu düzen, sorulara astrolojik evler sistemine göre cevap veren sistematik bir el kitabının yapısını gösterir.",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Oxford, Bodl. Marsh 663/3; Medine, ʿÂrif Hikmet, hurûf 25 ve mîkât 2 (GAS VII, 127).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Sezgin, H. Suter'in bu eserin 1 numaralı yıldız falı kitabıyla aynı olabileceği tahminini yanlış bulur (GAS VII, 127–128). İbnü'n-Nedîm'deki K. el-Mesâʾilü'l-kebîr ile aynı olup olmadığı açık bırakılır (GAS VII, 128).",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VII, 127–128"
+    },
+    {
+      "no": 11,
+      "baslik": "Astronomi ve hesap",
+      "alt_baslik": "K. el-Heyʾe ve ʿilmi'l-hisâb",
+      "alan": "Astronomi / Matematik",
+      "metin": "Sezgin, Sehl b. Bişr'i matematik cildinde astronom ve matematikçi olarak tanıtır ve İbnü'n-Nedîm'in kaydettiği K. el-Heyʾe ve ʿilmi'l-hisâb'ı zikreder (GAS V, 245; VII, 128). Astronomi alanındaki tanınırlığı, el-Fârisî'nin 7./13. yüzyılda yazdığı ez-Zîcü'l-mümtehan el-Muzafferî'de selefleri arasında 'Sehl b. Bişr el-İsrâʾîlî'yi anmasından da anlaşılır (GAS VI, 67).",
+      "dayanak_turu": "Kayıp kayıt",
+      "dayanak": "İbnü'n-Nedîm, s. 274 (GAS V, 245); el-Fârisî'nin seleflerine dair listesi (GAS VI, 67).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Eser yalnızca başlığıyla bilinir. GAS V dizininde ayrıca soru işaretli bir 'K. el-Cebr ve'l-mukâbele (Sehl b. Bişr?)' kaydı vardır; metindeki karşılığı bulunamadı.",
+      "sonraki_etki": "el-Fârisî tarafından selef olarak anılmıştır (GAS VI, 67).",
+      "gas": "GAS V, 245; VI, 67; VII, 128"
+    },
+    {
+      "no": 12,
+      "baslik": "Arap astrolojisinin Latin Batı'ya aktarımı",
+      "alt_baslik": "Zahel adıyla dolaşan tercümeler",
+      "alan": "Astroloji / Bilim tarihi",
+      "metin": "Sehl b. Bişr Latin Batı'da Zahel ya da Zahel Benbriz olarak tanınmıştır (GAS VII, 125). Sezgin, 11. yüzyıldan itibaren kısmen İbraniceden Latinceye çevrilen önemli astrologlar arasında Mâşâʾallâh, ʿÖmer b. el-Ferruhân, Ebû ʿAlî el-Hayyât, el-Kindî, Ebû Maʿşer ve diğerleriyle birlikte Sehl b. Bişr'i sayar (GAS VII, 14). Introductorium, 50 Precepta, Liber temporum ve Hermannus Dalmata'nın Tehâvîl tercümesi bu aktarımın belgeleridir (GAS VI, 40; VII, 126–127). Buna karşılık De prognosticis, Proverbia Zaelis ve Liber magnus sigillorum Zahel adlı Latince eserlerin Arapça asılları henüz teşhis edilememiştir (GAS VII, 128).",
+      "dayanak_turu": "Latince Tercüme",
+      "dayanak": "Carmody, s. 40–45'e dayanan kayıtlar (GAS VII, 126–128); GAS VI, 40; VII, 14.",
+      "onculler": "Mâşâʾallâh ve Dorotheos geleneği (GAS VII, 125).",
+      "ihtiyat_kaydi": "Bazı Latince eserlerin Sehl'e nispeti soru işaretlidir (GAS VII, 128).",
+      "sonraki_etki": "Leopold von Österreich'ın Compilatio'su gibi Latin derlemelere kaynaklık etmiştir (GAS VII, 126).",
+      "gas": "GAS VI, 40; VII, 14, 125–128"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Astroloji terminolojisi",
+      "oncul": "Sidonlu Dorotheos",
+      "katki": "On altı bölümlük terim açıklamaları",
+      "modern": "Latince, Bizans-Yunanca tercümeler; Stegemann'ın Dorotheos tezi",
+      "gas": "GAS VII, 126"
+    },
+    {
+      "konu": "Mundane astroloji",
+      "oncul": "Birbiriyle çelişen önceki astrologlar",
+      "katki": "Yılların olaylarını toplayan kapsayıcı Tehâvîl",
+      "modern": "Hermannus Dalmata'nın Latince tercümesi",
+      "gas": "GAS VI, 40; VII, 127"
+    },
+    {
+      "konu": "Hava tahmini",
+      "oncul": "GAS'ta belirtilmiyor",
+      "katki": "Tehâvîl'in yağmur, rüzgâr ve şimşek bölümleri; kayıp K. el-Emtâr ve'r-riyâh",
+      "modern": "GAS'ta belirtilmiyor",
+      "gas": "GAS VII, 325"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "tahir-b-el-huseyn",
+      "ad": "Tâhir b. el-Hüseyn el-Aʿver",
+      "tur": "Hami",
+      "kategori": "aile-ogrenci",
+      "alan": "Siyaset",
+      "ozet": "Sehl onun hizmetindeydi.",
+      "gas": "GAS V, 245"
+    },
+    {
+      "hedef": "el-hasen-b-sehl",
+      "ad": "el-Hasen b. Sehl",
+      "tur": "Hami",
+      "kategori": "aile-ogrenci",
+      "alan": "Siyaset",
+      "ozet": "Sehl onun hizmetindeydi.",
+      "gas": "GAS V, 245"
+    },
+    {
+      "hedef": "hurrezad-b-darsad",
+      "ad": "Hurrezâd b. Dârşâd el-Hâsib",
+      "tur": "Hizmetkâr / çevresinden",
+      "kategori": "aile-ogrenci",
+      "alan": "Astroloji",
+      "ozet": "Sehl b. Bişr'in uşağıydı; kendisi de K. el-Mevâlîd ve K. el-İhtiyârât yazmıştır.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "hedef": "masaallah",
+      "ad": "Mâşâʾallâh",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Astroloji",
+      "ozet": "Eserlerinde ağırlıklı olarak esas aldığı ve K. el-Mevâlîd'de on bir yerde alıntıladığı astrolog.",
+      "gas": "GAS VII, 125–126"
+    },
+    {
+      "hedef": "dorotheos",
+      "ad": "Sidonlu Dorotheos",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Astroloji",
+      "ozet": "Terminoloji bölümünün dayandığı ana kaynak.",
+      "gas": "GAS VII, 36, 125–126"
+    },
+    {
+      "hedef": "nasiruddin-et-tusi",
+      "ad": "Nasîrüddîn et-Tûsî",
+      "tur": "Takipçi",
+      "kategori": "islam-etki",
+      "alan": "Astroloji",
+      "ozet": "Sefînetü'l-ahkâm'ında K. el-Mevâlîd'i kaynak olarak kullanmıştır.",
+      "gas": "GAS VII, 126"
+    },
+    {
+      "hedef": "es-siczi",
+      "ad": "es-Siczî",
+      "tur": "Takipçi",
+      "kategori": "islam-etki",
+      "alan": "Astroloji",
+      "ozet": "K. ed-Delâʾil'inde birkaç yerde Sehl b. Bişr'e gönderme yapar.",
+      "gas": "GAS VII, 180"
+    },
+    {
+      "hedef": "hermannus-dalmata",
+      "ad": "Hermannus Dalmata",
+      "tur": "Mütercim",
+      "kategori": "bati",
+      "alan": "Latince tercüme",
+      "ozet": "K. et-Tehâvîl'i Latinceye çevirmiştir.",
+      "gas": "GAS VI, 40"
+    },
+    {
+      "hedef": "leopold-von-osterreich",
+      "ad": "Leopold von Österreich",
+      "tur": "Takipçi",
+      "kategori": "bati",
+      "alan": "Astroloji",
+      "ozet": "Compilatio de astrorum scientia'da Sehl'in dekan betimlemelerini büyük ölçüde esas almıştır.",
+      "gas": "GAS VII, 126"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Astrolojik yıldız falı kitabı (Introductorium)",
+      "alternatif_ad": "Nevâdirü'l-kazâ; K. fi'l-Ahkâm fî ʿilmi'l-mîkât; K. el-Ahkâm ʿale'n-nisbeti'l-felekiyye; Mesâʾilü'l-ahkâm bi'l-kevâkib; R. fi'l-Kevâkibi'l-isnâ ʿaşer",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "İki bölüm: genel giriş; Ay ve iki gezegenin burçlardaki konumuna göre sorular; mektuplar ve elçilere dair dört ek bölüm. Dekan listesi ve on altı bölümlük terim açıklamaları içerir.",
+      "nushalar": [
+        "Leiden, Or. 6838 (birkaç kısım; bkz. Voorh., 6)",
+        "Escurial 918/9 (vr. 47–50, fragman)",
+        "Escurial 919/1 (K. fi'l-Ahkâm ʿilmi'l-mîkât başlığıyla, vr. 1–36, h. 8. yy.)",
+        "Leipzig, Üniversite Kütüphanesi 799 (K. el-Ahkâm ʿale'n-nisbeti'l-felekiyye, 41 vr., h. 1228)",
+        "Londra, Brit. Libr., Add. 7490/3 (vr. 77–119, h. 1058)",
+        "Milano, Ambrosiana C 81 (fragman, vr. 27a–27b)",
+        "Kahire, Dâr, mîkât 9 (el-Ahkâm fî ʿilmi'l-mîkât, y. 20 vr.)",
+        "Kahire, Dâr, k 4314 (Mesâʾilü'l-ahkâm bi'l-kevâkib, 19 vr.)",
+        "Kahire, Dâr, mîkât 170 (K. fi'l-Ahkâm, 67 vr., h. 1302)",
+        "Kahire, Dâr, Halîm, mîkât 5",
+        "Kahire, Talʿat, mîkât 139/1 (vr. 1–46, h. 1094)",
+        "Kahire, Ezher, mec. 510/1 (R. fi'l-Kevâkibi'l-isnâ ʿaşer, vr. 1–28)",
+        "Beyrut 199 (fi'l-Ahkâm, s. 521'den itibaren)",
+        "Tunus, Bibl. Nat. 18020 (vr. 102–224, h. 13. yy.)",
+        "Tunus, Bibl. Nat. 08910/1 (vr. 1–26, h. 1168)",
+        "Tunus, Ahmediyye 5605 (vr. 1b–37a, h. 12. yy.)",
+        "Bağdat, Evkâf 12219 (60 vr., h. 11. yy.)",
+        "Rabat 2060 (yalnızca 2. bölüm, Nevâdirü'l-kazâ, vr. 113a–115b, h. 1249)",
+        "Cambridge, Gg.3.19 (vr. 58–97, h. 767; aidiyeti ihtimal dahilinde)"
+      ],
+      "nesir_tercume": "Latince tercümeler: Introductorium ve 50 Precepta (bkz. Carmody, s. 40, 41, 43); Orta Latince tercümenin Venedik 1493 baskısı; Vatikan 1056'da 14. yüzyıl Bizans-Yunanca tercümesi. İncelemeler: V. Stegemann, Dorotheos von Sidon und das sogenannte Introductorium des Sahl ibn Bišr, Prag 1942; P. Luckey, Orientalia 14/1945/172–184. Dekan simgeleri bölümünün Almanca çevirisi: V. Gundel, Dekane und Dekansternbilder, Glückstadt–Hamburg 1936, s. 366–367.",
+      "gas": "GAS VII, 125–126"
+    },
+    {
+      "no": 2,
+      "ad": "K. el-Mevâlîd",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Doğum astrolojisi; iki bölüm (sifr). Mâşâʾallâh, Theophil, Dorotheos, Hermes, Ptolemaios, Valens, el-Enderzeğar, Nevbaht, Ebû ʿAlî el-Hayyât ve Muhammed b. Bişr el-Horasânî'yi alıntılar.",
+      "nushalar": [
+        "Escurial 1636 (vr. 1–99, h. 6. yy.)",
+        "Tahran, Meclis 6484 (vr. 61a–142a, h. 11. yy.; anonim, Escurial yazmasıyla karşılaştırılarak teşhis edildi)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 126"
+    },
+    {
+      "no": 3,
+      "ad": "K. el-İhtiyârât ʿale'l-buyûti'l-isnâ ʿaşer",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Başlangıçlar için yıldız falı haritaları; on iki bölüm.",
+      "nushalar": [
+        "İstanbul, Nuruosmaniye 2785/1 (vr. 1–11, h. 12. yy.)",
+        "Escurial 919/2 (vr. 36–44, h. 8. yy.)",
+        "Kahire, Talʿat, mîkât 139/2 (vr. 47b–58a)",
+        "Beyrut 199/5 (K. el-Ahkâm ile birlikte, s. 521–658)"
+      ],
+      "nesir_tercume": "Latince De electionibus ile özdeşliği doğrulanmamıştır (bkz. Carmody, 41; Stegemann, Astrologie und Universalgeschichte, s. 14; Steinschneider, Europ. Übers. B 54, no. 188).",
+      "gas": "GAS VII, 126–127"
+    },
+    {
+      "no": 4,
+      "ad": "K. el-Evkât",
+      "alternatif_ad": "Liber temporum",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Zamanlara dair temel bilgiler; nevâdirü'l-evkât ve zamana delâlet eden işaretin çıkarılması bölümleri.",
+      "nushalar": [
+        "İstanbul, Nuruosmaniye 2785/2 (vr. 11b–13a, h. 12. yy.)",
+        "Escurial 919/4 (vr. 47–53, h. 8. yy.)",
+        "Kahire, Talʿat, mîkât 139/3 (vr. 59–61, h. 1094)",
+        "Karaçi, Maʿhedü'l-Ebhâsi'l-İslâmiyye (bkz. RIMA 19/1973/147)"
+      ],
+      "nesir_tercume": "Latince tercüme: Liber temporum (bkz. Carmody, 41–43).",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 5,
+      "ad": "el-Fusûl fi't-tevâliʿ ve ahkâmi'n-nücûm",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "66 küçük fasıl.",
+      "nushalar": [
+        "İstanbul, Nuruosmaniye 2785/3 (vr. 13a–15b, h. 12. yy.)",
+        "Kahire, Talʿat 139/4 (vr. 62a–65a, h. 1094)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 6,
+      "ad": "R. fi'l-Husûf ve'l-küsûf",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Ay ve Güneş tutulmalarının astrolojik önemi.",
+      "nushalar": [
+        "İstanbul, Esad Efendi 1967 (8 vr., h. 1093; bkz. Krause, s. 447)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 7,
+      "ad": "K. Tehâvîlü's-sinîn ve mâ yahdüsü fi'l-ʿâlem",
+      "alternatif_ad": "K. et-Tehâvîl",
+      "alan": "Astroloji / Astrometeoroloji",
+      "statu": "Mevcut",
+      "ozet": "Mundane astroloji; yılların dönüşümleri, iklimlere ve şehirlere göre olaylar; astrometeorolojiye geniş yer ayrılmıştır.",
+      "nushalar": [
+        "İskenderiye, Belediye 1291/1 (vr. 1–71, h. 11. yy.)",
+        "İstanbul, Kandilli Rasathanesi, hey'et 26 (100 vr., eksik)",
+        "Tunus, Bibl. Nat. 03661 (vr. 1–55, h. 12. yy.)",
+        "Tunus, Bibl. Nat. 02979 (vr. 1–67, h. 12. yy.)",
+        "Tunus, Ahmediyye 6834/1 (vr. 1–112, h. 11. yy.)",
+        "Vatikan 955 (vr. 129–208, h. 1142)",
+        "Chester Beatty 5467 (197 vr., h. 10. yy.)"
+      ],
+      "nesir_tercume": "Latince tercüme: Hermannus Dalmata, 12. yüzyılın ilk yarısı.",
+      "gas": "GAS VII, 127, 325; VI, 40"
+    },
+    {
+      "no": 8,
+      "ad": "K. et-Teʿâlîm",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Astroloji öğretileri.",
+      "nushalar": [
+        "Rabat D 2461/7 (vr. 235–241, h. 11. yy., eksik)",
+        "Rabat D 291 (vr. 88–115; bkz. kat. no. 2570)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "no": 9,
+      "ad": "K. fi'l-Mesâʾil ve'l-ahkâm",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Mevcut",
+      "ozet": "Soru astrolojisi; 14 bölüm, evlere göre hükümler.",
+      "nushalar": [
+        "Oxford, Bodl. Marsh 663/3 (vr. 67–114, h. 640; bkz. Uri no. 941)",
+        "Medine, ʿÂrif Hikmet, hurûf 25 (57 vr., h. 10. yy.)",
+        "Medine, ʿÂrif Hikmet, mîkât 2 (73 vr., h. 1184)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 127–128"
+    },
+    {
+      "no": 10,
+      "ad": "Yılın on iki genel yıldız falı haritasına dair anonim makale",
+      "alternatif_ad": "Başlıksız",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "Meslek ve mevkiye göre insan kategorileriyle ilişkili on iki genel yıldız falı haritası. Sezgin'e göre muhtemelen Sehl'in notlarına dayanır.",
+      "nushalar": [
+        "Kahire, Talʿat, mîkât 139 (vr. 59a–59b)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 11,
+      "ad": "Gezegenlerin astrolojik etki derecesine dair anonim makale",
+      "alternatif_ad": "Başlıksız",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "Gezegenlerin zâtî ve arızî kuvvetleri. Sezgin'e göre muhtemelen Sehl'in notlarına dayanır.",
+      "nushalar": [
+        "Kahire, Talʿat, mîkât 139 (vr. 61–62)"
+      ],
+      "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 12,
+      "ad": "K. el-Kırânât ve'l-ittisâlât fi'l-bürûci'l-isnâ ʿaşer",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "Satürn ile Jüpiter'in Koç burcundaki kıranının büyük bir katliama ve hükümdarların kötü gidişatına delâlet ettiğini bildiren cümleyle başlar. GAS'ta bir dipnotta kaydedilir; dipnotun devamı OCR'da kesik olduğu için nispet ve yazma bilgisi doğrulanamadı.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bu pasajda neşir kaydı yok.",
+      "gas": "GAS VII, 128, dipnot"
+    },
+    {
+      "no": 13,
+      "ad": "De prognosticis",
+      "alternatif_ad": "Latince",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "Sehl'e nispet edilen Latince eser; Arapça aslı henüz teşhis edilemedi.",
+      "nushalar": [],
+      "nesir_tercume": "Bkz. Carmody, 45.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 14,
+      "ad": "Proverbia Zaelis",
+      "alternatif_ad": "Latince",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "Sehl'e nispet edilen Latince eser; Arapça aslı henüz teşhis edilemedi.",
+      "nushalar": [],
+      "nesir_tercume": "Bkz. Carmody, 45.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 15,
+      "ad": "Liber magnus sigillorum Zahel",
+      "alternatif_ad": "Latince",
+      "alan": "Astroloji",
+      "statu": "Şüpheli",
+      "ozet": "Sehl'e nispet edilen Latince eser; Arapça aslı henüz teşhis edilemedi.",
+      "nushalar": [],
+      "nesir_tercume": "Bkz. Carmody, 45.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 16,
+      "ad": "K. es-Sehmeyn",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 17,
+      "ad": "K. el-Müdhalü's-sağîr",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 18,
+      "ad": "K. el-Müdhalü'l-kebîr",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 19,
+      "ad": "K. el-Heyʾe ve ʿilmi'l-hisâb",
+      "alternatif_ad": "",
+      "alan": "Astronomi / Matematik",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm, s. 274.",
+      "gas": "GAS V, 245; VII, 128"
+    },
+    {
+      "no": 20,
+      "ad": "K. Tehâvîlü sini'l-mevâlîd",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "Doğum yıllarının dönüşümleri; İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 21,
+      "ad": "K. el-Mesâʾilü'l-kebîr",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı. Sezgin 9 numaralı eserle aynı olup olmadığını soru olarak bırakır.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 22,
+      "ad": "K. el-Miftâh",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 23,
+      "ad": "K. el-Meʿânî",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 24,
+      "ad": "K. el-Hîlâc ve'l-kedhudâ",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 25,
+      "ad": "K. el-İʿtibârât",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 26,
+      "ad": "K. et-Terkîb",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "İbnü'n-Nedîm'in kaydı.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 27,
+      "ad": "K. el-ʿAşir",
+      "alternatif_ad": "",
+      "alan": "Astroloji",
+      "statu": "Kayıp",
+      "ozet": "On üç kitaptan oluştuğu ve müellifin eserlerinin özünü içerdiği ileri sürülür; Horasan'da yazıldığı belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "no": 28,
+      "ad": "K. el-Emtâr ve'r-riyâh",
+      "alternatif_ad": "",
+      "alan": "Astrometeoroloji",
+      "statu": "Kayıp",
+      "ozet": "Yağmurlar ve rüzgârlar kitabı; astrometeorolojiye ayrılmış monografi, henüz gün yüzüne çıkmamıştır.",
+      "nushalar": [],
+      "nesir_tercume": "Kaynak kaydı: İbnü'n-Nedîm, s. 274.",
+      "gas": "GAS VII, 325"
+    },
+    {
+      "no": 29,
+      "ad": "K. el-Cebr ve'l-mukâbele",
+      "alternatif_ad": "",
+      "alan": "Matematik",
+      "statu": "Şüpheli",
+      "ozet": "Yalnızca GAS V dizininde '(Sehl b. Bişr?)' kaydıyla geçer; metindeki karşılığı ve sayfa numarası bulunamadı.",
+      "nushalar": [],
+      "nesir_tercume": "GAS'ta bilgi yok.",
+      "gas": "GAS V, dizin"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 9,
+      "kutuphaneler": "Dârü'l-kütüb (3), Dâr Halîm (1), Talʿat (4; aynı kodeksteki iki şüpheli anonim makale sayılmadı), Ezher (1)"
+    },
+    {
+      "sehir": "Tunus",
+      "ulke": "Tunus",
+      "sayi": 6,
+      "kutuphaneler": "Bibl. Nationale (4), Ahmediyye (2)"
+    },
+    {
+      "sehir": "Escurial",
+      "ulke": "İspanya",
+      "sayi": 5,
+      "kutuphaneler": "Escurial"
+    },
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 5,
+      "kutuphaneler": "Nuruosmaniye (3), Esad Efendi, Kandilli Rasathanesi"
+    },
+    {
+      "sehir": "Rabat",
+      "ulke": "Fas",
+      "sayi": 3,
+      "kutuphaneler": "Genel Kütüphane"
+    },
+    {
+      "sehir": "Beyrut",
+      "ulke": "Lübnan",
+      "sayi": 2,
+      "kutuphaneler": "Beyrut 199"
+    },
+    {
+      "sehir": "Medine",
+      "ulke": "Suudi Arabistan",
+      "sayi": 2,
+      "kutuphaneler": "ʿÂrif Hikmet"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 1,
+      "kutuphaneler": "Leiden"
+    },
+    {
+      "sehir": "Leipzig",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Üniversite Kütüphanesi"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "British Library"
+    },
+    {
+      "sehir": "Milano",
+      "ulke": "İtalya",
+      "sayi": 1,
+      "kutuphaneler": "Ambrosiana"
+    },
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 1,
+      "kutuphaneler": "Evkâf"
+    },
+    {
+      "sehir": "Cambridge",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "Üniversite Kütüphanesi (aidiyeti ihtimal)"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 1,
+      "kutuphaneler": "Meclis"
+    },
+    {
+      "sehir": "Oxford",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "Bodleian"
+    },
+    {
+      "sehir": "İskenderiye",
+      "ulke": "Mısır",
+      "sayi": 1,
+      "kutuphaneler": "Belediye"
+    },
+    {
+      "sehir": "Vatikan",
+      "ulke": "Vatikan",
+      "sayi": 1,
+      "kutuphaneler": "Vaticana"
+    },
+    {
+      "sehir": "Chester Beatty koleksiyonu",
+      "ulke": "GAS'ta belirtilmiyor",
+      "sayi": 1,
+      "kutuphaneler": "Chester Beatty"
+    },
+    {
+      "sehir": "Karaçi",
+      "ulke": "Pakistan",
+      "sayi": 1,
+      "kutuphaneler": "Maʿhedü'l-Ebhâsi'l-İslâmiyye"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü'n-Nedîm, el-Fihrist",
+        "nitelik": "Fihrist",
+        "bilgi": "s. 274; eser başlıkları",
+        "gas": "GAS V, 245; VII, 125, 128, 325"
+      },
+      {
+        "eser": "Sâʿid el-Endelüsî, Tabakâtü'l-ümem",
+        "nitelik": "Biyografi",
+        "bilgi": "s. 88",
+        "gas": "GAS V, 245"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Introductorium; 50 Precepta; Liber temporum",
+        "dil": "Latince",
+        "bilgi": "Bkz. Carmody, s. 40–43; Venedik 1493 baskısı",
+        "gas": "GAS VII, 126–127"
+      },
+      {
+        "eser": "Hermannus Dalmata'nın Tehâvîl tercümesi",
+        "dil": "Latince",
+        "bilgi": "12. yüzyılın ilk yarısı",
+        "gas": "GAS VI, 40"
+      },
+      {
+        "eser": "Vatikan 1056'daki tercüme",
+        "dil": "Bizans-Yunanca",
+        "bilgi": "14. yüzyıl",
+        "gas": "GAS VII, 126"
+      },
+      {
+        "eser": "V. Gundel, Dekane und Dekansternbilder",
+        "dil": "Almanca",
+        "bilgi": "Glückstadt–Hamburg 1936, s. 366–367; dekan simgeleri bölümü",
+        "gas": "GAS VII, 126"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "V. Stegemann, Dorotheos von Sidon und das sogenannte Introductorium des Sahl ibn Bišr",
+        "nitelik": "Monografi",
+        "konu": "Prag 1942",
+        "gas": "GAS VII, 125–126"
+      },
+      {
+        "eser": "P. Luckey'nin Stegemann değerlendirmesi",
+        "nitelik": "Makale",
+        "konu": "Orientalia 14/1945/172–184",
+        "gas": "GAS VII, 126"
+      },
+      {
+        "eser": "M. Steinschneider, Sahl ben Bischr, Sahl al-Tabari und ʿAli b. Sahl",
+        "nitelik": "Makale",
+        "konu": "ZDMG 54/1900/39–46",
+        "gas": "GAS VII, 125"
+      },
+      {
+        "eser": "M. Steinschneider, Die arabische Literatur der Juden",
+        "nitelik": "Monografi",
+        "konu": "s. 23–36",
+        "gas": "GAS VII, 125"
+      },
+      {
+        "eser": "D. M. Dunlop, Iran and Islam (Minorsky anısına)",
+        "nitelik": "Makale",
+        "konu": "Edinburgh 1971, s. 232; Cambridge yazması",
+        "gas": "GAS VII, 125"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Carmody, Arabic Astronomical and Astrological Sciences in Latin Translation",
+        "nitelik": "Tercüme Kataloğu",
+        "kapsam": "s. 40–45",
+        "gas": "GAS VII, 126–128"
+      },
+      {
+        "eser": "Voorhoeve; Leipzig Kat.; Brit. Libr. Kat.; RSO VII; Fihr. maht. III/1; Kahire Kat. Suppl. III; Ezher Kat. VI; Uri; Krause; RIMA",
+        "nitelik": "Yazma Katalogları",
+        "kapsam": "Sehl'in yazmaları",
+        "gas": "GAS VII, 125–127"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Suter, Die Mathematiker und Astronomen der Araber",
+        "nitelik": "Bilim Tarihi",
+        "kapsam": "s. 15",
+        "gas": "GAS V, 245; VII, 125"
+      },
+      {
+        "eser": "Sarton, Introduction",
+        "nitelik": "Bilim Tarihi",
+        "kapsam": "I, 569",
+        "gas": "GAS V, 245"
+      },
+      {
+        "eser": "Brockelmann, GAL",
+        "nitelik": "Edebiyat Tarihi",
+        "kapsam": "Suppl. I, 396",
+        "gas": "GAS V, 245; VII, 125"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Suter'in özdeşlik tahmini",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Sezgin, H. Suter'in K. fi'l-Mesâʾil ve'l-ahkâm'ın 1 numaralı yıldız falı kitabıyla aynı olabileceği tahminini doğru bulmaz.",
+      "gas": "GAS VII, 127–128"
+    },
+    {
+      "baslik": "De electionibus teşhisi",
+      "tur": "Nispet Tashihi",
+      "ozet": "K. el-İhtiyârât'ın Latince De electionibus ile özdeşliği henüz doğrulanmamıştır.",
+      "gas": "GAS VII, 127"
+    },
+    {
+      "baslik": "Farsça Mefâtîhü'l-kazâ tercümesi",
+      "tur": "Nispet Tashihi",
+      "ozet": "Paris'te Mâşâʾallâh adını taşıyan Farsça bir tercümeyi Sezgin Mâşâʾallâh'a ait görmez; Blochet bu metnin Sehl b. Bişr'in yazısıyla benzerliğine dikkat çeker. Nispet açık kalmıştır.",
+      "gas": "GAS VII, 107"
+    },
+    {
+      "baslik": "Anonim makalelerin nispeti",
+      "tur": "Nispet Tashihi",
+      "ozet": "Kahire Talʿat 139'daki iki başlıksız makale Sezgin'e göre muhtemelen Sehl'in notlarına dayanır; şüpheli statüsüyle kaydedildi.",
+      "gas": "GAS VII, 128"
+    },
+    {
+      "baslik": "Latince eserlerin asılları",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "De prognosticis, Proverbia Zaelis ve Liber magnus sigillorum Zahel'in Arapça asılları teşhis edilememiştir.",
+      "gas": "GAS VII, 128"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS V, 245",
+      "bolum": "Matematik",
+      "icerik": "Ana madde: biyografi ve K. el-Heyʾe ve ʿilmi'l-hisâb"
+    },
+    {
+      "gas": "GAS VII, 125–128",
+      "bolum": "Astroloji",
+      "icerik": "Ana madde ve eser listesi"
+    },
+    {
+      "gas": "GAS VII, 325",
+      "bolum": "Meteoroloji",
+      "icerik": "Astrometeoroloji; K. el-Emtâr ve'r-riyâh"
+    },
+    {
+      "gas": "GAS VI, 40",
+      "bolum": "Astronomi girişi",
+      "icerik": "Hermannus Dalmata'nın Tehâvîl tercümesi"
+    },
+    {
+      "gas": "GAS VI, 67",
+      "bolum": "Astronomi girişi",
+      "icerik": "el-Fârisî'nin selefleri arasında"
+    },
+    {
+      "gas": "GAS VII, 14, 36",
+      "bolum": "Astroloji girişi",
+      "icerik": "Latince tercümeler; Dorotheos geleneği"
+    },
+    {
+      "gas": "GAS VII, 54, 64, 81, 109, 112",
+      "bolum": "Astroloji",
+      "icerik": "K. el-Mevâlîd'deki alıntılar"
+    },
+    {
+      "gas": "GAS VII, 107",
+      "bolum": "Astroloji, Mâşâʾallâh",
+      "icerik": "Farsça tercümeye dair benzerlik"
+    },
+    {
+      "gas": "GAS VII, 180",
+      "bolum": "Astroloji, es-Siczî",
+      "icerik": "es-Siczî'nin göndermeleri"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "ana",
+      "ozet": "Ana madde s. 245."
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "var",
+      "ozet": "Hermannus Dalmata tercümesi (s. 40); el-Fârisî'nin selefleri (s. 67)."
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "Ana madde s. 125–128; astrometeoroloji s. 325; çok sayıda atıf."
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "yok",
+      "ozet": ""
+    }
+  ]
+}

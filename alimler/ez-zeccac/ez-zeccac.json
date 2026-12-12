@@ -1,0 +1,1098 @@
+{
+  "id": "ez-zeccac",
+  "ad_kisa": "ez-Zeccâc",
+  "ad_tam": "Ebû İshâk İbrâhîm b. es-Serî b. Sehl ez-Zeccâc",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": [
+    "ez-Zeccâc"
+  ],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "3./9.–4./10. yüzyıl",
+  "yuzyil_hicri": 3,
+  "dogum": "Tahminen 230/844, Bağdat (GAS VIII, 99; IX, 81; XVI, 286). GAS VII, 352 241/855 civarını verir.",
+  "vefat": "311/923, Bağdat (GAS VIII, 99; IX, 81).",
+  "sehirler": [
+    "Bağdat"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "gas": "GAS IX, 81",
+      "not": "Doğum yeri yalnız GAS IX'da verilir. GAS VII onu 'Basralı filologlar' arasında sayar."
+    },
+    "olum_yeri": {
+      "sehir": "Bağdat",
+      "bolge": "Irak",
+      "gas": "GAS IX, 81",
+      "not": "311/923'te Bağdat'ta öldü."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Saʿleb ve el-Müberred'in yanında öğrenim; cam cilalama ile geçim; eş-Şarât'ta ders; vezir el-Kâsım b. ʿUbeydullâh'ın kâtipliği",
+        "donem": "3./9. yüzyıl ikinci yarısı – 311/923",
+        "gas": "GAS IX, 81"
+      }
+    ],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Dilbilgisi",
+    "Kurʾân filolojisi",
+    "Sözlükbilim",
+    "Meteoroloji"
+  ],
+  "epigraf_ozet": "ez-Zeccâc (y. 230/844–311/923), Kûfeli Saʿleb'den sonra Basralı el-Müberred'in öğrencisi olan, geçimini cam cilalayarak sağlayan Bağdatlı dilbilgisi âlimidir. Sezgin onu kendi kuşağının en iyi dilbilgisi uzmanlarından, iki ekolü birleştirmeyi başaran ve Bağdat ekolünün asıl kurucusu olan âlim olarak görür. Meʿâni'l-Kurʾân'ı ile Mâ yensarif ve mâ lâ yensarif'i, bu alanda günümüze ulaşan en eski eserler arasındadır (GAS IX, 81–82; XVI, 286).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in GAS I–XVII külliyatına dayanır. Ana maddeler GAS VII, 352 (meteoroloji), VIII, 99–101 (sözlükbilim ve Kurʾân filolojisi), IX, 81–82 (dilbilgisi) ve XVI, 286 (şerh) sonraki başlığa kadar okundu. GAS VIII ve IX eklerindeki kayıtlar (IX, 243 ve VIII eki 'S. 99') ile bütün ciltlerin dizinleri tarandı. Adaş ez-Zeccâcî (ö. 337/949) ve Ebû Nasr ez-Zeccâc pasajları ayıklandı. GAS II dizinindeki çok sayıda 'İbrâhîm' eşleşmesi büyük ölçüde gürültüdür; yalnız ez-Zeccâc'ı açıkça anan pasajlar kullanıldı. Sayfa numaraları özgün GAS sayfalarıdır; bir kısmı tahmini sayfa işaretlerinden çıkarıldı.",
+  "adas_uyarisi": [
+    {
+      "id": "ez-zeccaci",
+      "ad": "Ebü'l-Kâsım ʿAbdurrahmân b. İshâk ez-Zeccâcî (ö. 337/949)",
+      "not": "Lakabını hocası ez-Zeccâc'tan alan öğrencisi; K. el-Cümel, K. el-Envâʾ, el-Emâlî ve Mecâlis müellifidir. Eserleri sık sık karışır.",
+      "gas": "GAS VII, 354; VIII, 105; IX, 88–95"
+    },
+    {
+      "id": "ebu-nasr-ez-zeccac",
+      "ad": "Ebû Nasr ez-Zeccâc",
+      "not": "Bir edebiyat eserinin râvîleri arasında geçen başka bir kişi.",
+      "gas": "GAS XVI, 245"
+    },
+    {
+      "id": "sahte-zeccac-irab",
+      "ad": "İʿrâbü'l-Kurʾân el-mensûb ile'z-Zeccâc'ın müellifi",
+      "not": "el-Ebyârî'nin ez-Zeccâc adıyla yayımladığı İʿrâbü'l-Kurʾân, Ebû ʿAlî el-Fârisî ve İbn Cinnî'yi alıntılayan daha geç bir müellife aittir.",
+      "gas": "GAS VIII, 100"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Bağdat ekolünün kurucusu",
+      "deger": "Basra ve Kûfe görüşlerini birleştirme",
+      "ozet": "Basra görüşlerini temsil etmekle birlikte iki ekolü bir araya getirmiş, dilbilgisinde kıyas sisteminin gelişimine önemli katkı yapmıştır.",
+      "gas": "GAS IX, 81"
+    },
+    {
+      "baslik": "Mâ yensarif ve mâ lâ yensarif",
+      "deger": "Konusunda günümüze ulaşan en eski monografi",
+      "ozet": "h. 351 tarihli Kahire nüshasıyla korunmuştur.",
+      "gas": "GAS IX, 82"
+    },
+    {
+      "baslik": "Meʿâni'l-Kurʾân ve iʿrâbuh",
+      "deger": "h. 368 tarihli nüshalarla korunan büyük Kurʾân filolojisi eseri",
+      "ozet": "İbn Cinnî ve el-Ezherî'nin kaynağı; Ebû ʿAlî el-Fârisî eleştirmiş, er-Rummânî şerh etmiştir.",
+      "gas": "GAS VIII, 100–101, 110"
+    }
+  ],
+  "biyografi": [
+    "Ebû İshâk İbrâhîm b. es-Serî tahminen 230/844 yılında Bağdat'ta doğdu (GAS IX, 81). GAS VII ise doğumunu 241/855 civarına koyar (GAS VII, 352). Önce Kûfeli Saʿleb'in yanında okudu, 17 yaşında onu bırakıp Basralı el-Müberred'e geçti. Geçimini cam cilalama işinden sağladı ve kazancından hocası el-Müberred'e ders karşılığı her gün bir dirhem verdi (GAS IX, 81). Daha sonra eş-Şarât'ta Benû Mârika'nın evinde ders verdi. Öğrencisi el-Kâsım b. ʿUbeydullâh, Halife el-Muʿtazıd'ın veziri olunca onun hizmetinde kâtip olarak çalıştı (GAS IX, 81). Halife el-Muʿtazıd, Muhammed b. Yahyâ en-Nedîm'in tablolar hâlinde bıraktığı Câmiʿu'l-mantık adlı dil eserinin şerhi için birçok filoloğun teklifini almış, işi ez-Zeccâc üstlenmiştir (GAS VIII, 99).",
+    "311/923'te Bağdat'ta öldü (GAS IX, 81). Öğrencileri arasında ez-Zeccâcî, Ebû ʿAlî el-Fârisî, İbn Vellâd, Ebû Caʿfer en-Nehhâs ve er-Rummânî bulunur (GAS IX, 81). GAS ayrıca İbnü's-Serrâc'ın da ondan ders aldığını, el-Âmidî, Mısırlı Muhammed b. İshâk el-Kindî, Ebû İshâk en-Necîremî ve İbn ʿAyzûn'un ondan okuduğunu kaydeder (GAS VIII, 243; IX, 82, 101, 209)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin'e göre ez-Zeccâc hiç şüphesiz kendi kuşağının en iyi dilbilgisi uzmanlarından biridir. Ağırlıklı olarak Basra görüşlerini temsil etmekle birlikte iki rakip ekolü bir araya getirmeyi başarmış ve böylece Bağdat ekolünün asıl kurucusu olmuştur. Çağdaşları arasında dilbilgisinde kıyas sisteminin gelişimine önemli katkı yapanlardandır (GAS IX, 81). Eserleri ve kaynaklardaki bilgiler, özellikle delillendirmede Sîbeveyh'ten ve diğer dilbilgisi uzmanlarından sık sık ayrıldığını gösterir (GAS IX, 31, 81).",
+    "Polemikçi bir yanı da vardır. Eski hocası Saʿleb'in el-Fasîh'ine itirazlar yazmış, bu tartışma İbn Hâleveyh'in Saʿleb'i savunan bir reddiyesine yol açmıştır (GAS VIII, 99, 142). Sîbeveyh'in Kitâb'ına dair şerhi el-Müberred'in eleştirel şerhine karşı yazılmıştır (GAS IX, 80, 82). Kendisi de eleştiriden uzak kalmamış, öğrencisi Ebû ʿAlî el-Fârisî Meʿâni'l-Kurʾân'ındaki eksikleri ayrı bir eserde toplamıştır (GAS VIII, 100, 110)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Bağdat dilbilgisi ekolünün kuruluşu",
+      "alt_baslik": "Basra ve Kûfe görüşlerinin birleştirilmesi ve kıyas",
+      "alan": "Dilbilgisi",
+      "metin": "Sezgin ez-Zeccâc'ı, Basra görüşlerini temsil etmekle beraber iki rakip ekolü bir araya getirmeyi başaran ve Bağdat ekolünün asıl kurucusu olan âlim olarak tanımlar (GAS IX, 81; XVI, 286). el-Müberred'in öğrencileri Bağdat'ta dilbilgisi çalışmalarını sürdürmüş, bunlardan özellikle ez-Zeccâc ve İbnü's-Serrâc alanı geliştirmiştir. ez-Zeccâc ekolün geleneksel tutumuna çok bağlı kalmamış, Sîbeveyh'in koyduğu kurallardan sık sık ayrılmıştır (GAS IX, 31). Dilbilgisinde kıyas sisteminin gelişimine önemli katkı yapanlardandır (GAS IX, 81).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "Sezgin'in değerlendirmesi; G. Weil'in İnsâf neşrine girişi ve Ş. Dayf, el-Medârisü'n-nahviyye 137–139 (GAS IX, 81).",
+      "onculler": "Hocaları [[saleb|Saʿleb]] (Kûfe) ve [[el-muberred|el-Müberred]] (Basra); [[sibeveyh|Sîbeveyh]]'in Kitâb'ı (GAS IX, 81).",
+      "ihtiyat_kaydi": "Ekol kuruculuğu yargısı Sezgin'e aittir; GAS bu görüşü ayrıntılı örneklerle tartışmaz.",
+      "sonraki_etki": "ez-Zeccâcî gibi öğrencileri eklektik tutumu sürdürmüştür (GAS IX, 88). Öğrencileri Mısır'da da bu geleneği temsil etmiştir (GAS IX, 206–209).",
+      "gas": "GAS IX, 31, 81, 88; XVI, 286"
+    },
+    {
+      "no": 2,
+      "baslik": "Kurʾân'ın anlam ve iʿrâbı",
+      "alt_baslik": "Meʿâni'l-Kurʾân ve iʿrâbuh",
+      "alan": "Kurʾân filolojisi",
+      "metin": "Bütün eser listelerinde Meʿâni'l-Kurʾân, İbn Hayr'da Meʿâni'l-Kurʾân ve iʿrâbuh adıyla geçen bu eser İbn Cinnî'nin Muhteseb'inin ve el-Ezherî'nin kaynakları arasındadır (GAS VIII, 99–100). h. 368 tarihli Beyazıt ve Carullah nüshaları başta olmak üzere çok sayıda yazmayla korunmuştur (GAS VIII, 100). Öğrencisi Ebû ʿAlî el-Fârisî eserin ihmal ettiği noktaları el-Iğfâl'de toplamış, er-Rummânî eseri şerh etmiş, es-Sîrâfî'nin oğlu Yûsuf ile el-Lahmî şâhid beyitlerini açıklamıştır (GAS VIII, 100–101, 110, 113; XVI, 293).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Beyazıt 247 (h. 368), Carullah 44 (h. 368), Köprülü 43 (h. 395); Tahran, Meclis 4685 (h. 504); Rabat, Evkâf 333 (h. 382) ve diğerleri (GAS VIII, 100).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "el-Ebyârî'nin ez-Zeccâc adıyla yayımladığı İʿrâbü'l-Kurʾân ona ait değildir; Ebû ʿAlî el-Fârisî ve İbn Cinnî'yi alıntılayan daha geç bir müellifin eseridir (GAS VIII, 100).",
+      "sonraki_etki": "Ebû ʿAlî el-Fârisî, el-Iğfâl; er-Rummânî, Şerhu K. el-Meʿânî; Yûsuf es-Sîrâfî, Ebyâtü Meʿâni'z-Zeccâc; el-Lahmî'nin şâhid şerhi (GAS VIII, 100–101, 110, 113; XVI, 293).",
+      "gas": "GAS I, 49; VIII, 99–101, 110, 113; XVI, 293"
+    },
+    {
+      "no": 3,
+      "baslik": "Munsarif olan ve olmayan isimler",
+      "alt_baslik": "K. Mâ yensarif ve mâ lâ yensarif",
+      "alan": "Dilbilgisi",
+      "metin": "Sezgin bu kitabı, konusu üzerine yazılmış ve günümüze ulaşmış en eski monografi olarak niteler. Eserde ʿÎsâ b. ʿUmer, Yûnus b. Habîb ve el-Halîl b. Ahmed'e atıf yapılır. Tek nüshası h. 351 tarihli Kahire yazmasıdır ve H. M. Karâʿa tarafından 1971'de yayımlanmıştır (GAS IX, 82).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Kahire, Dâr, nahv 149 (100 vr., h. 351) (GAS IX, 82).",
+      "onculler": "ʿÎsâ b. ʿUmer, Yûnus b. Habîb ve [[el-halil-b-ahmed|el-Halîl b. Ahmed]] (GAS IX, 82).",
+      "ihtiyat_kaydi": "'En eski' nitelemesi günümüze ulaşan eserler için geçerlidir.",
+      "sonraki_etki": "H. M. Karâʿa neşri ve mukaddimesi (Kahire 1971), ez-Zeccâc'ın diğer eserlerinin nüshalarını da tanıtır (GAS VIII, 99–100; IX, 82).",
+      "gas": "GAS IX, 82"
+    },
+    {
+      "no": 4,
+      "baslik": "Feʿale ve efʿale kalıpları",
+      "alt_baslik": "K. Feʿaltü ve efʿaltü",
+      "alan": "Dilbilgisi",
+      "metin": "Bütün eser listelerinde geçen bu kitap, yazmalarda Arapların feʿaltü ve efʿaltü lafzıyla konuştuğu kelimeler başlığını taşır. Eserde Ebû ʿUbeyde, Ebû Zeyd el-Ensârî ve Ebü'l-Hattâb el-Ahfeş alıntılanır (GAS IX, 82). Şimdiye kadarki en eski yazması h. 592 tarihli Bursa nüshasıdır (GAS IX, 243). İbn Hayr'a göre daha sonra yazılan aynı adlı bir eser onunkinden üç kat daha kapsamlıdır (GAS IX, 221).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Bursa, Haraççıoğlu 1422/3 (h. 592); Şam, Zâhiriyye 7305 (h. 627); Kahire, Dâr, mec. 234 ve diğerleri (GAS IX, 82, 243).",
+      "onculler": "[[ebu-ubeyde|Ebû ʿUbeyde]], [[ebu-zeyd-el-ensari|Ebû Zeyd el-Ensârî]] ve el-Ahfeş el-Ekber (GAS IX, 82).",
+      "ihtiyat_kaydi": "GAS eserin içeriğini ayrıntılı tanıtmaz.",
+      "sonraki_etki": "Bir el-Efʿâl müellifi ez-Zeccâc'ın kitabını bildiğini söyler (GAS IX, 224). el-Hâncî (1907) ve Hafâcî (1949) neşirleri.",
+      "gas": "GAS IX, 82, 221, 224, 243"
+    },
+    {
+      "no": 5,
+      "baslik": "Saʿleb'in el-Fasîh'ine itirazlar",
+      "alt_baslik": "el-Muʾâhezât ʿale'l-Fasîh ve doğurduğu tartışma",
+      "alan": "Sözlükbilim",
+      "metin": "ez-Zeccâc eski hocası Saʿleb'in el-Fasîh'ine itirazlar yazmıştır. Bu metin eş-Şimşâtî'nin K. en-Nüzeh ve'l-ibtihâc'ındaki muhtasarı sayesinde günümüze ulaşmıştır ve Yâkût ile es-Suyûtî tarafından aktarılır (GAS VIII, 99). İbn Hâleveyh, ez-Zeccâc'ın Saʿleb'e yönelttiği eleştirilere karşı Saʿleb'i savunan bir İntisâr yazmıştır (GAS VIII, 99, 142). eş-Şimşâtî'nin eserinde korunan kısım, iki âlim arasındaki bir muhâtaba olarak tanımlanır (GAS XVI, 358).",
+      "dayanak_turu": "İktibas",
+      "dayanak": "eş-Şimşâtî'nin muhtasarı: Escorial 772/3 (herhalde), Berlin 6933 ve 8506/29, Leiden Or. 2517, Kahire, Dâr, nahv 21 ş; İstanbul Üniv. A.Y. 654/2 (GAS VIII, 99; IX, 327).",
+      "onculler": "[[saleb|Saʿleb]], el-Fasîh (GAS VIII, 99).",
+      "ihtiyat_kaydi": "Metin yalnız eş-Şimşâtî'nin özetiyle korunmuştur; Escorial nüshasının aynı metin olduğu 'herhalde' kaydıyla verilir.",
+      "sonraki_etki": "İbn Hâleveyh'in Saʿleb lehine yazdığı İntisâr (GAS VIII, 99, 179).",
+      "gas": "GAS VIII, 99, 142, 179; IX, 327; XVI, 358"
+    },
+    {
+      "no": 6,
+      "baslik": "Sîbeveyh şerhi ve el-Müberred'e reddiye",
+      "alt_baslik": "Şerhu Kitâbi Sîbeveyh ve Şerhu ebyâti Sîbeveyh",
+      "alan": "Dilbilgisi",
+      "metin": "ez-Zeccâc Sîbeveyh'in Kitâb'ı üzerine, hocası el-Müberred'in eleştirel şerhine karşı yazılmış bir şerh kaleme almıştır. Eser er-Redd ʿale'l-Müberred adıyla da anılır ve Hizâne'de pek çok alıntısı vardır (GAS IX, 58, 80, 82). Kitâb'ın şâhid beyitlerine de ayrı bir şerh yazmıştır; bunun bir nüshası 7./13. yüzyılda Halep'te bulunuyordu. İkisi de korunmamıştır (GAS IX, 58; XVI, 286).",
+      "dayanak_turu": "İktibas",
+      "dayanak": "ʿAbdülkâdir el-Bağdâdî, Hizâne'deki alıntılar (GAS IX, 82).",
+      "onculler": "[[sibeveyh|Sîbeveyh]]'in Kitâb'ı ve [[el-muberred|el-Müberred]]'in eleştirel şerhi (GAS IX, 80, 82).",
+      "ihtiyat_kaydi": "İki eser de günümüze ulaşmamıştır.",
+      "sonraki_etki": "ʿAbdülkâdir el-Bağdâdî'nin Hizâne'si (GAS IX, 82).",
+      "gas": "GAS IX, 58, 80, 82; XVI, 286"
+    },
+    {
+      "no": 7,
+      "baslik": "İnsan bedenine dair sözlük",
+      "alt_baslik": "K. Halkı'l-insân",
+      "alan": "Sözlükbilim",
+      "metin": "Bütün eser listelerinde geçen K. Halkı'l-insân Endülüs'te de biliniyordu ve es-Suyûtî'nin aynı konudaki Gâyetü'l-ihsân'ının kaynaklarındandır. Londra, Berlin, İstanbul, Kahire, Rabat ve Tunus'taki dokuz nüshayla korunmuş, İ. es-Sâmerrâʾî tarafından yayımlanmıştır (GAS VIII, 99–100).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Rabat, Bibl. Gén. D 929 (h. 532); Brit. Libr. Or. 4179/1; Topkapı, Hazine 1723/19 ve diğerleri (GAS VIII, 99–100).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "GAS eserin içeriğini tahlil etmez.",
+      "sonraki_etki": "es-Suyûtî, Gâyetü'l-ihsân; Hizâne'deki alıntılar (GAS VIII, 99–100).",
+      "gas": "GAS VIII, 99–100"
+    },
+    {
+      "no": 8,
+      "baslik": "Envâʾ ve ay adları",
+      "alt_baslik": "K. el-Envâʾ ve esmâʾi'ş-şühûr",
+      "alan": "Meteoroloji",
+      "metin": "ez-Zeccâc'ın eserleri arasında bir K. el-Envâʾ bulunur. el-Bîrûnî bu kitabı el-Âsâr'da bilmiş ve alıntılamıştır; ʿAbdülkâdir el-Bağdâdî onu K. el-Envâʾ ve esmâʾi'ş-şühûr adıyla anar. el-Cevâlîkî ve el-Merzûkî'deki alıntılar da muhtemelen buna dayanır; İbn Sîde'nin el-Muhassas'ında altı kadar yerde göndermesi vardır (GAS VII, 352). Sezgin, Topkapı'daki başlıksız uzun bir metnin çok büyük olasılıkla bu eserden bir alıntı olduğunu düşünür (GAS VII, 352).",
+      "dayanak_turu": "İktibas",
+      "dayanak": "İstanbul, Topkapı Sarayı, Hazine 1723/18 (vr. 124b–135a; başlıksız alıntı) (GAS VII, 352).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Topkapı metninin bu esere ait olduğu bir olasılıktır; GAS onu İbn ʿÂsım'ın Envâʾ'ıyla örtüşen pasajlar üzerinden değerlendirir.",
+      "sonraki_etki": "el-Bîrûnî, el-Âsârü'l-bâkıye; İbn Sîde; el-Merzûkî; es-Sağânî (GAS VII, 352; VIII, 100). Sonraki bir envâʾ kitabı da onu kaynakları arasında sayar (GAS VII, 359).",
+      "gas": "GAS VII, 352, 359; VIII, 100"
+    },
+    {
+      "no": 9,
+      "baslik": "Câmiʿu'l-mantık şerhi",
+      "alt_baslik": "Halife el-Muʿtazıd'ın isteğiyle bir dil eserinin açıklanması",
+      "alan": "Sözlükbilim",
+      "metin": "Muhammed b. Yahyâ en-Nedîm'in (ö. 285/898) sütunlar hâlinde bıraktığı Câmiʿu'l-mantık adlı dil eserinin şerhi için Halife el-Muʿtazıd birçok filoloğun teklifini almış, işi ez-Zeccâc üstlenmiştir (GAS VIII, 99, 166).",
+      "dayanak_turu": "Klasik Kaynak",
+      "dayanak": "İbnü'n-Nedîm 61; Yâkût, İrşâd I, 57–58; el-Kıftî, İnbâh I, 164–165 (GAS VIII, 99).",
+      "onculler": "Muhammed b. Yahyâ en-Nedîm'in Câmiʿu'l-mantık'ı (GAS VIII, 166).",
+      "ihtiyat_kaydi": "Şerh günümüze ulaşmamıştır.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VIII, 99, 166"
+    },
+    {
+      "no": 10,
+      "baslik": "Morfoloji ve sözlük monografileri",
+      "alt_baslik": "K. el-Müsellesât, K. el-Elfâz ve diğerleri",
+      "alan": "Dilbilgisi",
+      "metin": "Eser listelerinde geçmeyen K. el-Müsellesât, harekesi değiştikçe anlamı değişen kelimeleri konu alan bir eserdir ve iki nüshayla korunmuştur. K. el-Elfâz da Rabat'taki bir nüshayla günümüze ulaşmıştır (GAS VIII, 99; IX, 82). Bunların yanında müzekker ile müennesin farkına, maksûr ve memdûda, atların yaratılışına ve nadir kelimelere dair kitapları yalnız adlarıyla bilinir (GAS VIII, 99–100; IX, 82). Besmelenin anlamına dair K. el-İbâne ve't-tefhîm ise Gotha'da korunmuştur (GAS VIII, 101).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Princeton, Garrett (Yahuda) 3752 (h. 774); Rabat, Kettânî 996; Gotha 727 (GAS VIII, 99, 101; IX, 82).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "K. el-İştikâk için GAS VIII, 99'da verilen Şehid Ali 2358/2 nüshası, GAS VIII, 101 ve IX ekinde İbnü's-Serrâc'ın İştikâk'ı olarak tanıtılır.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VIII, 99–101; IX, 82, 327"
+    },
+    {
+      "no": 11,
+      "baslik": "Aruz ve kafiye",
+      "alt_baslik": "el-ʿArûdî'nin kaynağı olan kitap",
+      "alan": "Edebiyat kuramı",
+      "metin": "Sezgin, Ebü'l-Hasan el-ʿArûdî'nin çok geniş kapsamlı fakat gereksiz malzemesi yüzünden eleştirilen aruz kitabında çoğunlukla ez-Zeccâc'ın kitabından alıntı yaptığının ve kafiye ilmi bölümünden îkâʿ bölümünü kendi kitabına eklediğinin söylendiğini kaydeder (GAS XVI, 125).",
+      "dayanak_turu": "Klasik Kaynak",
+      "dayanak": "GAS XVI, 125'teki el-ʿArûdî maddesi.",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "ez-Zeccâc'ın aruz kitabının adı GAS'ta verilmez ve eser listelerinde ayrıca kaydedilmez.",
+      "sonraki_etki": "Ebü'l-Hasan el-ʿArûdî'nin K. el-ʿArûd'u (GAS XVI, 125).",
+      "gas": "GAS XVI, 125"
+    },
+    {
+      "no": 12,
+      "baslik": "Öğrenci halkası ve Mısır'a uzanan etki",
+      "alt_baslik": "ez-Zeccâcî, Ebû ʿAlî el-Fârisî, en-Nehhâs, İbn Vellâd",
+      "alan": "Dilbilgisi",
+      "metin": "ez-Zeccâc'ın öğrencileri 4./10. yüzyıl dilbilgisinin önde gelen adlarıdır: lakabını ondan alan ez-Zeccâcî, Ebû ʿAlî el-Fârisî, er-Rummânî ve muhtemelen İbnü's-Serrâc (GAS IX, 81–82, 88, 111). Mısırlı İbn Vellâd Bağdat'ta Sîbeveyh'in Kitâb'ını ondan okumuş, memleketine dönünce en-Nehhâs ile rekabete girmiştir. en-Nehhâs ile Muhammed b. İshâk el-Kindî de ondan okuyup Mısır'a dönmüştür (GAS IX, 206–209). Necîremli Ebû İshâk İbrâhîm b. ʿAbdullâh da onun yanında öğrenim görüp Mısır'da İhşîdîlerin hizmetine girmiştir (GAS VIII, 243).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "GAS IX'daki öğrenci maddeleri ve VIII, 243.",
+      "onculler": "Hocaları [[saleb|Saʿleb]] ve [[el-muberred|el-Müberred]] (GAS IX, 81).",
+      "ihtiyat_kaydi": "İbnü's-Serrâc'ın ondan ders aldığı 'görünüşe göre' kaydıyla verilir (GAS IX, 82).",
+      "sonraki_etki": "ez-Zeccâcî'nin K. el-Cümel'i ve Ebû ʿAlî el-Fârisî'nin eserleri (GAS IX, 88, 102).",
+      "gas": "GAS VIII, 243; IX, 81–82, 88, 98, 101–102, 111, 168, 206–209"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Dilbilgisi ekolleri",
+      "oncul": "Basra ve Kûfe ekollerinin rekabeti",
+      "katki": "İki ekolü birleştiren Bağdat ekolü; kıyasın geliştirilmesi",
+      "modern": "ez-Zeccâcî ve sonraki eklektik dilbilgisi",
+      "gas": "GAS IX, 31, 81"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "saleb",
+      "ad": "Saʿleb",
+      "tur": "İlk hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "17 yaşına kadar yanında okudu.",
+      "gas": "GAS IX, 81"
+    },
+    {
+      "hedef": "saleb",
+      "ad": "Saʿleb",
+      "tur": "Eleştirdiği hocası",
+      "kategori": "polemik",
+      "alan": "Sözlükbilim",
+      "ozet": "el-Fasîh'ine itirazlar yazdı; İbn Hâleveyh Saʿleb'i savundu.",
+      "gas": "GAS VIII, 99, 142"
+    },
+    {
+      "hedef": "el-muberred",
+      "ad": "el-Müberred",
+      "tur": "Hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Günde bir dirhem vererek yanında okudu.",
+      "gas": "GAS IX, 78, 81"
+    },
+    {
+      "hedef": "el-muberred",
+      "ad": "el-Müberred",
+      "tur": "Reddiye yazdığı hocası",
+      "kategori": "polemik",
+      "alan": "Dilbilgisi",
+      "ozet": "Sîbeveyh şerhini el-Müberred'in eleştirel şerhine karşı yazdı.",
+      "gas": "GAS IX, 80, 82"
+    },
+    {
+      "hedef": "sibeveyh",
+      "ad": "Sîbeveyh",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Dilbilgisi",
+      "ozet": "Kitâb'ını ve şâhid beyitlerini şerh etti; delillendirmede sık sık ondan ayrıldı.",
+      "gas": "GAS IX, 31, 58, 82"
+    },
+    {
+      "hedef": "ez-zeccaci",
+      "ad": "ez-Zeccâcî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Lakabını hocasından aldı ve düşüncelerini sürdürdü.",
+      "gas": "GAS IX, 81, 88"
+    },
+    {
+      "hedef": "ebu-ali-el-farisi",
+      "ad": "Ebû ʿAlî el-Fârisî",
+      "tur": "Öğrencisi ve eleştireni",
+      "kategori": "aile-ogrenci",
+      "alan": "Kurʾân filolojisi",
+      "ozet": "Öğrencisidir; Meʿâni'l-Kurʾân'daki eksikleri el-Iğfâl'de topladı.",
+      "gas": "GAS VIII, 110; IX, 81, 102"
+    },
+    {
+      "hedef": "er-rummani",
+      "ad": "er-Rummânî",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Kurʾân filolojisi",
+      "ozet": "Meʿâni'l-Kurʾân'ı şerh etti.",
+      "gas": "GAS VIII, 113; IX, 111"
+    },
+    {
+      "hedef": "ibnus-serrac",
+      "ad": "İbnü's-Serrâc",
+      "tur": "Muhtemel öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Görünüşe göre ondan da ders aldı.",
+      "gas": "GAS IX, 82"
+    },
+    {
+      "hedef": "en-nehhas",
+      "ad": "Ebû Caʿfer en-Nehhâs",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Kurʾân filolojisi",
+      "ozet": "Bağdat'ta ondan okuyup Mısır'a döndü.",
+      "gas": "GAS IX, 81, 207"
+    },
+    {
+      "hedef": "ibn-vellad",
+      "ad": "İbn Vellâd",
+      "tur": "Öğrencisi",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Sîbeveyh'in Kitâb'ını ondan okudu.",
+      "gas": "GAS IX, 206"
+    },
+    {
+      "hedef": "ibn-haleveyh",
+      "ad": "İbn Hâleveyh",
+      "tur": "Karşı reddiye yazarı",
+      "kategori": "polemik",
+      "alan": "Sözlükbilim",
+      "ozet": "Saʿleb'i ez-Zeccâc'ın itirazlarına karşı savundu.",
+      "gas": "GAS VIII, 99, 179"
+    },
+    {
+      "hedef": "el-kasim-b-ubeydullah",
+      "ad": "el-Kâsım b. ʿUbeydullâh",
+      "tur": "Öğrencisi ve hamisi",
+      "kategori": "islam-etki",
+      "alan": "Yönetim",
+      "ozet": "el-Muʿtazıd'ın veziri olunca ez-Zeccâc'ı kâtibi yaptı.",
+      "gas": "GAS IX, 81"
+    },
+    {
+      "hedef": "es-simsati",
+      "ad": "eş-Şimşâtî",
+      "tur": "Eserini koruyan",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "K. en-Nüzeh'te Fasîh itirazlarının muhtasarını korudu.",
+      "gas": "GAS VIII, 99; XVI, 358"
+    },
+    {
+      "hedef": "el-biruni",
+      "ad": "el-Bîrûnî",
+      "tur": "Yararlanan",
+      "kategori": "islam-etki",
+      "alan": "Meteoroloji",
+      "ozet": "el-Âsâr'da K. el-Envâʾ'ı bildi ve alıntıladı.",
+      "gas": "GAS VII, 352"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "Meʿâni'l-Kurʾân ve iʿrâbuh",
+      "alternatif_ad": "Meʿâni'l-Kurʾân; Muhtasar fî iʿrâbi'l-Kurʾân ve meʿânîh",
+      "alan": "Kurʾân filolojisi",
+      "statu": "Mevcut",
+      "ozet": "Kurʾân'ın anlam ve iʿrâbına dair büyük eser.",
+      "nushalar": [
+        "İstanbul, Beyazıt 247 (1. cüz, 134 vr., h. 368)",
+        "İstanbul, Carullah 44 (230 vr., h. 368)",
+        "İstanbul, Süleymaniye 189 (4. cüz, 201 vr., h. 589)",
+        "İstanbul, Köprülü 42 (1. cüz, 162 vr., h. 7. yy.)",
+        "İstanbul, Köprülü 43 (33 vr., h. 395)",
+        "İstanbul, Topkapı Sarayı, Ahmet III 122 (3. cüz, 83 vr., h. 8. yy.)",
+        "İstanbul, Topkapı Sarayı, Ahmet III 123 (2. cüz, 171 vr., h. 593)",
+        "İstanbul, Topkapı Sarayı, Emanet 559 (170 vr., h. 663)",
+        "İstanbul, Kara Mustafa 96",
+        "İstanbul, Kara Mustafa 97",
+        "Tahran, Meclis 4685 (210 vr., h. 504)",
+        "Kahire, Üniversite 24041",
+        "Kahire, Dâr, Talʿat, tefsîr 467 (1. kısım, 520 vr., h. 617)",
+        "Rabat, Bibl. Gén., Evkâf 333 (10 c., h. 382)",
+        "Şam, Zâhiriyye, ʿâmm 181 (2. kısım, 246 vr., h. 5. veya 6. yy.)",
+        "Londra, Brit. Libr., Belshâh koleksiyonu (eksik, h. 6. veya 7. yy.)"
+      ],
+      "nesir_tercume": "Eleştiri: Ebû ʿAlî el-Fârisî, el-Iğfâl. Şerh: er-Rummânî (kayıp). Şâhid şerhleri: Yûsuf es-Sîrâfî (kayıp); el-Lahmî (Rabat, Hamzaviyye 37).",
+      "gas": "GAS I, 49; VIII, 99–101"
+    },
+    {
+      "no": 2,
+      "ad": "K. el-İbâne ve't-tefhîm ʿan maʿnâ bismillâhi'r-rahmâni'r-rahîm",
+      "alternatif_ad": "Şerhu bismillâhi'r-rahmâni'r-rahîm",
+      "alan": "Kurʾân filolojisi",
+      "statu": "Mevcut",
+      "ozet": "Besmelenin anlamı; Endülüs'te biliniyordu.",
+      "nushalar": [
+        "Gotha 727 (9 vr.)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 101"
+    },
+    {
+      "no": 3,
+      "ad": "İʿrâbü'l-Kurʾân",
+      "alternatif_ad": "el-mensûb ile'z-Zeccâc",
+      "alan": "Kurʾân filolojisi",
+      "statu": "Reddedilen",
+      "ozet": "el-Ebyârî'nin ez-Zeccâc adıyla yayımladığı eser daha geç bir müellife aittir.",
+      "nushalar": [],
+      "nesir_tercume": "nşr. İ. el-Ebyârî, Kahire 1963–65.",
+      "gas": "GAS VIII, 100"
+    },
+    {
+      "no": 4,
+      "ad": "K. el-Elfâz",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "Sözlüksel ifadeler.",
+      "nushalar": [
+        "Rabat, Bibl. Gén., Kettânî 996 (s. 135–219)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 99"
+    },
+    {
+      "no": 5,
+      "ad": "K. el-İştikâk",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "Bütün eser listelerinde geçer; GAS VIII, 99'da verilen Şehid Ali nüshası, GAS VIII, 101 ve IX ekinde İbnü's-Serrâc'ın eseri olarak tanıtılır.",
+      "nushalar": [
+        "İstanbul, Şehid Ali 2358/2 (vr. 26–41; aidiyeti tartışmalı)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 99, 101; IX, 327"
+    },
+    {
+      "no": 6,
+      "ad": "el-Muʾâhezât ʿale'l-Fasîh li-Saʿleb",
+      "alternatif_ad": "er-Redd ʿalâ Saʿleb fi'l-Fasîh",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "Saʿleb'in el-Fasîh'ine itirazlar; eş-Şimşâtî'nin muhtasarıyla korunmuştur.",
+      "nushalar": [
+        "Escorial 772/3 (8 vr., h. 710; herhalde)",
+        "Berlin 6933",
+        "Berlin 8506/29",
+        "Leiden, Or. 2517 (5 vr.)",
+        "Kahire, Dâr, nahv 21 ş (2 vr.)",
+        "İstanbul, Üniversite, A.Y. 654/2 (vr. 15–16, h. 767)"
+      ],
+      "nesir_tercume": "Karşı reddiye: İbn Hâleveyh, İntisâr li-Ebi'l-ʿAbbâs Saʿleb.",
+      "gas": "GAS VIII, 99, 142; IX, 327"
+    },
+    {
+      "no": 7,
+      "ad": "Şerhu Câmiʿi'l-mantık",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Muhammed b. Yahyâ en-Nedîm'in tablolar hâlindeki dil eserinin, el-Muʿtazıd'ın isteğiyle yapılan şerhi.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 99, 166"
+    },
+    {
+      "no": 8,
+      "ad": "K. en-Nevâdir",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Tahminen nadir kelimelere dair; bütün listelerde.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS II, 89; VIII, 99"
+    },
+    {
+      "no": 9,
+      "ad": "K. Halkı'l-insân",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "İnsan bedenine dair terimler.",
+      "nushalar": [
+        "Londra, Brit. Libr., Or. 4179/1 (vr. 1–14, h. 1249)",
+        "Berlin, Dahdâh 287/2",
+        "İstanbul, Topkapı Sarayı, Hazine 1723/19 (vr. 135b–143a)",
+        "Kahire, Dâr, luğa 315 (20 vr.)",
+        "Kahire, Dâr, mec. 234/3 (vr. 116a–128a, h. 975)",
+        "Rabat, Bibl. Gén., D 929 (16 vr., h. 532)",
+        "Tunus, Bibl. Nat. 4678 (30 vr.)",
+        "Tunus, ʿAbdülvehhâb 18535 (14 vr., h. 6. yy.)"
+      ],
+      "nesir_tercume": "nşr. İ. es-Sâmerrâʾî, MMTİ 10/1962 ve Resâʾil fi'l-luğa, Bağdat 1964.",
+      "gas": "GAS VIII, 99–100"
+    },
+    {
+      "no": 10,
+      "ad": "K. el-Fark",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "İnsan ve hayvan organlarının adları; 7./13. yüzyılda Halep'te bulunuyordu.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 100"
+    },
+    {
+      "no": 11,
+      "ad": "K. Halkı'l-feres",
+      "alternatif_ad": "",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "Atın yaratılışı; bütün listelerde.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS VIII, 100"
+    },
+    {
+      "no": 12,
+      "ad": "K. el-Envâʾ ve esmâʾi'ş-şühûr",
+      "alternatif_ad": "K. el-Envâʾ",
+      "alan": "Meteoroloji",
+      "statu": "İktibas",
+      "ozet": "Envâʾ ve ay adları; el-Bîrûnî ve başkaları alıntılar. Topkapı'daki başlıksız uzun metin muhtemelen buradandır.",
+      "nushalar": [
+        "İstanbul, Topkapı Sarayı, Hazine 1723/18 (vr. 124b–135a; başlıksız alıntı, muhtemelen)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS VII, 352; VIII, 100"
+    },
+    {
+      "no": 13,
+      "ad": "K. el-Fark beyne'l-müʾennes ve'l-müzekker",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Müennes ile müzekker arasındaki fark; el-Enbârî'de geçer.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 81"
+    },
+    {
+      "no": 14,
+      "ad": "K. el-Maksûr ve'l-memdûd",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Keşfü'z-zunûn'a göre.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 81"
+    },
+    {
+      "no": 15,
+      "ad": "K. el-Müsellesât",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Mevcut",
+      "ozet": "Eser listelerinde geçmez.",
+      "nushalar": [
+        "Bağdat, Külliyetü'l-Âdâb, Mahfûz derlemesi (h. 1053 tarihli bir antoloji içinde)",
+        "Princeton, Garrett (Yahuda) 3752 (vr. 171b–175b, h. 774)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 81"
+    },
+    {
+      "no": 16,
+      "ad": "K. Mâ yensarif ve mâ lâ yensarif",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Mevcut",
+      "ozet": "Munsarif olan ve olmayan isimler; konusunda günümüze ulaşan en eski monografi.",
+      "nushalar": [
+        "Kahire, Dâr, nahv 149 (100 vr., h. 351)"
+      ],
+      "nesir_tercume": "nşr. H. M. Karâʿa, Kahire 1971.",
+      "gas": "GAS IX, 82"
+    },
+    {
+      "no": 17,
+      "ad": "K. Feʿaltü ve efʿaltü",
+      "alternatif_ad": "K. fîmâ tekellemet bihi'l-ʿarab ʿalâ lafzı feʿaltü ve efʿaltü",
+      "alan": "Dilbilgisi",
+      "statu": "Mevcut",
+      "ozet": "Feʿale ve efʿale kalıpları.",
+      "nushalar": [
+        "Bursa, Haraççıoğlu 1422/3 (vr. 29–55, h. 592; en eski nüsha)",
+        "Şam, Zâhiriyye, ʿâmm 7305 (vr. 55b–100, h. 627)",
+        "Kahire, Dâr, mec. 234 (vr. 144a–155a, h. 979)",
+        "İstanbul, Topkapı Sarayı, Ahmet III 2729 (8 vr., h. 9. yy.)",
+        "İstanbul, Vehbi 1915 (35 vr.)",
+        "İstanbul, Köprülü II, 343/2 (vr. 56–78, h. 1115)",
+        "Bursa, Ulucami 3366/1 (vr. 1b–17b, h. 1127)"
+      ],
+      "nesir_tercume": "nşr. M. E. el-Hâncî, et-Turafü'l-edebiyye, Kahire 1907, s. 129–188; M. ʿA. Hafâcî, Kahire 1949.",
+      "gas": "GAS IX, 82, 243"
+    },
+    {
+      "no": 18,
+      "ad": "K. Muhtasari'n-nahv",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Şüpheli",
+      "ozet": "Bütün listelerde geçer; Meknes'teki adsız dilbilgisi kitabı ve şerhi belki bu eserdir.",
+      "nushalar": [
+        "Meknes, el-Câmiʿu'l-Aʿzam 351 (adsız; belki)"
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 82"
+    },
+    {
+      "no": 19,
+      "ad": "Şerhu Kitâbi Sîbeveyh",
+      "alternatif_ad": "er-Redd ʿale'l-Müberred",
+      "alan": "Dilbilgisi",
+      "statu": "İktibas",
+      "ozet": "el-Müberred'in eleştirel şerhine karşı; Hizâne'de pek çok alıntı.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 58, 80, 82"
+    },
+    {
+      "no": 20,
+      "ad": "Şerhu ebyâti Sîbeveyh",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Kayıp",
+      "ozet": "Kitâb'ın şâhid beyitleri; 7./13. yüzyılda Halep'te bir nüshası vardı.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 58; XVI, 286"
+    },
+    {
+      "no": 21,
+      "ad": "K. eş-Şecere el-müsemmâ bi-K. et-Takrîb",
+      "alternatif_ad": "",
+      "alan": "Dilbilgisi",
+      "statu": "Şüpheli",
+      "ozet": "Brockelmann ona atfeder; GAS yalnız dipnotta anar.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS IX, 82"
+    },
+    {
+      "no": 22,
+      "ad": "Aruz ve kafiye kitabı",
+      "alternatif_ad": "",
+      "alan": "Edebiyat kuramı",
+      "statu": "İktibas",
+      "ozet": "Adı verilmeyen eser; Ebü'l-Hasan el-ʿArûdî büyük ölçüde ondan alıntılamış, îkâʿ bölümünü kendi kitabına almıştır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 125"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 17,
+      "kutuphaneler": "Beyazıt, Carullah, Süleymaniye, Köprülü, Topkapı, Kara Mustafa, Şehid Ali, Vehbi, Üniversite"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 7,
+      "kutuphaneler": "Dâr, Talʿat, Üniversite"
+    },
+    {
+      "sehir": "Bursa",
+      "ulke": "Türkiye",
+      "sayi": 2,
+      "kutuphaneler": "Haraççıoğlu, Ulucami"
+    },
+    {
+      "sehir": "Rabat",
+      "ulke": "Fas",
+      "sayi": 3,
+      "kutuphaneler": "Bibl. Gén."
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 2,
+      "kutuphaneler": "Zâhiriyye"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 3,
+      "kutuphaneler": "Staatsbibliothek, Dahdâh"
+    },
+    {
+      "sehir": "Tunus",
+      "ulke": "Tunus",
+      "sayi": 2,
+      "kutuphaneler": "Bibl. Nat., ʿAbdülvehhâb"
+    },
+    {
+      "sehir": "Londra",
+      "ulke": "Birleşik Krallık",
+      "sayi": 2,
+      "kutuphaneler": "British Library"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "İran",
+      "sayi": 1,
+      "kutuphaneler": "Meclis"
+    },
+    {
+      "sehir": "Gotha",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Forschungsbibliothek"
+    },
+    {
+      "sehir": "Princeton",
+      "ulke": "ABD",
+      "sayi": 1,
+      "kutuphaneler": "Garrett (Yahuda)"
+    },
+    {
+      "sehir": "Bağdat",
+      "ulke": "Irak",
+      "sayi": 1,
+      "kutuphaneler": "Külliyetü'l-Âdâb"
+    },
+    {
+      "sehir": "Escorial",
+      "ulke": "İspanya",
+      "sayi": 1,
+      "kutuphaneler": "Escorial"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 1,
+      "kutuphaneler": "Universiteitsbibliotheek"
+    },
+    {
+      "sehir": "Meknes",
+      "ulke": "Fas",
+      "sayi": 1,
+      "kutuphaneler": "el-Câmiʿu'l-Aʿzam"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "ez-Zeccâcî, Mecâlisü'l-ʿulemâʾ",
+        "nitelik": "Meclis tutanakları",
+        "bilgi": "116–118, 296–297, 307–312",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "İbnü'n-Nedîm, el-Fihrist",
+        "nitelik": "Eser listesi",
+        "bilgi": "60–61",
+        "gas": "GAS IX, 81; XVI, 286"
+      },
+      {
+        "eser": "el-Kıftî, İnbâhü'r-ruvât",
+        "nitelik": "Biyografi",
+        "bilgi": "I, 159–166",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "Yâkût, İrşâdü'l-erîb",
+        "nitelik": "Biyografi",
+        "bilgi": "I, 130–151",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "İbn Hallikân, Vefeyât",
+        "nitelik": "Biyografi",
+        "bilgi": "I, 13–14",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "ez-Zübeydî; el-Enbârî, Nüzhe; Ebü't-Tayyib, Merâtib",
+        "nitelik": "Biyografi",
+        "bilgi": "121–122; 167–169; 83",
+        "gas": "GAS IX, 81"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "Mâ yensarif ve mâ lâ yensarif, nşr. H. M. Karâʿa",
+        "dil": "Arapça",
+        "bilgi": "Kahire 1971",
+        "gas": "GAS IX, 82"
+      },
+      {
+        "eser": "K. Halkı'l-insân, nşr. İ. es-Sâmerrâʾî",
+        "dil": "Arapça",
+        "bilgi": "Bağdat 1962, 1964",
+        "gas": "GAS VIII, 99–100"
+      },
+      {
+        "eser": "K. Feʿaltü ve efʿaltü, nşr. el-Hâncî; Hafâcî",
+        "dil": "Arapça",
+        "bilgi": "Kahire 1907; 1949",
+        "gas": "GAS IX, 82"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "M. Ş. et-Tikrîtî, ez-Zeccâc: hayâtuhû ve âsâruhû ve mezhebühû fi'n-nahv",
+        "nitelik": "Yüksek lisans tezi",
+        "konu": "Bağdat 1969",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "A. R. en-Neffâh, RAAD 48–49/1973–74",
+        "nitelik": "Makale",
+        "konu": "Sözde İʿrâbü'l-Kurʾân'ın müellifi",
+        "gas": "GAS VIII, 100"
+      },
+      {
+        "eser": "Ş. Dayf, el-Medârisü'n-nahviyye",
+        "nitelik": "Monografi",
+        "konu": "s. 137–139, Sîbeveyh'ten ayrılışları",
+        "gas": "GAS IX, 81"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Brockelmann, GAL I, 110; S I, 170",
+        "kapsam": "Eser ve yazma listesi",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "Fihrisü'l-mahtûtât I, 46",
+        "kapsam": "Meʿâni'l-Kurʾân yazmaları",
+        "gas": "GAS VIII, 100"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "G. Flügel, Die grammatischen Schulen der Araber",
+        "kapsam": "s. 98–99",
+        "gas": "GAS IX, 81"
+      },
+      {
+        "eser": "O. Rescher, Abriß II, 152–155",
+        "kapsam": "Edebiyat tarihi",
+        "gas": "GAS IX, 81"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Doğum tarihi",
+      "tur": "Kronoloji",
+      "ozet": "GAS VIII, IX ve XVI tahminen 230/844 verir; GAS VII 241/855 civarını verir.",
+      "gas": "GAS VII, 352; VIII, 99; IX, 81"
+    },
+    {
+      "baslik": "Basralı mı Bağdatlı mı",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "GAS VII onu Basralı filologlar arasında sayar; GAS IX Bağdat'ta doğup öldüğünü ve Bağdat ekolünü kurduğunu söyler.",
+      "gas": "GAS VII, 352; IX, 81"
+    },
+    {
+      "baslik": "Sahte İʿrâbü'l-Kurʾân",
+      "tur": "Atıf Tashihi",
+      "ozet": "el-Ebyârî neşri ez-Zeccâc'a ait değildir.",
+      "gas": "GAS VIII, 100"
+    },
+    {
+      "baslik": "K. el-İştikâk nüshası",
+      "tur": "Atıf Tashihi",
+      "ozet": "Şehid Ali 2358/2 nüshası GAS VIII, 99'da ez-Zeccâc'a, VIII, 101'de ve IX ekinde İbnü's-Serrâc'a verilir.",
+      "gas": "GAS VIII, 99, 101; IX, 327"
+    },
+    {
+      "baslik": "Adaş ez-Zeccâcî ile karışma",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Envâʾ, Emâlî ve Mecâlis gibi aynı adlı eserler dizinlerde iki âlim arasında karışabilir; GAS VII dizini K. el-Envâʾ (ez-Zeccâc) için hem 352 hem 354'ü verir, 354 ez-Zeccâcî'nin eseridir.",
+      "gas": "GAS VII, 352, 354"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS I, 49",
+      "bolum": "Kurʾân ilimleri",
+      "icerik": "Meʿâni'l-Kurʾân ve iʿrâbuh"
+    },
+    {
+      "gas": "GAS II, 89",
+      "bolum": "Şiir",
+      "icerik": "K. en-Nevâdir"
+    },
+    {
+      "gas": "GAS VII, 352",
+      "bolum": "Meteoroloji",
+      "icerik": "Ana madde: K. el-Envâʾ"
+    },
+    {
+      "gas": "GAS VII, 359",
+      "bolum": "Meteoroloji",
+      "icerik": "Sonraki bir envâʾ kitabının kaynağı"
+    },
+    {
+      "gas": "GAS VIII, 99–101",
+      "bolum": "Sözlükbilim",
+      "icerik": "Ana madde: sözlük ve Kurʾân filolojisi eserleri"
+    },
+    {
+      "gas": "GAS VIII, 110, 113, 142, 166, 179, 243",
+      "bolum": "Sözlükbilim",
+      "icerik": "Fârisî, Rummânî, İbn Hâleveyh, en-Nedîm, en-Necîremî"
+    },
+    {
+      "gas": "GAS IX, 31, 58, 80",
+      "bolum": "Dilbilgisi",
+      "icerik": "Bağdat ekolü; Sîbeveyh şerhleri"
+    },
+    {
+      "gas": "GAS IX, 81–82",
+      "bolum": "Dilbilgisi",
+      "icerik": "Ana madde: hayatı ve dilbilgisi eserleri"
+    },
+    {
+      "gas": "GAS IX, 88, 98, 101–102, 111, 168, 206–209, 221, 224",
+      "bolum": "Dilbilgisi",
+      "icerik": "Öğrencileri ve sonraki eserler"
+    },
+    {
+      "gas": "GAS IX, 243, 327",
+      "bolum": "Ekler",
+      "icerik": "Feʿaltü'nün Bursa nüshası; Muʾâhezât'ın İstanbul nüshası"
+    },
+    {
+      "gas": "GAS XVI, 125",
+      "bolum": "Aruz",
+      "icerik": "el-ʿArûdî'nin kaynağı"
+    },
+    {
+      "gas": "GAS XVI, 286, 293, 358",
+      "bolum": "Edebiyat",
+      "icerik": "Ana madde: Şerhu ebyâti Sîbeveyh; Ebyâtü Meʿânî; Muhâtaba"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Meʿâni'l-Kurʾân ve iʿrâbuh (s. 49)."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "K. en-Nevâdir (s. 89)."
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "ana",
+      "ozet": "K. el-Envâʾ (s. 352)."
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "ana",
+      "ozet": "Sözlükbilim ve Kurʾân filolojisi (s. 99–101)."
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "ana",
+      "ozet": "Dilbilgisi ana maddesi (s. 81–82)."
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "Şerhu ebyâti Sîbeveyh (s. 286); aruz kitabı (s. 125); Saʿleb ile muhâtaba (s. 358)."
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "yok",
+      "ozet": ""
+    }
+  ]
+}

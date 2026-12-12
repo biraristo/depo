@@ -1,0 +1,1048 @@
+{
+  "id": "ebu-umer-ez-zahid",
+  "ad_kisa": "Ebû Ömer ez-Zâhid",
+  "ad_tam": "Ebû Ömer Muhammed b. Abdülvâhid el-Mutarriz",
+  "arapca_ad": "",
+  "lakaplar": [
+    "Gulâmu Sa‘leb",
+    "el-Mutarriz",
+    "ez-Zâhid"
+  ],
+  "bati_adlari": [],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "dil-edebiyat",
+  "donem": "III–IV./IX–X. yüzyıllar",
+  "yuzyil_hicri": 4,
+  "dogum": "261/874 (GAS VIII, 154)",
+  "vefat": "345/957 civarı (GAS VIII, 154)",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": {},
+    "olum_yeri": {},
+    "faaliyet_merkezleri": [],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": [
+    "Sözlükbilim",
+    "Gramer",
+    "Takvim",
+    "Hadis",
+    "Tarih"
+  ],
+  "epigraf_ozet": "Bir kelime başka bir kelimeyle açıklanırsa okur ikinci kelimenin anlamına nereden ulaşır? Ebû Ömer ez-Zâhid, el-Mudâhal’de her açıklamayı bir sonraki sorunun başlangıcına dönüştürür. Fuat Sezgin’in eser dökümü, bu zincirlerin gerisinde hocasından aldığı malzemeyi, öğrencilerinin sorularını ve yıllara yayılan ilaveleri de görmemizi sağlar. (GAS VIII, 154–156)",
+  "metodoloji_notu": "Yalnız Fuat Sezgin, GAS. PDF numaraları proje sayfasını, § işareti metin paragrafını gösterir. İlk inceleme sürümü. Yazması doğrulanamayan liste kayıtlarında Şüpheli ifadesi eserin bugünkü durumuna ilişkindir.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "Kelime zincirleri",
+      "deger": "Sözlükbilim",
+      "ozet": "el-Mudâhal ve Ḥallü’l-Mudâhal",
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10 ve GAS VIII, 155–156 · PDF 159"
+    },
+    {
+      "baslik": "Öğrencinin sorularıyla okunan sözlük",
+      "deger": "Sözlükbilim",
+      "ozet": "el-ʿAşerât, Tahran ve Berlin yazmaları",
+      "gas": "GAS VIII, 155–156 · PDF 159 §3–4"
+    },
+    {
+      "baslik": "Dikte edilen metnin büyümesi",
+      "deger": "Sözlükbilim",
+      "ozet": "Laleli 255/4",
+      "gas": "GAS VIII, 155–156 · PDF 159 §§5–6 ve GAS VIII, 157–158 · PDF 161 §§5–8"
+    }
+  ],
+  "biyografi": [
+    "261/874 doğumlu Muhammed b. Abdülvâhid, Kûfe filoloji çevresine mensuptu. Asıl hocası [[saleb|Sa‘leb]] ile bağı, kaynaklarda anıldığı Gulâmu Sa‘leb adında da görülür. Gramer ve sözlük çalışmalarının yanında şiir ve hadisle uğraştı. Sezgin dindarlığı sebebiyle övüldüğünü ve Emevîlere güçlü bir yakınlık duyduğunun aktarıldığını belirtir. Ölümünü 345/957 dolaylarına yerleştirir. Aynı hicrî yıl bazı atıflarda 956 ile karşılanır. (GAS VII, 354, VIII, 154 ve IX, PDF 329 §7)"
+  ],
+  "ilmi_sahsiyet": [
+    "Tenûhî’den aktarılan bir habere bakılırsa Ebû Ömer, dil malzemesiyle dolu otuz bin varağı ezberinden yazdırmıştı. Sezgin bu rakamı abartılı bulur. Rivayetin asıl ilgi çekici yanı, böylesine güçlü bir hafıza iddiasının filologlar arasında şüphe de uyandırmasıdır. Buna karşılık Kıftî, muhaddislerin onu hadis aktarımında güvenilir gördüklerini bildirir. İki değerlendirme, sözlük malzemesinin ve hadis rivayetinin farklı çevrelerde nasıl karşılandığını gösterir. (GAS VIII, 154 ve 158)"
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Kelime zincirleri",
+      "alan": "Sözlükbilim",
+      "alt_baslik": "el-Mudâhal ve Ḥallü’l-Mudâhal",
+      "metin": "Otuz bölümlük el-Mudâhal’de bir sözcüğün karşılığı sonraki açıklamanın hareket noktası olur. Böyle bir dizide sözcüklerin sırasını komşularıyla kurdukları anlam ilişkisi belirler. Eserin bir yerde hocası Sa‘leb adına anılması, derlenen malzemenin kaynağı ile derlemenin sahibini ayırt etmeyi gerektirir.",
+      "dayanak_turu": "GAS metni ve eser kaydı",
+      "dayanak": "el-Mudâhal ve Ḥallü’l-Mudâhal",
+      "onculler": "Malzemenin büyük kısmı Sa‘leb aracılığıyla [[ibnul-arabi|İbnü’l-A‘râbî]]’ye ulaşır.",
+      "ihtiyat_kaydi": "Demîrî’nin Sa‘leb’e yaptığı atıf bu aktarım zinciriyle birlikte okunmalıdır.",
+      "sonraki_etki": "İbn Hayr’ın kaydı eserin Endülüs’te bilindiğini gösterir. Sağânî de eseri kullanmıştır.",
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10 ve GAS VIII, 155–156 · PDF 159"
+    },
+    {
+      "no": 2,
+      "baslik": "Öğrencinin sorularıyla okunan sözlük",
+      "alan": "Sözlükbilim",
+      "alt_baslik": "el-ʿAşerât, Tahran ve Berlin yazmaları",
+      "metin": "el-ʿAşerât’ın kısa fasıllarında ortak kök harflerinin farklı kalıplarda okunmasından doğan biçimler karşılaştırılır. Sezgin, metni yazıya geçiren [[ibn-haleveyh|İbn Hâleveyh]]’in bazı bölümlerde hocasına karşı sorular yönelttiğini bildirir. Öğrencinin sözleri, ders sırasında hangi açıklamaların yeniden ele alındığını izlemeye imkân verir.",
+      "dayanak_turu": "GAS metni ve eser kaydı",
+      "dayanak": "el-ʿAşerât, Tahran ve Berlin yazmaları",
+      "onculler": "Bursa muhtasarındaki rivayetlerin çoğu Sa‘leb üzerinden gelir.",
+      "ihtiyat_kaydi": "Bursa nüshası kısaltılmıştır.",
+      "sonraki_etki": "Kazzâz eseri tamamlamıştır.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §3–4"
+    },
+    {
+      "no": 3,
+      "baslik": "Dikte edilen metnin büyümesi",
+      "alan": "Sözlükbilim",
+      "alt_baslik": "Laleli 255/4",
+      "metin": "Ebû Ömer, el-Yevâḳīt’i 326–331 arasında irticalen yazdırdı. Sonradan yaptığı eklerden bir bölümü el-Miḥrâbiyye adıyla anılır. Kur’an tefsiriyle ilgili Yâḳūtetü’ṣ-ṣırâṭ’ın müstakil bir yazma içinde korunması da büyük bir sözlüğün parçalarının ayrı başlıklarla dolaşıma girebildiğini düşündürür.",
+      "dayanak_turu": "GAS metni ve eser kaydı",
+      "dayanak": "Laleli 255/4",
+      "onculler": "İbnü’n-Nedîm ve Kıftî dikte sürecini aktarır.",
+      "ihtiyat_kaydi": "Tefsir metninin ana eserle bağı ihtimallidir.",
+      "sonraki_etki": "İbn Hayr tefsir bölümünü de kaydeder.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §§5–6 ve GAS VIII, 157–158 · PDF 161 §§5–8"
+    },
+    {
+      "no": 4,
+      "baslik": "Bir sözlüğe ek yazmak ve onu şerh etmek",
+      "alan": "Filoloji",
+      "alt_baslik": "Fâʾitü’l-Faṣîḥ ve Şerḥu’l-Faṣîḥ",
+      "metin": "Sa‘leb’in el-Faṣîḥ’i üzerine yazılan iki metinden birinde sözlüğün kapsamı genişletilirken diğerinde eldeki metin açıklanır. Sezgin, bibliyografik listelerin bunları ayrı ayrı kaydettiğini vurgular. Ek metninin Bursa nüshası, şerhin ise Ebû Hayyân’daki alıntısı bilinir.",
+      "dayanak_turu": "GAS metni ve eser kaydı",
+      "dayanak": "Fâʾitü’l-Faṣîḥ ve Şerḥu’l-Faṣîḥ",
+      "onculler": "Halîl’in el-ʿAyn’ı da benzer bir ilave çalışmasına konu olmuştur.",
+      "ihtiyat_kaydi": "Bir şerhten alıntı bulunması, bütün metnin korunduğunu göstermez.",
+      "sonraki_etki": "[[ibn-dureyd|İbn Düreyd]]’in Cemhere’sine ekleri Sağânî kullanmıştır.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §§6–10"
+    },
+    {
+      "no": 5,
+      "baslik": "Gece saatlerinden seraba",
+      "alan": "Takvim ve atmosfer",
+      "alt_baslik": "Escurial 1898 ve Leningrad Or. 839",
+      "metin": "Yirmi beş bölümlük zaman kitabı, ayların ve günlerin adlarından gecenin vakitlerine, hilâlin görünüşünden Güneş’e uzanır. Geceleri üçerli gruplar halinde adlandıran bölüm, zamanı sınıflandırmanın dildeki karşılığını gösterir. Günlerin uzunluğu, sıcağın şiddeti ve serap da aynı incelemenin parçasıdır. Bu içerik, eserin sözlükbilim ve meteoroloji ciltlerinde neden ayrı ayrı ele alındığını açıklar.",
+      "dayanak_turu": "GAS metni ve eser kaydı",
+      "dayanak": "Escurial 1898 ve Leningrad Or. 839",
+      "onculler": "Başlıca örnek [[el-ferra|Ferrâ]]’nın günler, geceler ve aylar kitabıdır.",
+      "ihtiyat_kaydi": "Sözcükleri kaydetmek, olaylara yeni bir fizik açıklaması getirildiğini göstermez.",
+      "sonraki_etki": "Sezgin, Merzûkî’nin bazı aktarımlarını ihtiyatla bu kitaba bağlar.",
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9"
+    },
+    {
+      "no": 6,
+      "baslik": "İmlâda metin teşhisi",
+      "alan": "Gramer",
+      "alt_baslik": "Bekrî, Muʿcem 1073 ve Rabat Evkaf 100/8",
+      "metin": "el-Maḳṣûr ve’l-memdûd’un varlığına Bekrî’nin bir nakli tanıklık eder. Rabat’taki bir yazmanın kapağında ise Gulâmu Sa‘leb adı okunur. Bu iki tanığı aynı metne bağlamak için alıntıyı yazmada aramak gerekir. Sezgin, Bekrî’nin aktardığı kelimelerin burada yer almadığına dikkat çeker.",
+      "dayanak_turu": "GAS metni ve eser kaydı",
+      "dayanak": "Bekrî, Muʿcem 1073 ve Rabat Evkaf 100/8",
+      "onculler": "Muaybid, eldeki biçimin bu müellife ait olmasına itiraz eder.",
+      "ihtiyat_kaydi": "İtiraz kitabın varlığıyla yazmanın aidiyetini ayrı tutmayı gerektirir.",
+      "sonraki_etki": "Ḍâd ve ẓâ ayrımına ilişkin ikinci imlâ kitabı Laleli’de kayıtlıdır.",
+      "gas": "GAS IX, 147–148 · PDF 152 §§3–5, 14"
+    }
+  ],
+  "kuramsal_kopus": [],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "saleb",
+      "ad": "Sa‘leb",
+      "tur": "Hoca",
+      "kategori": "aile-ogrenci",
+      "alan": "Dil",
+      "ozet": "Başlıca hocası ve el-Faṣîḥ’in müellifi.",
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10"
+    },
+    {
+      "hedef": "ibn-haleveyh",
+      "ad": "İbn Hâleveyh",
+      "tur": "Öğrenci",
+      "kategori": "aile-ogrenci",
+      "alan": "Dil",
+      "ozet": "el-ʿAşerât’ı yazıya geçirdi.",
+      "gas": "GAS VIII, 155–156 · PDF 159"
+    },
+    {
+      "hedef": "ibnul-arabi",
+      "ad": "İbnü’l-A‘râbî",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Dil",
+      "ozet": "Sa‘leb üzerinden aktarılan malzemenin kaynağı.",
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10"
+    },
+    {
+      "hedef": "ibn-dureyd",
+      "ad": "İbn Düreyd",
+      "tur": "Polemik",
+      "kategori": "polemik",
+      "alan": "Dil",
+      "ozet": "Cemhere’ye ek ve tenkitler yazdı.",
+      "gas": "GAS VIII, 156–157 · PDF 160"
+    },
+    {
+      "hedef": "el-ferra",
+      "ad": "Ferrâ",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Takvim",
+      "ozet": "Zamanla ilgili söz varlığı için başvurduğu isimler arasında.",
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9"
+    },
+    {
+      "hedef": "el-muberred",
+      "ad": "Müberred",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Takvim",
+      "ozet": "Zamanla ilgili söz varlığı için başvurduğu isimler arasında.",
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9"
+    },
+    {
+      "hedef": "ebu-ubeyde",
+      "ad": "Ebû Ubeyde",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Takvim",
+      "ozet": "Zamanla ilgili söz varlığı için başvurduğu isimler arasında.",
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9"
+    },
+    {
+      "hedef": "yunus-b-habib",
+      "ad": "Yûnus b. Habîb",
+      "tur": "Öncül",
+      "kategori": "oncul",
+      "alan": "Takvim",
+      "ozet": "Zamanla ilgili söz varlığı için başvurduğu isimler arasında.",
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "K. el-Mudâhal",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "I.1 · Otuz bölüm halinde kelime zincirleri.",
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10 ve GAS VIII, 155–156 · PDF 159 §1, VIII PDF 267 §6",
+      "nushalar": [
+        "İstanbul, Köprülü 1324/4 (150–158, h. 632)",
+        "Bursa, Hüseyin Çelebi 1150/2 (9a–19b, h. 636)",
+        "Çorum, 1913/1 (1–30, h. 378)",
+        "Zâhiriyye ʿâmm 7988 (1–8)",
+        "Kahire, Dâr luğa 229",
+        "Kahire, Dâr luğa 26 ş (19–23, eksik, h. 542)",
+        "Kahire, Dâr mec. 166 m (34–40, h. 1205)",
+        "Yale L-338 (10 vr.)",
+        "Kahire, Teymûr luğa 530 (s. 300–322)"
+      ],
+      "alternatif_ad": "el-Mudâhalât",
+      "nesir_tercume": "Meymenî, RAAD 9 (1929), 449–460, 532–544. M. Abdülcevâd, Kahire 1956."
+    },
+    {
+      "no": 2,
+      "ad": "Ḥallü’l-Mudâhal",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.1a · Müellifin kendi şerhi. İbn Hallikân’da farklı başlıkla kayıtlıdır.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §2",
+      "nushalar": [],
+      "alternatif_ad": "ʿİlelü’l-Mudâhal",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 3,
+      "ad": "K. el-ʿAşerât",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "I.2 · İbn Hâleveyh’in kaleme aldığı dersler. Kazzâz’ın tamamlaması ayrı bir müellif katkısıdır.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §§3–4",
+      "nushalar": [
+        "Tahran, Dânişgâh 1355 (60 vr., h. 760)",
+        "Berlin, 7014 (We. 47/3, 44b–87a)",
+        "Bursa, Hüseyin Çelebi 1150/1 (1a–8a, h. 636, muhtasar)"
+      ],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 4,
+      "ad": "K. el-Yevâḳīt",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "I.3 · 326–331 arasında yazdırılmıştır. İbn Ebî Ya‘lâ’dan alıntı kaydı.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §5",
+      "nushalar": [],
+      "alternatif_ad": "el-Yâḳūt / el-Yâḳūte",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 5,
+      "ad": "el-Miḥrâbiyye",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.3 eki · el-Yevâḳīt’e eklenen bölüm.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §5",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 6,
+      "ad": "el-Müstaḥsen",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.4 · Sözlük.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §7",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 7,
+      "ad": "Fâʾitü’l-Müstaḥsen",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.4a · Müellifin kendi ekleri.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §8",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 8,
+      "ad": "el-Mercân",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.5 · Altı listeye dayanır.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §1",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 9,
+      "ad": "el-Muvaşşaḥ",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.6 · el-Mûḍiḥ adıyla da kayıtlıdır. Sa‘leb’den rivayet edilmiş olması mümkündür.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §2",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 10,
+      "ad": "et-Tüffâḥa",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.7 · Bütün listelerde yer alır.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §3",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 11,
+      "ad": "el-Meknûn ve’l-mektûm",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "I.8 · Ebû Zeyd el-Ensârî’nin benzer adlı eserinden ayrılır.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §4",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 12,
+      "ad": "Fâʾitü’l-ʿAyn",
+      "alan": "Sözlükbilim",
+      "statu": "Kayıp",
+      "ozet": "II.1 · Halîl’in sözlüğüne ek.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §6",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 13,
+      "ad": "Mâ enkerethü’l-aʿrâb ʿalâ Ebî ʿUbeyd fîmâ ravâhü ev ṣannefehû",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "II.2 · Üç kaynakta Ebû Ubeyd adı Ebû Ubeyde olmuştur.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §7",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 14,
+      "ad": "Fâʾitü’l-Faṣîḥ",
+      "alan": "Sözlükbilim",
+      "statu": "Mevcut",
+      "ozet": "II.3 · Sa‘leb’e ilaveler.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §8",
+      "nushalar": [
+        "Bursa, Hüseyin Çelebi 1150/2 (103a–113a, h. 542)"
+      ],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 15,
+      "ad": "Şerḥu’l-Faṣîḥ",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "II.4 · Ebû Hayyân’ın Teẕkire’sinde alıntı.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §9",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 16,
+      "ad": "Fâʾitü’l-Cemhere",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "II.5 · Sağânî’nin başvurduğu ek ve eleştiri.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §10",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 17,
+      "ad": "en-Nevâdir",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "II.6 · Altı listede kayıtlı.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §11",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 18,
+      "ad": "el-Mücâlesât",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "II.7 · Cürcânî’de nakil. Emâlî ile özdeşliği belirsiz (VIII, PDF 267 §8).",
+      "gas": "GAS VIII, 156–157 · PDF 160 §12",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 19,
+      "ad": "Tefsîru esmâʾi’ş-şuʿarâʾ",
+      "alan": "Sözlükbilim",
+      "statu": "İktibas",
+      "ozet": "II.8 · Fihrî’nin kaynaklarından.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §13–15",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 20,
+      "ad": "el-ʿAsel ve’n-naḥl",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "III.1 · Sezgin aidiyeti büyük ihtimalle Ebû Hanîfe ed-Dîneverî’ye verir.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §17",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 21,
+      "ad": "el-Yevm ve’l-leyle ve’ş-şehr ve’s-sene ve’d-dehr",
+      "alan": "Takvim",
+      "statu": "Mevcut",
+      "ozet": "III.2 · Yirmi beş bölüm.",
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9 ve GAS VIII, 156–157 · PDF 160 §18",
+      "nushalar": [
+        "Escurial, Legajo 1898 (1–23a, h. 524)",
+        "Leningrad, Üniversite Or. 839 (1–19, h. 1003)"
+      ],
+      "alternatif_ad": "Yevm ve leyle",
+      "nesir_tercume": "M. C. el-Muaybid, RIMA 24 (1978), 229–338."
+    },
+    {
+      "no": 22,
+      "ad": "es-Sâʿât",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "III.3 · Saatler üzerine liste kaydı.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §19",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 23,
+      "ad": "el-Büyûʿ",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "III.4 · İbnü’n-Nedîm’de et-Tenvîʿ.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §1",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 24,
+      "ad": "es-Serîʿ",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "III.5 · Yâkût ayrı kaydeder. Önceki başlığın bozulmuş şekli olabilir.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §2",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 25,
+      "ad": "eş-Şûrâ",
+      "alan": "Sözlükbilim",
+      "statu": "Şüpheli",
+      "ozet": "III.6 · Altı listede kayıtlıdır.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §3",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 26,
+      "ad": "Yâḳūtetü’ṣ-ṣırâṭ fî tefsîri’l-Ḳurʾân",
+      "alan": "Tefsir",
+      "statu": "Mevcut",
+      "ozet": "IV.1 · Muhtemelen el-Yevâḳīt’in parçası.",
+      "gas": "GAS VIII, 155–156 · PDF 159 §6 ve GAS VIII, 157–158 · PDF 161 §5",
+      "nushalar": [
+        "İstanbul, Laleli 255/4 (57a–76b, h. 784)"
+      ],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 27,
+      "ad": "el-Yâḳūte fî ġarîbi’l-Ḳurʾân",
+      "alan": "Tefsir",
+      "statu": "Şüpheli",
+      "ozet": "IV.2 · el-Yevâḳīt’in diğer bir bölümü olarak kaydedilir.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §§6–8",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 28,
+      "ad": "Ġarîbü’l-ḥadîs̱",
+      "alan": "Hadis",
+      "statu": "Şüpheli",
+      "ozet": "IV.3 · İbn Hanbel’in Müsned’ine açıklamalar içerir. Alfabetik tertibi ihtimallidir.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §§9–11",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 29,
+      "ad": "Cüzʾ min rivâyeti Ebî ʿUmer ez-Zâhid fî’l-ḥadîs̱ ve’l-edeb",
+      "alan": "Hadis",
+      "statu": "Mevcut",
+      "ozet": "IV.4 · Hadis ve edebiyat rivayetleri. İbn Tâvûs’un seçkisi sonraki bir çalışmadır.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §§12–13",
+      "nushalar": [
+        "Chester Beatty 3495/10 (95a–109a, h. 738)",
+        "Zâhiriyye mec. 16 (81a–88a, h. VII. yy., üçüncü cüz)"
+      ],
+      "alternatif_ad": "",
+      "nesir_tercume": "A. J. Arberry, RAAD 24 (1949), 234–243, 372–384."
+    },
+    {
+      "no": 30,
+      "ad": "el-Ḳabâʾil",
+      "alan": "Tarih",
+      "statu": "Şüpheli",
+      "ozet": "Tarih · Hicrî VII. yüzyılda Halep’te nüshası vardı.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §§15, 20",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 31,
+      "ad": "Aḫbârü’l-ʿArab",
+      "alan": "Tarih",
+      "statu": "Şüpheli",
+      "ozet": "Tarih · Ziriklî’nin bildirdiği nüshayı Sezgin tanımadığını belirtir.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §§15, 20",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 32,
+      "ad": "Feḍâʾilü Muʿâviye",
+      "alan": "Tarih",
+      "statu": "Şüpheli",
+      "ozet": "Tarih · Eski anonim bir eserin rivayet ettiği bölümü olabilir.",
+      "gas": "GAS VIII, 157–158 · PDF 161 §§15, 20",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 33,
+      "ad": "el-Maḳṣûr ve’l-memdûd",
+      "alan": "İmlâ",
+      "statu": "İktibas",
+      "ozet": "IX.1 · Bekrî’de alıntı. Rabat nüshası doğrulanmış tanık sayılmadı.",
+      "gas": "GAS IX, 147–148 · PDF 152 §§3–5, 14",
+      "nushalar": [],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    },
+    {
+      "no": 34,
+      "ad": "el-Farḳ mâ beyne’ḍ-ḍâd ve’ẓ-ẓâʾ",
+      "alan": "İmlâ",
+      "statu": "Mevcut",
+      "ozet": "IX.2 · Eser listelerinde görülmeyen imlâ metni.",
+      "gas": "GAS IX, 147–148 · PDF 152 §§3–5, 14",
+      "nushalar": [
+        "İstanbul, Laleli 3141/3 (66a–80b, h. 754)"
+      ],
+      "alternatif_ad": "",
+      "nesir_tercume": ""
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "",
+      "sayi": 3,
+      "kutuphaneler": "Köprülü 1324/4 (150–158, h. 632) • Laleli 255/4 (57a–76b, h. 784) • Laleli 3141/3 (66a–80b, h. 754)"
+    },
+    {
+      "sehir": "Bursa",
+      "ulke": "",
+      "sayi": 3,
+      "kutuphaneler": "Hüseyin Çelebi 1150/1 (1a–8a, h. 636, muhtasar) • Hüseyin Çelebi 1150/2 (103a–113a, h. 542) • Hüseyin Çelebi 1150/2 (9a–19b, h. 636)"
+    },
+    {
+      "sehir": "Çorum",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "1913/1 (1–30, h. 378)"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "",
+      "sayi": 4,
+      "kutuphaneler": "Dâr luğa 229 • Dâr luğa 26 ş (19–23, eksik, h. 542) • Dâr mec. 166 m (34–40, h. 1205) • Teymûr luğa 530 (s. 300–322)"
+    },
+    {
+      "sehir": "Tahran",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Dânişgâh 1355 (60 vr., h. 760)"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "7014 (We. 47/3, 44b–87a)"
+    },
+    {
+      "sehir": "Escurial",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Legajo 1898 (1–23a, h. 524)"
+    },
+    {
+      "sehir": "Leningrad",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "Üniversite Or. 839 (1–19, h. 1003)"
+    },
+    {
+      "sehir": "Chester Beatty 3495/10 (95a–109a",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "h. 738)"
+    },
+    {
+      "sehir": "Zâhiriyye mec. 16 (81a–88a",
+      "ulke": "",
+      "sayi": 1,
+      "kutuphaneler": "h. VII. yy., üçüncü cüz)"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "İbnü’n-Nedîm",
+        "nitelik": "Biyografi",
+        "bilgi": "76–77",
+        "gas": "GAS VIII, 154–155 · PDF 158 §§6–10"
+      },
+      {
+        "eser": "Târîḫu Baġdâd",
+        "nitelik": "Biyografi",
+        "bilgi": "II, 359–360",
+        "gas": "GAS VIII, 154–155 · PDF 158 §§6–10"
+      },
+      {
+        "eser": "İbn Hallikân",
+        "nitelik": "Biyografi",
+        "bilgi": "I, 632–634",
+        "gas": "GAS VIII, 154–155 · PDF 158 §§6–10"
+      },
+      {
+        "eser": "Kıftî, İnbâh",
+        "nitelik": "Biyografi",
+        "bilgi": "III, 171–177",
+        "gas": "GAS VIII, 154–155 · PDF 158 §§6–10"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "K. el-Mudâhal",
+        "dil": "GAS kaydı",
+        "bilgi": "Meymenî, RAAD 9 (1929), 449–460, 532–544. M. Abdülcevâd, Kahire 1956.",
+        "gas": "GAS VIII, 154–155 · PDF 158 §§6–10 ve GAS VIII, 155–156 · PDF 159 §1, VIII PDF 267 §6"
+      },
+      {
+        "eser": "el-Yevm ve’l-leyle ve’ş-şehr ve’s-sene ve’d-dehr",
+        "dil": "GAS kaydı",
+        "bilgi": "M. C. el-Muaybid, RIMA 24 (1978), 229–338.",
+        "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9 ve GAS VIII, 156–157 · PDF 160 §18"
+      },
+      {
+        "eser": "Cüzʾ min rivâyeti Ebî ʿUmer ez-Zâhid fî’l-ḥadîs̱ ve’l-edeb",
+        "dil": "GAS kaydı",
+        "bilgi": "A. J. Arberry, RAAD 24 (1949), 234–243, 372–384.",
+        "gas": "GAS VIII, 157–158 · PDF 161 §§12–13"
+      }
+    ],
+    "incelemeler": [],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    {
+      "baslik": "Rabat nüshası",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Evkaf 100/8’in kapaktaki nispeti, Bekrî’nin aktardığı sözcüklerle desteklenmez.",
+      "gas": "GAS IX, 147–148 · PDF 152 §§3–5, 14"
+    },
+    {
+      "baslik": "Eser ile bölüm",
+      "tur": "Kaynak tenkidi",
+      "ozet": "el-Yevâḳīt ve ona bağlanan parçalar için verilen satırlar bağımsız eser toplamına dönüştürülemez.",
+      "gas": "GAS VIII, 155–156 · PDF 159"
+    },
+    {
+      "baslik": "Arılar üzerine kitap",
+      "tur": "Kaynak tenkidi",
+      "ozet": "Başlıktaki nispetle Sezgin’in tercih ettiği müellif farklıdır.",
+      "gas": "GAS VIII, 156–157 · PDF 160 §17"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10 ve GAS VIII, 155–156 · PDF 159",
+      "bolum": "Sözlükbilim",
+      "icerik": "Kelime zincirleri"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §3–4",
+      "bolum": "Sözlükbilim",
+      "icerik": "Öğrencinin sorularıyla okunan sözlük"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §§5–6 ve GAS VIII, 157–158 · PDF 161 §§5–8",
+      "bolum": "Sözlükbilim",
+      "icerik": "Dikte edilen metnin büyümesi"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §§6–10",
+      "bolum": "Filoloji",
+      "icerik": "Bir sözlüğe ek yazmak ve onu şerh etmek"
+    },
+    {
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9",
+      "bolum": "Takvim ve atmosfer",
+      "icerik": "Gece saatlerinden seraba"
+    },
+    {
+      "gas": "GAS IX, 147–148 · PDF 152 §§3–5, 14",
+      "bolum": "Gramer",
+      "icerik": "İmlâda metin teşhisi"
+    },
+    {
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10 ve GAS VIII, 155–156 · PDF 159 §1, VIII PDF 267 §6",
+      "bolum": "Sözlükbilim",
+      "icerik": "K. el-Mudâhal"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §2",
+      "bolum": "Sözlükbilim",
+      "icerik": "Ḥallü’l-Mudâhal"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §§3–4",
+      "bolum": "Sözlükbilim",
+      "icerik": "K. el-ʿAşerât"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §5",
+      "bolum": "Sözlükbilim",
+      "icerik": "K. el-Yevâḳīt"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §7",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-Müstaḥsen"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §8",
+      "bolum": "Sözlükbilim",
+      "icerik": "Fâʾitü’l-Müstaḥsen"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §1",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-Mercân"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §2",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-Muvaşşaḥ"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §3",
+      "bolum": "Sözlükbilim",
+      "icerik": "et-Tüffâḥa"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §4",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-Meknûn ve’l-mektûm"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §6",
+      "bolum": "Sözlükbilim",
+      "icerik": "Fâʾitü’l-ʿAyn"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §7",
+      "bolum": "Sözlükbilim",
+      "icerik": "Mâ enkerethü’l-aʿrâb ʿalâ Ebî ʿUbeyd fîmâ ravâhü ev ṣannefehû"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §8",
+      "bolum": "Sözlükbilim",
+      "icerik": "Fâʾitü’l-Faṣîḥ"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §9",
+      "bolum": "Sözlükbilim",
+      "icerik": "Şerḥu’l-Faṣîḥ"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §10",
+      "bolum": "Sözlükbilim",
+      "icerik": "Fâʾitü’l-Cemhere"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §11",
+      "bolum": "Sözlükbilim",
+      "icerik": "en-Nevâdir"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §12",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-Mücâlesât"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §13–15",
+      "bolum": "Sözlükbilim",
+      "icerik": "Tefsîru esmâʾi’ş-şuʿarâʾ"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §17",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-ʿAsel ve’n-naḥl"
+    },
+    {
+      "gas": "GAS VII, 343 ve 354–355 · PDF 321 §3 ve 330 §§1–9 ve GAS VIII, 156–157 · PDF 160 §18",
+      "bolum": "Takvim",
+      "icerik": "el-Yevm ve’l-leyle ve’ş-şehr ve’s-sene ve’d-dehr"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160 §19",
+      "bolum": "Sözlükbilim",
+      "icerik": "es-Sâʿât"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §1",
+      "bolum": "Sözlükbilim",
+      "icerik": "el-Büyûʿ"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §2",
+      "bolum": "Sözlükbilim",
+      "icerik": "es-Serîʿ"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §3",
+      "bolum": "Sözlükbilim",
+      "icerik": "eş-Şûrâ"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159 §6 ve GAS VIII, 157–158 · PDF 161 §5",
+      "bolum": "Tefsir",
+      "icerik": "Yâḳūtetü’ṣ-ṣırâṭ fî tefsîri’l-Ḳurʾân"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §§6–8",
+      "bolum": "Tefsir",
+      "icerik": "el-Yâḳūte fî ġarîbi’l-Ḳurʾân"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §§9–11",
+      "bolum": "Hadis",
+      "icerik": "Ġarîbü’l-ḥadîs̱"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §§12–13",
+      "bolum": "Hadis",
+      "icerik": "Cüzʾ min rivâyeti Ebî ʿUmer ez-Zâhid fî’l-ḥadîs̱ ve’l-edeb"
+    },
+    {
+      "gas": "GAS VIII, 157–158 · PDF 161 §§15, 20",
+      "bolum": "Tarih",
+      "icerik": "el-Ḳabâʾil"
+    },
+    {
+      "gas": "GAS VIII, 154–155 · PDF 158 §§6–10",
+      "bolum": "Dil",
+      "icerik": "Sa‘leb"
+    },
+    {
+      "gas": "GAS VIII, 155–156 · PDF 159",
+      "bolum": "Dil",
+      "icerik": "İbn Hâleveyh"
+    },
+    {
+      "gas": "GAS VIII, 156–157 · PDF 160",
+      "bolum": "Dil",
+      "icerik": "İbn Düreyd"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 2,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 3,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 4,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 5,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 6,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 7,
+      "konu": "Takvim ve hava olayları",
+      "durum": "var",
+      "ozet": "Takvim ve hava olayları"
+    },
+    {
+      "cilt": 8,
+      "konu": "Hayatı ve sözlükler",
+      "durum": "ana",
+      "ozet": "Hayatı ve sözlükler"
+    },
+    {
+      "cilt": 9,
+      "konu": "İmlâ ve nispet eleştirisi",
+      "durum": "var",
+      "ozet": "İmlâ ve nispet eleştirisi"
+    },
+    {
+      "cilt": 10,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 11,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 12,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 13,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 14,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 15,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 16,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    },
+    {
+      "cilt": 17,
+      "konu": "Bu sürümde bağımsız dayanak seçilmedi.",
+      "durum": "yok",
+      "ozet": "Bu sürümde bağımsız dayanak seçilmedi."
+    }
+  ]
+}

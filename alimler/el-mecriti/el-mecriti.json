@@ -1,0 +1,258 @@
+{
+  "id": "el-mecriti",
+  "ad_kisa": "Mesleme b. Ahmed el-Mecrîtî",
+  "ad_tam": "Ebü'l-Kâsım Mesleme b. Ahmed el-Mecrîtî",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": [],
+  "bati_adlari": ["Maslama al-Madjriti", "Maslama de Madrid"],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "doga-mat",
+  "donem": "4./10. yüzyıl sonu; Endülüs Emevîleri (II. el-Hakem ve II. Hişâm dönemi)",
+  "yuzyil_hicri": 4,
+  "dogum": "GAS doğum tarihi vermiyor.",
+  "vefat": "398/1007 civarı (GAS V, 334; VI, 226).",
+  "sehirler": ["Kurtuba"],
+  "cografya_ve_rota": {
+    "dogum_yeri": { "sehir": "Kurtuba", "bolge": "Endülüs", "gas": "GAS V, 334; VI, 226", "not": "GAS onu Kurtubalı olarak tanıtır; doğum yeri ayrıca belirtilmez." },
+    "olum_yeri": { "sehir": "Belirtilmiyor", "bolge": "Endülüs", "gas": "GAS V, 334", "not": "398/1007 civarında öldü; ölüm yeri verilmez." },
+    "faaliyet_merkezleri": [
+      { "sehir": "Kurtuba", "bolge": "Endülüs", "rol": "II. el-Hakem ve II. Hişâm döneminde matematik ve astronomi faaliyeti; geniş öğrenci çevresi", "donem": "4./10. yüzyılın ikinci yarısı", "gas": "GAS V, 334; VI, 226" }
+    ],
+    "seyahat_rotasi": [
+      { "sira": 1, "sehir": "Kurtuba", "bolge": "Endülüs", "aciklama": "GAS herhangi bir seyahat bildirmez.", "gas": "GAS V, 334" }
+    ]
+  },
+  "disiplinler": ["Astronomi", "Matematik", "Matematiksel Coğrafya"],
+  "epigraf_ozet": "Kurtubalı Ebü'l-Kâsım Mesleme b. Ahmed el-Mecrîtî (ö. 398/1007 civarı), Endülüslü tarihçi Sâʿid'in kendi çağına kadar Endülüs'ün en büyük astronomu ve en saygın matematikçisi saydığı âlimdir. Şöhretini el-Hârizmî'nin astronomi cetvellerini düzenlemesine borçludur. Bu düzenleme Adelard von Bath'ın Latince tercümesiyle Hıristiyan Orta Çağ astronomisinin temellerinden biri olmuştur (GAS V, 334–335; VI, 141, 226–227).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in GAS I–XVII külliyatına dayanır. Ana kayıtlar GAS V, 334–335 (matematik) ve VI, 226–227 (astronomi) maddeleridir. Paket 'mecriti' ve 'mesleme b. ahmed' gevşek varyantlarıyla oluştu. Bu nedenle 5./11. yüzyıl simyacısı ve astroloğu Ebû Mesleme Muhammed b. İbrâhîm el-Mecrîtî ile Gâyetü'l-hakîm (Picatrix) ve Rütbetü'l-hakîm'e ait pasajlar ayrı tutuldu. Veritabanında 'Mecrîtî', 'Mağrîtî' ve 'Madjriti' yazımlarıyla ayrı tarama yapıldı ve her pasaj iki kişiden hangisine ait olduğuna göre ayrıldı. Sezgin, astroloji ve simya iddialarının bu karışıklıktan doğduğunu belirttiği için bu konular katkılara alınmadı; yalnız tenkit ve adaş uyarısında yer aldı. GAS bu âlim için Arap harfli ad ve doğum tarihi vermez. Sayfa numaraları özgün GAS sayfalarıdır.",
+  "adas_uyarisi": [
+    { "id": "ebu-mesleme-el-mecriti", "ad": "Ebû Mesleme Muhammed b. İbrâhîm b. ʿAbdüddâʾim el-Mecrîtî (5./11. yüzyılın ilk yarısı)", "not": "Gâyetü'l-hakîm (Latince Picatrix) ve Rütbetü'l-hakîm'in müellifidir. Künyesi Ebü'l-Kâsım'ın adına benzediği ve nisbeleri aynı olduğu için, Arap müelliflerden başlayarak eserleri ona karıştırılmıştır. Literatürdeki 'Pseudo-Mağrîtî' adı bu kişiyi gösterir.", "gas": "GAS IV, 294–298; VI, 226; VII, 194–195; XV, 50" },
+    { "id": "ibn-bisrun-el-mecriti", "ad": "Ebû Bekr Muhammed İbn Bişrûn el-Mecrîtî", "not": "Ebû Mesleme'nin öğrencisi olan simyacıdır, Ebü'l-Kâsım ile ilgisi yoktur.", "gas": "GAS IV, 295, 298" },
+    { "id": "ali-b-suleyman-ez-zehravi", "ad": "Ebü'l-Hasen ʿAlî b. Süleymân ez-Zehrâvî", "not": "el-Mecrîtî'nin öğrencisi olan hekim ve matematikçidir. Cerrah Ebü'l-Kâsım ez-Zehrâvî ile karıştırılmamalıdır.", "gas": "GAS V, 355" }
+  ],
+  "one_cikan_katkilar": [
+    { "baslik": "Hârizmî cetvellerinin düzenlenmesi", "deger": "Fars takviminden hicrî takvime", "ozet": "el-Hârizmî'nin Zîc'ini hicrî takvime uyarladı ve yeni tablolar ekledi.", "gas": "GAS V, 335; VI, 226–227" },
+    { "baslik": "Latin Batı'ya aktarım", "deger": "Adelard von Bath, 1120–1130", "ozet": "Latin dünyası bu düzenleme sayesinde sinüs kullanımını tanıdı.", "gas": "GAS VI, 141–142; X, 209" },
+    { "baslik": "Endülüs okulu", "deger": "Çok sayıda öğrenci", "ozet": "İbnü's-Semh, İbnü's-Saffâr ve ez-Zehrâvî onun öğrencileridir.", "gas": "GAS V, 334, 355–357" }
+  ],
+  "biyografi": [
+    "Ebü'l-Kâsım Mesleme b. Ahmed el-Mecrîtî Kurtubalıdır. Endülüs Emevî halifeleri II. el-Hakem ve II. Hişâm zamanında yaşamış ve 398/1007 civarında ölmüştür (GAS V, 334; VI, 226). GAS doğum tarihi, hocaları veya seyahatleri hakkında bilgi vermez. Biyografik bilgi büyük ölçüde Sâʿid el-Endelüsî'nin Tabakāt'ına, İbnü'l-Kıftî'ye ve İbn Ebî Usaybiʿa'ya dayanır (GAS V, 334).",
+    "Sâʿid el-Endelüsî (ö. 462/1070) onu döneminde Endülüs'ün en saygın matematikçisi ve o güne kadar gelmiş en büyük astronomu sayar (GAS V, 334–335; VI, 226–227). Eserlerinin büyük bölümü kaybolmuş, çok azı yalnızca başlığıyla bilinmektedir (GAS V, 335). Öğrencileri arasında İbnü's-Semh, İbnü's-Saffâr, ʿAlî b. Süleymân ez-Zehrâvî, Ebü'l-Hakem ʿAmr b. ʿAbdurrahmân el-Kirmânî (ö. 458/1066) ve Ebû Müslim ʿUmer b. Ahmed b. Haldûn (ö. 449/1057) bulunur (GAS V, 334). Toledolu Ebû ʿOsmân Saʿîd b. Muhammed b. el-Beguniş de geometri ve hesap bilgisini kısmen ondan almıştır (GAS V, 387)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin'e göre el-Mecrîtî'nin matematik ve astronomi eserleri hakkında fazla bilgi yoktur. Şöhretini daha çok el-Hârizmî'nin astronomi cetvellerini gözden geçirmesine borçludur (GAS VI, 226–227). Bu cetvellerin ne kadarının ona ait olduğunu söylemek zordur. H. Suter'in vurguladığı gibi, el-Hârizmî'nin Batı astronomisindeki belirgin etkisi aslından değil, el-Mecrîtî'nin aracılığından doğmuştur (GAS VI, 227). Bu yüzden GAS'ta onun önemi, Doğu İslâm astronomisinin Endülüs'e ve oradan Latin Avrupa'ya aktarılmasındaki aracılık rolüyle birlikte ele alınır (GAS VI, 141; X, 209).",
+    "Sezgin onun astrolojiyle hiç uğraşmadığını özellikle vurgular. Bu yöndeki iddialar, bir kuşak sonra yaşayan simyacı ve astrolog Ebû Mesleme el-Mecrîtî ile karıştırılmasından doğmuştur (GAS VI, 227; IV, 294–295). Matematikte Batlamyus ve Sâbit b. Kurre metinleri üzerine şerh ve eklemeler yapmış, usturlap kullanımına dair kısa bir el kitabı ve ticari hesaba dair bir eser yazmıştır (GAS V, 335; VI, 227)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "el-Hârizmî'nin astronomi cetvellerinin düzenlenmesi",
+      "alt_baslik": "Fars takviminden hicrî takvime",
+      "alan": "Astronomi",
+      "metin": "Sâʿid el-Endelüsî'nin bildirdiğine göre el-Mecrîtî, el-Hârizmî'nin cetvellerindeki Fars zaman hesabını Arap zaman hesabına çevirdi ve gezegenlerin hicretin başlangıcındaki orta konumlarını saptadı. Esere başka güzel tablolar da ekledi (GAS V, 335). Sezgin'in astronomi cildindeki ifadesine göre hicrî takvimin başlangıcını yerkürenin ortasında yer alan beldeler için belirlemiştir (GAS VI, 227). Arapça aslı kaybolan el-Hârizmî Zîc'i modern araştırmada yalnız onun düzenlemesinin Latince tercümesi üzerinden tanınır (GAS VI, 140, 226).",
+      "dayanak_turu": "Tercüme",
+      "dayanak": "Adelard von Bath'ın Latince tercümesi; H. Suter neşri, Kopenhag 1914 (GAS VI, 142).",
+      "onculler": "[[el-harizmi|el-Hârizmî]]'nin Zîcü's-Sindhind'i (GAS VI, 140–141).",
+      "ihtiyat_kaydi": "Sâʿid'e göre el-Mecrîtî el-Hârizmî'yi harfiyen izledi ve onun eserindeki hatalara dikkat çekmedi (GAS V, 335). Latince metnin ne kadarının el-Mecrîtî'nin elinden çıktığı belirsizdir; bu yüzden eser el-Hârizmî'nin astronomi bilgisini ölçmek için ancak sınırlı olarak kullanılabilir (GAS VI, 140, 227).",
+      "sonraki_etki": "Batı Arap dünyası ve Hıristiyan Orta Çağ astronomisinin temellerinden biri oldu; el-Hârizmî ve el-Battânî cetvellerine dayanan Toledo cetvelleri yoluyla etkili oldu (GAS VI, 141).",
+      "gas": "GAS V, 335; VI, 140–142, 226–227"
+    },
+    {
+      "no": 2,
+      "baslik": "Sıfır meridyeninin Kurtuba'ya taşınması",
+      "alt_baslik": "Suter'in tespiti",
+      "alan": "Matematiksel Coğrafya",
+      "metin": "H. Suter'in görüşüne göre el-Mecrîtî, el-Hârizmî'nin cetvellerini düzenlerken doğudaki Arin sıfır meridyeni yerine Kurtuba'yı esas almıştır (GAS VI, 140). Böylece Doğu'da hazırlanmış cetveller Endülüs'te kullanılabilir hâle gelmiştir.",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "H. Suter, Die astronomischen Tafeln ..., Kopenhag 1914, s. 32 (GAS VI, 140).",
+      "onculler": "Hint kökenli Arin (kubbetü'l-arz) meridyeni geleneği (GAS VI, 140).",
+      "ihtiyat_kaydi": "GAS bunu Suter'in görüşü olarak aktarır ve ayrıca tartışmaz.",
+      "sonraki_etki": "Arin adı Latin Avrupa'nın Arap etkili iklim haritalarında da görülür (GAS X, 209).",
+      "gas": "GAS VI, 140; X, 209"
+    },
+    {
+      "no": 3,
+      "baslik": "Latin Batı'ya aktarım ve sinüsün tanınması",
+      "alt_baslik": "Adelard von Bath tercümesi",
+      "alan": "Astronomi",
+      "metin": "Sezgin, 12. yüzyılın ilk yarısında matematiksel coğrafyayı da içeren üç Arap astronomi eserinin on beş yıl içinde Latinceye çevrildiğini belirtir. Bunlardan biri, el-Mecrîtî'nin düzenlediği el-Hârizmî cetvelleridir; Adelard von Bath bunları 1120–1130 yılları arasında tercüme etmiştir. Latin dünyası bu sayede başka şeylerin yanında sinüs kullanımını da tanımıştır (GAS X, 209). Batı'da el-Hârizmî'nin astronomi eserlerinden yalnız cetvelleri biliniyordu ve bunlar bu düzenlemeyle tanınmıştır (GAS VI, 141).",
+      "dayanak_turu": "Tercüme",
+      "dayanak": "Adelard von Bath'ın Latince tercümesi; H. Suter neşri (Kopenhag 1914); J. J. Burckhardt'ın incelemeleri (GAS VI, 142).",
+      "onculler": "[[el-harizmi|el-Hârizmî]] (GAS X, 209).",
+      "ihtiyat_kaydi": "Aktarılan metnin Arapça aslı yoktur; Latince tercümeye dayanılır (GAS X, 87).",
+      "sonraki_etki": "Sezgin, Portekiz denizciliğinde kutup yüksekliğini belirleme ilkesinin bu tercümeler aracılığıyla el-Hârizmî'ye dayandığını düşünür ve Suter neşrine gönderme yapar (GAS XI, 283–284).",
+      "gas": "GAS VI, 141–142; X, 87, 209; XI, 283–284"
+    },
+    {
+      "no": 4,
+      "baslik": "Batlamyus'un Planisphaerium'u üzerine şerh",
+      "alt_baslik": "Taʿlîk ʿalâ Kitâbi Batlamyûs fî Tastîhi basîti'l-küre",
+      "alan": "Matematik",
+      "metin": "Yunanca aslı kaybolan Batlamyus'un düzlemküre kitabı üzerine el-Mecrîtî'nin yorumlayıcı kenar notu ya da düzenlemesi, Arapça aslıyla ve Latince tercümesiyle günümüze ulaşmıştır (GAS V, 170, 335). Hermannus Dalmata bu metni 1143'te Latinceye çevirmiştir. Latince metin Basel 1536'da ve F. Commandinus'un şerhiyle Venedik 1558'de basılmış, J. L. Heiberg tarafından Batlamyus'un eserleri içinde yayımlanmıştır (GAS V, 170). J. Vernet ve M. A. Catalá metni kısmen neşredip İspanyolcaya çevirmiştir (GAS VI, 95).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Paris 4821 (vr. 69–79) (GAS V, 170).",
+      "onculler": "Batlamyus'un Planisphaerium'unun Arapça tercümesi (GAS V, 170).",
+      "ihtiyat_kaydi": "GAS, metnin bir kenar notu mu yoksa düzenleme mi olduğunu kesinleştirmez (GAS V, 170).",
+      "sonraki_etki": "Latince tercüme Batlamyus'un bu eserinin Avrupa'daki temel metni oldu ve Rönesans baskılarına girdi (GAS V, 170).",
+      "gas": "GAS V, 170, 335; VI, 95, 227"
+    },
+    {
+      "no": 5,
+      "baslik": "Usturlap el kitabı",
+      "alt_baslik": "Ebvâb lâ yestağnî men yerûmü ʿamele'l-usturlâb ʿanhâ",
+      "alan": "Astronomi",
+      "metin": "Usturlapla çalışmak isteyenler için vazgeçilmez bazı bölümleri içeren kısa bir eser yazmıştır. Eser Paris yazmasında günümüze ulaşmıştır (GAS V, 335; VI, 227). Paul Kunitzsch'e göre Latince tercümedeki bir hata yüzünden Mâşâallâh'a atfedilen usturlap kitabının asıl müellifi el-Mecrîtî'dir; bu Latince eser büyük ihtimalle Arapça nüshayla özdeştir (GAS VI, 227). Sezgin, bir Oxford âliminin usturlap yazısında bu Latince metni uyarladığını da kaydeder (GAS VI, 43).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Paris 4821 (vr. 79–82, h. 8. yy.) (GAS VI, 227).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Arapça nüsha ile Latince Mâşâallâh metninin özdeşliği GAS'ta 'muhtemel' olarak verilir (GAS VI, 227).",
+      "sonraki_etki": "Mâşâallâh adıyla Latin Avrupa'da usturlap literatürüne girdi (GAS VI, 43, 227).",
+      "gas": "GAS V, 335; VI, 43, 227"
+    },
+    {
+      "no": 6,
+      "baslik": "Sâbit b. Kurre'nin sekant şekli risalesine ekleme",
+      "alt_baslik": "Küresel açı önermesi",
+      "alan": "Matematik",
+      "metin": "el-Mecrîtî, Sâbit b. Kurre'nin eş-Şeklü'l-mülakkab bi'l-kattâʿ risalesine bir ek yazmıştır. Bu ekte Sâbit'in en büyük küresel açı önermesine dair kanıtındaki bir boşluğu doldurmaya çalışır (GAS V, 335).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Escurial 972/2 (vr. 16–28) (GAS V, 335).",
+      "onculler": "[[sabit-b-kurre|Sâbit b. Kurre]] (GAS V, 335).",
+      "ihtiyat_kaydi": "H. Bürger ve K. Kohl'a göre el-Mecrîtî kanıta ekleme yaparken esası tutturamamış görünmektedir (GAS V, 335).",
+      "sonraki_etki": "GAS sonraki etki belirtmez.",
+      "gas": "GAS V, 335"
+    },
+    {
+      "no": 7,
+      "baslik": "Ticari hesap",
+      "alt_baslik": "Temâmü ʿilmi'l-ʿaded (Muʿâmelât)",
+      "alan": "Matematik",
+      "metin": "Sâʿid ve İbnü'l-Kıftî, el-Mecrîtî'nin Temâmü ʿilmi'l-ʿaded adlı bir eserini anar. Eser Endülüs'te Muʿâmelât, yani tüccar hesabı adıyla biliniyordu (GAS V, 335). Öğrencisi ez-Zehrâvî'nin kanıtlı ticari hesap kitabı el-Erkân fi'l-muʿâmelât da aynı alana aittir (GAS V, 355).",
+      "dayanak_turu": "Biyografik Kaynak",
+      "dayanak": "Sâʿid, Tabakāt; İbnü'l-Kıftî, Hukemâʾ (GAS V, 334–335).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Eser kayıptır; içeriği bilinmez (GAS V, 335).",
+      "sonraki_etki": "Öğrencilerinin muʿâmelât literatürü (GAS V, 355).",
+      "gas": "GAS V, 335, 355"
+    },
+    {
+      "no": 8,
+      "baslik": "Endülüs matematik ve astronomi okulunun kuruluşu",
+      "alt_baslik": "Öğrenci çevresi",
+      "alan": "Matematik",
+      "metin": "Sezgin, el-Mecrîtî'nin çok sayıda öğrencisi olduğunu belirtir. İbnü's-Semh, İbnü's-Saffâr, ez-Zehrâvî, el-Kirmânî ve İbn Haldûn bunlar arasındadır (GAS V, 334). Kurtubalı İbnü's-Saffâr matematik ve astronomi bilgisini onun yanında edinmiş, sonra Denia'ya yerleşmiş ve kendisi de çok sayıda öğrenci yetiştirmiştir (GAS V, 356–357; VI, 250). Toledolu İbnü'l-Beguniş de geometri ve hesap bilgisini kısmen ondan almıştır (GAS V, 387).",
+      "dayanak_turu": "Biyografik Kaynak",
+      "dayanak": "Sâʿid, Tabakāt, s. 69–71, 86; İbn Ebî Usaybiʿa II, 39–41, 50 (GAS V, 334, 390).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Hoca–öğrenci bağları biyografik kaynaklara dayanır; GAS ayrıntı vermez.",
+      "sonraki_etki": "[[ibnus-saffar|İbnü's-Saffâr]]'ın usturlap kitabı ve [[ibnus-semh|İbnü's-Semh]]'in eserleri (GAS V, 356; VI, 250).",
+      "gas": "GAS V, 334, 355–357, 387, 390; VI, 250"
+    }
+  ],
+  "kuramsal_kopus": [
+    { "konu": "Takvim", "oncul": "el-Hârizmî cetvellerinde Fars takvimi", "katki": "Hicrî takvime dönüştürme ve hicretin başlangıcı için orta konumlar", "modern": "Toledo cetvelleri ve Latin Zîc geleneği", "gas": "GAS V, 335; VI, 141, 227" },
+    { "konu": "Meridyen", "oncul": "Doğudaki Arin sıfır meridyeni", "katki": "Kurtuba'ya göre hesaplama (Suter'e göre)", "modern": "Endülüs ve Latin cetvelleri", "gas": "GAS VI, 140" },
+    { "konu": "Trigonometri aktarımı", "oncul": "Doğu İslâm astronomisinde sinüs", "katki": "Düzenlenmiş cetvellerin Endülüs'te kullanımı", "modern": "Adelard von Bath ile Latin dünyasında sinüsün tanınması", "gas": "GAS X, 209" }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    { "hedef": "el-harizmi", "ad": "el-Hârizmî", "tur": "Öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "Zîc'ini düzenledi; el-Hârizmî'nin Batı'daki etkisi bu düzenlemeyle doğdu.", "gas": "GAS VI, 140–142, 226–227" },
+    { "hedef": "batlamyus", "ad": "Batlamyus", "tur": "Öncül", "kategori": "oncul", "alan": "Matematik", "ozet": "Planisphaerium üzerine şerh yazdı.", "gas": "GAS V, 170, 335" },
+    { "hedef": "sabit-b-kurre", "ad": "Sâbit b. Kurre", "tur": "Öncül", "kategori": "oncul", "alan": "Matematik", "ozet": "Sekant şekli risalesine ekleme yaptı.", "gas": "GAS V, 335" },
+    { "hedef": "el-battani", "ad": "el-Battânî", "tur": "Öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "Zîc'inden gezegen tadillerini özetledi.", "gas": "GAS VI, 227" },
+    { "hedef": "ibnus-semh", "ad": "İbnü's-Semh", "tur": "Öğrencisi", "kategori": "aile-ogrenci", "alan": "Matematik", "ozet": "Öğrencileri arasında ilk sırada anılır.", "gas": "GAS V, 334" },
+    { "hedef": "ibnus-saffar", "ad": "İbnü's-Saffâr", "tur": "Öğrencisi", "kategori": "aile-ogrenci", "alan": "Astronomi", "ozet": "Matematik ve astronomiyi onun yanında öğrendi; usturlap kitabı bir Latince tercümede yanlışlıkla el-Mecrîtî'ye atfedildi.", "gas": "GAS V, 356–357; VI, 250" },
+    { "hedef": "ali-b-suleyman-ez-zehravi", "ad": "ʿAlî b. Süleymân ez-Zehrâvî", "tur": "Öğrencisi", "kategori": "aile-ogrenci", "alan": "Matematik", "ozet": "Matematiği onun yanında öğrenen hekim ve matematikçi.", "gas": "GAS V, 355" },
+    { "hedef": "el-kirmani-endulus", "ad": "Ebü'l-Hakem ʿAmr b. ʿAbdurrahmân el-Kirmânî", "tur": "Öğrencisi", "kategori": "aile-ogrenci", "alan": "Matematik", "ozet": "ö. 458/1066.", "gas": "GAS V, 334" },
+    { "hedef": "ibn-haldun-ebu-muslim", "ad": "Ebû Müslim ʿUmer b. Ahmed b. Haldûn", "tur": "Öğrencisi", "kategori": "aile-ogrenci", "alan": "Matematik", "ozet": "ö. 449/1057.", "gas": "GAS V, 334" },
+    { "hedef": "ibnul-begunis", "ad": "Ebû ʿOsmân Saʿîd b. Muhammed b. el-Beguniş", "tur": "Öğrencisi", "kategori": "aile-ogrenci", "alan": "Matematik", "ozet": "Toledolu; geometri ve hesap bilgisini kısmen ondan aldı.", "gas": "GAS V, 387" },
+    { "hedef": "said-el-endelusi", "ad": "Sâʿid el-Endelüsî", "tur": "Biyografi kaynağı ve eleştirmeni", "kategori": "polemik", "alan": "Astronomi", "ozet": "Onu Endülüs'ün en büyük astronomu saydı, ama el-Hârizmî'nin hatalarını düzeltmediğini eleştirdi.", "gas": "GAS V, 335; VI, 226–227" },
+    { "hedef": "ebu-mesleme-el-mecriti", "ad": "Ebû Mesleme el-Mecrîtî", "tur": "Adaş", "kategori": "islam-etki", "alan": "Astroloji", "ozet": "Eserleri ona karıştırılan daha genç simyacı ve astrolog.", "gas": "GAS IV, 294–295; VI, 227" },
+    { "hedef": "ibnul-mecdi", "ad": "İbnü'l-Mecdî", "tur": "Yararlanan", "kategori": "islam-etki", "alan": "Astronomi", "ozet": "ed-Dürrü'l-yetîm'de el-Mecrîtî'nin bir astronomi eserini işledi.", "gas": "GAS VI, 227" },
+    { "hedef": "adelard-von-bath", "ad": "Adelard von Bath", "tur": "Tercüman", "kategori": "bati", "alan": "Astronomi", "ozet": "Hârizmî cetvellerinin el-Mecrîtî düzenlemesini 1120–1130'da Latinceye çevirdi.", "gas": "GAS VI, 142; X, 209" },
+    { "hedef": "hermannus-dalmata", "ad": "Hermannus Dalmata", "tur": "Tercüman", "kategori": "bati", "alan": "Matematik", "ozet": "Planisphaerium şerhini 1143'te Latinceye çevirdi.", "gas": "GAS V, 170" }
+  ],
+  "eserler": [
+    { "no": 1, "ad": "el-Hârizmî'nin Zîc'inin düzenlemesi", "alternatif_ad": "Islâhu Zîci'l-Hârizmî", "alan": "Astronomi", "statu": "Tercüme", "ozet": "Hicrî takvime uyarlanmış ve ek tablolarla genişletilmiş düzenleme; yalnız Latince tercümesi kaldı.", "nushalar": [], "nesir_tercume": "Latince trc.: Adelard von Bath (1120–1130). Nşr. H. Suter, Die astronomischen Tafeln des Muhammed ibn Mûsâ al-Khwârizmî in der Bearbeitung des Maslama ibn Ahmed al-Madjrîtî, Kopenhag 1914. İng. trc.: J. J. Burckhardt.", "gas": "GAS V, 335; VI, 141–142, 227; X, 209" },
+    { "no": 2, "ad": "Taʿlîk ʿalâ Kitâbi Batlamyûs fî Tastîhi basîti'l-küre", "alternatif_ad": "Batlamyus'un Planisphaerium'u üzerine kenar notu", "alan": "Matematik", "statu": "Mevcut", "ozet": "Batlamyus'un düzlemküre kitabının yorumlu düzenlemesi.", "nushalar": ["Paris 4821 (vr. 69–79)"], "nesir_tercume": "Latince trc.: Hermannus Dalmata (1143); basım Basel 1536; Commandinus şerhiyle Venedik 1558; Heiberg, Ptolemaei opera II (Leipzig 1907). Alm. trc.: J. Drecker (1927). İsp. trc. ve kısmi neşir: J. Vernet ve M. A. Catalá (1965).", "gas": "GAS V, 170, 335; VI, 95, 227" },
+    { "no": 3, "ad": "Ebvâb lâ yestağnî men yerûmü ʿamele'l-usturlâb ʿanhâ", "alternatif_ad": "Usturlap kullanımına dair bölümler", "alan": "Astronomi", "statu": "Mevcut", "ozet": "Usturlapla çalışacaklar için vazgeçilmez bölümler; Kunitzsch'e göre Mâşâallâh adıyla bilinen Latince metnin aslı.", "nushalar": ["Paris 4821 (vr. 79–82, h. 8. yy.)"], "nesir_tercume": "Latince: Mâşâallâh adıyla dolaşan usturlap kitabı (Kunitzsch'e göre).", "gas": "GAS V, 335; VI, 43, 227" },
+    { "no": 4, "ad": "Sâbit b. Kurre'nin R. fi'ş-Şekli'l-mülakkab bi'l-kattâʿ'ına ek", "alternatif_ad": "", "alan": "Matematik", "statu": "Mevcut", "ozet": "En büyük küresel açı önermesinin kanıtındaki boşluğu doldurma girişimi.", "nushalar": ["Escurial 972/2 (vr. 16–28)"], "nesir_tercume": "İnceleme: H. Bürger ve K. Kohl, Thabits Werk über den Transversalensatz, Erlangen 1924, s. 79.", "gas": "GAS V, 335" },
+    { "no": 5, "ad": "Temâmü ʿilmi'l-ʿaded", "alternatif_ad": "K. Simâri'l-ʿaded; Muʿâmelât", "alan": "Matematik", "statu": "Kayıp", "ozet": "Endülüs'te ticari hesap kitabı olarak bilinen eser.", "nushalar": [], "nesir_tercume": "", "gas": "GAS V, 335" },
+    { "no": 6, "ad": "K. ihtasara fîhi taʿdîle'l-kevâkib min Zîci'l-Battânî", "alternatif_ad": "", "alan": "Astronomi", "statu": "Kayıp", "ozet": "el-Battânî'nin Zîc'inden gezegen tadillerinin özeti; Sâʿid anar.", "nushalar": [], "nesir_tercume": "", "gas": "GAS VI, 227" },
+    { "no": 7, "ad": "İbnü'l-Mecdî'nin ed-Dürrü'l-yetîm'inde işlenen astronomi eseri", "alternatif_ad": "", "alan": "Astronomi", "statu": "İktibas", "ozet": "Adı verilmeyen bir astronomi eseri, 9./15. yüzyıl müellifi İbnü'l-Mecdî'nin kitabında işlenmiştir.", "nushalar": ["Kahire, Talʿat, mîkât 112 (132 vd.)"], "nesir_tercume": "", "gas": "GAS VI, 227" },
+    { "no": 8, "ad": "Gâyetü'l-hakîm ve ehakku'n-netîceteyn bi't-takdîm", "alternatif_ad": "Picatrix", "alan": "Astroloji", "statu": "Reddedilen", "ozet": "Ebû Mesleme el-Mecrîtî'nin 443–448/1052–1056 arasında yazdığı astrolojik büyü kitabı; yanlışlıkla Ebü'l-Kâsım'a atfedilir.", "nushalar": [], "nesir_tercume": "Nşr. H. Ritter, Leipzig 1933; Alm. trc. H. Ritter ve M. Plessner, Londra 1962.", "gas": "GAS IV, 295–298; VI, 227; VII, 194–195" },
+    { "no": 9, "ad": "Rütbetü'l-hakîm", "alternatif_ad": "", "alan": "Simya", "statu": "Reddedilen", "ozet": "Ebû Mesleme'nin 439–442/1047–1051 arasında yazdığı simya kitabı.", "nushalar": [], "nesir_tercume": "İnceleme: E. J. Holmyard, Isis 6/1924; J. Ruska, Islam 22/1935.", "gas": "GAS IV, 295–296" },
+    { "no": 10, "ad": "K. el-Evzân fî ʿilmi'l-mîzân", "alternatif_ad": "", "alan": "Simya", "statu": "Reddedilen", "ozet": "Kahire nüshası Büstânî kataloğunda yaşlı el-Mecrîtî'ye verilir; GAS bunu Ebû Mesleme'nin karışıklık taşımayan eserleri arasında sayar.", "nushalar": [], "nesir_tercume": "", "gas": "GAS IV, 295" },
+    { "no": 11, "ad": "İbnü's-Saffâr'ın usturlap kitabının Latince tercümesi", "alternatif_ad": "K. el-ʿAmel bi'l-usturlâb", "alan": "Astronomi", "statu": "Reddedilen", "ozet": "Johannes Hispalensis tercümesinde künye benzerliği yüzünden el-Mecrîtî'ye nispet edildi; Millás Vallicrosa düzeltti.", "nushalar": [], "nesir_tercume": "", "gas": "GAS VI, 250" }
+  ],
+  "nusha_dagilimi": [
+    { "sehir": "Paris", "ulke": "Fransa", "sayi": 2, "kutuphaneler": "Bibliothèque nationale (4821)" },
+    { "sehir": "Escurial", "ulke": "İspanya", "sayi": 1, "kutuphaneler": "Real Biblioteca del Escorial" },
+    { "sehir": "Kahire", "ulke": "Mısır", "sayi": 1, "kutuphaneler": "Dâr, Talʿat koleksiyonu" }
+  ],
+  "kaynakca": {
+    "klasik": [
+      { "eser": "Sâʿid el-Endelüsî, Tabakātü'l-ümem", "nitelik": "Biyografi", "bilgi": "s. 69–71; değerlendirme ve eser bilgisi", "gas": "GAS V, 334–335" },
+      { "eser": "İbnü'l-Kıftî, Târîhu'l-hukemâʾ", "nitelik": "Biyografi", "bilgi": "s. 326", "gas": "GAS V, 334" },
+      { "eser": "İbn Ebî Usaybiʿa, ʿUyûnü'l-enbâʾ", "nitelik": "Biyografi", "bilgi": "II, 39–41", "gas": "GAS V, 334" }
+    ],
+    "nesir_tercume": [
+      { "eser": "H. Suter, Die astronomischen Tafeln des Muhammed ibn Mûsâ al-Khwârizmî in der Bearbeitung des Maslama ibn Ahmed al-Madjrîtî", "dil": "Latince / Almanca", "bilgi": "Kopenhag 1914", "gas": "GAS VI, 142" },
+      { "eser": "J. L. Heiberg, Claudii Ptolemaei opera II, 227–259", "dil": "Latince", "bilgi": "Leipzig 1907", "gas": "GAS V, 170" },
+      { "eser": "J. Vernet, M. A. Catalá, Las obras matemáticas de Maslama de Madrid", "dil": "Arapça / İspanyolca", "bilgi": "Andalus 30/1965/15–45", "gas": "GAS V, 334; VI, 95" }
+    ],
+    "incelemeler": [
+      { "eser": "J. J. Burckhardt, Die astronomischen Tafeln von al-Khwârizmî", "nitelik": "Makale", "konu": "1956", "gas": "GAS VI, 142" },
+      { "eser": "H. Bürger, K. Kohl, Thabits Werk über den Transversalensatz", "nitelik": "Monografi", "konu": "Erlangen 1924", "gas": "GAS V, 335" },
+      { "eser": "P. Kunitzsch'in usturlap metni üzerine tespiti", "nitelik": "İnceleme", "konu": "Mâşâallâh'a atfedilen Latince metin", "gas": "GAS VI, 227" },
+      { "eser": "E. Zinner, Die Tafeln von Toledo", "nitelik": "Makale", "konu": "Osiris 1/1936", "gas": "GAS VI, 141" }
+    ],
+    "kataloglar": [
+      { "eser": "G. Vajda, Paris yazmaları kataloğu, s. 681", "kapsam": "Paris 4821", "gas": "GAS V, 170" }
+    ],
+    "genel_tarihler": [
+      { "eser": "H. Suter, Die Mathematiker und Astronomen der Araber, s. 76–77", "kapsam": "Biyografi", "gas": "GAS V, 334" },
+      { "eser": "G. Sarton, Introduction I, 668–669", "kapsam": "Biyografi", "gas": "GAS V, 334" }
+    ]
+  },
+  "tenkitler": [
+    { "baslik": "Ebû Mesleme ile karıştırılma", "tur": "Atıf Tashihi", "ozet": "Daha genç Ebû Mesleme el-Mecrîtî'nin eserleri uzun süre Ebü'l-Kâsım'a verildi; karışıklık Arap müelliflerde bile vardır.", "gas": "GAS IV, 294–295; V, 334" },
+    { "baslik": "Astroloji iddiası", "tur": "Atıf Tashihi", "ozet": "Sezgin'e göre Ebü'l-Kâsım astrolojiyle hiç uğraşmamıştır; aksi yöndeki iddialar adaşla karıştırılmadan doğar.", "gas": "GAS VI, 227" },
+    { "baslik": "Picatrix adının kökeni", "tur": "Kaynak Tenkidi", "ozet": "Sezgin, Picatrix adının Ebü'l-Kâsım adının Latincedeki bozuk bir yazılışından türediğini tahmin eder.", "gas": "GAS IV, 295" },
+    { "baslik": "Sâʿid'in eleştirisi", "tur": "Kaynak Tenkidi", "ozet": "Sâʿid, el-Mecrîtî'nin el-Hârizmî'yi harfiyen izlediğini ve hatalarını göstermediğini söyler.", "gas": "GAS V, 335" },
+    { "baslik": "Latince Zîc'in ne kadarı onun?", "tur": "Kaynak Tenkidi", "ozet": "Elde yalnız Latince tercüme bulunduğundan düzenlemenin payını belirlemek zordur.", "gas": "GAS VI, 227" },
+    { "baslik": "Sâbit eki", "tur": "Kaynak Tenkidi", "ozet": "Bürger ve Kohl'a göre kanıttaki boşluğu doldurma girişimi başarılı değildir.", "gas": "GAS V, 335" },
+    { "baslik": "Mâşâallâh ve İbnü's-Saffâr atıfları", "tur": "Atıf Tashihi", "ozet": "Mâşâallâh'a atfedilen usturlap metni ona aittir; İbnü's-Saffâr'ın usturlap kitabı ise yanlışlıkla ona atfedilmiştir.", "gas": "GAS VI, 227, 250" }
+  ],
+  "gas_dizin": [
+    { "gas": "GAS IV, 294–298", "bolum": "Simya", "icerik": "Ebû Mesleme maddesi; karışıklığın açıklanması" },
+    { "gas": "GAS V, 170", "bolum": "Matematik", "icerik": "Batlamyus'un Planisphaerium'u ve el-Mecrîtî'nin şerhi" },
+    { "gas": "GAS V, 334–335", "bolum": "Matematik", "icerik": "Ana madde" },
+    { "gas": "GAS V, 355–357, 387, 390", "bolum": "Matematik", "icerik": "Öğrencileri" },
+    { "gas": "GAS VI, 43, 95", "bolum": "Astronomi", "icerik": "Latin aktarımı; Planisphaerium" },
+    { "gas": "GAS VI, 140–142", "bolum": "Astronomi", "icerik": "el-Hârizmî maddesi; Zîc düzenlemesi" },
+    { "gas": "GAS VI, 226–227", "bolum": "Astronomi", "icerik": "Ana madde" },
+    { "gas": "GAS VI, 250", "bolum": "Astronomi", "icerik": "İbnü's-Saffâr; yanlış atıf" },
+    { "gas": "GAS X, 87, 209", "bolum": "Matematiksel coğrafya", "icerik": "Meʾmûn coğrafyası; Latince aktarım" },
+    { "gas": "GAS XI, 283–284", "bolum": "Matematiksel coğrafya", "icerik": "Kutup yüksekliği ve Suter neşri" }
+  ],
+  "cilt_matrisi": [
+    { "cilt": 1, "konu": "İslami İlimler", "durum": "yok", "ozet": "" },
+    { "cilt": 2, "konu": "Şiir", "durum": "yok", "ozet": "" },
+    { "cilt": 3, "konu": "Tıp & Zooloji", "durum": "yok", "ozet": "" },
+    { "cilt": 4, "konu": "Simya & Kimya", "durum": "var", "ozet": "Ebû Mesleme maddesinde karışıklığın açıklanması (s. 294–298)." },
+    { "cilt": 5, "konu": "Matematik", "durum": "ana", "ozet": "Ana madde (s. 334–335), Planisphaerium (s. 170) ve öğrencileri." },
+    { "cilt": 6, "konu": "Astronomi", "durum": "ana", "ozet": "Ana madde (s. 226–227) ve el-Hârizmî maddesi (s. 140–142)." },
+    { "cilt": 7, "konu": "Astroloji & Met.", "durum": "yok", "ozet": "" },
+    { "cilt": 8, "konu": "Sözlükbilim", "durum": "yok", "ozet": "" },
+    { "cilt": 9, "konu": "Dilbilgisi", "durum": "yok", "ozet": "" },
+    { "cilt": 10, "konu": "Mat. Coğrafya I", "durum": "var", "ozet": "Meʾmûn coğrafyası ve Latin aktarımı (s. 87, 209)." },
+    { "cilt": 11, "konu": "Mat. Coğrafya II", "durum": "var", "ozet": "Kutup yüksekliği bağlamında Suter neşri (s. 283–284)." },
+    { "cilt": 12, "konu": "Haritalar", "durum": "yok", "ozet": "" },
+    { "cilt": 13, "konu": "Coğrafya Müellif.", "durum": "yok", "ozet": "" },
+    { "cilt": 14, "konu": "Beşeri Coğ. I", "durum": "yok", "ozet": "" },
+    { "cilt": 15, "konu": "Beşeri Coğ. II", "durum": "yok", "ozet": "" },
+    { "cilt": 16, "konu": "Edebiyat I", "durum": "yok", "ozet": "" },
+    { "cilt": 17, "konu": "Edebiyat II", "durum": "yok", "ozet": "" }
+  ]
+}

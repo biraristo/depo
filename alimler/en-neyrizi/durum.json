@@ -2,10 +2,9 @@
   "id": "en-neyrizi",
   "ad": "en-Neyrîzî",
   "gemini_durum": "bekliyor",
-  "claude_durum": "tamamlandi",
+  "claude_durum": "devam_ediyor",
   "chatgpt_durum": "bekliyor",
-  "claude_guncelleme": "2026-12-11T14:12:05",
-  "notlar": "Claude iş hattı (2026-12-11): betikle 17 ciltten çıkarım → Sonnet yazar ajan → betik denetimi (şema, enum, slug, sayfa-isim doğrulaması) → ana ajan son kontrolü. .md JSON'dan betikle üretildi.",
-  "eser_sayisi": 24,
-  "katki_sayisi": 23
+  "eser_sayisi": 17,
+  "katki_sayisi": 14,
+  "notlar": "İlk V5 metni (Claude). Ana maddeler GAS V 283–285, VI 191–192, VII 156–157, 268, 330 tam okundu; V, VI, VII'de 25 atıf. 17 eser (16 Arapça yazma), 14 katkı. Açık: GAS X 142 ve XI 513 pasajları incelenmedi; Maʿrifetü kavsi nehâri'l-kevâkib eserinin durumu. Kuyrukta 'Denetim' görünüyordu ama içerik yoktu. Yayıma kapalı."
 }

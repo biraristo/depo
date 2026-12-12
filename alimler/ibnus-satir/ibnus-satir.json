@@ -1,0 +1,159 @@
+{
+  "id": "ibnus-satir",
+  "ad_kisa": "İbnü'ş-Şâtır",
+  "ad_tam": "ʿAlî b. İbrâhîm b. Muhammed İbnü'ş-Şâtır",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": ["İbnü'ş-Şâtır"],
+  "bati_adlari": [],
+  "madde_seviyesi": "C",
+  "sablon_tipi": "doga-mat",
+  "donem": "8./14. yüzyıl",
+  "yuzyil_hicri": 8,
+  "dogum": "GAS'ta açıkça belirtilmiyor.",
+  "vefat": "777/1375 (GAS VI, 34). Vefat yeri GAS'ta belirtilmiyor.",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": { "sehir": "", "bolge": "", "gas": "GAS VI, 34", "not": "GAS'ta açıkça belirtilmiyor." },
+    "olum_yeri": { "sehir": "", "bolge": "", "gas": "GAS VI, 34", "not": "GAS'ta açıkça belirtilmiyor." },
+    "faaliyet_merkezleri": [],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": ["Astronomi", "Matematiksel Coğrafya"],
+  "epigraf_ozet": "İbnü'ş-Şâtır (ö. 777/1375), Sezgin'in GAS'ında kendi maddesi olmayan, fakat Batlamyus eleştirisinden doğan yeni gezegen modelleri tartışmasında Tûsî ve Kutbeddîn eş-Şîrâzî'nin ardından gelen son büyük halka olarak anılan astronomdur. Sezgin'e göre dışmerkezliliği ortadan kaldıran modelleri ve özellikle Ay ve Merkür modelleri Kopernik'inkilerle aynıdır (GAS VI, 34–36, 55–56).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik GAS külliyatına dayanır. İbnü'ş-Şâtır GAS'ın kapsadığı dönemden (yaklaşık 430/1039'a kadar) sonra yaşadığı için kendi ana maddesi yoktur. Bilgiler GAS VI'nın astronomi girişi ile GAS XIII'teki atıflardan toplanmıştır. Bütün ciltler 'İbnü'ş-Şâtır' ve 'ʿAlî b. İbrâhîm (b. Muhammed) eş-Şâtır' yazımlarıyla tarandı. GAS VI dizini s. 34'ü, GAS XIII dizini s. 413–414'ü gösterir. XIII'teki tek ilgili pasaj ise s. 306'dadır; dizin ile metin numaralandırması arasındaki bu fark doğrulanamadı. GAS hiçbir eserinin adını vermez; bu yüzden eser envanteri boştur.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    { "baslik": "Dışmerkezsiz gezegen modelleri", "deger": "Vektör evrenin merkezinden; Tûsî'nin ikili daire prensibi", "ozet": "Gezegen teorileri, Tûsî ve Şîrâzî'deki biçimlerine göre çok daha gelişmiş haldedir.", "gas": "GAS VI, 36" },
+    { "baslik": "Kopernik'le aynı Ay ve Merkür modelleri", "deger": "Sezgin'in karşılaştırmalı tespiti", "ozet": "Kopernik'in Ay modeli onunkiyle aynıdır; Merkür modeli de küçük vektör farkları dışında aynıdır.", "gas": "GAS VI, 55–56" }
+  ],
+  "biyografi": [
+    "GAS, İbnü'ş-Şâtır'ın hayatına dair yalnızca ölüm tarihini verir: 777/1375 (GAS VI, 34). Tam adı GAS XIII dizininde ʿAlî b. İbrâhîm b. Muhammed İbnü'ş-Şâtır, GAS VI'da ise ʿAlî b. İbrâhîm b. eş-Şâtır biçiminde geçer (GAS VI, 34; GAS XIII dizini). Doğum yeri ve tarihi, faaliyet gösterdiği şehir, hocaları ve öğrencileri GAS'ta belirtilmez. Sezgin onu, 7./13. ve 8./14. yüzyılda Batlamyus'un gezegen modelleri sorunu üzerine yoğunlaşan uğraşın bir halkası olarak sunar. Bu uğraş Nasîrüddîn et-Tûsî (ö. 672/1274) ile başlamış, Kutbeddîn eş-Şîrâzî (ö. 710/1311) ve İbnü'ş-Şâtır tarafından sürdürülmüştür (GAS VI, 34)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin, İbnü'ş-Şâtır'ı İslam astronomisinde Batlamyus eleştirisinin ulaştığı en gelişmiş noktanın temsilcisi olarak görür. Ona göre gezegen teorileri İbnü'ş-Şâtır'da çok daha gelişmiş biçimdedir. Dışmerkezliliği modellerinden kaldırmış, her gezegen için bir vektörü evrenin merkezinden çıkarmış ve bunu yaparken [[nasiruddin-et-tusi|Nasîrüddîn et-Tûsî]]'nin ikili daire prensibinden yararlanmıştır (GAS VI, 36). Sezgin bu gelişmenin başlangıcını [[ibnul-heysem|İbnü'l-Heysem]]'in kapsamlı Batlamyus eleştirisine bağlar. Şükûk ʿalâ Batlamyûs'un basımından sonra İbnü'l-Heysem'in Tûsî, Şîrâzî ve İbnü'ş-Şâtır'ın selefi sayılması gerektiği ortaya çıkmıştır (GAS VI, 85).",
+    "Sezgin'in değerlendirmesinde İbnü'ş-Şâtır'ın asıl tarihsel önemi Kopernik'le olan bağdadır. Kopernik'in Ay modeli İbnü'ş-Şâtır'ınkiyle aynıdır. Merkür modeli küçük vektör uzunluğu farkları dışında aynıdır ve Kopernik de Tûsî'nin ikili episikl mekanizmasını İbnü'ş-Şâtır gibi kullanmıştır (GAS VI, 55–56). Sezgin bu bağımlılığın delillerle ispatlandığını, fakat Kopernik'in henüz Latinceye çevrilmemiş bu eserlere hangi yolla ulaştığının bilinmediğini belirtir (GAS VI, 56). Gözlem geleneği bakımından da Sezgin onu, Hipparkos'un gözlemlerinin önemini vurgulayan âlimler arasında Tûsî ile birlikte anar (GAS VI, 78)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Dışmerkezliliği kaldıran gezegen modelleri",
+      "alt_baslik": "Evrenin merkezinden çıkan vektörler ve Tûsî'nin ikili daire prensibi",
+      "alan": "Astronomi",
+      "metin": "Sezgin'e göre İbnü'ş-Şâtır modellerinde dışmerkezliliği ortadan kaldırmış ve her gezegen için bir vektörü evrenin merkezinden çıkarmıştır. Bunu yaparken et-Tûsî'nin ikili daire prensibini kullanmıştır (GAS VI, 36). Bu modeller, 7./13. yüzyılda Tûsî ile başlayıp Kutbeddîn eş-Şîrâzî ile süren, Batlamyus'un gezegen modellerini değiştirme uğraşının en gelişmiş aşamasıdır (GAS VI, 34, 36). Sezgin ayrıca Kopernik'in ve ondan önceki Arap âlimlerinin gezegen modellerini tam ya da yarım dışmerkez uzunluğunda çift vektörlü bir mekanizmayla donattığını belirtir (GAS VI, 55).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "Sezgin'in GAS VI astronomi girişindeki değerlendirmesi (GAS VI, 34–36). GAS, modellerin yer aldığı eserin adını ve yazmasını vermez.",
+      "onculler": "[[nasiruddin-et-tusi|Nasîrüddîn et-Tûsî]]'nin ikili daire prensibi ve Kutbeddîn eş-Şîrâzî'nin modelleri (GAS VI, 34, 36). Eleştirinin başlangıcı [[ibnul-heysem|İbnü'l-Heysem]]'in Şükûk ʿalâ Batlamyûs'udur (GAS VI, 85). Hedef alınan sistem Batlamyus'unkidir.",
+      "ihtiyat_kaydi": "GAS, modellerin hangi eserde bulunduğunu, yazmalarını ve neşirlerini belirtmez. Değerlendirme Sezgin'in genel girişine dayanır ve kaynak ayrıntısı verilmez.",
+      "sonraki_etki": "Sezgin'e göre Kopernik'in modelleriyle doğrudan örtüşür (GAS VI, 55–56). İbnü'ş-Şâtır ve Tûsî'nin bu konudaki eserleri 15. yüzyılda Krakow'da belli ölçüde tanınıyordu (GAS VI, 56).",
+      "gas": "GAS VI, 34–36; VI, 55; VI, 85"
+    },
+    {
+      "no": 2,
+      "baslik": "Merkür modeli",
+      "alt_baslik": "Batlamyus'unkinden küçük bir episikle dayanan model",
+      "alan": "Astronomi",
+      "metin": "Sezgin, İbnü'ş-Şâtır'ın modelleri içinde özellikle Batlamyus'unkinden daha küçük bir episikli temel alan Merkür modelini önemli bulur (GAS VI, 36). Kopernik'in Merkür modeli, vektör uzunluklarındaki ufak değişiklikler dışında İbnü'ş-Şâtır'ınkiyle aynıdır. Kopernik bu modelde, İbnü'ş-Şâtır'ın da kullandığı Tûsî'nin ikili episikl mekanizmasına başvurur (GAS VI, 55–56).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "GAS VI, 36 ve Kopernik karşılaştırması (GAS VI, 55–56).",
+      "onculler": "Batlamyus'un Merkür modeli ve Tûsî'nin ikili episikl mekanizması (GAS VI, 36, 56).",
+      "ihtiyat_kaydi": "Karşılaştırmanın dayandığı modern araştırmalar bu pasajda adıyla verilmez. Eser adı ve nüsha bilgisi yoktur.",
+      "sonraki_etki": "Kopernik'in Merkür modeli ile aynılık (GAS VI, 55–56).",
+      "gas": "GAS VI, 36; VI, 55–56"
+    },
+    {
+      "no": 3,
+      "baslik": "Ay modeli",
+      "alt_baslik": "Batlamyus'un Ay-Dünya uzaklığı hatasının düzeltilmesi",
+      "alan": "Astronomi",
+      "metin": "Sezgin'e göre İbnü'ş-Şâtır, Ay hareketleri için seleflerinden daha iyi bir model kurma denemelerinde başarılı olmuştur. Batlamyus, Ay'ın düzenli daire hareketini sağlamak için Ay-Dünya uzaklığındaki değişimleri abartmıştı; İbnü'ş-Şâtır bu büyük hatayı düzeltmiştir (GAS VI, 36). Kopernik'in Ay modeli İbnü'ş-Şâtır'ınkiyle aynıdır ve ikisi de boyutlar bakımından Batlamyus'unkinden esaslı biçimde ayrılır (GAS VI, 55).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "GAS VI, 36 ve VI, 55.",
+      "onculler": "Batlamyus'un Ay modeli ve İbnü'ş-Şâtır'ın selefleri (GAS VI, 36).",
+      "ihtiyat_kaydi": "Pasajın OCR'ında Batlamyus hatasının düzeltilme biçimi kısa ve kapalı anlatılır. Eser adı ve sayısal değerler verilmez.",
+      "sonraki_etki": "Kopernik'in Ay modeli ile aynılık (GAS VI, 55).",
+      "gas": "GAS VI, 36; VI, 55"
+    },
+    {
+      "no": 4,
+      "baslik": "Hipparkos gözlemlerinin değerlendirilmesi",
+      "alt_baslik": "Gözlem geleneğine bağlılık",
+      "alan": "Astronomi",
+      "metin": "Sezgin, el-Mesʿûdî'nin tropikal yıl uzunluğunu Hipparkos'a göre verdiğini anlattığı bağlamda, Hipparkos'un gözlemlerinin öneminin Nasîrüddîn et-Tûsî ve İbnü'ş-Şâtır tarafından vurgulandığını kaydeder (GAS VI, 78).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "GAS VI, 78.",
+      "onculler": "Hipparkos'un gözlemleri.",
+      "ihtiyat_kaydi": "GAS bu vurgunun hangi eserde ve hangi bağlamda yapıldığını belirtmez.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS VI, 78"
+    },
+    {
+      "no": 5,
+      "baslik": "Coğrafi koordinat tablosu",
+      "alt_baslik": "ez-Zîcü's-Sencerî geleneğine bağlı tablo",
+      "alan": "Matematiksel Coğrafya",
+      "metin": "Sezgin, ez-Zîcü's-Sencerî'deki koordinat tablosunu incelerken sonraki tabloların, örneğin İbnü'ş-Şâtır'ınkinin ve ez-Zîcü'l-Eşrefî'dekinin, doğrudan Sencerî tablosuna bağlı olduklarını belirtir (GAS XIII, 306). Bu, İbnü'ş-Şâtır'ın astronomik çalışmaları içinde bir coğrafi koordinat tablosunun da bulunduğunu ve bu tablonun belirli bir zîc geleneğine dayandığını gösterir.",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "GAS XIII, 306.",
+      "onculler": "ez-Zîcü's-Sencerî'nin koordinat tablosu (GAS XIII, 306).",
+      "ihtiyat_kaydi": "Tablonun yer aldığı eserin adı GAS'ta verilmez. GAS XIII dizini İbnü'ş-Şâtır için s. 413–414'ü gösterir; bu sayfalarda ilgili bir pasaj bulunamadı.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS XIII, 306"
+    }
+  ],
+  "kuramsal_kopus": [
+    { "konu": "Gezegen modelleri", "oncul": "Batlamyus'un dışmerkezli modelleri; Tûsî ve Şîrâzî'nin düzeltmeleri", "katki": "Dışmerkezliliği kaldıran, vektörü evrenin merkezinden çıkaran modeller", "modern": "Kopernik'in çift vektörlü mekanizmaları", "gas": "GAS VI, 36; VI, 55" },
+    { "konu": "Ay", "oncul": "Batlamyus'un abartılı Ay-Dünya uzaklığı değişimi", "katki": "Hatayı düzelten Ay modeli", "modern": "Kopernik'in özdeş Ay modeli", "gas": "GAS VI, 36; VI, 55" },
+    { "konu": "Merkür", "oncul": "Batlamyus'un büyük episikli modeli", "katki": "Daha küçük episikle dayanan model", "modern": "Kopernik'in neredeyse aynı Merkür modeli", "gas": "GAS VI, 36; VI, 55–56" }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    { "hedef": "nasiruddin-et-tusi", "ad": "Nasîrüddîn et-Tûsî", "tur": "Öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "İbnü'ş-Şâtır, Tûsî'nin ikili daire prensibini ve ikili episikl mekanizmasını kullanmıştır.", "gas": "GAS VI, 34, 36, 56" },
+    { "hedef": "kutbeddin-es-sirazi", "ad": "Kutbeddîn eş-Şîrâzî", "tur": "Öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "Batlamyus modellerini değiştirme uğraşında Tûsî'den sonra, İbnü'ş-Şâtır'dan önce gelir.", "gas": "GAS VI, 34" },
+    { "hedef": "ibnul-heysem", "ad": "İbnü'l-Heysem", "tur": "Öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "Sezgin'e göre Batlamyus eleştirisiyle Tûsî, Şîrâzî ve İbnü'ş-Şâtır'ın selefi sayılmalıdır.", "gas": "GAS VI, 85" },
+    { "hedef": "batlamyus", "ad": "Batlamyus", "tur": "Eleştirilen öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "Ay modelindeki hatası İbnü'ş-Şâtır tarafından düzeltilmiştir.", "gas": "GAS VI, 36" },
+    { "hedef": "kopernik", "ad": "Kopernik", "tur": "Takipçi", "kategori": "bati", "alan": "Astronomi", "ozet": "Ay ve Merkür modelleri İbnü'ş-Şâtır'ınkilerle aynıdır. Aktarım yolu GAS'a göre bilinmiyor.", "gas": "GAS VI, 55–56" }
+  ],
+  "eserler": [],
+  "nusha_dagilimi": [],
+  "kaynakca": {
+    "klasik": [],
+    "nesir_tercume": [],
+    "incelemeler": [
+      { "eser": "G. Rosinska'nın Krakow'daki alımlamaya dair çalışması", "nitelik": "Makale", "konu": "Tûsî ve İbnü'ş-Şâtır'ın eserlerinin 15. yüzyıl Krakow'unda tanınması; künyesi bu pasajda verilmiyor", "gas": "GAS VI, 56" }
+    ],
+    "kataloglar": [],
+    "genel_tarihler": []
+  },
+  "tenkitler": [
+    { "baslik": "Eser adı ve yazma bilgisi yokluğu", "tur": "Kaynak Tenkidi", "ozet": "GAS, İbnü'ş-Şâtır'ın hiçbir eserinin adını, yazmasını veya neşrini vermez. Katkılar yalnızca Sezgin'in genel değerlendirmelerine dayanır.", "gas": "GAS VI, 34–36, 55–56" },
+    { "baslik": "Kopernik'e aktarım yolu", "tur": "Kaynak Tenkidi", "ozet": "Sezgin bağımlılığı ispatlanmış sayar, fakat Latinceye çevrilmemiş eserlere Kopernik'in nasıl ulaştığının bilinmediğini açıkça belirtir.", "gas": "GAS VI, 56" },
+    { "baslik": "GAS XIII dizin–metin farkı", "tur": "Kaynak Tenkidi", "ozet": "Dizin s. 413–414'ü gösterir; ilgili pasaj s. 306'dadır. Bu fark çözümlenmedi.", "gas": "GAS XIII, 306" }
+  ],
+  "gas_dizin": [
+    { "gas": "GAS VI, 34", "bolum": "Astronomi girişi", "icerik": "Ölüm tarihi; Tûsî ve Şîrâzî'den sonraki halka" },
+    { "gas": "GAS VI, 36", "bolum": "Astronomi girişi", "icerik": "Gezegen, Merkür ve Ay modelleri" },
+    { "gas": "GAS VI, 55–56", "bolum": "Astronomi girişi", "icerik": "Kopernik karşılaştırması; Krakow" },
+    { "gas": "GAS VI, 78", "bolum": "Astronomi girişi", "icerik": "Hipparkos gözlemleri" },
+    { "gas": "GAS VI, 85", "bolum": "Astronomi girişi", "icerik": "İbnü'l-Heysem'in selefliği" },
+    { "gas": "GAS XIII, 306", "bolum": "Matematiksel coğrafya", "icerik": "Sencerî'ye bağlı koordinat tablosu" }
+  ],
+  "cilt_matrisi": [
+    { "cilt": 1, "konu": "İslami İlimler", "durum": "yok", "ozet": "" },
+    { "cilt": 2, "konu": "Şiir", "durum": "yok", "ozet": "" },
+    { "cilt": 3, "konu": "Tıp & Zooloji", "durum": "yok", "ozet": "" },
+    { "cilt": 4, "konu": "Simya & Kimya", "durum": "yok", "ozet": "" },
+    { "cilt": 5, "konu": "Matematik", "durum": "yok", "ozet": "" },
+    { "cilt": 6, "konu": "Astronomi", "durum": "var", "ozet": "Astronomi girişinde gezegen modelleri ve Kopernik karşılaştırması (s. 34–85)." },
+    { "cilt": 7, "konu": "Astroloji & Met.", "durum": "yok", "ozet": "" },
+    { "cilt": 8, "konu": "Sözlükbilim", "durum": "yok", "ozet": "" },
+    { "cilt": 9, "konu": "Dilbilgisi", "durum": "yok", "ozet": "" },
+    { "cilt": 10, "konu": "Mat. Coğrafya I", "durum": "yok", "ozet": "" },
+    { "cilt": 11, "konu": "Mat. Coğrafya II", "durum": "yok", "ozet": "" },
+    { "cilt": 12, "konu": "Haritalar", "durum": "yok", "ozet": "" },
+    { "cilt": 13, "konu": "Coğrafya Müellif.", "durum": "var", "ozet": "Sencerî'ye bağlı koordinat tablosu (s. 306)." },
+    { "cilt": 14, "konu": "Beşeri Coğ. I", "durum": "yok", "ozet": "" },
+    { "cilt": 15, "konu": "Beşeri Coğ. II", "durum": "yok", "ozet": "" },
+    { "cilt": 16, "konu": "Edebiyat I", "durum": "yok", "ozet": "" },
+    { "cilt": 17, "konu": "Edebiyat II", "durum": "yok", "ozet": "" }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "ibnun-nefis",
+  "ad_kisa": "İbnü'n-Nefîs",
+  "ad_tam": "Ebü'l-Hasen ʿAlî b. Ebî Hazm el-Kureşî İbnü'n-Nefîs",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": ["İbnü'n-Nefîs", "el-Kureşî"],
+  "bati_adlari": [],
+  "madde_seviyesi": "C",
+  "sablon_tipi": "doga-mat",
+  "donem": "7./13. yüzyıl",
+  "yuzyil_hicri": 7,
+  "dogum": "GAS'ta açıkça belirtilmiyor.",
+  "vefat": "687/1288 (GAS III, 31, 33, 35, 251, 411). Vefat yeri GAS'ta belirtilmiyor.",
+  "sehirler": [],
+  "cografya_ve_rota": {
+    "dogum_yeri": { "sehir": "", "bolge": "", "gas": "GAS III, 31", "not": "GAS'ta açıkça belirtilmiyor." },
+    "olum_yeri": { "sehir": "", "bolge": "", "gas": "GAS III, 31", "not": "GAS'ta açıkça belirtilmiyor." },
+    "faaliyet_merkezleri": [],
+    "seyahat_rotasi": []
+  },
+  "disiplinler": ["Tıp", "Fizyoloji", "Tıp şerhçiliği"],
+  "epigraf_ozet": "İbnü'n-Nefîs (ö. 687/1288), GAS'ın kapsadığı dönemden sonra yaşadığı için kendi maddesi olmayan, fakat Sezgin'in Arap tıbbının çok alanlı gelişimine en önemli kanıtlardan biri saydığı küçük kan dolaşımının kâşifidir (GAS III, 19). GAS'ta daha çok Hipokrat, Huneyn ve Râzî metinlerinin şerhçisi ve telhisçisi olarak, otuzu aşkın yazmasıyla görünür (GAS III, 31–35, 251, 288, 411).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik GAS külliyatına dayanır. İbnü'n-Nefîs'in GAS'ta ana maddesi yoktur; bilgiler GAS III'ün tıp girişi, Hipokrat ve Huneyn eserlerinin şerh listeleri, Râzî maddesindeki bir dipnot, GAS III ekleri ve GAS VII'deki bir düzeltmeden toplanmıştır. Bütün ciltler 'İbnü'n-Nefîs', 'el-Kureşî' ve 'ʿAlî b. Ebî Hazm' yazımlarıyla tarandı. GAS III dizini 19, 122, 137, 144, 206, 243, 280, 307 ve 338. sayfaları gösterir; bunlardan yalnızca s. 19'da ilgili pasaj bulundu, diğerleri dizin ile metin numaralandırması uyuşmadığı için açık denetim olarak bırakıldı. Sayfa numaraları metindeki [N] işaretlerinden çıkarılmıştır.",
+  "adas_uyarisi": [
+    { "id": "ebul-hasen-ibnun-nefis-el-mutetabbib", "ad": "Ebü'l-Hasen İbnü'n-Nefîs el-Mütetabbib", "not": "İbn Serâbiyûn'un küçük Künnâş'ı 318/930 yılında onun için Arapçaya çevrilmiştir. 7./13. yüzyıldaki İbnü'n-Nefîs ile karıştırılmamalıdır.", "gas": "GAS III, 240" }
+  ],
+  "one_cikan_katkilar": [
+    { "baslik": "Küçük kan dolaşımının keşfi", "deger": "7./13. yüzyıl", "ozet": "Sezgin bunu Arap tıbbının farklı alanlarda gelişmeye devam ettiğinin en önemli kanıtlarından biri sayar.", "gas": "GAS III, 19" },
+    { "baslik": "Hipokrat şerhleri", "deger": "Dört eser, 29 yazma", "ozet": "el-Fusûl, Takdimetü'l-maʿrife, Ebîzîmiyâ ve Tabîʿatü'l-insân üzerine şerhler.", "gas": "GAS III, 31, 33, 35, 411; VII, 375" }
+  ],
+  "biyografi": [
+    "GAS, İbnü'n-Nefîs'in hayatına dair yalnızca tam adını ve ölüm tarihini verir. Adı Ebü'l-Hasen ʿAlî b. Ebî Hazm (bazı yerlerde Ebi'l-Hazm) el-Kureşî İbnü'n-Nefîs'tir ve 687/1288'de ölmüştür (GAS III, 31, 33, 35). Sezgin ayrıca küçük kan dolaşımını 7./13. yüzyılda keşfettiğini belirtir (GAS III, 19). Doğum yeri, yaşadığı şehirler, hocaları ve öğrencileri GAS'ta belirtilmez; biyografik bilgi için Sezgin yalnızca Brockelmann'a (GAL I, 493) gönderme yapar (GAS III, 31, 251).",
+    "Adı, 4./10. yüzyılda yaşamış Ebü'l-Hasen İbnü'n-Nefîs el-Mütetabbib ile karıştırılmamalıdır; İbn Serâbiyûn'un küçük Künnâş'ı 318/930'da bu ikinci kişi için Arapçaya çevrilmiştir (GAS III, 240). GAS III dizininde s. 280 için 'Ebü'l-Hasen (= ? İbnü'n-Nefîs)' biçiminde soru işaretli bir kayıt da vardır; ilgili pasaj bu çalışmada bulunamadı."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin, İbnü'n-Nefîs'i Arap tıbbının yalnızca tek bir alanda değil aynı anda farklı alanlarda gelişmeye devam ettiğini gösteren örneklerin başına koyar. Göz hastalıkları alanındaki ilerlemeyi Hirschberg ve Meyerhof'un araştırmalarına borçlu olduğumuzu söyledikten sonra, bu gelişmenin bir alanla sınırlı kalmadığına en önemli kanıtlardan biri olarak İbnü'n-Nefîs'in 7./13. yüzyılda küçük kan dolaşımını keşfetmesini gösterir (GAS III, 19).",
+    "GAS'taki eser kayıtları onu ayrıca klasik tıp metinlerinin yorumcusu olarak tanıtır. Hipokrat'ın el-Fusûl, Takdimetü'l-maʿrife, Ebîzîmiyâ ve Tabîʿatü'l-insân adlı eserlerine şerhler yazmış (GAS III, 31, 33, 35, 411; VII, 375), [[huneyn-b-ishak|Huneyn b. İshâk]]'ın Mesâ'il'ini şerh etmiş (GAS III, 251) ve Sezgin'in okumasına göre [[ebubekir-er-razi|er-Râzî]]'nin el-Hâvî'sinden bir telhis hazırlamıştır (GAS III, 288). Bu şerhlerin yazma sayısı, özellikle el-Fusûl şerhinin yirmi bir nüshası, eserlerinin geniş bir okur kitlesine ulaştığını gösterir. Şerhlerin içerikleri ve küçük kan dolaşımına dair tespitin hangi eserde yer aldığı GAS'ta açıklanmaz."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Küçük kan dolaşımının keşfi",
+      "alt_baslik": "Arap tıbbının çok alanlı gelişiminin kanıtı",
+      "alan": "Fizyoloji / Anatomi",
+      "metin": "Sezgin, Arap tıbbının kendi gelişiminin tek bir alanla sınırlı kalmayıp aynı zamanda farklı alanlarda sürdüğünü vurgular. Bunun en önemli kanıtlarından biri olarak İbnü'n-Nefîs'in 7./13. yüzyılda küçük kan dolaşımını keşfetmesini gösterir (GAS III, 19). Sezgin bu tespiti göz hekimliğindeki ilerlemeyi anlattığı bölümün hemen ardından yapar ve keşfi Arap tıbbının yaratıcılığına dair genel bir tezin dayanağı olarak kullanır.",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "Sezgin'in GAS III tıp girişindeki değerlendirmesi (GAS III, 19).",
+      "onculler": "GAS bu pasajda öncülleri ayrıca tartışmaz. Bağlamda Galen geleneği ve Hirschberg ile Meyerhof'un ortaya koyduğu göz hekimliği ilerlemesi anılır (GAS III, 19).",
+      "ihtiyat_kaydi": "GAS keşfin hangi eserde yer aldığını, metnin yazmasını veya modern literatürünü vermez. Değerlendirme tek bir cümleye dayanır.",
+      "sonraki_etki": "GAS sonraki etkisine dair kayıt vermez.",
+      "gas": "GAS III, 19"
+    },
+    {
+      "no": 2,
+      "baslik": "Hipokrat külliyatının şerhi",
+      "alt_baslik": "el-Fusûl, Takdimetü'l-maʿrife, Ebîzîmiyâ ve Tabîʿatü'l-insân",
+      "alan": "Tıp",
+      "metin": "İbnü'n-Nefîs, Hipokrat'ın dört eserine şerh yazmıştır. el-Fusûl (Aforizmalar) şerhi GAS'taki en yaygın eseridir ve yirmi bir yazmayla korunur (GAS III, 31). Takdimetü'l-maʿrife (Prognostikon) şerhi beş yazmayla (GAS III, 33), Ebîzîmiyâ ya da K. el-Emrâzi'l-vâfide (Epidemiler) şerhi 'K. Ebîzîmiyâ li-Bukrât ve tefsîruhü'l-marazu'l-vâfid' başlığıyla iki yazmayla korunur; bu sonuncusunun Ayasofya nüshası havanın bozukluğundan doğan salgın hastalıklarla başlar (GAS III, 35). Dördüncü şerh GAS III eklerinde bir Hipokrat eserine eklenmiş olarak kaydedilir; GAS VII'deki düzeltmeye göre bu şerh K. el-Ecinne ile değil, Hipokrat'ın K. Tabîʿatü'l-insân'ı ile ilgilidir (GAS III, 411; VII, 375).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "29 yazma (GAS III, 31, 33, 35, 411; VII, 375).",
+      "onculler": "Hipokrat'ın eserleri ve bunların [[huneyn-b-ishak|Huneyn b. İshâk]] çevresindeki Arapça tercümeleri (GAS III, 33). Aynı eserlere başka Arap hekimleri de şerh yazmıştır; Sezgin İbnü'n-Nefîs'in şerhlerini bu listelerde sırayla verir.",
+      "ihtiyat_kaydi": "GAS şerhlerin içeriğine dair bilgi vermez. Tabîʿatü'l-insân şerhinin bulunduğu kütüphane GAS III'te Cleveland, GAS VII'de Washington diye geçer.",
+      "sonraki_etki": "Yazma sayısının yüksekliği, özellikle el-Fusûl şerhinin Anadolu'dan Hindistan'a ve Kâbil'e kadar yayılması, metnin yaygın olarak okunduğunu gösterir (GAS III, 31).",
+      "gas": "GAS III, 31, 33, 35, 411; VII, 375"
+    },
+    {
+      "no": 3,
+      "baslik": "Huneyn'in Mesâ'il'ine şerh",
+      "alt_baslik": "Arap tıp eğitiminin temel metnine yorum",
+      "alan": "Tıp",
+      "metin": "Sezgin, Huneyn b. İshâk'ın eserine yazılan şerhleri sayarken İbn Sînâ, İbnü't-Tayyib, İbn Ebî Sâdık ve Yahyâ b. Saʿîd el-Antâkî'nin şerhlerinden sonra İbnü'n-Nefîs'in şerhini kaydeder. Şerh Leiden ve Berlin'deki iki yazmayla korunur; Berlin nüshası soru işaretiyle verilir (GAS III, 251). Aynı listede İbn Ebî Sâdık'ın şerhinin 'Şerhu'l-Mesâ'il' diye anılması, şerh edilen eserin Huneyn'in Mesâ'il'i olduğunu gösterir.",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Leiden, Or. 49/2; Berlin Qu. 1040 (?) (GAS III, 251).",
+      "onculler": "[[huneyn-b-ishak|Huneyn b. İshâk]]'ın eseri ve önceki şerhçiler [[ibn-sina|İbn Sînâ]], İbnü't-Tayyib, İbn Ebî Sâdık ve el-Antâkî (GAS III, 251).",
+      "ihtiyat_kaydi": "Şerh edilen eserin adı İbnü'n-Nefîs'in kaydında ayrıca yazılmaz; şerh listesinin bağlamından çıkarılmıştır. Berlin nüshası şüphelidir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS III, 251"
+    },
+    {
+      "no": 4,
+      "baslik": "el-Hâvî'den telhis",
+      "alt_baslik": "Râzî'nin büyük tıp derlemesinin özetlenmesi",
+      "alan": "Tıp",
+      "metin": "er-Râzî'nin eser listesindeki bir dipnotta Sezgin, Münih 807'de korunan K. Tıbbi'l-fukarâ' ve'l-mesâkîn'in Râzî'nin söz konusu kitabıyla aynı olmadığını, daha ziyade İbnü'n-Nefîs el-Kureşî'nin el-Hâvî'den yaptığı bir telhis olduğunu belirtir (GAS III, 288).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Münih 807 (GAS III, 288, dipnot).",
+      "onculler": "[[ebubekir-er-razi|er-Râzî]]'nin el-Hâvî'si (GAS III, 288).",
+      "ihtiyat_kaydi": "Dipnotun OCR metninde 'bu kitap' ifadesinin hangi esere döndüğü kısmen belirsizdir. Burada Sezgin'in ifadesi Münih 807 nüshasının İbnü'n-Nefîs'e ait bir telhis olduğu biçiminde okunmuştur; sayfa görüntüsüyle ayrıca doğrulanmadı.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS III, 288"
+    }
+  ],
+  "kuramsal_kopus": [
+    { "konu": "Kan dolaşımı", "oncul": "Galen geleneği (GAS bu pasajda ayrıca anlatmaz)", "katki": "Küçük kan dolaşımının keşfi", "modern": "Sezgin'e göre Arap tıbbının çok alanlı gelişiminin kanıtı", "gas": "GAS III, 19" }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    { "hedef": "hipokrat", "ad": "Hipokrat", "tur": "Şerh edilen öncül", "kategori": "oncul", "alan": "Tıp", "ozet": "Dört eserine şerh yazmıştır.", "gas": "GAS III, 31, 33, 35, 411" },
+    { "hedef": "huneyn-b-ishak", "ad": "Huneyn b. İshâk", "tur": "Şerh edilen öncül", "kategori": "oncul", "alan": "Tıp", "ozet": "Mesâ'il'ine şerh yazmıştır.", "gas": "GAS III, 251" },
+    { "hedef": "ebubekir-er-razi", "ad": "er-Râzî", "tur": "Telhis edilen öncül", "kategori": "oncul", "alan": "Tıp", "ozet": "Sezgin'e göre el-Hâvî'den bir telhis hazırlamıştır.", "gas": "GAS III, 288" }
+  ],
+  "eserler": [
+    { "no": 1, "ad": "Hipokrat'ın el-Fusûl'üne şerh", "alternatif_ad": "", "alan": "Tıp", "statu": "Mevcut", "ozet": "Hipokrat'ın yedi makaleden oluşan Aforizmalar'ına şerh.", "nushalar": ["İstanbul, Ayasofya 3354 (vr. 35–137; bkz. Ritter–Walzer, s. 808)", "İstanbul, Ayasofya 3644 (vr. 1–109, h. 687; bkz. a.e., s. 808)", "İstanbul, Topkapı Sarayı, Ahmet III 1941/2 (vr. 34a–71a, h. 761)", "İstanbul, Râgıb 1482/3 (vr. 81–161, h. 1136)", "Manisa 1814 (126 vr., h. 897; bkz. Dietrich, Medicinalia, s. 21)", "İstanbul, Köprülü 967 (h. 787)", "İstanbul, Veliyüddin 2509 (vr. 1b–102a, h. 10. yy.)", "Berlin 6224 (125 vr., h. 1235)", "Gotha 1897 (110 vr., h. 700)", "Gotha 1898 (184 vr.)", "Paris 2843 (152 vr., h. 887; bkz. Vajda 345)", "Oxford, Bodl. Pocock 294 (194 vr.; bkz. Uri, s. 131, No. 544)", "Londra, British Museum, Or. 6419 (101 vr., h. 724; bkz. Descr. L. 42)", "Bankipore IV, 94, No. 61 (121 vr., h. 890)", "Haydarabad, Âsafiyye II, 926, tıbb 15", "Haydarabad, Âsafiyye II, 934, tıbb 21", "Aligarh, Subhân. 610/3 (135 vr., h. 1259)", "Kâbil, Bibl. Riyâsetü'l-Matbûʿât 144 (h. 1145; bkz. RIMA II, 10)", "Tahran, Meclis 6149 (s. 208–403, h. 1285)", "Tahran, Meclis 6197 (s. 6–143, h. 1265; bkz. Kat. XVIII, 137, 185)", "Tahran, Melik 4467 (87 vr., h. 10. yy.)"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS III, 31" },
+    { "no": 2, "ad": "Hipokrat'ın Takdimetü'l-maʿrife'sine şerh", "alternatif_ad": "", "alan": "Tıp", "statu": "Mevcut", "ozet": "Hipokrat'ın Prognostikon'una (üç makale) şerh.", "nushalar": ["İstanbul, Ayasofya 3644 (vr. 110a–224a, h. 687; bkz. Ritter–Walzer, s. 807)", "Gotha 1899 (53 vr.)", "Paris 2844 (vr. 99–185, h. 717; bkz. Vajda 669)", "Oxford, Bodl. Marsh 81 (96 vr.; bkz. Uri, s. 147, No. 639)", "Londra, British Museum, Or. 5914 (161 vr., h. 8. yy.; bkz. Descr. L., s. 42)"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS III, 33" },
+    { "no": 3, "ad": "K. Ebîzîmiyâ li-Bukrât ve tefsîruhü'l-marazu'l-vâfid", "alternatif_ad": "Hipokrat'ın Ebîzîmiyâ (K. el-Emrâzi'l-vâfide) adlı eserine şerh", "alan": "Tıp", "statu": "Mevcut", "ozet": "Hipokrat'ın Epidemiler'ine şerh. Ayasofya nüshası havanın bozukluğundan doğan salgın hastalıklarla başlar.", "nushalar": ["İstanbul, Ayasofya 3642 (vr. 1–200, h. 8. yy.; bkz. Ritter–Walzer, s. 807)", "Kahire, Talʿat, tıbb 583 (bkz. RIMA V, 270)"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS III, 35" },
+    { "no": 4, "ad": "Hipokrat'ın K. Tabîʿatü'l-insân'ına şerh", "alternatif_ad": "GAS III, 411'de bir Hipokrat eserine (K. el-Ecinne ile ilişkilendirilerek) sonradan eklenen şerh", "alan": "Tıp", "statu": "Mevcut", "ozet": "GAS III eklerinde K. el-Ecinne ile ilişkilendirilen şerhin, GAS VII'deki düzeltmeye göre K. Tabîʿatü'l-insân ile ilgili olduğu bildirilir.", "nushalar": ["Army Medical Library A 69 (67 vr., h. 668; GAS III, 411'de Cleveland, GAS VII, 375'te Washington; bkz. Kat., s. 320)"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS III, 411; VII, 375" },
+    { "no": 5, "ad": "Huneyn b. İshâk'ın Mesâ'il'ine şerh", "alternatif_ad": "", "alan": "Tıp", "statu": "Mevcut", "ozet": "Huneyn'in eserine yazılan şerhler listesinde altıncı sırada kaydedilen şerh.", "nushalar": ["Leiden, Or. 49/2 (vr. 101a–174b; bkz. Voorh. 198)", "Berlin Qu. 1040 (? ; bkz. Brock. GAL Suppl., 225)"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS III, 251" },
+    { "no": 6, "ad": "el-Hâvî'den telhis (Münih 807'deki K. Tıbbi'l-fukarâ' ve'l-mesâkîn)", "alternatif_ad": "K. Tıbbi'l-fukarâ' ve'l-mesâkîn", "alan": "Tıp", "statu": "Mevcut", "ozet": "Sezgin'e göre Râzî'nin el-Hâvî'sinden İbnü'n-Nefîs el-Kureşî tarafından yapılmış bir özet; Râzî'nin aynı adla anılan kitabıyla karıştırılmamalıdır.", "nushalar": ["Münih 807"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS III, 288" }
+  ],
+  "nusha_dagilimi": [
+    { "sehir": "İstanbul", "ulke": "Türkiye", "sayi": 8, "kutuphaneler": "Ayasofya (3354, 3644 iki eser, 3642), Topkapı Sarayı Ahmet III, Râgıb, Köprülü, Veliyüddin" },
+    { "sehir": "Manisa", "ulke": "Türkiye", "sayi": 1, "kutuphaneler": "Manisa" },
+    { "sehir": "Gotha", "ulke": "Almanya", "sayi": 3, "kutuphaneler": "Gotha" },
+    { "sehir": "Berlin", "ulke": "Almanya", "sayi": 2, "kutuphaneler": "Berlin (biri şüpheli)" },
+    { "sehir": "Münih", "ulke": "Almanya", "sayi": 1, "kutuphaneler": "Münih" },
+    { "sehir": "Paris", "ulke": "Fransa", "sayi": 2, "kutuphaneler": "Paris" },
+    { "sehir": "Oxford", "ulke": "Birleşik Krallık", "sayi": 2, "kutuphaneler": "Bodleian" },
+    { "sehir": "Londra", "ulke": "Birleşik Krallık", "sayi": 2, "kutuphaneler": "British Museum" },
+    { "sehir": "Leiden", "ulke": "Hollanda", "sayi": 1, "kutuphaneler": "Leiden" },
+    { "sehir": "Tahran", "ulke": "İran", "sayi": 3, "kutuphaneler": "Meclis (2), Melik" },
+    { "sehir": "Haydarabad", "ulke": "Hindistan", "sayi": 2, "kutuphaneler": "Âsafiyye" },
+    { "sehir": "Bankipore", "ulke": "Hindistan", "sayi": 1, "kutuphaneler": "Bankipore" },
+    { "sehir": "Aligarh", "ulke": "Hindistan", "sayi": 1, "kutuphaneler": "Subhâniyye" },
+    { "sehir": "Kâbil", "ulke": "Afganistan", "sayi": 1, "kutuphaneler": "Riyâsetü'l-Matbûʿât" },
+    { "sehir": "Kahire", "ulke": "Mısır", "sayi": 1, "kutuphaneler": "Talʿat" },
+    { "sehir": "Cleveland / Washington", "ulke": "ABD", "sayi": 1, "kutuphaneler": "Army Medical Library" }
+  ],
+  "kaynakca": {
+    "klasik": [],
+    "nesir_tercume": [],
+    "incelemeler": [],
+    "kataloglar": [
+      { "eser": "Ritter–Walzer; Dietrich, Medicinalia; Vajda; Uri; Descr. L.; Voorhoeve; RIMA; Tahran Meclis Kat. XVIII", "nitelik": "Yazma Katalogları", "kapsam": "Şerh yazmaları", "gas": "GAS III, 31, 33, 35, 251" }
+    ],
+    "genel_tarihler": [
+      { "eser": "Brockelmann, GAL", "nitelik": "Edebiyat Tarihi", "kapsam": "I, 493; Suppl. 225", "gas": "GAS III, 31, 251" }
+    ]
+  },
+  "tenkitler": [
+    { "baslik": "Tabîʿatü'l-insân şerhinin tashihi", "tur": "Öz-Tashih", "ozet": "GAS III, 411'de K. el-Ecinne ile ilişkilendirilen şerhin GAS VII'de Hipokrat'ın K. Tabîʿatü'l-insân'ı ile ilgili olduğu bildirilir; kütüphanenin yeri de Cleveland'dan Washington'a düzeltilir.", "gas": "GAS III, 411; VII, 375" },
+    { "baslik": "Adaş Ebü'l-Hasen İbnü'n-Nefîs el-Mütetabbib", "tur": "Nispet Tashihi", "ozet": "318/930'da adına çeviri yapılan kişi 7./13. yüzyıldaki İbnü'n-Nefîs olamaz.", "gas": "GAS III, 240" },
+    { "baslik": "Dizin–metin uyuşmazlığı", "tur": "Kaynak Tenkidi", "ozet": "GAS III dizinindeki 122, 137, 144, 206, 243, 280, 307 ve 338. sayfalarda ilgili pasaj bulunamadı; s. 280'deki 'Ebü'l-Hasen (= ? İbnü'n-Nefîs)' kaydı da doğrulanamadı.", "gas": "GAS III, dizin" }
+  ],
+  "gas_dizin": [
+    { "gas": "GAS III, 19", "bolum": "Tıp girişi", "icerik": "Küçük kan dolaşımının keşfi" },
+    { "gas": "GAS III, 31", "bolum": "Hipokrat, el-Fusûl", "icerik": "Şerh ve 21 yazma" },
+    { "gas": "GAS III, 33", "bolum": "Hipokrat, Takdimetü'l-maʿrife", "icerik": "Şerh ve 5 yazma" },
+    { "gas": "GAS III, 35", "bolum": "Hipokrat, Ebîzîmiyâ", "icerik": "Şerh ve 2 yazma" },
+    { "gas": "GAS III, 240", "bolum": "İbn Serâbiyûn", "icerik": "Adaş" },
+    { "gas": "GAS III, 251", "bolum": "Huneyn b. İshâk", "icerik": "Mesâ'il şerhi" },
+    { "gas": "GAS III, 288", "bolum": "er-Râzî", "icerik": "el-Hâvî telhisi (dipnot)" },
+    { "gas": "GAS III, 411", "bolum": "Ekler", "icerik": "Hipokrat şerhi" },
+    { "gas": "GAS VII, 375", "bolum": "Ekler", "icerik": "III, 411'e düzeltme" }
+  ],
+  "cilt_matrisi": [
+    { "cilt": 1, "konu": "İslami İlimler", "durum": "yok", "ozet": "" },
+    { "cilt": 2, "konu": "Şiir", "durum": "yok", "ozet": "" },
+    { "cilt": 3, "konu": "Tıp & Zooloji", "durum": "var", "ozet": "Tıp girişi, Hipokrat ve Huneyn şerh listeleri, Râzî dipnotu ve ekler." },
+    { "cilt": 4, "konu": "Simya & Kimya", "durum": "yok", "ozet": "" },
+    { "cilt": 5, "konu": "Matematik", "durum": "yok", "ozet": "" },
+    { "cilt": 6, "konu": "Astronomi", "durum": "yok", "ozet": "" },
+    { "cilt": 7, "konu": "Astroloji & Met.", "durum": "var", "ozet": "III, 411'e düzeltme (s. 375)." },
+    { "cilt": 8, "konu": "Sözlükbilim", "durum": "yok", "ozet": "" },
+    { "cilt": 9, "konu": "Dilbilgisi", "durum": "yok", "ozet": "" },
+    { "cilt": 10, "konu": "Mat. Coğrafya I", "durum": "yok", "ozet": "" },
+    { "cilt": 11, "konu": "Mat. Coğrafya II", "durum": "yok", "ozet": "" },
+    { "cilt": 12, "konu": "Haritalar", "durum": "yok", "ozet": "" },
+    { "cilt": 13, "konu": "Coğrafya Müellif.", "durum": "yok", "ozet": "" },
+    { "cilt": 14, "konu": "Beşeri Coğ. I", "durum": "yok", "ozet": "" },
+    { "cilt": 15, "konu": "Beşeri Coğ. II", "durum": "yok", "ozet": "" },
+    { "cilt": 16, "konu": "Edebiyat I", "durum": "yok", "ozet": "" },
+    { "cilt": 17, "konu": "Edebiyat II", "durum": "yok", "ozet": "" }
+  ]
+}

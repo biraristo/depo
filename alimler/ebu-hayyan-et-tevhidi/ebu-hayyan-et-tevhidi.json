@@ -1,0 +1,1240 @@
+{
+  "id": "ebu-hayyan-et-tevhidi",
+  "ad_kisa": "Ebû Hayyân et-Tevhîdî",
+  "ad_tam": "Ebû Hayyân ʿAlî b. Muhammed b. el-ʿAbbâs et-Tevhîdî",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": [],
+  "bati_adlari": [],
+  "madde_seviyesi": "A",
+  "sablon_tipi": "polimat",
+  "donem": "4./10.–5./11. yüzyıl",
+  "yuzyil_hicri": 4,
+  "dogum": "310/922 ile 320/932 arası; memleketi olarak Şîrâz, Nîşâbur ve Vâsıt gösterilir (GAS XVI, 95; XVII, 175).",
+  "vefat": "414/1023, Şîrâz (GAS XVI, 95, 473; XVII, 176). GAS II ve III '400/1010 civarı' veya '400/1009'dan sonra' der.",
+  "sehirler": [
+    "Bağdat",
+    "Rey"
+  ],
+  "cografya_ve_rota": {
+    "dogum_yeri": {
+      "sehir": "",
+      "bolge": "",
+      "gas": "GAS XVI, 95; XVII, 175",
+      "not": "Şîrâz, Nîşâbur ve Vâsıt rivayetleri vardır; GAS tercih yapmaz."
+    },
+    "olum_yeri": {
+      "sehir": "Şîrâz",
+      "bolge": "Fârs",
+      "gas": "GAS XVII, 176",
+      "not": "GAS XVI anavatanına dönüp orada öldüğünü söyler."
+    },
+    "faaliyet_merkezleri": [
+      {
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "rol": "Öğrenim; hayatının çoğu; 371/981'de faaliyet; vezir İbn Saʿdân'ın meclisi",
+        "donem": "4./10. yüzyıl",
+        "gas": "GAS XVI, 95; XVII, 175, 177"
+      },
+      {
+        "sehir": "Mekke",
+        "bolge": "Hicaz",
+        "rol": "Bağdat'tan sürgün edildikten sonra kısa süre kaldı",
+        "donem": "4./10. yüzyıl ortası",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "sehir": "Rey",
+        "bolge": "Cibâl",
+        "rol": "358/971'de İbnü'l-ʿAmîd'in, sonra es-Sâhib b. ʿAbbâd'ın yanında kâtiplik umudu",
+        "donem": "358/971 sonrası",
+        "gas": "GAS XVII, 176"
+      }
+    ],
+    "seyahat_rotasi": [
+      {
+        "sira": 1,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "Dilbilgisi, fıkıh, hadis, felsefe ve mantık öğrenimi",
+        "gas": "GAS XVII, 175"
+      },
+      {
+        "sira": 2,
+        "sehir": "Mekke",
+        "bolge": "Hicaz",
+        "aciklama": "Vezir el-Mühellebî'nin sürgün ettiği söylenir",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "sira": 3,
+        "sehir": "Rey",
+        "bolge": "Cibâl",
+        "aciklama": "358/971'de İbnü'l-ʿAmîd'in yanına",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "sira": 4,
+        "sehir": "Bağdat",
+        "bolge": "Irak",
+        "aciklama": "371/981'de Bağdat'ta faaliyet",
+        "gas": "GAS XVI, 95"
+      },
+      {
+        "sira": 5,
+        "sehir": "Şîrâz",
+        "bolge": "Fârs",
+        "aciklama": "414/1023'te ölüm",
+        "gas": "GAS XVII, 176"
+      }
+    ]
+  },
+  "disiplinler": [
+    "Edebiyat",
+    "Edebiyat kuramı",
+    "Felsefe",
+    "Ahlâk",
+    "Tasavvuf",
+    "Zooloji"
+  ],
+  "epigraf_ozet": "Ebû Hayyân et-Tevhîdî (ö. 414/1023), Sezgin'in Arap-İslâm edebiyatının en ilginç kişiliklerinden biri saydığı, yüzyılının en iyi ve en özgün nesir yazarlarından biri olarak tanımlanan edip ve düşünürdür. Kendini el-Câhiz'in manevî talebesi olarak görmüş; el-İmtâʿ ve'l-müʾânese, el-Mukâbesât ve el-Hevâmil ve'ş-şevâmil gibi eserlerinde edebiyatı felsefe, ahlâk ve tasavvufla birleştirmiştir (GAS XVI, 95, 473; XVII, 176).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in GAS I–XVII külliyatına dayanır. Ana maddeler GAS III, 379 (zooloji), XVI, 94–96 (edebiyat kuramı), XVI, 473–474 (nesir) ve XVII, 175–180 (eğlendirici edebiyat, biyografi ve eser listesi) sonraki başlığa kadar okundu. Paket gevşek 'ʿAlî b.' varyantı yüzünden şişmişti; veritabanında 'Tevhîdî' ve 'Ebû Hayyân' yazımlarıyla ayrıca tarama yapıldı ve adaş Ebû Hayyân el-Endelüsî pasajları ayıklandı. Ebû Hayyân'ın eserlerine başka âlimlerin maddelerinde yapılan çok sayıdaki kaynak atfı (Besâʾir, İmtâʿ, Mesâlib) tek tek ilişki sayılmadı; yalnız içerik bildirenler kullanıldı. Bir risalenin başlığı OCR'da eksik kaldı (GAS XVII, 178).",
+  "adas_uyarisi": [
+    {
+      "id": "ebu-hayyan-el-endelusi",
+      "ad": "Ebû Hayyân el-Endelüsî",
+      "not": "8./14. yüzyıl dilbilgisi âlimi; Tezkiretü'n-nühât müellifi. GAS IX'da sık alıntılanır, et-Tevhîdî ile karıştırılmamalıdır.",
+      "gas": "GAS IX, 26"
+    },
+    {
+      "id": "ali-b-muhammed-adaslari",
+      "ad": "ʿAlî b. Muhammed adlı diğer kişiler",
+      "not": "Kâdî Ebû Sehl ʿAlî b. Muhammed gibi aynı ad dizisini taşıyan çok sayıda kişi aramada eşleşir.",
+      "gas": "GAS XVI, 474"
+    }
+  ],
+  "one_cikan_katkilar": [
+    {
+      "baslik": "el-İmtâʿ ve'l-müʾânese",
+      "deger": "Vezir meclisinde geçen gecelerin kaydı",
+      "ozet": "Ebü'l-Vefâʾ el-Bûzcânî ve vezir İbn Saʿdân'ın isteğiyle yazılmış; dilbilgisi–mantık münazarasını da korur.",
+      "gas": "GAS IX, 100; XVII, 177"
+    },
+    {
+      "baslik": "Edebî estetiğin izleri",
+      "deger": "ʿAbdülkâhir el-Cürcânî'ye uzanan çizgi",
+      "ozet": "Şiir ve nesrin insan ruhuna etkisini inceler; araştırmalar onda estetik algının izlerini bulmuştur.",
+      "gas": "GAS XVI, 22, 95–96"
+    },
+    {
+      "baslik": "Özgün nesir",
+      "deger": "Yüzyılının en iyi nesir yazarlarından",
+      "ozet": "Hicivli ve çileci üsluplu risaleler; Mesâlibü'l-vezîreyn.",
+      "gas": "GAS XVI, 473; XVII, 176"
+    }
+  ],
+  "biyografi": [
+    "Ebû Hayyân ʿAlî b. Muhammed b. el-ʿAbbâs et-Tevhîdî 310/922 ile 320/932 yılları arasında doğdu; memleketi olarak Şîrâz, Nîşâbur ve Vâsıt gösterilir (GAS XVI, 95; XVII, 175). Hayatının çoğunu Bağdat'ta geçirdiği kesin gibidir. Orada es-Sîrâfî ve er-Rummânî'den dilbilgisi, Ebû Hâmid el-Merverrûzî'den Şâfiî fıkhı, Ebû Bekr eş-Şâşî'den hadis, el-Fârâbî'nin talebesi Yahyâ b. ʿAdî'den felsefe okudu; mantıktaki hocası Ebû Süleymân el-Mantıkî idi (GAS XVII, 175). Ebû Hâmid el-Merverrûzî onu el-Besâʾir'de 'ilmin okyanusu' diye anar (GAS I, 497).",
+    "Sapkın görüşleri yüzünden vezir el-Hasan b. Muhammed el-Mühellebî (ö. 352/963) tarafından Bağdat'tan sürgün edildiği söylenir. Ardından Mekke'ye gitti, kısa bir süre sonra 358/971'de Rey'e, vezir Ebü'l-Fazl İbnü'l-ʿAmîd'in yanına geçti (GAS XVII, 175–176). Ne İbnü'l-ʿAmîd'in ne de sonra es-Sâhib b. ʿAbbâd'ın yanında kâtip olarak güvenli bir hayat kurma umudu gerçekleşti; bu hayal kırıklığının ürünü iki veziri yeren Mesâlibü'l-vezîreyn oldu (GAS XVII, 176). 371/981'de Bağdat'ta faaliyetteydi; Büveyhî veziri İbn Saʿdân'ın meclisinde bulundu (GAS XVI, 95; XVII, 177). 414/1023'te Şîrâz'da öldü (GAS XVII, 176)."
+  ],
+  "ilmi_sahsiyet": [
+    "Sezgin onu öncelikle ediplere dâhil eder, fakat eserlerinin felsefe, doğa felsefesi ve kelâm özellikleri ona çok yönlü âlimler arasında özel bir yer kazandırır (GAS XVII, 176). Bilimsel kariyerinin başından beri kendini el-Câhiz'in manevî talebesi saymış, ona bir methiye yazmıştır. İlgi alanlarının ansiklopedik genişliği, doğa felsefesine bakışı ve hiciv tarzı bu halefliği haklı çıkarır. Bununla birlikte akılcı eğilimi daha belirgindir ve hicvinin amacı okuyucuyu eğlendirmek değildir: hicivleri çoğunlukla belirli kişilere yöneliktir ve intikam duygusundan doğar (GAS XVI, 95; XVII, 176). ʿA. Bedevî onunla Franz Kafka arasında büyük bir benzerlik görür (GAS XVII, 176).",
+    "Edebiyat kuramında da önemli bir yeri vardır. Araştırmalar, onun Irak ve İran'da yazılan edebiyat eleştirisi eserlerini tam olarak bildiğini ve eserlerinde belâgatte estetiğin algılanmasına dair izler bulunduğunu göstermiştir (GAS XVI, 22, 95). Sezgin, bu görüşün ʿAbdülkâhir el-Cürcânî'nin Esrârü'l-belâğa'sında daha da geliştirildiğini düşünür (GAS XVI, 96). Yazılarının çoğu hicivlidir ve çileci bir üsluba sahiptir; Sezgin onu haklı olarak yüzyılının en iyi ve en özgün nesir yazarlarından biri sayar (GAS XVI, 473)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Meclis edebiyatı",
+      "alt_baslik": "el-İmtâʿ ve'l-müʾânese",
+      "alan": "Edebiyat",
+      "metin": "el-İmtâʿ ve'l-müʾânese, matematikçi ve astronom Ebü'l-Vefâʾ el-Bûzcânî ile büyük ihtimalle Büveyhî Samsâmüddevle'nin veziri İbn Saʿdân'ın isteğiyle hazırlanmış üç bölümlük bir eserdir (GAS XVII, 177). Eser, vezirin sorularına verilen cevaplar etrafında şiir, milletlerin meziyetleri ve siyaset gibi konuları işler. Sezgin, es-Sîrâfî ile Ebû Bişr Mettâ b. Yûnus arasında dilbilgisi ve mantık üzerine yapılan ünlü münazaranın ve el-ʿÂmirî ile yapılan bir başka tartışmanın metninin Ebû Hayyân'ın kaydıyla bu eserde korunduğunu belirtir (GAS IX, 100, 236). Eserin bir bölümü zooloji konularına ayrılmıştır (GAS III, 379).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Topkapı Sarayı, Ahmet III 2389 (h. 815); Esat Efendi 3542; Milano, Ambrosiana X 86 Suppl. (GAS XVII, 177).",
+      "onculler": "Meclis ve sohbet geleneği; [[el-cahiz|el-Câhiz]]'in edeb yazıları (GAS XVII, 176).",
+      "ihtiyat_kaydi": "Vezirin kimliği 'büyük bir ihtimalle' kaydıyla belirlenir.",
+      "sonraki_etki": "Hikâyetü Ebi'l-Kâsım el-Bağdâdî'nin belirtilmeyen kaynakları arasındadır (GAS XVII, 159). Münazara metni Yâkût'un İrşâd'ına geçmiş, İngilizce ve Fransızcaya çevrilmiştir (GAS IX, 100).",
+      "gas": "GAS III, 379; IX, 100, 236; XVII, 159, 177"
+    },
+    {
+      "no": 2,
+      "baslik": "Büyük edeb antolojisi",
+      "alt_baslik": "el-Besâʾir ve'z-zehâʾir",
+      "alan": "Edebiyat",
+      "metin": "el-Besâʾir ve'z-zehâʾir, Sezgin'e göre el-Câhiz'in kitaplarını, İbnü'l-Aʿrâbî'nin Nevâdir'ini, el-Müberred'in Kâmil'ini, İbn Kuteybe'nin ʿUyûnü'l-ahbâr'ını ve benzeri eserleri ana kaynak olarak kullanan bir edebiyat kitabıdır. Tamamı korunamamıştır (GAS XVII, 177–178). Eser, kaybolmuş birçok metnin parçalarını korur. Örneğin İbnü'l-Muʿtezz'in Ebû Temmâm'ın şiirine dair risalesinin önsözü ile el-Merverrûzî'nin Edebü'l-kâdî'sinden alıntılar burada bulunur (GAS XVI, 49; XVII, 171).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Fatih 3695–3699 (h. 613); Carullah 1647 (h. 603); Manchester 827; Cambridge Qq 139/2 (GAS XVII, 178).",
+      "onculler": "[[el-cahiz|el-Câhiz]], [[el-muberred|el-Müberred]], [[ibn-kuteybe|İbn Kuteybe]] ve diğer edeb derlemeleri (GAS XVII, 177–178).",
+      "ihtiyat_kaydi": "Eserin tamamı korunmamıştır.",
+      "sonraki_etki": "Vedâd el-Kâdî'nin 10 ciltlik neşri (Beyrut 1988) (GAS XVII, 178).",
+      "gas": "GAS I, 497; XVI, 49; XVII, 171, 177–178"
+    },
+    {
+      "no": 3,
+      "baslik": "İki veziri yeren hiciv",
+      "alt_baslik": "Mesâlibü'l-vezîreyn (Ahlâku'l-vezîreyn)",
+      "alan": "Edebiyat",
+      "metin": "Ebû Hayyân, Rey'de İbnü'l-ʿAmîd ve es-Sâhib b. ʿAbbâd'ın yanında kâtip olarak güvenli bir hayat kurma umudunu gerçekleştiremeyince, bu hayal kırıklığını iki veziri tahkir eden Mesâlibü'l-vezîreyn'de dile getirmiştir. Sezgin eseri üslup bakımından 'harika' bulur (GAS XVII, 176, 178). Eser başka kayıp metinlerden de alıntılar içerir; örneğin el-Câhiz'in bir risalesi ile İbn Sevâbe'nin hat sanatına dair risalesinden parçalar burada geçer (GAS XVI, 431; XVII, 45, 81).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Esat Efendi 3542 (vr. 45b–92, h. 7. yy.) (GAS XVII, 178).",
+      "onculler": "Kişilere yönelik hiciv geleneği; [[el-cahiz|el-Câhiz]] (GAS XVII, 176).",
+      "ihtiyat_kaydi": "Sezgin hicivlerinin çoğunlukla intikam duygusundan doğduğunu belirtir; eser tarafsız bir tarih kaynağı değildir (GAS XVII, 176).",
+      "sonraki_etki": "es-Sâhib b. ʿAbbâd'ın biyografisinde temel kaynaklardandır (GAS VIII, 207).",
+      "gas": "GAS VIII, 207; XVII, 176, 178"
+    },
+    {
+      "no": 4,
+      "baslik": "Felsefî sohbetler",
+      "alt_baslik": "el-Mukâbesât",
+      "alan": "Felsefe",
+      "metin": "el-Mukâbesât, Ebû Hayyân'ın hocası Ebû Süleymân el-Mantıkî başta olmak üzere çağının filozoflarından derlediği konuşmaları içerir (GAS IX, 237; XVII, 179). Ebû Süleymân'ın 'dilbilgisi Arap mantığıdır, mantık ise entelektüel bir dilbilgisidir' sözü bu eserde korunmuştur (GAS IX, 237). Eserin altmışıncı bölümünde nesrin ve şiirin insan ruhu üzerindeki etkisini inceler ve konuyu ayrı bir monografide ele alma niyetini açıklar (GAS XVI, 95).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Leiden, Or. 531; Şam, Zâhiriyye 4803 (h. 5. yy.); Tunus, Zeytûne 2206; Kudüs, Hâlidiyye 10; Bankipore 2337 (GAS XVII, 179).",
+      "onculler": "Ebû Süleymân el-Mantıkî ve [[yahya-b-adi|Yahyâ b. ʿAdî]] çevresi (GAS IX, 237; XVII, 175).",
+      "ihtiyat_kaydi": "Nesir ve şiire dair ayrı monografiyi yazıp yazmadığı bilinmez (GAS XVI, 95).",
+      "sonraki_etki": "Bombay 1888, Kahire 1929 ve Bağdat 1970 baskıları (GAS XVII, 179).",
+      "gas": "GAS IX, 173, 237; XVI, 95; XVII, 179"
+    },
+    {
+      "no": 5,
+      "baslik": "İbn Miskeveyh ile soru–cevap",
+      "alt_baslik": "el-Hevâmil ve'ş-şevâmil",
+      "alan": "Felsefe",
+      "metin": "el-Hevâmil ve'ş-şevâmil, Ebû Hayyân'ın sorduğu 175 felsefî, dinî ve psikolojik soruyu İbn Miskeveyh'in cevaplarıyla birlikte içerir. h. 5. yüzyıla ait bir Ayasofya nüshasıyla korunmuş ve 1951'de yayımlanmıştır (GAS XVII, 179). Ebû Hayyân İbn Miskeveyh'i eleştirmekten de geri durmamış, onun hayatının büyük kısmını simyayla boşa harcadığını söylemiştir (GAS IV, 291).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Ayasofya 2476 (h. 5. yy.) (GAS XVII, 179).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Cevaplar İbn Miskeveyh'e aittir; eser iki müellifli bir metindir.",
+      "sonraki_etki": "M. Arkoun'un inceleme ve tahlili (GAS XVII, 179).",
+      "gas": "GAS IV, 291; XVII, 179, 180"
+    },
+    {
+      "no": 6,
+      "baslik": "Edebiyat kuramı ve estetik",
+      "alt_baslik": "Şiir–nesir ilişkisi, secinin ölçüsü ve psikolojik açıklama",
+      "alan": "Edebiyat kuramı",
+      "metin": "Son otuz kırk yılın araştırmaları Ebû Hayyân'ın eserlerinde bir dizi düşünceyi ortaya çıkarmış, şiir hakkındaki eleştirel düşüncelerinde belâgatte estetiğin algılanmasına dair izler bulmuştur (GAS XVI, 95). Kafiyeli nesrin ölçülü kullanılması gerektiğini savunur ve abartılmamasını öğütler. Şiir karşısında nesrin değerlendirilmesinde kesin bir yargı vermez, nesri tercih eden Ebû Süleymân el-Mantıkî gibi hocalarının görüşlerini aktarmakla yetinir (GAS XVI, 96). Edebî sanatları ele alırken geleneklere bağlı kalmaz; daha çok sebepler öğretisine, yani şeylerin psikolojik açıklamasına önem verir (GAS XVI, 96).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "İ. ʿAbbâs, Târîhu'n-nakdi'l-edebî 228–242; M. ʿAbdülganî eş-Şeyh (Tunus 1983); ʿA. el-Behnesî (Bağdat 1972) (GAS XVI, 96–97).",
+      "onculler": "Irak ve İran'daki edebiyat eleştirisi eserleri; hocası Ebû Süleymân el-Mantıkî (GAS XVI, 95–96).",
+      "ihtiyat_kaydi": "Sezgin konuyu ayrıntılı işleyen iki monografiyi göremediğini açıkça belirtir (GAS XVI, 95–96).",
+      "sonraki_etki": "ʿAbdülkâhir el-Cürcânî'nin Esrârü'l-belâğa'sındaki estetik yargıların psikolojik temeli (GAS XVI, 22, 96).",
+      "gas": "GAS XVI, 22, 94–97"
+    },
+    {
+      "no": 7,
+      "baslik": "Yazı sanatı",
+      "alt_baslik": "R. fî ʿİlmi'l-kitâbe",
+      "alan": "Edebiyat",
+      "metin": "Ebû Hayyân yazı sanatı hakkında birkaç mektup ve bir risale yazmıştır (GAS XVI, 473). R. fî ʿİlmi'l-kitâbe, h. 728 tarihli bir Viyana nüshasıyla korunmuş; F. Rosenthal tarafından yayımlanıp İngilizceye çevrilmiştir (GAS XVI, 473). Yazı sanatında Tolunoğulları kâtibi İbn ʿAbdekân'ı övdüğü de bilinir (GAS XVI, 446).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Viyana, Or. Akad. 11 (vr. 85–104, h. 728) (GAS XVI, 473).",
+      "onculler": "Kâtiplik geleneği (GAS XVI, 446).",
+      "ihtiyat_kaydi": "GAS risalenin içeriğini ayrıntılı tanıtmaz.",
+      "sonraki_etki": "F. Rosenthal, Four Essays on Art and Literature in Islam (Leiden 1971) (GAS XVI, 473).",
+      "gas": "GAS XVI, 446, 473"
+    },
+    {
+      "no": 8,
+      "baslik": "Bilimlerin değerlendirilmesi",
+      "alt_baslik": "R. fi'l-ʿUlûm",
+      "alan": "Felsefe",
+      "metin": "R. fi'l-ʿUlûm, bilimler üzerine bir risaledir ve Esat Efendi 3542 derlemesinde korunmuştur. M. Bergé tarafından yayımlanıp Fransızcaya çevrilmiş, E. Wiedemann bir kısmını Almancaya aktarmıştır (GAS XVII, 179).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "İstanbul, Esat Efendi 3542 (vr. 43–45) (GAS XVII, 179).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "GAS risalenin muhtevasını özetlemez.",
+      "sonraki_etki": "E. Wiedemann'ın kısmi Almanca çevirisi (1918–19) (GAS XVII, 179).",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 9,
+      "baslik": "Ahlâk ve tasavvuf",
+      "alt_baslik": "el-İşârâtü'l-ilâhiyye, R. fi's-Sadâka ve's-sadîk, R. el-Hayât",
+      "alan": "Tasavvuf",
+      "metin": "Etik ve kelâm konulu yazıları arasında dostluğa dair bir antoloji olan R. fi's-Sadâka ve's-sadîk, ebedî hayata teşvik eden R. el-Hayât ve tasavvufî münâcâtlar içeren el-İşârâtü'l-ilâhiyye korunmuştur (GAS XVII, 179). Eserin h. 471 tarihli eksik bir Zâhiriyye nüshası vardır. ʿA. Bedevî, onunla Kafka arasındaki benzerliği bu eserin önsözünde dile getirir (GAS XVII, 176, 179). K. ez-Zülfâ, er-Risâletü's-sûfiyye ve Tasavvufu'l-hukemâʾ gibi eserleri ise yalnız adları ve alıntılarıyla bilinir (GAS XVII, 179–180).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Şam, Zâhiriyye, tasavvuf 8 (h. 471); Esat Efendi 3542 (vr. 1–43); Şehid Ali 1186 (GAS XVII, 179).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Tasavvufî eserlerin bir kısmı yalnız Yâkût'un listesinden bilinir.",
+      "sonraki_etki": "M. Bergé ve C. Audebert'in incelemeleri (GAS XVII, 179).",
+      "gas": "GAS XVII, 176, 179–180"
+    },
+    {
+      "no": 10,
+      "baslik": "el-Câhiz'in manevî halefi",
+      "alt_baslik": "Takrîzü'l-Câhiz",
+      "alan": "Edebiyat",
+      "metin": "Ebû Hayyân bilimsel kariyerinin erken döneminden itibaren kendini el-Câhiz'in manevî talebesi saymış ve ona Takrîzü'l-Câhiz adlı bir methiye yazmıştır. Eserin alıntıları Yâkût'un İrşâd'ında korunmuştur (GAS XVI, 95; XVII, 178). Sezgin'e göre ilgilendiği bilim dalları da el-Câhiz'inkiler kadar geniştir ve selefinde olduğu gibi onun da felsefî yönünü ortaya çıkarır (GAS XVI, 95).",
+      "dayanak_turu": "İktibas",
+      "dayanak": "Yâkût, İrşâd I, 124–125, 141; III, 86–87; V, 282–283; VI, 58, 69–73 (GAS XVII, 178).",
+      "onculler": "[[el-cahiz|el-Câhiz]] (GAS XVI, 95; XVII, 176).",
+      "ihtiyat_kaydi": "Eserin tamamı korunmamıştır.",
+      "sonraki_etki": "M. Bergé, 'Al-Tawhîdî et al-Gâhiz', Arabica 1965 (GAS XVII, 176).",
+      "gas": "GAS XVI, 95; XVII, 176, 178"
+    },
+    {
+      "no": 11,
+      "baslik": "Mütenebbî tartışmasına katılım",
+      "alt_baslik": "er-Redd ʿalâ İbn Cinnî fî şiʿri'l-Mütenebbî",
+      "alan": "Edebiyat eleştirisi",
+      "metin": "Ebû Hayyân, İbn Cinnî'nin el-Mütenebbî dîvânına yazdığı şerhe karşı bir reddiye kaleme almıştır. Eser Halep'teki Kaddûr kütüphanesinde korunmuştur (GAS II, 493; XVI, 85, 355).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "Halep, Kaddûr Ktp. (Sbath, Suppl. 45) (GAS II, 493).",
+      "onculler": "[[ibn-cinni|İbn Cinnî]]'nin Mütenebbî şerhi (GAS XVI, 85).",
+      "ihtiyat_kaydi": "Nüshanın bugünkü durumu GAS'ta doğrulanmaz; XVII yalnız Yâkût'un kaydına gönderir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS II, 493; XVI, 85, 355; XVII, 178"
+    },
+    {
+      "no": 12,
+      "baslik": "Zooloji bölümü",
+      "alt_baslik": "el-İmtâʿ'daki hayvan bilgisi",
+      "alan": "Zooloji",
+      "metin": "Sezgin, esasen bir edip olan Ebû Hayyân'ın el-İmtâʿ ve'l-müʾânese'sinde zoolojiye hatırı sayılır bir yer verildiğini belirtir. Bu malzemeyi inceleyen L. Kopf'a göre Ebû Hayyân'ın yazısı, günümüze ulaşan diğer Arapça zooloji kitaplarıyla karşılaştırıldığında önemli bir şey sunmaz. Malzemesini esasen Aristoteles'in hayvanlar kitabından ve Aristoteles'e atfedilen K. Nuʿûti'l-hayevânât'tan alır (GAS III, 379).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "L. Kopf, 'The Zoological Chapter of the Kitâb al-Imtâʿ', Osiris 12/1956 (GAS III, 379).",
+      "onculler": "Aristoteles'in hayvanlar kitabı ve K. Nuʿûti'l-hayevânât (GAS III, 379).",
+      "ihtiyat_kaydi": "Değerlendirme Sezgin'in değil, L. Kopf'undur.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS III, 379; XVII, 177"
+    },
+    {
+      "no": 13,
+      "baslik": "Siyasî ve kişisel mektuplar",
+      "alt_baslik": "Vezire öğütler, R. es-Sakîfe ve kitaplarını yakmasının savunusu",
+      "alan": "Edebiyat",
+      "metin": "Ebû Hayyân'ın mektupları arasında vezir İbn Saʿdân'a yazdığı siyasî öğütler ile Ebü'l-Vefâʾ el-Bûzcânî'ye yazdığı şikâyet ve yardım isteği bulunur; ikisi de el-İmtâʿ içinde korunmuştur (GAS XVI, 473–474). Kâdî Ebû Sehl'e yazdığı mektup, M. Bergé'nin başlığıyla kitaplarını yakmasının gerekçelendirmesidir ve Yâkût'ta korunmuştur (GAS XVI, 474). R. es-Sakîfe ise Ebû ʿUbeyde b. el-Cerrâh rivayetiyle Hz. ʿAlî ile Hz. Ebû Bekir arasındaki hilafet yazışmasını aktarır (GAS XVI, 474).",
+      "dayanak_turu": "Yazma",
+      "dayanak": "R. es-Sakîfe: Escorial 538/1 (h. 785), Leiden Or. 2725, Şam Zâhiriyye 240 (GAS XVI, 474).",
+      "onculler": "GAS öncül belirtmez.",
+      "ihtiyat_kaydi": "Mektupların çoğu başka eserlerin içinde korunmuştur.",
+      "sonraki_etki": "M. Bergé'nin neşir ve çevirileri (GAS XVI, 474).",
+      "gas": "GAS XVI, 473–474"
+    }
+  ],
+  "kuramsal_kopus": [
+    {
+      "konu": "Edebî estetik",
+      "oncul": "Geleneksel edebiyat eleştirisi okulları",
+      "katki": "Edebî sanatların psikolojik sebeplerle açıklanması; şiir ve nesrin ruha etkisi",
+      "modern": "ʿAbdülkâhir el-Cürcânî'nin Esrârü'l-belâğa'sı",
+      "gas": "GAS XVI, 22, 95–96"
+    }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    {
+      "hedef": "el-cahiz",
+      "ad": "el-Câhiz",
+      "tur": "Manevî hocası",
+      "kategori": "oncul",
+      "alan": "Edebiyat",
+      "ozet": "Kendini onun manevî talebesi saydı, Takrîzü'l-Câhiz'i yazdı.",
+      "gas": "GAS XVI, 95; XVII, 176"
+    },
+    {
+      "hedef": "ebu-suleyman-el-mantiki",
+      "ad": "Ebû Süleymân el-Mantıkî",
+      "tur": "Mantık hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Felsefe",
+      "ozet": "Görüşlerini el-Mukâbesât'ta aktardı.",
+      "gas": "GAS IX, 237; XVI, 96; XVII, 175"
+    },
+    {
+      "hedef": "yahya-b-adi",
+      "ad": "Yahyâ b. ʿAdî",
+      "tur": "Felsefe hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Felsefe",
+      "ozet": "el-Fârâbî'nin talebesi; ondan felsefe okudu.",
+      "gas": "GAS XVII, 175"
+    },
+    {
+      "hedef": "es-sirafi",
+      "ad": "es-Sîrâfî",
+      "tur": "Dilbilgisi hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Ondan dilbilgisi okudu; Mettâ ile münazarasını kaydetti.",
+      "gas": "GAS IX, 100; XVII, 175"
+    },
+    {
+      "hedef": "er-rummani",
+      "ad": "er-Rummânî",
+      "tur": "Dilbilgisi hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Dilbilgisi",
+      "ozet": "Ondan dilbilgisi okudu.",
+      "gas": "GAS XVII, 175"
+    },
+    {
+      "hedef": "ebu-hamid-el-merverruzi",
+      "ad": "Ebû Hâmid el-Merverrûzî",
+      "tur": "Fıkıh hocası",
+      "kategori": "aile-ogrenci",
+      "alan": "Fıkıh",
+      "ozet": "Şâfiî fıkhını ondan okudu; onu 'ilmin okyanusu' diye andı.",
+      "gas": "GAS I, 497; XVII, 171, 175"
+    },
+    {
+      "hedef": "es-sahib-b-abbad",
+      "ad": "es-Sâhib b. ʿAbbâd",
+      "tur": "Hicvettiği vezir",
+      "kategori": "polemik",
+      "alan": "Edebiyat",
+      "ozet": "Yanında umduğunu bulamayınca Mesâlibü'l-vezîreyn'de onu yerdi.",
+      "gas": "GAS XVII, 176, 178"
+    },
+    {
+      "hedef": "ibnul-amid",
+      "ad": "İbnü'l-ʿAmîd",
+      "tur": "Hicvettiği vezir",
+      "kategori": "polemik",
+      "alan": "Edebiyat",
+      "ozet": "358/971'de yanına gitti; sonra Mesâlibü'l-vezîreyn'de onu yerdi.",
+      "gas": "GAS XVII, 176, 178"
+    },
+    {
+      "hedef": "ibn-cinni",
+      "ad": "İbn Cinnî",
+      "tur": "Reddiye yazdığı şarih",
+      "kategori": "polemik",
+      "alan": "Edebiyat eleştirisi",
+      "ozet": "Mütenebbî şerhine reddiye yazdı.",
+      "gas": "GAS II, 493; XVI, 85"
+    },
+    {
+      "hedef": "el-muhellebi",
+      "ad": "el-Hasan b. Muhammed el-Mühellebî",
+      "tur": "Sürgün eden vezir",
+      "kategori": "polemik",
+      "alan": "Siyaset",
+      "ozet": "Sapkın görüşleri yüzünden onu Bağdat'tan sürgün ettiği söylenir.",
+      "gas": "GAS XVII, 175–176"
+    },
+    {
+      "hedef": "ibn-miskeveyh",
+      "ad": "İbn Miskeveyh",
+      "tur": "Muhatabı",
+      "kategori": "islam-etki",
+      "alan": "Felsefe",
+      "ozet": "el-Hevâmil ve'ş-şevâmil'de sorularına cevap verdi; Ebû Hayyân onun simyayla uğraşmasını eleştirdi.",
+      "gas": "GAS IV, 291; XVII, 179"
+    },
+    {
+      "hedef": "ebul-vefa-el-buzcani",
+      "ad": "Ebü'l-Vefâʾ el-Bûzcânî",
+      "tur": "Dostu ve hamisi",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "el-İmtâʿ onun isteğiyle yazıldı; ona bir yardım mektubu yazdı.",
+      "gas": "GAS XVI, 473; XVII, 177"
+    },
+    {
+      "hedef": "ibn-sadan",
+      "ad": "Vezir İbn Saʿdân",
+      "tur": "Hamisi",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "el-İmtâʿ'ın gecelerinde muhatabı; ona siyasî öğütler yazdı.",
+      "gas": "GAS XVI, 95, 474; XVII, 177"
+    },
+    {
+      "hedef": "ebu-ishak-es-sabi",
+      "ad": "Ebû İshâk es-Sâbî",
+      "tur": "Hayranı olduğu nesir yazarı",
+      "kategori": "islam-etki",
+      "alan": "Edebiyat",
+      "ozet": "Risalelerini övdü; nesir–şiir risalesini Mukâbesât'ta alıntıladı.",
+      "gas": "GAS XVI, 446, 448"
+    },
+    {
+      "hedef": "abdulkahir-el-curcani",
+      "ad": "ʿAbdülkâhir el-Cürcânî",
+      "tur": "Sonraki gelişme",
+      "kategori": "islam-etki",
+      "alan": "Belâgat",
+      "ozet": "Sezgin'e göre estetik algı görüşü Esrârü'l-belâğa'da geliştirildi.",
+      "gas": "GAS XVI, 22, 96"
+    },
+    {
+      "hedef": "el-makdisi",
+      "ad": "el-Makdisî",
+      "tur": "Muhtemel etkilenen",
+      "kategori": "islam-etki",
+      "alan": "Coğrafya",
+      "ozet": "Secili üslubunda muhtemelen Ebû Hayyân gibi çağdaşlarından etkilendi.",
+      "gas": "GAS XIV, 245"
+    }
+  ],
+  "eserler": [
+    {
+      "no": 1,
+      "ad": "el-İmtâʿ ve'l-müʾânese",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "Ebü'l-Vefâʾ ve vezir İbn Saʿdân'ın isteğiyle yazılmış üç bölümlük meclis kitabı.",
+      "nushalar": [
+        "İstanbul, Topkapı Sarayı, Ahmet III 2389 (H. 815)",
+        "İstanbul, Esat Efendi 3542 (vr. 95–101, H. 7. yy.)",
+        "Milano, Ambrosiana X 86 Suppl. (II–III. bölümler, vr. 1–235, H. 9. yy.)"
+      ],
+      "nesir_tercume": "nşr. A. Emîn ve A. ez-Zeyn, 3 c., Kahire 1939–1944; Kahire 1953; tıpkıbasım Beyrut 1966. Zooloji bölümü: L. Kopf İngilizce çeviri, Osiris 1956.",
+      "gas": "GAS III, 379; XVII, 177"
+    },
+    {
+      "no": 2,
+      "ad": "el-Besâʾir ve'z-zehâʾir",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "Büyük edeb antolojisi; tamamı korunmamıştır.",
+      "nushalar": [
+        "İstanbul, Fatih 3695–3699 (10 ciltten 5'i, H. 613)",
+        "İstanbul, Carullah 1647 (I–II, H. 603)",
+        "Manchester 827 (bir bölüm, vr. 176a–235a, H. 10. yy.)",
+        "Cambridge, Qq 139/2 (vr. 99–191, H. 1117)",
+        "İstanbul, Râgıb Paşa 1463/1 (Fevâʾid başlığıyla alıntı)"
+      ],
+      "nesir_tercume": "nşr. A. Emîn ve A. Sakr, Kahire 1953; İ. el-Keylânî, Şam 1964, 1966; Vedâd el-Kâdî, 10 c., Beyrut 1988.",
+      "gas": "GAS XVII, 177–178"
+    },
+    {
+      "no": 3,
+      "ad": "Mesâlibü'l-vezîreyn",
+      "alternatif_ad": "Ahlâku'l-vezîreyn",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "es-Sâhib b. ʿAbbâd ve İbnü'l-ʿAmîd'i yeren hiciv.",
+      "nushalar": [
+        "İstanbul, Esat Efendi 3542 (vr. 45b–92, H. 7. yy.)"
+      ],
+      "nesir_tercume": "nşr. İ. el-Keylânî, Şam 1961; M. T. et-Tancî, Şam 1965.",
+      "gas": "GAS VIII, 207; XVII, 178"
+    },
+    {
+      "no": 4,
+      "ad": "el-Muhâdarât ve'l-münâzarât",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Yâkût'un İrşâd'ında alıntılanır.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 178"
+    },
+    {
+      "no": 5,
+      "ad": "R. fi'l-Hanîn ile'l-evtân",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Yurt özlemi; Yâkût'ta belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 178"
+    },
+    {
+      "no": 6,
+      "ad": "R. fî Nevâdiri'l-fukahâʾ",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Fakihlerin nükteleri; el-Cürcânî'nin Kinâyâtü'l-üdebâʾ'sında alıntı.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 178"
+    },
+    {
+      "no": 7,
+      "ad": "R. fî Silâti'l-fukahâʾ fi'l-münâzara",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Yâkût'ta belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 178"
+    },
+    {
+      "no": 8,
+      "ad": "K. Riyâzi'l-ʿârifîn",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Yâkût'ta belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 178"
+    },
+    {
+      "no": 9,
+      "ad": "K. Takrîzi'l-Câhiz",
+      "alternatif_ad": "",
+      "alan": "Edebiyat tarihi",
+      "statu": "İktibas",
+      "ozet": "el-Câhiz'e methiye; Yâkût alıntılar.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 95; XVII, 178"
+    },
+    {
+      "no": 10,
+      "ad": "er-Redd ʿalâ İbn Cinnî fî şiʿri'l-Mütenebbî",
+      "alternatif_ad": "",
+      "alan": "Edebiyat eleştirisi",
+      "statu": "Mevcut",
+      "ozet": "İbn Cinnî'nin Mütenebbî şerhine reddiye.",
+      "nushalar": [
+        "Halep, Kaddûr Ktp."
+      ],
+      "nesir_tercume": "",
+      "gas": "GAS II, 493; XVI, 85, 355; XVII, 178"
+    },
+    {
+      "no": 11,
+      "ad": "R. fî Ahbâri'ş-Ş[...]",
+      "alternatif_ad": "Başlık OCR'da eksik",
+      "alan": "Edebiyat tarihi",
+      "statu": "Kayıp",
+      "ozet": "Yâkût'ta belirtilen bir haber risalesi; başlığın sonu okunamadı (Bergé no. 12).",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 178"
+    },
+    {
+      "no": 12,
+      "ad": "el-Mukâbesât",
+      "alternatif_ad": "",
+      "alan": "Felsefe",
+      "statu": "Mevcut",
+      "ozet": "Filozoflarla yapılan konuşmalar; nesir ve şiirin ruha etkisi bölümü.",
+      "nushalar": [
+        "Leiden, Or. 531",
+        "Şam, Zâhiriyye 4803 (H. 5. yy.)",
+        "Tunus, Zeytûne 2206 (H. 10. yy.)",
+        "Kudüs, Hâlidiyye 10 (eksiksiz)",
+        "Bankipore 2337 (H. 7. yy.)"
+      ],
+      "nesir_tercume": "Taş baskı Bombay 1888; nşr. H. es-Sendûbî, Kahire 1929; M. T. Hüseyn, Bağdat 1970; D. Watrigant, Paris 1974.",
+      "gas": "GAS XVI, 95; XVII, 179"
+    },
+    {
+      "no": 13,
+      "ad": "R. fi's-Sadâka ve's-sadîk",
+      "alternatif_ad": "",
+      "alan": "Ahlâk",
+      "statu": "Mevcut",
+      "ozet": "Dostluğa dair antoloji.",
+      "nushalar": [
+        "İstanbul, Esat Efendi 3542 (vr. 1–43, H. 7. yy.)"
+      ],
+      "nesir_tercume": "A. F. Şidyâk baskısı, İstanbul 1883; İ. el-Keylânî, Şam 1964. İnceleme: M. Bergé 1961.",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 14,
+      "ad": "R. el-Hayât",
+      "alternatif_ad": "R. et-Teşvîk ile'l-hayâti'd-dâʾime",
+      "alan": "Ahlâk",
+      "statu": "Mevcut",
+      "ozet": "Ebedî hayata teşvik.",
+      "nushalar": [
+        "İstanbul, Şehid Ali 1186 (H. 973)",
+        "Kahire, Talʿat, mec. 239"
+      ],
+      "nesir_tercume": "nşr. İ. el-Keylânî, Selâsü resâʾil, Şam 1951; Fransızca çeviri C. Audebert.",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 15,
+      "ad": "R. fi'l-ʿUlûm",
+      "alternatif_ad": "",
+      "alan": "Felsefe",
+      "statu": "Mevcut",
+      "ozet": "Bilimlere dair risale.",
+      "nushalar": [
+        "İstanbul, Esat Efendi 3542 (vr. 43–45, H. 7. yy.)"
+      ],
+      "nesir_tercume": "İstanbul 1883; nşr. ve Fransızca çeviri M. Bergé; kısmi Almanca çeviri E. Wiedemann.",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 16,
+      "ad": "el-İşârâtü'l-ilâhiyye",
+      "alternatif_ad": "",
+      "alan": "Tasavvuf",
+      "statu": "Mevcut",
+      "ozet": "Tasavvufî münâcât ve işaretler.",
+      "nushalar": [
+        "Şam, Zâhiriyye, tasavvuf 8 (c. 1, eksik, H. 471)",
+        "Berlin 2818/1 (vr. 1–76b, ʿAbdülkâdir el-Makdisî nüshası)"
+      ],
+      "nesir_tercume": "nşr. ʿA. Bedevî, Kahire 1950.",
+      "gas": "GAS XVI, 473; XVII, 179"
+    },
+    {
+      "no": 17,
+      "ad": "el-Hevâmil ve'ş-şevâmil",
+      "alternatif_ad": "",
+      "alan": "Felsefe",
+      "statu": "Mevcut",
+      "ozet": "175 soru ve İbn Miskeveyh'in cevapları.",
+      "nushalar": [
+        "İstanbul, Ayasofya 2476 (H. 5. yy.)"
+      ],
+      "nesir_tercume": "nşr. A. Emîn ve A. Sakr, Kahire 1951. İnceleme: M. Arkoun 1961.",
+      "gas": "GAS XVII, 179–180"
+    },
+    {
+      "no": 18,
+      "ad": "K. ez-Zülfâ",
+      "alternatif_ad": "",
+      "alan": "Ahlâk",
+      "statu": "İktibas",
+      "ozet": "Etik ve doksografik kitap; Ebû Şücâʿ'nın Zeyl'inde alıntı.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 19,
+      "ad": "el-Haccü'l-ʿaklî izâ dâka'l-fezâʾ ʿani'l-hacci'ş-şerʿî",
+      "alternatif_ad": "",
+      "alan": "Tasavvuf",
+      "statu": "Kayıp",
+      "ozet": "Yâkût'ta belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 20,
+      "ad": "er-Risâletü's-sûfiyye",
+      "alternatif_ad": "",
+      "alan": "Tasavvuf",
+      "statu": "Kayıp",
+      "ozet": "Yâkût'ta belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 179"
+    },
+    {
+      "no": 21,
+      "ad": "Tasavvufu'l-hukemâʾ ve zühdü'l-felâsife",
+      "alternatif_ad": "",
+      "alan": "Tasavvuf",
+      "statu": "Kayıp",
+      "ozet": "ez-Zehebî'nin Siyer'inde belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVII, 180"
+    },
+    {
+      "no": 22,
+      "ad": "R. fî ʿİlmi'l-kitâbe",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Mevcut",
+      "ozet": "Yazı sanatı.",
+      "nushalar": [
+        "Viyana, Or. Akad. 11 (vr. 85–104, H. 728)"
+      ],
+      "nesir_tercume": "nşr. ve İngilizce çeviri F. Rosenthal, Ars Islamica 1948; Four Essays, Leiden 1971; İ. el-Keylânî, Şam 1951.",
+      "gas": "GAS XVI, 473"
+    },
+    {
+      "no": 23,
+      "ad": "R. es-Sakîfe",
+      "alternatif_ad": "Ğunyetü't-tâlib fî şerhi Risâleti's-Sıddîk",
+      "alan": "Tarih",
+      "statu": "Mevcut",
+      "ozet": "Hz. ʿAlî ile Hz. Ebû Bekir arasındaki hilafet yazışması, Ebû ʿUbeyde b. el-Cerrâh rivayetiyle.",
+      "nushalar": [
+        "Escorial 538/1 (vr. 1b–11a, H. 785)",
+        "Leiden, Or. 2725",
+        "Şam, Zâhiriyye 240 (H. 7. yy.)",
+        "Kahire, Talʿat, mec. 212",
+        "Şam, Halîl Merdem Bek özel koleksiyonu (H. 1332)"
+      ],
+      "nesir_tercume": "nşr. İ. el-Keylânî, Selâsü resâʾil, Şam 1951; tıpkıbasım 1985, 1996.",
+      "gas": "GAS XVI, 474"
+    },
+    {
+      "no": 24,
+      "ad": "Risâle ile'l-Kâdî Ebî Sehl ʿAlî b. Muhammed",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Kitaplarını yakmasının gerekçelendirmesi; Yâkût'ta korunmuştur.",
+      "nushalar": [],
+      "nesir_tercume": "nşr. M. Bergé, Annales Islamologiques 9/1970.",
+      "gas": "GAS XVI, 474"
+    },
+    {
+      "no": 25,
+      "ad": "Risâle ilâ Ebi'l-Vefâʾ el-Mühendis",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Şikâyet ve yardım isteği; el-İmtâʿ III, 225–230'da.",
+      "nushalar": [],
+      "nesir_tercume": "Fransızca çeviri M. Bergé, BEO 1969.",
+      "gas": "GAS XVI, 473"
+    },
+    {
+      "no": 26,
+      "ad": "Risâletân ile'l-vezîr İbn Saʿdân",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Vezire siyasî öğütler; el-İmtâʿ III, 207–225'te.",
+      "nushalar": [],
+      "nesir_tercume": "Kısmi Fransızca çeviri M. Bergé, Arabica 1969.",
+      "gas": "GAS XVI, 473–474"
+    },
+    {
+      "no": 27,
+      "ad": "Risâle ilâ Ebi'l-Feth b. el-ʿAmîd",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "İktibas",
+      "ozet": "Mukâbesât neşrinin önsözünde yayımlanmıştır.",
+      "nushalar": [],
+      "nesir_tercume": "nşr. H. es-Sendûbî, Mukâbesât önsözü, s. 105–108.",
+      "gas": "GAS XVI, 474"
+    },
+    {
+      "no": 28,
+      "ad": "er-Risâletü'l-Bağdâdiyye",
+      "alternatif_ad": "",
+      "alan": "Edebiyat",
+      "statu": "Kayıp",
+      "ozet": "Yâkût, İrşâd V, 382'de belirtilir.",
+      "nushalar": [],
+      "nesir_tercume": "",
+      "gas": "GAS XVI, 474"
+    }
+  ],
+  "nusha_dagilimi": [
+    {
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "sayi": 10,
+      "kutuphaneler": "Topkapı (Ahmet III), Esat Efendi, Fatih, Carullah, Râgıb Paşa, Şehid Ali, Ayasofya"
+    },
+    {
+      "sehir": "Şam",
+      "ulke": "Suriye",
+      "sayi": 4,
+      "kutuphaneler": "Zâhiriyye, Halîl Merdem Bek koleksiyonu"
+    },
+    {
+      "sehir": "Kahire",
+      "ulke": "Mısır",
+      "sayi": 2,
+      "kutuphaneler": "Talʿat"
+    },
+    {
+      "sehir": "Leiden",
+      "ulke": "Hollanda",
+      "sayi": 2,
+      "kutuphaneler": "Universiteitsbibliotheek"
+    },
+    {
+      "sehir": "Milano",
+      "ulke": "İtalya",
+      "sayi": 1,
+      "kutuphaneler": "Ambrosiana"
+    },
+    {
+      "sehir": "Manchester",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "John Rylands"
+    },
+    {
+      "sehir": "Cambridge",
+      "ulke": "Birleşik Krallık",
+      "sayi": 1,
+      "kutuphaneler": "University Library"
+    },
+    {
+      "sehir": "Halep",
+      "ulke": "Suriye",
+      "sayi": 1,
+      "kutuphaneler": "Kaddûr"
+    },
+    {
+      "sehir": "Tunus",
+      "ulke": "Tunus",
+      "sayi": 1,
+      "kutuphaneler": "Zeytûne"
+    },
+    {
+      "sehir": "Kudüs",
+      "ulke": "Filistin",
+      "sayi": 1,
+      "kutuphaneler": "Hâlidiyye"
+    },
+    {
+      "sehir": "Bankipore",
+      "ulke": "Hindistan",
+      "sayi": 1,
+      "kutuphaneler": "Khuda Bakhsh"
+    },
+    {
+      "sehir": "Berlin",
+      "ulke": "Almanya",
+      "sayi": 1,
+      "kutuphaneler": "Staatsbibliothek"
+    },
+    {
+      "sehir": "Viyana",
+      "ulke": "Avusturya",
+      "sayi": 1,
+      "kutuphaneler": "Akademie"
+    },
+    {
+      "sehir": "Escorial",
+      "ulke": "İspanya",
+      "sayi": 1,
+      "kutuphaneler": "Escorial"
+    }
+  ],
+  "kaynakca": {
+    "klasik": [
+      {
+        "eser": "Yâkût, İrşâdü'l-erîb",
+        "nitelik": "Biyografi ve eser listesi",
+        "bilgi": "V, 380–407",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "eser": "İbn Hallikân, Vefeyât",
+        "nitelik": "Biyografi",
+        "bilgi": "II, 79",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "eser": "es-Sübkî, Tabakât",
+        "nitelik": "Biyografi",
+        "bilgi": "IV, 2–3",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "eser": "İbn Hacer, Lisânü'l-mîzân",
+        "nitelik": "Biyografi",
+        "bilgi": "VI, 369–372",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "eser": "es-Suyûtî, Buğye",
+        "nitelik": "Biyografi",
+        "bilgi": "348–349",
+        "gas": "GAS XVII, 176"
+      }
+    ],
+    "nesir_tercume": [
+      {
+        "eser": "el-İmtâʿ ve'l-müʾânese, nşr. A. Emîn ve A. ez-Zeyn",
+        "dil": "Arapça",
+        "bilgi": "Kahire 1939–1944",
+        "gas": "GAS XVII, 177"
+      },
+      {
+        "eser": "el-Besâʾir ve'z-zehâʾir, nşr. Vedâd el-Kâdî",
+        "dil": "Arapça",
+        "bilgi": "Beyrut 1988",
+        "gas": "GAS XVII, 178"
+      },
+      {
+        "eser": "el-Mukâbesât, nşr. H. es-Sendûbî",
+        "dil": "Arapça",
+        "bilgi": "Kahire 1929",
+        "gas": "GAS XVII, 179"
+      },
+      {
+        "eser": "el-İşârâtü'l-ilâhiyye, nşr. ʿA. Bedevî",
+        "dil": "Arapça",
+        "bilgi": "Kahire 1950",
+        "gas": "GAS XVII, 179"
+      },
+      {
+        "eser": "Selâsü resâʾil, nşr. İ. el-Keylânî",
+        "dil": "Arapça",
+        "bilgi": "Şam 1951",
+        "gas": "GAS XVI, 473–474"
+      },
+      {
+        "eser": "F. Rosenthal, Abû Haiyân al-Tawhîdî on Penmanship",
+        "dil": "İngilizce",
+        "bilgi": "Ars Islamica 1948",
+        "gas": "GAS XVI, 473"
+      },
+      {
+        "eser": "L. Kopf, The Zoological Chapter of the Kitâb al-Imtâʿ",
+        "dil": "İngilizce",
+        "bilgi": "Osiris 12/1956",
+        "gas": "GAS III, 379"
+      }
+    ],
+    "incelemeler": [
+      {
+        "eser": "M. Bergé, Pour un humanisme vécu: Abû Hayyân al-Tawhîdî",
+        "nitelik": "Monografi",
+        "konu": "Şam 1979",
+        "gas": "GAS XVII, 177"
+      },
+      {
+        "eser": "M. Bergé, Le corpus tawhîdien",
+        "nitelik": "Makale",
+        "konu": "Eser envanteri, Annales Islamologiques 13/1977",
+        "gas": "GAS XVII, 176"
+      },
+      {
+        "eser": "J. L. Kraemer, Humanism in the Renaissance of Islam",
+        "nitelik": "Monografi",
+        "konu": "s. 212–222",
+        "gas": "GAS XVII, 177"
+      },
+      {
+        "eser": "M. ʿAbdülganî eş-Şeyh, Ebû Hayyân et-Tevhîdî, raʾyuhû fi'l-iʿcâz",
+        "nitelik": "Monografi",
+        "konu": "Tunus 1983",
+        "gas": "GAS XVI, 96"
+      },
+      {
+        "eser": "ʿA. el-Behnesî, ʿİlmü'l-cemâl ʿinde Ebî Hayyân",
+        "nitelik": "Monografi",
+        "konu": "Bağdat 1972",
+        "gas": "GAS XVI, 96"
+      },
+      {
+        "eser": "Z. Mahjoub, Abu Hayyan at-Tawhidi, un rationaliste original",
+        "nitelik": "Makale",
+        "konu": "IBLA 1964",
+        "gas": "GAS XVII, 176"
+      }
+    ],
+    "kataloglar": [
+      {
+        "eser": "Brockelmann, GAL I, 244; S I, 435–436",
+        "kapsam": "Eser ve yazma listesi",
+        "gas": "GAS XVII, 176"
+      }
+    ],
+    "genel_tarihler": [
+      {
+        "eser": "Z. Mübârek, en-Nesrü'l-fennî",
+        "kapsam": "I, 281–285; II, 133–144",
+        "gas": "GAS XVI, 96, 473"
+      },
+      {
+        "eser": "İ. ʿAbbâs, Târîhu'n-nakdi'l-edebî",
+        "kapsam": "s. 228–242",
+        "gas": "GAS XVI, 96"
+      }
+    ]
+  },
+  "tenkitler": [
+    {
+      "baslik": "Ölüm tarihi",
+      "tur": "Kronoloji",
+      "ozet": "GAS II ve III '400/1010 civarı' veya '400/1009'dan sonra' der; GAS XVI ve XVII 414/1023'ü verir.",
+      "gas": "GAS II, 493; III, 379; XVI, 95; XVII, 176"
+    },
+    {
+      "baslik": "Memleketi",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "GAS XVI Şîrâz veya Nîşâbur, XVII Şîrâz, Nîşâbur veya Vâsıt der.",
+      "gas": "GAS XVI, 95; XVII, 175"
+    },
+    {
+      "baslik": "Sürgün rivayeti",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "el-Mühellebî tarafından sürgün edildiği 'söylenmektedir' kaydıyla, İbn Hacer'e dayanılarak verilir.",
+      "gas": "GAS XVII, 175–176"
+    },
+    {
+      "baslik": "Sezgin'in görmediği monografiler",
+      "tur": "Kaynak Tenkidi",
+      "ozet": "Sezgin estetik görüşlerini ayrıntılı işleyen İ. Zekeriyyâ ve ʿA. el-Behnesî'nin eserlerini göremediğini belirtir; değerlendirmesi notlara dayanır.",
+      "gas": "GAS XVI, 95–96"
+    },
+    {
+      "baslik": "Başlığı eksik risale",
+      "tur": "OCR Şüphesi",
+      "ozet": "'R. fî Ahbâri'ş-Ş...' başlığının sonu OCR'da kesik.",
+      "gas": "GAS XVII, 178"
+    }
+  ],
+  "gas_dizin": [
+    {
+      "gas": "GAS I, 497",
+      "bolum": "Fıkıh",
+      "icerik": "Hocası Ebû Hâmid el-Merverrûzî"
+    },
+    {
+      "gas": "GAS II, 493",
+      "bolum": "Şiir",
+      "icerik": "er-Redd ʿalâ İbn Cinnî"
+    },
+    {
+      "gas": "GAS III, 379",
+      "bolum": "Zooloji",
+      "icerik": "Ana madde: İmtâʿ'ın zooloji bölümü"
+    },
+    {
+      "gas": "GAS IV, 291",
+      "bolum": "Simya",
+      "icerik": "İbn Miskeveyh'in simyacılığına eleştirisi"
+    },
+    {
+      "gas": "GAS IX, 100, 173, 236–237",
+      "bolum": "Dilbilgisi",
+      "icerik": "Münazaraların kaydı; Ebû Süleymân el-Mantıkî alıntıları"
+    },
+    {
+      "gas": "GAS XIV, 245",
+      "bolum": "Beşerî coğrafya",
+      "icerik": "el-Makdisî üzerindeki muhtemel etki"
+    },
+    {
+      "gas": "GAS XVI, 22",
+      "bolum": "Edebiyat kuramı girişi",
+      "icerik": "Estetik algı izleri"
+    },
+    {
+      "gas": "GAS XVI, 94–97",
+      "bolum": "Edebiyat kuramı",
+      "icerik": "Ana madde"
+    },
+    {
+      "gas": "GAS XVI, 446, 448",
+      "bolum": "Nesir",
+      "icerik": "Ebû İshâk es-Sâbî'ye hayranlık"
+    },
+    {
+      "gas": "GAS XVI, 473–474",
+      "bolum": "Nesir",
+      "icerik": "Ana madde: yazı sanatı risalesi ve mektuplar"
+    },
+    {
+      "gas": "GAS XVII, 171, 177",
+      "bolum": "Eğlendirici edebiyat",
+      "icerik": "Edebü'l-kâdî alıntıları"
+    },
+    {
+      "gas": "GAS XVII, 175–180",
+      "bolum": "Eğlendirici edebiyat",
+      "icerik": "Ana madde: biyografi ve eser listesi"
+    }
+  ],
+  "cilt_matrisi": [
+    {
+      "cilt": 1,
+      "konu": "İslami İlimler",
+      "durum": "var",
+      "ozet": "Hocası Ebû Hâmid el-Merverrûzî (s. 497)."
+    },
+    {
+      "cilt": 2,
+      "konu": "Şiir",
+      "durum": "var",
+      "ozet": "er-Redd ʿalâ İbn Cinnî (s. 493)."
+    },
+    {
+      "cilt": 3,
+      "konu": "Tıp & Zooloji",
+      "durum": "ana",
+      "ozet": "İmtâʿ'ın zooloji bölümü (s. 379)."
+    },
+    {
+      "cilt": 4,
+      "konu": "Simya & Kimya",
+      "durum": "var",
+      "ozet": "İbn Miskeveyh'in simyacılığına eleştirisi (s. 291)."
+    },
+    {
+      "cilt": 5,
+      "konu": "Matematik",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 6,
+      "konu": "Astronomi",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 7,
+      "konu": "Astroloji & Met.",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 8,
+      "konu": "Sözlükbilim",
+      "durum": "var",
+      "ozet": "Mesâlibü'l-vezîreyn kaynak olarak (s. 181, 207)."
+    },
+    {
+      "cilt": 9,
+      "konu": "Dilbilgisi",
+      "durum": "var",
+      "ozet": "Dilbilgisi–mantık münazaralarının kaydı (s. 100, 236–237)."
+    },
+    {
+      "cilt": 10,
+      "konu": "Mat. Coğrafya I",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 11,
+      "konu": "Mat. Coğrafya II",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 12,
+      "konu": "Haritalar",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 13,
+      "konu": "Coğrafya Müellif.",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 14,
+      "konu": "Beşeri Coğ. I",
+      "durum": "var",
+      "ozet": "el-Makdisî üzerindeki muhtemel etki (s. 245)."
+    },
+    {
+      "cilt": 15,
+      "konu": "Beşeri Coğ. II",
+      "durum": "yok",
+      "ozet": ""
+    },
+    {
+      "cilt": 16,
+      "konu": "Edebiyat I",
+      "durum": "ana",
+      "ozet": "Edebiyat kuramı (s. 94–97) ve nesir (s. 473–474)."
+    },
+    {
+      "cilt": 17,
+      "konu": "Edebiyat II",
+      "durum": "ana",
+      "ozet": "Biyografi ve eser listesi (s. 175–180)."
+    }
+  ]
+}

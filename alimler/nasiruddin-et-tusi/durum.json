@@ -4,7 +4,7 @@
   "gemini_durum": "bekliyor",
   "claude_durum": "devam_ediyor",
   "chatgpt_durum": "bekliyor",
-  "eser_sayisi": 0,
-  "katki_sayisi": 0,
-  "notlar": "Claude iş hattı başladı (2026-12-11)."
+  "eser_sayisi": 29,
+  "katki_sayisi": 12,
+  "notlar": "Claude V5 ilk metin; tahrîr yazma listeleri yarı otomatik ayrıştırıldı; ikinci model incelemesi bekliyor."
 }

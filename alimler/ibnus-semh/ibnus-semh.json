@@ -1,0 +1,272 @@
+{
+  "id": "ibnus-semh",
+  "ad_kisa": "İbnü's-Semh",
+  "ad_tam": "Ebü'l-Kâsım Esbağ b. Muhammed b. es-Semh el-Gırnâtî",
+  "arapca_ad": "GAS'ta Arap harfli yazımı verilmiyor",
+  "lakaplar": ["el-Gırnâtî"],
+  "bati_adlari": ["Abulcacim Abnaçahm (eski İspanyolca tercümede)"],
+  "madde_seviyesi": "B",
+  "sablon_tipi": "doga-mat",
+  "donem": "4./10. yüzyıl sonu – 5./11. yüzyıl başı; Endülüs",
+  "yuzyil_hicri": 5,
+  "dogum": "Kurtuba (GAS V, 356). Tarih GAS'ta verilmiyor; 426/1035'te 56 yaşında öldüğü bilgisinden doğumun 4./10. yüzyılın son çeyreğine düştüğü hesaplanabilir.",
+  "vefat": "426/1035, Gırnata; 56 yaşında (GAS V, 356; VI, 249).",
+  "sehirler": ["Kurtuba", "Gırnata"],
+  "cografya_ve_rota": {
+    "dogum_yeri": { "sehir": "Kurtuba", "bolge": "Endülüs", "gas": "GAS V, 356", "not": "Cordova'da doğdu." },
+    "olum_yeri": { "sehir": "Gırnata", "bolge": "Endülüs", "gas": "GAS V, 356; VI, 249", "not": "Granada'da 56 yaşında öldü." },
+    "faaliyet_merkezleri": [
+      { "sehir": "Kurtuba", "bolge": "Endülüs", "rol": "Mesleme el-Mecrîtî'nin öğrencisi", "donem": "4./10. yüzyıl sonu", "gas": "GAS V, 335, 356" },
+      { "sehir": "Gırnata", "bolge": "Endülüs", "rol": "Matematik, astronomi, tıp ve felsefe çalışmaları", "donem": "5./11. yüzyıl başı", "gas": "GAS V, 356; VI, 249" }
+    ],
+    "seyahat_rotasi": [
+      { "sira": 1, "sehir": "Kurtuba", "bolge": "Endülüs", "aciklama": "Doğum ve öğrenim", "gas": "GAS V, 335, 356" },
+      { "sira": 2, "sehir": "Gırnata", "bolge": "Endülüs", "aciklama": "Sonraki yaşamı ve ölümü", "gas": "GAS V, 356" }
+    ]
+  },
+  "disiplinler": ["Matematik", "Astronomi", "Tıp", "Felsefe"],
+  "epigraf_ozet": "İbnü's-Semh (ö. 426/1035), Sezgin'in olağanüstü bir matematikçi ve astronom olarak nitelediği, Mesleme el-Mecrîtî'nin öğrencisi Endülüslü bir âlimdir. Usturlap kullanımına dair 130 bölümlük eseri ve Sindhind yöntemindeki zîci günümüze kısmen ulaşmış; gezegen levhalarına dair eseri ise eski İspanyolca tercümesiyle Alfonso dönemi Libros del Saber derlemesine girmiştir (GAS V, 335, 356; VI, 249).",
+  "metodoloji_notu": "Bu madde yalnızca Fuat Sezgin'in 17 ciltlik GAS külliyatına dayanır. Ana maddeler GAS V, 355–356 (matematik) ve GAS VI, 249 (astronomi) olup sonraki başlığa kadar okunmuştur. GAS V, 108, 335, 415; VI, 50 ile GAS I, 627'deki atıflar ve V ile VI dizinleri tarandı. Bütün ciltler 'İbnü's-Semh', 'Esbağ/Aşbağ b. Muhammed' yazımlarıyla tarandı. GAS I'deki kayıt ayrı bir kimlik sorunu taşıdığı için tenkitlerde ayrıca ele alındı.",
+  "adas_uyarisi": [],
+  "one_cikan_katkilar": [
+    { "baslik": "130 bölümlük usturlap el kitabı", "deger": "Londra, Brit. Libr., Add. 9602/2", "ozet": "Usturlabın tarifi, parçalarının adlandırılması ve çiziminden başlayan kapsamlı kullanım kitabı; sonraki usturlap yazarlarınca kullanıldı.", "gas": "GAS VI, 249" },
+    { "baslik": "Gezegen levhaları", "deger": "Eski İspanyolca tercümesi Libros del Saber'de", "ozet": "13 bölümün tamamı gezegenlerin 416/1025-26 yılındaki apoapsis uzunluklarına ayrılmış eser.", "gas": "GAS VI, 249" },
+    { "baslik": "Zihinden hesap", "deger": "el-Kâfî fi'l-hisâbi'l-hevâ'î", "ozet": "10 bölümlük zihinden hesap kitabı iki anonim yazmada korunur.", "gas": "GAS V, 356" }
+  ],
+  "biyografi": [
+    "Ebü'l-Kâsım Esbağ (GAS V'te Aşbağ) b. Muhammed b. es-Semh el-Gırnâtî, Sezgin'e göre olağanüstü bir matematikçi ve astronomdur; tıp ve felsefe alanlarında da bilgi sahibidir. Kurtuba'da doğmuş, daha sonra Gırnata'da yaşamış ve orada 426/1035 yılında 56 yaşındayken ölmüştür (GAS V, 356; VI, 249). Bu bilgilere göre doğumu 4./10. yüzyılın son çeyreğine düşer. Biyografisinin temel klasik kaynakları Sâʿid el-Endelüsî'nin Tabakâtü'l-ümem'i (s. 69–70), İbn Ebî Usaybiʿa (II, 39–40) ve İbnü'l-Hatîb'in el-İhâta'sıdır (I, 264) (GAS V, 356).",
+    "İbnü's-Semh, Kurtubalı büyük matematikçi ve astronom Mesleme b. Ahmed el-Mecrîtî'nin (ö. y. 398/1007) çok sayıdaki öğrencisi arasında anılır. Aynı öğrenci halkasında İbnü's-Saffâr, ez-Zehrâvî, Ebü'l-Hakem el-Kirmânî ve Ebû Müslim İbn Haldûn da vardır (GAS V, 335). Sezgin, Sâʿid'in Endülüs âlimlerine dair bilgilerine dayanarak İbnü's-Semh'in eserlerini hem kendi kaydettiği yazmalardan hem de Sâʿid'in verdiği başlıklardan derler (GAS V, 356)."
+  ],
+  "ilmi_sahsiyet": [
+    "İbnü's-Semh, Mecrîtî okulunun Endülüs'te matematik ve astronomiyi sürdüren temsilcilerinden biridir (GAS V, 335). Matematikte zihinden hesap, sayıların doğası, ticari hesap ve geometri alanlarında eser vermiş, Öklid'in Elementler'ine bir giriş ve açıklama yazmıştır (GAS V, 108, 356). Astronomide usturlap kullanımı ve yapımına dair iki eser, Sindhind yöntemine göre bir zîc, gezegen levhalarına dair bir eser ve bir Almagest özeti kaleme almıştır (GAS VI, 249). Tıpla da ilgilenmiş, Sezgin'e göre günümüze geniş kapsamlı bir K. et-Tıbb'ı ulaşmıştır (GAS V, 415).",
+    "Sezgin onun etkisini hem Arap hem Latin dünyasında izler. Usturlap kitabından Ebü'l-Feth İbnü's-Serî ile Muhammed b. ʿAlî b. Yahyâ b. en-Nettâh yararlanmıştır (GAS VI, 249). Gezegen levhalarına dair eseri eski İspanyolcaya çevrilmiş ve Libros del Saber derlemesindeki Libro de las láminas de las VII planetas'in ilk kitabı olmuştur (GAS VI, 249). Sezgin ayrıca Novaralı Campanus'un (ö. 1296) Theorica planetarum'unda gezegen teorisi ve ekvatoryum aletinin tasviri için başvurduğu Arap kaynakları arasında İbnü's-Semh'i sayar (GAS VI, 50)."
+  ],
+  "katkilar": [
+    {
+      "no": 1,
+      "baslik": "Zihinden hesap üzerine sistematik eser",
+      "alt_baslik": "el-Kâfî fi'l-hisâbi'l-hevâ'î",
+      "alan": "Matematik",
+      "metin": "İbnü's-Semh'in el-Kâfî fi'l-hisâbi'l-hevâ'î adlı eseri, Sezgin'in açıklamasıyla 'havadan hesap', yani zihinden hesap için yeterli olan bir kitaptır. On bölümden oluşur ve Escurial ile Berlin'deki iki yazmada korunur (GAS V, 356). Eser kalem ve tahta kullanmadan yapılan hesap yöntemlerine ayrılmış bir el kitabıdır.",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Escurial 973/1 ve Berlin 6010 (GAS V, 356).",
+      "onculler": "GAS bu eserin öncüllerini ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Her iki yazma da anonimdir; eserin İbnü's-Semh'e nispeti Kâtib Çelebi'nin Keşfü'z-zunûn'undaki kayda (sütun 1377) dayanır (GAS V, 356).",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 356"
+    },
+    {
+      "no": 2,
+      "baslik": "Sayılar teorisi ve ticari hesap",
+      "alt_baslik": "K. Simâri'l-ʿaded ve K. Tabîʿati'l-ʿaded",
+      "alan": "Matematik",
+      "metin": "Sâʿid'in verdiği başlıklara göre İbnü's-Semh, sayıların faydalarına dair ve muʿâmelât (ticari hesap işlemleri) adıyla da bilinen bir kitap ile sayıların doğasına dair ayrı bir kitap yazmıştır (GAS V, 356). Bu iki başlık, onun hem uygulamalı ticari aritmetikle hem de sayıların kuramsal özellikleriyle uğraştığını gösterir.",
+      "dayanak_turu": "Kayıp kayıt",
+      "dayanak": "Sâʿid, Tabakât, s. 69–70'teki başlıklar (GAS V, 356).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "İki eser yalnızca başlıklarıyla bilinir; içerikleri GAS'ta aktarılmaz.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 356"
+    },
+    {
+      "no": 3,
+      "baslik": "Düz ve eğri çizgiler geometrisi",
+      "alt_baslik": "Kitâbühü'l-kebîr fi'l-hendese",
+      "alan": "Geometri",
+      "metin": "Sâʿid'e göre İbnü's-Semh, düz, kavisli ve eğri çizgilerin çeşitli durumlarını ayrıntılı biçimde incelediği büyük bir geometri kitabı yazmıştır (GAS V, 356). Başlık, eserin çizgi türlerini sistemli biçimde ele alan kapsamlı bir geometri incelemesi olduğunu gösterir.",
+      "dayanak_turu": "Kayıp kayıt",
+      "dayanak": "Sâʿid'in başlık kaydı (GAS V, 356).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Eser yalnızca başlığıyla bilinir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 356"
+    },
+    {
+      "no": 4,
+      "baslik": "Öklid'e giriş ve açıklama",
+      "alt_baslik": "K. el-Müdhal ile'l-hendese fî tefsîri Kitâbi Uklîdis",
+      "alan": "Geometri",
+      "metin": "İbnü's-Semh, geometriye giriş niteliğinde olan ve aynı zamanda Öklid'in Elementler'ini açıklayan bir eser yazmıştır (GAS V, 356). Sezgin, Öklid'in Elementler'ine yazılan Arapça şerhleri sayarken de bu eseri Tefsîru kitâbi Uklîdis adıyla anar ve günümüze ulaşmadığını belirtir (GAS V, 108).",
+      "dayanak_turu": "Kayıp kayıt",
+      "dayanak": "Sâʿid'in başlık kaydı ve Sezgin'in Öklid şerhleri listesi (GAS V, 108, 356).",
+      "onculler": "Öklid'in Elementler'i (GAS V, 108).",
+      "ihtiyat_kaydi": "Eser kayıptır.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 108, 356"
+    },
+    {
+      "no": 5,
+      "baslik": "Usturlabın kullanımına dair 130 bölümlük el kitabı",
+      "alt_baslik": "K. fi'l-ʿAmel bi'l-asturlâb",
+      "alan": "Astronomi / Alet bilimi",
+      "metin": "İbnü's-Semh'in usturlabın kullanımına dair eseri 130 bölümden oluşur ve Londra'daki bir yazmada korunur. Eser, usturlap diye bilinen aletin tarifine, parçalarının adlandırılmasına ve çizimine ayrılmış bir birinci bölümle başlar (GAS VI, 249). Escurial'de bir parçası vardır. Kitaptan Ebü'l-Feth İbnü's-Serî Keyfiyyet testîh basît el-kürâ adlı eserinde, Muhammed b. ʿAlî b. Yahyâ b. en-Nettâh da K. el-Asturlâb'ında yararlanmıştır (GAS VI, 249). Sezgin'in matematik bölümündeki eser listesi de bu esere astronomi bölümünde atıf yapar (GAS V, 356).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "Londra, Brit. Libr., Add. 9602/2; Escurial 972/4 (parça) (GAS VI, 249).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "GAS eserin içeriğinden yalnızca birinci bölümün başlığını aktarır. J. Millás Vallicrosa'nın incelemesine atıf verilir (GAS VI, 249).",
+      "sonraki_etki": "İbnü's-Serî ve İbn en-Nettâh tarafından kullanılmıştır (GAS VI, 249).",
+      "gas": "GAS VI, 249; V, 356"
+    },
+    {
+      "no": 6,
+      "baslik": "Sindhind yöntemine göre zîc",
+      "alt_baslik": "Tablolar ve açıklamalardan oluşan iki bölümlü eser",
+      "alan": "Astronomi",
+      "metin": "İbnü's-Semh, Sindhind yöntemine göre astronomi tabloları içeren bir zîc yazmıştır. Eser iki bölümden oluşur: biri cetvellerden, diğeri bunları açıklayan metinlerden ibarettir (GAS V, 356; VI, 249). el-Makkarî Nefhu't-tîb'de bu eserden bahseder ve eserden bazı alıntılar günümüze ulaşmıştır (GAS VI, 249).",
+      "dayanak_turu": "İktibas",
+      "dayanak": "Günümüze ulaşan alıntılar; el-Makkarî'nin kaydı; D. Pingree'nin EI² maddesi (GAS VI, 249).",
+      "onculler": "Hint kökenli Sindhind astronomi geleneği (GAS V, 356; VI, 249).",
+      "ihtiyat_kaydi": "Eserin tamamı korunmamıştır; yalnızca alıntılar bilinir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 356; VI, 249"
+    },
+    {
+      "no": 7,
+      "baslik": "Gezegen levhaları ve 416/1025-26 apoapsis değerleri",
+      "alt_baslik": "Libro de las láminas de las VII planetas'in ilk kitabı",
+      "alan": "Astronomi / Alet bilimi",
+      "metin": "İbnü's-Semh'in gezegenlere dair bir eserinin 13 bölümünün tamamı, gezegenlerin 416/1025-26 yılındaki apoapsis uzunluklarına ayrılmıştır. Eser günümüze eski İspanyolca bir tercümeyle ulaşmıştır: 'De cuemo puede ell ome fazer una lámina a cada planeta segund que lo mostró el sabio Abulcacim Abnaçahm'. Bu metin Libro de las láminas de las VII planetas'in ilk kitabıdır ve Libros del Saber içinde Rico y Sinobas tarafından yayımlanmıştır (Madrid 1863–67, III, 241–271) (GAS VI, 249). Başlıktan, eserin her gezegen için bir levha yapımını öğrettiği anlaşılır.",
+      "dayanak_turu": "Tercüme (eski İspanyolca)",
+      "dayanak": "Eski İspanyolca tercüme ve Rico y Sinobas neşri (GAS VI, 249).",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Sezgin neşri görmediğini açıkça belirtir ve bilgiyi Kennedy, Pingree ve Suter'den aktarır (GAS VI, 249).",
+      "sonraki_etki": "Eser İspanyolcaya çevrilerek Alfonso dönemi Libros del Saber derlemesine girmiştir (GAS VI, 249).",
+      "gas": "GAS VI, 249"
+    },
+    {
+      "no": 8,
+      "baslik": "Usturlap yapımının tarifi ve Almagest özeti",
+      "alt_baslik": "Kayıp astronomi eserleri",
+      "alan": "Astronomi",
+      "metin": "İbnü's-Semh, usturlabın kuruluşunu tarif eden et-Taʿrîf bi-sûreti (sanʿati) l-asturlâb adlı bir eser yazmıştır; bu eser Sâʿid'in kaydıyla bilinir (GAS V, 356; VI, 249). İbn Haldûn Mukaddime'sinde onun yaptığı bir Almagest özetinden bahseder (GAS VI, 249). Bu iki eser, onun alet yapımından kuramsal astronomiye uzanan geniş ilgisini gösterir.",
+      "dayanak_turu": "Kayıp kayıt",
+      "dayanak": "Sâʿid, Tabakât, 70; İbn Haldûn, Mukaddime (GAS VI, 249).",
+      "onculler": "Batlamyus'un Almagest'i (GAS VI, 249).",
+      "ihtiyat_kaydi": "İki eser de yalnızca kaynak kayıtlarından bilinir.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 356; VI, 249"
+    },
+    {
+      "no": 9,
+      "baslik": "Campanus'a kaynaklık",
+      "alt_baslik": "Theorica planetarum ve ekvatoryum",
+      "alan": "Astronomi",
+      "metin": "Sezgin'e göre Novaralı Campanus (ö. 1296), Theorica planetarum'da hem popüler gezegen teorisi hem de ekvatoryum denilen aletin yapımının tasviri için Arap seleflerine dayanır. Açıklamalarını el-Ferganî, Sâbit b. Kurre, el-Battânî, İbnü's-Semh ve ez-Zerkâlî'den almıştır (GAS VI, 50).",
+      "dayanak_turu": "Modern İnceleme",
+      "dayanak": "GAS VI, 50.",
+      "onculler": "[[el-fergani|el-Ferganî]], [[sabit-b-kurre|Sâbit b. Kurre]], [[el-battani|el-Battânî]] (GAS VI, 50).",
+      "ihtiyat_kaydi": "Campanus'un İbnü's-Semh'in hangi eserini, hangi yolla kullandığı GAS'ta belirtilmez.",
+      "sonraki_etki": "Latin astronomisinde Campanus aracılığıyla etki (GAS VI, 50).",
+      "gas": "GAS VI, 50"
+    },
+    {
+      "no": 10,
+      "baslik": "Tıp",
+      "alt_baslik": "Geniş kapsamlı K. et-Tıbb",
+      "alan": "Tıp",
+      "metin": "Kâdî Sâʿid ve İbn Ebî Usaybiʿa'nın bildirdiğine göre İbnü's-Semh matematik, astronomi ve felsefenin yanı sıra tıpla da ilgilenmiştir. Sezgin, ondan günümüze geniş kapsamlı bir K. et-Tıbb'ın ulaştığını belirtir (GAS V, 415).",
+      "dayanak_turu": "Mevcut Yazma",
+      "dayanak": "GAS V, 415 (ek). Yazma bilgisi verilmez.",
+      "onculler": "GAS ayrıca belirtmez.",
+      "ihtiyat_kaydi": "Eserin hangi kütüphanede bulunduğu bu kayıtta verilmez.",
+      "sonraki_etki": "GAS ayrı bir kayıt vermez.",
+      "gas": "GAS V, 415"
+    }
+  ],
+  "kuramsal_kopus": [
+    { "konu": "Gezegen apoapsisleri", "oncul": "Sindhind ve Batlamyus gelenekleri", "katki": "416/1025-26 için hesaplanmış apoapsis uzunlukları ve gezegen levhaları", "modern": "Alfonso dönemi Libros del Saber'e İspanyolca tercüme", "gas": "GAS VI, 249" },
+    { "konu": "Gezegen teorisi ve ekvatoryum", "oncul": "el-Ferganî, Sâbit b. Kurre, el-Battânî", "katki": "İbnü's-Semh'in açıklamaları", "modern": "Campanus'un Theorica planetarum'u", "gas": "GAS VI, 50" }
+  ],
+  "harita_belge": [],
+  "iliskiler": [
+    { "hedef": "el-mecriti", "ad": "Mesleme b. Ahmed el-Mecrîtî", "tur": "Hoca", "kategori": "aile-ogrenci", "alan": "Matematik / Astronomi", "ozet": "İbnü's-Semh, Mecrîtî'nin öğrencileri arasında sayılır.", "gas": "GAS V, 335" },
+    { "hedef": "ibnus-saffar", "ad": "İbnü's-Saffâr", "tur": "Aynı hocanın öğrencisi", "kategori": "aile-ogrenci", "alan": "Astronomi", "ozet": "İkisi de Mecrîtî'nin öğrencisidir.", "gas": "GAS V, 335" },
+    { "hedef": "ez-zehravi", "ad": "ez-Zehrâvî", "tur": "Aynı hocanın öğrencisi", "kategori": "aile-ogrenci", "alan": "Tıp", "ozet": "Mecrîtî'nin öğrencileri listesinde birlikte anılırlar.", "gas": "GAS V, 335" },
+    { "hedef": "ibnus-seri", "ad": "Ebü'l-Feth İbnü's-Serî", "tur": "Takipçi", "kategori": "islam-etki", "alan": "Astronomi", "ozet": "Usturlap kitabından yararlanmıştır.", "gas": "GAS VI, 249" },
+    { "hedef": "ibnun-nettah", "ad": "Muhammed b. ʿAlî b. Yahyâ b. en-Nettâh", "tur": "Takipçi", "kategori": "islam-etki", "alan": "Astronomi", "ozet": "K. el-Asturlâb'ında usturlap kitabını kullanmıştır.", "gas": "GAS VI, 249" },
+    { "hedef": "campanus", "ad": "Novaralı Campanus", "tur": "Takipçi", "kategori": "bati", "alan": "Astronomi", "ozet": "Theorica planetarum'da İbnü's-Semh'in açıklamalarından yararlanmıştır.", "gas": "GAS VI, 50" },
+    { "hedef": "oklid", "ad": "Öklid", "tur": "Şerh edilen öncül", "kategori": "oncul", "alan": "Geometri", "ozet": "Elementler'e giriş ve açıklama yazmıştır.", "gas": "GAS V, 108, 356" },
+    { "hedef": "batlamyus", "ad": "Batlamyus", "tur": "Özetlenen öncül", "kategori": "oncul", "alan": "Astronomi", "ozet": "Almagest'in özetini yapmıştır.", "gas": "GAS VI, 249" }
+  ],
+  "eserler": [
+    { "no": 1, "ad": "el-Kâfî fi'l-hisâbi'l-hevâ'î", "alternatif_ad": "", "alan": "Matematik", "statu": "Mevcut", "ozet": "Zihinden hesap için yeterli olan kitap; 10 bölüm. Yazmalar anonimdir, teşhis Keşfü'z-zunûn'a (sütun 1377) dayanır.", "nushalar": ["Escurial 973/1 (vr. 1–30, h. 663)", "Berlin 6010 (vr. 1–23, h. 937)"], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS V, 356" },
+    { "no": 2, "ad": "K. fi'l-ʿAmel bi'l-asturlâb", "alternatif_ad": "K. el-ʿAmel bi'l-asturlâb", "alan": "Astronomi", "statu": "Mevcut", "ozet": "Usturlabın kullanımına dair 130 bölümlük eser. İbnü's-Serî ve İbn en-Nettâh tarafından kullanıldı.", "nushalar": ["Londra, Brit. Libr., Add. 9602/2 (vr. 25a–55b; bkz. Kat., s. 191)", "Escurial 972/4 (parça, vr. 29a–29b)"], "nesir_tercume": "İnceleme: J. Millás Vallicrosa, Los primeros tratados de astrolabio en la España árabe, RIEI 3/1955/48. İbn en-Nettâh'ın kullandığı yerler: Londra, Brit. Libr. 9602, vr. 15a, 16a.", "gas": "GAS VI, 249; V, 356" },
+    { "no": 3, "ad": "ez-Zîc", "alternatif_ad": "", "alan": "Astronomi", "statu": "İktibas", "ozet": "Sindhind yöntemine göre; biri cetvel, diğeri açıklama olmak üzere iki bölüm. el-Makkarî eserden bahseder. Bazı alıntıları ulaşmıştır.", "nushalar": [], "nesir_tercume": "Bkz. D. Pingree, EI² III, 928.", "gas": "GAS V, 356; VI, 249" },
+    { "no": 4, "ad": "Gezegenlere dair eser (gezegen levhaları)", "alternatif_ad": "De cuemo puede ell ome fazer una lámina a cada planeta segund que lo mostró el sabio Abulcacim Abnaçahm", "alan": "Astronomi", "statu": "Tercüme", "ozet": "13 bölümün tamamı gezegenlerin 416/1025-26 yılındaki apoapsis uzunluklarına ayrılmıştır. Arapça aslı GAS'ta kaydedilmez; eski İspanyolca tercümesi ulaşmıştır.", "nushalar": [], "nesir_tercume": "Eski İspanyolca tercüme, Libro de las láminas de las VII planetas'in ilk kitabı; Libros del Saber, nşr. Rico y Sinobas, Madrid 1863–67, III, 241–271 (Sezgin görmemiştir). Bkz. Kennedy, İsl. Astron. Tables No. 26; Pingree, EI² III, 928–929; Suter, Nachträge, s. 168–169.", "gas": "GAS VI, 249" },
+    { "no": 5, "ad": "et-Taʿrîf bi-sûreti (sanʿati) l-asturlâb", "alternatif_ad": "", "alan": "Astronomi", "statu": "Kayıp", "ozet": "Usturlabın kuruluşunun tarifi. Sâʿid'in kaydıyla bilinir.", "nushalar": [], "nesir_tercume": "Kaynak kaydı: Sâʿid, Tabakât, 70.", "gas": "GAS V, 356; VI, 249" },
+    { "no": 6, "ad": "Almagest özeti", "alternatif_ad": "", "alan": "Astronomi", "statu": "Kayıp", "ozet": "İbn Haldûn'un Mukaddime'sinde bahsedilir.", "nushalar": [], "nesir_tercume": "Kaynak kaydı: İbn Haldûn, Mukaddime, tercüme III, 135; Pingree, a.g.y.", "gas": "GAS VI, 249" },
+    { "no": 7, "ad": "K. Simâri'l-ʿaded el-maʿrûf bi'l-Muʿâmelât", "alternatif_ad": "", "alan": "Matematik", "statu": "Kayıp", "ozet": "Sayıların faydaları; ticari hesap işlemleri başlığıyla da bilinir. Sâʿid'in kaydı.", "nushalar": [], "nesir_tercume": "Kaynak kaydı: Sâʿid, Tabakât, 69–70.", "gas": "GAS V, 356" },
+    { "no": 8, "ad": "K. Tabîʿati'l-ʿaded", "alternatif_ad": "", "alan": "Matematik", "statu": "Kayıp", "ozet": "Sayıların doğası hakkında. Sâʿid'in kaydı.", "nushalar": [], "nesir_tercume": "Kaynak kaydı: Sâʿid, Tabakât, 69–70.", "gas": "GAS V, 356" },
+    { "no": 9, "ad": "Kitâbühü'l-kebîr fi'l-hendese", "alternatif_ad": "", "alan": "Geometri", "statu": "Kayıp", "ozet": "Düz, kavisli ve eğri çizgilerin çeşitli durumlarını incelediği büyük geometri kitabı. Sâʿid'in kaydı.", "nushalar": [], "nesir_tercume": "Kaynak kaydı: Sâʿid, Tabakât, 69–70.", "gas": "GAS V, 356" },
+    { "no": 10, "ad": "K. el-Müdhal ile'l-hendese fî tefsîri Kitâbi Uklîdis", "alternatif_ad": "Tefsîru kitâbi Uklîdis", "alan": "Geometri", "statu": "Kayıp", "ozet": "Geometriye giriş ve Öklid'in Elementler'inin açıklaması; günümüze ulaşmamıştır.", "nushalar": [], "nesir_tercume": "Kaynak kaydı: Sâʿid, Tabakât, 69–70.", "gas": "GAS V, 108, 356" },
+    { "no": 11, "ad": "K. et-Tıbb", "alternatif_ad": "", "alan": "Tıp", "statu": "Mevcut", "ozet": "Sezgin'e göre günümüze ulaşmış geniş kapsamlı tıp kitabı. Yazma bilgisi verilmez.", "nushalar": [], "nesir_tercume": "GAS'ta neşir veya tercüme kaydı yok.", "gas": "GAS V, 415" },
+    { "no": 12, "ad": "Şerhu's-Semâʿi't-tabîʿî", "alternatif_ad": "Aristoteles'in Fizik'inin VIII. kitabının şerhi", "alan": "Felsefe", "statu": "Şüpheli", "ozet": "GAS I'de Ebü'l-Hüseyn el-Basrî'nin hocası İbnü's-Semh ile birlikte yaptığı, İshâk b. Huneyn tercümesine dayanan şerh olarak kaydedilir. Bu İbnü's-Semh'in Esbağ ile aynı kişi olup olmadığı GAS içinde sorunludur; bkz. tenkitler.", "nushalar": ["Leiden 1433 (vr. 233 vd., h. 524; bkz. Voorhoeve, 327)"], "nesir_tercume": "İnceleme: Stern, JRAS 1956/31–44.", "gas": "GAS I, 627" }
+  ],
+  "nusha_dagilimi": [
+    { "sehir": "Escurial", "ulke": "İspanya", "sayi": 2, "kutuphaneler": "Escurial (biri parça)" },
+    { "sehir": "Londra", "ulke": "Birleşik Krallık", "sayi": 1, "kutuphaneler": "British Library" },
+    { "sehir": "Berlin", "ulke": "Almanya", "sayi": 1, "kutuphaneler": "Berlin" },
+    { "sehir": "Leiden", "ulke": "Hollanda", "sayi": 1, "kutuphaneler": "Leiden (şüpheli nispet)" }
+  ],
+  "kaynakca": {
+    "klasik": [
+      { "eser": "Sâʿid el-Endelüsî, Tabakâtü'l-ümem", "nitelik": "Biyografi", "bilgi": "s. 69–70", "gas": "GAS V, 356; VI, 249" },
+      { "eser": "İbn Ebî Usaybiʿa, ʿUyûnü'l-enbâ", "nitelik": "Biyografi", "bilgi": "II, 39–40", "gas": "GAS V, 356; VI, 249" },
+      { "eser": "İbnü'l-Hatîb, el-İhâta", "nitelik": "Biyografi", "bilgi": "I, 264", "gas": "GAS V, 356" },
+      { "eser": "el-Makkarî, Nefhu't-tîb", "nitelik": "Tarih", "bilgi": "II, 119; zîcten bahseder", "gas": "GAS VI, 249" },
+      { "eser": "İbn Haldûn, Mukaddime", "nitelik": "Tarih", "bilgi": "Almagest özeti; tercüme III, 135", "gas": "GAS VI, 249" },
+      { "eser": "Kâtib Çelebi, Keşfü'z-zunûn", "nitelik": "Bibliyografya", "bilgi": "sütun 1377; el-Kâfî'nin teşhisi", "gas": "GAS V, 356" }
+    ],
+    "nesir_tercume": [
+      { "eser": "Libros del Saber, nşr. Rico y Sinobas", "dil": "Eski İspanyolca", "bilgi": "Madrid 1863–67, III, 241–271", "gas": "GAS VI, 249" }
+    ],
+    "incelemeler": [
+      { "eser": "J. Millás Vallicrosa, Los primeros tratados de astrolabio en la España árabe", "nitelik": "Makale", "konu": "RIEI 3/1955/48", "gas": "GAS VI, 249" },
+      { "eser": "D. Pingree, EI²", "nitelik": "Ansiklopedi maddesi", "konu": "III, 928–929", "gas": "GAS VI, 249" },
+      { "eser": "Stern, JRAS 1956", "nitelik": "Makale", "konu": "s. 31–44; Fizik şerhi", "gas": "GAS I, 627" }
+    ],
+    "kataloglar": [
+      { "eser": "Brit. Libr. Kat.; Tahran Meclis Kat. XIX; Voorhoeve", "nitelik": "Yazma Kataloğu", "kapsam": "Usturlap kitabı ve Fizik şerhi yazmaları", "gas": "GAS VI, 249; I, 627" }
+    ],
+    "genel_tarihler": [
+      { "eser": "Brockelmann, GAL", "nitelik": "Edebiyat Tarihi", "kapsam": "I, 472", "gas": "GAS V, 356" },
+      { "eser": "Suter, Die Mathematiker und Astronomen der Araber", "nitelik": "Bilim Tarihi", "kapsam": "s. 85; Nachträge, s. 168–169", "gas": "GAS V, 356; VI, 249" },
+      { "eser": "Sarton, Introduction", "nitelik": "Bilim Tarihi", "kapsam": "I, 715", "gas": "GAS V, 356" },
+      { "eser": "Kennedy, İslamic Astronomical Tables", "nitelik": "Bilim Tarihi", "kapsam": "No. 26", "gas": "GAS VI, 249" },
+      { "eser": "Kapp II, 84; Plooij, s. 9; Ziriklî I, 336; Kehhâle II, 302", "nitelik": "Bibliyografya", "kapsam": "Genel kayıtlar", "gas": "GAS V, 356" }
+    ]
+  },
+  "tenkitler": [
+    { "baslik": "GAS I'deki İbnü's-Semh kaydı", "tur": "Nispet Tashihi", "ozet": "GAS I, 627'de Bağdat'ta öğrenim gören Ebü'l-Hüseyn el-Basrî'nin (ö. 436/1044) hocaları arasında 'Esbağ b. Muhammed es-Semh (ö. 426/1035)' sayılır ve Fizik şerhi bu hocayla birlikte yapılmış gösterilir. GAS V ve VI ise Esbağ'ın Kurtuba'da doğup Gırnata'da yaşadığını bildirir. GAS bu coğrafi gerilimi tartışmaz; bu nedenle Fizik şerhi 'Şüpheli' statüsüyle kaydedildi ve ilişki kurulmadı.", "gas": "GAS I, 627; V, 356; VI, 249" },
+    { "baslik": "el-Kâfî'nin nispeti", "tur": "Nispet Tashihi", "ozet": "İki yazma da anonimdir; teşhis Keşfü'z-zunûn'a dayanır.", "gas": "GAS V, 356" },
+    { "baslik": "Gezegen levhaları neşri", "tur": "Kaynak Tenkidi", "ozet": "Sezgin Rico y Sinobas neşrini görmediğini belirtir.", "gas": "GAS VI, 249" }
+  ],
+  "gas_dizin": [
+    { "gas": "GAS V, 355–356", "bolum": "Matematik", "icerik": "Ana madde ve eser listesi" },
+    { "gas": "GAS VI, 249", "bolum": "Astronomi", "icerik": "Ana madde ve astronomi eserleri" },
+    { "gas": "GAS V, 108", "bolum": "Matematik, Öklid şerhleri", "icerik": "Tefsîru kitâbi Uklîdis" },
+    { "gas": "GAS V, 335", "bolum": "Matematik, el-Mecrîtî", "icerik": "Mecrîtî'nin öğrencisi" },
+    { "gas": "GAS V, 415", "bolum": "Ekler", "icerik": "K. et-Tıbb" },
+    { "gas": "GAS VI, 50", "bolum": "Astronomi girişi", "icerik": "Campanus'a kaynaklık" },
+    { "gas": "GAS I, 627", "bolum": "Kelâm, Ebü'l-Hüseyn el-Basrî", "icerik": "Şüpheli Fizik şerhi" }
+  ],
+  "cilt_matrisi": [
+    { "cilt": 1, "konu": "İslami İlimler", "durum": "var", "ozet": "Ebü'l-Hüseyn el-Basrî maddesinde hoca olarak; kimliği şüpheli." },
+    { "cilt": 2, "konu": "Şiir", "durum": "yok", "ozet": "" },
+    { "cilt": 3, "konu": "Tıp & Zooloji", "durum": "yok", "ozet": "" },
+    { "cilt": 4, "konu": "Simya & Kimya", "durum": "yok", "ozet": "" },
+    { "cilt": 5, "konu": "Matematik", "durum": "ana", "ozet": "Ana madde s. 355–356; s. 108, 335, 415." },
+    { "cilt": 6, "konu": "Astronomi", "durum": "ana", "ozet": "Ana madde s. 249; s. 50." },
+    { "cilt": 7, "konu": "Astroloji & Met.", "durum": "yok", "ozet": "" },
+    { "cilt": 8, "konu": "Sözlükbilim", "durum": "yok", "ozet": "" },
+    { "cilt": 9, "konu": "Dilbilgisi", "durum": "yok", "ozet": "" },
+    { "cilt": 10, "konu": "Mat. Coğrafya I", "durum": "yok", "ozet": "" },
+    { "cilt": 11, "konu": "Mat. Coğrafya II", "durum": "yok", "ozet": "" },
+    { "cilt": 12, "konu": "Haritalar", "durum": "yok", "ozet": "" },
+    { "cilt": 13, "konu": "Coğrafya Müellif.", "durum": "yok", "ozet": "" },
+    { "cilt": 14, "konu": "Beşeri Coğ. I", "durum": "yok", "ozet": "" },
+    { "cilt": 15, "konu": "Beşeri Coğ. II", "durum": "yok", "ozet": "" },
+    { "cilt": 16, "konu": "Edebiyat I", "durum": "yok", "ozet": "" },
+    { "cilt": 17, "konu": "Edebiyat II", "durum": "yok", "ozet": "" }
+  ]
+}
